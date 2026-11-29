@@ -1,0 +1,7 @@
+Title: How to change PDF transparency with Aspose.PDF in C#
+Slug: how-to-change-pdf-transparency-with-aspose-pdf-in-c
+Category: images-graphics
+ProcessedDate: 2026-11-29T06:17:10.409796
+SourceRepo: AI Search API
+Keywords: change pdf transparency, save modified pdf
+PRNumber: 182
