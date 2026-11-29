@@ -1,5 +1,5 @@
 ---
-title: "Generate PDF Documents with Aspose.PDF for .NET"
+title: "Learn How to Generate PDF Documents Using Aspose.PDF for .NET"
 description: "Learn how to create PDF documents from scratch, templates, and other formats with Aspose.PDF for .NET through detailed tutorials."
 weight: 2
 url: "/net/document-creation/"
@@ -55,7 +55,7 @@ Learn how to convert PDFs into professional booklets using Aspose.PDF for .NET. 
 ### [How to Create and Manipulate PDFs with Aspose.PDF for .NET&#58; A Comprehensive Guide]({{< relref "create-manipulate-pdf-aspose-dotnet" >}})
 Learn how to create, manipulate, and enhance PDF documents using Aspose.PDF for .NET. Master adding graphics and transparent text in your PDFs.
 ### [Java PDF creation with Aspose: dynamic image orientation guide for .NET developers]({{< relref "java-pdf-creation-aspose-dynamic-image-orientation-guide" >}})
-Learn how to automate Java‑based PDF creation using Aspose.PDF for .NET, dynamically adjusting image orientation based based on dimensions.
+Learn how to automate Java‑based PDF creation using Aspose.PDF for .NET, dynamically adjusting image orientation based on dimensions.
 ### [Master Aspose.PDF .NET for PDF Creation and Conversion in C#]({{< relref "mastering-aspose-pdf-net-pd-creation-conversion" >}})
 Learn how to create and convert PDFs using Aspose.PDF for .NET. This guide covers everything from setup to real‑world applications, optimized for performance.
 ### [Master Aspose.PDF for .NET&#58; Create & Extract PDFs Easily]({{< relref "master-aspose-pdf-net-create-extract-pdfs" >}})

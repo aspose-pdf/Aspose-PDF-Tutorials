@@ -31,7 +31,7 @@ tags:
 - C#
 - OpenAI
 - PDF summarization
-title: How to create summary PDF with Aspose.Pdf.AI and OpenAI
+title: How to generate a summary PDF using Aspose.Pdf.AI and OpenAI
 url: /net/document-creation/how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/
 ---
 
@@ -39,7 +39,7 @@ url: /net/document-creation/how-to-create-summary-pdf-with-aspose-pdf-ai-and-ope
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# How to create summary PDF with Aspose.Pdf.AI and OpenAI
+# How to generate a summary PDF using Aspose.Pdf.AI and OpenAI
 
 If you need to **create summary PDF** files automatically, Aspose.Pdf.AI makes it straightforward. This tutorial walks you through setting the OpenAI API key, configuring summarization, and generating a PDF summary in C#. By the end you’ll know **how to summarize PDF** documents, **how to create summary** files, and how to **set OpenAI API key** securely.
 
@@ -257,7 +257,7 @@ Summary PDF saved to: C:\Path\To\Data\Summary_out.pdf
 Summary PDF with page numbers saved to: C:\Path\To\Data\
 
 
-## What Should You Learn Next?
+## What should you learn next?
 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
