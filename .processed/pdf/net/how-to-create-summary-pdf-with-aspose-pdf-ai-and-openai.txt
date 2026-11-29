@@ -1,0 +1,7 @@
+Title: How to create summary PDF with Aspose.Pdf.AI and OpenAI
+Slug: how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai
+Category: document-creation
+ProcessedDate: 2026-11-29T06:17:13.386998
+SourceRepo: AI Search API
+Keywords: create summary pdf, how to summarize pdf, how to create summary, set openai api key, generate pdf summary
+PRNumber: 182
