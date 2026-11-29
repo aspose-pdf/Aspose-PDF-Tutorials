@@ -138,6 +138,7 @@
 ### [Как создать клиент OpenAI и сгенерировать PDF‑резюме на C#](./how-to-create-openai-client-and-generate-pdf-summary-in-c/)
 Узнайте, как создать клиент OpenAI и сгенерировать PDF‑резюме с помощью Aspose.PDF для .NET на C#.
 ### [Как инициализировать клиент OpenAI и суммировать PDF с помощью ИИ](./how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
+### [Как создать сводный PDF с помощью Aspose.Pdf.AI и OpenAI](./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/)
 
 ## Дополнительные ресурсы
 

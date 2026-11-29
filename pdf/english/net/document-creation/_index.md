@@ -26,6 +26,9 @@ pdf.Save("output.pdf");
 ```
 
 ## Available Tutorials
+### [How to create summary PDF with Aspose.Pdf.AI and OpenAI](./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/)
+
+
 
 ### [Create PDF booklets using Aspose.PDF for .NET&#58; a step‑By‑Step guide]({{< relref "aspose-pdf-net-create-booklets-tutorial" >}})
 Learn how to create professional PDF booklets with Aspose.PDF for .NET. This tutorial covers setup, implementation, and practical applications.

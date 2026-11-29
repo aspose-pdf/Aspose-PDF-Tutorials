@@ -61,243 +61,27 @@
 
 ### [Πώς να προσθέσετε διαφάνεια σε PDF σε C# με το Aspose.PDF](./how-to-add-transparency-to-pdf-in-c-with-aspose-pdf/)
 
-### [Πώς να προσθέσετε σχήμα σε PDF με το Aspose.PDF σε C# – Οδηγός βήμα προς βήμα](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-Μάθετε πώς να προσθέσετε σχήματα σε PDF χρησιμοποιώντας το Aspose.PDF για .NET με παραδείγματα C#.
+### [Πώς να προσθέσετε διαφάνεια σε PDF σε C# με το Aspose.PDF](./how-to-add-transparency-to-pdf-in-c-with-aspose-pdf/)
+
 ### [Πώς να προσθέσετε κατάσταση γραφικών και να ελέγξετε τη διαφάνεια σε PDF χρησιμοποιώντας το Aspose.PDF](./how-to-add-graphics-state-pdf-and-control-transparency-with/)
 Μάθετε πώς να διαχειριστείτε την κατάσταση γραφικών και τη διαφάνεια σε PDF με το Aspose.PDF για .NET.
+
 ### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
 
 ### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
 Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
+
+### [Πώς να αλλάξετε τη διαφάνεια PDF με το Aspose.PDF σε C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
+Μάθετε πώς να τροποποιήσετε τη διαφάνεια ενός PDF χρησιμοποιώντας το Aspose.PDF σε C#.
+
 ### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
 
 ### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
 Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
+
 ### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
-
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-
-Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
 
 ... (remaining content unchanged)

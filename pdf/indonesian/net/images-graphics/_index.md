@@ -60,10 +60,13 @@ Tutorial kode untuk Aspose.PDF Net
 
 ### [Menambahkan Transparansi ke PDF dengan Aspose PDF di C# – Panduan Langkah demi Langkah](./add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Pelajari cara menambahkan efek transparansi pada elemen PDF menggunakan Aspose.PDF untuk .NET dengan contoh kode C#.
+
 ### [Cara Menambahkan Transparansi ke PDF Menggunakan Aspose.PDF di C#](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 Pelajari cara menambahkan transparansi ke PDF menggunakan Aspose.PDF di C# dengan contoh kode praktis.
+
 ### [Menambahkan ExtGState ke PDF dengan Aspose.Pdf – Panduan Lengkap](./add-extgstate-to-pdf-with-aspose-pdf-complete-guide/)
 Pelajari cara menambahkan ExtGState untuk mengatur transparansi, blending, dan efek lainnya pada PDF menggunakan Aspose.Pdf dalam panduan lengkap ini.
+
 ### [Cara Menambahkan Graphics State PDF dan Mengontrol Transparansi dengan Aspose.PDF](./how-to-add-graphics-state-pdf-and-control-transparency-with/)
 Pelajari cara menambahkan state grafik dan mengatur transparansi pada PDF menggunakan Aspose.PDF untuk .NET.
 
@@ -72,6 +75,7 @@ Pelajari cara menambahkan ExtGState kustom ke PDF untuk mengontrol transparansi 
 
 ### [Cara Menambahkan Transparansi dalam PDF dengan Aspose.Pdf C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
 Pelajari cara menambahkan efek transparansi pada elemen PDF menggunakan Aspose.Pdf dengan C# dalam panduan langkah demi langkah.
+
 ### [Cara Menambahkan Transparansi ke File PDF Menggunakan Aspose.PDF untuk .NET](./how-to-add-transparency-to-pdf-files-using-aspose-pdf-for-ne/)
 Pelajari cara menerapkan efek transparansi pada elemen PDF menggunakan Aspose.PDF untuk .NET dalam panduan langkah demi langkah.
 
@@ -146,8 +150,12 @@ Pelajari cara menyempurnakan dokumen PDF Anda dengan membuat persegi panjang den
 
 ### [Cara Menambahkan Transparansi ke PDF dan Menggambar Persegi Panjang pada PDF dengan Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 Pelajari cara menambahkan efek transparansi dan menggambar persegi panjang pada PDF menggunakan Aspose.PDF untuk .NET.
+
 ### [Cara Mengubah Opasitas dalam PDF dengan Aspose.Pdf untuk .NET](./how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
 Pelajari cara mengubah tingkat transparansi elemen dalam PDF menggunakan Aspose.Pdf untuk .NET.
+
+### [Cara mengubah transparansi PDF dengan Aspose.PDF di C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
+Pelajari cara mengubah tingkat transparansi elemen PDF menggunakan Aspose.PDF untuk .NET dengan contoh kode C#.
 
 ### [Cara Mengatur Transparansi dalam PDF menggunakan Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 

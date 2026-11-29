@@ -120,6 +120,8 @@ Leer hoe u een PDF-paragraaf maakt, grafische elementen toevoegt en een pagina i
 ### [Hoe een OpenAI-client te maken en een PDF-samenvatting te genereren in C#](./how-to-create-openai-client-and-generate-pdf-summary-in-c/)
 ### [Hoe OpenAI-client te initialiseren en PDF samen te vatten met AI](./how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 
+### [Hoe een samenvattende PDF te maken met Aspose.Pdf.AI en OpenAI](./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/)
+
 ## Aanvullende bronnen
 
 - [Aspose.PDF voor Netdocumentatie](https://docs.aspose.com/pdf/net/)

@@ -76,6 +76,7 @@ Aspose.PDF for .NET を使用して、段落を含む PDF にグラフィック�
 
 ### [C# で OpenAI クライアントを作成し、PDF 要約を生成する方法](./how-to-create-openai-client-and-generate-pdf-summary-in-c/)
 ### [OpenAI クライアントを初期化し、AIで PDF を要約する方法](./how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
+### [Aspose.Pdf.AI と OpenAI を使用して要約 PDF を作成する方法](./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/)
 
 ## 追加リソース
 

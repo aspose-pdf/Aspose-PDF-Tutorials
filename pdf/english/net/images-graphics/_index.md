@@ -59,7 +59,7 @@ Learn how to convert images to a single PDF with Aspose-PDF for .NET in C#. This
 Learn how to convert SVG files into high-quality PDFs seamlessly using Aspose-PDF for .NET. Follow this comprehensive tutorial with code examples and performance tips.
 
 ### [Create & fill rectangles in PDFs using Aspose.PDF for .NET&#58; a step‑Step guide]({{< relref "create-fill-rectangle-aspose-pdf-net" >}})
-Learn how to create and fill rectangles in PDF documents using Aspose.PDF for .NET. This step-by-step guide covers everything from setup to implementation with C#.
+Learn how to create and fill rectangles in PDF documents using Aspose-PDF for .NET. This step-by-step guide covers everything from setup to implementation with C#.
 
 ### [How to Draw Rectangle in PDF with C# – Step‑by‑Step Guide]({{< relref "how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide" >}})
 Learn how to draw a rectangle in a PDF using Aspose.PDF for .NET with C#. Follow this step‑by‑step guide.
@@ -201,7 +201,7 @@ Learn how to effortlessly extract images from PDF documents using Aspose.PDF for
 Learn how to efficiently extract images from PDF files using Aspose.PDF for .NET with this comprehensive guide, featuring code examples and best practices.
 
 ### [How to Extract Images from PDFs Using Aspose.PDF for .NET&#58; A Step‑By‑Step Guide]({{< relref "extract-images-aspose-pdf-net-guide" >}})
-### [How to Extract Images from PDFs Using Aspose.PDF .NET (Step‑By‑Step Guide)](./extract-images-pdf-aspose-net/)
+### [How to Extract Images from PDF (Step‑By‑Step Guide)](./extract-images-pdf-aspose-net/)
 Learn how to efficiently extract images from PDF files using Aspose.PDF .NET with this comprehensive guide. Perfect for developers needing precise image extraction.
 
 ### [How to Extract Images from Specific Pages of a PDF Using Aspose.PDF for .NET]({{< relref "extract-images-pdfs-specific-pages-aspose-dotnet" >}})
@@ -326,6 +326,8 @@ Learn how to efficiently replace images in PDF documents using Aspose.PDF for .N
 Learn how to adjust image sizes in PDFs with Aspose.PDF for .NET, perfect for creating professional documents and presentations.
 ### [Convert SVG to PDF Using Aspose.PDF for .NET&#58; A Step‑By‑Step Guide](./svg-to-pdf-aspose-pdf-net-tutorial/)
 Learn how to convert SVG files into high-quality PDFs seamlessly using Aspose.PDF for .NET. Follow this comprehensive tutorial with code examples and performance tips.
+
+### [How to change PDF transparency with Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 
 ## Additional Resources
 

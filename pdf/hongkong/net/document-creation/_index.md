@@ -124,6 +124,9 @@ Aspose.PDF Net 程式碼教學
 ### [如何在 C# 中建立 OpenAI 客戶端並產生 PDF 摘要](./how-to-create-openai-client-and-generate-pdf-summary-in-c/)
 了解如何在 C# 中使用 OpenAI API 建立客戶端並產生 PDF 摘要。
 
+### [如何使用 Aspose.PDF AI 與 OpenAI 建立摘要 PDF](./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/)
+了解如何使用 Aspose.PDF AI 與 OpenAI 生成摘要 PDF。
+
 ## 其他資源
 
 - [Aspose.PDF 用於網頁文檔](https://docs.aspose.com/pdf/net/)

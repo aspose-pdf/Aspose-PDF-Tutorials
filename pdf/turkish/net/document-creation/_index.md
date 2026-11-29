@@ -75,6 +75,8 @@ Aspose.PDF for .NET kullanarak PDF'leri nasıl oluşturacağınızı, özelleşt
 ### [Aspose.PDF .NET ile PDF Kitapçık Oluşturmada Ustalaşma](./aspose-pdf-net-create-booklet-page-arrangement/)
 Aspose.PDF Net için bir kod öğreticisi
 
+{{< tutorial-card link="./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/" title="Aspose.Pdf.AI ve OpenAI ile Özet PDF Oluşturma" imgSrc="./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/images/thumb.png" >}}
+
 ### [PDF Belgesi Oluşturma – Boş Sayfa Ekle, Dikdörtgen Çiz ve Kaydet](./create-pdf-document-add-blank-page-draw-rectangle-save/)
 Aspose.PDF for .NET kullanarak boş bir sayfa ekleyip, dikdörtgen çizen ve PDF'yi kaydeden örnek kodu öğrenin.
 

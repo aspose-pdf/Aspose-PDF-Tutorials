@@ -112,10 +112,11 @@ Hướng dẫn tạo tài liệu PDF mới và áp dụng đánh số Bates bằ
 Hướng dẫn cách tạo tài liệu PDF với trang trắng và hình chữ nhật bằng Aspose.PDF cho .NET.
 ### [Tạo tài liệu PDF trong C# với Aspose.Pdf](./create-pdf-document-in-c-with-aspose-pdf/)
 Hướng dẫn tạo tài liệu PDF bằng C# sử dụng Aspose.Pdf.
-### [Cách tạo client OpenAI và tạo bản tóm tắt PDF bằng C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+### [Cách tạo client OpenAI và tạo bản tóm tắt PDF bằng C#](./how-to-create-openai-client-and-generate-pdf-summary-in-c/)
 Hướng dẫn tạo client OpenAI và tạo bản tóm tắt PDF bằng C# sử dụng Aspose.PDF.
 ### [Cách khởi tạo client OpenAI và tóm tắt PDF bằng AI](./how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 Hướng dẫn khởi tạo client OpenAI và sử dụng AI để tóm tắt nội dung PDF trong .NET.
+### [Cách tạo PDF tóm tắt với Aspose.Pdf.AI và OpenAI](./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/)
 
 {{< tutorial-card link="./create-pdf-document-c-add-bates-numbering-guide/" title="Tạo tài liệu PDF C# – Hướng dẫn thêm số Bates" imgSrc="./create-pdf-document-c-add-bates-numbering-guide/images/thumb.png" >}}
 {{< tutorial-card link="./how-to-create-openai-client-and-generate-pdf-summary-in-c/" title="Cách tạo client OpenAI và tạo bản tóm tắt PDF bằng C#" imgSrc="./how-to-create-openai-client-and-generate-pdf-summary-in-c/images/thumb.png" >}}

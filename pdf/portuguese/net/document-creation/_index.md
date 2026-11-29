@@ -47,6 +47,9 @@ Aprenda a criar, manipular e aprimorar documentos PDF usando o Aspose.PDF para .
 ### [Como inicializar cliente OpenAI e resumir PDF com IA](./how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 Aprenda a configurar o cliente OpenAI e gerar resumos de PDFs usando IA com Aspose.PDF para .NET.
 ### [Como criar cliente OpenAI e gerar resumo de PDF em C#](./how-to-create-openai-client-and-generate-pdf-summary-in-c/)
+### [Como criar cliente OpenAI e gerar um resumo em PDF em C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+### [Como criar PDF resumido com Aspose.Pdf.AI e OpenAI](./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/)
+Aprenda a gerar PDFs resumidos combinando Aspose.Pdf.AI e a API OpenAI.
 ### [Criação de PDF em Java com Aspose: Guia de Orientação Dinâmica de Imagens para Desenvolvedores .NET](./java-pdf-creation-aspose-dynamic-image-orientation-guide/)
 Aprenda a automatizar a criação de PDF baseada em Java usando o Aspose.PDF para .NET, ajustando dinamicamente a orientação da imagem com base nas dimensões.
 ### [Domine o Aspose.PDF .NET para criação e conversão de PDF em C#](./mastering-aspose-pdf-net-pd-creation-conversion/)

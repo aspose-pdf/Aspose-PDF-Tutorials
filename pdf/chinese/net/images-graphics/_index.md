@@ -142,7 +142,7 @@ Aspose.PDF Net 代码教程
 了解如何使用 Aspose.PDF for .NET 在 PDF 的特定页面上添加图像图章。增强品牌形象、添加水印或高效个性化文档。
 
 ### [如何使用 Aspose.PDF .NET 向 PDF 添加图像图章：综合指南](./add-image-stamp-pdf-aspose-dotnet/)
-了解如何使用 Aspose.PDF for .NET 为您的 PDF 添加图像印章，例如徽标或水印。本指南涵盖设置、实施和实际应用。
+了解如何使用 Aspose.PDF for .NET 为您的 PDF 添加图像图章，例如徽标或水印。本指南涵盖设置、实施和实际应用。
 
 ### [如何使用 Aspose.PDF .NET 将 PDF 页面转换为 PNG 图像](./convert-pdf-page-to-png-aspose-dotnet/)
 学习如何使用 Aspose.PDF for .NET 将 PDF 页面转换为高质量的 PNG 图像。本指南包含代码示例和最佳实践，请遵循分步指南。
@@ -240,6 +240,8 @@ Aspose.PDF Net 代码教程
 
 ### [如何在 C# 中使用 Aspose.PDF 为 PDF 添加透明度](./how-to-add-transparency-to-pdf-in-c-with-aspose-pdf/)
 本指南展示如何在 C# 使用 Aspose.PDF 为 PDF 文档设置透明度，实现更丰富的视觉效果。
+
+### [如何使用 Aspose.PDF 在 C# 中更改 PDF 透明度](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 
 ## 其他资源
 

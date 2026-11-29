@@ -119,11 +119,11 @@ Apprenez à générer un document PDF/X‑1 conforme aux normes PDF/X‑1 en uti
 Apprenez à générer un document PDF en C# en utilisant Aspose.PDF, avec ajout de pages, formes et enregistrement.
 ### [Créer un paragraphe PDF avec Aspose : ajouter des graphiques et insérer une page](./create-paragraph-pdf-aspose-add-graphics-and-insert-page/)
 Apprenez à créer un paragraphe PDF, ajouter des graphiques et insérer une page avec Aspose.PDF pour .NET.
-### [Comment créer un client OpenAI et générer un résumé PDF en C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+### [Comment créer un client OpenAI et générer un résumé PDF en C#](./how-to-create-openai-client-and-generate-pdf-summary-in-c/)
 Apprenez à configurer le client OpenAI en C# et à générer automatiquement un résumé PDF avec Aspose.PDF.
-### [Comment initialiser le client OpenAI et résumer un PDF avec l'IA](./how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 
 {{< tutorial-card link="./how-to-create-openai-client-and-generate-pdf-summary-in-c/" title="Comment créer un client OpenAI et générer un résumé PDF en C#" imgSrc="./how-to-create-openai-client-and-generate-pdf-summary-in-c/images/thumb.png" >}}
+{{< tutorial-card link="./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/" title="Comment créer un PDF récapitulatif avec Aspose.Pdf.AI et OpenAI" imgSrc="./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/images/thumb.png" >}}
 
 ## Ressources supplémentaires
 

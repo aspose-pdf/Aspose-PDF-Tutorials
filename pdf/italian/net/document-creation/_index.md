@@ -78,7 +78,7 @@ Scopri come generare un documento PDF in C# con Aspose.PDF passo dopo passo, inc
 
 ### [Crea documento PDF con Aspose.PDF – Aggiungi pagina, forma e salva](./create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 Scopri come aggiungere pagine e forme a un PDF e salvarlo usando Aspose.PDF per .NET.
-### [Crea documento PDF con Aspose in C# – Guida passo‑passo](./create-pdf-document-with-aspose-in-c-step-by-step-guide/)
+### [Crea documento PDF in C# – Guida passo‑passo](./create-pdf-document-with-aspose-in-c-step-by-step-guide/)
 Scopri come generare un documento PDF da zero in C# con Aspose, seguendo istruzioni dettagliate passo‑passo.
 ### [Creare documento PDF C# – Aggiungere pagina vuota e disegnare un rettangolo](./create-pdf-document-c-add-blank-page-draw-rectangle/)
 Impara a creare un PDF in C#, aggiungere una pagina vuota e disegnare un rettangolo usando Aspose.PDF per .NET.
@@ -131,6 +131,8 @@ Scopri come configurare il client OpenAI e generare riassunti automatici di PDF 
 {{< tutorial-card link="./create-pdf-document-in-c-add-page-draw-rectangle/" title="Crea documento PDF in C# – Aggiungi pagina al PDF e disegna un rettangolo" imgSrc="./create-pdf-document-in-c-add-page-draw-rectangle/images/thumb.png" >}}
 
 {{< tutorial-card link="./how-to-create-openai-client-and-generate-pdf-summary-in-c/" title="Come creare un client OpenAI e generare un riepilogo PDF in C#" imgSrc="./how-to-create-openai-client-and-generate-pdf-summary-in-c/images/thumb.png" >}}
+
+{{< tutorial-card link="./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/" title="Come creare un PDF di riepilogo con Aspose.Pdf.AI e OpenAI" imgSrc="./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/images/thumb.png" >}}
 
 ## Risorse aggiuntive
 
