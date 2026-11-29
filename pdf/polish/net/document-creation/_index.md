@@ -108,7 +108,6 @@ Dowiedz się, jak konwertować obrazy HEIC na pliki PDF w C# przy użyciu Aspose
 ### [Utwórz dokument PDF przy użyciu Aspose.PDF – pełny przewodnik krok po kroku](./create-pdf-document-with-aspose-pdf-full-step-by-step-guide/)
 Dowiedz się, jak kompleksowo tworzyć dokument PDF przy użyciu Aspose.PDF w .NET, od konfiguracji po zapis.
 ### [Utwórz nowy dokument PDF z numeracją Bates w C#](./create-new-pdf-document-with-bates-numbering-in-c/)
-Dowiedz się, jak dodać numerację Bates do nowo tworzonego dokumentu PDF w C# przy użyciu Aspose.PDF.
 
 
 ### [Tworzenie dokumentu PDF/X‑4 w C# – przewodnik krok po kroku](./create-pdf-x-4-document-c-step-by-step-guide/)
@@ -122,7 +121,8 @@ Dowiedz się, jak w C# stworzyć dokument PDF przy użyciu biblioteki Aspose.Pdf
 Samouczek pokazujący, jak dodać grafikę i wstawić stronę do akapitu PDF przy użyciu Aspose.
 ### [Jak utworzyć klienta OpenAI i wygenerować podsumowanie PDF w C#](./how-to-create-openai-client-and-generate-pdf-summary-in-c/)
 ### [Jak zainicjować klienta OpenAI i podsumować PDF za pomocą AI](./how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-Dowiedz się, jak zainicjować klienta OpenAI i podsumować plik PDF przy użyciu sztucznej inteligencji.
+### [Jak utworzyć podsumowujący PDF przy użyciu Aspose.Pdf.AI i OpenAI](./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/)
+Dowiedz się, jak wygenerować podsumowujący plik PDF przy użyciu Aspose.Pdf.AI oraz OpenAI.
 
 ## Dodatkowe zasoby
 

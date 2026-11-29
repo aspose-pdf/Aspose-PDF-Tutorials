@@ -23,13 +23,14 @@ Dokumentumkészítési oktatóanyagaink átfogó útmutatást nyújtanak PDF-fá
 {{< tutorial-card link="./how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/" title="PDF/X‑1 dokumentum létrehozása az Aspose.PDF for .NET használatával" imgSrc="./how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/images/thumb.png" >}}
 {{< tutorial-card link="./aspose-pdf-net-create-booklets-tutorial/" title="PDF füzetek létrehozása az Aspose.PDF for .NET használatával: lépésről lépésre útmutató" imgSrc="./aspose-pdf-net-create-booklets-tutorial/images/thumb.png" >}}
 {{< tutorial-card link="./how-to-create-openai-client-and-generate-pdf-summary-in-c/" title="OpenAI kliens létrehozása és PDF összefoglaló generálása C#-ban" imgSrc="./how-to-create-openai-client-and-generate-pdf-summary-in-c/images/thumb.png" >}}
+{{< tutorial-card link="./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/" title="Összefoglaló PDF létrehozása Aspose.Pdf.AI és OpenAI segítségével" imgSrc="./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/images/thumb.png" >}}
 
 ### [PDF füzetek létrehozása az Aspose.PDF for .NET használatával: lépésről lépésre útmutató](./aspose-pdf-net-create-booklets-tutorial/)
 Tanuld meg, hogyan készíthetsz professzionális PDF füzeteket az Aspose.PDF for .NET segítségével. Ez az oktatóanyag a beállítást, a megvalósítást és a gyakorlati alkalmazásokat ismerteti.
 ### [PDF fájlok létrehozása XML-ből és XSLT-ből az Aspose.PDF .NET használatával: lépésről lépésre útmutató](./aspose-pdf-net-xml-xslt-to-pdfs-guide/)
 Ismerje meg, hogyan konvertálhat XML adatokat PDF formátumba az Aspose.PDF for .NET segítségével XSLT transzformációkkal. Ez az útmutató a beállítást, a kötést és a testreszabást ismerteti.
 ### [Professzionális PDF füzetek létrehozása .NET-ben az Aspose.PDF használatával: Átfogó útmutató](./create-professional-pdf-booklets-net-aspose-pdf/)
-Tanulja meg, hogyan automatizálhatja professzionális PDF füzetek létrehozását az Aspose.PDF for .NET használatával lépésről lépésre bemutató útmutatónkkal.
+Tanulja meg, hogyan automatizálhatja professzionális PDF füzetek létrehozását az Aspose.PDF for .NET segítségével lépésről lépésre bemutató útmutatónkkal.
 ### [Professzionális PDF-ek létrehozása az Aspose.PDF for .NET használatával: Átfogó útmutató](./create-professional-pdf-aspose-dotnet/)
 Tanuld meg, hogyan hozhatsz létre professzionális PDF dokumentumokat precíz elrendezéssel az Aspose.PDF for .NET segítségével. Ismerd meg az oldalbeállítást, a lebegő dobozokat és a számozott címsorokat.
 ### [Professzionális PDF-ek létrehozása szöveggel és képekkel az Aspose.PDF for .NET használatával](./create-pdfs-text-images-aspose-pdf-net/)
@@ -79,6 +80,7 @@ Tanuld meg, hogyan hozhatsz létre PDF dokumentumot C#‑ban az Aspose segítsé
 
 ### [PDF dokumentum létrehozása C# – Üres oldal hozzáadása és téglalap rajzolása](./create-pdf-document-c-add-blank-page-draw-rectangle/)
 Tanulja meg, hogyan adhat hozzá üres oldalt és rajzolhat téglalapot egy PDF dokumentumhoz C#-ban az Aspose.PDF for .NET segítségével.
+
 ### [PDF dokumentum létrehozása C#‑ban – Üres oldal, címkék és span hozzáadása](./create-pdf-document-in-c-add-blank-page-tags-and-span/)
 Tanulja meg, hogyan hozhat létre PDF dokumentumot C#-ban, üres oldalt, címkéket és span elemeket adva hozzá.
 

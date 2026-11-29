@@ -110,6 +110,8 @@ Aspose.PDF का उपयोग करके HEIC फ़ॉर्मेट क
 
 ### [OpenAI क्लाइंट को इनिशियलाइज़ करें और AI के साथ PDF का सारांश बनाएं](./how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 
+### [Aspose.Pdf.AI और OpenAI के साथ सारांश PDF कैसे बनाएं](./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/)
+
 ## अतिरिक्त संसाधन
 
 - [Aspose.PDF for Net दस्तावेज़ीकरण](https://docs.aspose.com/pdf/net/)

@@ -13,7 +13,7 @@
 
 # Tutorials zur PDF-Dokumenterstellung mit Aspose.PDF für .NET
 
-Unsere Tutorials zur Dokumenterstellung bieten umfassende Anleitungen zur programmgesteuerten Generierung von PDF-Dateien in .NET. Folgen Sie diesen Schritt-für-Schritt-Anleitungen, um zu lernen, wie Sie PDF-Dokumente von Grund auf neu erstellen, Vorlagen verwenden, aus anderen Formaten konvertieren und Eigenschaften auf Dokumentebene implementieren. Diese praktischen Tutorials enthalten vollständige Codebeispiele für verschiedene Szenarien der Dokumenterstellung und unterstützen Sie beim Aufbau robuster PDF-Generierungsfunktionen in Ihren .NET-Anwendungen.
+Unsere Tutorials zur Dokumenterstellung bieten umfassende Anleitungen zur programmgesteuerten Generierung von PDF-Dateien in .NET. Folgen Sie diesen Schritt‑für‑Schritt‑Anleitungen, um zu lernen, wie Sie PDF-Dokumente von Grund auf neu erstellen, Vorlagen verwenden, aus anderen Formaten konvertieren und Eigenschaften auf Dokumentebene implementieren. Diese praktischen Tutorials enthalten vollständige Codebeispiele für verschiedene Szenarien der Dokumenterstellung und unterstützen Sie beim Aufbau robuster PDF-Generierungsfunktionen in Ihren .NET-Anwendungen.
 
 ## Verfügbare Tutorials
 
@@ -80,10 +80,10 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET ein PDF-Dokument in C# erstellen,
 ### [So erstellen Sie ein PDF in C# – Seite hinzufügen, Rechteck zeichnen und speichern](./how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET ein PDF in C# erstellen, eine Seite hinzufügen, ein Rechteck zeichnen und das Dokument speichern.
 
-### [Erstellen Sie ein PDF-Dokument in C# – Leitfaden zum Hinzufügen von Bates‑Nummerierung](./create-pdf-document-c-add-bates-numbering-guide/)
+### [Erstellen Sie ein PDF‑Dokument in C# – Leitfaden zum Hinzufügen von Bates‑Nummerierung](./create-pdf-document-c-add-bates-numbering-guide/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET in C# Bates‑Nummerierung zu PDF‑Dokumenten hinzufügen.
 
-### [PDF-Dokument erstellen – Leere Seite hinzufügen, Rechteck zeichnen & speichern](./create-pdf-document-add-blank-page-draw-rectangle-save/)
+### [PDF‑Dokument erstellen – Leere Seite hinzufügen, Rechteck zeichnen & speichern](./create-pdf-document-add-blank-page-draw-rectangle-save/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET ein PDF‑Dokument erstellen, eine leere Seite hinzufügen, ein Rechteck zeichnen und das Dokument speichern.
 
 ### [Erstellen Sie ein PDF‑Dokument mit Aspose.PDF – Schritt‑für‑Schritt‑Leitfaden](./create-pdf-document-with-aspose-pdf-step-by-step-guide/)
@@ -124,6 +124,8 @@ Erfahren Sie, wie Sie mit OpenAI einen Client in C# erstellen und daraus eine PD
 Erfahren Sie, wie Sie den OpenAI-Client initialisieren und PDFs mithilfe von KI zusammenfassen.
 ### [Wie man einen OpenAI-Client erstellt und eine PDF‑Zusammenfassung in C# generiert](./how-to-create-openai-client-and-generate-pdf-summary-in-c/)
 Erfahren Sie, wie Sie mit OpenAI einen Client in C# erstellen und eine PDF‑Zusammenfassung generieren.
+### [Wie man ein Zusammenfassungs‑PDF mit Aspose.Pdf.AI und OpenAI erstellt](./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/)
+Erfahren Sie, wie Sie mit Aspose.Pdf.AI und OpenAI ein zusammenfassendes PDF erstellen.
 
 ## Weitere Ressourcen
 

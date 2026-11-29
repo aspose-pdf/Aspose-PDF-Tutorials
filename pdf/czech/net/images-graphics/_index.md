@@ -63,7 +63,6 @@ Naučte se, jak přidat ExtGState do PDF dokumentů pomocí Aspose.PDF pro .NET 
 Naučte se, jak nastavit průhlednost a kreslit obdélníky v PDF dokumentech pomocí Aspose.PDF pro .NET.
 ### [Nastavení průhlednosti PDF v C# pomocí Aspose.PDF – kompletní průvodce](./set-pdf-opacity-in-c-with-aspose-pdf-complete-guide/)
 Naučte se, jak nastavit průhlednost PDF dokumentů v C# pomocí Aspose.PDF, včetně praktických ukázek kódu.
-
 ### [Jak nastavit neprůhlednost v PDF a jak změnit režim prolnutí pomocí Aspose.Pdf](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 Naučte se nastavit neprůhlednost objektů v PDF a měnit režim prolnutí pomocí Aspose.Pdf v C#.
 
@@ -132,6 +131,7 @@ Naučte se, jak vylepšit své PDF dokumenty vytvořením obdélníků s alfa pr
 
 ### [Jak přidat průhlednost do PDF souborů pomocí Aspose.PDF pro .NET: Podrobný návod](./how-to-add-transparency-to-pdf-files-using-aspose-pdf-for-ne/)
 Naučte se, jak přidat průhlednost do PDF souborů pomocí Aspose.PDF pro .NET.
+
 ### [Jak změnit neprůhlednost v PDF pomocí Aspose.PDF pro .NET: Podrobný návod](./how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
 Naučte se, jak upravit průhlednost objektů v PDF pomocí Aspose.PDF pro .NET.
 
@@ -163,7 +163,7 @@ Naučte se, jak efektivně extrahovat obrázky ze souborů PDF pomocí Aspose.PD
 Naučte se, jak extrahovat obrázky z PDF dokumentů pomocí Aspose.PDF pro .NET v tomto komplexním průvodci. Ideální pro vývojáře, kteří chtějí vylepšit možnosti zpracování dokumentů.
 
 ### [Jak extrahovat obrázky z konkrétních stránek PDF pomocí Aspose.PDF pro .NET](./extract-images-pdfs-specific-pages-aspose-dotnet/)
-Naučte se, jak efektivně extrahovat obrázky z konkrétních stránkách v PDF pomocí Aspose.PDF pro .NET. Tato příručka obsahuje tipy pro nastavení, implementaci a výkon.
+Naučte se, jak efektivně extrahovat obrázky z konkrétních stránek v PDF pomocí Aspose.PDF pro .NET. Tato příručka obsahuje tipy pro nastavení, implementaci a výkon.
 
 ### [Jak extrahovat informace o stránce PDF a vykreslit obrázky pomocí Aspose.PDF pro .NET (Průvodce 2023)](./extract-pdf-info-render-images-aspose-dotnet/)
 Naučte se, jak extrahovat rozměry stránek a vykreslovat obrázky z PDF pomocí Aspose.PDF pro .NET. Tato příručka se zabývá nastavením, implementací a praktickými aplikacemi.
@@ -197,36 +197,24 @@ Naučte se, jak vylepšit své PDF dokumenty nastavením pozadí obrázků pomoc
 
 ### [Přidání průhlednosti do PDF pomocí Aspose PDF v C# – krok za krokem průvodce](./add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Naučte se, jak přidat průhlednost do PDF dokumentů pomocí Aspose.PDF v C# krok za krokem.
+
 ### [Jak přidat průhlednost do PDF pomocí Aspose.PDF v C#](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 Naučte se, jak pomocí Aspose.PDF v C# přidat průhlednost do PDF dokumentů, včetně nastavení alfa kanálu a efektů.
+
 ### [Jak přidat průhlednost do PDF v C# pomocí Aspose.PDF](./how-to-add-transparency-to-pdf-in-c-with-aspose-pdf/)
 Naučte se, jak přidat průhlednost do PDF v C# pomocí Aspose.PDF.
+
 ### [Přidání vlastního ExtGState PDF pomocí Aspose.PDF: Podrobný návod](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Naučte se, jak pomocí Aspose.PDF vytvořit a použít vlastní ExtGState pro nastavení průhlednosti a dalších grafických parametrů v PDF.
+
 ### [Jak nastavit průhlednost v PDF pomocí Aspose.PDF pro .NET v C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
 Naučte se, jak nastavit průhlednost objektů v PDF dokumentech pomocí Aspose.PDF pro .NET v C#.
 
 ### [Jak nastavit průhlednost v PDF pomocí Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 Naučte se, jak nastavit průhlednost v PDF dokumentu pomocí Aspose.Pdf.
 
-### [Jak ověřit PDF a přidat obdélník – Kompletní průvodce](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
-Naučte se, jak pomocí Aspose.PDF pro .NET ověřit PDF soubor a přidat obdélníkový tvar do dokumentu.
-### [Překrytí obrázků v PDF – přidání masky a povolení automatického výběru zásobníku](./image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/)
-Naučte se, jak přidat masku a automaticky vybrat zásobník při překrývání obrázků v PDF pomocí Aspose.PDF pro .NET.
-
-### [Jak používat GraphicsAbsorber – Extrahovat vektorovou grafiku z PDF pomocí Aspose.Pdf](./how-to-use-graphicsabsorber-extract-vector-graphics-from-pdf/)
-Naučte se, jak pomocí GraphicsAbsorber extrahovat vektorovou grafiku z PDF souborů pomocí Aspose.Pdf.
-### [Přidání obdélníku do PDF pomocí C# – krok za krokem](./add-rectangle-to-pdf-with-c-step-by-step-guide/)
-Naučte se, jak pomocí Aspose.PDF pro .NET v C# přidat obdélník do PDF dokumentu, včetně nastavení pozice a stylu.
-
-### [Přidání grafického stavu PDF pomocí Aspose.PDF – krok za krokem](./add-graphics-state-pdf-with-aspose-pdf-step-by-step-guide/)
-Naučte se, jak pomocí Aspose.PDF spravovat grafický stav PDF, včetně nastavení průhlednosti a kompozice, krok za krokem.
-### [Jak přidat grafický stav PDF a řídit průhlednost pomocí Aspose.PDF](./how-to-add-graphics-state-pdf-and-control-transparency-with/)
-Naučte se, jak nastavit stav grafiky a ovládat průhlednost v PDF pomocí Aspose.PDF.
-### [Přidání grafického stavu PDF pomocí Aspose.Pdf v C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
-Naučte se, jak pomocí Aspose.PDF spravovat grafický stav PDF v C#.
-### [Jak vytvořit grafický stav PDF v C# pomocí Aspose.Pdf: Podrobný návod](./how-to-create-pdf-graphics-state-in-c-with-aspose-pdf/)
-Naučte se, jak pomocí Aspose.Pdf v C# vytvořit a použít grafický stav PDF pro nastavení průhlednosti a dalších parametrů.
+### [Jak změnit průhlednost PDF pomocí Aspose.PDF v C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
+Naučte se, jak změnit průhlednost PDF dokumentů pomocí Aspose.PDF v C#.
 
 ## Další zdroje
 

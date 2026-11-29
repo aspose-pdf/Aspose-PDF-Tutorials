@@ -132,6 +132,8 @@
 
 ### [วิธีสร้างไคลเอนต์ OpenAI และสร้างสรุป PDF ด้วย C#](./how-to-create-openai-client-and-generate-pdf-summary-in-c/)
 
+### [วิธีสร้าง PDF สรุปด้วย Aspose.Pdf.AI และ OpenAI](./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/)
+
 ## แหล่งข้อมูลเพิ่มเติม
 
 - [Aspose.PDF สำหรับเอกสารประกอบ Net](https://docs.aspose.com/pdf/net/)

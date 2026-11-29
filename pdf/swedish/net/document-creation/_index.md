@@ -98,7 +98,7 @@ Lär dig hur du i C# skapar ett PDF-dokument, lägger till en sida och ritar en 
 Lär dig steg‑för‑steg hur du skapar PDF‑dokument med Aspose.PDF i C# med fullständiga kodexempel.
 
 ### [Skapa PDF-dokument i C# – Fullständig guide för generering i minnet](./create-pdf-document-in-c-full-guide-to-in-memory-generation/)
-Lär dig hur du skapar PDF-dokument helt i minnet med C# och Aspose.PDF utan att skriva till disk.
+Lär dig hur du skapar PDF‑dokument helt i minnet med C# och Aspose.PDF utan att skriva till disk.
 
 ### [Skapa PDF-dokument C# – Steg‑för‑steg‑guide för att lägga till en tom sida och rita en rektangel](./create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/)
 Lär dig hur du skapar ett PDF-dokument i C#, lägger till en tom sida och ritar en rektangel med Aspose.PDF för .NET.
@@ -124,6 +124,8 @@ Lär dig hur du integrerar OpenAI i C# och skapar en PDF‑sammanfattning med As
 Lär dig hur du initierar en OpenAI-klient och använder AI för att sammanfatta PDF-dokument med Aspose.PDF.
 ### [Hur man skapar OpenAI‑klient och genererar PDF‑sammanfattning i C#](./how-to-create-openai-client-and-generate-pdf-summary-in-c/)
 Lär dig hur du skapar en OpenAI‑klient och genererar en PDF‑sammanfattning med Aspose.PDF i C#.
+### [Hur man skapar en sammanfattnings‑PDF med Aspose.Pdf.AI och OpenAI](./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/)
+Lär dig hur du använder Aspose.Pdf.AI tillsammans med OpenAI för att skapa en PDF‑sammanfattning automatiskt.
 
 ## Ytterligare resurser
 

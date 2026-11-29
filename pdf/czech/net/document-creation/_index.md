@@ -128,6 +128,8 @@ Naučte se, jak vytvořit PDF s odstavcem, přidat grafiku a vložit novou strá
 ### [Jak inicializovat klienta OpenAI a shrnout PDF pomocí AI](./how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 Naučte se, jak inicializovat klienta OpenAI a pomocí AI vytvořit souhrn PDF dokumentu.
 
+{{< tutorial-card link="./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/" title="Jak vytvořit souhrnný PDF pomocí Aspose.Pdf.AI a OpenAI" imgSrc="./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/images/thumb.png" >}}
+
 ## Další zdroje
 
 - [Aspose.PDF pro síťovou dokumentaci](https://docs.aspose.com/pdf/net/)

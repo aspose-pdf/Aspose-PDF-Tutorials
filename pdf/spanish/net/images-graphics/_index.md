@@ -93,7 +93,7 @@ Aprenda a aplicar transparencia y dibujar rectángulos en documentos PDF usando 
 Aprenda a ajustar la opacidad de elementos en archivos PDF usando Aspose.PDF para .NET con C#.
 
 ### [Cómo añadir un rectángulo a un PDF con Aspose.PDF en C#](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
-Aprenda a añadir un rectángulo a un PDF usando Aspose.PDF para .NET con C#. Siga esta guía paso a paso.
+Aprenda a añadir un rectángulo a un PDF usando Aspose.PDF para .NET con C#. Siga una guía paso a paso.
 ### [Cómo añadir un rectángulo a un PDF en C# con Aspose.Pdf](./how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/)
 Aprenda a dibujar un rectángulo en archivos PDF usando C# y Aspose.PDF paso a paso.
 
@@ -113,6 +113,9 @@ Aprenda a superponer imágenes en PDFs, agregar una máscara y habilitar la sele
 Un tutorial de código para Aspose.PDF Net
 ### [Cómo cambiar la opacidad en un PDF con Aspose.PDF para .NET: guía paso a paso](./how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
 Aprenda a modificar la opacidad de elementos en archivos PDF usando Aspose.PDF para .NET con ejemplos de código C#.
+
+### [Cómo cambiar la transparencia de PDF con Aspose.PDF en C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
+Aprenda a modificar la transparencia de elementos en un PDF usando Aspose.PDF para .NET con C# paso a paso.
 
 ### [Cómo establecer la opacidad en un PDF y cambiar el modo de fusión con Aspose.Pdf](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 Aprenda a establecer la opacidad y a cambiar el modo de fusión en documentos PDF usando Aspose.Pdf para .NET.

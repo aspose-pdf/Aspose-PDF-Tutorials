@@ -17,6 +17,9 @@ Upptäck hur du kan förbättra PDF-dokument med visuella element med hjälp av 
 
 ## Tillgängliga handledningar
 
+### [How to change PDF transparency with Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
+
+
 ### [Lägg till bildstämplar till PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./add-image-stamp-to-pdf-aspose-dotnet/)
 Lär dig hur du smidigt lägger till bildstämplar, till exempel logotyper, på varje sida i en PDF med Aspose.PDF för .NET. Förbättra dina dokument med professionell varumärkesbyggande.
 
