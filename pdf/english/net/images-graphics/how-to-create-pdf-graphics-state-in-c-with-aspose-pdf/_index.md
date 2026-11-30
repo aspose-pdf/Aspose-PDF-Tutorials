@@ -263,9 +263,9 @@ class Program
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create custom graphics state in PDF using Aspose.Pdf]({{< relref "pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/_index.md" >}})
-- [Add graphics state to PDF using Aspose.PDF for .NET (C#)]({{< relref "pdf/english/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/_index.md" >}})
-- [How to create empty graphics state in a PDF with C#]({{< relref "pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/_index.md" >}})
+- [Create custom graphics state in PDF using Aspose.Pdf](/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
+- [Add graphics state to PDF using Aspose.PDF for .NET (C#)](/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/)
+- [How to create empty graphics state in a PDF with C#](/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

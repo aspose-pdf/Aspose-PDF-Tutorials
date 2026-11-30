@@ -261,8 +261,8 @@ Feel free to experiment with the optional settings—different CSS strategies, p
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Save PDF as HTML – Keep Vectors & Disable Rasterization]({{< relref "pdf/english/net/document-conversion/save-pdf-as-html-keep-vectors-disable-rasterization/_index.md" >}})
-- [Convert PDF to HTML in C# – Full Step‑by‑Step Guide]({{< relref "pdf/english/net/conversion-export/convert-pdf-to-html-in-c-full-step-by-step-guide/_index.md" >}})
+- [Save PDF as HTML – Keep Vectors & Disable Rasterization](/net/document-conversion/save-pdf-as-html-keep-vectors-disable-rasterization/)
+- [Convert PDF to HTML in C# – Full Step‑by‑Step Guide](/net/conversion-export/convert-pdf-to-html-in-c-full-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -238,9 +238,9 @@ The `PageEditor` adds a simple rectangle to the page and explicitly sets the gra
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Add graphics state and control transparency with Aspose.Pdf]({{< relref "pdf/english/net/images-graphics/how-to-add-graphics-state-pdf-and-control-transparency-with" >}})
-- [Add transparency to PDF using Aspose.Pdf in C#]({{< relref "pdf/english/net/images-graphics/how-to-add-transparency-to-pdf-using-aspose-pdf-in-c" >}})
-- [Change PDF transparency using Aspose.Pdf in C#]({{< relref "pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-using-aspose-pdf-in-c" >}})
+- [Add graphics state and control transparency with Aspose.Pdf](/net/images-graphics/how-to-add-graphics-state-pdf-and-control-transparency-with/)
+- [Add transparency to PDF using Aspose.Pdf in C#](/net/images-graphics/how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
+- [Change PDF transparency using Aspose.Pdf in C#](/net/programming-with-operators/how-to-change-pdf-transparency-using-aspose-pdf-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -301,9 +301,9 @@ class Program
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Add Text Box PDF – Create PDF Form Field & Save Edited PDF Document]({{< relref "pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd" >}})
-- [Create PDF Document with Aspose – Add Text Box Field]({{< relref "pdf/english/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field" >}})
-- [Set PDF opacity and change blend mode using Aspose.Pdf for .NET]({{< relref "pdf/english/net/images-graphics/how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit" >}})
+- [How to Add Text Box PDF – Create PDF Form Field & Save Edited PDF Document](/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
+- [Create PDF Document with Aspose – Add Text Box Field](/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
+- [Set PDF opacity and change blend mode using Aspose.Pdf for .NET](/net/images-graphics/how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

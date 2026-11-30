@@ -270,9 +270,9 @@ These extensions let you build end‑to‑end document intelligence pipelines.
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to create OpenAI client and generate a PDF summary in C#]({{< relref "pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/_index.md" >}})
-- [How to convert PDF to summary with Aspose.Pdf.AI in C#]({{< relref "pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/_index.md" >}})
-- [Generate PDF summary with Aspose.Pdf.AI and OpenAI]({{< relref "pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/_index.md" >}})
+- [How to create OpenAI client and generate a PDF summary in C#](/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [How to convert PDF to summary with Aspose.Pdf.AI in C#](/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [Generate PDF summary with Aspose.Pdf.AI and OpenAI](/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
