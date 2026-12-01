@@ -62,7 +62,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET barrierefreie PDF‑Dokumente gem
 ### [Barrierefreie PDF-Erstellung mit Aspose.PDF .NET meistern: Erstellen getaggter PDFs mit formatierten Tabellen](./aspose-pdf-net-tagged-pdfs-styled-tables/)
 Lernen Sie, mit Aspose.PDF für .NET barrierefreie, formatierte und getaggte PDF‑Dokumente zu erstellen. Meistern Sie die Erstellung konformer PDFs mit strukturierten Tabellen und verbesserter Barrierefreiheit.
 
-### [So vergleichen Sie PDFs in C# – Vollständige Anleitung zur Generierung von PDF-Differenzen](./how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDFs vergleichen und Unterschiede (Diff) programmatisch ermitteln.
 
 ### [PDF-Transparenz in C# bearbeiten – Schritt‑für‑Schritt‑Anleitung](./edit-pdf-transparency-in-c-step-by-step-guide/)

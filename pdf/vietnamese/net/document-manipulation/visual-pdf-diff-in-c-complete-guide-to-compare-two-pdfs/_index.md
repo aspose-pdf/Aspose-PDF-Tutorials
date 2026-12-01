@@ -248,7 +248,6 @@ Hãy thoải mái thử nghiệm các ngưỡng, màu sắc và độ phân gi�
 
 Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Compare PDFs in C# – Complete Guide to Generating PDF Diff](/pdf/english/net/advanced-features/how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/)
 - [How to Highlight Text in PDFs Using Aspose.PDF .NET: A Comprehensive Guide](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
 - [Encrypt and Decrypt PDFs Using Aspose.PDF for .NET: Secure Your Documents Easily](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
 

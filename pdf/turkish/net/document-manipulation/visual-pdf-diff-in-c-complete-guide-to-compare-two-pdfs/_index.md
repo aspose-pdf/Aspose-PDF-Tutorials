@@ -247,7 +247,6 @@ Eşik değerleri, renkler ve çözünürlüklerle denemeler yapmaktan çekinmeyi
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [C#'de PDF'leri Karşılaştırma – PDF Diff Oluşturma İçin Tam Kılavuz](/pdf/english/net/advanced-features/how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/)
 - [Aspose.PDF .NET Kullanarak PDF'lerde Metin Vurgulama: Kapsamlı Bir Kılavuz](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
 - [Aspose.PDF for .NET Kullanarak PDF'leri Şifreleme ve Şifre Çözme: Belgelerinizi Kolayca Güvenceye Alın](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
 
