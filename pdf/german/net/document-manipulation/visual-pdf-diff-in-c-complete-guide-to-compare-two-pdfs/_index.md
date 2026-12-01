@@ -246,7 +246,6 @@ Wir haben gerade die wesentlichen Schritte zum **Vergleich von zwei PDFs** und z
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man PDFs in C# vergleicht – Vollständige Anleitung zur Generierung von PDF-Diff](/pdf/english/net/advanced-features/how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/)
 - [Wie man Text in PDFs mit Aspose.PDF .NET hervorhebt: Ein umfassender Leitfaden](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
 - [PDFs mit Aspose.PDF für .NET verschlüsseln und entschlüsseln: Sichern Sie Ihre Dokumente einfach](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
 

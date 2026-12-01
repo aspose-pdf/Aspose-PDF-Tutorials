@@ -244,7 +244,6 @@ class VisualPdfDiffDemo
 
 以下教學涵蓋與本指南緊密相關的主題，建立在此處示範的技巧之上。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [如何在 C# 中比較 PDF – 完整指南：產生 PDF Diff](/pdf/english/net/advanced-features/how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/)
 - [如何使用 Aspose.PDF .NET 在 PDF 中標示文字：完整指南](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
 - [使用 Aspose.PDF for .NET 加密與解密 PDF：輕鬆保護文件](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
 

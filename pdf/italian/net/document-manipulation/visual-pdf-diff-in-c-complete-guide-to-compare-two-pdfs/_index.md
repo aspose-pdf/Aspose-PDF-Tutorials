@@ -247,7 +247,6 @@ Sentiti libero di sperimentare con soglie, colori e risoluzioni—ogni regolazio
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive e esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Confrontare PDF in C# – Guida Completa per Generare Diff PDF](/pdf/english/net/advanced-features/how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/)
 - [Come Evidenziare Testo nei PDF Usando Aspose.PDF .NET: Guida Completa](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
 - [Crittografa e Decritta PDF Usando Aspose.PDF per .NET: Proteggi i Tuoi Documenti Facilmente](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
 

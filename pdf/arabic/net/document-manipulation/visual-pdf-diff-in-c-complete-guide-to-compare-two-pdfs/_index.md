@@ -244,7 +244,6 @@ class VisualPdfDiffDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية مقارنة ملفات PDF في C# – دليل كامل لإنشاء فرق PDF](/pdf/english/net/advanced-features/how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/)
 - [كيفية تمييز النص في ملفات PDF باستخدام Aspose.PDF .NET: دليل شامل](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
 - [تشفير وفك تشفير ملفات PDF باستخدام Aspose.PDF for .NET: احمِ مستنداتك بسهولة](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
 
