@@ -32,7 +32,6 @@ Pelajari cara menambahkan lampiran ke berkas PDF secara efisien menggunakan Aspo
 ### [Cara Menambahkan Lampiran ke PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap untuk Pengembang](./add-attachments-aspose-pdf-net/)
 Pelajari cara menambahkan lampiran ke PDF Anda dengan mudah menggunakan Aspose.PDF .NET. Panduan langkah demi langkah ini mencakup instalasi, implementasi, dan aplikasi praktis.
 
-### [Cara Mengekstrak File dari Arsip ZIP yang Dilindungi Kata Sandi di Aspose.PDF untuk .NET](./extract-file-from-password-protected-zip-aspose-pdf-net/)
 Pelajari cara mengekstrak file secara efisien dari arsip ZIP yang dilindungi kata sandi menggunakan Aspose.PDF untuk .NET dan pustaka Ionic.Zip.
 
 ### [Cara Mengekstrak Lampiran PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah](./extract-pdf-attachments-aspose-pdf-dotnet/)

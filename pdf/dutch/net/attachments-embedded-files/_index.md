@@ -32,7 +32,6 @@ Leer hoe u efficiënt bijlagen aan PDF-bestanden kunt toevoegen met Aspose.PDF v
 ### [Bijlagen toevoegen aan PDF's met Aspose.PDF .NET: een complete handleiding voor ontwikkelaars](./add-attachments-aspose-pdf-net/)
 Leer hoe u moeiteloos bijlagen aan uw PDF's kunt toevoegen met Aspose.PDF .NET. Deze stapsgewijze handleiding behandelt de installatie, implementatie en praktische toepassingen.
 
-### [Bestanden uit wachtwoordbeveiligde ZIP-archieven extraheren in Aspose.PDF voor .NET](./extract-file-from-password-protected-zip-aspose-pdf-net/)
 Leer hoe u efficiënt bestanden uit wachtwoordbeveiligde ZIP-archieven kunt extraheren met Aspose.PDF voor .NET en de Ionic.Zip-bibliotheek.
 
 ### [PDF-bijlagen extraheren met Aspose.PDF voor .NET: een stapsgewijze handleiding](./extract-pdf-attachments-aspose-pdf-dotnet/)

@@ -32,7 +32,6 @@ Découvrez comment ajouter efficacement des pièces jointes à vos fichiers PDF 
 ### [Comment ajouter des pièces jointes à des PDF avec Aspose.PDF .NET : Guide complet pour les développeurs](./add-attachments-aspose-pdf-net/)
 Découvrez comment ajouter facilement des pièces jointes à vos PDF avec Aspose.PDF .NET. Ce guide étape par étape couvre l'installation, la mise en œuvre et les applications pratiques.
 
-### [Comment extraire des fichiers d'archives ZIP protégées par mot de passe dans Aspose.PDF pour .NET](./extract-file-from-password-protected-zip-aspose-pdf-net/)
 Découvrez comment extraire efficacement des fichiers d'archives ZIP protégées par mot de passe à l'aide d'Aspose.PDF pour .NET et de la bibliothèque Ionic.Zip.
 
 ### [Comment extraire des pièces jointes PDF avec Aspose.PDF pour .NET : guide étape par étape](./extract-pdf-attachments-aspose-pdf-dotnet/)

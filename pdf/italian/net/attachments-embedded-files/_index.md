@@ -32,7 +32,6 @@ Scopri come aggiungere allegati in modo efficiente ai file PDF utilizzando Aspos
 ### [Come aggiungere allegati ai PDF utilizzando Aspose.PDF .NET: una guida completa per gli sviluppatori](./add-attachments-aspose-pdf-net/)
 Scopri come aggiungere allegati ai tuoi PDF senza sforzo utilizzando Aspose.PDF .NET. Questa guida passo passo illustra l'installazione, l'implementazione e le applicazioni pratiche.
 
-### [Come estrarre file da archivi ZIP protetti da password in Aspose.PDF per .NET](./extract-file-from-password-protected-zip-aspose-pdf-net/)
 Scopri come estrarre in modo efficiente i file dagli archivi ZIP protetti da password utilizzando Aspose.PDF per .NET e la libreria Ionic.Zip.
 
 ### [Come estrarre allegati PDF utilizzando Aspose.PDF per .NET: una guida passo passo](./extract-pdf-attachments-aspose-pdf-dotnet/)

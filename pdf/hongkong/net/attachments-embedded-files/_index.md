@@ -32,7 +32,6 @@
 ### [如何使用 Aspose.PDF .NET 為 PDF 新增附件：開發人員完整指南](./add-attachments-aspose-pdf-net/)
 了解如何使用 Aspose.PDF .NET 輕鬆地將附件新增至您的 PDF。本逐步指南涵蓋安裝、實施和實際應用。
 
-### [如何在 Aspose.PDF for .NET 中從受密碼保護的 ZIP 壓縮包中提取文件](./extract-file-from-password-protected-zip-aspose-pdf-net/)
 了解如何使用 Aspose.PDF for .NET 和 Ionic.Zip 程式庫從受密碼保護的 ZIP 檔案中有效地提取檔案。
 
 ### [如何使用 Aspose.PDF for .NET 擷取 PDF 附件：逐步指南](./extract-pdf-attachments-aspose-pdf-dotnet/)

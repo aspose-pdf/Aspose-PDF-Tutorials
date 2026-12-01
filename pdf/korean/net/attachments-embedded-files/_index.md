@@ -32,7 +32,6 @@ Aspose.PDF for .NET을 사용하여 PDF 파일에 효율적으로 첨부 파일�
 ### [Aspose.PDF .NET을 사용하여 PDF에 첨부 파일을 추가하는 방법: 개발자를 위한 완벽한 가이드](./add-attachments-aspose-pdf-net/)
 Aspose.PDF .NET을 사용하여 PDF에 첨부 파일을 손쉽게 추가하는 방법을 알아보세요. 이 단계별 가이드에서는 설치, 구현 및 실제 적용 방법을 다룹니다.
 
-### [.NET용 Aspose.PDF에서 암호로 보호된 ZIP 아카이브에서 파일을 추출하는 방법](./extract-file-from-password-protected-zip-aspose-pdf-net/)
 Aspose.PDF for .NET과 Ionic.Zip 라이브러리를 사용하여 암호로 보호된 ZIP 아카이브에서 파일을 효율적으로 추출하는 방법을 알아보세요.
 
 ### [Aspose.PDF for .NET을 사용하여 PDF 첨부 파일을 추출하는 방법: 단계별 가이드](./extract-pdf-attachments-aspose-pdf-dotnet/)

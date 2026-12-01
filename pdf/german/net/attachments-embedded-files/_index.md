@@ -32,7 +32,6 @@ Erfahren Sie in dieser Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.PDF f�
 ### [So fügen Sie mit Aspose.PDF .NET Anhänge zu PDFs hinzu: Ein vollständiger Leitfaden für Entwickler](./add-attachments-aspose-pdf-net/)
 Erfahren Sie, wie Sie mit Aspose.PDF .NET mühelos Anhänge zu Ihren PDFs hinzufügen. Diese Schritt-für-Schritt-Anleitung umfasst Installation, Implementierung und praktische Anwendungen.
 
-### [So extrahieren Sie Dateien aus passwortgeschützten ZIP-Archiven in Aspose.PDF für .NET](./extract-file-from-password-protected-zip-aspose-pdf-net/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET und der Ionic.Zip-Bibliothek effizient Dateien aus passwortgeschützten ZIP-Archiven extrahieren.
 
 ### [So extrahieren Sie PDF-Anhänge mit Aspose.PDF für .NET: Eine Schritt-für-Schritt-Anleitung](./extract-pdf-attachments-aspose-pdf-dotnet/)

@@ -32,7 +32,6 @@ Naučte se, jak efektivně přidávat přílohy k PDF souborům pomocí Aspose.P
 ### [Jak přidávat přílohy k PDF souborům pomocí Aspose.PDF .NET: Kompletní průvodce pro vývojáře](./add-attachments-aspose-pdf-net/)
 Naučte se, jak snadno přidávat přílohy k PDF souborům pomocí Aspose.PDF .NET. Tato podrobná příručka zahrnuje instalaci, implementaci a praktické aplikace.
 
-### [Jak extrahovat soubory z heslem chráněných ZIP archivů v Aspose.PDF pro .NET](./extract-file-from-password-protected-zip-aspose-pdf-net/)
 Naučte se, jak efektivně extrahovat soubory z heslem chráněných ZIP archivů pomocí Aspose.PDF pro .NET a knihovny Ionic.Zip.
 
 ### [Jak extrahovat přílohy PDF pomocí Aspose.PDF pro .NET: Podrobný návod](./extract-pdf-attachments-aspose-pdf-dotnet/)

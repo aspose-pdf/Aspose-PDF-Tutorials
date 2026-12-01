@@ -32,7 +32,6 @@
 ### [كيفية إضافة مرفقات إلى ملفات PDF باستخدام Aspose.PDF .NET: دليل شامل للمطورين](./add-attachments-aspose-pdf-net/)
 تعرّف على كيفية إضافة مرفقات إلى ملفات PDF بسهولة باستخدام Aspose.PDF .NET. يغطي هذا الدليل خطوة بخطوة التثبيت والتنفيذ والتطبيقات العملية.
 
-### [كيفية استخراج الملفات من أرشيفات ZIP المحمية بكلمة مرور في Aspose.PDF لـ .NET](./extract-file-from-password-protected-zip-aspose-pdf-net/)
 تعرف على كيفية استخراج الملفات بكفاءة من أرشيفات ZIP المحمية بكلمة مرور باستخدام Aspose.PDF لـ .NET ومكتبة Ionic.Zip.
 
 ### [كيفية استخراج مرفقات PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](./extract-pdf-attachments-aspose-pdf-dotnet/)
