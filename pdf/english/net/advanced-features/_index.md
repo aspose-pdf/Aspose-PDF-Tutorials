@@ -96,7 +96,6 @@ Learn how to perform OCR on PDF files using Aspose.PDF for .NET with a complete 
 ### [Save each PDF layer with Aspose.PDF for .NET – step‑by‑Step guide]({{< relref "save-each-pdf-layer-with-aspose-pdf-step-by-step-guide/" >}})
 Learn how to extract and save individual PDF layers using Aspose.PDF for .NET with this detailed step‑by‑step guide.
 
-### [Compare PDF documents with Aspose.PDF for .NET – complete visual diff guide]({{< relref "compare-pdf-documents-with-aspose-pdf-complete-visual-diff-g/" >}})
 Learn how to compare PDF documents and generate a visual diff using Aspose.PDF for .NET with step-by-step C# examples.
 
 ### [Compare two PDF documents – complete C# guide]({{< relref "compare-two-pdf-documents-complete-c-guide/" >}})
