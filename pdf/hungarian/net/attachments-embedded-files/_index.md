@@ -29,7 +29,6 @@ Ismerje meg, hogyan adhat hozzá mellékleteket PDF-dokumentumaihoz az Aspose.PD
 ### [Hogyan adhatunk mellékleteket PDF fájlokhoz az Aspose.PDF for .NET használatával C#-ban](./add-attachments-pdf-aspose-net/)
 Tanulja meg, hogyan adhat hatékonyan mellékleteket PDF fájlokhoz az Aspose.PDF for .NET használatával ezzel a lépésről lépésre szóló útmutatóval. Fejlessze dokumentumkezelési készségeit még ma.
 
-### [Hogyan adhatunk mellékleteket PDF-ekhez az Aspose.PDF .NET használatával: Teljes körű útmutató fejlesztőknek](./add-attachments-aspose-pdf-net/)
 Tanuld meg, hogyan adhatsz könnyedén mellékleteket PDF-fájljaidhoz az Aspose.PDF .NET használatával. Ez a lépésről lépésre szóló útmutató a telepítést, a megvalósítást és a gyakorlati alkalmazásokat ismerteti.
 
 ### [Fájlok kibontása jelszóval védett ZIP archívumokból az Aspose.PDF for .NET fájlban](./extract-file-from-password-protected-zip-aspose-pdf-net/)

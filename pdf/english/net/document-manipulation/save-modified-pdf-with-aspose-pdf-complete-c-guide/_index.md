@@ -274,7 +274,6 @@ Happy coding, and may your PDFs always render exactly as you envision!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Add Attachments to PDFs Using Aspose.PDF .NET&#58; A Complete Guide for Developers](/pdf/english/net/attachments-embedded-files/add-attachments-aspose-pdf-net/)
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [How to Add a Text Stamp to PDF Using Aspose.PDF .NET&#58; Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 

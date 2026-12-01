@@ -272,7 +272,6 @@ Miłego kodowania i niech Twoje PDF‑y zawsze renderują dokładnie tak, jak so
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak dodać załączniki do plików PDF przy użyciu Aspose.PDF .NET: Kompletny przewodnik dla programistów](/pdf/english/net/attachments-embedded-files/add-attachments-aspose-pdf-net/)
 - [Jak dodać znak graficzny obrazu do PDF przy użyciu Aspose.PDF for .NET: Kompletny przewodnik](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Jak dodać znak tekstowy do PDF przy użyciu Aspose.PDF .NET: Kompletny przewodnik](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 

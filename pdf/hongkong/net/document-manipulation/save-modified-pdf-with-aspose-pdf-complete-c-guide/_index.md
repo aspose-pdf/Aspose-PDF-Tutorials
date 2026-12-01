@@ -270,7 +270,6 @@ class Program
 
 以下教學與本指南緊密相關，能進一步擴展你的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，助你掌握更多 API 功能，或在專案中探索其他實作方式。
 
-- [How to Add Attachments to PDFs Using Aspose.PDF .NET&#58; A Complete Guide for Developers](/pdf/english/net/attachments-embedded-files/add-attachments-aspose-pdf-net/)
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [How to Add a Text Stamp to PDF Using Aspose.PDF .NET&#58; Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 

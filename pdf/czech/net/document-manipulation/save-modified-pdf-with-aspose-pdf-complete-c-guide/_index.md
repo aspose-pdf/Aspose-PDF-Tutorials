@@ -274,7 +274,6 @@ Klidně experimentujte – nahraďte `0.5` libovolnou hodnotou neprůhlednos
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak přidat přílohy do PDF pomocí Aspose.PDF .NET: Kompletní průvodce pro vývojáře](/pdf/english/net/attachments-embedded-files/add-attachments-aspose-pdf-net/)
 - [Jak přidat obrázkový razítko do PDF pomocí Aspose.PDF pro .NET: Obsáhlý průvodce](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Jak přidat textové razítko do PDF pomocí Aspose.PDF .NET: Kompletní průvodce](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 

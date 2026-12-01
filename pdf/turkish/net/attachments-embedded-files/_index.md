@@ -29,7 +29,6 @@ Aspose.PDF for .NET kullanarak PDF belgelerinize ekleri nasıl ekleyeceğinizi �
 ### [C# dilinde .NET için Aspose.PDF kullanarak PDF dosyalarına ekler nasıl eklenir](./add-attachments-pdf-aspose-net/)
 Bu adım adım kılavuzla Aspose.PDF for .NET kullanarak PDF dosyalarına ekleri nasıl etkili bir şekilde ekleyeceğinizi öğrenin. Belge yönetimi becerilerinizi bugün geliştirin.
 
-### [Aspose.PDF .NET Kullanarak PDF'lere Ekler Nasıl Eklenir: Geliştiriciler İçin Eksiksiz Bir Kılavuz](./add-attachments-aspose-pdf-net/)
 Aspose.PDF .NET kullanarak PDF'lerinize zahmetsizce ekleri nasıl ekleyeceğinizi öğrenin. Bu adım adım kılavuz, kurulum, uygulama ve pratik uygulamaları kapsar.
 
 ### [.NET için Aspose.PDF'de Parola Korumalı ZIP Arşivlerinden Dosyalar Nasıl Çıkarılır](./extract-file-from-password-protected-zip-aspose-pdf-net/)
