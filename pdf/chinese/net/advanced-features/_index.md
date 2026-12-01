@@ -80,7 +80,6 @@
 ### [比较两个 PDF 文档 – 完整 C# 指南](./compare-two-pdf-documents-complete-c-guide/)
 了解如何使用 Aspose.PDF for .NET 在 C# 中比较两个 PDF 文档并生成完整的差异报告。
 
-### [使用 Aspose.PDF for .NET 为 PDF 添加透明度 – 完整指南](./add-transparency-to-pdf-with-aspose-pdf-complete-net-guide/)
 了解如何使用 Aspose.PDF for .NET 在 PDF 中添加透明效果，包括设置透明度、图形和文本的示例代码。
 
 ### [使用 Aspose.Pdf.AI 创建摘要 PDF：分步指南](./create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)

@@ -79,7 +79,6 @@
 ### [مقارنة مستندين PDF – دليل كامل بلغة C#](./compare-two-pdf-documents-complete-c-guide/)
 تعرف على كيفية مقارنة مستندين PDF باستخدام C# وإنشاء فرق شامل باستخدام Aspose.PDF.
 
-### [إضافة الشفافية إلى ملفات PDF باستخدام Aspose.Pdf – دليل كامل .NET](./add-transparency-to-pdf-with-aspose-pdf-complete-net-guide/)
 
 ### [إنشاء ملخص PDF باستخدام Aspose.Pdf.AI – دليل خطوة بخطوة](./create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
 

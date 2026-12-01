@@ -79,7 +79,6 @@ Dowiedz się, jak porównać dwa dokumenty PDF i wygenerować wizualne różnice
 ### [Porównaj dwa dokumenty PDF – Kompletny przewodnik C#](./compare-two-pdf-documents-complete-c-guide/)
 Dowiedz się, jak porównać dwa pliki PDF i wygenerować ich różnice przy użyciu Aspose.PDF w C#.
 
-### [Dodaj przezroczystość do PDF przy użyciu Aspose.Pdf – Kompletny przewodnik .NET](./add-transparency-to-pdf-with-aspose-pdf-complete-net-guide/)
 Dowiedz się, jak dodać przezroczystość do dokumentów PDF przy użyciu Aspose.Pdf w .NET, z przykładami kodu C#.
 
 ### [Utwórz podsumowujący PDF przy użyciu Aspose.Pdf.AI – przewodnik krok po kroku](./create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
