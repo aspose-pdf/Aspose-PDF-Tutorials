@@ -20,7 +20,6 @@ Maîtrisez les fonctionnalités des pièces jointes PDF grâce à nos tutoriels 
 ### [Extraire des fichiers intégrés à partir de PDF avec Aspose.PDF .NET : un guide complet](./extract-embedded-files-aspose-pdf-net/)
 Découvrez comment extraire et gérer les fichiers intégrés dans des documents PDF avec Aspose.PDF pour .NET. Suivez ce guide étape par étape pour une mise en œuvre fluide.
 
-### [Extraire des fichiers d'un portfolio PDF avec Aspose.PDF pour .NET : guide complet](./extract-files-aspose-pdf-net/)
 Découvrez comment extraire efficacement des fichiers intégrés d'un portefeuille PDF à l'aide d'Aspose.PDF pour .NET, en rationalisant votre flux de travail et en gagnant du temps.
 
 ### [Comment ajouter des pièces jointes à des fichiers PDF avec Aspose.PDF pour .NET](./aspose-pdf-net-add-attachments-pdf/)

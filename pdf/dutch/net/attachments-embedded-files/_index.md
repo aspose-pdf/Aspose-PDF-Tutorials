@@ -20,7 +20,6 @@ Leer de functionaliteit van PDF-bijlagen kennen met onze gedetailleerde Aspose.P
 ### [Ingesloten bestanden uit PDF's extraheren met Aspose.PDF .NET: een uitgebreide handleiding](./extract-embedded-files-aspose-pdf-net/)
 Leer hoe u ingesloten bestanden in PDF-documenten kunt extraheren en beheren met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding voor een naadloze implementatie.
 
-### [Bestanden uit een PDF-portfolio extraheren met Aspose.PDF voor .NET: een complete handleiding](./extract-files-aspose-pdf-net/)
 Leer hoe u met Aspose.PDF voor .NET op efficiënte wijze ingesloten bestanden uit een PDF-portfolio kunt extraheren. Zo stroomlijnt u uw workflow en bespaart u tijd.
 
 ### [Bijlagen toevoegen aan PDF-bestanden met Aspose.PDF voor .NET](./aspose-pdf-net-add-attachments-pdf/)

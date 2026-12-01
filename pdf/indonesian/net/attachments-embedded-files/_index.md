@@ -20,7 +20,6 @@ Kuasai fungsionalitas lampiran PDF dengan tutorial Aspose.PDF terperinci kami un
 ### [Ekstrak File Tertanam dari PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap](./extract-embedded-files-aspose-pdf-net/)
 Pelajari cara mengekstrak dan mengelola file yang disematkan dalam dokumen PDF menggunakan Aspose.PDF for .NET. Ikuti panduan langkah demi langkah ini untuk penerapan yang lancar.
 
-### [Ekstrak File dari Portofolio PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap](./extract-files-aspose-pdf-net/)
 Pelajari cara mengekstrak file tertanam secara efisien dari portofolio PDF menggunakan Aspose.PDF untuk .NET, menyederhanakan alur kerja Anda dan menghemat waktu.
 
 ### [Cara Menambahkan Lampiran ke File PDF Menggunakan Aspose.PDF untuk .NET](./aspose-pdf-net-add-attachments-pdf/)

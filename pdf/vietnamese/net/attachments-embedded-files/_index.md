@@ -20,7 +20,6 @@ Làm chủ chức năng đính kèm PDF với hướng dẫn chi tiết Aspose.P
 ### [Trích xuất các tệp nhúng từ PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện](./extract-embedded-files-aspose-pdf-net/)
 Tìm hiểu cách trích xuất và quản lý các tệp nhúng trong tài liệu PDF bằng Aspose.PDF cho .NET. Làm theo hướng dẫn từng bước này để triển khai liền mạch.
 
-### [Trích xuất các tập tin từ PDF Portfolio bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ](./extract-files-aspose-pdf-net/)
 Tìm hiểu cách trích xuất hiệu quả các tệp nhúng từ danh mục PDF bằng Aspose.PDF cho .NET, giúp hợp lý hóa quy trình làm việc và tiết kiệm thời gian.
 
 ### [Cách Thêm Tệp Đính Kèm Vào Tệp PDF Sử Dụng Aspose.PDF Cho .NET](./aspose-pdf-net-add-attachments-pdf/)

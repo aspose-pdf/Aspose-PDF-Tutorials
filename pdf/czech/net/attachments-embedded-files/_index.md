@@ -20,7 +20,6 @@ Zvládněte funkcionalitu příloh PDF s našimi podrobnými tutoriály Aspose.P
 ### [Extrakce vložených souborů z PDF pomocí Aspose.PDF .NET: Komplexní průvodce](./extract-embedded-files-aspose-pdf-net/)
 Naučte se, jak extrahovat a spravovat vložené soubory v dokumentech PDF pomocí Aspose.PDF pro .NET. Pro bezproblémovou implementaci postupujte podle tohoto podrobného návodu.
 
-### [Extrakce souborů z portfolia PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce](./extract-files-aspose-pdf-net/)
 Naučte se, jak efektivně extrahovat vložené soubory z portfolia PDF pomocí Aspose.PDF pro .NET, zefektivnit tak svůj pracovní postup a ušetřit čas.
 
 ### [Jak přidat přílohy k PDF souborům pomocí Aspose.PDF pro .NET](./aspose-pdf-net-add-attachments-pdf/)

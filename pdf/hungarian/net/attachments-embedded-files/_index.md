@@ -20,7 +20,6 @@ Sajátítsa el a PDF-mellékletek funkcióit részletes Aspose.PDF oktatóanyaga
 ### [Beágyazott fájlok kinyerése PDF-ekből az Aspose.PDF .NET használatával: Átfogó útmutató](./extract-embedded-files-aspose-pdf-net/)
 Ismerje meg, hogyan kinyerheti és kezelheti a PDF dokumentumokba beágyazott fájlokat az Aspose.PDF for .NET segítségével. Kövesse ezt a lépésenkénti útmutatót a zökkenőmentes megvalósítás érdekében.
 
-### [Fájlok kinyerése PDF portfólióból az Aspose.PDF for .NET használatával: Teljes körű útmutató](./extract-files-aspose-pdf-net/)
 Ismerje meg, hogyan kinyerhet hatékonyan beágyazott fájlokat egy PDF portfólióból az Aspose.PDF for .NET használatával, egyszerűsítve a munkafolyamatot és időt takarítva meg.
 
 ### [Hogyan adhatunk mellékleteket PDF fájlokhoz az Aspose.PDF for .NET használatával?](./aspose-pdf-net-add-attachments-pdf/)

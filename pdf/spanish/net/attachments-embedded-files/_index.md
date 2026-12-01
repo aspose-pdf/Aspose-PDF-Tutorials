@@ -20,7 +20,6 @@ Domine la funcionalidad de adjuntos PDF con nuestros tutoriales detallados de As
 ### [Extraer archivos incrustados de archivos PDF con Aspose.PDF .NET: una guía completa](./extract-embedded-files-aspose-pdf-net/)
 Aprenda a extraer y administrar archivos incrustados en documentos PDF con Aspose.PDF para .NET. Siga esta guía paso a paso para una implementación fluida.
 
-### [Extraer archivos de un portafolio PDF con Aspose.PDF para .NET: una guía completa](./extract-files-aspose-pdf-net/)
 Aprenda a extraer de manera eficiente archivos incrustados de una cartera PDF utilizando Aspose.PDF para .NET, agilizando su flujo de trabajo y ahorrando tiempo.
 
 ### [Cómo agregar archivos adjuntos a archivos PDF con Aspose.PDF para .NET](./aspose-pdf-net-add-attachments-pdf/)

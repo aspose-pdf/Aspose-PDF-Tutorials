@@ -20,7 +20,6 @@ Master PDF attachment functionality with our detailed Aspose.PDF tutorials for .
 ### [Extract Embedded Files from PDFs Using Aspose.PDF .NET&#58; A Comprehensive Guide](./extract-embedded-files-aspose-pdf-net/)
 Learn how to extract and manage embedded files in PDF documents using Aspose.PDF for .NET. Follow this step-by-step guide for seamless implementation.
 
-### [Extract Files from PDF Portfolio Using Aspose.PDF for .NET&#58; A Complete Guide](./extract-files-aspose-pdf-net/)
 Learn how to efficiently extract embedded files from a PDF portfolio using Aspose.PDF for .NET, streamlining your workflow and saving time.
 
 ### [How to Add Attachments to PDF Files Using Aspose.PDF for .NET](./aspose-pdf-net-add-attachments-pdf/)

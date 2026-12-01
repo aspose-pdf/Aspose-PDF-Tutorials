@@ -20,7 +20,6 @@
 ### [Aspose.PDF .NET を使用して PDF から埋め込みファイルを抽出する: 包括的なガイド](./extract-embedded-files-aspose-pdf-net/)
 Aspose.PDF for .NET を使用して、PDF ドキュメントに埋め込まれたファイルを抽出および管理する方法を学びます。このステップバイステップのガイドに従って、シームレスに実装してください。
 
-### [Aspose.PDF for .NET を使用して PDF ポートフォリオからファイルを抽出する: 完全ガイド](./extract-files-aspose-pdf-net/)
 Aspose.PDF for .NET を使用して PDF ポートフォリオから埋め込みファイルを効率的に抽出し、ワークフローを合理化して時間を節約する方法を学びます。
 
 ### [Aspose.PDF for .NET を使用して PDF ファイルに添付ファイルを追加する方法](./aspose-pdf-net-add-attachments-pdf/)

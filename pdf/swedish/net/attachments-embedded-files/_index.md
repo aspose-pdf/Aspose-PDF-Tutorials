@@ -20,7 +20,6 @@ Bemästra PDF-bilagor med våra detaljerade Aspose.PDF-handledningar för .NET-u
 ### [Extrahera inbäddade filer från PDF-filer med Aspose.PDF .NET: En omfattande guide](./extract-embedded-files-aspose-pdf-net/)
 Lär dig hur du extraherar och hanterar inbäddade filer i PDF-dokument med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden för smidig implementering.
 
-### [Extrahera filer från PDF-portfölj med Aspose.PDF för .NET: En komplett guide](./extract-files-aspose-pdf-net/)
 Lär dig hur du effektivt extraherar inbäddade filer från en PDF-portfölj med Aspose.PDF för .NET, vilket effektiviserar ditt arbetsflöde och sparar tid.
 
 ### [Hur man lägger till bilagor till PDF-filer med Aspose.PDF för .NET](./aspose-pdf-net-add-attachments-pdf/)

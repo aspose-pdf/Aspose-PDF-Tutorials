@@ -20,7 +20,6 @@ Meistern Sie die Funktionalität von PDF-Anhängen mit unseren ausführlichen As
 ### [Extrahieren eingebetteter Dateien aus PDFs mit Aspose.PDF .NET: Ein umfassender Leitfaden](./extract-embedded-files-aspose-pdf-net/)
 Erfahren Sie, wie Sie eingebettete Dateien in PDF-Dokumenten mit Aspose.PDF für .NET extrahieren und verwalten. Folgen Sie dieser Schritt-für-Schritt-Anleitung für eine reibungslose Implementierung.
 
-### [Extrahieren von Dateien aus einem PDF-Portfolio mit Aspose.PDF für .NET: Eine vollständige Anleitung](./extract-files-aspose-pdf-net/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET eingebettete Dateien effizient aus einem PDF-Portfolio extrahieren, Ihren Arbeitsablauf optimieren und Zeit sparen.
 
 ### [So fügen Sie mit Aspose.PDF für .NET Anhänge zu PDF-Dateien hinzu](./aspose-pdf-net-add-attachments-pdf/)

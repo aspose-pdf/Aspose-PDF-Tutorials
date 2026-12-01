@@ -20,7 +20,6 @@ Opanuj funkcjonalność załączników PDF dzięki naszym szczegółowym samoucz
 ### [Wyodrębnianie osadzonych plików z plików PDF za pomocą Aspose.PDF .NET: kompleksowy przewodnik](./extract-embedded-files-aspose-pdf-net/)
 Dowiedz się, jak wyodrębnić i zarządzać osadzonymi plikami w dokumentach PDF przy użyciu Aspose.PDF dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby zapewnić bezproblemową implementację.
 
-### [Wyodrębnij pliki z portfolio PDF za pomocą Aspose.PDF dla .NET: kompletny przewodnik](./extract-files-aspose-pdf-net/)
 Dowiedz się, jak efektywnie wyodrębniać osadzone pliki z portfolio PDF przy użyciu Aspose.PDF dla platformy .NET, usprawniając swój przepływ pracy i oszczędzając czas.
 
 ### [Jak dodawać załączniki do plików PDF za pomocą Aspose.PDF dla .NET](./aspose-pdf-net-add-attachments-pdf/)

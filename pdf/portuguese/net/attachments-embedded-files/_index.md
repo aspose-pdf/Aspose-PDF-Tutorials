@@ -20,7 +20,6 @@ Domine a funcionalidade de anexos em PDF com nossos tutoriais detalhados do Aspo
 ### [Extrair arquivos incorporados de PDFs usando Aspose.PDF .NET: um guia completo](./extract-embedded-files-aspose-pdf-net/)
 Aprenda a extrair e gerenciar arquivos incorporados em documentos PDF usando o Aspose.PDF para .NET. Siga este guia passo a passo para uma implementação perfeita.
 
-### [Extrair arquivos do portfólio PDF usando Aspose.PDF para .NET: um guia completo](./extract-files-aspose-pdf-net/)
 Aprenda a extrair com eficiência arquivos incorporados de um portfólio PDF usando o Aspose.PDF para .NET, simplificando seu fluxo de trabalho e economizando tempo.
 
 ### [Como adicionar anexos a arquivos PDF usando Aspose.PDF para .NET](./aspose-pdf-net-add-attachments-pdf/)

@@ -20,7 +20,6 @@
 ### [使用 Aspose.PDF .NET 从 PDF 中提取嵌入文件：综合指南](./extract-embedded-files-aspose-pdf-net/)
 了解如何使用 Aspose.PDF for .NET 提取和管理 PDF 文档中的嵌入文件。按照本分步指南操作，即可无缝实施。
 
-### [使用 Aspose.PDF for .NET 从 PDF 文件包中提取文件：完整指南](./extract-files-aspose-pdf-net/)
 了解如何使用 Aspose.PDF for .NET 从 PDF 组合中高效提取嵌入文件，从而简化您的工作流程并节省时间。
 
 ### [如何使用 Aspose.PDF for .NET 向 PDF 文件添加附件](./aspose-pdf-net-add-attachments-pdf/)
