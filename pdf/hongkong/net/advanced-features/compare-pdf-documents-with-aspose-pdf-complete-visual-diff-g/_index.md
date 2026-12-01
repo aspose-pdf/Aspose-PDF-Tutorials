@@ -289,7 +289,6 @@ namespace PdfComparerDemo
 
 以下教學涵蓋與本指南緊密相關的主題，建立在此處示範的技巧之上。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何在 C# 中比較 PDF – 完整生成 PDF 差異指南](/pdf/english/net/advanced-features/how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/)
 - [精通 Aspose.PDF for .NET：高效開啟與搜尋 PDF 文件](/pdf/english/net/text-operations/aspose-pdf-net-open-search-pdfs/)
 - [使用 Aspose.PDF for .NET 加密與解密 PDF：輕鬆保護文件](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
 

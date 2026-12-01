@@ -293,7 +293,6 @@ Masz pytania dotyczące dostrajania progów, obsługi zaszyfrowanych plików lub
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [How to Compare PDFs in C# – Complete Guide to Generating PDF Diff](/pdf/english/net/advanced-features/how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/)
 - [Master Aspose.PDF for .NET&#58; Open and Search PDF Documents Efficiently](/pdf/english/net/text-operations/aspose-pdf-net-open-search-pdfs/)
 - [Encrypt and Decrypt PDFs Using Aspose.PDF for .NET&#58; Secure Your Documents Easily](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
 

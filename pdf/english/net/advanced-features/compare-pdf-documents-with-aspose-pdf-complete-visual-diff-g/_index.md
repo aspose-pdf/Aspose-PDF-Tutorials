@@ -292,7 +292,6 @@ Got questions about tweaking thresholds, handling encrypted files, or anything e
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Compare PDFs in C# – Complete Guide to Generating PDF Diff](/pdf/english/net/advanced-features/how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/)
 - [Master Aspose.PDF for .NET&#58; Open and Search PDF Documents Efficiently](/pdf/english/net/text-operations/aspose-pdf-net-open-search-pdfs/)
 - [Encrypt and Decrypt PDFs Using Aspose.PDF for .NET&#58; Secure Your Documents Easily](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
 

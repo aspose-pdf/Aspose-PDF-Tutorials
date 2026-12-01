@@ -85,7 +85,6 @@ Learn how to use Aspose.PDF for .NET to validate and process accessible PDF docu
 ### [Mastering accessible PDF creation with Aspose.PDF for .NET: crafting tagged PDFs with styled tables]({{< relref "aspose-pdf-net-tagged-pdfs-styled-tables/" >}})
 Learn to craft accessible, styled tagged PDF documents using Aspose.PDF for .NET. Master creating compliant PDFs with structured tables and enhanced accessibility.
 
-### [How to Compare PDFs in C# – Complete Guide to Generating PDF Diff]({{< relref "how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/" >}})
 Learn how to compare two PDFs in C# using Aspose.PDF for .NET and generate a visual diff document.
 
 ### [How to Run OCR on PDF with Aspose.PDF for .NET – Complete C# Guide]({{< relref "how-to-run-ocr-on-pdf-with-aspose-pdf-complete-c-guide/" >}})

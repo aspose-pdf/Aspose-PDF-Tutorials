@@ -274,7 +274,6 @@ Máte otázky ohledně úpravy prahů, práce s šifrovanými soubory nebo cokol
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak porovnat PDF v C# – Kompletní průvodce generováním PDF rozdílu](/pdf/english/net/advanced-features/how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/)
 - [Mistrovství Aspose.PDF pro .NET: Otevřete a prohledejte PDF dokumenty efektivně](/pdf/english/net/text-operations/aspose-pdf-net-open-search-pdfs/)
 - [Šifrování a dešifrování PDF pomocí Aspose.PDF pro .NET: Zabezpečte své dokumenty snadno](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
 

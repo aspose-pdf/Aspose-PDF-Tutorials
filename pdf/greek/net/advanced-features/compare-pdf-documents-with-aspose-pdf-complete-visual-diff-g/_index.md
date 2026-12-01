@@ -274,7 +274,6 @@ namespace PdfComparerDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Συγκρίνετε PDF σε C# – Ολοκληρωμένος Οδηγός για Δημιουργία PDF Diff](/pdf/english/net/advanced-features/how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/)
 - [Κατακτήστε το Aspose.PDF για .NET&#58; Άνοιγμα και Αναζήτηση Εγγράφων PDF Αποτελεσματικά](/pdf/english/net/text-operations/aspose-pdf-net-open-search-pdfs/)
 - [Κρυπτογράφηση και Αποκρυπτογράφηση PDF με Aspose.PDF για .NET&#58; Ασφαλίστε τα Έγγραφά σας Εύκολα](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
 

@@ -290,7 +290,6 @@ namespace PdfComparerDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية مقارنة ملفات PDF في C# – دليل كامل لإنشاء فرق PDF](/pdf/english/net/advanced-features/how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/)
 - [إتقان Aspose.PDF for .NET: فتح والبحث في مستندات PDF بكفاءة](/pdf/english/net/text-operations/aspose-pdf-net-open-search-pdfs/)
 - [تشفير وفك تشفير ملفات PDF باستخدام Aspose.PDF for .NET: أمان مستنداتك بسهولة](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
 

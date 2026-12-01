@@ -274,7 +274,6 @@ Haben Sie Fragen zum Anpassen von Thresholds, zum Umgang mit verschlüsselten Da
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man PDFs in C# vergleicht – Vollständiger Leitfaden zur Generierung von PDF-Diff](/pdf/english/net/advanced-features/how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/)
 - [Master Aspose.PDF für .NET: PDF-Dokumente effizient öffnen und durchsuchen](/pdf/english/net/text-operations/aspose-pdf-net-open-search-pdfs/)
 - [PDFs mit Aspose.PDF für .NET verschlüsseln und entschlüsseln: Ihre Dokumente einfach sichern](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
 

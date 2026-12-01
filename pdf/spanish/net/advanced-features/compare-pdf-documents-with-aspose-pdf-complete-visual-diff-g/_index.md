@@ -290,7 +290,6 @@ A continuación, podrías explorar escenarios más sofisticados de **pdf visual 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo comparar PDFs en C# – Guía completa para generar PDF Diff](/pdf/english/net/advanced-features/how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/)
 - [Domina Aspose.PDF para .NET&#58; Abre y busca documentos PDF eficientemente](/pdf/english/net/text-operations/aspose-pdf-net-open-search-pdfs/)
 - [Encripta y desencripta PDFs usando Aspose.PDF para .NET&#58; Asegura tus documentos fácilmente](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
 

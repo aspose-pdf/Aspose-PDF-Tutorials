@@ -292,7 +292,6 @@ Eşik değerlerini ayarlama, şifreli dosyalarla çalışma veya başka konular 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [C#'ta PDF'leri Nasıl Karşılaştırılır – PDF Farkı Oluşturma İçin Tam Kılavuz](/pdf/english/net/advanced-features/how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/)
 - [Aspose.PDF for .NET&#58; PDF Belgelerini Etkili Şekilde Açma ve Arama](/pdf/english/net/text-operations/aspose-pdf-net-open-search-pdfs/)
 - [Aspose.PDF for .NET&#58; PDF'leri Şifreleme ve Şifre Çözme – Belgelerinizi Kolayca Güvenceye Alın](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
 

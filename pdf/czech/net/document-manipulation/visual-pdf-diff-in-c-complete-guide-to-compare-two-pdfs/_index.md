@@ -247,7 +247,6 @@ Neváhejte experimentovat s prahy, barvami a rozlišením – každé vyladění
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak porovnat PDF v C# – Kompletní průvodce generováním PDF diffu](/pdf/english/net/advanced-features/how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/)
 - [Jak zvýraznit text v PDF pomocí Aspose.PDF .NET: Komplexní průvodce](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
 - [Šifrování a dešifrování PDF pomocí Aspose.PDF pro .NET: Jednoduše zabezpečte své dokumenty](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
 

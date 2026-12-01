@@ -292,7 +292,6 @@ Punya pertanyaan tentang mengatur threshold, menangani file terenkripsi, atau ha
 
 Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to Compare PDFs in C# – Complete Guide to Generating PDF Diff](/pdf/english/net/advanced-features/how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/)
 - [Master Aspose.PDF for .NET&#58; Open and Search PDF Documents Efficiently](/pdf/english/net/text-operations/aspose-pdf-net-open-search-pdfs/)
 - [Encrypt and Decrypt PDFs Using Aspose.PDF for .NET&#58; Secure Your Documents Easily](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
 

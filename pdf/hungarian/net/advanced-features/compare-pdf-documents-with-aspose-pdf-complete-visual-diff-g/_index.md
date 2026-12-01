@@ -294,7 +294,6 @@ Van kérdésed a thresholdek finomhangolásával, titkosított fájlok kezelés�
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hasonlítsuk össze a PDF-eket C#‑ban – Teljes útmutató a PDF diff generálásához](/pdf/english/net/advanced-features/how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/)
 - [Mesteri Aspose.PDF for .NET: PDF dokumentumok hatékony megnyitása és keresése](/pdf/english/net/text-operations/aspose-pdf-net-open-search-pdfs/)
 - [PDF-ek titkosítása és visszafejtése Aspose.PDF for .NET segítségével: Dokumentumaid egyszerű védelme](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
 

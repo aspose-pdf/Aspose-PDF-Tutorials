@@ -274,7 +274,6 @@ Tem perguntas sobre ajustar limiares, lidar com arquivos criptografados ou qualq
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como comparar PDFs em C# – Guia completo para gerar PDF Diff](/pdf/english/net/advanced-features/how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/)
 - [Domine Aspose.PDF para .NET: Abra e pesquise documentos PDF eficientemente](/pdf/english/net/text-operations/aspose-pdf-net-open-search-pdfs/)
 - [Criptografe e descriptografe PDFs usando Aspose.PDF para .NET: proteja seus documentos facilmente](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
 

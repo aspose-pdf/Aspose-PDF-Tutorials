@@ -244,7 +244,6 @@ Känn dig fri att experimentera med tröskelvärden, färger och upplösningar�
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man jämför PDF‑filer i C# – Komplett guide för att generera PDF‑diff](/pdf/english/net/advanced-features/how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/)
 - [Hur man markerar text i PDF‑filer med Aspose.PDF .NET: En omfattande guide](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
 - [Kryptera och dekryptera PDF‑filer med Aspose.PDF för .NET: Säkerställ dina dokument enkelt](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
 

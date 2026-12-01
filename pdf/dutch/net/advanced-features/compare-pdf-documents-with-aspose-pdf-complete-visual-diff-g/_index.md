@@ -272,7 +272,6 @@ Heb je vragen over het aanpassen van drempels, het omgaan met versleutelde besta
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF's vergelijken in C# – Complete gids voor het genereren van PDF Diff](/pdf/english/net/advanced-features/how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/)
 - [Master Aspose.PDF for .NET&#58; Open en doorzoek PDF-documenten efficiënt](/pdf/english/net/text-operations/aspose-pdf-net-open-search-pdfs/)
 - [PDF's versleutelen en ontsleutelen met Aspose.PDF for .NET&#58; Beveilig je documenten eenvoudig](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
 

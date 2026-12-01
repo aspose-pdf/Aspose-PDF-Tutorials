@@ -274,7 +274,6 @@ Des questions sur l’ajustement des seuils, la gestion des fichiers chiffrés, 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment comparer des PDF en C# – Guide complet pour générer un diff PDF](/pdf/english/net/advanced-features/how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/)
 - [Maîtriser Aspose.PDF pour .NET : ouvrir et rechercher des documents PDF efficacement](/pdf/english/net/text-operations/aspose-pdf-net-open-search-pdfs/)
 - [Chiffrer et déchiffrer des PDF avec Aspose.PDF pour .NET : sécurisez facilement vos documents](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
 
