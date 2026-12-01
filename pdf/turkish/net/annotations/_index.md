@@ -20,7 +20,6 @@
 | Başlık | Açıklama |
 | --- | --- | 
 | [PDF Açıklaması Ekle](./addannotation/) Bu adım adım kılavuzla Aspose.PDF for .NET kullanarak PDF'lerinize kolayca özel açıklamalar ekleyin. Açıklamalarınızı belirli ayrıntılar ve simgelerle özelleştirin. |  |
-| [PDF'de Dikdörtgen Çiz – Adım Adım C# Kılavuzu](./draw-rectangle-on-pdf-step-by-step-c-guide/) | Aspose.PDF for .NET ile PDF dosyalarına adım adım dikdörtgen çizerek nasıl ekleyeceğinizi öğrenin. |
 | [lnk Açıklaması Ekle](./addlnkannotation/) | Bu ilgi çekici, adım adım kılavuzda Aspose.PDF for .NET ile PDF dosyalarına mürekkep açıklamaları eklemeyi öğrenin.  |
 | [Swf Dosyasını PDF Açıklaması Olarak Ekle](./addswffileasannotation/) | Aspose.PDF for .NET kullanarak SWF dosyalarını PDF açıklamaları olarak nasıl ekleyeceğinizi öğrenin. Bu ayrıntılı eğitimle PDF'lerinizi etkileşimli multimedya içeriğiyle geliştirin. |  
 | [Sayfadan Tüm Açıklamaları Sil](./deleteallannotationsfrompage/) | Aspose.PDF for .NET kullanarak bir PDF sayfasındaki tüm açıklamaları nasıl sileceğinizi öğrenin. PDF'lerinizi etkili bir şekilde temizlemek için adım adım kılavuzumuzu izleyin. |  
