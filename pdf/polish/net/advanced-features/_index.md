@@ -67,7 +67,6 @@ Dowiedz się, jak porównać dwa pliki PDF i wygenerować ich różnice przy uż
 ### [Zapisz każdą warstwę PDF przy użyciu Aspose.Pdf – przewodnik krok po kroku](./save-each-pdf-layer-with-aspose-pdf-step-by-step-guide/)
 Dowiedz się, jak wyodrębnić i zapisać poszczególne warstwy PDF przy użyciu Aspose.Pdf w .NET.
 
-### [Jak uruchomić OCR w PDF przy użyciu Aspose.Pdf – Kompletny przewodnik C#](./how-to-run-ocr-on-pdf-with-aspose-pdf-complete-c-guide/)
 Dowiedz się, jak używać Aspose.Pdf do rozpoznawania tekstu w plikach PDF w C#.
 
 ### [Edycja przezroczystości PDF w C# – przewodnik krok po kroku](./edit-pdf-transparency-in-c-step-by-step-guide/)

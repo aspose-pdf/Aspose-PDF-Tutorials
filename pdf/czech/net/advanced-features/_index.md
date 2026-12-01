@@ -70,7 +70,6 @@ Naučte se, jak porovnat PDF soubory v C# a generovat rozdíly PDF pomocí Aspos
 ### [Úprava průhlednosti PDF v C# – krok za krokem](./edit-pdf-transparency-in-c-step-by-step-guide/)
 Naučte se, jak pomocí Aspose.PDF pro .NET upravit průhlednost objektů v PDF pomocí C# krok za krokem.
 
-### [Jak spustit OCR v PDF pomocí Aspose.PDF – Kompletní průvodce v C#](./how-to-run-ocr-on-pdf-with-aspose-pdf-complete-c-guide/)
 
 ### [Porovnejte PDF dokumenty pomocí Aspose.Pdf – Kompletní vizuální průvodce](./compare-pdf-documents-with-aspose-pdf-complete-visual-diff-g/)
 Naučte se, jak porovnat PDF soubory a vizuálně zobrazit rozdíly pomocí Aspose.Pdf v C#.

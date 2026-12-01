@@ -88,7 +88,6 @@ Learn to craft accessible, styled tagged PDF documents using Aspose.PDF for .NET
 ### [How to Compare PDFs in C# – Complete Guide to Generating PDF Diff]({{< relref "how-to-compare-pdfs-in-c-complete-guide-to-generating-pdf-di/" >}})
 Learn how to compare two PDFs in C# using Aspose.PDF for .NET and generate a visual diff document.
 
-### [How to Run OCR on PDF with Aspose.PDF for .NET – Complete C# Guide]({{< relref "how-to-run-ocr-on-pdf-with-aspose-pdf-complete-c-guide/" >}})
 Learn how to perform OCR on PDF files using Aspose.PDF for .NET with a complete C# implementation guide.
 
 ### [Save each PDF layer with Aspose.PDF for .NET – step‑by‑Step guide]({{< relref "save-each-pdf-layer-with-aspose-pdf-step-by-step-guide/" >}})

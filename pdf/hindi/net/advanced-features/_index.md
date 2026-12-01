@@ -74,7 +74,6 @@ C# में Aspose.Pdf का उपयोग करके दो PDF फ़ा
 ### [Aspose.Pdf के साथ प्रत्येक PDF लेयर को सहेजें – चरण-दर-चरण गाइड](./save-each-pdf-layer-with-aspose-pdf-step-by-step-guide/)
 Aspose.Pdf का उपयोग करके प्रत्येक PDF लेयर को अलग-अलग सहेजने की प्रक्रिया सीखें।
 
-### [Aspose.Pdf के साथ PDF पर OCR चलाने की पूरी C# गाइड](./how-to-run-ocr-on-pdf-with-aspose-pdf-complete-c-guide/)
 Aspose.Pdf का उपयोग करके PDF में OCR लागू करने और पाठ निकालने के लिए चरण-दर-चरण C# कोड देखें।
 ### [Aspose.Pdf के साथ PDF में पारदर्शिता जोड़ें – पूर्ण .NET गाइड](./add-transparency-to-pdf-with-aspose-pdf-complete-net-guide/)
 
