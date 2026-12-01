@@ -77,7 +77,6 @@
 ### [Сравнение двух PDF-документов — Полное руководство на C#](./compare-two-pdf-documents-complete-c-guide/)
 Узнайте, как сравнивать два PDF-файла и получать подробный отчет о различиях с помощью Aspose.PDF в C#.
 
-### [Сравнение PDF-документов с Aspose.Pdf – Полное руководство по визуальному сравнению](./compare-pdf-documents-with-aspose-pdf-complete-visual-diff-g/)
 Узнайте, как сравнивать PDF-документы и визуально отображать различия с помощью Aspose.Pdf.
 
 ### [Добавление прозрачности в PDF с Aspose.Pdf – Полное руководство для .NET](./add-transparency-to-pdf-with-aspose-pdf-complete-net-guide/)

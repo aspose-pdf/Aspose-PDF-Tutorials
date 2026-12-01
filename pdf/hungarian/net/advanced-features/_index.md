@@ -76,7 +76,6 @@ Ismerje meg, hogyan alkalmazhat OCR-t PDF-fájlokon az Aspose.Pdf segítségéve
 ### [Minden PDF réteg mentése az Aspose.Pdf segítségével – Lépésről‑lépésre útmutató](./save-each-pdf-layer-with-aspose-pdf-step-by-step-guide/)
 Ismerje meg, hogyan menthet különálló PDF rétegeket az Aspose.Pdf .NET könyvtárral, részletes lépésekkel és kódrészletekkel.
 
-### [PDF-dokumentumok összehasonlítása az Aspose.Pdf használatával – Teljes vizuális diff útmutató](./compare-pdf-documents-with-aspose-pdf-complete-visual-diff-g/)
 Ismerje meg, hogyan hasonlíthatja össze a PDF-fájlokat C#-ban az Aspose.Pdf vizuális diff funkciójával.
 
 ### [Két PDF dokumentum összehasonlítása – Teljes C# útmutató](./compare-two-pdf-documents-complete-c-guide/)

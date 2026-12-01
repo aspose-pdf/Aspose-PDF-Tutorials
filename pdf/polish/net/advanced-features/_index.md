@@ -73,7 +73,6 @@ Dowiedz się, jak używać Aspose.Pdf do rozpoznawania tekstu w plikach PDF w C#
 ### [Edycja przezroczystości PDF w C# – przewodnik krok po kroku](./edit-pdf-transparency-in-c-step-by-step-guide/)
 Dowiedz się, jak modyfikować przezroczystość elementów w plikach PDF przy użyciu Aspose.PDF dla .NET w języku C#.
 
-### [Porównywanie dokumentów PDF za pomocą Aspose.Pdf – Kompletny przewodnik po wizualnym różnicowaniu](./compare-pdf-documents-with-aspose-pdf-complete-visual-diff-g/)
 Dowiedz się, jak porównać dwa dokumenty PDF i wygenerować wizualne różnice przy użyciu Aspose.Pdf w .NET.
 
 ### [Porównaj dwa dokumenty PDF – Kompletny przewodnik C#](./compare-two-pdf-documents-complete-c-guide/)

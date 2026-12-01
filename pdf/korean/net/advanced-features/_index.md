@@ -72,7 +72,6 @@ Aspose.PDF를 사용하여 PDF에 OCR을 적용하고 텍스트를 추출하는 
 
 ### [C#에서 PDF 투명도 편집 – 단계별 가이드](./edit-pdf-transparency-in-c-step-by-step-guide/)
 C#와 Aspose.PDF를 사용하여 PDF 투명도를 편집하는 방법을 단계별로 안내합니다.
-### [Aspose.Pdf를 사용한 PDF 문서 비교 – 완전 시각적 차이 가이드](./compare-pdf-documents-with-aspose-pdf-complete-visual-diff-g/)
 
 ### [두 PDF 문서 비교 – 완전 C# 가이드](./compare-two-pdf-documents-complete-c-guide/)
 C#을 사용하여 두 PDF 문서를 비교하고 차이를 생성하는 방법을 단계별로 안내합니다.

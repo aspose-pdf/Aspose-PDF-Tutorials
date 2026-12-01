@@ -76,7 +76,6 @@
 ### [Σύγκριση δύο εγγράφων PDF – Πλήρης οδηγός C#](./compare-two-pdf-documents-complete-c-guide/)
 Μάθετε πώς να συγκρίνετε δύο έγγραφα PDF χρησιμοποιώντας C# και Aspose.PDF, δημιουργώντας ακριβείς διαφορές.
 
-### [Σύγκριση εγγράφων PDF με το Aspose.Pdf – Πλήρης Οδηγός Οπτικής Διαφοράς](./compare-pdf-documents-with-aspose-pdf-complete-visual-diff-g/)
 Μάθετε πώς να συγκρίνετε έγγραφα PDF με το Aspose.Pdf, δημιουργώντας οπτικές διαφορές για ακριβή ανάλυση.
 
 ### [Προσθήκη διαφάνειας σε PDF με το Aspose.Pdf – Πλήρης οδηγός .NET](./add-transparency-to-pdf-with-aspose-pdf-complete-net-guide/)

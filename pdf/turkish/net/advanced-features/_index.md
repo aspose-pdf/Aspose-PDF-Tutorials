@@ -73,7 +73,6 @@ Aspose.PDF for .NET kullanarak erişilebilir, biçimlendirilmiş etiketli PDF be
 Aspose.Pdf kullanarak PDF belgelerinde OCR uygulamayı ve metin çıkarımını C# ile adım adım öğrenin.
 ### [Aspose.Pdf ile Her PDF Katmanını Kaydet – Adım Adım Kılavuz](./save-each-pdf-layer-with-aspose-pdf-step-by-step-guide/)
 Aspose.Pdf for .NET kullanarak PDF dosyalarındaki her katmanı ayrı ayrı kaydetmeyi öğrenin.
-### [Aspose.Pdf ile PDF Belgelerini Karşılaştırma – Tam Görsel Diff Kılavuzu](./compare-pdf-documents-with-aspose-pdf-complete-visual-diff-g/)
 Aspose.Pdf kullanarak PDF belgelerini görsel olarak karşılaştırmayı ve farkları (diff) oluşturmayı öğrenin.
 
 ### [İki PDF Belgesini Karşılaştırma – Tam C# Kılavuzu](./compare-two-pdf-documents-complete-c-guide/)
