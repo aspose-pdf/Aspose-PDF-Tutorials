@@ -36,7 +36,6 @@
 | [شطب الكلمات](./strikeoutwords/) تعلّم كيفية شطب الكلمات في ملف PDF باستخدام Aspose.PDF لـ .NET من خلال هذا الدليل الشامل خطوة بخطوة. حسّن مهاراتك في تحرير المستندات.  
 | [تحديث التعليقات التوضيحية المجانية لنصوص PDF](./updatefreetextannotation/) |تعرف على كيفية تحديث التعليقات النصية المجانية في مستندات PDF باستخدام Aspose.PDF لـ .NET باستخدام هذا الدليل خطوة بخطوة. |  
 | [كيفية استخدام الإصلاح في Aspose.PDF – إصلاح التعليقات التوضيحية المكسورة](./how-to-use-repair-in-aspose-pdf-fix-broken-annotations/) |تعلم كيفية إصلاح التعليقات التوضيحية المكسورة في ملفات PDF باستخدام أداة الإصلاح في Aspose.PDF لـ .NET. |
-| [رسم مستطيل على ملف PDF باستخدام C# – دليل خطوة بخطوة](./draw-rectangle-on-pdf-with-c-step-by-step-guide/) تعلم كيفية رسم مستطيل على مستند PDF باستخدام C# و Aspose.PDF خطوة بخطوة.  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
