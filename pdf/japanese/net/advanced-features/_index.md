@@ -38,7 +38,6 @@ Aspose.PDF for .NET を使って、アクセシブルなタグ付き PDF を作�
 ### [Aspose.PDF for .NET でアクセシブルなタグ付き PDF を作成する: ステップバイステップ ガイド](./create-tagged-pdfs-aspose-pdf-dotnet/)
 Aspose.PDF for .NET を使用して、アクセシブルなタグ付きPDFドキュメントを作成する方法を学びましょう。このガイドでは、セットアップ、イラストの追加、ドキュメントの保存について説明します。
 
-### [Aspose.PDF for .NET で多言語タグ付き PDF を作成する: 総合ガイド](./create-multilingual-tagged-pdfs-aspose-pdf-net/)
 Aspose.PDF for .NET を使用して、ユーザー エクスペリエンスとアクセシビリティを強化しながら、アクセス可能な多言語タグ付き PDF ドキュメントを作成する方法を学習します。
 
 ### [Aspose.PDF for .NET でタグ付き PDF を作成する: アクセシビリティとドキュメント構造を強化するための完全ガイド](./create-tagged-pdfs-aspose-pdf-net/)

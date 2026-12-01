@@ -38,7 +38,6 @@ Pelajari cara membuat PDF bertag yang dapat diakses dengan Aspose.PDF untuk .NET
 ### [Buat PDF Bertag yang Dapat Diakses dengan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah](./create-tagged-pdfs-aspose-pdf-dotnet/)
 Pelajari cara membuat dokumen PDF bertag yang mudah diakses menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, penambahan ilustrasi, dan penyimpanan dokumen Anda.
 
-### [Buat PDF Bertag Multibahasa dengan Aspose.PDF untuk .NET: Panduan Lengkap](./create-multilingual-tagged-pdfs-aspose-pdf-net/)
 Pelajari cara membuat dokumen PDF bertag multibahasa yang dapat diakses menggunakan Aspose.PDF untuk .NET, meningkatkan pengalaman pengguna dan aksesibilitas.
 
 ### [Buat PDF Bertag dengan Aspose.PDF untuk .NET: Panduan Lengkap untuk Meningkatkan Aksesibilitas dan Struktur Dokumen](./create-tagged-pdfs-aspose-pdf-net/)

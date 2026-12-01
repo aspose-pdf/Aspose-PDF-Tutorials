@@ -38,7 +38,6 @@ Leer hoe u toegankelijke, getagde PDF's maakt met Aspose.PDF voor .NET. Stel tit
 ### [Maak toegankelijke, gelabelde PDF's met Aspose.PDF voor .NET: een stapsgewijze handleiding](./create-tagged-pdfs-aspose-pdf-dotnet/)
 Leer hoe u toegankelijke, gelabelde PDF-documenten maakt met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, het toevoegen van illustraties en het opslaan van uw document.
 
-### [Maak meertalige getagde PDF's met Aspose.PDF voor .NET: een uitgebreide handleiding](./create-multilingual-tagged-pdfs-aspose-pdf-net/)
 Leer hoe u toegankelijke, meertalige, getagde PDF-documenten maakt met Aspose.PDF voor .NET. Zo verbetert u de gebruikerservaring en de toegankelijkheid.
 
 ### [Maak getagde PDF's met Aspose.PDF voor .NET: een complete gids voor het verbeteren van de toegankelijkheid en documentstructuur](./create-tagged-pdfs-aspose-pdf-net/)

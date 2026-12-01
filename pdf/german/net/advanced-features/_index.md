@@ -38,7 +38,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET barrierefreie PDF‑Dokumente ers
 ### [Erstellen Sie barrierefreie getaggte PDFs mit Aspose.PDF für .NET: Eine Schritt‑für‑Schritt‑Anleitung](./create-tagged-pdfs-aspose-pdf-dotnet/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET barrierefreie, getaggte PDF‑Dokumente erstellen. Diese Anleitung behandelt die Einrichtung, das Hinzufügen von Abbildungen und das Speichern Ihres Dokuments.
 
-### [Erstellen Sie mehrsprachige getaggte PDFs mit Aspose.PDF für .NET: Ein umfassender Leitfaden](./create-multilingual-tagged-pdfs-aspose-pdf-net/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET barrierefreie, mehrsprachige, getaggte PDF‑Dokumente erstellen und so das Benutzererlebnis und die Zugänglichkeit verbessern.
 
 ### [Erstellen Sie getaggte PDFs mit Aspose.PDF für .NET: Ein vollständiger Leitfaden zur Verbesserung der Zugänglichkeit und Dokumentstruktur](./create-tagged-pdfs-aspose-pdf-net/)

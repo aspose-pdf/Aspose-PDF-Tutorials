@@ -38,7 +38,6 @@ Aspose.PDF for .NET을 사용하여 접근성 높은 태그가 있는 PDF를 만
 ### [Aspose.PDF for .NET을 사용하여 액세스 가능한 태그가 지정된 PDF 만들기: 단계별 가이드](./create-tagged-pdfs-aspose-pdf-dotnet/)
 Aspose.PDF for .NET을 사용하여 접근성 높은 태그가 있는 PDF 문서를 만드는 방법을 알아보세요. 이 가이드에서는 설정, 일러스트 추가, 문서 저장 방법을 다룹니다.
 
-### [Aspose.PDF for .NET을 사용하여 다국어 태그가 지정된 PDF 만들기: 포괄적인 가이드](./create-multilingual-tagged-pdfs-aspose-pdf-net/)
 Aspose.PDF for .NET을 사용하여 접근 가능한 다국어 태그가 지정된 PDF 문서를 만드는 방법을 알아보고, 사용자 경험과 접근성을 향상시켜 보세요.
 
 ### [.NET용 Aspose.PDF를 사용하여 태그가 지정된 PDF 만들기: 접근성 및 문서 구조 향상을 위한 완벽한 가이드](./create-tagged-pdfs-aspose-pdf-net/)

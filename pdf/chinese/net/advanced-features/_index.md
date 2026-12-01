@@ -38,7 +38,6 @@
 ### [使用 Aspose.PDF for .NET 创建可访问的带标签 PDF：分步指南](./create-tagged-pdfs-aspose-pdf-dotnet/)
 了解如何使用 Aspose.PDF for .NET 创建可访问的带标签 PDF 文档。本指南涵盖设置、添加插图以及保存文档的步骤。
 
-### [使用 Aspose.PDF for .NET 创建多语言标签 PDF：综合指南](./create-multilingual-tagged-pdfs-aspose-pdf-net/)
 了解如何使用 Aspose.PDF for .NET 创建可访问的多语言标记 PDF 文档，以增强用户体验和可访问性。
 
 ### [使用 Aspose.PDF for .NET 创建带标签的 PDF：增强可访问性和文档结构的完整指南](./create-tagged-pdfs-aspose-pdf-net/)

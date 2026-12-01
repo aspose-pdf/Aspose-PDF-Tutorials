@@ -41,7 +41,6 @@ Aspose.PDF for .NET ile yapılandırılmış etiketli PDF'ler oluşturmayı öğ
 ### [.NET için Aspose.PDF ile Erişilebilir Etiketli PDF'ler Oluşturun: Adım Adım Kılavuz](./create-tagged-pdfs-aspose-pdf-dotnet/)
 Aspose.PDF for .NET kullanarak erişilebilir etiketli PDF belgelerinin nasıl oluşturulacağını öğrenin. Bu kılavuz, kurulumu, resim eklemeyi ve belgenizi kaydetmeyi kapsar.
 
-### [.NET için Aspose.PDF ile Çok Dilli Etiketli PDF'ler Oluşturun: Kapsamlı Bir Kılavuz](./create-multilingual-tagged-pdfs-aspose-pdf-net/)
 Aspose.PDF for .NET kullanarak erişilebilir çok dilli etiketli PDF belgelerinin nasıl oluşturulacağını öğrenin, kullanıcı deneyimini ve erişilebilirliği geliştirin.
 
 ### [.NET için Aspose.PDF ile Etiketli PDF'ler Oluşturun: Erişilebilirliği ve Belge Yapısını Geliştirmeye Yönelik Eksiksiz Bir Kılavuz](./create-tagged-pdfs-aspose-pdf-net/)

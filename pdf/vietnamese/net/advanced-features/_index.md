@@ -38,7 +38,6 @@ Tìm hiểu cách tạo PDF có gắn thẻ có thể truy cập được bằng
 ### [Tạo PDF có gắn thẻ có thể truy cập được với Aspose.PDF cho .NET: Hướng dẫn từng bước](./create-tagged-pdfs-aspose-pdf-dotnet/)
 Tìm hiểu cách tạo tài liệu PDF có gắn thẻ có thể truy cập bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, thêm hình minh họa và lưu tài liệu của bạn.
 
-### [Tạo PDF có gắn thẻ đa ngôn ngữ với Aspose.PDF cho .NET: Hướng dẫn toàn diện](./create-multilingual-tagged-pdfs-aspose-pdf-net/)
 Tìm hiểu cách tạo tài liệu PDF gắn thẻ đa ngôn ngữ có thể truy cập được bằng Aspose.PDF cho .NET, nâng cao trải nghiệm và khả năng truy cập của người dùng.
 
 ### [Tạo PDF có gắn thẻ với Aspose.PDF cho .NET: Hướng dẫn đầy đủ để nâng cao khả năng truy cập và cấu trúc tài liệu](./create-tagged-pdfs-aspose-pdf-net/)

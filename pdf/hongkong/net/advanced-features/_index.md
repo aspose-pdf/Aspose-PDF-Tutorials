@@ -38,7 +38,6 @@
 ### [使用 Aspose.PDF for .NET 建立可存取的標籤 PDF：逐步指南](./create-tagged-pdfs-aspose-pdf-dotnet/)
 了解如何使用 Aspose.PDF for .NET 建立可存取的標記 PDF 文件。本指南涵蓋設定、新增插圖和儲存文件。
 
-### [使用 Aspose.PDF for .NET 建立多語言標籤 PDF：綜合指南](./create-multilingual-tagged-pdfs-aspose-pdf-net/)
 了解如何使用 Aspose.PDF for .NET 建立可存取的多語言標記 PDF 文檔，以增強使用者體驗和可訪問性。
 
 ### [使用 Aspose.PDF for .NET 建立標籤的 PDF：增強可存取性和文件結構的完整指南](./create-tagged-pdfs-aspose-pdf-net/)

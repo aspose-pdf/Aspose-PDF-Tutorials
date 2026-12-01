@@ -41,7 +41,6 @@ Naučte se, jak vytvářet přístupné tagované PDF soubory pomocí Aspose.PDF
 ### [Vytvářejte přístupné tagované PDF soubory s Aspose.PDF pro .NET: Podrobný návod](./create-tagged-pdfs-aspose-pdf-dotnet/)
 Naučte se, jak vytvářet přístupné tagované dokumenty PDF pomocí Aspose.PDF pro .NET. Tato příručka popisuje nastavení, přidávání ilustrací a ukládání dokumentu.
 
-### [Vytvářejte vícejazyčné tagované PDF soubory s Aspose.PDF pro .NET: Komplexní průvodce](./create-multilingual-tagged-pdfs-aspose-pdf-net/)
 Naučte se, jak vytvářet přístupné vícejazyčné tagované dokumenty PDF pomocí Aspose.PDF pro .NET, a jak vylepšit uživatelský zážitek a přístupnost.
 
 ### [Vytvářejte tagované PDF soubory s Aspose.PDF pro .NET: Kompletní průvodce vylepšením přístupnosti a struktury dokumentů](./create-tagged-pdfs-aspose-pdf-net/)

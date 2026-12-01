@@ -38,7 +38,6 @@ Apprenez à créer des PDF balisés accessibles avec Aspose.PDF pour .NET. Défi
 ### [Créez des PDF balisés accessibles avec Aspose.PDF pour .NET : guide étape par étape](./create-tagged-pdfs-aspose-pdf-dotnet/)
 Apprenez à créer des documents PDF balisés accessibles avec Aspose.PDF pour .NET. Ce guide couvre la configuration, l'ajout d'illustrations et l'enregistrement de votre document.
 
-### [Créez des PDF balisés multilingues avec Aspose.PDF pour .NET : un guide complet](./create-multilingual-tagged-pdfs-aspose-pdf-net/)
 Découvrez comment créer des documents PDF balisés multilingues accessibles à l'aide d'Aspose.PDF pour .NET, améliorant ainsi l'expérience utilisateur et l'accessibilité.
 
 ### [Créez des PDF balisés avec Aspose.PDF pour .NET : Guide complet pour améliorer l'accessibilité et la structure des documents](./create-tagged-pdfs-aspose-pdf-net/)

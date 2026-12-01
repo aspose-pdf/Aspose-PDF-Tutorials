@@ -41,7 +41,6 @@ Tanulja meg, hogyan hozhat létre akadálymentesített címkézett PDF-fájlokat
 ### [Akadálymentesített címkézett PDF-ek létrehozása az Aspose.PDF for .NET használatával: lépésről lépésre útmutató](./create-tagged-pdfs-aspose-pdf-dotnet/)
 Ismerje meg, hogyan hozhat létre akadálymentesített címkézett PDF dokumentumokat az Aspose.PDF for .NET használatával. Ez az útmutató a beállítást, az illusztrációk hozzáadását és a dokumentum mentését ismerteti.
 
-### [Többnyelvű címkézett PDF-ek létrehozása az Aspose.PDF for .NET használatával: Átfogó útmutató](./create-multilingual-tagged-pdfs-aspose-pdf-net/)
 Tanulja meg, hogyan hozhat létre akadálymentes, többnyelvű, címkézett PDF dokumentumokat az Aspose.PDF for .NET használatával, javítva a felhasználói élményt és az akadálymentesítést.
 
 ### [Címkézett PDF-ek létrehozása az Aspose.PDF for .NET segítségével: Teljes körű útmutató az akadálymentesítés és a dokumentumszerkezet javításához](./create-tagged-pdfs-aspose-pdf-net/)

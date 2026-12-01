@@ -38,7 +38,6 @@ Aprenda a crear archivos PDF etiquetados y accesibles con Aspose.PDF para .NET. 
 ### [Cree archivos PDF etiquetados y accesibles con Aspose.PDF para .NET: guía paso a paso](./create-tagged-pdfs-aspose-pdf-dotnet/)
 Aprenda a crear documentos PDF etiquetados y accesibles con Aspose.PDF para .NET. Esta guía explica cómo configurar, añadir ilustraciones y guardar el documento.
 
-### [Cree archivos PDF etiquetados multilingües con Aspose.PDF para .NET: una guía completa](./create-multilingual-tagged-pdfs-aspose-pdf-net/)
 Aprenda a crear documentos PDF etiquetados multilingües accesibles utilizando Aspose.PDF para .NET, mejorando la experiencia del usuario y la accesibilidad.
 
 ### [Cree archivos PDF etiquetados con Aspose.PDF para .NET: una guía completa para mejorar la accesibilidad y la estructura de los documentos](./create-tagged-pdfs-aspose-pdf-net/)

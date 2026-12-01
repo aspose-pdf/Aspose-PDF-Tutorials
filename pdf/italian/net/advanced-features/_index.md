@@ -41,7 +41,6 @@ Scopri come creare PDF accessibili con tag con Aspose.PDF per .NET. Imposta tito
 ### [Crea PDF taggati accessibili con Aspose.PDF per .NET: una guida passo passo](./create-tagged-pdfs-aspose-pdf-dotnet/)
 Scopri come creare documenti PDF accessibili con tag utilizzando Aspose.PDF per .NET. Questa guida illustra la configurazione, l'aggiunta di illustrazioni e il salvataggio del documento.
 
-### [Crea PDF con tag multilingue con Aspose.PDF per .NET: una guida completa](./create-multilingual-tagged-pdfs-aspose-pdf-net/)
 Scopri come creare documenti PDF multilingue accessibili con tag utilizzando Aspose.PDF per .NET, migliorando l'esperienza utente e l'accessibilità.
 
 ### [Crea PDF taggati con Aspose.PDF per .NET: una guida completa per migliorare l'accessibilità e la struttura dei documenti](./create-tagged-pdfs-aspose-pdf-net/)

@@ -38,7 +38,6 @@ Dowiedz się, jak tworzyć dostępne, oznaczone pliki PDF przy użyciu Aspose.PD
 ### [Tworzenie dostępnych, oznaczonych plików PDF przy użyciu Aspose.PDF dla .NET: przewodnik krok po kroku](./create-tagged-pdfs-aspose-pdf-dotnet/)
 Dowiedz się, jak tworzyć dostępne, oznaczone dokumenty PDF przy użyciu Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, dodawanie ilustracji i zapisywanie dokumentu.
 
-### [Tworzenie wielojęzycznych oznaczonych plików PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik](./create-multilingual-tagged-pdfs-aspose-pdf-net/)
 Dowiedz się, jak tworzyć dostępne wielojęzyczne, oznaczone dokumenty PDF przy użyciu Aspose.PDF dla platformy .NET, zwiększając w ten sposób komfort użytkowania i dostępność.
 
 ### [Tworzenie oznaczonych plików PDF za pomocą Aspose.PDF dla platformy .NET: Kompletny przewodnik po zwiększaniu dostępności i struktury dokumentu](./create-tagged-pdfs-aspose-pdf-net/)

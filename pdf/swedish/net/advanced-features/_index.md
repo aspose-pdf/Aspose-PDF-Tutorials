@@ -41,7 +41,6 @@ Lär dig hur du skapar tillgängliga taggade PDF-filer med Aspose.PDF för .NET.
 ### [Skapa tillgängliga taggade PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./create-tagged-pdfs-aspose-pdf-dotnet/)
 Lär dig hur du skapar tillgängliga taggade PDF-dokument med Aspose.PDF för .NET. Den här guiden beskriver hur du konfigurerar, lägger till illustrationer och sparar dokumentet.
 
-### [Skapa flerspråkiga taggade PDF-filer med Aspose.PDF för .NET: En omfattande guide](./create-multilingual-tagged-pdfs-aspose-pdf-net/)
 Lär dig hur du skapar tillgängliga flerspråkiga taggade PDF-dokument med Aspose.PDF för .NET, vilket förbättrar användarupplevelsen och tillgängligheten.
 
 ### [Skapa taggade PDF-filer med Aspose.PDF för .NET: En komplett guide för att förbättra tillgänglighet och dokumentstruktur](./create-tagged-pdfs-aspose-pdf-net/)
