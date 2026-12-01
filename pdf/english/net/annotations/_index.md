@@ -47,7 +47,6 @@ pdf.Save("output.pdf");
 | [Set Free Text Annotation Formatting]({{< relref "setfreetextannotationformatting" >}}) | Learn how to set free text annotation formatting in PDF documents using Aspose.PDF for .NET with this step-by-step guide. |  
 | [Strike Out Words]({{< relref "strikeoutwords" >}}) | Learn how to strike out words in a PDF using Aspose.PDF for .NET with this comprehensive step-by-step guide. Enhance your document editing skills. |  
 | [Update Free Text PDF Annotation]({{< relref "updatefreetextannotation" >}}) | Learn how to update free text annotations in PDF documents using Aspose.PDF for .NET with this step-by-step guide. |  
-| [How to Use Repair in Aspose.PDF – Fix Broken Annotations]({{< relref "how-to-use-repair-in-aspose-pdf-fix-broken-annotations" >}}) | Learn how to repair PDFs and fix broken annotations using Aspose.PDF for .NET in this step-by-step guide. |
 | [Add PDF Annotation](./addannotation/) | Easily add custom annotations to your PDFs using Aspose.PDF for .NET with this step-by-step guide. Customize your annotations with specific details and icons. |  
 | [Add lnk Annotation](./addlnkannotation/) | Learn to add ink annotations to PDF files with Aspose.PDF for .NET in this engaging, step-by-step guide. |  
 | [Add Swf File As PDF Annotation](./addswffileasannotation/) | Learn how to add SWF files as PDF annotations using Aspose.PDF for .NET. Enhance your PDFs with interactive multimedia content through this detailed, tutorial. |  
