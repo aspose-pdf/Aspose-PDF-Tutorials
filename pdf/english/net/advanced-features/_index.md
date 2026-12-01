@@ -18,15 +18,18 @@ Explore advanced PDF capabilities with our comprehensive Aspose.PDF for .NET tut
 Below is a quick example of adding a layer to a PDF document using Aspose.PDF for .NET:
 
 ```csharp
+using Aspose.Pdf;
 // Load a PDF document
-PdfDocument pdf = new PdfDocument("input.pdf");
+Document doc = new Document("input.pdf");
 
-// Add a new layer
-Layer layer = new Layer("MyLayer");
-pdf.Layers.Add(layer);
+// Create a new layer
+Layer layer = new Layer("layer1", "MyLayer");
+
+// Add the layer to the first page
+doc.Pages[1].Layers.Add(layer);
 
 // Save the document
-pdf.Save("output.pdf");
+doc.Save("output.pdf");
 ```
 
 ## Available Tutorials
