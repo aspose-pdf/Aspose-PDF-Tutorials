@@ -26,7 +26,6 @@ Aprenda a extraer de manera eficiente archivos incrustados de una cartera PDF ut
 ### [Cómo agregar archivos adjuntos a archivos PDF con Aspose.PDF para .NET](./aspose-pdf-net-add-attachments-pdf/)
 Aprenda a agregar archivos adjuntos a sus documentos PDF con Aspose.PDF para .NET. Esta guía le ofrece un tutorial paso a paso para mejorar sus PDF con archivos externos.
 
-### [Cómo agregar archivos adjuntos a archivos PDF usando Aspose.PDF para .NET en C#](./add-attachments-pdf-aspose-net/)
 Aprenda a agregar archivos adjuntos a archivos PDF de forma eficiente con Aspose.PDF para .NET con esta guía paso a paso. Mejore sus habilidades de gestión documental hoy mismo.
 
 ### [Cómo agregar archivos adjuntos a archivos PDF con Aspose.PDF .NET: una guía completa para desarrolladores](./add-attachments-aspose-pdf-net/)

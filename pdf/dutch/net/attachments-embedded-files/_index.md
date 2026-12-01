@@ -26,7 +26,6 @@ Leer hoe u met Aspose.PDF voor .NET op efficiënte wijze ingesloten bestanden ui
 ### [Bijlagen toevoegen aan PDF-bestanden met Aspose.PDF voor .NET](./aspose-pdf-net-add-attachments-pdf/)
 Leer hoe u bijlagen aan uw PDF-documenten toevoegt met Aspose.PDF voor .NET. Deze handleiding biedt een stapsgewijze handleiding voor het verbeteren van uw PDF's met externe bestanden.
 
-### [Bijlagen toevoegen aan PDF-bestanden met Aspose.PDF voor .NET in C#](./add-attachments-pdf-aspose-net/)
 Leer hoe u efficiënt bijlagen aan PDF-bestanden kunt toevoegen met Aspose.PDF voor .NET met deze stapsgewijze handleiding. Verbeter vandaag nog uw vaardigheden in documentbeheer.
 
 ### [Bijlagen toevoegen aan PDF's met Aspose.PDF .NET: een complete handleiding voor ontwikkelaars](./add-attachments-aspose-pdf-net/)

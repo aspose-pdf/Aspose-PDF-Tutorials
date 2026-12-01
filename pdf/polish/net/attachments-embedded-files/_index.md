@@ -26,7 +26,6 @@ Dowiedz się, jak efektywnie wyodrębniać osadzone pliki z portfolio PDF przy u
 ### [Jak dodawać załączniki do plików PDF za pomocą Aspose.PDF dla .NET](./aspose-pdf-net-add-attachments-pdf/)
 Dowiedz się, jak dodawać załączniki do dokumentów PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik zawiera samouczek krok po kroku dotyczący ulepszania plików PDF za pomocą plików zewnętrznych.
 
-### [Jak dodawać załączniki do plików PDF za pomocą Aspose.PDF dla .NET w C#](./add-attachments-pdf-aspose-net/)
 Dowiedz się, jak skutecznie dodawać załączniki do plików PDF za pomocą Aspose.PDF dla .NET dzięki temu przewodnikowi krok po kroku. Popraw swoje umiejętności zarządzania dokumentami już dziś.
 
 ### [Jak dodawać załączniki do plików PDF za pomocą Aspose.PDF .NET: Kompletny przewodnik dla programistów](./add-attachments-aspose-pdf-net/)
