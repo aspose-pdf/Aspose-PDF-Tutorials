@@ -29,7 +29,6 @@ Aspose.PDF for .NET を使用して PDF ドキュメントに添付ファイル�
 ### [C# で Aspose.PDF for .NET を使用して PDF ファイルに添付ファイルを追加する方法](./add-attachments-pdf-aspose-net/)
 このステップバイステップガイドでは、Aspose.PDF for .NET を使用して PDF ファイルに添付ファイルを効率的に追加する方法を学習します。今すぐドキュメント管理スキルを向上させましょう。
 
-### [Aspose.PDF .NET を使用して PDF に添付ファイルを追加する方法: 開発者向け完全ガイド](./add-attachments-aspose-pdf-net/)
 Aspose.PDF .NET を使って、PDF に簡単に添付ファイルを追加する方法を学びましょう。このステップバイステップガイドでは、インストール、実装、そして実践的な応用方法を解説します。
 
 ### [Aspose.PDF for .NET でパスワード保護された ZIP アーカイブからファイルを抽出する方法](./extract-file-from-password-protected-zip-aspose-pdf-net/)

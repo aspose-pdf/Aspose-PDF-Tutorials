@@ -272,7 +272,6 @@ Feliz codificação, e que seus PDFs sempre sejam renderizados exatamente como v
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como Adicionar Anexos a PDFs Usando Aspose.PDF .NET: Um Guia Completo para Desenvolvedores](/pdf/english/net/attachments-embedded-files/add-attachments-aspose-pdf-net/)
 - [Como Adicionar um Carimbo de Imagem a um PDF Usando Aspose.PDF for .NET: Um Guia Abrangente](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Como Adicionar um Carimbo de Texto a PDF Usando Aspose.PDF .NET: Guia Abrangente](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 
