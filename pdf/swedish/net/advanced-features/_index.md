@@ -70,7 +70,6 @@ Lär dig skapa tillgängliga, formaterade taggade PDF-dokument med Aspose.PDF f�
 
 Lär dig att jämföra PDF-dokument i C# och generera diff-filer med Aspose.PDF för .NET.
 
-### [Hur du kör OCR på PDF med Aspose.Pdf – Komplett C#-guide](./how-to-run-ocr-on-pdf-with-aspose-pdf-complete-c-guide/)
 Lär dig hur du använder Aspose.Pdf för att köra OCR på PDF-filer med C#, inklusive steg-för-steg-instruktioner och kodexempel.
 Lär dig att visuellt jämföra PDF-dokument och skapa diff-filer med Aspose.Pdf för .NET.
 
