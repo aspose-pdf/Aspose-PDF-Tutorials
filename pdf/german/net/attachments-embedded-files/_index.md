@@ -26,7 +26,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET eingebettete Dateien effizient au
 ### [So fügen Sie mit Aspose.PDF für .NET Anhänge zu PDF-Dateien hinzu](./aspose-pdf-net-add-attachments-pdf/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET Anhänge zu Ihren PDF-Dokumenten hinzufügen. Diese Anleitung bietet eine Schritt-für-Schritt-Anleitung zum Anreichern Ihrer PDFs mit externen Dateien.
 
-### [So fügen Sie mit Aspose.PDF für .NET in C# Anhänge zu PDF-Dateien hinzu](./add-attachments-pdf-aspose-net/)
 Erfahren Sie in dieser Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.PDF für .NET effizient Anhänge zu PDF-Dateien hinzufügen. Verbessern Sie noch heute Ihre Dokumentenverwaltung.
 
 ### [So fügen Sie mit Aspose.PDF .NET Anhänge zu PDFs hinzu: Ein vollständiger Leitfaden für Entwickler](./add-attachments-aspose-pdf-net/)

@@ -26,7 +26,6 @@ Learn how to efficiently extract embedded files from a PDF portfolio using Aspos
 ### [How to Add Attachments to PDF Files Using Aspose.PDF for .NET](./aspose-pdf-net-add-attachments-pdf/)
 Learn how to add attachments to your PDF documents using Aspose.PDF for .NET. This guide provides a step-by-step tutorial on enhancing your PDFs with external files.
 
-### [How to Add Attachments to PDF Files Using Aspose.PDF for .NET in C#](./add-attachments-pdf-aspose-net/)
 Learn how to efficiently add attachments to PDF files using Aspose.PDF for .NET with this step-by-step guide. Enhance your document management skills today.
 
 ### [How to Add Attachments to PDFs Using Aspose.PDF .NET&#58; A Complete Guide for Developers](./add-attachments-aspose-pdf-net/)

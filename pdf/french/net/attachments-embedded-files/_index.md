@@ -26,7 +26,6 @@ Découvrez comment extraire efficacement des fichiers intégrés d'un portefeuil
 ### [Comment ajouter des pièces jointes à des fichiers PDF avec Aspose.PDF pour .NET](./aspose-pdf-net-add-attachments-pdf/)
 Découvrez comment ajouter des pièces jointes à vos documents PDF avec Aspose.PDF pour .NET. Ce guide propose un tutoriel étape par étape pour enrichir vos PDF avec des fichiers externes.
 
-### [Comment ajouter des pièces jointes à des fichiers PDF avec Aspose.PDF pour .NET en C#](./add-attachments-pdf-aspose-net/)
 Découvrez comment ajouter efficacement des pièces jointes à vos fichiers PDF avec Aspose.PDF pour .NET grâce à ce guide étape par étape. Améliorez vos compétences en gestion documentaire dès aujourd'hui.
 
 ### [Comment ajouter des pièces jointes à des PDF avec Aspose.PDF .NET : Guide complet pour les développeurs](./add-attachments-aspose-pdf-net/)

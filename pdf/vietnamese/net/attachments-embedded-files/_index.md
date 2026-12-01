@@ -26,7 +26,6 @@ Tìm hiểu cách trích xuất hiệu quả các tệp nhúng từ danh mục P
 ### [Cách Thêm Tệp Đính Kèm Vào Tệp PDF Sử Dụng Aspose.PDF Cho .NET](./aspose-pdf-net-add-attachments-pdf/)
 Tìm hiểu cách thêm tệp đính kèm vào tài liệu PDF của bạn bằng Aspose.PDF cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước về cách cải thiện tệp PDF của bạn bằng các tệp bên ngoài.
 
-### [Cách thêm tệp đính kèm vào tệp PDF bằng Aspose.PDF cho .NET trong C#](./add-attachments-pdf-aspose-net/)
 Tìm hiểu cách thêm tệp đính kèm vào tệp PDF hiệu quả bằng Aspose.PDF cho .NET với hướng dẫn từng bước này. Nâng cao kỹ năng quản lý tài liệu của bạn ngay hôm nay.
 
 ### [Cách Thêm Tệp Đính Kèm Vào PDF Sử Dụng Aspose.PDF .NET: Hướng Dẫn Hoàn Chỉnh Cho Nhà Phát Triển](./add-attachments-aspose-pdf-net/)

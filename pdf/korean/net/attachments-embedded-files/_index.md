@@ -26,7 +26,6 @@ Aspose.PDF for .NET을 사용하여 PDF 포트폴리오에서 내장된 파일�
 ### [Aspose.PDF for .NET을 사용하여 PDF 파일에 첨부 파일을 추가하는 방법](./aspose-pdf-net-add-attachments-pdf/)
 Aspose.PDF for .NET을 사용하여 PDF 문서에 첨부 파일을 추가하는 방법을 알아보세요. 이 가이드에서는 외부 파일을 사용하여 PDF 문서의 품질을 향상시키는 방법을 단계별로 설명합니다.
 
-### [C#에서 Aspose.PDF for .NET을 사용하여 PDF 파일에 첨부 파일을 추가하는 방법](./add-attachments-pdf-aspose-net/)
 Aspose.PDF for .NET을 사용하여 PDF 파일에 효율적으로 첨부 파일을 추가하는 방법을 단계별 가이드를 통해 알아보세요. 지금 바로 문서 관리 능력을 향상시켜 보세요.
 
 ### [Aspose.PDF .NET을 사용하여 PDF에 첨부 파일을 추가하는 방법: 개발자를 위한 완벽한 가이드](./add-attachments-aspose-pdf-net/)

@@ -26,7 +26,6 @@ Aspose.PDF for .NET を使用して PDF ポートフォリオから埋め込み�
 ### [Aspose.PDF for .NET を使用して PDF ファイルに添付ファイルを追加する方法](./aspose-pdf-net-add-attachments-pdf/)
 Aspose.PDF for .NET を使用して PDF ドキュメントに添付ファイルを追加する方法を学びましょう。このガイドでは、外部ファイルを使用して PDF を強化する方法をステップバイステップで説明します。
 
-### [C# で Aspose.PDF for .NET を使用して PDF ファイルに添付ファイルを追加する方法](./add-attachments-pdf-aspose-net/)
 このステップバイステップガイドでは、Aspose.PDF for .NET を使用して PDF ファイルに添付ファイルを効率的に追加する方法を学習します。今すぐドキュメント管理スキルを向上させましょう。
 
 ### [Aspose.PDF .NET を使用して PDF に添付ファイルを追加する方法: 開発者向け完全ガイド](./add-attachments-aspose-pdf-net/)

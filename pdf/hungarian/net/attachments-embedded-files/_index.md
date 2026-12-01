@@ -26,7 +26,6 @@ Ismerje meg, hogyan kinyerhet hatékonyan beágyazott fájlokat egy PDF portfól
 ### [Hogyan adhatunk mellékleteket PDF fájlokhoz az Aspose.PDF for .NET használatával?](./aspose-pdf-net-add-attachments-pdf/)
 Ismerje meg, hogyan adhat hozzá mellékleteket PDF-dokumentumaihoz az Aspose.PDF for .NET segítségével. Ez az útmutató lépésről lépésre bemutatja, hogyan javíthatja PDF-fájljait külső fájlokkal.
 
-### [Hogyan adhatunk mellékleteket PDF fájlokhoz az Aspose.PDF for .NET használatával C#-ban](./add-attachments-pdf-aspose-net/)
 Tanulja meg, hogyan adhat hatékonyan mellékleteket PDF fájlokhoz az Aspose.PDF for .NET használatával ezzel a lépésről lépésre szóló útmutatóval. Fejlessze dokumentumkezelési készségeit még ma.
 
 ### [Hogyan adhatunk mellékleteket PDF-ekhez az Aspose.PDF .NET használatával: Teljes körű útmutató fejlesztőknek](./add-attachments-aspose-pdf-net/)
