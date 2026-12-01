@@ -29,7 +29,6 @@ Tìm hiểu cách thêm tệp đính kèm vào tài liệu PDF của bạn bằn
 ### [Cách thêm tệp đính kèm vào tệp PDF bằng Aspose.PDF cho .NET trong C#](./add-attachments-pdf-aspose-net/)
 Tìm hiểu cách thêm tệp đính kèm vào tệp PDF hiệu quả bằng Aspose.PDF cho .NET với hướng dẫn từng bước này. Nâng cao kỹ năng quản lý tài liệu của bạn ngay hôm nay.
 
-### [Cách Thêm Tệp Đính Kèm Vào PDF Sử Dụng Aspose.PDF .NET: Hướng Dẫn Hoàn Chỉnh Cho Nhà Phát Triển](./add-attachments-aspose-pdf-net/)
 Tìm hiểu cách dễ dàng thêm tệp đính kèm vào tệp PDF của bạn bằng Aspose.PDF .NET. Hướng dẫn từng bước này bao gồm cài đặt, triển khai và ứng dụng thực tế.
 
 ### [Cách trích xuất tệp từ kho lưu trữ ZIP được bảo vệ bằng mật khẩu trong Aspose.PDF cho .NET](./extract-file-from-password-protected-zip-aspose-pdf-net/)

@@ -274,7 +274,6 @@ Boldog kódolást, és legyenek a PDF‑jeid mindig úgy renderelve, ahogy elké
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API funkciók elsajátításában és alternatív implementációs megközelítések felfedezésében a saját projektjeidben.
 
-- [Hogyan adjunk hozzá csatolmányokat PDF‑ekhez az Aspose.PDF .NET‑tel: Teljes útmutató fejlesztőknek](/pdf/english/net/attachments-embedded-files/add-attachments-aspose-pdf-net/)
 - [Hogyan adjunk képmászkát PDF‑hez az Aspose.PDF for .NET‑tel: Átfogó útmutató](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Hogyan adjunk szöveges bélyeget PDF‑hez az Aspose.PDF .NET‑tel: Részletes útmutató](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 

@@ -272,7 +272,6 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.PDF .NET을 사용하여 PDF에 첨부 파일 추가하기: 개발자를 위한 완전 가이드](/pdf/english/net/attachments-embedded-files/add-attachments-aspose-pdf-net/)
 - [Aspose.PDF for .NET을 사용하여 PDF에 이미지 스탬프 추가하기: 종합 가이드](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Aspose.PDF .NET을 사용하여 PDF에 텍스트 스탬프 추가하기: 종합 가이드](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 

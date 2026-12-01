@@ -272,7 +272,6 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर्स को मास्टर कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [Aspose.PDF .NET के साथ PDFs में अटैचमेंट कैसे जोड़ें: डेवलपर्स के लिए पूर्ण गाइड](/pdf/english/net/attachments-embedded-files/add-attachments-aspose-pdf-net/)
 - [Aspose.PDF for .NET के साथ PDF में इमेज़ स्टैम्प कैसे जोड़ें: व्यापक गाइड](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Aspose.PDF .NET के साथ PDF में टेक्स्ट स्टैम्प कैसे जोड़ें: व्यापक गाइड](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 

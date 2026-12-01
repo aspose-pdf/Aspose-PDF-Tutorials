@@ -273,7 +273,6 @@ Buon coding, e che i tuoi PDF vengano sempre renderizzati esattamente come li im
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Come aggiungere allegati ai PDF usando Aspose.PDF .NET: Guida completa per sviluppatori](/pdf/english/net/attachments-embedded-files/add-attachments-aspose-pdf-net/)
 - [Come aggiungere un timbro immagine a un PDF usando Aspose.PDF per .NET: Guida completa](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Come aggiungere un timbro di testo a un PDF usando Aspose.PDF .NET: Guida completa](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 

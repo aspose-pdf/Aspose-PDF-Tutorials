@@ -29,7 +29,6 @@ Pelajari cara menambahkan lampiran ke dokumen PDF Anda menggunakan Aspose.PDF un
 ### [Cara Menambahkan Lampiran ke File PDF Menggunakan Aspose.PDF untuk .NET di C#](./add-attachments-pdf-aspose-net/)
 Pelajari cara menambahkan lampiran ke berkas PDF secara efisien menggunakan Aspose.PDF for .NET dengan panduan langkah demi langkah ini. Tingkatkan keterampilan manajemen dokumen Anda hari ini.
 
-### [Cara Menambahkan Lampiran ke PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap untuk Pengembang](./add-attachments-aspose-pdf-net/)
 Pelajari cara menambahkan lampiran ke PDF Anda dengan mudah menggunakan Aspose.PDF .NET. Panduan langkah demi langkah ini mencakup instalasi, implementasi, dan aplikasi praktis.
 
 ### [Cara Mengekstrak File dari Arsip ZIP yang Dilindungi Kata Sandi di Aspose.PDF untuk .NET](./extract-file-from-password-protected-zip-aspose-pdf-net/)
