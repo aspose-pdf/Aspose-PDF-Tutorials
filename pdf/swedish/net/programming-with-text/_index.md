@@ -43,6 +43,7 @@ Aspose.PDFs handledningar "Programmering med text" för .NET erbjuder ett omfatt
 | [Hämta textbredd dynamiskt](./get-width-of-text-dynamically/) | Lär dig att dynamiskt mäta textbredder med Aspose.PDF för .NET i den här omfattande steg-för-steg-handledningen som är skräddarsydd för utvecklare. |
 | [Generera PDF‑sammanfattning med Aspose.Pdf.AI och OpenAI](./generate-pdf-summary-with-aspose-pdf-ai-and-openai/) | Lär dig skapa en PDF‑sammanfattning med Aspose.Pdf.AI och OpenAI i .NET. |
 | [Hur man skapar OpenAI-klient och genererar en PDF‑sammanfattning i C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/) | Lär dig skapa en OpenAI‑klient och generera en PDF‑sammanfattning med Aspose.PDF för .NET i C#. |
+| [Hur man skapar OpenAI-klient och sammanfattar PDF med AI](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | Lär dig skapa en OpenAI-klient och sammanfatta en PDF med AI i C# med Aspose.PDF. |
 | [Hur man genererar sammanfattning från en PDF med Aspose.Pdf.AI](./how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/) | Lär dig skapa en PDF‑sammanfattning med Aspose.Pdf.AI i .NET. |
 | [Dolt textblock i PDF-fil](./hidden-text-block/) | Skapa interaktiva PDF-filer med dolda textblock med Aspose.PDF för .NET. Den här handledningen ger en steg-för-steg-guide för att förbättra dina dokument. |
 | [Markera tecken i PDF-fil](./highlight-character-in-pdf/) | Lär dig att markera tecken i en PDF med Aspose.PDF för .NET i den här omfattande steg-för-steg-guiden. |

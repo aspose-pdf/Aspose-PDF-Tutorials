@@ -78,6 +78,7 @@ Výukové programy „Programování s textem“ pro .NET od Aspose.PDF nabízej
 | [Přidat Batesovo číslování do PDF pomocí Aspose.PDF v C#](./add-bates-numbering-to-pdf-using-aspose-pdf-in-c/) | Naučte se přidávat Batesova čísla do PDF souborů pomocí Aspose.PDF v C# s podrobným návodem a ukázkami kódu. |  
 | [Jak přidat text do PDF pomocí Aspose.PDF v C#](./how-to-add-text-pdf-with-aspose-pdf-in-c/) | Naučte se přidávat text do PDF souborů pomocí Aspose.PDF v jazyce C# s praktickými ukázkami kódu. |  
 | [Jak vytvořit klienta OpenAI a generovat souhrn PDF v C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/) | Naučte se vytvořit klienta OpenAI a generovat souhrn PDF pomocí Aspose.PDF pro .NET v C#. |
+| [Jak vytvořit klienta OpenAI a shrnout PDF pomocí AI](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | Naučte se vytvořit klienta OpenAI a generovat souhrn PDF pomocí AI s Aspose.PDF pro .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
