@@ -219,7 +219,6 @@ Master Aspose.PDF για .NET για απρόσκοπτη μετατροπή δ�
 ### [Αποθήκευση PDF χωρίς εικόνες – Μετατροπή PDF σε HTML με το Aspose](./save-pdf-without-images-convert-pdf-to-html-with-aspose/)
 Μάθετε πώς να αποθηκεύετε PDF χωρίς εικόνες και να το μετατρέπετε σε HTML χρησιμοποιώντας το Aspose.PDF για .NET.
 
-### [Μετατροπή σελίδας PDF σε PNG – Πλήρης οδηγός Aspose.PDF](./convert-pdf-page-to-png-complete-aspose-pdf-guide/)
 Μάθετε πώς να μετατρέψετε μια σελίδα PDF σε PNG χρησιμοποιώντας το Aspose.PDF για .NET με βήμα‑βήμα παραδείγματα κώδικα.
 
 ### [Πώς να αποδώσετε σελίδες PDF ως PNG εικόνες – πλήρης οδηγός Aspose.PDF](./how-to-render-pdf-pages-as-png-images-complete-aspose-pdf-gu/)

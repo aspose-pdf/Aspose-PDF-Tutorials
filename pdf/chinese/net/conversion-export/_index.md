@@ -101,7 +101,6 @@ Aspose-PDF Net 代码教程
 学习如何使用 Aspose.PDF for .NET 在 C# 中将 PDF 文件高效转换为 PNG 图像，包含完整代码示例和最佳实践。
 ### [使用 Aspose 将 PDF 渲染为 PNG 的完整指南](./how-to-render-pdf-to-png-with-aspose-complete-guide/)
 学习如何使用 Aspose 将 PDF 文件高效渲染为高质量 PNG 图像的完整步骤和代码示例。
-### [将 PDF 页面转换为 PNG – 完整 Aspose.PDF 指南](./convert-pdf-page-to-png-complete-aspose-pdf-guide/)
 了解如何使用 Aspose.PDF for .NET 将 PDF 页面高效转换为 PNG 图像，保持清晰度并支持自定义设置。
 
 ### [使用 Aspose.PDF for .NET 将 PDF 转换为 PPTX：分步指南](./convert-pdf-to-pptx-aspose-dotnet-guide/)

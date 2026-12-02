@@ -107,7 +107,6 @@ Aprenda a exportar a primeira página de um PDF como PNG com 300 DPI usando As
 Aprenda a renderizar PDFs como imagens PNG de alta qualidade usando Aspose, com exemplos de código detalhados.
 ### [Converter docx para png em C# – Guia Completo](./convert-docx-to-png-in-c-complete-guide/)
 Aprenda a converter documentos DOCX em imagens PNG usando C# e Aspose.PDF, com exemplos passo a passo e dicas de otimização.
-### [Converter página PDF para PNG – Guia completo Aspose.PDF](./convert-pdf-page-to-png-complete-aspose-pdf-guide/)
 Aprenda a converter páginas individuais de PDFs em imagens PNG de alta qualidade usando Aspose.PDF para .NET com este guia passo a passo.
 
 ### [Converter PDF para PPTX com Aspose.PDF para .NET: Guia passo a passo](./convert-pdf-to-pptx-aspose-dotnet-guide/)

@@ -45,7 +45,6 @@ Pelajari cara mengonversi halaman PDF menjadi gambar PNG berkualitas tinggi meng
 
 ### [Aspose PDF ke PNG – Ekspor Halaman Pertama pada 300 DPI](./aspose-pdf-to-png-export-first-page-at-300-dpi/)
 Pelajari cara mengekspor halaman pertama PDF menjadi gambar PNG dengan resolusi 300 DPI menggunakan Aspose.PDF untuk .NET.
-### [Mengonversi Halaman PDF ke PNG – Panduan Lengkap Aspose.PDF](./convert-pdf-page-to-png-complete-aspose-pdf-guide/)
 Pelajari cara mengonversi halaman PDF menjadi gambar PNG dengan Aspose.PDF untuk .NET melalui contoh kode lengkap.
 
 ### [Konversi PDF ke BMP Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah](./convert-pdf-to-bmp-aspose-pdf-net/)
