@@ -252,7 +252,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET den Export von Bildern beim Konve
 ### [PDF-zu-HTML-Konvertierung mit Aspose.PDF für .NET](./pdf-to-html-conversion-aspose-dot-net/)
 Ein Code-Tutorial für Aspose.PDF Net
 
-### [Convert PDF to HTML in C# – Quick Guide with Aspose.PDF](./convert-pdf-to-html-in-c-quick-guide-with-aspose-pdf/)
 Erfahren Sie, wie Sie PDFs schnell und einfach mit Aspose.PDF in C# in HTML konvertieren.
 
 

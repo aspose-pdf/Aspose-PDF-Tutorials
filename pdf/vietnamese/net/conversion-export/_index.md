@@ -248,7 +248,6 @@ Hướng dẫn mã cho Aspose.PDF Net
 ### [Chuyển đổi PDF sang HTML với URL hình ảnh tùy chỉnh bằng Aspose.PDF .NET: Hướng dẫn toàn diện](./convert-pdf-html-custom-image-urls-aspose-pdf-net/)
 Tìm hiểu cách chuyển đổi tài liệu PDF sang định dạng HTML bằng Aspose.PDF cho .NET, bao gồm tùy chỉnh URL hình ảnh và triển khai chiến lược tiết kiệm tài nguyên phù hợp.
 
-### [Chuyển đổi PDF sang HTML trong C# – Hướng dẫn nhanh với Aspose.Pdf](./convert-pdf-to-html-in-c-quick-guide-with-aspose-pdf/)
 Hướng dẫn nhanh cách chuyển PDF sang HTML trong C# sử dụng Aspose.Pdf, bao gồm các bước cài đặt và mã mẫu.
 
 Hướng dẫn lập trình chi tiết để chuyển đổi PDF sang HTML trong C# bằng Aspose.PDF, bao gồm cấu hình nâng cao và ví dụ mã đầy đủ.
