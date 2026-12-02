@@ -36,7 +36,6 @@ Naučte se převádět PDF do HTML a ověřovat digitální podpisy pomocí Aspo
 ### [Převod PDF do HTML v C# – Kompletní průvodce krok za krokem](./convert-pdf-to-html-in-c-full-step-by-step-guide/)
 Naučte se převádět PDF do HTML v C# pomocí podrobného krok‑za‑krokem průvodce.
 
-### [Převod PDF do HTML v C# – kompletní programovací průvodce](./convert-pdf-to-html-in-c-complete-programming-guide/)
 Kompletní průvodce převodem PDF do HTML v C# s podrobnými ukázkami kódu a tipy pro optimalizaci.
 ### [Komplexní průvodce: Převod PDF do TIFF pomocí Aspose.PDF .NET pro bezproblémovou konverzi dokumentů](./convert-pdf-to-tiff-aspose-dotnet-guide/)
 Naučte se, jak efektivně převádět soubory PDF do vysoce kvalitních obrázků TIFF pomocí Aspose.PDF pro .NET. Postupujte podle tohoto podrobného návodu a vylepšete si pracovní postup zpracování dokumentů.

@@ -269,7 +269,6 @@
 ### [حفظ ملف PDF كـ HTML وتحويله إلى PDF/X‑4 باستخدام Aspose.PDF في C#](./save-pdf-as-html-and-convert-to-pdf-x-4-with-aspose-pdf-in-c/)
 تعلم كيفية حفظ PDF كملف HTML ثم تحويله إلى صيغة PDF/X‑4 باستخدام Aspose.PDF في C#.
 
-### [تحويل PDF إلى HTML في C# – دليل برمجة كامل](./convert-pdf-to-html-in-c-complete-programming-guide/)
 
 ### [كيفية حفظ PDF كـ HTML في C# مع الحفاظ على المتجهات](./how-to-save-pdf-as-html-in-c-while-preserving-vectors/)
 
