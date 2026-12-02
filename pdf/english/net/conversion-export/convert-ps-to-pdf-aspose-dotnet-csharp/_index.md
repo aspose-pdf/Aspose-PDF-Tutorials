@@ -89,7 +89,7 @@ This section will guide you through converting PS files to PDFs using Aspose.PDF
 **Implementation Steps**:
 1. **Set Up the Data Directory**
    ```csharp
-   string dataDir = RunExamples.GetDataDir_AsposePdf_DocumentConversion();
+   string dataDir = "YOUR DOCUMENT DIRECTORY";
    ```
 2. **Create Load Options**
    ```csharp
