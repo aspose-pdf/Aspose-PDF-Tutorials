@@ -34,11 +34,11 @@ Ready to transform your PDF handling skills? Let's dive into the prerequisites y
 Before we begin, ensure that you have the following in place:
 
 ### Required Libraries and Versions
-- **Aspose.PDF for .NET**: Make sure you have version 21.9 or later.
+- **Aspose.PDF for .NET**: Install the latest version of the NuGet package.
 - **Development Environment**: Visual Studio installed on your machine.
 
 ### Setup Requirements
-1. **Environment Preparation**: Install .NET Core SDK compatible with your project setup.
+1. **Environment Preparation**: Install .NET SDK compatible with your project setup.
 2. **Knowledge Prerequisites**: Familiarity with C# and basic PDF manipulation concepts will be beneficial.
 
 ## Setting Up Aspose.PDF for .NET
@@ -80,7 +80,7 @@ Now, let's implement bookmark zoom functionality in your .NET application step-b
 First, load the PDF document where you want to set the bookmarks:
 ```csharp
 // Path to the documents directory.
-string dataDir = RunExamples.GetDataDir_AsposePdf_Bookmarks();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 // Open the existing document
 Document doc = new Document(dataDir + "input.pdf");
@@ -92,7 +92,7 @@ Next, create a bookmark with a custom zoom level using `XYZExplicitDestination`:
 // Initialize the bookmark item with custom zoom
 OutlineItemCollection item = new OutlineItemCollection(doc.Outlines);
 
-// Set zoom to 0 (full page view) at specific coordinates
+// Set zoom to 0 (default zoom) at specific coordinates
 XYZExplicitDestination dest = new XYZExplicitDestination(2, 100, 100, 0);
 item.Action = new GoToAction(dest);
 
@@ -139,7 +139,7 @@ Congratulations! You've now mastered the art of setting bookmark zoom levels usi
 2. **Can I set different zoom levels for multiple bookmarks?**
    - Yes, create separate `OutlineItemCollection` objects with distinct `XYZExplicitDestination` settings.
 3. **What does the '0' parameter in XYZExplicitDestination signify?**
-   - It represents full page view (zoom level 0).
+   - A zoom factor of `0` indicates the default zoom level for the page.
 4. **Is it possible to apply this feature to newly created PDFs?**
    - Absolutely! You can add bookmarks and set zoom levels during the creation process.
 5. **Where can I find more advanced features of Aspose.PDF?**
