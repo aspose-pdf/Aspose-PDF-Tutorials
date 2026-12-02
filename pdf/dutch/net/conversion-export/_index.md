@@ -110,7 +110,6 @@ Leer hoe u een PDF opslaat als PNG en vervolgens converteert naar PDF/X‑1a met
 ### [Hoe PDF naar PNG te renderen in C# – Complete gids](./how-to-render-pdf-to-png-in-c-complete-guide/)
 Leer stap voor stap hoe u PDF-bestanden rendert naar PNG-afbeeldingen met C# en Aspose.PDF.
 
-### [Hoe PDF naar PNG renderen met Aspose – Complete gids](./how-to-render-pdf-to-png-with-aspose-complete-guide/)
 Leer hoe u PDF-bestanden naar PNG-afbeeldingen rendert met Aspose, inclusief codevoorbeelden en optimalisatietips.
 
 ### [PDF naar PPTX converteren met Aspose.PDF voor .NET: Stapsgewijze handleiding](./convert-pdf-to-pptx-aspose-dotnet-guide/)

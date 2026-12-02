@@ -220,7 +220,6 @@ Pelajari cara menyimpan PDF menjadi HTML menggunakan Aspose.Pdf dengan contoh ko
 ### [Konversi PDF ke PNG dengan Aspose.PDF .NET: Panduan Lengkap](./convert-pdf-to-png-aspose-net/)
 Pelajari cara mengonversi file PDF menjadi gambar PNG berkualitas tinggi menggunakan Aspose.PDF untuk .NET. Ikuti panduan langkah demi langkah ini untuk mengotomatiskan proses konversi secara efisien.
 
-### [Cara Merender PDF ke PNG dengan Aspose – Panduan Lengkap](./how-to-render-pdf-to-png-with-aspose-complete-guide/)
 Pelajari cara merender file PDF menjadi gambar PNG berkualitas tinggi menggunakan Aspose.PDF dalam .NET dengan contoh kode lengkap.
 
 ### [Cara Mengekspor PDF ke HTML dalam C# – Panduan Lengkap Aspose](./how-to-export-pdf-to-html-in-c-complete-aspose-guide/)

@@ -73,7 +73,6 @@ Master Aspose.PDF για .NET για απρόσκοπτη μετατροπή δ�
 ### [Πώς να αποδώσετε PDF σε PNG με C# – Πλήρης οδηγός](./how-to-render-pdf-to-png-in-c-complete-guide/)
 Μάθετε πώς να μετατρέψετε αρχεία PDF σε εικόνες PNG υψηλής ποιότητας χρησιμοποιώντας C# και Aspose.PDF .NET.
 Μάθετε πώς να εξάγετε την πρώτη σελίδα ενός PDF σε εικόνα PNG με ανάλυση 300 DPI χρησιμοποιώντας το Aspose.PDF για .NET.
-### [Πώς να αποδώσετε PDF σε PNG με το Aspose – Πλήρης Οδηγός](./how-to-render-pdf-to-png-with-aspose-complete-guide/)
 Μάθετε πώς να αποδίδετε αρχεία PDF σε εικόνες PNG υψηλής ποιότητας χρησιμοποιώντας το Aspose, με βήμα‑βήμα οδηγίες.
 
 ### [Μετατροπή PDF σε PPTX με το Aspose.PDF για .NET: Οδηγός βήμα προς βήμα](./convert-pdf-to-pptx-aspose-dotnet-guide/)
