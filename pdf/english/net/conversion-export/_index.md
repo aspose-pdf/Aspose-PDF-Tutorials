@@ -134,7 +134,6 @@ Learn how to save a PDF as PNG and then convert it to PDF/X‑1a format using As
 
 Learn how to convert PDF documents to high‑quality PNG images using Aspose.PDF for .NET with detailed C# code examples.
 
-### [How to Render PDF to PNG in C# – Complete Guide]({{< relref "how-to-render-pdf-to-png-in-c-complete-guide.md" >}})
 Learn how to render PDF pages to high‑quality PNG images in C# using Aspose.PDF, with detailed code examples and performance tips.
 
 ### [Convert PDF to PPTX with Aspose.PDF for .NET: Step‑By‑Step Guide]({{< relref "convert-pdf-to-pptx-aspose-dotnet-guide.md" >}})
