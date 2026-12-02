@@ -280,7 +280,6 @@ Tìm hiểu cách chuyển đổi tài liệu PDF sang hình ảnh TIFF bằng A
 
 ### [Xuất PDF sang HTML trong C# – Hướng dẫn đầy đủ Aspose](./how-to-export-pdf-to-html-in-c-complete-aspose-guide/)
 
-### [Chuyển đổi PDF sang HTML và Xác minh Chữ ký PDF – Hướng dẫn đầy đủ Aspose .NET](./convert-pdf-to-html-and-verify-pdf-signature-full-aspose-net/)
 Hướng dẫn chi tiết cách chuyển PDF sang HTML và kiểm tra chữ ký PDF bằng Aspose.PDF cho .NET, bao gồm mã mẫu và các bước thực hiện.
 ### [Chuyển đổi docx sang html trong C# – Hướng dẫn lập trình đầy đủ](./convert-docx-to-html-in-c-complete-programming-guide/)
 Hướng dẫn đầy đủ cách chuyển đổi tệp DOCX sang HTML bằng C# với Aspose.PDF.

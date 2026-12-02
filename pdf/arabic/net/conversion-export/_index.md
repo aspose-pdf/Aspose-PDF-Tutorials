@@ -235,7 +235,6 @@
 ### [تحويل PDF إلى HTML باستخدام Aspose.PDF .NET](./pdf-to-html-conversion-aspose-dot-net/)
 برنامج تعليمي لبرمجة Aspose.PDF Net
 
-### [تحويل PDF إلى HTML وتحويل PDF إلى HTML والتحقق من توقيع PDF – دليل Aspose .NET الكامل](./convert-pdf-to-html-and-verify-pdf-signature-full-aspose-net/)
 تعلم كيفية تحويل PDF إلى HTML والتحقق من توقيعه الرقمي باستخدام Aspose.PDF لـ .NET في دليل شامل خطوة بخطوة.
 ### [كيفية حفظ HTML من PDF – دليل خطوة بخطوة](./how-to-save-html-from-pdf-step-by-step-guide/)
 تعلم كيفية استخراج وحفظ محتوى HTML من ملفات PDF باستخدام Aspose.PDF لـ .NET خطوة بخطوة.

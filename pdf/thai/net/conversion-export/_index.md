@@ -254,7 +254,6 @@
 ### [การแปลง PDFเป็น HTMLด้วย Aspose.PDF สำหรับ .NET](./pdf-to-html-conversion-aspose-dot-net/)
 บทช่วยสอนเกี่ยวกับโค้ดสำหรับ Aspose.PDF Net
 
-### [แปลง PDF เป็น HTML และตรวจสอบลายเซ็น PDF – คู่มือเต็ม Aspose .NET](./convert-pdf-to-html-and-verify-pdf-signature-full-aspose-net/)
 เรียนรู้วิธีแปลง PDF เป็น HTML และตรวจสอบลายเซ็น PDF อย่างละเอียดด้วย Aspose.PDF สำหรับ .NET
 
 ### [การแปลง PDFเป็น TIFFใน .NETโดยใช้ Aspose.PDF: คำแนะนำทีละขั้นตอน](./pdf-to-tiff-conversion-aspose-pdf-net/)

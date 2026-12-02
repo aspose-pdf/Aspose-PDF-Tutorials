@@ -187,7 +187,6 @@ Tutorial kode untuk Aspose.PDF Net
 
 ### [Simpan PDF sebagai HTML dengan Aspose.PDF – Panduan Cepat C#](./save-pdf-as-html-with-aspose-pdf-quick-c-guide/)
 Pelajari cara menyimpan PDF menjadi HTML secara cepat menggunakan Aspose.PDF dengan contoh kode C#.
-### [Mengonversi PDF ke HTML dan Memverifikasi Tanda Tangan PDF – Panduan Lengkap Aspose .NET](./convert-pdf-to-html-and-verify-pdf-signature-full-aspose-net/)
 Panduan lengkap untuk mengonversi PDF ke HTML dan memverifikasi tanda tangan PDF menggunakan Aspose.PDF untuk .NET.
 ### [Cara Menyimpan HTML dari PDF – Panduan Langkah demi Langkah](./how-to-save-html-from-pdf-step-by-step-guide/)
 Pelajari cara mengekstrak dan menyimpan konten HTML dari file PDF menggunakan Aspose.PDF untuk .NET dengan contoh kode langkah demi langkah.
