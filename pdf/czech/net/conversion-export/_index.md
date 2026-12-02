@@ -135,7 +135,6 @@ Naučte se, jak efektivně exportovat data z aplikací do PDF pomocí Aspose.PDF
 ### [Export anotací PDF pomocí Aspose.PDF .NET: Komplexní průvodce](./export-annotations-aspose-pdf-net/)
 Naučte se, jak efektivně exportovat anotace z PDF souborů pomocí Aspose.PDF .NET. Tato příručka se zabývá nastavením, implementací a osvědčenými postupy.
 
-### [Jak exportovat DOCX – krok za krokem průvodce pro vývojáře C#](./how-to-export-docx-step-by-step-guide-for-c-developers/)
 Naučte se exportovat soubory DOCX pomocí Aspose.PDF pro .NET s podrobnými příklady v C#.
 
 ### [Export PDF dat do XML pomocí Aspose.PDF pro .NET: Podrobný návod](./export-pdf-data-to-xml-aspose-dotnet-guide/)

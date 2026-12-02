@@ -317,7 +317,6 @@ Learn how to convert PDF documents to TIFF images using Aspose.PDF for .NET. Mas
 ### [How to Save PDF with Aspose – Step‑By‑Step Guide]({{< relref "how-to-save-pdf-with-aspose-step-by-step-guide.md" >}})
 Learn how to save PDF documents using Aspose.PDF for .NET with a detailed step‑by‑step guide and sample C# code.
 Learn how to export the first page of a PDF as a PNG image at 300 DPI using Aspose.PDF for .NET.
-### [How to Export DOCX – Step‑by‑Step Guide for C# Developers](./how-to-export-docx-step-by-step-guide-for-c-developers/)
 Learn how to export DOCX files using Aspose.PDF for .NET with detailed C# code examples.
 ### [convert docx to html in c# – complete programming guide](./convert-docx-to-html-in-c-complete-programming-guide/)
 Learn how to convert DOCX files to HTML using Aspose.PDF for .NET with C# code examples and step-by-step instructions.
