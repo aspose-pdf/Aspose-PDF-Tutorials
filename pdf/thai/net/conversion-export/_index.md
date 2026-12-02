@@ -103,7 +103,6 @@
 เรียนรู้วิธีแปลงไฟล์ PDF เป็นรูปภาพ PNG อย่างละเอียดด้วย C# และ Aspose.PDF .NET ในขั้นตอนที่ชัดเจน
 ### [วิธีเรนเดอร์ PDF เป็น PNG ใน C# – คู่มือฉบับสมบูรณ์](./how-to-render-pdf-to-png-in-c-complete-guide/)
 เรียนรู้วิธีเรนเดอร์ไฟล์ PDF เป็นภาพ PNG ด้วย C# อย่างละเอียดโดยใช้ Aspose.PDF .NET
-### [Aspose PDF เป็น PNG – ส่งออกหน้าหนึ่งแรกที่ 300 DPI](./aspose-pdf-to-png-export-first-page-at-300-dpi/)
 เรียนรู้วิธีส่งออกหน้าหนึ่งแรกของไฟล์ PDF เป็นภาพ PNG ความละเอียด 300 DPI ด้วย Aspose.PDF สำหรับ .NET
 ### [วิธีเรนเดอร์ PDF เป็น PNG ด้วย Aspose – คู่มือฉบับสมบูรณ์](./how-to-render-pdf-to-png-with-aspose-complete-guide/)
 เรียนรู้วิธีแปลง PDF เป็นภาพ PNG คุณภาพสูงโดยใช้ Aspose อย่างละเอียดในคู่มือฉบับสมบูรณ์นี้
