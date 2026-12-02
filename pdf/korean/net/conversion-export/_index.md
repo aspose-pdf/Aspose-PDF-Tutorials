@@ -102,7 +102,6 @@ Aspose.PDF for .NET을 사용하여 PDF 문서를 HTML 형식으로 변환하는
 
 ### [PDF에서 HTML을 저장하는 방법 – 단계별 가이드](./how-to-save-html-from-pdf-step-by-step-guide/)
 Aspose.PDF for .NET을 사용하여 PDF에서 HTML을 추출하고 저장하는 방법을 단계별로 안내합니다.
-### [C#에서 PDF를 HTML로 변환하기 – 전체 단계별 가이드](./convert-pdf-to-html-in-c-full-step-by-step-guide/)
 Aspose.PDF for .NET을 사용하여 C#에서 PDF를 HTML로 변환하는 전체 단계별 가이드를 확인하세요.
 
 ### [Aspose.PDF .NET을 사용하여 PDF를 PNG로 변환: 선명한 텍스트 렌더링을 위한 글꼴 힌팅 향상](./convert-pdf-png-aspose-net-font-hinting/)

@@ -329,7 +329,6 @@ Learn how to convert DOCX files to HTML using Aspose.PDF for .NET with C# code e
 
 
 
-### [Convert PDF to HTML in C# – Full Step‑By‑Step Guide]({{< relref "convert-pdf-to-html-in-c-full-step-by-step-guide.md" >}})
 Learn how to convert PDF documents to HTML using Aspose.PDF for .NET with a complete C# step‑by‑step guide.
 
 ### [Convert DOCX to PNG in C# – Complete Guide]({{< relref "convert-docx-to-png-in-c-complete-guide.md" >}})
