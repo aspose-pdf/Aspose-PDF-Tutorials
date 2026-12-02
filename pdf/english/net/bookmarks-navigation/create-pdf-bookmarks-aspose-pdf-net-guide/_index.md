@@ -76,7 +76,7 @@ This section will walk you through creating PDF bookmarks using Aspose.PDF .NET.
 First, initialize a `PdfBookmarkEditor` object and bind your PDF document:
 ```csharp
 // Path to the documents directory.
-string dataDir = RunExamples.GetDataDir_AsposePdfFacades_Bookmarks();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 // Open the document
 PdfBookmarkEditor bookmarkEditor = new PdfBookmarkEditor();
@@ -89,12 +89,13 @@ bookmarkEditor.BindPdf(dataDir + "CreateBookmarks-PagesProperties.pdf");
 ### Step 2: Create Bookmarks
 Now, let's add bookmarks to all pages of the document:
 ```csharp
-// Create bookmarks for all pages with specific color and settings
-bookmarkEditor.CreateBookmarks(System.Drawing.Color.Green, true, true);
+using Aspose.Pdf.Facades;
+
+// Create bookmarks for all pages using default settings
+bookmarkEditor.CreateBookmarks();
 ```
-**Parameters Explained:**
-- `Color`: Sets the bookmark text color.
-- The two booleans control whether to add bookmarks at the start/end of each page.
+**Explanation:**
+- `CreateBookmarks()` generates a bookmark for each page in the PDF using the default settings.
 
 ### Step 3: Save Your Updated PDF
 Finally, save your changes back to a new file:
@@ -131,7 +132,7 @@ Ready to try it out? Head over to [Aspose's documentation](https://reference.asp
 1. **What is the primary purpose of using Aspose.PDF .NET for bookmarks?**
    - To programmatically add, edit, or manage PDF bookmarks efficiently in a .NET environment.
 2. **Can I customize bookmark colors and styles?**
-   - Yes, you can specify colors and other properties when creating bookmarks.
+   - Yes, after creating bookmarks you can modify their appearance (e.g., title color) by accessing the document’s outline collection.
 3. **Is it possible to create nested bookmarks with Aspose.PDF?**
    - Absolutely! You can structure your bookmarks hierarchically for better navigation.
 4. **How do I handle errors during PDF processing?**
