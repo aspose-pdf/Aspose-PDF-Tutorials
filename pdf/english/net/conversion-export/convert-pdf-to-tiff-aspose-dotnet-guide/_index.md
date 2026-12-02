@@ -89,7 +89,7 @@ Start by creating a `PdfConverter` object. This class handles converting PDF fil
 
 ```csharp
 // ExStart:InitializeObjects
-string dataDir = RunExamples.GetDataDir_AsposePdfFacades_Images();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 PdfConverter pdfConverter = new PdfConverter();
 Aspose.Pdf.Devices.Resolution resolution = new Aspose.Pdf.Devices.Resolution(300);
 pdfConverter.Resolution = resolution;
@@ -132,7 +132,7 @@ pdfConverter.Close();
 ```
 
 **Explanation:**  
-Closing the converter releases any resources it has been using, preventing memory leaks.
+Closing the converter releases any resources it has been using.
 
 ## Practical Applications
 Here are some real-world scenarios where converting PDF to TIFF can be beneficial:
@@ -152,19 +152,19 @@ In this tutorial, you've learned how to convert PDF documents into TIFF images u
 As a next step, experiment with different configurations or explore other features of the Aspose.PDF library. For more detailed information, refer to the [official documentation](https://reference.aspose.com/pdf/net/).
 
 ## FAQ Section
-**Q: Can I convert multi-page PDFs into a single TIFF file?**
+**Q: Can I convert multi-page PDFs into a single TIFF file?**  
 A: Yes, configure `SaveAsTIFF` method parameters to handle multiple pages.
 
-**Q: How do I handle large documents without running out of memory?**
+**Q: How do I handle large documents without running out of memory?**  
 A: Consider processing the document in smaller chunks and optimizing resource usage.
 
-**Q: What if my PDF contains images with different color profiles?**
+**Q: What if my PDF contains images with different color profiles?**  
 A: Ensure your TIFF settings accommodate these variations to maintain image fidelity.
 
-**Q: Can I automate this process for bulk conversion?**
+**Q: Can I automate this process for bulk conversion?**  
 A: Yes, integrate the code into a script or application that processes multiple files in sequence.
 
-**Q: Are there any limitations with Aspose.PDF's free trial?**
+**Q: Are there any limitations with Aspose.PDF's free trial?**  
 A: The trial version may impose watermarks on output files and limit usage time.
 
 ## Resources
