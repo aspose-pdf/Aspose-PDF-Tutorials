@@ -101,7 +101,7 @@ To convert a PDF page to TIFF, configure resolution settings and TIFF-specific p
 
 #### Define the Path and Open Document
 ```csharp
-string dataDir = RunExamples.GetDataDir_AsposePdf_Images();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 Document pdfDocument = new Document(dataDir + "PageToTIFF.pdf");
 ```
 
