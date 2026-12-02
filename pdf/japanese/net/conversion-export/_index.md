@@ -58,7 +58,6 @@ Aspose.PDF for .NET を使用して PDF を PNG 画像として保存し、PDF/X
 ### [Aspose PDF を PNG に変換 – 300 DPI で最初のページをエクスポート](./aspose-pdf-to-png-export-first-page-at-300-dpi/)
 Aspose.PDF for .NET を使用して、PDF の最初のページを 300 DPI の PNG 画像としてエクスポートする方法を学びます。
 C# と Aspose.PDF for .NET を使用して、PDF を高品質な PNG 画像に変換する手順を詳しく解説します。
-### [PDF ページを PNG 画像としてレンダリングする方法 – 完全な Aspose.PDF ガイド](./how-to-render-pdf-pages-as-png-images-complete-aspose-pdf-gu/)
 Aspose.PDF for .NET を使用して、PDF ページを PNG 画像としてレンダリングする完全ガイドです。コード例とベストプラクティスを紹介します。
 
 ### [Aspose.PDF for .NET を使用して PDF を BMP に変換する: ステップバイステップガイド](./convert-pdf-to-bmp-aspose-pdf-net/)

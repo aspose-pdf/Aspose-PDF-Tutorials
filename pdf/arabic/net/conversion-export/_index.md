@@ -86,7 +86,6 @@
 ### [تحويل PDF إلى PNG باستخدام Aspose.PDF .NET: دليل شامل](./convert-pdf-to-png-aspose-net/)
 تحويل صفحات PDF إلى صور PNG عالية الجودة باستخدام Aspose.PDF .NET مع شرح كامل للخطوات.
 
-### [كيفية تحويل صفحات PDF إلى صور PNG – دليل Aspose.PDF الكامل](./how-to-render-pdf-pages-as-png-images-complete-aspose-pdf-gu/)
 دليل شامل يوضح كيفية تحويل صفحات ملفات PDF إلى صور PNG باستخدام مكتبة Aspose.PDF في .NET.
 
 ### [تحويل PDF إلى PPTX باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](./convert-pdf-to-pptx-aspose-dotnet-guide/)

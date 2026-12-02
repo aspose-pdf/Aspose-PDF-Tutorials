@@ -67,7 +67,6 @@ Tanuld meg, hogyan konvertálhatsz PDF oldalakat kiváló minőségű PNG képek
 
 ### [PDF oldal konvertálása PNG-be – Teljes Aspose.Pdf útmutató](./convert-pdf-page-to-png-complete-aspose-pdf-guide/)
 Ismerje meg, hogyan konvertálhat egy PDF oldalt PNG képpé az Aspose.PDF .NET segítségével részletes, lépésről lépésre útmutatóval.
-### [PDF oldalak PNG képekké renderelése – teljes Aspose.PDF útmutató](./how-to-render-pdf-pages-as-png-images-complete-aspose-pdf-gu/)
 Ismerje meg, hogyan konvertálhatja a PDF oldalakat magas minőségű PNG képekké az Aspose.PDF for .NET segítségével, részletes lépésekkel.
 
 ### [PDF konvertálása BMP-vé az Aspose.PDF for .NET használatával: lépésről lépésre útmutató](./convert-pdf-to-bmp-aspose-pdf-net/)
