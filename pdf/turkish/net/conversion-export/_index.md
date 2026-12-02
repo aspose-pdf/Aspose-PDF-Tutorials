@@ -67,7 +67,6 @@ Aspose.PDF for .NET ile C# kullanarak PDF dosyalarını HTML'ye dönüştürmeyi
 ### [Resimleri Kaydetmeden Aspose.PDF Kullanarak PDF'yi .NET'te HTML'ye Dönüştürme](./convert-pdf-html-net-asposepdf-no-images/)
 Resimleri ayrı ayrı kaydetmeden Aspose.PDF for .NET kullanarak PDF dosyalarını HTML'ye nasıl dönüştüreceğinizi öğrenin. Ayrıntılı kılavuzumuzla düzen bütünlüğünü koruyun.
 
-### [Aspose PDF'ten HTML'ye: PDF'leri Dönüştürme ve Görselleri Kaldırma İçin Kapsamlı Kılavuz](./aspose-pdf-to-html-complete-guide-to-convert-pdfs-and-remove/)
 Aspose.PDF for .NET kullanarak PDF'leri HTML'ye dönüştürürken görselleri kaldırmayı öğrenin.
 
 ### [Aspose.PDF Kullanarak Özel Görüntü Yollarıyla PDF'yi .NET'te HTML'ye Dönüştürme](./convert-pdf-html-custom-image-paths-dotnet/)
