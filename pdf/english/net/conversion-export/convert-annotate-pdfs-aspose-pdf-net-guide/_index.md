@@ -155,7 +155,7 @@ using (MemoryStream ms = new MemoryStream())
                     (float)segment.Rectangle.Width,
                     (float)segment.Rectangle.Height);
                 
-                foreach (TextSegment.TextSegmentCharacterInfo characterInfo in segment.Characters)
+                foreach (var characterInfo in segment.Characters)
                 {
                     gr.DrawRectangle(Pens.Black, 
                         (float)characterInfo.Rectangle.LLX,
