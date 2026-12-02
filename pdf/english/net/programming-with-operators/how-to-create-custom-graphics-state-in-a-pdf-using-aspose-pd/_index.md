@@ -32,7 +32,7 @@ tags:
 - PDF manipulation
 - C#
 - Graphics state
-title: How to create custom graphics state in a PDF using Aspose.Pdf
+title: How to create a custom graphics state in a PDF using Aspose.Pdf for .NET
 url: /net/programming-with-operators/how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/
 ---
 
@@ -40,7 +40,7 @@ url: /net/programming-with-operators/how-to-create-custom-graphics-state-in-a-pd
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# How to create custom graphics state in a PDF using Aspose.Pdf
+# How to create a custom graphics state in a PDF using Aspose.Pdf
 
 If you need to **create custom graphics state** in a PDF, this tutorial shows the complete process with Aspose.Pdf for .NET. You will see how to edit the page’s resource dictionary, define transparency and blend mode parameters, and write the updated file back to disk.
 
@@ -144,7 +144,7 @@ If you want to see the effect immediately, add a simple rectangle that uses the 
 ```csharp
     // Optional: draw a semi‑transparent rectangle using the custom graphics state
     var pageContent = new Operator[] {
-        new SetExtGraphicsState("GS0"),          // Activate GS0
+        new SetExtGState("GS0"),          // Activate GS0
         new SetFillColor(new ColorDeviceRGB(1,0,0)), // Red fill
         new Rectangle(100, 500, 200, 100),       // x, y, width, height
         new Fill()
@@ -152,7 +152,7 @@ If you want to see the effect immediately, add a simple rectangle that uses the 
     firstPage.Contents.AddRange(pageContent);
 ```
 
-**Explanation:** `SetExtGraphicsState` inserts the `gs` operator with the name `GS0`. The subsequent rectangle is filled with 50 % opacity because of the `ca` value we defined.
+**Explanation:** `SetExtGState` inserts the `gs` operator with the name `GS0`. The subsequent rectangle is filled with 50 % opacity because of the `ca` value we defined.
 
 ## Step 7: Save the modified PDF
 
@@ -195,20 +195,20 @@ You now know how to **create custom graphics state** in a PDF with Aspose.Pdf, e
 
 * Explore other graphics state keys like `LW` (line width) or `LC` (line cap) to customize strokes further. *(secondary keyword: Aspose.Pdf ExtGState editing)*
 * Combine multiple custom states to build a library of reusable rendering profiles. *(secondary keyword: PDF graphics state dictionary)*
-* Use the `SetExtGraphicsState` operator in combination with text rendering to achieve watermark effects with controlled opacity. *(secondary keyword: PDF transparency settings)*
+* Use the `SetExtGState` operator in combination with text rendering to achieve watermark effects with controlled opacity. *(secondary keyword: PDF transparency settings)*
 * Review the Aspose.Pdf documentation on **low‑level COS manipulation** for deeper insights into PDF internals. *(secondary keyword: modify PDF resources dictionary)*
 
 Feel free to adapt the code for multi‑page documents, different opacity values, or alternative blend modes. Experimentation will reveal the full potential of custom graphics states in your PDF workflows.
 
 
-## What Should You Learn Next?
+## What should you learn next?
 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to add graphics state pdf and control transparency with Aspose.PDF](/pdf/english/net/images-graphics/how-to-add-graphics-state-pdf-and-control-transparency-with/)
-- [Add graphics state pdf with Aspose.Pdf – step‑by‑step guide](/pdf/english/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-step-by-step-guide/)
-- [How to create empty graphics state in a PDF with C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
+- [How to add graphics state PDF and control transparency with Aspose.PDF]({{< relref "pdf/english/net/images-graphics/how-to-add-graphics-state-pdf-and-control-transparency-with/_index.md" >}})
+- [Add graphics state PDF with Aspose.Pdf – step‑by‑step guide]({{< relref "pdf/english/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-step-by-step-guide/_index.md" >}})
+- [How to create empty graphics state in a PDF with C#]({{< relref "pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/_index.md" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
