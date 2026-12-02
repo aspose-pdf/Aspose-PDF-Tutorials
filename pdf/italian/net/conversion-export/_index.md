@@ -62,7 +62,6 @@ Scopri come salvare un PDF in PNG e convertirlo in PDF/X‑1a usando Aspose PDF 
 ### [Convertire docx in png in C# – Guida completa](./convert-docx-to-png-in-c-complete-guide/)
 Scopri come convertire i file DOCX in immagini PNG ad alta qualità con Aspose.PDF per .NET in C#.
 
-### [Convertire pagina PDF in PNG – Guida completa Aspose.PDF](./convert-pdf-page-to-png-complete-aspose-pdf-guide/)
 Scopri come convertire singole pagine PDF in immagini PNG di alta qualità con Aspose.PDF .NET, passo passo con esempi di codice.
 
 ### [Convertire PDF in BMP utilizzando Aspose.PDF per .NET: una guida passo passo](./convert-pdf-to-bmp-aspose-pdf-net/)

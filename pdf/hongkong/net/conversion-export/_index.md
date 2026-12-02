@@ -95,7 +95,6 @@ Aspose.PDF Net 程式碼教學
 了解如何使用 Aspose.PDF for .NET 將 PDF 首頁匯出為 300 DPI 的 PNG 圖像，提供程式碼範例與設定說明。
 ### [使用 Aspose 將 PDF 渲染為 PNG 的完整指南](./how-to-render-pdf-to-png-with-aspose-complete-guide/)
 了解如何使用 Aspose.PDF for .NET 將 PDF 渲染為高品質 PNG 圖像，並提供完整的 C# 程式碼範例。
-### [將 PDF 頁面轉換為 PNG：完整 Aspose.PDF 指南](./convert-pdf-page-to-png-complete-aspose-pdf-guide/)
 了解如何使用 Aspose.PDF for .NET 將 PDF 頁面高品質地轉換為 PNG 圖像，並掌握字體提示與最佳化設定。
 ### [如何將 PDF 頁面渲染為 PNG 圖像：完整 Aspose.PDF 指南](./how-to-render-pdf-pages-as-png-images-complete-aspose-pdf-gu/)
 了解如何使用 Aspose.PDF for .NET 將 PDF 頁面渲染為高品質 PNG 圖像的完整步驟與最佳實踐。
