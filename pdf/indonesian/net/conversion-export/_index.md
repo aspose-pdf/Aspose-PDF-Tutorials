@@ -203,7 +203,6 @@ Pelajari cara mengonversi dokumen PDF ke gambar TIFF menggunakan Aspose.PDF untu
 ### [Mengonversi PDF ke HTML dalam C# – Panduan Cepat dengan Aspose.Pdf](./convert-pdf-to-html-in-c-quick-guide-with-aspose-pdf/)
 Pelajari cara mengonversi PDF ke HTML dengan cepat menggunakan Aspose.Pdf dalam C#.
 
-### [Cara Mengekspor DOCX – Panduan Langkah demi Langkah untuk Pengembang C#](./how-to-export-docx-step-by-step-guide-for-c-developers/)
 Pelajari cara mengekspor dokumen DOCX menggunakan Aspose.PDF untuk .NET dengan contoh kode C# lengkap.
 ### [Mengonversi docx ke html dalam C# – Panduan Pemrograman Lengkap](./convert-docx-to-html-in-c-complete-programming-guide/)
 

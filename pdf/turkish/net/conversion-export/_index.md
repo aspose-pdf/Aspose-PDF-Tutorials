@@ -179,7 +179,6 @@ Aspose.PDF lisansını nasıl uygulayacağınızı ve C# kullanarak özel CSS il
 Eksik yazı tiplerini değiştirerek nasıl yöneteceğinizi öğrenin ve Aspose.PDF .NET kullanarak PDF'leri standart biçimlere dönüştürün. Tüm platformlarda uyumluluğu ve marka tutarlılığını sağlayın.
 ### [Aspose.PDF for .NET'te Font İşleme ile PDF'yi HTML'ye Dönüştürmede Ustalaşın](./optimize-pdf-to-html-font-handling-aspose-net/)
 Aspose.PDF for .NET kullanarak PDF'yi HTML'ye dönüştürmeyi nasıl optimize edeceğinizi öğrenin; verimli yazı tipi kaynak kullanımı ve sorunsuz entegrasyona odaklanın.
-### [DOCX'i Dışa Aktarma – C# Geliştiricileri için Adım‑Adım Kılavuz](./how-to-export-docx-step-by-step-guide-for-c-developers/)
 Aspose.PDF for .NET kullanarak PDF belgelerini DOCX formatına nasıl dışa aktaracağınızı C# örnekleriyle öğrenin.
 
 ### [Aspose.PDF ile PDF'yi HTML'ye Dönüştürme: Tam C# Kılavuzu](./save-pdf-as-html-with-aspose-complete-c-guide/)

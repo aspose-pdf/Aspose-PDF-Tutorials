@@ -127,7 +127,6 @@ Dowiedz się, jak konwertować złożone dokumenty PDF do edytowalnego formatu T
 ### [Konwertuj PDF do Worda za pomocą Aspose.PDF .NET: kompleksowy przewodnik](./convert-pdf-word-aspose-net/)
 Dowiedz się, jak bezproblemowo konwertować pliki PDF do formatów DOC i DOCX za pomocą Aspose.PDF dla .NET. Opanuj zaawansowane techniki konwersji dzięki naszemu przewodnikowi krok po kroku.
 
-### [Jak wyeksportować DOCX – Przewodnik krok po kroku dla programistów C#](./how-to-export-docx-step-by-step-guide-for-c-developers/)
 Dowiedz się, jak wyeksportować dokumenty DOCX przy użyciu Aspose.PDF w C#, krok po kroku, z praktycznymi przykładami.
 ### [Konwertuj docx do HTML w C# – Kompletny przewodnik programistyczny](./convert-docx-to-html-in-c-complete-programming-guide/)
 Dowiedz się, jak konwertować pliki DOCX do HTML w C# przy użyciu Aspose.PDF, z praktycznymi przykładami kodu.

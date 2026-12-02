@@ -89,7 +89,6 @@ Master Aspose.PDF για .NET για απρόσκοπτη μετατροπή δ�
 ### [Μετατροπή PDF σε Word χρησιμοποιώντας το Aspose.PDF .NET: Ένας πλήρης οδηγός](./convert-pdf-word-aspose-net/)
 Μάθετε πώς να μετατρέπετε απρόσκοπτα αρχεία PDF σε μορφές DOC και DOCX χρησιμοποιώντας το Aspose.PDF για .NET. Κατακτήστε τις προηγμένες τεχνικές μετατροπής με τον αναλυτικό οδηγό μας.
 
-### [Πώς να εξάγετε DOCX – Οδηγός βήμα‑βήμα για προγραμματιστές C#](./how-to-export-docx-step-by-step-guide-for-c-developers/)
 Μάθετε πώς να εξάγετε αρχεία DOCX από PDF χρησιμοποιώντας Aspose.PDF για .NET σε C# με βήμα‑βήμα οδηγίες.
 
 ### [Μετατροπή PDF σε XML χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός βήμα προς βήμα](./convert-pdf-to-xml-aspose-pdf-net/)
