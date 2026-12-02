@@ -290,7 +290,6 @@ Scopri come convertire i documenti PDF in immagini PNG di alta qualità utilizza
 
 ### [Come salvare PDF con Aspose – Guida passo‑step](./how-to-save-pdf-with-aspose-step-by-step-guide/)
 Scopri come salvare correttamente i file PDF con Aspose.PDF usando esempi di codice C# passo passo.
-### [Converti PDF in HTML in C# – Guida rapida con Aspose.Pdf](./convert-pdf-to-html-in-c-quick-guide-with-aspose-pdf/)
 Scopri come convertire rapidamente i PDF in HTML usando C# e Aspose.Pdf con questa guida passo passo.
 
 Scopri come convertire PDF in HTML in C# con una guida completa, esempi di codice e consigli pratici.

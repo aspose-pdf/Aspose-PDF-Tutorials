@@ -77,7 +77,6 @@ Aspose.PDF Net에 대한 코드 튜토리얼
 Aspose.PDF for .NET을 사용하여 스트림 출력을 사용하여 PDF 파일을 HTML로 변환하는 방법을 알아보세요. 웹 통합 및 접근성을 향상시켜 보세요.
 
 ### [Aspose.PDF를 사용하여 PDF를 HTML로 변환하고 이미지 저장 없이 처리](./convert-pdf-html-net-asposepdf-no-images/)
-### [C#에서 Aspose.PDF를 사용하여 PDF를 HTML로 변환하는 빠른 가이드](./convert-pdf-to-html-in-c-quick-guide-with-aspose-pdf/)
 Aspose.PDF for .NET을 활용해 C#에서 PDF를 HTML로 빠르게 변환하는 방법을 단계별로 안내합니다.
 
 ### [PDF를 HTML로 저장 – PDF 생성, 사각형 모양 추가](./save-pdf-as-html-create-pdf-add-rectangle-shape/)
