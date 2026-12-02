@@ -29,7 +29,6 @@ Naučte se, jak převádět PDF do HTML pomocí vlastních strategií pomocí As
 
 ### [Uložení PDF jako HTML pomocí Aspose.PDF – Rychlý průvodce C#](./save-pdf-as-html-with-aspose-pdf-quick-c-guide/)
 Rychlý návod, jak pomocí Aspose.PDF v C# převést PDF soubor do HTML formátu.
-### [Převod PDF do HTML v C# – Rychlý průvodce s Aspose.Pdf](./convert-pdf-to-html-in-c-quick-guide-with-aspose-pdf/)
 Rychlý návod, jak převést PDF soubory do HTML pomocí Aspose.PDF v C# s praktickými ukázkami kódu.
 Naučte se převádět PDF do HTML a ověřovat digitální podpisy pomocí Aspose.PDF pro .NET s podrobnými ukázkami kódu.
 Naučte se převádět PDF do HTML v C# pomocí podrobného krok‑za‑krokem průvodce.

@@ -245,7 +245,6 @@ Lär dig hur du konverterar PDF‑dokument till HTML med externa PNG‑bilder me
 ### [PDF till HTML-konvertering med Aspose.PDF .NET: En omfattande guide](./aspose-pdf-net-pdf-to-html-conversion/)
 Lär dig hur du konverterar PDF-dokument till HTML med externa PNG-bilder med Aspose.PDF för .NET. Den här guiden säkerställer layoutbevarande och optimering av webbprestanda.
 
-### [PDF till HTML-konvertering i C# – Snabbguide med Aspose.Pdf](./convert-pdf-to-html-in-c-quick-guide-with-aspose-pdf/)
 Lär dig hur du snabbt konverterar PDF till HTML i C# med Aspose.Pdf.
 
 ### [Spara PDF som HTML med Aspose.PDF – Komplett C#-guide](./save-pdf-as-html-using-aspose-pdf-complete-c-guide/)
