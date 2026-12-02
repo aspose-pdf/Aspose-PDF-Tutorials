@@ -104,7 +104,6 @@ Aspose.PDF for .NET を使用して PDF を作成し、長方形シェイプを�
 ### [Aspose.PDF を使用して C# で HTML を PDF に変換する: 完全ガイド](./convert-html-pdf-aspose-pdf-net-csharp/)
 Aspose.PDF for .NET および C# を使用して、HTML コンテンツをプロフェッショナルな PDF に変換する方法を学びます。このガイドでは、認証された HTTP リクエスト、変換プロセス、資格情報の設定について説明します。
 
-### [Aspose PDF を HTML に変換: PDF を変換し画像を削除する完全ガイド](./aspose-pdf-to-html-complete-guide-to-convert-pdfs-and-remove/)
 Aspose.PDF for .NET を使用して PDF を HTML に変換し、画像を除去する方法をステップバイステップで解説します。
 
 ### [Aspose.PDF .NET を使用して PDF を PNG に変換: フォントヒントを強化して鮮明なテキスト レンダリングを実現](./convert-pdf-png-aspose-net-font-hinting/)

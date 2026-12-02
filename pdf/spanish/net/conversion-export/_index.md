@@ -90,7 +90,6 @@ Aprenda a guardar archivos PDF como HTML usando Aspose.PDF en C#, con ejemplos p
 Aprenda a guardar archivos PDF como HTML usando C# y Aspose.PDF con ejemplos detallados paso a paso.
 ### [Guardar PDF sin imágenes – Convertir PDF a HTML con Aspose](./save-pdf-without-images-convert-pdf-to-html-with-aspose/)
 Aprenda a convertir PDFs a HTML sin guardar imágenes, reduciendo el tamaño del archivo y preservando la estructura del documento.
-### [Aspose PDF a HTML: Guía completa para convertir PDFs y eliminar imágenes](./aspose-pdf-to-html-complete-guide-to-convert-pdfs-and-remove/)
 Aprenda a convertir archivos PDF a HTML y eliminar imágenes incrustadas usando Aspose.PDF para .NET.
 ### [Cómo omitir la exportación de imágenes al convertir PDF a HTML – Guía completa en C#](./how-to-skip-image-export-in-pdf-to-html-complete-c-guide/)
 Aprenda a convertir PDF a HTML sin generar archivos de imagen, optimizando el proceso con Aspose.PDF para .NET y C#.

@@ -228,7 +228,6 @@
 ### [Как отобразить страницы PDF в виде PNG‑изображений – полное руководство Aspose.PDF](./how-to-render-pdf-pages-as-png-images-complete-aspose-pdf-gu/)
 Подробное руководство по конвертации страниц PDF в PNG‑изображения с использованием Aspose.PDF для .NET.
 
-### [Aspose PDF в HTML: Полное руководство по конвертации PDF и удалению изображений](./aspose-pdf-to-html-complete-guide-to-convert-pdfs-and-remove/)
 Подробное руководство по преобразованию PDF в HTML с удалением изображений с помощью Aspose.PDF для .NET.
 ### [Как добавить HTML-контент в PDF-файлы с помощью Aspose.PDF .NET: полное руководство](./add-html-pdf-aspose-dotnet-guide/)
 Узнайте, как легко добавлять HTML-контент в документы PDF с помощью Aspose.PDF .NET. Это руководство охватывает настройку, реализацию и практические приложения для динамической генерации документов.
