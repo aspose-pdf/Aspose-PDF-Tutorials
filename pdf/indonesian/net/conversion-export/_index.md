@@ -169,7 +169,6 @@ Pelajari cara mengonversi PDF ke standar PDF/X-1a, mengekspor halaman sebagai PN
 ### [Simpan PDF sebagai HTML menggunakan Aspose.PDF – Panduan Lengkap C#](./save-pdf-as-html-with-aspose-pdf-complete-c-guide/)
 Panduan lengkap C# untuk menyimpan PDF sebagai file HTML menggunakan Aspose.PDF .NET, mencakup contoh kode dan opsi konfigurasi.
 
-### [Cara menyimpan PDF sebagai HTML di C# sambil mempertahankan vektor](./how-to-save-pdf-as-html-in-c-while-preserving-vectors/)
 Pelajari cara menyimpan PDF sebagai HTML di C# dengan mempertahankan vektor.
 
 ### [Simpan PDF sebagai HTML dengan Aspose – Panduan Lengkap C#](./save-pdf-as-html-with-aspose-complete-c-guide/)

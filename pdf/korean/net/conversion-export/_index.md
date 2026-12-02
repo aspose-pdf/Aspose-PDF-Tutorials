@@ -293,7 +293,6 @@ Aspose.PDF를 이용해 이미지 없이 PDF를 저장하고 HTML로 변환하�
 
 ### [C#에서 Aspose.PDF를 사용하여 PDF를 HTML로 저장하고 PDF/X‑4로 변환하기](./save-pdf-as-html-and-convert-to-pdf-x-4-with-aspose-pdf-in-c/)
 
-### [벡터를 보존하면서 C#에서 PDF를 HTML로 저장하는 방법](./how-to-save-pdf-as-html-in-c-while-preserving-vectors/)
 Aspose.PDF for .NET을 사용하여 C#에서 PDF를 HTML로 저장하면서 벡터 그래픽을 유지하는 방법을 단계별로 안내합니다.
 
 ## 추가 자료

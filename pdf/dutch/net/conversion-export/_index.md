@@ -101,7 +101,6 @@ Leer hoe u PDF-bestanden opslaat als HTML met Aspose.PDF in .NET, inclusief code
 
 Leer hoe u PDF-documenten kunt converteren naar PNG-afbeeldingen van hoge kwaliteit met behulp van Aspose.PDF .NET, waarbij u verzekerd bent van een scherpe tekstweergave dankzij lettertypehints.
 
-### [PDF opslaan als HTML in C# met behoud van vectoren](./how-to-save-pdf-as-html-in-c-while-preserving-vectors/)
 Leer hoe u PDF's als HTML opslaat in C# terwijl vectorafbeeldingen behouden blijven.
 
 ### [PDF opslaan als PNG en converteren naar PDF/X‑1a met Aspose PDF](./save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/)

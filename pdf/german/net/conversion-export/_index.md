@@ -283,7 +283,6 @@ Erfahren Sie, wie Sie DOCX-Dateien mit Aspose.PDF für .NET in PNG-Bilder in C# 
 Erfahren Sie, wie Sie PDFs ohne eingebettete Bilder in HTML konvertieren und dabei die Dateigröße reduzieren.
 ### [PDF als HTML speichern und in PDF/X‑4 konvertieren mit Aspose.PDF in C#](./save-pdf-as-html-and-convert-to-pdf-x-4-with-aspose-pdf-in-c/)
 
-### [Wie man PDF als HTML in C# speichert und Vektoren beibehält](./how-to-save-pdf-as-html-in-c-while-preserving-vectors/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDFs in HTML konvertieren und dabei Vektorgrafiken erhalten.
 
 ## Weitere Ressourcen

@@ -289,7 +289,6 @@ Lär dig hur du konverterar DOCX-filer till HTML med Aspose.PDF för .NET i C# m
 ### [Spara PDF som HTML – Skapa PDF, lägg till rektangel](./save-pdf-as-html-create-pdf-add-rectangle-shape/)
 ### [Spara PDF som HTML med Aspose.PDF – steg‑för‑steg‑guide](./save-pdf-as-html-with-aspose-pdf-step-by-step-guide/)
 
-### [Hur man sparar PDF som HTML i C# samtidigt som vektorer bevaras](./how-to-save-pdf-as-html-in-c-while-preserving-vectors/)
 
 ## Ytterligare resurser
 

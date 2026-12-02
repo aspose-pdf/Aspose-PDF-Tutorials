@@ -95,7 +95,6 @@ Découvrez comment convertir des documents PDF au format HTML à l’aide d’As
 ### [Enregistrer un PDF en HTML avec Aspose.PDF – Guide complet C#](./save-pdf-as-html-using-aspose-pdf-complete-c-guide/)
 Apprenez à convertir des PDF en HTML avec Aspose.PDF en C#, incluant des astuces pour une conversion précise et personnalisée.
 
-### [Comment enregistrer un PDF en HTML en C# tout en préservant les vecteurs](./how-to-save-pdf-as-html-in-c-while-preserving-vectors/)
 Apprenez à enregistrer un PDF au format HTML en C# tout en conservant les graphiques vectoriels.
 
 Apprenez à convertir des PDF en HTML tout en supprimant les images indésirables avec Aspose.PDF pour .NET.

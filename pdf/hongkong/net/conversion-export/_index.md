@@ -17,7 +17,6 @@
 
 ## 可用教程
 
-### [How to save PDF as HTML in C# while preserving vectors](./how-to-save-pdf-as-html-in-c-while-preserving-vectors/)
 
 
 ### [進階 PDF 到 Excel 轉換：掌握 Aspose.PDF for .NET 技術](./aspose-pdf-net-convert-pdfs-to-excel/)

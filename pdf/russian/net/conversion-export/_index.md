@@ -320,7 +320,6 @@
 ### [Как отслеживать ход преобразования PDF-файла с помощью Aspose.PDF для .NET: пошаговое руководство](./track-pdf-conversion-progress-aspose-dotnet/)
 Узнайте, как эффективно отслеживать процесс преобразования PDF с помощью Aspose.PDF для .NET. Следуйте этому пошаговому руководству, чтобы улучшить рабочие процессы документов и улучшить обратную связь с пользователями.
 
-### [Как сохранить PDF как HTML в C# с сохранением векторов](./how-to-save-pdf-as-html-in-c-while-preserving-vectors/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
