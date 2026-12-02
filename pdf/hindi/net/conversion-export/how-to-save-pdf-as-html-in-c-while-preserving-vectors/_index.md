@@ -262,7 +262,6 @@ class PdfToHtmlConverter
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
 - [Save PDF as HTML – Keep Vectors & Disable Rasterization](/pdf/english/net/document-conversion/save-pdf-as-html-keep-vectors-disable-rasterization/)
-- [Convert PDF to HTML in C# – Full Step‑by‑Step Guide](/pdf/english/net/conversion-export/convert-pdf-to-html-in-c-full-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

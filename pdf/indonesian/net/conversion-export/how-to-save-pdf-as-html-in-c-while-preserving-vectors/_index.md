@@ -262,7 +262,6 @@ Silakan bereksperimen dengan pengaturan opsional—strategi CSS yang berbeda, re
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Simpan PDF sebagai HTML – Pertahankan Vektor & Nonaktifkan Rasterisasi](/pdf/english/net/document-conversion/save-pdf-as-html-keep-vectors-disable-rasterization/)
-- [Konversi PDF ke HTML di C# – Panduan Langkah‑per‑Langkah Lengkap](/pdf/english/net/conversion-export/convert-pdf-to-html-in-c-full-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

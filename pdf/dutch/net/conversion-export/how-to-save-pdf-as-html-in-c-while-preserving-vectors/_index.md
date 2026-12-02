@@ -259,7 +259,6 @@ Voel je vrij om te experimenteren met de optionele instellingen — verschillend
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [PDF opslaan als HTML – Vectoren behouden & rasterisatie uitschakelen](/pdf/english/net/document-conversion/save-pdf-as-html-keep-vectors-disable-rasterization/)
-- [PDF converteren naar HTML in C# – Volledige stap‑voor‑stap gids](/pdf/english/net/conversion-export/convert-pdf-to-html-in-c-full-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

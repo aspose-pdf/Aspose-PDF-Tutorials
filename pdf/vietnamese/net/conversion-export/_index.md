@@ -284,7 +284,6 @@ Hướng dẫn chi tiết cách chuyển PDF sang HTML và kiểm tra chữ ký 
 ### [Chuyển đổi docx sang html trong C# – Hướng dẫn lập trình đầy đủ](./convert-docx-to-html-in-c-complete-programming-guide/)
 Hướng dẫn đầy đủ cách chuyển đổi tệp DOCX sang HTML bằng C# với Aspose.PDF.
 
-### [Chuyển đổi PDF sang HTML trong C# – Hướng dẫn đầy đủ từng bước](./convert-pdf-to-html-in-c-full-step-by-step-guide/)
 Tìm hiểu cách chuyển đổi PDF sang HTML trong C# bằng Aspose.PDF với hướng dẫn chi tiết từng bước, bao gồm cấu hình và ví dụ mã.
 Hướng dẫn chi tiết cách chuyển đổi tài liệu PDF sang HTML và loại bỏ hình ảnh để giảm kích thước tệp.
 

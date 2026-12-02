@@ -147,7 +147,6 @@
 
 ### [Как экспортировать PDF в HTML на C# – Полное руководство Aspose](./how-to-export-pdf-to-html-in-c-complete-aspose-guide/)
 Узнайте, как экспортировать PDF в HTML с помощью Aspose.PDF для .NET на C#, следуя полному пошаговому руководству.
-### [Преобразование PDF в HTML на C# – Полное пошаговое руководство](./convert-pdf-to-html-in-c-full-step-by-step-guide/)
 Узнайте, как преобразовать PDF в HTML на C# с помощью Aspose.PDF, следуя подробному пошаговому руководству и примерам кода.
 ### [Сохранить PDF без изображений – преобразовать PDF в HTML с помощью Aspose](./save-pdf-without-images-convert-pdf-to-html-with-aspose/)
 Узнайте, как сохранять PDF без включения изображений, преобразуя его в HTML с помощью Aspose.PDF для .NET.

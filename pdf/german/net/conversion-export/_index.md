@@ -83,7 +83,6 @@ Ein Code-Tutorial für Aspose.PDF Net
 ### [Konvertieren Sie PDF in HTML mit benutzerdefinierten Bild-URLs mithilfe von Aspose.PDF .NET: Ein umfassender Leitfaden](./convert-pdf-html-custom-image-urls-aspose-pdf-net/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDF-Dokumente in das HTML-Format konvertieren, einschließlich der Anpassung von Bild-URLs und der Implementierung einer maßgeschneiderten Strategie zur Ressourceneinsparung.
 
-### [Konvertieren Sie PDF in HTML mit C# – Vollständige Schritt‑für‑Schritt‑Anleitung](./convert-pdf-to-html-in-c-full-step-by-step-guide/)
 Erfahren Sie, wie Sie PDFs mit C# und Aspose.PDF in HTML konvertieren – detaillierte Anleitung mit Codebeispielen.
 
 ### [Konvertieren Sie PDF in PNG mit Aspose.PDF .NET: Verbessern Sie die Schriftarthinweise für eine scharfe Textwiedergabe](./convert-pdf-png-aspose-net-font-hinting/)

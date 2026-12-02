@@ -44,7 +44,6 @@ Ismerje meg, hogyan konvertálhat hatékonyan PDF fájlokat kiváló minőségű
 ### [Átfogó útmutató: PDF HTML-be konvertálása valós idejű folyamatfrissítésekkel az Aspose.PDF for .NET használatával](./pdf-to-html-conversion-progress-aspose-pdf-net/)
 Tanuld meg, hogyan konvertálhatsz PDF fájlokat interaktív HTML formátumba az Aspose.PDF for .NET segítségével, valós idejű állapotfrissítéseket kínálva. Ideális digitális marketingesek és e-learning platformok számára.
 
-### [PDF konvertálása HTML-be C#-ban – Teljes lépésről‑lépésre útmutató](./convert-pdf-to-html-in-c-full-step-by-step-guide/)
 Tanulja meg, hogyan konvertálhat PDF dokumentumokat HTML-be C# használatával az Aspose.PDF .NET segítségével, részletes lépésekkel.
 
 ### [Excel-táblázatok konvertálása PDF-be az Aspose.PDF for .NET segítségével: lépésről lépésre útmutató](./convert-excel-to-pdf-aspose-dotnet/)
