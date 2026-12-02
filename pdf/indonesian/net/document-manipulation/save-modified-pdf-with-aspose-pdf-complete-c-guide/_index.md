@@ -275,6 +275,7 @@ Selamat coding, dan semoga PDF Anda selalu ditampilkan persis seperti yang Anda 
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
+- [Cara Menambahkan Lampiran ke PDF Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap untuk Pengembang](/pdf/english/net/attachments-embedded-files/add-attachments-aspose-pdf-net/)
 - [Cara Menambahkan Stempel Gambar ke PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Komprehensif](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Cara Menambahkan Stempel Teks ke PDF Menggunakan Aspose.PDF .NET&#58; Panduan Komprehensif](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 

@@ -29,6 +29,7 @@ Lär dig hur du lägger till bilagor till dina PDF-dokument med Aspose.PDF för 
 ### [Hur man lägger till bilagor till PDF-filer med Aspose.PDF för .NET i C#](./add-attachments-pdf-aspose-net/)
 Lär dig hur du effektivt lägger till bilagor till PDF-filer med Aspose.PDF för .NET med den här steg-för-steg-guiden. Förbättra dina dokumenthanteringsfärdigheter idag.
 
+### [Hur man lägger till bilagor till PDF-filer med Aspose.PDF .NET: En komplett guide för utvecklare](./add-attachments-aspose-pdf-net/)
 Lär dig hur du enkelt lägger till bilagor till dina PDF-filer med Aspose.PDF .NET. Den här steg-för-steg-guiden täcker installation, implementering och praktiska tillämpningar.
 
 ### [Hur man extraherar filer från lösenordsskyddade ZIP-arkiv i Aspose.PDF för .NET](./extract-file-from-password-protected-zip-aspose-pdf-net/)

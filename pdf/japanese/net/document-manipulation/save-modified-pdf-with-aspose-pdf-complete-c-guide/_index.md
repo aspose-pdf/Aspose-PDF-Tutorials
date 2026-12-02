@@ -270,6 +270,7 @@ Happy coding, and may your PDFs always render exactly as you envision!
 
 以下のチュートリアルは、本ガイドで示したテクニックに密接に関連するトピックを扱っており、ステップバイステップのコード例と解説が含まれています。ぜひ併せて学習し、API のさらなる機能をマスターしてください。
 
+- [How to Add Attachments to PDFs Using Aspose.PDF .NET&#58; A Complete Guide for Developers](/pdf/english/net/attachments-embedded-files/add-attachments-aspose-pdf-net/)
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [How to Add a Text Stamp to PDF Using Aspose.PDF .NET&#58; Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 

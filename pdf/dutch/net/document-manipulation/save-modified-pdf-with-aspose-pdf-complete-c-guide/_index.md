@@ -272,6 +272,7 @@ Veel plezier met coderen, en moge je PDF's altijd precies renderen zoals je je v
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
+- [Hoe voeg je bijlagen toe aan PDF's met Aspose.PDF .NET&#58; Een complete gids voor ontwikkelaars](/pdf/english/net/attachments-embedded-files/add-attachments-aspose-pdf-net/)
 - [Hoe voeg je een afbeeldingstempel toe aan een PDF met Aspose.PDF voor .NET&#58; Een uitgebreide gids](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Hoe voeg je een tekststempel toe aan PDF met Aspose.PDF .NET&#58; Uitgebreide gids](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 

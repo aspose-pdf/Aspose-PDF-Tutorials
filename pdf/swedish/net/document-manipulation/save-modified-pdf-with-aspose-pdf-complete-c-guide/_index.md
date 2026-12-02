@@ -272,6 +272,7 @@ Lycka till med kodandet, och må dina PDF‑filer alltid renderas exakt som du f
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
+- [Hur man lägger till bilagor i PDF‑filer med Aspose.PDF .NET: En komplett guide för utvecklare](/pdf/english/net/attachments-embedded-files/add-attachments-aspose-pdf-net/)
 - [Hur man lägger till en bildstämpel i en PDF med Aspose.PDF för .NET: En omfattande guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Hur man lägger till en textstämpel i PDF med Aspose.PDF .NET: Omfattande guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 
