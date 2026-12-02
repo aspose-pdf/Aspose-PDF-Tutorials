@@ -35,7 +35,7 @@ Are you looking to automate the creation of PDF documents from XML files while d
 Before you start, ensure you have the following:
 
 ### Required Libraries and Versions
-- Aspose.PDF for .NET library (version 21.3 or later).
+- Aspose.PDF for .NET library (the latest version).
 
 ### Environment Setup Requirements
 - A development environment that supports C# (e.g., Visual Studio).
@@ -92,7 +92,7 @@ First, define the directory paths where your input XML and image files reside, a
 
 ```csharp
 // Define the data directory path
-string dataDir = RunExamples.GetDataDir_AsposePdf_DocumentConversion();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
 
 #### Step 2: Load XML and Image Files
