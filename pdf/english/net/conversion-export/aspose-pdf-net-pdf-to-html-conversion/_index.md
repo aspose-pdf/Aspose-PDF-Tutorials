@@ -31,7 +31,7 @@ Converting PDF files into HTML format can significantly enhance document accessi
 - How to customize conversions with specific features
 - Practical applications and best practices
 
-In this tutorial, we’ll explore various features such as basic conversion, font management, multi-page HTML creation, SVG handling, image storage, text transparency, layers rendering, layout adjustments, and more.
+In this tutorial, we’ll explore various features such as basic conversion, font management, multi-page HTML creation, SVG handling, image storage, text transparency, layer rendering, layout adjustments, and more.
 
 ### Prerequisites (H2)
 Before diving into the implementation, ensure you have covered the following prerequisites:
@@ -101,7 +101,6 @@ Let's break down each feature you can implement with Aspose.PDF for .NET.
        ExcludeFontNameList = new[] { "ArialMT", "SymbolMT" },
        DefaultFontName = "Comic Sans MS",
        UseZOrder = true,
-       LettersPositioningMethod = HtmlSaveOptions.LettersPositioningMethods.UseEmUnitsAndCompensationOfRoundingErrorsInCss,
        PartsEmbeddingMode = HtmlSaveOptions.PartsEmbeddingModes.NoEmbedding,
        RasterImagesSavingMode = HtmlSaveOptions.RasterImagesSavingModes.AsEmbeddedPartsOfPngPageBackground,
        SplitIntoPages = false
@@ -186,11 +185,10 @@ Let's break down each feature you can implement with Aspose.PDF for .NET.
 **Overview:** Generate separate HTML files for each page of a PDF.
 
 #### Steps:
-1. **Configure Split and Markup Options:**
+1. **Configure Split Option:**
 
    ```csharp
    HtmlSaveOptions options = new HtmlSaveOptions();
-   options.HtmlMarkupGenerationMode = HtmlSaveOptions.HtmlMarkupGenerationModes.WriteOnlyBodyContent;
    options.SplitIntoPages = true;
    ```
 2. **Execute the Conversion:**
@@ -219,14 +217,14 @@ Let's break down each feature you can implement with Aspose.PDF for .NET.
    ```
 
 ### Layers Rendering during Conversion
-**Overview:** Render PDF document layers separately in HTML.
+**Overview:** Render PDF document layers in HTML.
 
 #### Steps:
 1. **Enable Layer Rendering:**
 
    ```csharp
    HtmlSaveOptions layerOptions = new HtmlSaveOptions();
-   layerOptions.RenderLayersSeparately = true;
+   layerOptions.ConvertMarkedContentToLayers = true;
    ```
 2. **Execute the Conversion:**
 
@@ -239,12 +237,13 @@ Let's break down each feature you can implement with Aspose.PDF for .NET.
 **Overview:** Adjust layout settings for a more tailored HTML output.
 
 #### Steps:
-1. **Customize Layout Options:**
+1. **Customize Page Margins:**
 
    ```csharp
    HtmlSaveOptions layoutOptions = new HtmlSaveOptions();
-   layoutOptions.PageSetup.AnyPage.Margin.Bottom = 10;
-   layoutOptions.PageSetup.AnyPage.Margin.Top = 10;
+   layoutOptions.PageMarginIfAny = new SaveOptions.MarginInfo();
+   layoutOptions.PageMarginIfAny.TopMarginIfAny = new SaveOptions.MarginPartStyle(10);
+   layoutOptions.PageMarginIfAny.BottomMarginIfAny = new SaveOptions.MarginPartStyle(10);
    ```
 2. **Execute the Conversion:**
 
