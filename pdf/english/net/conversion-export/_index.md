@@ -118,7 +118,6 @@ Learn how to quickly save a PDF document as HTML using Aspose.PDF for .NET with 
 ### [Convert PDF to PNG with Aspose.PDF .NET&#58; Enhance Font Hinting for Sharp Text Rendering](./convert-pdf-png-aspose-net-font-hinting/)
 Learn how to convert PDF documents into high-quality PNG images using Aspose.PDF .NET, ensuring sharp text rendering through font hinting.
 
-### [Convert PDF to HTML and Verify PDF Signature – Full Aspose .NET Guide]({{< relref "convert-pdf-to-html-and-verify-pdf-signature-full-aspose-net.md" >}})
 Learn how to convert PDFs to HTML and verify digital signatures using Aspose.PDF for .NET with detailed code examples.
 
 ### [Convert PDF to PNG with Aspose.PDF .NET: Enhance Font Hinting for Sharp Text Rendering]({{< relref "convert-pdf-png-aspose-net-font-hinting.md" >}})
