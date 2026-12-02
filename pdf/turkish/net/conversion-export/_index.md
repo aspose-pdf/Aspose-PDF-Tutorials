@@ -89,7 +89,6 @@ Aspose.PDF for .NET kullanarak PDF dosyalarını yüksek kaliteli PNG görüntü
 Aspose.PDF for .NET kullanarak PDF belgelerini PowerPoint sunumlarına nasıl verimli bir şekilde dönüştüreceğinizi öğrenin. Bu adım adım kılavuz, temel dönüştürmeyi, resim slaytları gibi gelişmiş özellikleri ve ilerleme takibini kapsar.
 
 ### [PDF'yi Aspose.PDF for .NET ile PPTX'e Dönüştürme: Adım Adım Kılavuz](./convert-pdf-to-pptx-aspose-dotnet-guide/)
-### [Aspose PDF'ten PNG'ye – İlk Sayfayı 300 DPI'de Dışa Aktarın](./aspose-pdf-to-png-export-first-page-at-300-dpi/)
 Aspose.PDF for .NET kullanarak PDF'in ilk sayfasını 300 DPI çözünürlükte PNG olarak dışa aktarmayı öğrenin.
 
 Aspose.PDF for .NET kullanarak PDF belgelerini PowerPoint sunumlarına nasıl verimli bir şekilde dönüştüreceğinizi öğrenin. Bu adım adım kılavuz, temel dönüştürmeyi, resim slaytları gibi gelişmiş özellikleri ve ilerleme takibini kapsar.

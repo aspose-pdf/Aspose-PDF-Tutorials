@@ -94,7 +94,6 @@ Naučte se, jak převádět PDF dokumenty do vysoce kvalitních obrázků PNG po
 Naučte se, jak v C# pomocí Aspose.PDF převést PDF soubory do formátu PNG pomocí podrobného krok‑za‑krokem návodu.
 ### [Jak renderovat PDF do PNG v C# – Kompletní průvodce](./how-to-render-pdf-to-png-in-c-complete-guide/)
 Naučte se, jak pomocí Aspose.PDF v C# převést PDF soubory na obrázky PNG s podrobnými ukázkami kódu.
-### [Aspose PDF do PNG – Export první stránky při 300 DPI](./aspose-pdf-to-png-export-first-page-at-300-dpi/)
 Naučte se, jak exportovat první stránku PDF do PNG s rozlišením 300 DPI pomocí Aspose.PDF pro .NET.
 ### [Jak renderovat PDF do PNG pomocí Aspose – Kompletní průvodce](./how-to-render-pdf-to-png-with-aspose-complete-guide/)
 Naučte se, jak pomocí Aspose převést PDF soubory na obrázky PNG s podrobnými ukázkami kódu.
