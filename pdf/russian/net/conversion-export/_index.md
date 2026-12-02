@@ -122,7 +122,6 @@
 ### [Конвертируйте PDF/A в стандартный PDF с помощью Aspose.PDF .NET: подробное руководство](./convert-pdf-a-standard-pdf-aspose-net/)
 Узнайте, как легко преобразовать документы PDF/A в стандартные PDF-файлы с помощью Aspose.PDF для .NET с помощью этого пошагового руководства.
 
-### [Конвертировать PDF в PDF/X-1a, экспортировать страницу PNG и добавить текстовый штамп](./convert-pdf-to-pdf-x-1a-export-page-png-add-text-stamp/)
 Преобразуйте PDF в стандарт PDF/X‑1a, экспортируйте страницу в PNG и наложите текстовый штамп.
 
 ### [Как конвертировать PDF в PDFX на C# – пошаговое руководство](./how-to-convert-pdf-to-pdfx-in-c-step-by-step-guide/)

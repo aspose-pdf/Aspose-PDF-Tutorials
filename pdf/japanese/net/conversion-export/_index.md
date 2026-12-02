@@ -134,7 +134,6 @@ Aspose.PDF for .NET を使用して PDF ファイルを XML 形式に変換す�
 ### [Aspose.PDF .NET を使用して PDF/A を標準 PDF に変換する: 包括的なガイド](./convert-pdf-a-standard-pdf-aspose-net/)
 このステップバイステップ ガイドでは、Aspose.PDF for .NET を使用して PDF/A ドキュメントを標準の PDF にシームレスに変換する方法を学習します。
 
-### [PDF を PDF/X-1A に変換し、ページを PNG としてエクスポート、テキストスタンプを追加](./convert-pdf-to-pdf-x-1a-export-page-png-add-text-stamp/)
 
 ### [Aspose.PDF .NET を使用して PDF をカスタム CSS 付きのインタラクティブ HTML に変換する](./convert-pdfs-to-html-custom-css-aspose-pdf-net/)
 Aspose.PDF .NET を使用して、カスタム CSS スタイルを備えたインタラクティブな Web 対応 HTML 形式に PDF ドキュメントを変換する方法を学習します。
