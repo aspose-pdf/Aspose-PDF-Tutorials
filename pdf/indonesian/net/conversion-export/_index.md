@@ -213,7 +213,6 @@ Pelajari cara mengonversi PDF ke format PDF/X menggunakan Aspose.PDF untuk .NET 
 ### [Mengonversi docx ke png dalam C# – Panduan Lengkap](./convert-docx-to-png-in-c-complete-guide/)
 Pelajari cara mengonversi file DOCX menjadi gambar PNG menggunakan C# dan Aspose.PDF dengan contoh kode lengkap.
 
-### [Aspose PDF ke HTML: Panduan Lengkap untuk Mengonversi PDF dan Menghapus Gambar](./aspose-pdf-to-html-complete-guide-to-convert-pdfs-and-remove/)
 Pelajari cara mengonversi PDF ke HTML dan menghilangkan gambar secara otomatis menggunakan Aspose.PDF untuk .NET.
 
 ### [Simpan PDF sebagai HTML – Buat PDF, tambahkan bentuk persegi panjang](./save-pdf-as-html-create-pdf-add-rectangle-shape/)

@@ -95,7 +95,6 @@ Aspose.PDF for .NET을 사용하여 PDF 파일을 HTML 형식으로 변환하고
 ### [Aspose.PDF for .NET을 사용하여 PDF를 HTML로 변환: TTF 및 WOFF 형식의 글꼴 유지](./convert-pdf-html-aspose-net-truetype-woff/)
 Aspose.PDF for .NET을 사용하여 TrueType(TTF) 및 Web Open Font Format(WOFF) 글꼴을 유지하면서 PDF를 HTML로 변환하는 방법을 알아보세요. 코드 예제를 포함한 단계별 가이드입니다.
 
-### [Aspose PDF를 HTML로 변환: PDF를 변환하고 이미지 제거하는 완전 가이드](./aspose-pdf-to-html-complete-guide-to-convert-pdfs-and-remove/)
 Aspose.PDF for .NET을 사용하여 PDF를 HTML로 변환하면서 이미지 요소를 제거하는 방법을 단계별로 안내합니다.
 
 ### [Aspose.PDF를 사용하여 사용자 정의 차원으로 PDF를 HTML로 변환](./convert-pdf-html-custom-dimensions-asposepdf-net/)

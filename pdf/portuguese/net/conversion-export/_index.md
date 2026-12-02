@@ -80,7 +80,6 @@ Aprenda a converter arquivos PDF para o formato HTML usando o Aspose.PDF para .N
 ### [Converta PDF para HTML com Aspose.PDF para .NET: preserve fontes nos formatos TTF e WOFF](./convert-pdf-html-aspose-net-truetype-woff/)
 Aprenda a converter PDFs para HTML usando o Aspose.PDF para .NET, preservando fontes TrueType (TTF) e Web Open Font Format (WOFF). Guia passo a passo com exemplos de código.
 
-### [Aspose PDF para HTML: Guia Completo para Converter PDFs e Remover Imagens](./aspose-pdf-to-html-complete-guide-to-convert-pdfs-and-remove/)
 Aprenda a converter PDFs em HTML e remover imagens usando Aspose.PDF para .NET, com exemplos de código passo a passo.
 
 ### [Converta PDF para HTML com dimensões personalizadas usando Aspose.PDF](./convert-pdf-html-custom-dimensions-asposepdf-net/)

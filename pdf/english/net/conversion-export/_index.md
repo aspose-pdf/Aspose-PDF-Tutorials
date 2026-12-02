@@ -95,7 +95,6 @@ Learn how to save PDF files as HTML using Aspose.PDF in C#, covering conversion 
 Learn how to convert PDF files to HTML using Aspose.PDF for .NET without saving images separately. Maintain layout integrity with our detailed guide.
 
 ### [Convert PDF to HTML in .NET with Custom Image Paths Using Aspose.PDF]({{< relref "convert-pdf-html-custom-image-paths-dotnet.md" >}})
-### [Aspose PDF to HTML: Complete Guide to Convert PDFs and Remove Images](./aspose-pdf-to-html-complete-guide-to-convert-pdfs-and-remove/)
 Learn how to convert PDFs to HTML with Aspose.PDF for .NET while removing images for a lightweight output.
 
 ### [Convert PDF to HTML with Custom Image Paths Using Aspose.PDF](./convert-pdf-html-custom-image-paths-dotnet/)
