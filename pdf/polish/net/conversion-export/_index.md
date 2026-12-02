@@ -280,7 +280,6 @@ Dowiedz się, jak zapisać dokument PDF przy użyciu Aspose w prostych krokach, 
 Dowiedz się, jak szybko zapisać plik PDF jako HTML przy użyciu Aspose.PDF w C#.
 Dowiedz się, jak wyeksportować pierwszą stronę pliku PDF jako obraz PNG w rozdzielczości 300 DPI przy użyciu Aspose.PDF dla .NET.
 Dowiedz się, jak konwertować PDF do HTML i weryfikować podpisy PDF przy użyciu Aspose.PDF w .NET.
-### [Jak zapisać HTML z PDF – przewodnik krok po kroku](./how-to-save-html-from-pdf-step-by-step-guide/)
 Dowiedz się, jak wyodrębnić i zapisać zawartość HTML z pliku PDF przy użyciu Aspose.PDF dla .NET w kilku prostych krokach.
 ### [Jak renderować PDF do PNG przy użyciu Aspose – Kompletny przewodnik](./how-to-render-pdf-to-png-with-aspose-complete-guide/)
 Dowiedz się, jak konwertować pliki PDF na obrazy PNG przy użyciu Aspose, krok po kroku, z przykładami kodu C#.

@@ -269,7 +269,6 @@ Aspose.PDF Net 程式碼教學
 了解如何使用 C# 與 Aspose.PDF 完整步驟將 PDF 轉換並儲存為 HTML，涵蓋設定、程式碼範例與最佳實踐。
 
 學習使用 Aspose.PDF for .NET 將 PDF 轉換為 PDF/X-1a 標準，同時匯出頁面為 PNG 並在 PDF 上添加文字印章。
-### [如何從 PDF 保存 HTML – 步驟說明指南](./how-to-save-html-from-pdf-step-by-step-guide/)
 了解如何使用 Aspose.PDF for .NET 從 PDF 文件提取並保存為 HTML，提供完整程式碼範例與設定說明。
 ### [在 C# 中將 docx 轉換為 HTML – 完整程式設計指南](./convert-docx-to-html-in-c-complete-programming-guide/)
 了解如何使用 Aspose.PDF for .NET 在 C# 中將 docx 檔案轉換為 HTML，提供完整步驟與程式碼範例。

@@ -200,7 +200,6 @@ Aspose.PDF for .NET kullanarak PDF'den HTML'e dönüştürmede ustalaşın. Öze
 ### [Aspose.PDF for .NET ile PDF'yi HTML'ye Dönüştürme](./pdf-to-html-conversion-aspose-dot-net/)
 Aspose.PDF Net için bir kod öğreticisi
 
-### [PDF'yi Aspose.PDF .NET ile HTML'ye dönüştürün – Adım Adım Kılavuz](./how-to-save-html-from-pdf-step-by-step-guide/)
 Aspose.PDF for .NET kullanarak PDF'den HTML'yi kaydetmeyi öğrenin. Bu adım adım kılavuz, kod örnekleri ve en iyi uygulamaları içerir.
 ### [Aspose.PDF ile PDF'yi HTML Olarak Kaydetme – Adım Adım Kılavuz](./save-pdf-as-html-with-aspose-pdf-step-by-step-guide/)
 Aspose.PDF for .NET kullanarak PDF dosyalarını HTML formatına nasıl kaydedeceğinizi adım adım öğrenin.
