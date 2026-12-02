@@ -62,7 +62,7 @@ Initialize Aspose.PDF in your application as follows:
 using Aspose.Pdf;
 
 // Initialize a new Document object with the path to your PDF
-document = new Document("path/to/input.pdf");
+Document document = new Document("path/to/input.pdf");
 ```
 
 ## Implementation Guide
@@ -80,7 +80,7 @@ using Aspose.Pdf;
 // Specify the input directory for your PDF file
 string inputDirectory = "YOUR_DOCUMENT_DIRECTORY";
 
-document = new Document(inputDirectory + "/input.pdf");
+Document document = new Document(inputDirectory + "/input.pdf");
 ```
 
 #### Step 2: Configure XPS Save Options
