@@ -248,7 +248,6 @@
 เรียนรู้วิธีบันทึกไฟล์ PDF เป็น HTML อย่างละเอียดด้วย Aspose.Pdf ใน C# พร้อมตัวอย่างโค้ดและเคล็ดลับการปรับแต่ง
 
 
-### [การแปลง PDFเป็น HTMLด้วย Aspose.PDF สำหรับ .NET](./pdf-to-html-conversion-aspose-dot-net/)
 บทช่วยสอนเกี่ยวกับโค้ดสำหรับ Aspose.PDF Net
 
 เรียนรู้วิธีแปลง PDF เป็น HTML และตรวจสอบลายเซ็น PDF อย่างละเอียดด้วย Aspose.PDF สำหรับ .NET

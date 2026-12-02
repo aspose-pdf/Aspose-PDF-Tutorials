@@ -253,7 +253,6 @@ Aprenda a converter PDFs em HTML rapidamente usando C# e Aspose.Pdf com este gui
 
 Aprenda passo a passo como converter PDFs em HTML usando C# e Aspose.PDF, cobrindo todas as opções de configuração e melhores práticas.
 
-### [Conversão de PDF para HTML com Aspose.PDF .NET: um tutorial de código](./pdf-to-html-conversion-aspose-dot-net/)
 ### [Salvar PDF como HTML – Criar PDF e adicionar forma retangular](./save-pdf-as-html-create-pdf-add-rectangle-shape/)
 Aprenda a salvar um PDF como HTML, criar um PDF e inserir uma forma retangular usando Aspose.PDF para .NET.
 

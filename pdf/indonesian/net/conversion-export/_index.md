@@ -179,7 +179,6 @@ Panduan lengkap C# untuk menyimpan PDF sebagai file HTML menggunakan Aspose.PDF 
 Pelajari cara menyimpan PDF sebagai file HTML menggunakan C# dengan panduan langkah demi langkah lengkap.
 
 
-### [Konversi PDF ke HTML dengan Aspose.PDF untuk .NET](./pdf-to-html-conversion-aspose-dot-net/)
 Tutorial kode untuk Aspose.PDF Net
 
 ### [Simpan PDF sebagai HTML dengan Aspose.PDF – Panduan Cepat C#](./save-pdf-as-html-with-aspose-pdf-quick-c-guide/)

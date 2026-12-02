@@ -244,7 +244,6 @@ Erfahren Sie, wie Sie PDFs mit Aspose.Pdf in HTML konvertieren und dabei vollst�
 ### [Wie man den Bildexport bei PDF-zu-HTML überspringt – Vollständige C#-Anleitung](./how-to-skip-image-export-in-pdf-to-html-complete-c-guide/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET den Export von Bildern beim Konvertieren von PDF nach HTML deaktivieren.
 
-### [PDF-zu-HTML-Konvertierung mit Aspose.PDF für .NET](./pdf-to-html-conversion-aspose-dot-net/)
 Ein Code-Tutorial für Aspose.PDF Net
 
 Erfahren Sie, wie Sie PDFs schnell und einfach mit Aspose.PDF in C# in HTML konvertieren.

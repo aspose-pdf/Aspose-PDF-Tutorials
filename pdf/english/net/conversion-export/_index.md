@@ -283,7 +283,6 @@ Learn how to convert PDF documents to HTML with external PNG images using Aspose
 ### [PDF to HTML Conversion with Aspose.PDF .NET: A Comprehensive Guide]({{< relref "aspose-pdf-net-pdf-to-html-conversion.md" >}})
 Master PDF‑to‑HTML conversion using Aspose.PDF for .NET. Enhance document accessibility and engagement with customizable options.
 
-### [PDF to HTML Conversion with Aspose.PDF for .NET]({{< relref "pdf-to-html-conversion-aspose-dot-net.md" >}})
 A code tutorial for Aspose.PDF Net
 
 ### [How to Export PDF to HTML in C# – Complete Aspose Guide]({{< relref "how-to-export-pdf-to-html-in-c-complete-aspose-guide.md" >}})

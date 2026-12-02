@@ -200,7 +200,6 @@ Zvládněte převod PDF do HTML pomocí Aspose.PDF pro .NET. Zlepšete přístup
 ### [Jak přeskočit export obrázků při převodu PDF do HTML – Kompletní průvodce v C#](./how-to-skip-image-export-in-pdf-to-html-complete-c-guide/)
 Naučte se, jak v C# vypnout export obrázků při konverzi PDF do HTML pomocí Aspose.PDF .NET a optimalizovat výstup.
 
-### [Konverze PDF do HTML pomocí Aspose.PDF pro .NET](./pdf-to-html-conversion-aspose-dot-net/)
 Výukový program pro kódování Aspose.PDF Net
 ### [Jak exportovat PDF do HTML v C# – Kompletní průvodce Aspose](./how-to-export-pdf-to-html-in-c-complete-aspose-guide/)
 Naučte se, jak exportovat PDF soubory do HTML pomocí Aspose.PDF v C# s podrobnými ukázkami kódu a tipy pro optimalizaci.

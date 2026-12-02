@@ -261,7 +261,6 @@ Aspose.PDF .NET을 사용하여 PDF 문서를 외부 PNG 이미지가 포함된 
 ### [Aspose.PDF .NET을 사용하여 PDF-HTML 변환: 종합 가이드](./aspose-pdf-net-pdf-to-html-conversion/)
 Aspose.PDF for .NET을 사용하여 PDF-HTML 변환을 완벽하게 구현하세요. 사용자 정의 옵션을 통해 문서 접근성과 참여도를 향상시키세요.
 
-### [Aspose.PDF for .NET을 이용한 PDF-HTML 변환](./pdf-to-html-conversion-aspose-dot-net/)
 Aspose.PDF Net에 대한 코드 튜토리얼
 
 Aspose.PDF for .NET을 사용하여 PDF를 HTML로 변환하고 서명을 검증하는 방법을 단계별로 안내합니다.

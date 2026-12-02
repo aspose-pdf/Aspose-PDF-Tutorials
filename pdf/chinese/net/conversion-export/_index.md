@@ -289,7 +289,6 @@ Aspose-PDF Net 代码教程
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 学习如何使用 Aspose.PDF for .NET 将 PDF 转换为 HTML 并验证其数字签名，提供完整的代码示例和步骤指南。
-### [使用 Aspose.PDF for .NET 将 PDF 转换为 HTML](./pdf-to-html-conversion-aspose-dot-net/)
 Aspose-PDF Net 代码教程
 
 {{< /blocks/products/pf/tutorial-page-section >}}
