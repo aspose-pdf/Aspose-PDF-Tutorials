@@ -1,6 +1,6 @@
 ---
 title: "Delete Bookmark from PDF with Aspose.PDF .NET"
-description: "A code tutorial for Aspose.PDF Net"
+description: "Step-by-step guide: Delete Bookmark from PDF with Aspose.PDF .NET."
 date: "2025-04-12"
 weight: 1
 url: "/net/bookmarks-navigation/delete-pdf-bookmark-aspose-dotnet/"
@@ -107,7 +107,7 @@ Initialize a `PdfBookmarkEditor` object to manipulate bookmarks in your PDF file
 
 ```csharp
 // The path to the documents directory.
-string dataDir = RunExamples.GetDataDir_AsposePdfFacades_Bookmarks();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 // Open document
 PdfBookmarkEditor bookmarkEditor = new PdfBookmarkEditor();
