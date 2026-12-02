@@ -35,7 +35,7 @@ Are you looking to automate the creation of PDF documents from XML files while d
 Before you start, ensure you have the following:
 
 ### Required Libraries and Versions
-- Aspose.PDF for .NET library (version 21.3 or later).
+- Aspose.PDF for .NET library.
 
 ### Environment Setup Requirements
 - A development environment that supports C# (e.g., Visual Studio).
@@ -61,7 +61,7 @@ To begin using Aspose.PDF for .NET, install the library in your project:
   ```
 
 - **NuGet Package Manager UI**
-  Search for "Aspose.PDF" and install the latest version directly from the NuGet Gallery.
+  Search for "Aspose.PDF" and install it from the NuGet Gallery.
 
 ### License Acquisition Steps
 
@@ -92,7 +92,7 @@ First, define the directory paths where your input XML and image files reside, a
 
 ```csharp
 // Define the data directory path
-string dataDir = RunExamples.GetDataDir_AsposePdf_DocumentConversion();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
 
 #### Step 2: Load XML and Image Files
@@ -145,7 +145,7 @@ Converting XML to PDF with dynamic images has several real-world applications:
 To ensure optimal performance when using Aspose.PDF:
 - **Optimize Image Sizes**: Use compressed image formats to reduce file size and memory usage.
 - **Batch Processing**: Process files in batches rather than individually to enhance efficiency.
-- **Memory Management**: Dispose of Document objects properly to free up resources.
+- **Memory Management**: Manage memory usage appropriately to free up resources.
 
 ## Conclusion
 You've now mastered converting XML data into PDFs with dynamic images using Aspose.PDF for .NET. This skill opens numerous possibilities for automating document creation and enhancing data presentation in your applications.
