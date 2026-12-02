@@ -1,6 +1,6 @@
 ---
-title: Learn How to Add, Edit, and Extract PDF Text Using Aspose.PDF for .NET
-linktitle: Learn How to Add, Edit, and Extract PDF Text Using Aspose.PDF for .NET
+title: Add, Edit, and Extract PDF Text with Aspose.PDF for .NET
+linktitle: Add, Edit, and Extract PDF Text with Aspose.PDF for .NET
 weight: 25
 url: /net/programming-with-text/
 description: Discover how to use Aspose.PDF for .NET's Programming with Text tutorials to add, edit, and extract advanced text in your PDF documents.
@@ -31,9 +31,9 @@ pdf.Save("output.pdf");
 
 ### [How to create OpenAI client and summarize PDF with AI](./how-to-create-openai-client-and-summarize-pdf-with-ai/)
 
-### [Generate PDF summary with Aspose.Pdf.AI and OpenAI](./generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
-### [How to create summary PDF with Aspose.Pdf.AI in C#](./how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/)
-### [How to generate summary from a PDF with Aspose.Pdf.AI](./how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/)
+### [Generate PDF summary with Aspose.PDF.AI and OpenAI](./generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
+### [How to create summary PDF with Aspose.PDF.AI in C#](./how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/)
+### [How to generate summary from a PDF with Aspose.PDF.AI](./how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/)
 ### [How to add text PDF with Aspose.PDF in C#](./how-to-add-text-pdf-with-aspose-pdf-in-c/)
 
 

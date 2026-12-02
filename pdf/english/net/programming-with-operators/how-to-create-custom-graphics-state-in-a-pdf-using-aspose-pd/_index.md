@@ -32,7 +32,7 @@ tags:
 - PDF manipulation
 - C#
 - Graphics state
-title: How to create a custom graphics state in a PDF using Aspose.Pdf for .NET
+title: How to create a custom graphics state in a document using .NET
 url: /net/programming-with-operators/how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/
 ---
 

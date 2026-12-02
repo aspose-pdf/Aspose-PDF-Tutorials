@@ -1,6 +1,6 @@
 ---
-title: Learn Programming with Operators using Aspose.PDF for .NET
-linktitle: Learn Programming with Operators using Aspose.PDF for .NET
+title: Learn Programming with Operators in PDF Documents
+linktitle: Learn Programming with Operators in PDF Documents
 weight: 23
 url: /net/programming-with-operators/
 description: The Aspose.PDF for .NET Programming with Operators tutorials teach you the essential techniques for working with operators in PDF programming.
