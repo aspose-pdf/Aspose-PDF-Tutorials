@@ -126,7 +126,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDF-Dateien in das XML-Format kon
 
 ### [Konvertieren Sie PDF/A in Standard-PDF mit Aspose.PDF .NET: Ein umfassender Leitfaden](./convert-pdf-a-standard-pdf-aspose-net/)
 
-### [Wie man PDF in PDFX in C# konvertiert – Schritt‑für‑Schritt‑Anleitung](./how-to-convert-pdf-to-pdfx-in-c-step-by-step-guide/)
 
 ### [Konvertieren Sie PDFs mit benutzerdefiniertem CSS in interaktives HTML mit Aspose.PDF .NET](./convert-pdfs-to-html-custom-css-aspose-pdf-net/)
 Erfahren Sie, wie Sie PDF-Dokumente mit Aspose.PDF .NET in interaktive, webfreundliche HTML-Formate umwandeln, komplett mit benutzerdefiniertem CSS-Styling.

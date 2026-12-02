@@ -216,7 +216,6 @@ Aspose.PDF for .NET kullanarak PDF belgelerini TIFF görüntülerine nasıl dön
 ### [PDF'yi PDF/X-1a'ya Dönüştürme, Sayfa PNG Olarak Dışa Aktarma ve Metin Damgası Ekleme](./convert-pdf-to-pdf-x-1a-export-page-png-add-text-stamp/)
 Aspose.PDF for .NET kullanarak PDF'yi PDF/X-1a formatına dönüştürün, sayfaları PNG'ye dışa aktarın ve metin damgası ekleyin.
 
-### [C#'ta PDF'yi PDFX'e Dönüştürme – Adım‑Adım Kılavuz](./how-to-convert-pdf-to-pdfx-in-c-step-by-step-guide/)
 Aspose.PDF for .NET kullanarak C# ile PDF dosyalarını PDF/X formatına nasıl dönüştüreceğinizi öğrenin.
 
 ### [C# ile PDF'yi HTML olarak kaydetme – Tam Adım‑Adım Kılavuz](./save-pdf-as-html-with-c-complete-step-by-step-guide/)

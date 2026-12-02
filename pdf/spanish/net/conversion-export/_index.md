@@ -155,7 +155,6 @@ Aprenda a convertir sin problemas documentos PDF/A en PDF estándar utilizando A
 ### [Convertir PDF a PDF/X-1a, exportar página PNG y agregar sello de texto](./convert-pdf-to-pdf-x-1a-export-page-png-add-text-stamp/)
 Aprenda a convertir documentos PDF a PDF/X-1a, exportar páginas como PNG y añadir marcas de texto con Aspose.PDF para .NET.
 
-### [Cómo convertir PDF a PDFX en C# – guía paso a paso](./how-to-convert-pdf-to-pdfx-in-c-step-by-step-guide/)
 Aprenda a convertir archivos PDF a PDF/X en C# usando Aspose.PDF con una guía paso a paso.
 
 ### [Convierta archivos PDF a HTML interactivo con CSS personalizado usando Aspose.PDF .NET](./convert-pdfs-to-html-custom-css-aspose-pdf-net/)

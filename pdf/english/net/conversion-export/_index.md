@@ -171,7 +171,6 @@ Learn how to convert a PDF to PDF/X‑1a, export a page as PNG, and add a text s
 
 ### [Convert PDFs to interactive HTML with custom CSS using Aspose.PDF .NET]({{< relref "convert-pdfs-to-html-custom-css-aspose-pdf-net.md" >}})
 Learn how to transform PDF documents into interactive, web‑friendly HTML formats using Aspose.PDF .NET, complete with custom CSS styling.
-### [How to convert PDF to PDFX in C# – step‑by‑step guide](./how-to-convert-pdf-to-pdfx-in-c-step-by-step-guide/)
 
 
 ### [Convert PS to PDF in C# using Aspose.PDF .NET: A Step‑By‑Step Guide]({{< relref "convert-ps-to-pdf-aspose-dotnet-csharp.md" >}})

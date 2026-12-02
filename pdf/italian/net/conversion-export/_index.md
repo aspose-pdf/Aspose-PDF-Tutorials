@@ -283,7 +283,6 @@ Scopri come salvare PDF come file HTML utilizzando Aspose.PDF con esempi di codi
 ### [Convertire PDF in PDF/X-1a, esportare pagina PNG e aggiungere timbro di testo](./convert-pdf-to-pdf-x-1a-export-page-png-add-text-stamp/)
 Scopri come convertire un PDF in PDF/X‑1a, esportare le pagine come PNG e aggiungere timbri di testo usando Aspose.PDF per .NET.
 
-### [Come convertire PDF in PDFX in C# – guida passo‑step](./how-to-convert-pdf-to-pdfx-in-c-step-by-step-guide/)
 Scopri come trasformare documenti PDF in PDF/X utilizzando Aspose.PDF per .NET con esempi di codice C# passo dopo passo.
 
 ### [Converti PDF in PNG con Aspose.PDF .NET: una guida completa](./convert-pdf-to-png-aspose-net/)
