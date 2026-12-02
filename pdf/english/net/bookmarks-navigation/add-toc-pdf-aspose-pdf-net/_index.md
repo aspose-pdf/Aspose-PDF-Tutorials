@@ -71,8 +71,9 @@ Adding a TOC involves loading an existing PDF, creating a new TOC page, and link
 
 #### Step 1: Load Your PDF Document
 ```csharp
+using Aspose.Pdf;
 // Initialize the document object
-document doc = new Document("YOUR_DOCUMENT_DIRECTORY\AddTOC.pdf");
+Document doc = new Document(@"YOUR_DOCUMENT_DIRECTORY\AddTOC.pdf");
 ```
 Load your existing PDF file into an Aspose.PDF `Document` object for manipulation.
 
@@ -85,8 +86,9 @@ Insert a new page at the start of your PDF to house the TOC, allowing easy acces
 
 #### Step 3: Set Up TOC Information
 ```csharp
+using Aspose.Pdf;
 // Configure the TOC title and appearance
-tocInfo tocInfo = new TocInfo();
+TocInfo tocInfo = new TocInfo();
 TextFragment title = new TextFragment("Table Of Contents");
 title.TextState.FontSize = 20;
 title.TextState.FontStyle = FontStyles.Bold;
@@ -120,7 +122,7 @@ Loop through desired headings, creating `Heading` objects for each. Set the dest
 #### Step 5: Save the Document
 ```csharp
 // Output the modified document with the TOC
-string outputFilePath = "YOUR_OUTPUT_DIRECTORY\TOC_out.pdf";
+string outputFilePath = @"YOUR_OUTPUT_DIRECTORY\TOC_out.pdf";
 doc.Save(outputFilePath);
 ```
 Save your updated PDF with the integrated TOC at the beginning.
@@ -160,8 +162,6 @@ Ready to try it out? Head over to the resources below for more information.
    - Yes, by following this guide you can insert a TOC page at the beginning of any multi-page PDF.
 3. **How do I handle permissions when saving files?**
    - Ensure your application has write access to the output directory specified in the code.
-4. **Is there a limit on how many headings I can add to the TOC?**
-   - No, you can add as many headings as needed, though performance may vary with very large documents.
 5. **What if my PDF is password-protected?**
    - Unlock it first using Aspose.PDF's decryption features before making modifications.
 
