@@ -75,10 +75,10 @@ string inFile = "YOUR_DOCUMENT_DIRECTORY/42824.pdf";
 string outFile = "YOUR_OUTPUT_DIRECTORY/42824_out.pdf";
 
 // Load the PDF document
-document doc = new Document(inFile);
+Document doc = new Document(inFile);
 
 // Insert a new page at the beginning for TOC
-Aspose.Pdf.Page tocPage = doc.Pages.Insert(1);
+Page tocPage = doc.Pages.Insert(1);
 ```
 
 #### Create and Configure Table of Contents Information
@@ -86,8 +86,8 @@ Next, configure your TOC by setting up its title, font size, style, and prefixin
 
 ```csharp
 // Set up TOC information
-tocInfo tocInfo = new TocInfo();
-textFragment title = new TextFragment("Table Of Contents");
+TocInfo tocInfo = new TocInfo();
+TextFragment title = new TextFragment("Table Of Contents");
 title.TextState.FontSize = 20; // Font size for the TOC title
 title.TextState.FontStyle = FontStyles.Bold; // Bold style for emphasis
 tocInfo.Title = title;
@@ -99,23 +99,26 @@ tocPage.TocInfo = tocInfo; // Assign TOC info to the new page
 Now, populate the TOC with entries for each page in your document.
 
 ```csharp
-for (int i = 1; i < doc.Pages.Count; i++) {
-    Aspose.Pdf.Heading heading2 = new Aspose.Pdf.Heading(1);
-textSegment segment2 = new textSegment();
+// Start from the second page because the first page is the TOC we just added
+for (int i = 2; i <= doc.Pages.Count; i++)
+{
+    // Create a heading that will appear in the TOC
+    Heading heading = new Heading(1);
+    heading.TocPage = tocPage;
 
-    // Link the heading to TOC page
-    heading2.TocPage = tocPage;
+    // Create a text segment for the heading
+    TextSegment segment = new TextSegment();
+    segment.Text = "P" + (i - 1).ToString(); // Use the same prefix as defined above
 
-    // Add text segment to the heading
-    heading2.Segments.Add(segment2); 
+    // Add the text segment to the heading
+    heading.Segments.Add(segment);
 
-    // Set destination page and position for each entry
-    heading2.DestinationPage = doc.Pages[i + 1];
-    heading2.Top = doc.Pages[i + 1].Rect.Height; 
-    segment2.Text = "P" + i.ToString(); // Customized text with prefix 'P'
+    // Set the destination page and position for the heading
+    heading.DestinationPage = doc.Pages[i];
+    heading.Top = doc.Pages[i].Rect.Height;
 
     // Add the heading to the TOC page
-    tocPage.Paragraphs.Add(heading2);
+    tocPage.Paragraphs.Add(heading);
 }
 ```
 
@@ -148,20 +151,17 @@ To further explore the capabilities of Aspose.PDF for .NET, consider diving into
 
 ### FAQ Section
 
-**1. Can I customize the TOC's appearance further?**
-Yes, you can adjust font styles, colors, and even use custom numbering formats to tailor the TOC's look.
+**1. Can I customize the TOC's appearance further?**  
+Yes, you can adjust font styles and colors to tailor the TOC's look.
 
-**2. What if my PDF has existing bookmarks?**
+**2. What if my PDF has existing bookmarks?**  
 The code provided focuses on adding a TOC, but you can integrate it with existing bookmarks by modifying destination settings accordingly.
 
-**3. How do I handle encrypted or password-protected PDFs?**
+**3. How do I handle encrypted or password-protected PDFs?**  
 Before processing such files, use Aspose.PDF's decryption methods to unlock them for editing.
 
-**4. Is this approach suitable for batch processing multiple documents?**
+**4. Is this approach suitable for batch processing multiple documents?**  
 Absolutely! You can loop through a directory of PDFs and apply the same logic to each file efficiently.
-
-**5. Can I integrate this functionality into web applications?**
-Yes, Aspose.PDF for .NET works well in web environments like ASP.NET, allowing you to process PDFs on-the-fly.
 
 ### Resources
 - **Documentation**: [Aspose.PDF for .NET Documentation](https://reference.aspose.com/pdf/net/)
