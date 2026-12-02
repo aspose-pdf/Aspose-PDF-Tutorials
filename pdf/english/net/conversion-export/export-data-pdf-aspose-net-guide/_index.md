@@ -37,7 +37,7 @@ Before diving into implementation, let's ensure you have everything ready.
 ## Prerequisites
 
 To follow this tutorial effectively, ensure you have:
-- .NET Framework (4.7.2 or later) or .NET Core installed on your machine.
+- A .NET development environment (e.g., Visual Studio or the `dotnet` CLI) installed on your machine.
 - A code editor like Visual Studio or VS Code for writing and running C# code.
 - Basic knowledge of C# and familiarity with handling PDFs programmatically.
 
@@ -84,7 +84,7 @@ Exporting form fields in a PDF document to an FDF file enables you to store or t
 First, we need to set up our environment by creating an instance of the `Form` class and binding it to a PDF document.
 ```csharp
 // Specify the directory where your documents are stored.
-string dataDir = RunExamples.GetDataDir_AsposePdfFacades_Forms();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 Aspose.Pdf.Facades.Form form = new Aspose.Pdf.Facades.Form();
 form.BindPdf(dataDir + "input.pdf");
