@@ -200,7 +200,6 @@ Pelajari cara mengonversi PDF ke HTML dengan cepat menggunakan Aspose.Pdf dalam 
 Pelajari cara mengekspor dokumen DOCX menggunakan Aspose.PDF untuk .NET dengan contoh kode C# lengkap.
 ### [Mengonversi docx ke html dalam C# – Panduan Pemrograman Lengkap](./convert-docx-to-html-in-c-complete-programming-guide/)
 
-### [Cara mengonversi PDF ke PDFX dalam C# – panduan langkah demi langkah](./how-to-convert-pdf-to-pdfx-in-c-step-by-step-guide/)
 Pelajari cara mengonversi PDF ke format PDF/X menggunakan Aspose.PDF untuk .NET dengan contoh kode C# langkah demi langkah.
 
 ### [Mengonversi docx ke png dalam C# – Panduan Lengkap](./convert-docx-to-png-in-c-complete-guide/)

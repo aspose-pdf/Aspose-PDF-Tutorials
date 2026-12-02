@@ -210,7 +210,6 @@ Aspose.PDF for .NET kullanarak PDF dosyalarını HTML formatına nasıl kaydedec
 Aspose.PDF for .NET kullanarak PDF belgelerini TIFF görüntülerine nasıl dönüştüreceğinizi öğrenin. Özel renk derinliklerinde ve gelişmiş görüntü işleme tekniklerinde ustalaşın.
 Aspose.PDF for .NET kullanarak PDF'yi PDF/X-1a formatına dönüştürün, sayfaları PNG'ye dışa aktarın ve metin damgası ekleyin.
 
-### [C#'ta PDF'yi PDFX'e Dönüştürme – Adım‑Adım Kılavuz](./how-to-convert-pdf-to-pdfx-in-c-step-by-step-guide/)
 Aspose.PDF for .NET kullanarak C# ile PDF dosyalarını PDF/X formatına nasıl dönüştüreceğinizi öğrenin.
 
 ### [C# ile PDF'yi HTML olarak kaydetme – Tam Adım‑Adım Kılavuz](./save-pdf-as-html-with-c-complete-step-by-step-guide/)

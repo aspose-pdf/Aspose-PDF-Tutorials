@@ -246,7 +246,6 @@
 
 تعلم تحويل PDF إلى معيار PDF/X-1A، استخراج صفحة PNG وإضافة ختم نصي باستخدام Aspose.PDF .NET
 
-### [كيفية تحويل PDF إلى PDFX في C# – دليل خطوة بخطوة](./how-to-convert-pdf-to-pdfx-in-c-step-by-step-guide/)
 دليل شامل يوضح كيفية تحويل ملفات PDF إلى صيغة PDF/X باستخدام Aspose.PDF في C# خطوة بخطوة.
 
 ### [كيفية حفظ ملف PDF باستخدام Aspose – دليل خطوة بخطوة](./how-to-save-pdf-with-aspose-step-by-step-guide/)

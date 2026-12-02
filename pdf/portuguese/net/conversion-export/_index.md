@@ -284,7 +284,6 @@ Aprenda a converter documentos PDF em imagens TIFF usando o Aspose.PDF para .NET
 
 Aprenda a converter PDFs para o padrão PDF/X-1a, exportar páginas como PNG e adicionar marcas de texto usando Aspose.PDF para .NET.
 
-### [Como converter PDF para PDFX em C# – guia passo a passo](./how-to-convert-pdf-to-pdfx-in-c-step-by-step-guide/)
 Aprenda a converter PDFs para o padrão PDF/X usando C# e Aspose.PDF, garantindo conformidade e qualidade.
 
 ### [Como salvar PDF com Aspose – Guia passo a passo](./how-to-save-pdf-with-aspose-step-by-step-guide/)

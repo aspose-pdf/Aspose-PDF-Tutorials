@@ -280,7 +280,6 @@ Apprenez à convertir un PDF en HTML en suivant un guide complet avec Aspose.PDF
 
 Apprenez à convertir un PDF au format PDF/X‑1a, à exporter une page en PNG et à ajouter un tampon de texte avec Aspose.PDF pour .NET.
 
-### [Comment convertir un PDF en PDFX en C# – guide étape par étape](./how-to-convert-pdf-to-pdfx-in-c-step-by-step-guide/)
 Apprenez à convertir un PDF en PDFX en C# avec Aspose.PDF, en suivant un guide détaillé pas à pas.
 
 ### [Comment enregistrer un PDF avec Aspose – Guide étape par étape](./how-to-save-pdf-with-aspose-step-by-step-guide/)
