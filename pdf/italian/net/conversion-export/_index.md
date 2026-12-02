@@ -266,7 +266,6 @@ Scopri come ottimizzare la conversione da PDF a HTML utilizzando Aspose.PDF per 
 ### [Conversione da PDF a HTML tramite Aspose.PDF .NET: Salvataggio delle immagini come PNG esterni](./pdf-to-html-conversion-external-png-aspose-pdf-net/)
 Scopri come convertire i documenti PDF in HTML con immagini PNG esterne utilizzando Aspose.PDF per .NET. Questa guida garantisce il mantenimento del layout e l'ottimizzazione delle prestazioni web.
 
-### [Conversione da PDF a HTML con Aspose.PDF .NET: una guida completa](./aspose-pdf-net-pdf-to-html-conversion/)
 Padroneggia la conversione da PDF a HTML con Aspose.PDF per .NET. Migliora l'accessibilità e l'interazione dei documenti con opzioni personalizzabili.
 
 ### [Conversione da PDF a HTML con Aspose.PDF per .NET](./pdf-to-html-conversion-aspose-dot-net/)

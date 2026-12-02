@@ -303,7 +303,6 @@ Aspose.PDF Net 程式碼教學
 - [下載 Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-### [使用 Aspose.PDF .NET 將 PDF 轉換為 HTML：綜合指南](./aspose-pdf-net-pdf-to-html-conversion/)
 掌握使用 Aspose.PDF for .NET 進行 PDF 到 HTML 的轉換。透過可自訂的選項增強文件的可存取性和參與度。
 ### [如何在 C# 中將 PDF 匯出為 HTML – 完整 Aspose 指南](./how-to-export-pdf-to-html-in-c-complete-aspose-guide/)
 了解如何使用 Aspose.PDF for .NET 於 C# 中將 PDF 匯出為 HTML，提供完整步驟與程式碼範例。

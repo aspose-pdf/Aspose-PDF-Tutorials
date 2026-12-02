@@ -280,7 +280,6 @@ Aprenda a convertir documentos PDF a HTML con imágenes PNG externas usando Aspo
 ### [Guardar PDF como HTML con Aspose.PDF – Guía rápida en C#](./save-pdf-as-html-with-aspose-pdf-quick-c-guide/)
 Aprenda a guardar archivos PDF como HTML rápidamente usando Aspose.PDF en C# con este tutorial paso a paso.
 
-### [Conversión de PDF a HTML con Aspose.PDF .NET: una guía completa](./aspose-pdf-net-pdf-to-html-conversion/)
 Domine la conversión de PDF a HTML con Aspose.PDF para .NET. Mejore la accesibilidad y la interacción con los documentos con opciones personalizables.
 
 ### [Conversión de PDF a HTML con Aspose.PDF .NET](./pdf-to-html-conversion-aspose-dot-net/)

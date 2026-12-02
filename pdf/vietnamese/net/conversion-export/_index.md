@@ -259,7 +259,6 @@ Hướng dẫn lập trình chi tiết để chuyển đổi PDF sang HTML trong
 ### [Chuyển đổi PDF sang HTML bằng Aspose.PDF .NET: Lưu hình ảnh dưới dạng PNG bên ngoài](./pdf-to-html-conversion-external-png-aspose-pdf-net/)
 Tìm hiểu cách chuyển đổi tài liệu PDF sang HTML với hình ảnh PNG bên ngoài bằng Aspose.PDF cho .NET. Hướng dẫn này đảm bảo duy trì bố cục và tối ưu hóa hiệu suất web.
 
-### [Chuyển đổi PDF sang HTML bằng Aspose.PDF .NET: Hướng dẫn toàn diện](./aspose-pdf-net-pdf-to-html-conversion/)
 Làm chủ chuyển đổi PDF sang HTML bằng Aspose.PDF cho .NET. Tăng cường khả năng truy cập và tương tác của tài liệu với các tùy chọn có thể tùy chỉnh.
 
 ### [Chuyển đổi PDF sang HTML bằng Aspose.PDF cho .NET](./pdf-to-html-conversion-aspose-dot-net/)

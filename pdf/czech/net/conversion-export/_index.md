@@ -204,7 +204,6 @@ Naučte se, jak spravovat chybějící fonty jejich nahrazováním a převádět
 ### [Zvládněte převod PDF do HTML s úpravou fontů v Aspose.PDF pro .NET](./optimize-pdf-to-html-font-handling-aspose-net/)
 Naučte se, jak optimalizovat převod PDF do HTML pomocí Aspose.PDF pro .NET se zaměřením na efektivní práci s fonty a bezproblémovou integraci.
 ### [Konverze PDF do HTML pomocí Aspose.PDF .NET: Uložení obrázků jako externích PNG souborů](./pdf-to-html-conversion-external-png-aspose-pdf-net/)
-### [Konverze PDF do HTML pomocí Aspose.PDF .NET: Komplexní průvodce](./aspose-pdf-net-pdf-to-html-conversion/)
 Zvládněte převod PDF do HTML pomocí Aspose.PDF pro .NET. Zlepšete přístupnost a interakce s dokumenty pomocí přizpůsobitelných možností.
 
 ### [Jak přeskočit export obrázků při převodu PDF do HTML – Kompletní průvodce v C#](./how-to-skip-image-export-in-pdf-to-html-complete-c-guide/)

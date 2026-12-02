@@ -256,7 +256,6 @@ Aspose.PDF for .NET を使用して、PDF ドキュメントを PowerPoint プ�
 ### [Aspose.PDF .NET を使用してカスタム画像 URL で PDF を HTML に変換する: 包括的なガイド](./convert-pdf-html-custom-image-urls-aspose-pdf-net/)
 画像の URL をカスタマイズし、カスタマイズされたリソース節約戦略を実装するなど、Aspose.PDF for .NET を使用して PDF ドキュメントを HTML 形式に変換する方法を学習します。
 
-### [Aspose.PDF .NET による PDF から HTML への変換: 包括的なガイド](./aspose-pdf-net-pdf-to-html-conversion/)
 Aspose.PDF for .NET で PDF から HTML への変換をマスターしましょう。カスタマイズ可能なオプションで、ドキュメントのアクセシビリティとエンゲージメントを向上させます。
 
 ### [Aspose.PDF for .NET による PDF から HTML への変換](./pdf-to-html-conversion-aspose-dot-net/)
