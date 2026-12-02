@@ -78,7 +78,6 @@ Pelajari cara mengonversi dokumen PDF ke format HTML menggunakan Aspose.PDF .NET
 ### [Konversi PDF ke PNG dengan Aspose.PDF .NET: Meningkatkan Font Hinting untuk Rendering Teks yang Tajam](./convert-pdf-png-aspose-net-font-hinting/)
 Pelajari cara mengonversi dokumen PDF menjadi gambar PNG berkualitas tinggi menggunakan Aspose.PDF .NET, yang memastikan tampilan teks tajam melalui petunjuk font.
 
-### [Konversi PDF ke PNG dalam C# – Panduan Lengkap Langkah demi Langkah](./convert-pdf-to-png-in-c-complete-step-by-step-guide/)
 Pelajari cara mengonversi PDF menjadi gambar PNG berkualitas tinggi menggunakan Aspose.PDF .NET dengan contoh kode C# langkah demi langkah.
 ### [Cara Merender Halaman PDF menjadi Gambar PNG – Panduan Lengkap Aspose.PDF](./how-to-render-pdf-pages-as-png-images-complete-aspose-pdf-gu/)
 
