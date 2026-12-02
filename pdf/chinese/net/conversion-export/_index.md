@@ -273,7 +273,6 @@ Aspose-PDF Net 代码教程
 
 ### [在 C# 中将 PDF 转换为 HTML – 完整分步指南](./convert-pdf-to-html-in-c-full-step-by-step-guide/)
 学习如何使用 Aspose.PDF for .NET 在 C# 中将 PDF 文档转换为 HTML，提供完整的代码示例和步骤说明。
-### [在 C# 中将 docx 转换为 PNG – 完整指南](./convert-docx-to-png-in-c-complete-guide/)
 学习如何使用 Aspose.PDF for .NET 在 C# 中将 DOCX 文档高效转换为 PNG 图像，保持布局和质量。
 ### [使用 Aspose.PDF .NET 将 PDF 转换为 HTML：将图像保存为外部 PNG](./pdf-to-html-conversion-external-png-aspose-pdf-net/)
 学习如何使用 Aspose.PDF for .NET 将 PDF 文档转换为包含外部 PNG 图像的 HTML 文档。本指南可确保布局保留并优化 Web 性能。
