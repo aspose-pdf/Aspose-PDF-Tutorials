@@ -204,7 +204,6 @@ Master Aspose.PDF για .NET για απρόσκοπτη μετατροπή δ�
 ### [Πώς να παραλείψετε την εξαγωγή εικόνων κατά τη μετατροπή PDF σε HTML – Πλήρης οδηγός C#](./how-to-skip-image-export-in-pdf-to-html-complete-c-guide/)
 Μάθετε πώς να εξαιρέσετε τις εικόνες κατά τη μετατροπή PDF σε HTML χρησιμοποιώντας C# και Aspose.PDF.
 
-### [Μετατροπή PDF σε HTML σε C# – πλήρης προγραμματιστικός οδηγός](./convert-pdf-to-html-in-c-complete-programming-guide/)
 Μάθετε πώς να μετατρέψετε PDF σε HTML με πλήρη προγραμματιστική καθοδήγηση σε C# χρησιμοποιώντας Aspose.PDF.
 
 ### [Πώς να εξάγετε PDF σε HTML σε C# – Πλήρης Οδηγός Aspose](./how-to-export-pdf-to-html-in-c-complete-aspose-guide/)

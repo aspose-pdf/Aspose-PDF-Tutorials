@@ -253,7 +253,6 @@ Tìm hiểu cách chuyển đổi tài liệu PDF sang định dạng HTML bằn
 ### [Chuyển đổi PDF sang HTML trong C# – Hướng dẫn nhanh với Aspose.Pdf](./convert-pdf-to-html-in-c-quick-guide-with-aspose-pdf/)
 Hướng dẫn nhanh cách chuyển PDF sang HTML trong C# sử dụng Aspose.Pdf, bao gồm các bước cài đặt và mã mẫu.
 
-### [Chuyển đổi PDF sang HTML trong C# – Hướng dẫn lập trình đầy đủ](./convert-pdf-to-html-in-c-complete-programming-guide/)
 Hướng dẫn lập trình chi tiết để chuyển đổi PDF sang HTML trong C# bằng Aspose.PDF, bao gồm cấu hình nâng cao và ví dụ mã đầy đủ.
 
 ### [Chuyển đổi PDF sang HTML bằng Aspose.PDF .NET: Lưu hình ảnh dưới dạng PNG bên ngoài](./pdf-to-html-conversion-external-png-aspose-pdf-net/)

@@ -88,7 +88,6 @@
 ### [Как пропустить экспорт изображений при преобразовании PDF в HTML – Полное руководство на C#](./how-to-skip-image-export-in-pdf-to-html-complete-c-guide/)
 Узнайте, как отключить экспорт изображений при конвертации PDF в HTML с помощью Aspose.PDF для .NET на C#.
 
-### [Конвертировать PDF в HTML на C# – полное руководство по программированию](./convert-pdf-to-html-in-c-complete-programming-guide/)
 Подробное руководство по конвертации PDF в HTML на C# с использованием Aspose.PDF.
 
 ### [Конвертируйте PDF в PNG с помощью Aspose.PDF .NET: улучшенная подсказка шрифтов для четкой визуализации текста](./convert-pdf-png-aspose-net-font-hinting/)

@@ -270,7 +270,6 @@ Leer hoe u PDF's opslaat als HTML met C# en Aspose.PDF, inclusief stap‑voor‑
 Leer hoe u PDF's converteert naar HTML en daarbij alle afbeeldingen uit het resultaat verwijdert met Aspose.PDF voor .NET.
 ### [Hoe u afbeeldingsexport in PDF naar HTML overslaat – Complete C#‑gids](./how-to-skip-image-export-in-pdf-to-html-complete-c-guide/)
 Leer hoe u met Aspose.PDF voor .NET de export van afbeeldingen uitschakelt bij conversie van PDF naar HTML in C#.
-### [PDF naar HTML converteren in C# – volledige programmeergids](./convert-pdf-to-html-in-c-complete-programming-guide/)
 Leer stap voor stap hoe u PDF-bestanden naar HTML converteert met C# en Aspose.PDF, inclusief volledige codevoorbeelden.
 
 ### [PDF naar HTML converteren en PDF-handtekening verifiëren – volledige Aspose .NET-gids](./convert-pdf-to-html-and-verify-pdf-signature-full-aspose-net/)
@@ -334,7 +333,6 @@ Leer hoe u PDF's opslaat als HTML met C# en Aspose.PDF, inclusief stap‑voor‑
 Leer hoe u PDF's converteert naar HTML en daarbij alle afbeeldingen uit het resultaat verwijdert met Aspose.PDF voor .NET.
 ### [Hoe u afbeeldingsexport in PDF naar HTML overslaat – Complete C#‑gids](./how-to-skip-image-export-in-pdf-to-html-complete-c-guide/)
 Leer hoe u met Aspose.PDF voor .NET de export van afbeeldingen uitschakelt bij conversie van PDF naar HTML in C#.
-### [PDF naar HTML converteren in C# – volledige programmeergids](./convert-pdf-to-html-in-c-complete-programming-guide/)
 Leer stap voor stap hoe u PDF-bestanden naar HTML converteert met C# en Aspose.PDF, inclusief volledige codevoorbeelden.
 
 ### [PDF naar HTML converteren en PDF-handtekening verifiëren – volledige Aspose .NET-gids](./convert-pdf-to-html-and-verify-pdf-signature-full-aspose-net/)

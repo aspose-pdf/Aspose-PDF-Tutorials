@@ -272,7 +272,6 @@ Lär dig hur du konverterar PDF-filer till HTML med C# och Aspose.PDF i en kompl
 ### [Hur man hoppar över bildexport i PDF till HTML – Komplett C#-guide](./how-to-skip-image-export-in-pdf-to-html-complete-c-guide/)
 Lär dig hur du utesluter bildexport när du konverterar PDF till HTML med Aspose.PDF i C#.
 
-### [Konvertera PDF till HTML i C# – komplett programmeringsguide](./convert-pdf-to-html-in-c-complete-programming-guide/)
 Lär dig hur du konverterar PDF till HTML i C# med en komplett programmeringsguide.
 
 ### [PDF till TIFF-konvertering i .NET med Aspose.PDF: En steg‑för‑steg‑guide](./pdf-to-tiff-conversion-aspose-pdf-net/)

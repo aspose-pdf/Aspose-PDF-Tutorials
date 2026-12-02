@@ -256,7 +256,6 @@ Aspose-PDF Net 代码教程
 ### [使用 C# 将 PDF 转换为 HTML – 完整 Aspose .NET 指南](./convert-pdf-to-html-in-c-complete-aspose-net-guide/)
 学习如何使用 Aspose.PDF for .NET 将 PDF 文档转换为 HTML，提供完整的代码示例和详细步骤。
 
-### [在 C# 中将 PDF 转换为 HTML – 完整编程指南](./convert-pdf-to-html-in-c-complete-programming-guide/)
 全面指南，演示如何使用 Aspose.PDF for .NET 在 C# 中将 PDF 完整转换为 HTML，包含代码示例和最佳实践。
 
 ### [使用 Aspose.PDF .NET 将 PDF 保存为 HTML – 完整 C# 指南](./save-pdf-as-html-with-aspose-pdf-complete-c-guide/)

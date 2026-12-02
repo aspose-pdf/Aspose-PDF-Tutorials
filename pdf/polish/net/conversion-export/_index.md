@@ -109,7 +109,6 @@ Dowiedz się, jak konwertować strony PDF na obrazy PNG przy użyciu Aspose.PDF 
 ### [Konwertuj PDF do HTML w C# – Kompletny przewodnik krok po kroku](./convert-pdf-to-html-in-c-complete-step-by-step-guide/)
 Dowiedz się, jak konwertować pliki PDF do HTML w C# przy użyciu Aspose.PDF, krok po kroku z praktycznymi przykładami.
 
-### [Konwertuj PDF do HTML w C# – kompletny przewodnik programistyczny](./convert-pdf-to-html-in-c-complete-programming-guide/)
 Kompletny przewodnik programistyczny pokazujący, jak konwertować PDF do HTML w C# przy użyciu Aspose.PDF.
 
 ### [Konwertuj PDF do PPTX za pomocą Aspose.PDF dla .NET: Przewodnik krok po kroku](./convert-pdf-to-pptx-aspose-dotnet-guide/)

@@ -91,7 +91,6 @@
 ### [วิธีบันทึก PDF เป็น HTML ใน C# พร้อมการรักษาเวกเตอร์](./how-to-save-pdf-as-html-in-c-while-preserving-vectors/)
 เรียนรู้วิธีบันทึกไฟล์ PDF เป็น HTML ใน C# โดยคงรูปแบบเวกเตอร์ไว้
 
-### [แปลง PDF เป็น HTML ด้วย C# – คู่มือการเขียนโปรแกรมแบบครบถ้วน](./convert-pdf-to-html-in-c-complete-programming-guide/)
 เรียนรู้วิธีแปลง PDF เป็น HTML อย่างละเอียดด้วย C# พร้อมตัวอย่างโค้ดและเคล็ดลับการปรับแต่งขั้นสูง
 
 ### [แปลง PDF เป็น PNG ด้วย Aspose.PDF .NET: ปรับปรุงการแสดงข้อความให้คมชัดยิ่งขึ้น](./convert-pdf-png-aspose-net-font-hinting/)

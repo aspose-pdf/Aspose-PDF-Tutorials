@@ -240,7 +240,6 @@ Panduan langkah demi langkah mengekspor PDF menjadi HTML menggunakan Aspose.PDF 
 ### [Convert PDF to HTML in C# – Panduan Lengkap Langkah demi Langkah](./convert-pdf-to-html-in-c-complete-step-by-step-guide/)
 Pelajari cara mengonversi PDF menjadi gambar PNG...
 
-### [Mengonversi PDF ke HTML dalam C# – Panduan Pemrograman Lengkap](./convert-pdf-to-html-in-c-complete-programming-guide/)
 Panduan lengkap langkah demi langkah untuk mengonversi PDF menjadi HTML menggunakan C# dan Aspose.PDF.
 
 ### [Cara Merender PDF ke PNG di C# – Panduan Lengkap](./how-to-render-pdf-to-png-in-c-complete-guide/)

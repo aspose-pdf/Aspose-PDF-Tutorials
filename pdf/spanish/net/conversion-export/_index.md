@@ -32,7 +32,6 @@ Aprenda a convertir archivos PDF a HTML con estrategias personalizadas usando As
 ### [Convertir PDF a HTML en C# – Guía rápida con Aspose.Pdf](./convert-pdf-to-html-in-c-quick-guide-with-aspose-pdf/)
 Aprenda a convertir archivos PDF a HTML rápidamente usando C# y Aspose.Pdf con ejemplos de código claros.
 
-### [Convertir PDF a HTML en C# – guía completa de programación](./convert-pdf-to-html-in-c-complete-programming-guide/)
 Aprenda a convertir archivos PDF a HTML en C# con una guía completa de programación usando Aspose.PDF.
 
 ### [Guía completa: Convertir PDF a TIFF con Aspose.PDF .NET para una conversión de documentos fluida](./convert-pdf-to-tiff-aspose-dotnet-guide/)
