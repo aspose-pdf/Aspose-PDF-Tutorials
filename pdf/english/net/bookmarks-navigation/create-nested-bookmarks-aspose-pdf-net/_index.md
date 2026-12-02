@@ -40,7 +40,6 @@ Before we begin, ensure you have the following in place:
 
 ### Required Libraries and Versions
 - **Aspose.PDF for .NET**: The primary library we'll be using.
-- **.NET Framework** or **.NET Core/5+/6+**: Ensure your development environment supports these frameworks.
 
 ### Environment Setup Requirements
 - A suitable IDE such as Visual Studio 2019 or later.
@@ -98,7 +97,7 @@ using Aspose.Pdf.Facades;
 
 public static void CreateNestedBookmarks()
 {
-    string dataDir = RunExamples.GetDataDir_AsposePdfFacades_TechnicalArticles();
+    string dataDir = "YOUR DOCUMENT DIRECTORY";
     PdfContentEditor editor = new PdfContentEditor();
 
     // Bind the PDF document
