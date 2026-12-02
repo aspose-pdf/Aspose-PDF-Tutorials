@@ -1,0 +1,7 @@
+Title: How to create custom graphics state in a PDF using Aspose.Pdf
+Slug: how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd
+Category: programming-with-operators
+ProcessedDate: 2026-12-02T13:32:32.062731
+SourceRepo: AI Search API
+Keywords: create custom graphics state
+PRNumber: 271
