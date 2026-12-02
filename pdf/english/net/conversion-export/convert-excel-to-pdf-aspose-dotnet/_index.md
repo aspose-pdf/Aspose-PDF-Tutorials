@@ -111,6 +111,9 @@ table.DefaultCellBorder = new Aspose.Pdf.BorderInfo(Aspose.Pdf.BorderSide.All, 0
 
 // Import the DataTable into the Table object
 table.ImportDataTable(dataTable, true, 0, 0, dataTable.Rows.Count + 1, dataTable.Columns.Count);
+
+// Add the table to the page
+page.Paragraphs.Add(table);
 ```
 
 - **Key Configuration**:
@@ -123,7 +126,7 @@ Enhance the visual appeal of your table by customizing styles.
 
 ```csharp
 // Customize first row appearance
-foreach (Aspose.Pdf.Cell cell in page.Paragraphs[1].Children[0].Rows[0].Cells)
+foreach (Aspose.Pdf.Cell cell in table.Rows[0].Cells)
 {
     cell.BackgroundColor = Color.Blue;
     cell.DefaultCellTextState.Font = Aspose.Pdf.Text.FontRepository.FindFont("Helvetica-Oblique");
@@ -132,9 +135,9 @@ foreach (Aspose.Pdf.Cell cell in page.Paragraphs[1].Children[0].Rows[0].Cells)
 }
 
 // Customize other rows
-for (int i = 1; i <= dataTable.Rows.Count; i++)
+for (int i = 1; i < table.Rows.Count; i++)
 {
-    foreach (Aspose.Pdf.Cell cell in page.Paragraphs[1].Children[0].Rows[i].Cells)
+    foreach (Aspose.Pdf.Cell cell in table.Rows[i].Cells)
     {
         cell.BackgroundColor = Color.Gray;
         cell.DefaultCellTextState.ForegroundColor = Color.White;
