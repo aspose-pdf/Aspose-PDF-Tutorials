@@ -29,7 +29,6 @@ Aprenda a convertir datos XML en documentos PDF profesionales con Aspose.PDF .NE
 ### [Guía completa: Convertir PDF a HTML con Aspose.PDF .NET y estrategias personalizadas](./convert-pdf-html-aspose-dotnet-custom-strategies/)
 Aprenda a convertir archivos PDF a HTML con estrategias personalizadas usando Aspose.PDF para .NET. Mantenga una alta fidelidad y gestione imágenes, fuentes y CSS eficazmente.
 
-### [Convertir PDF a HTML en C# – Guía rápida con Aspose.Pdf](./convert-pdf-to-html-in-c-quick-guide-with-aspose-pdf/)
 Aprenda a convertir archivos PDF a HTML rápidamente usando C# y Aspose.Pdf con ejemplos de código claros.
 
 ### [Convertir PDF a HTML en C# – guía completa de programación](./convert-pdf-to-html-in-c-complete-programming-guide/)

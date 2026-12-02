@@ -263,7 +263,6 @@ Dowiedz się, jak zapisać plik PDF jako HTML przy użyciu Aspose.PDF w C#, krok
 Dowiedz się, jak zapisać plik PDF bez obrazów, konwertując go do HTML przy użyciu Aspose.PDF dla .NET.
 
 Samouczek dotyczący kodu dla Aspose.PDF Net
-### [Konwertuj PDF do HTML w C# – Szybki przewodnik z Aspose.Pdf](./convert-pdf-to-html-in-c-quick-guide-with-aspose-pdf/)
 Szybki przewodnik pokazujący, jak w C# konwertować pliki PDF do HTML przy użyciu Aspose.Pdf.
 
 ### [Konwersja PDF do HTML w .NET przy użyciu Aspose.PDF: ...]
