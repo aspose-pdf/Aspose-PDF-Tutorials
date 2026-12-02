@@ -163,7 +163,6 @@ Learn how to seamlessly convert PDF/A documents into standard PDFs using Aspose.
 ### [Convert PDF/A to Standard PDF Using Aspose.PDF .NET&#58; A Comprehensive Guide](./convert-pdf-a-standard-pdf-aspose-net/)
 Learn how to seamlessly convert PDF/A documents into standard PDFs using Aspose.PDF .NET with this step-by-step guide.
 
-### [Convert PDF to PDF/X‑1a, export page PNG & add text stamp]({{< relref "convert-pdf-to-pdf-x-1a-export-page-png-add-text-stamp.md" >}})
 Learn how to convert a PDF to PDF/X‑1a, export a page as PNG, and add a text stamp using Aspose.PDF for .NET.
 
 ### [Convert PDFs to interactive HTML with custom CSS using Aspose.PDF .NET]({{< relref "convert-pdfs-to-html-custom-css-aspose-pdf-net.md" >}})
