@@ -270,7 +270,6 @@ Aspose.PDF for .NET을 사용하여 PDF-HTML 변환을 완벽하게 구현하세
 ### [Aspose.PDF for .NET을 이용한 PDF-HTML 변환](./pdf-to-html-conversion-aspose-dot-net/)
 Aspose.PDF Net에 대한 코드 튜토리얼
 
-### [PDF를 HTML로 변환하고 PDF 서명을 검증하기 – 전체 Aspose .NET 가이드](./convert-pdf-to-html-and-verify-pdf-signature-full-aspose-net/)
 Aspose.PDF for .NET을 사용하여 PDF를 HTML로 변환하고 서명을 검증하는 방법을 단계별로 안내합니다.
 ### [Aspose.PDF .NET을 사용하여 PDF를 HTML로 변환: 이미지 내보내기 건너뛰기 – 완전 C# 가이드](./how-to-skip-image-export-in-pdf-to-html-complete-c-guide/)
 Aspose.PDF for .NET을 사용하여 PDF를 HTML로 변환할 때 이미지 파일을 생성하지 않고 변환하는 방법을 단계별 C# 예제로 안내합니다.
