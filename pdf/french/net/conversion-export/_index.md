@@ -109,7 +109,6 @@ Apprenez à exporter la première page d’un PDF en image PNG à 300 DPI avec
 
 ### [Enregistrer un PDF en PNG et le convertir en PDF/X‑1a avec Aspose PDF](./save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/)
 Apprenez à enregistrer un PDF au format PNG puis à le convertir en PDF/X‑1a à l’aide d’Aspose PDF.
-### [Convertir un PDF en PNG en C# – Guide complet étape par étape](./convert-pdf-to-png-in-c-complete-step-by-step-guide/)
 Apprenez à convertir des fichiers PDF en images PNG de haute qualité en C# avec Aspose.PDF, grâce à un guide détaillé pas à pas.
 ### [Comment rendre un PDF en PNG en C# – Guide complet](./how-to-render-pdf-to-png-in-c-complete-guide/)
 Apprenez à convertir des pages PDF en images PNG en C# avec Aspose.PDF .NET, étape par étape, pour un rendu de haute qualité.

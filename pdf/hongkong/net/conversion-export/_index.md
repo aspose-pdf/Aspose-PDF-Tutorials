@@ -89,7 +89,6 @@ Aspose.PDF Net 程式碼教學
 ### [使用 Aspose.PDF .NET 將 PDF 轉換為 PNG：增強字體提示以實現清晰的文字渲染](./convert-pdf-png-aspose-net-font-hinting/)
 了解如何使用 Aspose.PDF .NET 將 PDF 文件轉換為高品質的 PNG 圖像，確保透過字體提示實現清晰的文字呈現。
 
-### [使用 C# 將 PDF 轉換為 PNG：完整步驟指南](./convert-pdf-to-png-in-c-complete-step-by-step-guide/)
 了解如何使用 Aspose.PDF for .NET 在 C# 中將 PDF 檔案高品質轉換為 PNG 圖像，並掌握相關設定與最佳實踐。
 ### [如何在 C# 中將 PDF 渲染為 PNG：完整指南](./how-to-render-pdf-to-png-in-c-complete-guide/)
 ### [Aspose PDF 轉 PNG – 匯出首頁（300 DPI）](./aspose-pdf-to-png-export-first-page-at-300-dpi/)

@@ -96,7 +96,6 @@
 
 ### [Сохранить PDF как PNG и конвертировать в PDF/X‑1a с помощью Aspose PDF](./save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/)
 Узнайте, как сохранить PDF в PNG, а затем преобразовать его в стандарт PDF/X‑1a с использованием Aspose PDF для .NET.
-### [Конвертировать PDF в PNG на C# – Полное пошаговое руководство](./convert-pdf-to-png-in-c-complete-step-by-step-guide/)
 Подробное руководство по преобразованию PDF в PNG с помощью C# и Aspose.PDF, включая примеры кода и настройки.
 ### [Как отобразить PDF в PNG на C# – Полное руководство](./how-to-render-pdf-to-png-in-c-complete-guide/)
 Подробное руководство по преобразованию PDF в PNG в C# с использованием Aspose.PDF, включая примеры кода и оптимизацию качества.

@@ -62,7 +62,6 @@ Een codetutorial voor Aspose.PDF Net
 ### [PDF-pagina's naar PNG converteren met Aspose.PDF .NET: een uitgebreide handleiding](./convert-pdf-pages-to-png-aspose-net/)
 Leer hoe u PDF-pagina's kunt converteren naar hoogwaardige PNG-afbeeldingen met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding om het conversieproces efficiënt te automatiseren.
 
-### [PDF naar PNG converteren in C# – Complete stapsgewijze handleiding](./convert-pdf-to-png-in-c-complete-step-by-step-guide/)
 Leer hoe u PDF-bestanden naar PNG-afbeeldingen converteert met C# en Aspose.PDF, met stapsgewijze instructies en codevoorbeelden.
 ### [Aspose PDF naar PNG – Eerste pagina exporteren met 300 DPI](./aspose-pdf-to-png-export-first-page-at-300-dpi/)
 Leer hoe u met Aspose.PDF de eerste pagina van een PDF exporteert naar PNG met 300 DPI in .NET.
