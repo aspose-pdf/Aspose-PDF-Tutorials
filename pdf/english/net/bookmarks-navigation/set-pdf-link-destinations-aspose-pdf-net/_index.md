@@ -89,7 +89,7 @@ Start by loading your existing PDF file:
 using Aspose.Pdf;
 using Aspose.Pdf.Annotations;
 
-string dataDir = RunExamples.GetDataDir_AsposePdf_LinksActions();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 Document doc = new Document(dataDir + "UpdateLinks.pdf");
 ```
 
