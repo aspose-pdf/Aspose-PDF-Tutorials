@@ -243,7 +243,6 @@ Aspose.PDF Net 程式碼教學
 了解如何使用 Aspose.PDF for .NET 將 PDF 儲存為 HTML，提供完整的 C# 程式碼範例與步驟說明。
 
 
-### [在 C# 中將 PDF 轉換為 HTML – 完整程式設計指南](./convert-pdf-to-html-in-c-complete-programming-guide/)
 
 ### [使用 Aspose.PDF .NET 將 PDF 轉換為 HTML：完整指南](./save-pdf-as-html-using-aspose-pdf-complete-c-guide/)
 了解如何使用 Aspose.PDF for .NET 及 C# 將 PDF 轉換並儲存為高品質的 HTML 文件，包含完整程式碼範例與設定說明。

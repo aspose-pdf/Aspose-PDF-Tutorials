@@ -293,7 +293,6 @@ Scopri come salvare correttamente i file PDF con Aspose.PDF usando esempi di cod
 ### [Converti PDF in HTML in C# – Guida rapida con Aspose.Pdf](./convert-pdf-to-html-in-c-quick-guide-with-aspose-pdf/)
 Scopri come convertire rapidamente i PDF in HTML usando C# e Aspose.Pdf con questa guida passo passo.
 
-### [Converti PDF in HTML in C# – guida completa di programmazione](./convert-pdf-to-html-in-c-complete-programming-guide/)
 Scopri come convertire PDF in HTML in C# con una guida completa, esempi di codice e consigli pratici.
 
 Scopri come esportare la prima pagina di un PDF in PNG a 300 DPI utilizzando Aspose.PDF per .NET.

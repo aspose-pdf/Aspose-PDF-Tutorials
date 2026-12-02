@@ -259,7 +259,6 @@ Maîtrisez la conversion PDF en HTML avec Aspose.PDF pour .NET. Améliorez l'acc
 ### [Convertir un PDF en HTML et vérifier la signature PDF – Guide complet Aspose .NET](./convert-pdf-to-html-and-verify-pdf-signature-full-aspose-net/)
 Apprenez à convertir des PDF en HTML et à valider leurs signatures numériques avec Aspose.PDF pour .NET.
 
-### [Convertir un PDF en HTML en C# – guide complet de programmation](./convert-pdf-to-html-in-c-complete-programming-guide/)
 Apprenez à convertir des PDF en HTML en C# avec un guide complet de programmation.
 
 ### [Comment exporter un PDF en HTML en C# – Guide complet Aspose](./how-to-export-pdf-to-html-in-c-complete-aspose-guide/)

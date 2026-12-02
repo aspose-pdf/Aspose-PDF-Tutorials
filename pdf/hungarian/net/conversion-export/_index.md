@@ -119,7 +119,6 @@ Tanulja meg, hogyan menthet PDF-et PNG képként, majd konvertálhatja PDF/X‑1
 ### [PDF konvertálása HTML-be C#-ban – Gyors útmutató az Aspose.Pdf használatával](./convert-pdf-to-html-in-c-quick-guide-with-aspose-pdf/)
 Ismerje meg, hogyan konvertálhat PDF fájlokat HTML-be C#-ban az Aspose.Pdf segítségével egyszerű, gyors lépésekkel.
 
-### [PDF konvertálása HTML-be C#-ban – teljes programozási útmutató](./convert-pdf-to-html-in-c-complete-programming-guide/)
 Ismerje meg, hogyan konvertálhat PDF fájlokat HTML-be C#-ban részletes, lépésről‑lépésre útmutatóval.
 
 ### [PDF renderelése PNG-be C#-ban – Teljes útmutató](./how-to-render-pdf-to-png-in-c-complete-guide/)
