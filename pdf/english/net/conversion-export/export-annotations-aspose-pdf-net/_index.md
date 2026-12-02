@@ -37,7 +37,7 @@ Before we dive in, let's review the prerequisites you need.
 ## Prerequisites
 
 To follow this tutorial effectively, ensure you have:
-- **Aspose.PDF for .NET Library**: Version 21.10 or later is required for its advanced functionalities.
+- **Aspose.PDF for .NET Library**  
 - **Development Environment**: Familiarity with C# and Visual Studio will be beneficial. Ensure your environment supports running .NET applications.
 - **Basic Knowledge**: Understanding file I/O operations in .NET is helpful but not mandatory.
 
@@ -78,52 +78,45 @@ Place this code at the start of your application, ideally in a static constructo
 
 With everything set up, let's dive into exporting annotations using Aspose.PDF for .NET:
 
-### Step 1: Create PdfAnnotationEditor Object
+### Step 1: Create a `PdfAnnotationEditor` Instance
 Create an instance of the `PdfAnnotationEditor` class to manipulate PDF annotations.
 ```csharp
 // Initialize PdfAnnotationEditor object
-class PdfAnnotationEditor(annotationEditor) {
-}
+Aspose.Pdf.Facades.PdfAnnotationEditor annotationEditor = new Aspose.Pdf.Facades.PdfAnnotationEditor();
 ```
-This setup is crucial for editing annotations.
 
 ### Step 2: Open the PDF Document
-Open your target PDF file using the `BindPdf` method, which binds your document to the editor:
+Bind your target PDF file to the editor:
 ```csharp
 // Specify the path to the input PDF document
-string dataDir = RunExamples.GetDataDir_AsposePdfFacades_Annotations();
-class PdfAnnotationEditor(annotationEditor) {
-    annotationEditor.BindPdf(dataDir + "ExportAnnotations.pdf");
-}
+string dataDir = "YOUR DOCUMENT DIRECTORY";
+annotationEditor.BindPdf(dataDir + "ExportAnnotations.pdf");
 ```
 
 ### Step 3: Export Annotations
 Use `ExportAnnotationsXfdf` to extract specific types of annotations:
 ```csharp
+using Aspose.Pdf.Annotations;
 // Define the annotation types you wish to export
 string[] annotType = { AnnotationType.FreeText.ToString(), AnnotationType.Line.ToString() };
 
 // Create a file stream for saving exported XFDF content
-using (FileStream fileStream = new FileStream(dataDir + "exportannotations.xfdf", FileMode.Create)) {
+using (FileStream fileStream = new FileStream(dataDir + "exportannotations.xfdf", FileMode.Create))
+{
     // Export annotations from pages 1 to 5
-    class PdfAnnotationEditor(annotationEditor) {
-        annotationEditor.ExportAnnotationsXfdf(fileStream, 1, 5, annotType);
-    }
+    annotationEditor.ExportAnnotationsXfdf(fileStream, 1, 5, annotType);
 }
 ```
 **Explanation:**
 - `annotType`: Specifies which types of annotations you're interested in (e.g., FreeText, Line).
 - Pages `1` to `5`: Define the page range for exporting annotations.
 
-### Step 4: Save Output PDF
-Save your changes by exporting the document:
+### Step 4: Save the PDF (if any changes were made)
+If you performed additional modifications, save the document:
 ```csharp
-// Save the output PDF with exported annotations
-class PdfAnnotationEditor(annotationEditor) {
-    annotationEditor.Save(dataDir + "ExportAnnotations_out.pdf");
-}
+annotationEditor.Save(dataDir + "ExportAnnotations_out.pdf");
 ```
-This ensures modifications are preserved in a separate document.
+If you only exported annotations, this step can be omitted.
 
 ### Troubleshooting Tips
 - **File Path Issues**: Verify `dataDir` points to a valid directory. Incorrect paths lead to file-not-found errors.
@@ -147,19 +140,19 @@ When working with Aspose.PDF, consider these tips:
 By following this guide, you should be able to export annotations from PDF documents using Aspose.PDF for .NET. This library simplifies complex PDF operations, making it essential for developers working with document manipulation. Explore other features like merging PDFs or converting formats next!
 
 ## FAQ Section
-**1. What types of annotations can I export?**
+**1. What types of annotations can I export?**  
 You can export various annotation types such as FreeText and Line by specifying them in the `annotType` array.
 
-**2. How to handle large PDF files efficiently?**
+**2. How to handle large PDF files efficiently?**  
 Focus on exporting specific pages or fewer annotation types to minimize processing time and memory usage.
 
-**3. Can I export annotations from multiple PDFs at once?**
+**3. Can I export annotations from multiple PDFs at once?**  
 While Aspose.PDF handles one document at a time, automate the process using loops in your code to iterate over several files.
 
-**4. Is there any cost associated with using Aspose.PDF for .NET?**
+**4. Is there any cost associated with using Aspose.PDF for .NET?**  
 A free trial is available; continued use requires purchasing a license.
 
-**5. What should I do if I encounter licensing errors?**
+**5. What should I do if I encounter licensing errors?**  
 Ensure `SetLicense` is called before operations and verify the path to your license file.
 
 ## Resources
