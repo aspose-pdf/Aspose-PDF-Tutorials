@@ -111,7 +111,6 @@ Tìm hiểu cách chuyển đổi tệp PDF sang định dạng XML bằng Aspos
 ### [Chuyển đổi PDF/A sang PDF chuẩn bằng Aspose.PDF .NET: Hướng dẫn toàn diện](./convert-pdf-a-standard-pdf-aspose-net/)
 Tìm hiểu cách chuyển đổi dễ dàng các tài liệu PDF/A sang PDF chuẩn bằng Aspose.PDF cho .NET với hướng dẫn từng bước này.
 
-### [Chuyển đổi PDF sang PDF/X-1a, xuất trang PNG và thêm dấu văn bản](./convert-pdf-to-pdf-x-1a-export-page-png-add-text-stamp/)
 Tìm hiểu cách chuyển đổi tài liệu PDF sang chuẩn PDF/X-1a, xuất trang dưới dạng PNG và thêm dấu văn bản bằng Aspose.PDF cho .NET.
 
 ### [Cách chuyển đổi PDF sang PDFX trong C# – hướng dẫn từng bước](./how-to-convert-pdf-to-pdfx-in-c-step-by-step-guide/)

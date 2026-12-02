@@ -59,7 +59,6 @@ Výukový program pro kódování Aspose.PDF Net
 ### [Převod PDF stránek do PNG pomocí Aspose.PDF .NET: Komplexní průvodce](./convert-pdf-pages-to-png-aspose-net/)
 Naučte se, jak převést stránky PDF do vysoce kvalitních obrázků PNG pomocí Aspose.PDF pro .NET. Postupujte podle tohoto podrobného návodu a efektivně automatizujte proces převodu.
 
-### [Převod PDF na PDF/X-1a, export stránky PNG a přidání textové razítka](./convert-pdf-to-pdf-x-1a-export-page-png-add-text-stamp/)
 Naučte se převést PDF do formátu PDF/X-1a, exportovat stránky jako PNG a přidat textové razítko pomocí Aspose.PDF pro .NET.
 
 ### [Jak převést PDF do PDF/X v C# – krok‑za‑krokem průvodce](./how-to-convert-pdf-to-pdfx-in-c-step-by-step-guide/)

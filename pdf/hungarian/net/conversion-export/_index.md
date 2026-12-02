@@ -304,7 +304,6 @@ Ismerje meg, hogyan konvertálhat PDF-et HTML-be, majd ellenőrizheti a PDF alá
 ### [PDF mentése HTML-ként C#-ban – Teljes lépésről‑lépésre útmutató](./save-pdf-as-html-with-c-complete-step-by-step-guide/)
 Ismerje meg, hogyan menthet PDF fájlokat HTML formátumba C#-ban az Aspose.PDF segítségével, részletes lépésekkel és kódpéldákkal.
 
-### [PDF konvertálása PDF/X-1A formátumba, oldal PNG exportálása és szövegbélyegző hozzáadása](./convert-pdf-to-pdf-x-1a-export-page-png-add-text-stamp/)
 Tanulja meg, hogyan konvertálhat PDF-et PDF/X-1A formátumba, exportálhat oldalakat PNG‑ként, és adhat hozzá szöveges bélyegzőt C#‑ban az Aspose.PDF .NET segítségével.
 
 ### [PDF konvertálása PDFX formátumba C#-ban – lépésről‑lépésre útmutató](./how-to-convert-pdf-to-pdfx-in-c-step-by-step-guide/)

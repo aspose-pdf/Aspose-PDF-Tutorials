@@ -274,7 +274,6 @@ Lär dig hur du konverterar PDF till HTML i C# med en komplett programmeringsgui
 ### [PDF till TIFF-konvertering i .NET med Aspose.PDF: En steg‑för‑steg‑guide](./pdf-to-tiff-conversion-aspose-pdf-net/)
 Lär dig hur du konverterar PDF‑dokument till TIFF‑bilder med Aspose.PDF för .NET. Bemästra anpassade färgdjup och avancerade bildbehandlingstekniker.
 
-### [Konvertera PDF till PDF/X-1a, exportera sida som PNG och lägg till textstämpel](./convert-pdf-to-pdf-x-1a-export-page-png-add-text-stamp/)
 Lär dig hur du konverterar PDF till PDF/X‑1a, exporterar en sida som PNG och lägger till en textstämpel med Aspose.PDF för .NET.
 
 ### [Hur du konverterar PDF till PDFX i C# – steg‑för‑steg‑guide](./how-to-convert-pdf-to-pdfx-in-c-step-by-step-guide/)
