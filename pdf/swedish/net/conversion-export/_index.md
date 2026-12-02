@@ -97,7 +97,6 @@ Lär dig hur du exporterar den första sidan i en PDF till PNG med 300 DPI med
 Lär dig hur du konverterar PDF-filer till PNG-bilder med Aspose i en komplett steg-för-steg-guide.
 ### [Konvertera docx till png i C# – Komplett guide](./convert-docx-to-png-in-c-complete-guide/)
 Lär dig hur du konverterar DOCX-filer till PNG-bilder i C# med Aspose.PDF för .NET i en komplett steg‑för‑steg‑guide.
-### [Konvertera PDF-sida till PNG – Komplett Aspose.PDF-guide](./convert-pdf-page-to-png-complete-aspose-pdf-guide/)
 Lär dig hur du konverterar en PDF-sida till PNG-bilder med Aspose.PDF för .NET i en komplett steg‑för‑steg‑guide.
 ### [Rendera PDF-sidor som PNG-bilder – komplett Aspose.PDF-guide](./how-to-render-pdf-pages-as-png-images-complete-aspose-pdf-gu/)
 Lär dig steg-för-steg hur du renderar PDF-sidor till PNG-bilder med Aspose.PDF för .NET i en komplett guide.

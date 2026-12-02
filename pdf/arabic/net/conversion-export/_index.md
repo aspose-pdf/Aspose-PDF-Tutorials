@@ -79,7 +79,6 @@
 دليل مختصر يوضح كيفية تحويل ملفات PDF إلى HTML باستخدام Aspose.Pdf في C# خطوة بخطوة.
 دليل يوضح كيفية تصدير الصفحة الأولى من مستند PDF إلى صورة PNG بدقة 300 DPI باستخدام Aspose.PDF لـ .NET.
 
-### [تحويل PDF إلى صفحة PNG – دليل Aspose.Pdf كامل](./convert-pdf-page-to-png-complete-aspose-pdf-guide/)
 تعرف على كيفية تحويل صفحات PDF إلى صور PNG بجودة عالية باستخدام Aspose.PDF في .NET من خلال دليل شامل خطوة بخطوة.
 
 ### [تحويل PDF إلى PNG باستخدام Aspose.PDF .NET: دليل شامل](./convert-pdf-to-png-aspose-net/)

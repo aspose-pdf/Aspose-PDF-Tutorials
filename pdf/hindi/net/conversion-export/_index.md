@@ -70,7 +70,6 @@ Aspose का उपयोग करके .NET में PDF को उच्�
 
 ### [C# में docx को PNG में बदलें: एक व्यापक गाइड](./convert-docx-to-png-in-c-complete-guide/)
 
-### [PDF पृष्ठ को PNG में बदलें – पूर्ण Aspose.Pdf गाइड](./convert-pdf-page-to-png-complete-aspose-pdf-guide/)
 Aspose.PDF .NET का उपयोग करके PDF पृष्ठ को उच्च-गुणवत्ता वाले PNG छवि में बदलने के लिए चरण-दर-चरण पूर्ण मार्गदर्शिका।
 
 इस व्यापक गाइड के साथ .NET के लिए Aspose.PDF का उपयोग करके PDF पृष्ठों को उच्च गुणवत्ता वाली BMP छवियों में परिवर्तित करना सीखें।
