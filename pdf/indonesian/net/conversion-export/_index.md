@@ -73,7 +73,6 @@ Pelajari cara mengonversi PDF ke HTML menggunakan Aspose.PDF untuk .NET sambil m
 ### [Konversi PDF ke HTML dengan Dimensi Kustom menggunakan Aspose.PDF](./convert-pdf-html-custom-dimensions-asposepdf-net/)
 Tutorial kode untuk Aspose.PDF Net
 
-### [Mengonversi PDF ke HTML dalam C# – Panduan Lengkap Langkah demi Langkah](./convert-pdf-to-html-in-c-full-step-by-step-guide/)
 Pelajari cara mengonversi PDF menjadi HTML menggunakan C# dengan Aspose.PDF, lengkap dengan contoh kode dan penjelasan langkah demi langkah.
 
 ### [Konversi PDF ke HTML dengan URL Gambar Kustom Menggunakan Aspose.PDF .NET: Panduan Lengkap](./convert-pdf-html-custom-image-urls-aspose-pdf-net/)

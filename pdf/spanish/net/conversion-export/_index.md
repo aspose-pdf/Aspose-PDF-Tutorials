@@ -253,7 +253,6 @@ Aprenda a convertir archivos PDF al formato XPS con Aspose.PDF para .NET. Siga n
 ### [Convertir páginas web a PDF con Aspose.PDF .NET: una guía completa](./convert-web-pages-to-pdf-aspose-pdf-net/)
 Aprenda a convertir páginas web a PDF con Aspose.PDF para .NET con este tutorial paso a paso. Ideal para la gestión de documentos y el acceso sin conexión.
 
-### [Convertir PDF a HTML en C# – Guía completa paso a paso](./convert-pdf-to-html-in-c-full-step-by-step-guide/)
 Aprenda a convertir PDF a HTML en C# con Aspose.PDF siguiendo una guía paso a paso.
 
 ### [Cómo seguir el progreso de la conversión de PDF con Aspose.PDF para .NET: guía paso a paso](./track-pdf-conversion-progress-aspose-dotnet/)

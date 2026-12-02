@@ -261,7 +261,6 @@ Teraz wiesz, jak **zapisać PDF jako HTML** w C# jednocześnie zapewniając, że
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Save PDF as HTML – Keep Vectors & Disable Rasterization](/pdf/english/net/document-conversion/save-pdf-as-html-keep-vectors-disable-rasterization/)
-- [Convert PDF to HTML in C# – Full Step‑by‑Step Guide](/pdf/english/net/conversion-export/convert-pdf-to-html-in-c-full-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

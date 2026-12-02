@@ -184,7 +184,6 @@ Master Aspose.PDF για .NET για απρόσκοπτη μετατροπή δ�
 ### [Μετατροπή PDF σε HTML με το Aspose.PDF για .NET: Ένας πλήρης οδηγός](./aspose-pdf-net-pdf-to-html-conversion/)
 Μάθετε πώς να μετατρέπετε PDF σε HTML χρησιμοποιώντας το Aspose.PDF για .NET. Βελτιώστε την προσβασιμότητα και την αλληλεπίδραση των εγγράφων με προσαρμόσιμες επιλογές.
 
-### [Μετατροπή PDF σε HTML σε C# – Πλήρης Οδηγός Βήμα‑Βήμα](./convert-pdf-to-html-in-c-full-step-by-step-guide/)
 Μάθετε πώς να μετατρέπετε PDF σε HTML χρησιμοποιώντας C# με πλήρη βήμα‑βήμα οδηγίες.
 
 ### [Μετατροπή PDF σε HTML με το Aspose.PDF για .NET](./pdf-to-html-conversion-aspose-dot-net/)

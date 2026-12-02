@@ -262,7 +262,6 @@ Aspose.PDF for .NET で PDF から HTML への変換をマスターしましょ�
 ### [Aspose.PDF for .NET による PDF から HTML への変換](./pdf-to-html-conversion-aspose-dot-net/)
 Aspose.PDF Net のコードチュートリアル
 
-### [C# で PDF を HTML に変換する – 完全ステップバイステップガイド](./convert-pdf-to-html-in-c-full-step-by-step-guide/)
 Aspose.PDF for .NET と C# を使用して、PDF を HTML に変換する方法をステップバイステップで解説します。
 
 ### [Aspose.PDF を使用した .NET での PDF から TIFF への変換: ステップバイステップ ガイド](./pdf-to-tiff-conversion-aspose-pdf-net/)

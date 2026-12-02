@@ -61,7 +61,6 @@ Aspose.PDF Net için bir kod öğreticisi
 ### [.NET için Aspose.PDF Kullanarak PDF'yi HTML'ye Dönüştürme: Akış Çıktısı Kılavuzu](./convert-pdf-html-aspose-dotnet-guide/)
 Aspose.PDF for .NET ile akış çıktısını kullanarak PDF dosyalarını HTML'ye nasıl dönüştüreceğinizi öğrenin. Web entegrasyonunuzu ve erişilebilirliğinizi geliştirin.
 
-### [C#'ta PDF'yi HTML'ye Dönüştürme – Tam Adım‑Adım Kılavuz](./convert-pdf-to-html-in-c-full-step-by-step-guide/)
 Aspose.PDF for .NET ile C# kullanarak PDF dosyalarını HTML'ye dönüştürmeyi adım adım öğrenin.
 
 ### [Resimleri Kaydetmeden Aspose.PDF Kullanarak PDF'yi .NET'te HTML'ye Dönüştürme](./convert-pdf-html-net-asposepdf-no-images/)
