@@ -1,6 +1,6 @@
 ---
 title: "Create Nested Bookmarks with Aspose.PDF for .NET"
-description: "A code tutorial for Aspose.PDF Net"
+description: "Step-by-step guide: Create Nested Bookmarks with Aspose.PDF for .NET."
 date: "2025-04-13"
 weight: 1
 url: "/net/bookmarks-navigation/create-nested-bookmarks-aspose-pdf-net/"
@@ -38,9 +38,8 @@ Let's dive into how you can solve these challenges step by step.
 
 Before we begin, ensure you have the following in place:
 
-### Required Libraries and Versions
+### Required Libraries
 - **Aspose.PDF for .NET**: The primary library we'll be using.
-- **.NET Framework** or **.NET Core/5+/6+**: Ensure your development environment supports these frameworks.
 
 ### Environment Setup Requirements
 - A suitable IDE such as Visual Studio 2019 or later.
@@ -98,8 +97,8 @@ using Aspose.Pdf.Facades;
 
 public static void CreateNestedBookmarks()
 {
-    string dataDir = RunExamples.GetDataDir_AsposePdfFacades_TechnicalArticles();
-    PdfContentEditor editor = new PdfContentEditor();
+    string dataDir = "YOUR DOCUMENT DIRECTORY";
+    PdfBookmarkEditor editor = new PdfBookmarkEditor();
 
     // Bind the PDF document
     editor.BindPdf(dataDir + "inFile.pdf");
@@ -133,6 +132,10 @@ public static void CreateNestedBookmarks()
     bms_parent2.Add(bm22);
     bm_parent2.ChildItems = bms_parent2;
 
+    // Add the top‑level bookmarks to the document
+    editor.CreateBookmarks(bm);
+    editor.CreateBookmarks(bm_parent2);
+
     // Save the document with nested bookmarks
     editor.Save(dataDir + "Nested_BookMarks_out.pdf");
 }
@@ -164,7 +167,7 @@ When working with Aspose.PDF for .NET:
 - Follow best practices for .NET memory management, such as disposing objects when they are no longer needed.
 
 ```csharp
-using (PdfContentEditor editor = new PdfContentEditor())
+using (PdfBookmarkEditor editor = new PdfBookmarkEditor())
 {
     // Operations with the PDF
 }
