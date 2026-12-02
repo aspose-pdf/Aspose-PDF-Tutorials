@@ -84,7 +84,6 @@ Hướng dẫn chi tiết cách sử dụng Aspose để chuyển đổi PDF th�
 
 ### [Lưu PDF dưới dạng PNG và Chuyển đổi sang PDF/X‑1a với Aspose PDF](./save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/)
 Hướng dẫn cách lưu tài liệu PDF dưới dạng PNG và sau đó chuyển đổi sang định dạng PDF/X‑1a bằng Aspose PDF.
-### [Chuyển đổi PDF sang PNG trong C# – Hướng dẫn đầy đủ từng bước](./convert-pdf-to-png-in-c-complete-step-by-step-guide/)
 Tìm hiểu cách chuyển đổi PDF sang PNG trong C# với hướng dẫn chi tiết, bao gồm các tùy chọn cấu hình và tối ưu hoá chất lượng ảnh.
 Hướng dẫn xuất trang đầu tiên của tài liệu PDF thành hình ảnh PNG với độ phân giải 300 DPI bằng Aspose.PDF cho .NET.
 ### [Chuyển đổi docx sang png trong C# – Hướng dẫn toàn diện](./convert-docx-to-png-in-c-complete-guide/)

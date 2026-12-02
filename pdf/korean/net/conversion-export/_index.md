@@ -109,7 +109,6 @@ Aspose.PDF for .NET을 사용하여 PDF 문서를 고품질 PNG 이미지로 변
 ### [Aspose.PDF .NET을 사용하여 PDF를 PNG로 변환: 포괄적인 가이드](./convert-pdf-to-png-aspose-net/)
 Aspose.PDF for .NET을 사용하여 PDF 페이지를 고품질 PNG 이미지로 변환하는 방법을 알아보세요. 이 단계별 가이드를 따라 변환 과정을 효율적으로 자동화하세요.
 
-### [C#에서 PDF를 PNG로 변환 – 완전 단계별 가이드](./convert-pdf-to-png-in-c-complete-step-by-step-guide/)
 Aspose.PDF for .NET을 사용하여 C#에서 PDF를 고품질 PNG 이미지로 변환하는 방법을 단계별로 안내합니다.
 
 ### [C#에서 PDF를 HTML로 내보내는 방법 – 완전 Aspose 가이드](./how-to-export-pdf-to-html-in-c-complete-aspose-guide/)
