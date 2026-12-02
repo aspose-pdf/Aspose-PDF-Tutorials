@@ -77,7 +77,8 @@
 | [كيفية إنشاء ملخص من ملف PDF باستخدام Aspose.Pdf.AI](./how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/) | تعلم كيفية توليد ملخص من ملف PDF باستخدام Aspose.Pdf.AI خطوة بخطوة. |
 | [إضافة ترقيم بياتس إلى PDF باستخدام Aspose.PDF في C#](./add-bates-numbering-to-pdf-using-aspose-pdf-in-c/) | تعلم كيفية إضافة ترقيم بياتس إلى ملفات PDF باستخدام Aspose.PDF مع C# خطوة بخطوة. |
 | [كيفية إضافة نص إلى PDF باستخدام Aspose.PDF في C#](./how-to-add-text-pdf-with-aspose-pdf-in-c/) | تعلم كيفية إضافة نص إلى ملفات PDF باستخدام Aspose.PDF في C# خطوة بخطوة. |
-| [كيفية إنشاء عميل OpenAI وتوليد ملخص PDF باستخدام C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/) | تعلم كيفية إنشاء عميل OpenAI وتوليد ملخص لمستند PDF باستخدام C# و Aspose.PDF خطوة بخطوة. |
+| [كيفية إنشاء عميل OpenAI وتوليد ملخص PDF باستخدام C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/) | تعلم كيفية إنشاء عميل OpenAI وتوليد ملخص لمستند PDF باستخدام C# خطوة بخطوة. |
+| [كيفية إنشاء عميل OpenAI وتلخيص PDF باستخدام الذكاء الاصطناعي](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | تعلم كيفية إنشاء عميل OpenAI وتلخيص ملف PDF باستخدام الذكاء الاصطناعي في C#. دليل خطوة بخطوة. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

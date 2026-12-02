@@ -29,6 +29,7 @@ pdf.Save("output.pdf");
 ## Tutorials
 ### [How to create OpenAI client and generate a PDF summary in C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 
+### [How to create OpenAI client and summarize PDF with AI](./how-to-create-openai-client-and-summarize-pdf-with-ai/)
 
 ### [Generate PDF summary with Aspose.Pdf.AI and OpenAI](./generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 ### [How to create summary PDF with Aspose.Pdf.AI in C#](./how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/)

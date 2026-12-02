@@ -34,7 +34,8 @@ Az Aspose.PDF for .NET „Operátorokkal való programozás” című oktatóany
 | [Üres grafikus állapot létrehozása PDF-ben C#-val](./how-to-create-empty-graphics-state-in-a-pdf-with-c/) | Ismerd meg, hogyan hozhatsz létre üres grafikus állapotot PDF-ben C# használatával az Aspose.PDF for .NET segítségével. |  
 | [PDF átlátszóság módosítása Aspose.Pdf használatával C#-ban](./how-to-change-pdf-transparency-using-aspose-pdf-in-c/) | Ismerje meg, hogyan állíthatja be a PDF átlátszóságát Aspose.Pdf segítségével C# nyelven. |  
 | [Hogyan változtassuk meg a PDF átlátszóságát C#-ban az Aspose.PDF segítségével](./how-to-change-pdf-transparency-in-c-with-aspose-pdf/) | Ismerje meg, hogyan állíthatja be a PDF átlátszóságát C#-ban az Aspose.PDF használatával. |  
-| [Grafikus állapot hozzáadása PDF-hez Aspose.PDF használatával C#-ban](./how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/) | Ismerje meg, hogyan adhat hozzá grafikus állapotot egy PDF-hez C#-ban az Aspose.PDF segítségével. |  
+| [Grafikus állapot hozzáadása PDF-hez Aspose.PDF használatával C#-ban](./how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/) | Ismerje meg, hogyan adhat hozzá grafikus állapotot egy PDF-hez C#-ban az Aspose.PDF segítségével. |
+| [Egyéni grafikai állapot létrehozása PDF-ben az Aspose.Pdf használatával](./how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/) | Ismerje meg, hogyan hozhat létre egyedi grafikai állapotot PDF-ben az Aspose.Pdf segítségével. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

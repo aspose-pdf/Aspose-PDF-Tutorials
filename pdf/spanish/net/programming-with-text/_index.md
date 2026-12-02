@@ -78,6 +78,7 @@ Los tutoriales de "Programación con Texto" de Aspose.PDF para .NET ofrecen una 
 | [Generar resumen PDF con Aspose.Pdf.AI y OpenAI](./generate-pdf-summary-with-aspose-pdf-ai-and-openai/) Aprenda a generar un resumen de PDF utilizando Aspose.Pdf.AI y la API de OpenAI con este tutorial paso a paso.  
 | [Cómo crear un PDF de resumen con Aspose.Pdf.AI en C#](./how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/) | Aprenda a generar un PDF de resumen utilizando Aspose.Pdf.AI en C# con este tutorial paso a paso. |
 | [Cómo crear cliente OpenAI y generar un resumen PDF en C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/) | Aprenda a crear un cliente OpenAI y generar un resumen de PDF usando Aspose.PDF para .NET y la API de OpenAI en C#. |
+| [Cómo crear cliente OpenAI y resumir PDF con IA](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | Aprenda a crear un cliente OpenAI y generar un resumen de PDF usando IA con Aspose.PDF para .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

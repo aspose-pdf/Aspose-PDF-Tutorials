@@ -34,7 +34,8 @@ Os tutoriais "Programação com Operadores" do Aspose.PDF para .NET guiam você 
 | [Como criar um estado gráfico vazio em um PDF com C#](./how-to-create-empty-graphics-state-in-a-pdf-with-c/) | Aprenda a criar um estado gráfico vazio em um PDF usando C# e Aspose.PDF. |  
 | [Como alterar a transparência de PDF usando Aspose.Pdf em C#](./how-to-change-pdf-transparency-using-aspose-pdf-in-c/) | Aprenda a mudar a transparência de elementos em PDFs usando Aspose.Pdf para .NET em C#. |  
 | [Como alterar a transparência de PDF em C# com Aspose.PDF](./how-to-change-pdf-transparency-in-c-with-aspose-pdf/) | Aprenda a modificar a transparência de elementos em PDFs usando Aspose.PDF para .NET em C#. |  
-| [Como adicionar estado gráfico PDF usando Aspose.PDF em C#](./how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/) | Aprenda a adicionar o estado gráfico a um PDF usando Aspose.PDF para .NET em C#. |  
+| [Como adicionar estado gráfico PDF usando Aspose.PDF em C#](./how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/) | Aprenda a adicionar o estado gráfico a um PDF usando Aspose.PDF para .NET em C#. |
+| [Como criar estado gráfico personalizado em um PDF usando Aspose.Pdf](./how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/) | Aprenda a criar um estado gráfico personalizado em PDFs usando Aspose.Pdf para .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

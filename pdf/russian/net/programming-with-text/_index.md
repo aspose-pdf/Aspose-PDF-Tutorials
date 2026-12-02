@@ -78,6 +78,7 @@
 | [Как сгенерировать резюме из PDF с помощью Aspose.Pdf.AI](./how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/) | Узнайте, как с помощью Aspose.Pdf.AI генерировать резюме из PDF-файла. |
 | [Добавить нумерацию Бейтса в PDF с помощью Aspose.PDF на C#](./add-bates-numbering-to-pdf-using-aspose-pdf-in-c/) | Узнайте, как добавить нумерацию Бейтса в PDF с помощью Aspose.PDF на C#. |
 | [Как создать клиент OpenAI и сгенерировать резюме PDF в C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/) | Узнайте, как использовать OpenAI API для создания резюме PDF-файла с помощью C#. |
+| [Как создать клиент OpenAI и суммировать PDF с помощью ИИ](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | Узнайте, как создать клиент OpenAI и автоматически генерировать резюме PDF-файлов с помощью искусственного интеллекта в Aspose.PDF для .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

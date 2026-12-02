@@ -35,6 +35,7 @@ Aspose.PDF for .NET'in "Operatörlerle Programlama" eğitimleri, PDF programlama
 | [C# ile PDF şeffaflığını değiştirme](./how-to-change-pdf-transparency-in-c-with-aspose-pdf/) | Aspose.PDF for .NET kullanarak C# içinde PDF nesnelerinin şeffaflığını ayarlamayı öğrenin. |
 | [C#'ta Aspose.PDF ile Grafik Durumu PDF Ekleme](./how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/) | Aspose.PDF for .NET kullanarak C# dilinde grafik durumunu PDF'ye eklemeyi öğrenin. |  
 | [C# ile Aspose.Pdf kullanarak PDF opaklığını nasıl değiştirirsiniz – adım adım rehber](./how-to-change-pdf-opacity-in-c-with-aspose-pdf-step-by-step/) | Aspose.PDF for .NET ile PDF dosyalarının opaklık ayarlarını adım adım değiştirmeyi öğrenin. |
+| [Aspose.Pdf kullanarak PDF'de özel grafik durumu oluşturma](./how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/) | Aspose.PDF for .NET ile PDF içinde özel bir grafik durumu nasıl oluşturulur öğrenin. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
