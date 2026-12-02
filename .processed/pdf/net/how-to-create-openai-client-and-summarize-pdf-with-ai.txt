@@ -1,0 +1,7 @@
+Title: How to create OpenAI client and summarize PDF with AI
+Slug: how-to-create-openai-client-and-summarize-pdf-with-ai
+Category: programming-with-text
+ProcessedDate: 2026-12-02T13:32:36.087316
+SourceRepo: AI Search API
+Keywords: create openai client, summarize pdf with ai, how to summarize pdf, generate pdf summary, convert pdf to summary
+PRNumber: 271
