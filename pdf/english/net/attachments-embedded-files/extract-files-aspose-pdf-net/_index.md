@@ -72,7 +72,7 @@ Now that we have everything set up, let's extract files from a PDF Portfolio usi
 Firstly, load the PDF document containing your embedded files:
 ```csharp
 // Define path to the documents directory.
-string dataDir = RunExamples.GetDataDir_AsposePdf_TechnicalArticles();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 // Load source PDF portfolio
 Aspose.Pdf.Document pdfDocument = new Aspose.Pdf.Document(dataDir + "PDFPortfolio.pdf");
@@ -122,7 +122,7 @@ Integrating this functionality into your software can enhance automation, reduce
 When working with large PDFs:
 - Optimize memory usage by disposing of objects promptly using `using` statements.
 - Process files in batches if possible to prevent excessive resource consumption.
-- Utilize Aspose.PDF’s performance settings for handling large documents efficiently.
+- Follow general best practices for large document processing, such as loading only required pages and releasing resources when done.
 
 ## Conclusion
 You've now learned how to extract files from a PDF Portfolio using Aspose.PDF for .NET. This skill will not only enhance your document processing capabilities but also streamline workflows that depend on embedded file extraction.
