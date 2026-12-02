@@ -58,7 +58,7 @@ Install-Package Aspose.PDF
 
 ### License Acquisition
 
-To use Aspose.PDF, you can start with a free trial. Visit their [free trial page](https://releases.aspose.com/pdf/net/) to download and explore the library's capabilities without limitations. For extended usage, consider obtaining a temporary license or purchasing a subscription at [Aspose Purchase](https://purchase.aspose.com/buy).
+To use Aspose.PDF, you can start with a free trial. Visit their [free trial page](https://releases.aspose.com/pdf/net/) to download and explore the library's capabilities. For extended usage, consider obtaining a temporary license or purchasing a subscription at [Aspose Purchase](https://purchase.aspose.com/buy).
 
 ### Basic Initialization
 
@@ -89,7 +89,7 @@ Start by loading your existing PDF file:
 using Aspose.Pdf;
 using Aspose.Pdf.Annotations;
 
-string dataDir = RunExamples.GetDataDir_AsposePdf_LinksActions();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 Document doc = new Document(dataDir + "UpdateLinks.pdf");
 ```
 
@@ -111,7 +111,7 @@ LinkAnnotation linkAnnot = (LinkAnnotation)doc.Pages[1].Annotations[1];
 Change the action of the link annotation to redirect to a new URL:
 
 ```csharp
-linkAnnot.Action = new GoToURIAction("www.aspose.com");
+linkAnnot.Action = new GoToURIAction("https://www.aspose.com");
 ```
 
 *Why?* The `GoToURIAction` sets the destination URL for the PDF link, which can be critical for directing users correctly.
@@ -146,8 +146,8 @@ Here are some real-world applications for setting PDF link destinations:
 When working with Aspose.PDF for .NET:
 
 - Optimize memory usage by processing large documents in chunks if possible.
-- Dispose of `Document` objects promptly using `using` statements to free up resources.
-  
+- Allow the `Document` object to be garbage‑collected when it is no longer needed.
+
 *Best Practices:*
 - Profile your application regularly to monitor resource utilization.
 - For bulk operations, consider parallel processing where appropriate.
@@ -171,7 +171,7 @@ Ready to take on more challenges? Implement this solution today!
 3. **Is there any cost associated with Aspose.PDF for .NET?**
    - A free trial is available, but full access requires purchasing a license or obtaining a temporary one.
 4. **How do I handle large PDFs efficiently in Aspose.PDF?**
-   - Use memory-efficient practices like disposing of objects promptly and processing documents in segments if possible.
+   - Use memory‑efficient practices like allowing objects to be garbage‑collected promptly and processing documents in segments if possible.
 5. **Can I convert PDF pages to images using Aspose.PDF for .NET?**
    - Yes, the library supports converting PDF content into various image formats.
 
