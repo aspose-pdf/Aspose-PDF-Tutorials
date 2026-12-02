@@ -284,7 +284,6 @@ Erfahren Sie, wie Sie PDFs mit Aspose.Pdf in HTML konvertieren und dabei vollst�
 ### [Wie man PDF nach HTML in C# exportiert – Vollständige Aspose-Anleitung](./how-to-export-pdf-to-html-in-c-complete-aspose-guide/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDFs in HTML exportieren – vollständige Anleitung mit C#‑Beispielen.
 
-### [DOCX in PNG konvertieren in C# – Vollständige Anleitung](./convert-docx-to-png-in-c-complete-guide/)
 Erfahren Sie, wie Sie DOCX-Dateien mit Aspose.PDF für .NET in PNG-Bilder in C# konvertieren.
 
 ### [PDF ohne Bilder speichern – PDF mit Aspose in HTML konvertieren](./save-pdf-without-images-convert-pdf-to-html-with-aspose/)
