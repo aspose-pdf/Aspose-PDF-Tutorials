@@ -303,7 +303,6 @@ Aspose.PDF for .NET을 사용하여 C#에서 PDF를 HTML로 저장하면서 벡�
 - [Net용 Aspose.PDF 다운로드](https://releases.aspose.com/pdf/net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-### [Aspose로 PDF 저장하기 – 단계별 가이드](./how-to-save-pdf-with-aspose-step-by-step-guide/)
 Aspose를 사용하여 PDF 파일을 저장하는 방법을 단계별로 안내합니다.
 
 {{< /blocks/products/pf/tutorial-page-section >}}

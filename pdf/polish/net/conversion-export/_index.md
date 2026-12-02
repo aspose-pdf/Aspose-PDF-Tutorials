@@ -274,7 +274,6 @@ Dowiedz się, jak konwertować dokument PDF do formatu PDF/X‑1a, zapisywać wy
 
 Samouczek krok po kroku, jak w C# przekonwertować plik PDF do formatu PDF/X przy użyciu Aspose.PDF.
 
-### [Jak zapisać PDF przy użyciu Aspose – przewodnik krok po kroku](./how-to-save-pdf-with-aspose-step-by-step-guide/)
 Dowiedz się, jak zapisać dokument PDF przy użyciu Aspose w prostych krokach, wykorzystując C# i .NET.
 ### [Zapisz PDF jako HTML przy użyciu Aspose.PDF – szybki przewodnik C#](./save-pdf-as-html-with-aspose-pdf-quick-c-guide/)
 Dowiedz się, jak szybko zapisać plik PDF jako HTML przy użyciu Aspose.PDF w C#.

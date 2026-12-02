@@ -272,7 +272,6 @@ Aspose.PDF for .NET を使用して PDF ファイルを高品質の TIFF 画像�
 
 ### [C# で PDF を PNG にレンダリングする – 完全ガイド](./how-to-render-pdf-to-png-in-c-complete-guide/)
 
-### [Aspose を使用して PDF を保存する方法 – ステップバイステップ ガイド](./how-to-save-pdf-with-aspose-step-by-step-guide/)
 Aspose を使って PDF を保存する手順を詳しく解説し、コード例とベストプラクティスを紹介します。
 ### [Aspose.PDF を使用して C# で PDF を HTML に保存する – クイック C# ガイド](./save-pdf-as-html-with-aspose-pdf-quick-c-guide/)
 Aspose.PDF for .NET を使用し、C# で PDF を高速に HTML に変換する手順を紹介します。
