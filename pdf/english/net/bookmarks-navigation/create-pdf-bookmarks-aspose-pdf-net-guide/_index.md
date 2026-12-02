@@ -76,7 +76,7 @@ This section will walk you through creating PDF bookmarks using Aspose.PDF .NET.
 First, initialize a `PdfBookmarkEditor` object and bind your PDF document:
 ```csharp
 // Path to the documents directory.
-string dataDir = RunExamples.GetDataDir_AsposePdfFacades_Bookmarks();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 // Open the document
 PdfBookmarkEditor bookmarkEditor = new PdfBookmarkEditor();
@@ -94,7 +94,7 @@ bookmarkEditor.CreateBookmarks(System.Drawing.Color.Green, true, true);
 ```
 **Parameters Explained:**
 - `Color`: Sets the bookmark text color.
-- The two booleans control whether to add bookmarks at the start/end of each page.
+- The two booleans control whether the bookmark titles are rendered in **bold** and/or **italic** style.
 
 ### Step 3: Save Your Updated PDF
 Finally, save your changes back to a new file:
@@ -115,7 +115,6 @@ Integrating this functionality with other systems like CMS platforms can streaml
 ## Performance Considerations
 Working efficiently with PDFs is crucial. Here are some tips:
 - **Optimize Resource Usage:** Monitor memory usage when processing large files.
-- **Asynchronous Processing:** Use async methods to handle I/O operations without blocking threads.
 - **Batch Operations:** Process multiple documents in batches where possible to reduce overhead.
 
 ## Conclusion
@@ -136,8 +135,6 @@ Ready to try it out? Head over to [Aspose's documentation](https://reference.asp
    - Absolutely! You can structure your bookmarks hierarchically for better navigation.
 4. **How do I handle errors during PDF processing?**
    - Implement try-catch blocks around operations to manage exceptions gracefully.
-5. **Can Aspose.PDF be used in a cloud environment?**
-   - Yes, Aspose offers cloud APIs that enable PDF manipulation in cloud applications.
 
 ## Resources
 - [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net/)
