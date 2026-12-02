@@ -17,7 +17,6 @@
 
 ## 利用可能なチュートリアル
 
-### [How to convert PDF to PDFX in C# – step‑by‑step guide](./how-to-convert-pdf-to-pdfx-in-c-step-by-step-guide/)
 
 
 ### [高度なPDFからExcelへの変換：Aspose.PDF for .NETテクニックをマスターする](./aspose-pdf-net-convert-pdfs-to-excel/)

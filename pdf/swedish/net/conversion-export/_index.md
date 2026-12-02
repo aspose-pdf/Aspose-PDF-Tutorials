@@ -274,7 +274,6 @@ Lär dig hur du konverterar PDF‑dokument till TIFF‑bilder med Aspose.PDF fö
 
 Lär dig hur du konverterar PDF till PDF/X‑1a, exporterar en sida som PNG och lägger till en textstämpel med Aspose.PDF för .NET.
 
-### [Hur du konverterar PDF till PDFX i C# – steg‑för‑steg‑guide](./how-to-convert-pdf-to-pdfx-in-c-step-by-step-guide/)
 Lär dig hur du konverterar PDF till PDFX i C# med Aspose.PDF för .NET i en detaljerad steg‑för‑steg‑guide.
 
 ### [Hur man sparar PDF med Aspose – Steg‑för‑steg‑guide](./how-to-save-pdf-with-aspose-step-by-step-guide/)

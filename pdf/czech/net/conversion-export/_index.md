@@ -58,7 +58,6 @@ Naučte se, jak převést stránky PDF do vysoce kvalitních obrázků PNG pomoc
 
 Naučte se převést PDF do formátu PDF/X-1a, exportovat stránky jako PNG a přidat textové razítko pomocí Aspose.PDF pro .NET.
 
-### [Jak převést PDF do PDF/X v C# – krok‑za‑krokem průvodce](./how-to-convert-pdf-to-pdfx-in-c-step-by-step-guide/)
 Naučte se převést PDF do PDF/X pomocí C# krok za krokem.
 
 ### [Převod PDF do BMP pomocí Aspose.PDF pro .NET: Podrobný návod](./convert-pdf-to-bmp-aspose-pdf-net/)

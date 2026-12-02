@@ -306,7 +306,6 @@ Aspose का उपयोग करके PDF को HTML में बदल�
 ### [.NET के लिए Aspose.PDF के साथ PDF को HTML में बदलें: TTF और WOFF प्रारूपों में फ़ॉन्ट सुरक्षित रखें](./convert-pdf-html-aspose-net-truetype-woff/)
 जानें कि .NET के लिए Aspose.PDF का उपयोग करके PDF को HTML में कैसे परिवर्तित किया जाए, जबकि फ़ॉन्ट को TrueType (TTF) और Web Open Font Format (WOFF) में संरक्षित रखा जाए। कोड उदाहरणों के साथ चरण-दर-चरण मार्गदर्शिका।
 
-### [C# में PDF को PDFX में बदलने का तरीका – चरण‑दर‑चरण गाइड](./how-to-convert-pdf-to-pdfx-in-c-step-by-step-guide/)
 
 ## अतिरिक्त संसाधन
 

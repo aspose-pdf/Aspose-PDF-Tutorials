@@ -293,7 +293,6 @@
 
 
 ### [วิธีข้ามการส่งออกรูปภาพใน PDF ไปเป็น HTML – คู่มือ C# ฉบับสมบูรณ์](./how-to-skip-image-export-in-pdf-to-html-complete-c-guide/)
-### [วิธีแปลง PDF เป็น PDFX ด้วย C# – คู่มือขั้นตอนโดยละเอียด](./how-to-convert-pdf-to-pdfx-in-c-step-by-step-guide/)
 เรียนรู้วิธีแปลงไฟล์ PDF เป็น PDF/X อย่างมืออาชีพด้วย C# โดยใช้ Aspose.PDF .NET พร้อมขั้นตอนและตัวอย่างโค้ด
 
 ## แหล่งข้อมูลเพิ่มเติม

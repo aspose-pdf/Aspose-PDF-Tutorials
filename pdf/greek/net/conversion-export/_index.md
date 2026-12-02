@@ -95,7 +95,6 @@ Master Aspose.PDF για .NET για απρόσκοπτη μετατροπή δ�
 ### [Μετατροπή PDF/A σε τυπικό PDF χρησιμοποιώντας το Aspose.PDF .NET: Ένας πλήρης οδηγός](./convert-pdf-a-standard-pdf-aspose-net/)
 Μάθετε πώς να μετατρέπετε απρόσκοπτα έγγραφα PDF/A σε τυπικά PDF χρησιμοποιώντας το Aspose.PDF για .NET με αυτόν τον οδηγό βήμα προς βήμα.
 
-### [Πώς να μετατρέψετε PDF σε PDFX σε C# – Οδηγός βήμα‑βήμα](./how-to-convert-pdf-to-pdfx-in-c-step-by-step-guide/)
 Μάθετε πώς να μετατρέψετε αρχεία PDF σε μορφή PDF/X χρησιμοποιώντας C# και Aspose.PDF με οδηγίες βήμα‑βήμα.
 
 ### [Μετατροπή PDF σε διαδραστική HTML με προσαρμοσμένο CSS χρησιμοποιώντας το Aspose.PDF .NET](./convert-pdfs-to-html-custom-css-aspose-pdf-net/)

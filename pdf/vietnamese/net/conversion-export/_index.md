@@ -112,7 +112,6 @@ Tìm hiểu cách chuyển đổi dễ dàng các tài liệu PDF/A sang PDF chu
 
 Tìm hiểu cách chuyển đổi tài liệu PDF sang chuẩn PDF/X-1a, xuất trang dưới dạng PNG và thêm dấu văn bản bằng Aspose.PDF cho .NET.
 
-### [Cách chuyển đổi PDF sang PDFX trong C# – hướng dẫn từng bước](./how-to-convert-pdf-to-pdfx-in-c-step-by-step-guide/)
 
 ### [Chuyển đổi PDF sang HTML tương tác với CSS tùy chỉnh bằng Aspose.PDF .NET](./convert-pdfs-to-html-custom-css-aspose-pdf-net/)
 Tìm hiểu cách chuyển đổi tài liệu PDF sang định dạng HTML tương tác, thân thiện với web bằng Aspose.PDF .NET, hoàn chỉnh với kiểu CSS tùy chỉnh.

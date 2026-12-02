@@ -120,7 +120,6 @@
 
 Преобразуйте PDF в стандарт PDF/X‑1a, экспортируйте страницу в PNG и наложите текстовый штамп.
 
-### [Как конвертировать PDF в PDFX на C# – пошаговое руководство](./how-to-convert-pdf-to-pdfx-in-c-step-by-step-guide/)
 Пошаговое руководство по конвертации PDF в PDFX с помощью Aspose.PDF для .NET.
 
 ### [Конвертируйте PDF в RGB в оттенки серого с помощью Aspose.PDF для .NET | Подробное руководство](./convert-rgb-pdfs-to-grayscale-aspose-pdf-net/)
