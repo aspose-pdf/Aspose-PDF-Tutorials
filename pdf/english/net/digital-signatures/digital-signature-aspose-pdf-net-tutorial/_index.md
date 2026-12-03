@@ -85,7 +85,7 @@ Before signing a PDF, you need to bind it to your application:
 2. **Bind the Input PDF File**:
    - Load your document by specifying its path.
    ```csharp
-   string dataDir = RunExamples.GetDataDir_AsposePdfFacades_SecuritySignatures();
+   string dataDir = "YOUR DOCUMENT DIRECTORY";
    pdfSign.BindPdf(dataDir + "DigitallySign.pdf");
    ```
 
