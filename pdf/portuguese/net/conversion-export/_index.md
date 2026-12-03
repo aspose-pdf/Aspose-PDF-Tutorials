@@ -269,7 +269,6 @@ Aprenda a salvar PDFs como HTML usando Aspose.Pdf em C#, com exemplos completos 
 
 Aprenda a converter PDFs para HTML em C# usando Aspose.PDF, com instruções detalhadas e dicas de otimização.
 
-### [Como pular a exportação de imagens ao converter PDF para HTML – Guia completo em C#](./how-to-skip-image-export-in-pdf-to-html-complete-c-guide/)
 Aprenda a converter PDFs para HTML sem exportar imagens, usando C# e Aspose.PDF, com um guia passo a passo completo.
 
 

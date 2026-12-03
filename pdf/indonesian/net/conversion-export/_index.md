@@ -53,7 +53,6 @@ Pelajari cara mengonversi halaman PDF ke format EMF menggunakan Aspose.PDF untuk
 ### [Konversi PDF ke EMF dengan Aspose.PDF untuk .NET](./convert-pdf-to-emf-aspose-dotnet/)
 Tutorial kode untuk Aspose.PDF Net
 
-### [Cara Melewatkan Ekspor Gambar dalam PDF ke HTML – Panduan Lengkap C#](./how-to-skip-image-export-in-pdf-to-html-complete-c-guide/)
 Pelajari cara mengonversi PDF ke HTML tanpa mengekspor gambar menggunakan Aspose.PDF untuk .NET dengan contoh kode C# lengkap.
 
 ### [Konversi PDF ke HTML dalam .NET Menggunakan Aspose.PDF Tanpa Menyimpan Gambar](./convert-pdf-html-net-asposepdf-no-images/)
