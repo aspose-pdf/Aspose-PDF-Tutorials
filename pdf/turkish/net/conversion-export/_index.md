@@ -43,7 +43,6 @@ Aspose.PDF Net için bir kod öğreticisi
 ### [PDF Sayfalarını Aspose.PDF .NET ile PNG'ye Dönüştürme: Kapsamlı Bir Kılavuz](./convert-pdf-pages-to-png-aspose-net/)
 Aspose.PDF for .NET kullanarak PDF sayfalarını yüksek kaliteli PNG görüntülerine nasıl dönüştüreceğinizi öğrenin. Dönüştürme sürecini verimli bir şekilde otomatikleştirmek için bu adım adım kılavuzu izleyin.
 
-### [C#'ta PDF'yi PNG'ye Dönüştürme – Tam Kılavuz](./how-to-render-pdf-to-png-in-c-complete-guide/)
 Aspose.PDF for .NET ile C# kullanarak PDF dosyalarını yüksek kaliteli PNG görüntülerine nasıl render edeceğinizi öğrenin.
 
 ### [Aspose.PDF for .NET Kullanarak PDF'yi BMP'ye Dönüştürme: Adım Adım Kılavuz](./convert-pdf-to-bmp-aspose-pdf-net/)

@@ -53,7 +53,6 @@ Hướng dẫn mã cho Aspose.PDF Net
 ### [Chuyển đổi trang PDF sang PNG bằng Aspose.PDF .NET: Hướng dẫn toàn diện](./convert-pdf-pages-to-png-aspose-net/)
 Tìm hiểu cách chuyển đổi các trang PDF thành hình ảnh PNG chất lượng cao bằng Aspose.PDF cho .NET. Thực hiện theo hướng dẫn từng bước này để tự động hóa quy trình chuyển đổi hiệu quả.
 
-### [Cách Render PDF sang PNG trong C# – Hướng dẫn toàn diện](./how-to-render-pdf-to-png-in-c-complete-guide/)
 Tìm hiểu cách chuyển đổi PDF thành PNG chất lượng cao trong C# bằng Aspose.PDF, bao gồm các bước thiết lập và mã mẫu.
 
 ### [Chuyển đổi PDF sang BMP bằng Aspose.PDF cho .NET: Hướng dẫn từng bước](./convert-pdf-to-bmp-aspose-pdf-net/)

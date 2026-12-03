@@ -114,7 +114,6 @@ Scopri come convertire i documenti PDF in immagini PNG di alta qualità utilizza
 
 Scopri come convertire PDF in immagini PNG di alta qualità usando C# e Aspose.PDF .NET con esempi pratici passo‑passo.
 
-### [Come renderizzare PDF in PNG in C# – Guida completa](./how-to-render-pdf-to-png-in-c-complete-guide/)
 Scopri come convertire PDF in immagini PNG di alta qualità usando C# e Aspose.PDF .NET, con esempi di codice passo passo.
 
 ### [Come rendere PDF in PNG con Aspose – Guida completa](./how-to-render-pdf-to-png-with-aspose-complete-guide/)

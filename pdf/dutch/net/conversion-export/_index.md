@@ -107,7 +107,6 @@ Leer hoe u PDF's als HTML opslaat in C# terwijl vectorafbeeldingen behouden blij
 ### [PDF opslaan als PNG en converteren naar PDF/X‑1a met Aspose PDF](./save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/)
 Leer hoe u een PDF opslaat als PNG en vervolgens converteert naar PDF/X‑1a met Aspose.PDF in .NET.
 
-### [Hoe PDF naar PNG te renderen in C# – Complete gids](./how-to-render-pdf-to-png-in-c-complete-guide/)
 Leer stap voor stap hoe u PDF-bestanden rendert naar PNG-afbeeldingen met C# en Aspose.PDF.
 
 ### [Hoe PDF naar PNG renderen met Aspose – Complete gids](./how-to-render-pdf-to-png-with-aspose-complete-guide/)
