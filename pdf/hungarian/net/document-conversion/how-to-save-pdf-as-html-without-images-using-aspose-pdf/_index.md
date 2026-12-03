@@ -192,7 +192,6 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 
 - [PDF konvertálása HTML-re .NET-ben az Aspose.PDF használatával képek mentése nélkül](/pdf/english/net/conversion-export/convert-pdf-html-net-asposepdf-no-images/)
 - [PDF‑t HTML‑re konvertálása Aspose.PDF .NET használatával: Képek mentése külső PNG‑ként](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
-- [PDF mentése HTML‑ként az Aspose.PDF‑vel – Gyors C# útmutató](/pdf/english/net/conversion-export/save-pdf-as-html-with-aspose-pdf-quick-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -194,7 +194,6 @@ namespace PdfToHtmlNoImages
 
 - [在 .NET 中使用 Aspose.PDF 将 PDF 转换为 HTML（不保存图像）](/pdf/english/net/conversion-export/convert-pdf-html-net-asposepdf-no-images/)
 - [使用 Aspose.PDF .NET 将 PDF 转换为 HTML：将图像保存为外部 PNG](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
-- [使用 Aspose.PDF 将 PDF 保存为 HTML – 快速 C# 指南](/pdf/english/net/conversion-export/save-pdf-as-html-with-aspose-pdf-quick-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

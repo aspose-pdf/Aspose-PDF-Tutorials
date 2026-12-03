@@ -270,7 +270,6 @@ Lär dig hur du konverterar PDF till PDFX i C# med Aspose.PDF för .NET i en det
 
 Lär dig hur du sparar PDF‑filer med Aspose i .NET med tydliga steg‑för‑steg‑instruktioner och kodexempel.
 Lär dig hur du konverterar PDF‑filer till PNG‑bilder i C# med Aspose.PDF, steg för steg med kodexempel.
-### [Spara PDF som HTML med Aspose.PDF – Snabb C#-guide](./save-pdf-as-html-with-aspose-pdf-quick-c-guide/)
 Lär dig snabbt hur du sparar PDF som HTML med Aspose.PDF i C#.
 ### [Hur man exporterar PDF till HTML i C# – Komplett Aspose-guide](./how-to-export-pdf-to-html-in-c-complete-aspose-guide/)
 Lär dig steg-för-steg hur du exporterar PDF-filer till HTML med Aspose.PDF i C# med en komplett guide.

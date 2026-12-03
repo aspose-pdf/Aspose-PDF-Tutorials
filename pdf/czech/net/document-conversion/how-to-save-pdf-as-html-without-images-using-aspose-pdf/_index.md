@@ -193,7 +193,6 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Převést PDF na HTML v .NET pomocí Aspose.PDF bez ukládání obrázků](/pdf/english/net/conversion-export/convert-pdf-html-net-asposepdf-no-images/)
 - [Konverze PDF na HTML pomocí Aspose.PDF .NET: Uložit obrázky jako externí PNG](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
-- [Uložit PDF jako HTML s Aspose.PDF – Rychlý C# průvodce](/pdf/english/net/conversion-export/save-pdf-as-html-with-aspose-pdf-quick-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

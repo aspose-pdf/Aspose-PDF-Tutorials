@@ -192,7 +192,6 @@ namespace PdfToHtmlNoImages
 
 - [แปลง PDF เป็น HTML ใน .NET โดยใช้ Aspose.PDF โดยไม่บันทึกรูปภาพ](/pdf/english/net/conversion-export/convert-pdf-html-net-asposepdf-no-images/)
 - [การแปลง PDF เป็น HTML ด้วย Aspose.PDF .NET: บันทึกรูปภาพเป็น PNG ภายนอก](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
-- [บันทึก PDF เป็น HTML ด้วย Aspose.PDF – คู่มือ C# อย่างรวดเร็ว](/pdf/english/net/conversion-export/save-pdf-as-html-with-aspose-pdf-quick-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

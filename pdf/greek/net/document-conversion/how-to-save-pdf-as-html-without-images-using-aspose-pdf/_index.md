@@ -194,7 +194,6 @@ namespace PdfToHtmlNoImages
 
 - [Μετατροπή PDF σε HTML σε .NET χρησιμοποιώντας Aspose.PDF χωρίς αποθήκευση εικόνων](/pdf/english/net/conversion-export/convert-pdf-html-net-asposepdf-no-images/)
 - [Μετατροπή PDF σε HTML χρησιμοποιώντας Aspose.PDF .NET: Αποθήκευση εικόνων ως εξωτερικά PNG](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
-- [Αποθήκευση PDF ως HTML με Aspose.PDF – Γρήγορος οδηγός C#](/pdf/english/net/conversion-export/save-pdf-as-html-with-aspose-pdf-quick-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

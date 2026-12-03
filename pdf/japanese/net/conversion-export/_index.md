@@ -266,7 +266,6 @@ Aspose.PDF for .NET を使用して PDF ファイルを高品質の TIFF 画像�
 
 
 Aspose を使って PDF を保存する手順を詳しく解説し、コード例とベストプラクティスを紹介します。
-### [Aspose.PDF を使用して C# で PDF を HTML に保存する – クイック C# ガイド](./save-pdf-as-html-with-aspose-pdf-quick-c-guide/)
 Aspose.PDF for .NET を使用し、C# で PDF を高速に HTML に変換する手順を紹介します。
 Aspose.PDF for .NET を使用して C# で DOCX ファイルをエクスポートする方法をステップバイステップで解説します。
 Aspose.PDF for .NET を使用して、PDF ドキュメントから HTML を抽出し保存する手順を詳しく解説します。

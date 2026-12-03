@@ -192,7 +192,6 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 
 - [Convertir PDF en HTML dans .NET avec Aspose.PDF sans enregistrer les images](/pdf/english/net/conversion-export/convert-pdf-html-net-asposepdf-no-images/)
 - [Conversion PDF en HTML avec Aspose.PDF .NET : Enregistrer les images en PNG externes](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
-- [Enregistrer PDF en HTML avec Aspose.PDF – Guide rapide C#](/pdf/english/net/conversion-export/save-pdf-as-html-with-aspose-pdf-quick-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
