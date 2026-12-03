@@ -67,7 +67,6 @@ Výukový program pro kódování Aspose.PDF Net
 ### [Zvládnutí Aspose.PDF .NET: Jak ověřovat digitální podpisy v souborech PDF](./aspose-pdf-net-verify-digital-signature/)
 Naučte se, jak ověřovat digitální podpisy v souborech PDF pomocí Aspose.PDF pro .NET. Zajistěte integritu a pravost dokumentu pomocí našeho podrobného návodu.
 
-### [Jak extrahovat podpisy z PDF v C# – krok za krokem průvodce](./how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
 Naučte se, jak pomocí C# získat digitální podpisy z PDF souborů pomocí Aspose.PDF krok za krokem.
 
 ### [Získání názvů podpisů PDF v C# – Kompletní programovací průvodce](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)

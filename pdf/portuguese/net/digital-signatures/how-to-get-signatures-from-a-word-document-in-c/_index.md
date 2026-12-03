@@ -239,7 +239,6 @@ Sinta‑se à vontade para experimentar o exemplo, adaptá‑lo ao seu fluxo de 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [Abrir PDF Assinado – Como Ler Suas Assinaturas Digitais](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
-- [Como Extrair Assinaturas de um PDF em C# – Guia Passo a Passo](/pdf/english/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

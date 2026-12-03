@@ -239,7 +239,6 @@ Känn dig fri att experimentera med exemplet, anpassa det till ditt eget arbetsf
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Open Signed PDF – How to Read Its Digital Signatures](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
-- [How to Extract Signatures from a PDF in C# – Step‑by‑Step Guide](/pdf/english/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

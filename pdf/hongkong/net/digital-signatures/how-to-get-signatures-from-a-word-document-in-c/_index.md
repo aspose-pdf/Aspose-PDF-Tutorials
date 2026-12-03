@@ -237,7 +237,6 @@ class SignatureReader
 以下教學與本指南緊密相關，提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在專案中探索其他實作方式。
 
 - [Open Signed PDF – How to Read Its Digital Signatures](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
-- [How to Extract Signatures from a PDF in C# – Step‑by‑Step Guide](/pdf/english/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

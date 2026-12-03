@@ -114,7 +114,6 @@
 Μάθετε πώς να επαληθεύετε υπογραφές PDF σε C# με το Aspose.Pdf, εξασφαλίζοντας την ακεραιότητα των εγγράφων σας.
 ### [Εξαγωγή υπογραφών από PDF με το Aspose.PDF – Πλήρης Οδηγός](./extract-signatures-from-pdf-with-aspose-pdf-complete-guide/)
 
-### [Πώς να εξαγάγετε υπογραφές από PDF σε C# – Οδηγός βήμα προς βήμα](./how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
 Μάθετε πώς να εξάγετε ψηφιακές υπογραφές από αρχεία PDF χρησιμοποιώντας C# και Aspose.PDF, με βήμα‑βήμα οδηγίες.
 
 ### [Πώς να εξαγάγετε τον υπογράφοντα από PDF – Πλήρης οδηγός C#](./how-to-extract-signer-from-pdf-complete-c-guide/)

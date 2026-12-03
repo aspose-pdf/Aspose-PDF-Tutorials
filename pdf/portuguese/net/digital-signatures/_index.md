@@ -117,7 +117,6 @@ Aprenda a converter PDFs para HTML e validar assinaturas digitais usando Aspose.
 ### [Tutorial de assinatura PDF – Verificar assinaturas PDF em C# com Aspose.Pdf](./pdf-signature-tutorial-verify-pdf-signatures-in-c-with-aspos/)
 Aprenda a verificar assinaturas digitais em PDFs usando C# e Aspose.Pdf, garantindo a autenticidade e integridade dos documentos.
 
-### [Como extrair assinaturas de um PDF em C# – Guia passo a passo](./how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
 Aprenda a extrair assinaturas digitais de arquivos PDF usando C# e Aspose.PDF, com exemplos de código claros e passo a passo.
 
 ### [Como extrair o assinante de um PDF – Guia completo em C#](./how-to-extract-signer-from-pdf-complete-c-guide/)

@@ -55,7 +55,6 @@ C# का उपयोग करके PDF हस्ताक्षर को �
 ### [Aspose.PDF के साथ PDF से हस्ताक्षर निकालें – पूर्ण गाइड](./extract-signatures-from-pdf-with-aspose-pdf-complete-guide/)
 Aspose.PDF का उपयोग करके PDF फ़ाइलों से सभी डिजिटल हस्ताक्षर निकालने की पूरी प्रक्रिया सीखें।
 
-### [C# में PDF से हस्ताक्षर निकालने का तरीका – चरण-दर-चरण गाइड](./how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
 C# और Aspose.PDF का उपयोग करके PDF फ़ाइलों से डिजिटल हस्ताक्षर जानकारी निकालने की विस्तृत प्रक्रिया सीखें।
 
 ### [Aspose.PDF के साथ .NET में डिजिटल हस्ताक्षर कैसे लागू करें: एक व्यापक गाइड](./implement-pdf-signatures-dotnet-aspose-pdf-guide/)

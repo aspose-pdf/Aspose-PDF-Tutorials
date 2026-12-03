@@ -58,7 +58,6 @@ Learn how to extract digital signature information from PDFs using Aspose.PDF fo
 ### [Extract signatures from PDF with Aspose.Pdf – Complete Guide](./extract-signatures-from-pdf-with-aspose-pdf-complete-guide/)
 Learn how to extract all digital signatures from a PDF using Aspose.PDF for .NET with step-by-step code examples.
 
-### [How to Extract Signatures from a PDF in C# – Step‑by‑Step Guide](./how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
 Step-by-step guide to extract digital signatures from PDF files using C# and Aspose.PDF for .NET.
 
 ### [How to Extract Signatures from PDF – Aspose C# Guide](./how-to-extract-signatures-from-pdf-aspose-c-guide/)

@@ -127,7 +127,6 @@ Lär dig hur du konverterar PDF till HTML och samtidigt validerar PDF‑signatur
 ### [Hur man verifierar signatur i PDF med Aspose.Pdf – C#-guide](./how-to-verify-signature-in-pdf-with-aspose-pdf-c-guide/)
 Lär dig hur du verifierar en digital signatur i PDF-filer med Aspose.Pdf i C#.
 
-### [Hur man extraherar signaturer från en PDF i C# – En steg‑för‑steg‑guide](./how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
 Lär dig hur du extraherar signaturer från en PDF med C# och Aspose.PDF. En detaljerad steg‑för‑steg‑guide för att hämta signaturdata.
 
 ### [Kontrollera PDF-signatur i C# – Validera digital PDF‑signatur](./check-pdf-signature-in-c-validate-digital-signature-pdf/)
