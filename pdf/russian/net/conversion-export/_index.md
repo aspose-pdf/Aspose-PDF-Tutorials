@@ -194,7 +194,6 @@
 
 
 
-### [Сохраните PDF как HTML и конвертируйте в PDF/X‑4 с помощью Aspose.PDF на C#](./save-pdf-as-html-and-convert-to-pdf-x-4-with-aspose-pdf-in-c/)
   
 Подробное руководство по сохранению PDF-файлов с использованием Aspose.PDF в .NET.
 

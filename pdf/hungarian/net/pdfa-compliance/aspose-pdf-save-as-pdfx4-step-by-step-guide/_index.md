@@ -224,7 +224,6 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [pdfx4 konverziós útmutató – PDF szabvány beállítása és PDF konvertálása Aspose használatával](/pdf/english/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/)
 - [Aspose PDF konverzió C#‑ban: betöltés, konvertálás PDF/X-4‑re, mentés](/pdf/english/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/)
-- [PDF mentése HTML‑ként és konvertálás PDF/X‑4‑re Aspose.PDF‑del C#‑ban](/pdf/english/net/conversion-export/save-pdf-as-html-and-convert-to-pdf-x-4-with-aspose-pdf-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -222,7 +222,6 @@ Conversion completed successfully.
 
 - [pdfx4 轉換教學 – 設定 PDF 標準並使用 Aspose 轉換 PDF](/pdf/english/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/)
 - [Aspose PDF 轉換（C#）：載入、轉換為 PDF/X-4、儲存](/pdf/english/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/)
-- [將 PDF 另存為 HTML 並使用 Aspose.PDF 在 C# 中轉換為 PDF/X‑4](/pdf/english/net/conversion-export/save-pdf-as-html-and-convert-to-pdf-x-4-with-aspose-pdf-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
