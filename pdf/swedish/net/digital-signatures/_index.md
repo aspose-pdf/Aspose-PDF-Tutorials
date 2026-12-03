@@ -116,7 +116,6 @@ Lär dig hur du laddar ett signerat PDF-dokument och listar alla dess signaturer
 ### [Verifiera PDF-signatur och lägg till rektangel i PDF med Aspose](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 Lär dig hur du verifierar en PDF-signatur och ritar en rektangel i PDF-dokumentet med Aspose.
 
-### [Exportera PDF till HTML och validera PDF-signatur med Aspose](./export-pdf-to-html-validate-pdf-signature-with-aspose/)
 Lär dig hur du konverterar PDF till HTML och samtidigt validerar PDF-signaturer med Aspose.PDF för .NET.
 
 ### [Hur du sparar PDF som HTML och validerar PDF‑signaturer](./how-to-save-pdf-as-html-and-validate-pdf-signatures/)
