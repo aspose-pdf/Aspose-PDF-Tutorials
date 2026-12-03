@@ -72,7 +72,6 @@ Aspose.PDF Net 程式碼教學
 
 ### [使用 Aspose.PDF 從 PDF 中提取簽名 – 完整指南](./extract-signatures-from-pdf-with-aspose-pdf-complete-guide/)
 本完整指南說明如何使用 Aspose.PDF 從 PDF 文件中提取所有簽名資訊，包含程式碼範例與步驟說明。
-### [如何從 PDF 中提取簽署者 – 完整 C# 指南](./how-to-extract-signer-from-pdf-complete-c-guide/)
 了解如何使用 Aspose.PDF for .NET 在 C# 中從 PDF 提取簽署者資訊，提供完整步驟與程式碼範例。
 
 ### [在 C# 中檢索 PDF 簽名名稱 – 完整程式設計指南](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)

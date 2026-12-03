@@ -102,7 +102,6 @@ Scopri come convertire un PDF in HTML e verificare la firma digitale usando Aspo
 Scopri come estrarre le firme da un PDF utilizzando C# con Aspose.PDF. Questa guida passo passo mostra il codice e le best practice.
 ### [Come verificare PDF – Convalidare la firma PDF con Aspose](./how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 
-### [Come estrarre il firmatario da PDF – Guida completa C#](./how-to-extract-signer-from-pdf-complete-c-guide/)
 Scopri come estrarre il nome del firmatario da un PDF usando Aspose.PDF per .NET con esempi di codice C#.
 
 ### [Verifica della firma PDF in C# – Guida completa Aspose.PDF](./validate-pdf-digital-signature-in-c-complete-aspose-pdf-guid/)

@@ -63,7 +63,6 @@ Hướng dẫn mã cho Aspose.PDF Net
 ### [Làm chủ Aspose.PDF .NET: Cách xác minh chữ ký số trong tệp PDF](./aspose-pdf-net-verify-digital-signature/)
 Tìm hiểu cách xác minh chữ ký số trong tệp PDF bằng Aspose.PDF cho .NET. Đảm bảo tính toàn vẹn và xác thực của tài liệu với hướng dẫn từng bước của chúng tôi.
 
-### [Cách trích xuất người ký từ PDF – Hướng dẫn C# đầy đủ](./how-to-extract-signer-from-pdf-complete-c-guide/)
 Hướng dẫn chi tiết cách trích xuất thông tin người ký từ PDF bằng C# và Aspose.PDF.
 
 ### [Cách xác minh chữ ký PDF trong C# – Hướng dẫn chi tiết từng bước](./how-to-verify-pdf-signature-in-c-complete-step-by-step-tutor/)

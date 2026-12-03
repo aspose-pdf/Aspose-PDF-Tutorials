@@ -76,7 +76,6 @@ Aprenda a validar firmas digitales en PDFs usando C# y Aspose.PDF con una guía 
 
 ### [Extraer firmas de PDF con Aspose.Pdf – Guía completa](./extract-signatures-from-pdf-with-aspose-pdf-complete-guide/)
 Aprenda a extraer todas las firmas de documentos PDF usando Aspose.Pdf con esta guía paso a paso.
-### [Cómo extraer el firmante de un PDF – Guía completa en C#](./how-to-extract-signer-from-pdf-complete-c-guide/)
 Aprenda a extraer el nombre del firmante de un PDF usando Aspose.PDF en C# con esta guía paso a paso.
 
 ### [Cómo verificar la firma PDF en C# – Tutorial completo paso a paso](./how-to-verify-pdf-signature-in-c-complete-step-by-step-tutor/)
