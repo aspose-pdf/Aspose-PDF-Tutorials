@@ -28,7 +28,6 @@ Un tutorial sul codice per Aspose.PDF Net
 ### [Come modificare la lingua della firma PDF con Aspose.PDF per .NET](./change-pdf-signature-language-aspose-net/)
 Scopri come personalizzare il testo della firma digitale nei PDF utilizzando Aspose.PDF per .NET. Perfetto per la preparazione e la localizzazione di documenti multilingue.
 
-### [Come creare e verificare le firme PDF utilizzando Aspose.PDF per .NET](./create-verify-pdf-signatures-aspose-net/)
 Scopri come creare, firmare e verificare le firme PDF in modo sicuro con Aspose.PDF per .NET. Migliora i flussi di lavoro dei tuoi documenti con questa guida completa.
 
 ### [Come estrarre le informazioni sulla firma PDF utilizzando Aspose.PDF .NET: una guida passo passo](./extract-pdf-signature-info-aspose-pdf-net/)

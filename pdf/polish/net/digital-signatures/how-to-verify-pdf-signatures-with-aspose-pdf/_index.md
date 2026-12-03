@@ -229,7 +229,6 @@ Teraz wiesz, **how to verify pdf** pliki zawierające podpisy cyfrowe przy użyc
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak tworzyć i weryfikować podpisy PDF przy użyciu Aspose.PDF for .NET](/pdf/english/net/digital-signatures/create-verify-pdf-signatures-aspose-net/)
 - [Sprawdzanie podpisów PDF w C# – Jak odczytać podpisane pliki PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Jak usunąć cyfrowe podpisy PDF przy użyciu Aspose.PDF .NET | Kompletny przewodnik](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
 

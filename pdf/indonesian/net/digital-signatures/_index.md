@@ -71,7 +71,6 @@ Pelajari cara mengekstrak tanda tangan dari PDF menggunakan Aspose.Pdf dengan pa
 
 ### [Cara Mengubah Bahasa Tanda Tangan PDF dengan Aspose.PDF untuk .NET](./change-pdf-signature-language-aspose-net/)
 Pelajari cara menyesuaikan teks tanda tangan digital dalam PDF menggunakan Aspose.PDF untuk .NET. Sempurna untuk persiapan dan pelokalan dokumen multibahasa.
-### [Cara Membuat dan Memverifikasi Tanda Tangan PDF Menggunakan Aspose.PDF untuk .NET](./create-verify-pdf-signatures-aspose-net/)
 Pelajari cara membuat, menandatangani, dan memverifikasi tanda tangan PDF dengan aman menggunakan Aspose.PDF untuk .NET. Tingkatkan alur kerja dokumen Anda dengan panduan lengkap ini.
 ### [Cara Mengekstrak Informasi Tanda Tangan PDF Menggunakan Aspose.PDF .NET: Panduan Langkah demi Langkah](./extract-pdf-signature-info-aspose-pdf-net/)
 Pelajari cara mengekstrak informasi tanda tangan digital dari PDF menggunakan Aspose.PDF untuk .NET. Panduan langkah demi langkah ini mencakup instalasi, implementasi, dan aplikasi praktis.

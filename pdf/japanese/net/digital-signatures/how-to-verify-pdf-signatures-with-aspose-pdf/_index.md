@@ -229,7 +229,6 @@ class VerifyPdfSignatures
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.PDF for .NET を使用した PDF 署名の作成と検証方法](/pdf/english/net/digital-signatures/create-verify-pdf-signatures-aspose-net/)
 - [C# で PDF 署名をチェック – 署名付き PDF ファイルの読み取り方法](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Aspose.PDF .NET で PDF デジタル署名を削除する方法 | 完全ガイド](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
 

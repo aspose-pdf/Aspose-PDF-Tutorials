@@ -231,7 +231,6 @@ Voel je vrij om het voorbeeld aan je eigen workflow aan te passen, en laat het o
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF‑handtekeningen te maken en te verifiëren met Aspose.PDF voor .NET](/pdf/english/net/digital-signatures/create-verify-pdf-signatures-aspose-net/)
 - [PDF‑handtekeningen controleren in C# – Hoe ondertekende PDF‑bestanden te lezen](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Hoe PDF‑digitale handtekeningen te verwijderen met Aspose.PDF .NET | Complete gids](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
 

@@ -28,7 +28,6 @@ Kód oktatóanyag az Aspose.PDF Nethez
 ### [PDF aláírási nyelvének módosítása az Aspose.PDF for .NET segítségével](./change-pdf-signature-language-aspose-net/)
 Ismerje meg, hogyan szabhatja testre a digitális aláírás szövegét PDF-ekben az Aspose.PDF for .NET segítségével. Tökéletes többnyelvű dokumentumok elkészítéséhez és lokalizálásához.
 
-### [PDF aláírások létrehozása és ellenőrzése az Aspose.PDF for .NET használatával](./create-verify-pdf-signatures-aspose-net/)
 Ismerje meg, hogyan hozhat létre, írhat alá és ellenőrizhet biztonságosan PDF-aláírásokat az Aspose.PDF for .NET segítségével. Javítsa dokumentum-munkafolyamatait ezzel az átfogó útmutatóval.
 
 ### [PDF aláírási információk kinyerése az Aspose.PDF .NET használatával: lépésről lépésre útmutató](./extract-pdf-signature-info-aspose-pdf-net/)

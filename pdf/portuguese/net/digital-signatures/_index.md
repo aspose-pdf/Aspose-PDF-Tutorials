@@ -31,7 +31,6 @@ Um tutorial de código para Aspose.PDF Net
 ### [Como alterar o idioma da assinatura de PDF com Aspose.PDF para .NET](./change-pdf-signature-language-aspose-net/)
 Aprenda a personalizar o texto da assinatura digital em PDFs usando o Aspose.PDF para .NET. Perfeito para preparação e localização de documentos multilíngues.
 
-### [Como criar e verificar assinaturas de PDF usando Aspose.PDF para .NET](./create-verify-pdf-signatures-aspose-net/)
 Aprenda a criar, assinar e verificar assinaturas de PDF com segurança com o Aspose.PDF para .NET. Aprimore seus fluxos de trabalho com documentos com este guia completo.
 
 ### [Adicionar assinatura digital PDF em C# – Guia completo](./add-digital-signature-pdf-in-c-complete-guide/)

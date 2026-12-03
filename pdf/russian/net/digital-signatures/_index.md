@@ -24,7 +24,6 @@
 
 ### [Как изменить язык подписи PDF с помощью Aspose.PDF для .NET](./change-pdf-signature-language-aspose-net/)
 
-### [Как создавать и проверять подписи PDF с помощью Aspose.PDF для .NET](./create-verify-pdf-signatures-aspose-net/)
 
 ### [Как извлечь информацию из подписи PDF с помощью Aspose.PDF .NET: пошаговое руководство](./extract-pdf-signature-info-aspose-pdf-net/)
 

@@ -27,7 +27,6 @@ Dowiedz się, jak cyfrowo podpisać plik PDF o niestandardowym wyglądzie za pom
 Samouczek dotyczący kodu dla Aspose.PDF Net
 ### [Jak zmienić język podpisu PDF za pomocą Aspose.PDF dla .NET](./change-pdf-signature-language-aspose-net/)
 Dowiedz się, jak dostosować tekst podpisu cyfrowego w plikach PDF za pomocą Aspose.PDF dla .NET. Idealne do przygotowywania i lokalizacji dokumentów wielojęzycznych.
-### [Jak tworzyć i weryfikować podpisy PDF za pomocą Aspose.PDF dla .NET](./create-verify-pdf-signatures-aspose-net/)
 Dowiedz się, jak bezpiecznie tworzyć, podpisywać i weryfikować podpisy PDF za pomocą Aspose.PDF dla .NET. Ulepsz swoje przepływy pracy nad dokumentami dzięki temu kompleksowemu przewodnikowi.
 ### [Jak wyodrębnić informacje o podpisie PDF za pomocą Aspose.PDF .NET: przewodnik krok po kroku](./extract-pdf-signature-info-aspose-pdf-net/)
 Dowiedz się, jak wyodrębnić informacje o podpisie cyfrowym z plików PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik krok po kroku obejmuje instalację, implementację i praktyczne zastosowania.

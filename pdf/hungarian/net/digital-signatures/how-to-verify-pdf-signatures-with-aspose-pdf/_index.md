@@ -234,7 +234,6 @@ Nyugodtan igazítsa a mintát saját munkafolyamatához, és jelezze, ha speciá
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeiben.
 
-- [Hogyan hozzunk létre és ellenőrizzünk PDF aláírásokat az Aspose.PDF for .NET használatával](/pdf/english/net/digital-signatures/create-verify-pdf-signatures-aspose-net/)
 - [PDF aláírások ellenőrzése C#‑ban – Hogyan olvassuk be az aláírt PDF fájlokat](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [PDF digitális aláírások eltávolítása Aspose.PDF .NET‑el | Teljes útmutató](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
 

@@ -27,7 +27,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDF-Dateien mit benutzerdefiniert
 Ein Code-Tutorial für Aspose.PDF Net
 ### [So ändern Sie die PDF-Signatursprache mit Aspose.PDF für .NET](./change-pdf-signature-language-aspose-net/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET digitalen Signaturtext in PDFs anpassen. Perfekt für die mehrsprachige Dokumentvorbereitung und -lokalisierung.
-### [So erstellen und überprüfen Sie PDF-Signaturen mit Aspose.PDF für .NET](./create-verify-pdf-signatures-aspose-net/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDF-Signaturen sicher erstellen, signieren und verifizieren. Optimieren Sie Ihre Dokumenten-Workflows mit diesem umfassenden Leitfaden.
 ### [So extrahieren Sie PDF-Signaturinformationen mit Aspose.PDF .NET: Eine Schritt‑für‑Schritt‑Anleitung](./extract-pdf-signature-info-aspose-pdf-net/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET digitale Signaturinformationen aus PDFs extrahieren. Diese Schritt‑für‑Schritt‑Anleitung behandelt Installation, Implementierung und praktische Anwendungen.
