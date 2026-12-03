@@ -75,7 +75,6 @@ Scopri come verificare la firma digitale di un PDF usando Aspose.PDF con C#. Gui
 ### [Tutorial firma PDF – Verifica le firme PDF in C# con Aspose.Pdf](./pdf-signature-tutorial-verify-pdf-signatures-in-c-with-aspos/)
 Scopri come verificare le firme PDF in C# usando Aspose.Pdf, con esempi di codice e best practice per garantire l'integrità dei documenti.
 
-### [Verifica della firma PDF in C# – Convalida firma digitale PDF](./check-pdf-signature-in-c-validate-digital-signature-pdf/)
 Scopri come convalidare una firma digitale PDF in C# con esempi di codice dettagliati.
 
 ### [Recuperare i nomi delle firme PDF in C# – Guida completa di programmazione](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
