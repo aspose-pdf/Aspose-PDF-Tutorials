@@ -67,7 +67,6 @@ C# を使用して PDF 署名を検証する完全な手順をステップバイ
 ### [C# で Aspose.PDF を使用して PDF 署名を確認する – 完全ガイド](./check-pdf-signature-in-c-with-aspose-pdf-full-guide/)
 C# と Aspose.PDF を使い、PDF のデジタル署名を検証する手順を詳細に解説します。実装方法とベストプラクティスを網羅。
 
-### [Aspose.Pdf で PDF から署名を抽出する – 完全ガイド](./extract-signatures-from-pdf-with-aspose-pdf-complete-guide/)
 Aspose.Pdf を使用して PDF からデジタル署名を抽出する方法を学びます。このガイドでは、抽出手順とサンプルコードを詳しく解説します。
 ### [PDF から署名者を抽出する方法 – 完全 C# ガイド](./how-to-extract-signer-from-pdf-complete-c-guide/)
 C# で PDF から署名者情報を抽出する方法をステップバイステップで解説します。

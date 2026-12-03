@@ -106,7 +106,6 @@ Leer hoe u PDF-bestanden exporteert naar HTML en de digitale handtekening contro
 Leer hoe u digitale handtekeningen in PDF's kunt verifiëren met Aspose.Pdf in C#.
 ### [PDF-handtekening tutorial – PDF-handtekeningen verifiëren in C# met Aspose.Pdf](./pdf-signature-tutorial-verify-pdf-signatures-in-c-with-aspos/)
 
-### [Handtekeningen uit PDF extraheren met Aspose.Pdf – Complete gids](./extract-signatures-from-pdf-with-aspose-pdf-complete-guide/)
 Leer hoe u alle handtekeningen uit een PDF-document kunt halen met Aspose.Pdf in een stapsgewijze handleiding.
 
 ### [Hoe handtekeningen uit een PDF te extraheren in C# – Stapsgewijze handleiding](./how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)

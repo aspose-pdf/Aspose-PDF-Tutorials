@@ -101,7 +101,6 @@ Apprenez à vérifier les signatures numériques dans les fichiers PDF en utilis
 ### [Tutoriel de signature PDF – Vérifier les signatures PDF en C# avec Aspose.Pdf](./pdf-signature-tutorial-verify-pdf-signatures-in-c-with-aspos/)
 Apprenez à vérifier les signatures PDF en C# avec Aspose.Pdf grâce à un guide pratique.
 
-### [Extraire les signatures d'un PDF avec Aspose.PDF – Guide complet](./extract-signatures-from-pdf-with-aspose-pdf-complete-guide/)
 Découvrez comment extraire les signatures d'un PDF avec Aspose.PDF. Ce guide complet couvre les étapes de récupération et d'analyse des signatures.
 
 ### [Comment extraire les signatures d'un PDF en C# – guide étape par étape](./how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
