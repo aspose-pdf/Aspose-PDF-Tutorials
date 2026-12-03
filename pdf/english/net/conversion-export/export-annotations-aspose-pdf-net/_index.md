@@ -37,7 +37,7 @@ Before we dive in, let's review the prerequisites you need.
 ## Prerequisites
 
 To follow this tutorial effectively, ensure you have:
-- **Aspose.PDF for .NET Library**: Version 21.10 or later is required for its advanced functionalities.
+- **Aspose.PDF for .NET Library**: The latest version is required for its advanced functionalities.
 - **Development Environment**: Familiarity with C# and Visual Studio will be beneficial. Ensure your environment supports running .NET applications.
 - **Basic Knowledge**: Understanding file I/O operations in .NET is helpful but not mandatory.
 
@@ -81,9 +81,9 @@ With everything set up, let's dive into exporting annotations using Aspose.PDF f
 ### Step 1: Create PdfAnnotationEditor Object
 Create an instance of the `PdfAnnotationEditor` class to manipulate PDF annotations.
 ```csharp
+using Aspose.Pdf.Facades;
 // Initialize PdfAnnotationEditor object
-class PdfAnnotationEditor(annotationEditor) {
-}
+PdfAnnotationEditor annotationEditor = new PdfAnnotationEditor();
 ```
 This setup is crucial for editing annotations.
 
@@ -91,24 +91,22 @@ This setup is crucial for editing annotations.
 Open your target PDF file using the `BindPdf` method, which binds your document to the editor:
 ```csharp
 // Specify the path to the input PDF document
-string dataDir = RunExamples.GetDataDir_AsposePdfFacades_Annotations();
-class PdfAnnotationEditor(annotationEditor) {
-    annotationEditor.BindPdf(dataDir + "ExportAnnotations.pdf");
-}
+string dataDir = "YOUR DOCUMENT DIRECTORY";
+annotationEditor.BindPdf(dataDir + "ExportAnnotations.pdf");
 ```
 
 ### Step 3: Export Annotations
 Use `ExportAnnotationsXfdf` to extract specific types of annotations:
 ```csharp
+using Aspose.Pdf.Annotations;
 // Define the annotation types you wish to export
 string[] annotType = { AnnotationType.FreeText.ToString(), AnnotationType.Line.ToString() };
 
 // Create a file stream for saving exported XFDF content
-using (FileStream fileStream = new FileStream(dataDir + "exportannotations.xfdf", FileMode.Create)) {
+using (FileStream fileStream = new FileStream(dataDir + "exportannotations.xfdf", FileMode.Create))
+{
     // Export annotations from pages 1 to 5
-    class PdfAnnotationEditor(annotationEditor) {
-        annotationEditor.ExportAnnotationsXfdf(fileStream, 1, 5, annotType);
-    }
+    annotationEditor.ExportAnnotationsXfdf(fileStream, 1, 5, annotType);
 }
 ```
 **Explanation:**
@@ -118,10 +116,7 @@ using (FileStream fileStream = new FileStream(dataDir + "exportannotations.xfdf"
 ### Step 4: Save Output PDF
 Save your changes by exporting the document:
 ```csharp
-// Save the output PDF with exported annotations
-class PdfAnnotationEditor(annotationEditor) {
-    annotationEditor.Save(dataDir + "ExportAnnotations_out.pdf");
-}
+annotationEditor.Save(dataDir + "ExportAnnotations_out.pdf");
 ```
 This ensures modifications are preserved in a separate document.
 
