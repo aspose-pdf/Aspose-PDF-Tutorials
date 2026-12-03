@@ -121,7 +121,6 @@ Learn how to load a signed PDF and enumerate its digital signatures using Aspose
 ### [verify pdf signature and add rectangle pdf with Aspose](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 Learn how to verify a PDF signature and draw a rectangle on the document using Aspose.PDF for .NET.
 
-### [export pdf to html & validate pdf signature with Aspose](./export-pdf-to-html-validate-pdf-signature-with-aspose/)
 Learn how to export PDFs to HTML and validate PDF signatures using Aspose.PDF for .NET in a step-by-step guide.
 
 ### [pdf signature tutorial – Verify PDF signatures in C# with Aspose.Pdf](./pdf-signature-tutorial-verify-pdf-signatures-in-c-with-aspos/)

@@ -98,7 +98,6 @@ Naučte se, jak ověřit podpis PDF a převést PDF dokument do HTML pomocí Asp
 Naučte se, jak načíst podepsaný PDF soubor a získat seznam všech digitálních podpisů pomocí Aspose.PDF pro .NET v C#.
 ### [Ověření podpisu PDF a přidání obdélníku do PDF pomocí Aspose](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 Naučte se, jak ověřit podpis PDF a přidat obdélníkovou oblast pomocí Aspose.PDF pro .NET.
-### [Export PDF do HTML a ověření podpisu PDF pomocí Aspose](./export-pdf-to-html-validate-pdf-signature-with-aspose/)
 Naučte se exportovat PDF do HTML a ověřit digitální podpis PDF pomocí Aspose.PDF pro .NET.
 ### [Výukový program o podpisu PDF – Ověření PDF podpisů v C# s Aspose.Pdf](./pdf-signature-tutorial-verify-pdf-signatures-in-c-with-aspos/)
 Naučte se, jak ověřovat PDF podpisy v C# pomocí Aspose.Pdf a zajistit integritu dokumentů.
