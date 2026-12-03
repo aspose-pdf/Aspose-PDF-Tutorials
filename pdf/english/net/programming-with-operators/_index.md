@@ -31,7 +31,7 @@ pdf.Save("output.pdf");
 | Title | Description |
 | --- | --- |
 | [Create custom graphics state in PDF using Aspose.PDF]({{< relref "create-custom-graphics-state-in-pdf-using-aspose-pdf" >}}) | Learn how to create a custom graphics state in a PDF using Aspose.PDF for .NET in this step-by-step guide. |
-| [How to create custom graphics state in a PDF using Aspose.PDF]({{< relref "how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pdf" >}}) | Learn how to create a custom graphics state in a PDF using Aspose.PDF for .NET in this step-by-step guide. |
+| [How to create custom graphics state in a PDF using Aspose.PDF]({{< relref "how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd" >}}) | Learn how to create a custom graphics state in a PDF using Aspose.PDF for .NET in this step-by-step guide. |
 | [Create empty PDF dictionary in C# with Aspose.PDF]({{< relref "create-empty-pdf-dictionary-in-c-with-aspose-pdf" >}}) | Learn how to create an empty PDF dictionary using Aspose.PDF for .NET in C#. |
 | [Draw XForm on Page]({{< relref "draw-xform-on-page" >}}) | Learn how to draw XForms in PDF using Aspose.PDF for .NET with this comprehensive step-by-step guide. |
 | [Iterate Collection C# – Simple Guide to Loop Over Items]({{< relref "iterate-collection-c-simple-guide-to-loop-over-items" >}}) | Learn how to loop over collections in C# using simple examples with Aspose.PDF for .NET. |
