@@ -298,7 +298,6 @@ Tanulja meg, hogyan konvertálhat PDF-et PDF/X-1A formátumba, exportálhat olda
 
 Tanulja meg, hogyan konvertálhat PDF fájlokat PDF/X formátumba C#-ban az Aspose.PDF for .NET segítségével, részletes lépésekkel.
 
-### [PDF mentése Aspose segítségével – Lépésről lépésre útmutató](./how-to-save-pdf-with-aspose-step-by-step-guide/)
 Ismerje meg, hogyan menthet PDF fájlokat az Aspose könyvtár segítségével részletes, lépésről lépésre útmutatóval.
 
 ### [DOCX konvertálása HTML-be C#-ban – Teljes programozási útmutató](./convert-docx-to-html-in-c-complete-programming-guide/)

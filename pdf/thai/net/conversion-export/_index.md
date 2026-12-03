@@ -257,7 +257,6 @@
 เรียนรู้วิธีบันทึก PDF เป็น HTML แล้วแปลงเป็น PDF/X‑4 ด้วย Aspose.PDF ใน C#
 
 
-### [วิธีบันทึก PDF ด้วย Aspose – คู่มือขั้นตอนโดยขั้นตอน](./how-to-save-pdf-with-aspose-step-by-step-guide/)
 เรียนรู้วิธีบันทึกไฟล์ PDF ด้วย Aspose อย่างละเอียดด้วยขั้นตอนที่ชัดเจน
 
 ### [บันทึก PDF เป็น HTML ด้วย Aspose – คู่มือ C# ฉบับสมบูรณ์](./save-pdf-as-html-with-aspose-c-guide/)

@@ -209,7 +209,6 @@ Aspose.PDF for .NET kullanarak C# ile PDF dosyalarını PDF/X formatına nasıl 
 ### [C# ile PDF'yi HTML olarak kaydetme – Tam Adım‑Adım Kılavuz](./save-pdf-as-html-with-c-complete-step-by-step-guide/)
 C# ve Aspose.PDF for .NET kullanarak PDF dosyalarını HTML'ye dönüştürmeyi adım adım öğrenin.
 
-### [Aspose ile PDF Kaydetme – Adım Adım Kılavuz](./how-to-save-pdf-with-aspose-step-by-step-guide/)
 Aspose.PDF for .NET kullanarak PDF dosyalarını kaydetme sürecini adım adım öğrenin.
 ### [Aspose PDF ile PDF'yi PNG Olarak Kaydedin ve PDF/X‑1a'ya Dönüştürün](./save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/)
 Aspose PDF kullanarak PDF dosyasını PNG olarak kaydedip ardından PDF/X‑1a standardına dönüştürmeyi öğrenin.

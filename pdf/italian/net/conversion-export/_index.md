@@ -279,7 +279,6 @@ Scopri come trasformare documenti PDF in PDF/X utilizzando Aspose.PDF per .NET c
 ### [Converti PDF in PNG con Aspose.PDF .NET: una guida completa](./convert-pdf-to-png-aspose-net/)
 Scopri come convertire i documenti PDF in immagini PNG di alta qualità utilizzando Aspose.PDF per .NET. Segui questa guida passo passo per automatizzare il processo di conversione in modo efficiente.
 
-### [Come salvare PDF con Aspose – Guida passo‑step](./how-to-save-pdf-with-aspose-step-by-step-guide/)
 Scopri come salvare correttamente i file PDF con Aspose.PDF usando esempi di codice C# passo passo.
 Scopri come convertire rapidamente i PDF in HTML usando C# e Aspose.Pdf con questa guida passo passo.
 
