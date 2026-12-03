@@ -114,7 +114,6 @@ Aspose.PDF Net 程式碼教學
 了解如何使用 Aspose.PDF for .NET 將 PDF 檔案無縫轉換為 DOC 和 DOCX 格式。透過我們的逐步指南掌握高階轉換技術。
 
 了解如何使用 Aspose.PDF for .NET 將 PDF 匯出為 DOCX，提供 C# 開發人員的完整步驟說明。
-### [在 C# 中將 docx 轉換為 png – 完整指南](./convert-docx-to-png-in-c-complete-guide/)
 了解如何使用 Aspose.PDF for .NET 在 C# 中將 docx 文件轉換為高品質 PNG 圖像，提供完整步驟與程式碼範例。
 
 ### [使用 Aspose.PDF for .NET 將 PDF 轉換為 XML：逐步指南](./convert-pdf-to-xml-aspose-pdf-net/)

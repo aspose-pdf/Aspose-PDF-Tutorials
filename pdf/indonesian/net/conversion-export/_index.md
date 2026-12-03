@@ -201,7 +201,6 @@ Pelajari cara mengekspor dokumen DOCX menggunakan Aspose.PDF untuk .NET dengan c
 
 Pelajari cara mengonversi PDF ke format PDF/X menggunakan Aspose.PDF untuk .NET dengan contoh kode C# langkah demi langkah.
 
-### [Mengonversi docx ke png dalam C# – Panduan Lengkap](./convert-docx-to-png-in-c-complete-guide/)
 Pelajari cara mengonversi file DOCX menjadi gambar PNG menggunakan C# dan Aspose.PDF dengan contoh kode lengkap.
 
 Pelajari cara mengonversi PDF ke HTML dan menghilangkan gambar secara otomatis menggunakan Aspose.PDF untuk .NET.
