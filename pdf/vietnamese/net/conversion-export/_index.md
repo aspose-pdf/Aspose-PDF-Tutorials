@@ -67,7 +67,6 @@ Hướng dẫn mã cho Aspose.PDF Net
 ### [Chuyển đổi PDF sang HTML bằng Aspose.PDF cho .NET: Hướng dẫn đầu ra luồng](./convert-pdf-html-aspose-dotnet-guide/)
 Tìm hiểu cách chuyển đổi tệp PDF sang HTML bằng Aspose.PDF cho .NET bằng cách sử dụng đầu ra luồng. Nâng cao khả năng tích hợp và khả năng truy cập web của bạn.
 
-### [Lưu PDF dưới dạng HTML với Aspose.Pdf – Hướng dẫn C# đầy đủ](./save-pdf-as-html-with-aspose-pdf-complete-c-guide/)
 Hướng dẫn chi tiết cách lưu tài liệu PDF thành HTML bằng Aspose.Pdf trong C#, bao gồm cấu hình và ví dụ thực tế.
 
 Hướng dẫn chi tiết cách lưu nội dung HTML từ tệp PDF bằng Aspose.PDF cho .NET.

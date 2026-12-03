@@ -29,7 +29,6 @@ Leer hoe u XML-gegevens kunt converteren naar professionele PDF-documenten met A
 ### [Uitgebreide handleiding: PDF naar HTML converteren met Aspose.PDF .NET met aangepaste strategieën](./convert-pdf-html-aspose-dotnet-custom-strategies/)
 Leer hoe u PDF's naar HTML converteert met aangepaste strategieën met Aspose.PDF voor .NET. Behoud een hoge beeldkwaliteit en werk effectief met afbeeldingen, lettertypen en CSS.
 
-### [PDF opslaan als HTML met Aspose.Pdf – Complete C#-gids](./save-pdf-as-html-with-aspose-pdf-complete-c-guide/)
 Leer hoe u PDF-bestanden omzet naar HTML met Aspose.Pdf in C#, stap voor stap met voorbeeldcode.
 
 ### [Hoe PDF naar HTML exporteren in C# – Complete Aspose-gids](./how-to-export-pdf-to-html-in-c-complete-aspose-guide/)
