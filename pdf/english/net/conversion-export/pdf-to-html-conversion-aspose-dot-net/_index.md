@@ -1,6 +1,6 @@
 ---
 title: "PDF to HTML Conversion with Aspose.PDF for .NET"
-description: "A code tutorial for Aspose.PDF Net"
+description: "Step-by-step guide: PDF to HTML Conversion with Aspose.PDF for .NET."
 date: "2025-04-10"
 weight: 1
 url: "/net/conversion-export/pdf-to-html-conversion-aspose-dot-net/"
@@ -97,10 +97,9 @@ Here, we load the source PDF file. Ensure your file path is correctly set to avo
 ##### Step 2: Configure HTML Save Options
 
 ```csharp
-using Aspose.Pdf.Saving;
 
 HtmlSaveOptions options = new HtmlSaveOptions();
-options.PartsEmbeddingMode = PartsEmbeddingModes.EmbedAllIntoHtml;
+options.PartsEmbeddingMode = HtmlSaveOptions.PartsEmbeddingModes.EmbedAllIntoHtml;
 ```
 We instantiate `HtmlSaveOptions` and configure it to embed all resources into the HTML file.
 
