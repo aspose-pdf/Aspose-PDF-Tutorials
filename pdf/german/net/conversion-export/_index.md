@@ -253,7 +253,6 @@ Erfahren Sie, wie Sie ein PDF erstellen, ein Rechteck hinzufügen und es anschli
 
 ### [PDF-zu-TIFF-Konvertierung in .NET mit Aspose.PDF: Eine Schritt-für-Schritt-Anleitung](./pdf-to-tiff-conversion-aspose-pdf-net/)
 Erfahren Sie, wie Sie PDF-Dokumente mit Aspose.PDF für .NET in TIFF-Bilder konvertieren. Beherrschen Sie benutzerdefinierte Farbtiefen und erweiterte Bildverarbeitungstechniken.
-### [PDF als HTML speichern mit Aspose – Vollständige C#-Anleitung](./save-pdf-as-html-with-aspose-complete-c-guide/)
 Erfahren Sie, wie Sie PDFs mit Aspose in HTML konvertieren und dabei eine vollständige C#-Implementierung Schritt für Schritt umsetzen.
 
 ### [PDF als HTML speichern mit C# – Vollständige Schritt‑für‑Schritt‑Anleitung](./save-pdf-as-html-with-c-complete-step-by-step-guide/)

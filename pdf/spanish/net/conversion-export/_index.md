@@ -79,7 +79,6 @@ Aprenda a convertir PDFs a HTML y validar firmas digitales usando Aspose.PDF par
 ### [Convertir PDF a HTML en .NET usando Aspose.PDF sin guardar imágenes](./convert-pdf-html-net-asposepdf-no-images/)
 Aprenda a convertir archivos PDF a HTML con Aspose.PDF para .NET sin guardar las imágenes por separado. Mantenga la integridad del diseño con nuestra guía detallada.
 
-### [Guardar PDF como HTML con Aspose – Guía completa en C#](./save-pdf-as-html-with-aspose-complete-c-guide/)
 Aprenda a guardar archivos PDF como HTML usando Aspose.PDF en C#, con ejemplos paso a paso y opciones de personalización.
 
 ### [Guardar PDF como HTML con C# – Guía completa paso a paso](./save-pdf-as-html-with-c-complete-step-by-step-guide/)
