@@ -102,7 +102,6 @@ Dowiedz się, jak zapisać PDF jako PNG, a następnie przekształcić go do stan
 Dowiedz się, jak konwertować pliki PDF na obrazy PNG w C# przy użyciu Aspose.PDF, krok po kroku z praktycznymi przykładami.
 ### [Jak renderować PDF do PNG w C# – Kompletny przewodnik](./how-to-render-pdf-to-png-in-c-complete-guide/)
 Dowiedz się, jak renderować pliki PDF do obrazów PNG w C# przy użyciu Aspose.PDF, krok po kroku.
-### [Jak renderować strony PDF jako obrazy PNG – kompletny przewodnik Aspose.PDF](./how-to-render-pdf-pages-as-png-images-complete-aspose-pdf-gu/)
 Dowiedz się, jak konwertować strony PDF na obrazy PNG przy użyciu Aspose.PDF w .NET, krok po kroku.
 ### [Konwertuj PDF do HTML w C# – Kompletny przewodnik krok po kroku](./convert-pdf-to-html-in-c-complete-step-by-step-guide/)
 Dowiedz się, jak konwertować pliki PDF do HTML w C# przy użyciu Aspose.PDF, krok po kroku z praktycznymi przykładami.
