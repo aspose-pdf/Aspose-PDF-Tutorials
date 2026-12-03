@@ -98,7 +98,6 @@ Aspose.PDF Net에 대한 코드 튜토리얼
 ### [Aspose.PDF .NET을 사용하여 사용자 지정 이미지 URL을 사용하여 PDF를 HTML로 변환: 포괄적인 가이드](./convert-pdf-html-custom-image-urls-aspose-pdf-net/)
 Aspose.PDF for .NET을 사용하여 PDF 문서를 HTML 형식으로 변환하는 방법을 알아보세요. 여기에는 이미지 URL을 사용자 지정하고 맞춤형 리소스 절약 전략을 구현하는 방법도 포함됩니다.
 
-### [PDF에서 HTML을 저장하는 방법 – 단계별 가이드](./how-to-save-html-from-pdf-step-by-step-guide/)
 Aspose.PDF for .NET을 사용하여 PDF에서 HTML을 추출하고 저장하는 방법을 단계별로 안내합니다.
 Aspose.PDF for .NET을 사용하여 C#에서 PDF를 HTML로 변환하는 전체 단계별 가이드를 확인하세요.
 

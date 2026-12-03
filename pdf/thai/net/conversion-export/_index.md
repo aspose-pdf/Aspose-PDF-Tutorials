@@ -268,7 +268,6 @@
 เรียนรู้วิธีบันทึกไฟล์ PDF เป็น HTML ด้วย C# ผ่านคู่มือขั้นตอนเต็มที่ครอบคลุม
 
 เรียนรู้วิธีแปลง PDF เป็น PDF/X‑1a ส่งออกหน้าเป็น PNG และเพิ่มตราข้อความด้วย Aspose.PDF สำหรับ .NET
-### [วิธีบันทึก HTML จาก PDF – คู่มือแบบทีละขั้นตอน](./how-to-save-html-from-pdf-step-by-step-guide/)
 เรียนรู้วิธีบันทึกไฟล์ HTML จาก PDF อย่างละเอียดด้วยขั้นตอนที่ชัดเจน
 
 ### [วิธีส่งออก PDF เป็น HTML ด้วย C# – คู่มือ Aspose ฉบับสมบูรณ์](./how-to-export-pdf-to-html-in-c-complete-aspose-guide/)

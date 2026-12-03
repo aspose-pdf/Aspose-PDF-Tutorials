@@ -70,7 +70,6 @@ Tìm hiểu cách chuyển đổi tệp PDF sang HTML bằng Aspose.PDF cho .NET
 ### [Lưu PDF dưới dạng HTML với Aspose.Pdf – Hướng dẫn C# đầy đủ](./save-pdf-as-html-with-aspose-pdf-complete-c-guide/)
 Hướng dẫn chi tiết cách lưu tài liệu PDF thành HTML bằng Aspose.Pdf trong C#, bao gồm cấu hình và ví dụ thực tế.
 
-### [Cách lưu HTML từ PDF – Hướng dẫn từng bước](./how-to-save-html-from-pdf-step-by-step-guide/)
 Hướng dẫn chi tiết cách lưu nội dung HTML từ tệp PDF bằng Aspose.PDF cho .NET.
 ### [Cách bỏ qua xuất hình ảnh khi chuyển PDF sang HTML – Hướng dẫn C# đầy đủ](./how-to-skip-image-export-in-pdf-to-html-complete-c-guide/)
 Tìm hiểu cách chuyển PDF sang HTML mà không xuất hình ảnh, sử dụng Aspose.PDF cho .NET với C#.
