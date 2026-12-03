@@ -83,7 +83,6 @@ Tanuld meg, hogyan konvertálhatsz PDF fájlokat HTML-be az Aspose.PDF for .NET 
 ### [PDF konvertálása HTML-be .NET-ben Aspose.PDF használatával képek mentése nélkül](./convert-pdf-html-net-asposepdf-no-images/)
 Tanuld meg, hogyan konvertálhatsz PDF fájlokat HTML-be az Aspose.PDF for .NET segítségével anélkül, hogy külön mentenéd a képeket. Őrizd meg az elrendezés integritását részletes útmutatónkkal.
 
-### [Hogyan hagyjuk ki a képek exportálását PDF-ből HTML-be – Teljes C# útmutató](./how-to-skip-image-export-in-pdf-to-html-complete-c-guide/)
 Tanulja meg, hogyan lehet elkerülni a képek exportálását PDF-ből HTML-be az Aspose.PDF for .NET használatával C#-ban.
 
 ### [PDF konvertálása HTML-be .NET-ben egyéni képútvonalakkal az Aspose.PDF használatával](./convert-pdf-html-custom-image-paths-dotnet/)

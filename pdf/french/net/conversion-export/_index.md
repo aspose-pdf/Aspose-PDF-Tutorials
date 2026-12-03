@@ -261,7 +261,6 @@ Apprenez à enregistrer des PDF en HTML avec Aspose.Pdf en C#, grâce à un guid
 Un tutoriel de code pour Aspose.PDF Net
 
 Apprenez à extraire et enregistrer le contenu HTML d'un PDF avec Aspose.PDF pour .NET grâce à ce guide détaillé.
-### [Comment ignorer l'exportation d'images lors de la conversion PDF en HTML – Guide complet C#](./how-to-skip-image-export-in-pdf-to-html-complete-c-guide/)
 Apprenez à désactiver l'exportation d'images lors de la conversion PDF en HTML avec Aspose.PDF pour .NET en C#.
 
 ### [Conversion PDF en TIFF dans .NET avec Aspose.PDF : guide étape par étape](./pdf-to-tiff-conversion-aspose-pdf-net/)

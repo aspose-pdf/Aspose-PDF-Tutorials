@@ -276,7 +276,6 @@ Aspose.PDF for .NET を使い、C# で PDF を HTML にエクスポートする�
 C# で Aspose.Words を利用し、docx ファイルを高品質な HTML に変換する方法をステップバイステップで解説します。
 ### [C#でdocxをpngに変換する – 完全ガイド](./convert-docx-to-png-in-c-complete-guide/)
 C# と Aspose.Words for .NET を使用して、docx ファイルを高品質な PNG 画像に変換する方法をステップバイステップで解説します。
-### [PDF から HTML への画像エクスポートをスキップする方法 – 完全 C# ガイド](./how-to-skip-image-export-in-pdf-to-html-complete-c-guide/)
 
 Aspose.PDF を使い、PDF を HTML に保存し、さらに PDF/X‑4 形式に変換する方法を解説します。
 
