@@ -225,7 +225,6 @@ Aspose.PDF for .NET ile tek bir PDF sayfasını yüksek kaliteli PNG görüntüs
 Aspose.PDF for .NET ile PDF'den resimleri çıkartarak HTML'ye dönüştürmeyi öğrenin.
 
 Aspose.PDF for .NET kullanarak PDF'yi HTML'ye kaydederken yeni bir PDF oluşturup içine dikdörtgen şekil eklemeyi öğrenin.
-### [PDF'den HTML'ye Görüntü Dışa Aktarımını Atlamanın Yolu – Tam C# Kılavuzu](./how-to-skip-image-export-in-pdf-to-html-complete-c-guide/)
 Aspose.PDF for .NET ile PDF'den HTML'ye dönüştürürken görüntüleri dışa aktarmamayı sağlayan C# kod örneklerini keşfedin.
 
 Aspose.PDF for .NET kullanarak PDF'yi HTML'ye dönüştürmek için eksiksiz bir programlama rehberi.
