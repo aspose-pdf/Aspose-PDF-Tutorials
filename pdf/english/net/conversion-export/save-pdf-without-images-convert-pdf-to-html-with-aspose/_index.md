@@ -27,8 +27,8 @@ schemas:
   steps:
   - name: Load the PDF with `Document`.
     text: Load the PDF with `Document`.
-  - name: Set `HtmlSaveOptions.SkipImages = true`.
-    text: Set `HtmlSaveOptions.SkipImages = true`.
+  - name: Set `HtmlSaveOptions.RasterImagesSavingMode = HtmlSaveOptions.RasterImagesSavingModes.DontSave`.
+    text: Set `HtmlSaveOptions.RasterImagesSavingMode = HtmlSaveOptions.RasterImagesSavingModes.DontSave`.
   - name: Call `Save` to **export PDF to HTML**.
     text: Call `Save` to **export PDF to HTML**.
   type: HowTo
@@ -65,7 +65,7 @@ No external tools, no command‑line hacks—just pure C# code you can drop into
 
 ## Prerequisites
 
-* .NET 6.0 or later (the API works on .NET Framework 4.6+ as well).  
+* A .NET development environment (Visual Studio or the `dotnet` CLI).
 * A valid Aspose.PDF for .NET license (or you can use the free evaluation mode).  
 * Basic familiarity with C# and Visual Studio (or any IDE you prefer).  
 
@@ -93,24 +93,24 @@ using (var pdfDocument = new Document("YOUR_DIRECTORY/source.pdf"))
 
 ## Step 2: Configure HTML Save Options – Skip Images
 
-Now comes the magic part. Aspose.PDF’s `HtmlSaveOptions` lets you fine‑tune the conversion process. Setting `SkipImages = true` tells the engine to ignore every raster or vector picture it encounters.
+Now comes the magic part. Aspose.PDF’s `HtmlSaveOptions` lets you fine‑tune the conversion process. Setting `RasterImagesSavingMode` to `DontSave` tells the engine to ignore every raster picture it encounters.
 
 ```csharp
 // Step 2: Configure HTML save options to omit images
 var htmlSaveOptions = new HtmlSaveOptions
 {
-    // This flag strips out all <img> tags from the generated HTML
-    SkipImages = true,
+    // This flag strips out all raster <img> tags from the generated HTML
+    RasterImagesSavingMode = HtmlSaveOptions.RasterImagesSavingModes.DontSave,
 
     // Optional: keep the original layout but without pictures
     FixedLayout = true,
 
     // Optional: embed CSS inline for a single‑file output
-    EmbedCss = true
+    PartsEmbeddingMode = HtmlSaveOptions.PartsEmbeddingModes.EmbedAllIntoHtml
 };
 ```
 
-> **Pro tip:** If you later decide you need images for a specific conversion, just flip `SkipImages` to `false`. The same code works for both scenarios.
+> **Pro tip:** If you later decide you need images for a specific conversion, just change `RasterImagesSavingMode` to another value such as `AsExternalPngFilesReferencedViaSvg`. The same code works for both scenarios.
 
 ---
 
@@ -148,10 +148,10 @@ If you see a proper `<html>` tag and no `<img>` elements, the conversion succeed
 | Question | Answer |
 |----------|--------|
 | **Will the text formatting be preserved?** | Yes. Aspose keeps fonts, headings, and tables intact. Only the image data is stripped. |
-| **What about SVG images?** | They are treated as images and will be omitted when `SkipImages` is `true`. |
+| **What about SVG images?** | SVG images are vector graphics and are not affected by `RasterImagesSavingMode`. They will still be saved unless you change other options such as `PartsEmbeddingMode`. |
 | **Can I convert multiple PDFs in a batch?** | Absolutely. Wrap the above code in a `foreach` loop over a directory of PDFs. |
 | **Do I need a license for this feature?** | The evaluation version works, but it adds a watermark to the output. A license removes it. |
-| **What if I need custom CSS?** | Set `htmlSaveOptions.CustomCss` to a string containing your styles. |
+| **What if I need custom CSS?** | Use `htmlSaveOptions.CustomCssSavingStrategy` to provide your own CSS handling logic. |
 
 ---
 
@@ -179,12 +179,12 @@ class PdfToHtmlWithoutImages
                 // If the PDF is encrypted, provide the password here
                 // pdfDocument.Decrypt("yourPassword");
 
-                // Configure options to skip images
+                // Configure options to skip raster images
                 var htmlSaveOptions = new HtmlSaveOptions
                 {
-                    SkipImages = true,
+                    RasterImagesSavingMode = HtmlSaveOptions.RasterImagesSavingModes.DontSave,
                     FixedLayout = true,
-                    EmbedCss = true
+                    PartsEmbeddingMode = HtmlSaveOptions.PartsEmbeddingModes.EmbedAllIntoHtml
                 };
 
                 // Save as HTML without images
@@ -215,7 +215,7 @@ class PdfToHtmlWithoutImages
 </head>
 <body>
     <p>This is a sample paragraph from the PDF.</p>
-    <!-- No <img> tags appear because we set SkipImages = true -->
+    <!-- No <img> tags appear because raster images were omitted -->
 </body>
 </html>
 ```
@@ -229,7 +229,7 @@ Run the program, open `noImages.html` in a browser, and you’ll see a clean tex
 We’ve just covered everything you need to **save PDF without images** by **convert PDF to HTML** using Aspose.PDF. The key steps are:
 
 1. Load the PDF with `Document`.  
-2. Set `HtmlSaveOptions.SkipImages = true`.  
+2. Set `HtmlSaveOptions.RasterImagesSavingMode = HtmlSaveOptions.RasterImagesSavingModes.DontSave`.  
 3. Call `Save` to **export PDF to HTML**.  
 
 From here you can experiment with additional options—like custom CSS, different output folders, or batch processing—to fit your project’s needs.  
