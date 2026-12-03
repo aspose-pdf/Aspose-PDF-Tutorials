@@ -123,7 +123,6 @@ Learn how to convert PDFs to HTML and verify digital signatures using Aspose.PDF
 ### [Convert PDF to PNG with Aspose.PDF .NET: Enhance Font Hinting for Sharp Text Rendering]({{< relref "convert-pdf-png-aspose-net-font-hinting.md" >}})
 Learn how to convert PDF documents into high‑quality PNG images using Aspose.PDF .NET, ensuring sharp text rendering through font hinting.
 
-### [How to render PDF to PNG with Aspose – Complete Guide]({{< relref "how-to-render-pdf-to-png-with-aspose-complete-guide.md" >}})
 Learn how to render PDF files to PNG images using Aspose.PDF for .NET with detailed code examples and best practices.
 
 ### [Convert PDF to PNG with Aspose.PDF .NET: A Comprehensive Guide]({{< relref "/net/conversion-export/convert-pdf-pages-to-png-aspose-net/" >}})

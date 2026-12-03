@@ -214,7 +214,6 @@
 - [Загрузить Aspose.PDF для Net](https://releases.aspose.com/pdf/net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-### [Как отобразить PDF в PNG с помощью Aspose – Полное руководство](./how-to-render-pdf-to-png-with-aspose-complete-guide/)
 Узнайте, как преобразовать PDF в изображения PNG с помощью Aspose, следуя пошаговому полному руководству.
 
 Подробное руководство по конвертации страниц PDF в PNG‑изображения с использованием Aspose.PDF для .NET.
