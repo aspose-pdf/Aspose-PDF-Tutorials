@@ -60,7 +60,6 @@ Un tutorial de código para Aspose.PDF Net
 ### [Convertir páginas PDF a PNG con Aspose.PDF .NET: una guía completa](./convert-pdf-pages-to-png-aspose-net/)
 Aprenda a convertir páginas PDF en imágenes PNG de alta calidad con Aspose.PDF para .NET. Siga esta guía paso a paso para automatizar el proceso de conversión de forma eficiente.
 
-### [Cómo renderizar páginas PDF como imágenes PNG – guía completa de Aspose.PDF](./how-to-render-pdf-pages-as-png-images-complete-aspose-pdf-gu/)
 Aprenda a renderizar páginas PDF como imágenes PNG de alta calidad con Aspose.PDF .NET siguiendo esta guía completa paso a paso.
 
 ### [Convertir PDF a BMP con Aspose.PDF para .NET: guía paso a paso](./convert-pdf-to-bmp-aspose-pdf-net/)
