@@ -58,7 +58,6 @@ En kodhandledning för Aspose.PDF Net
 ### [Mastering Aspose.PDF .NET: Hur man verifierar digitala signaturer i PDF-filer](./aspose-pdf-net-verify-digital-signature/)
 Lär dig hur du verifierar digitala signaturer i PDF-filer med Aspose.PDF för .NET. Säkerställ dokumentintegritet och äkthet med vår steg-för-steg-guide.
 
-### [Kontrollera PDF-signatur i C# med Aspose.PDF – Komplett guide](./check-pdf-signature-in-c-with-aspose-pdf-full-guide/)
 Lär dig hur du kontrollerar PDF-signatur i C# med Aspose.PDF i en komplett steg-för-steg-guide.
 
 ### [Hur man verifierar PDF-signatur i C# – Komplett steg‑för‑steg‑guide](./how-to-verify-pdf-signature-in-c-complete-step-by-step-guide/)
