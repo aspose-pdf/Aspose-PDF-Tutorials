@@ -243,7 +243,6 @@
 دليل شامل يوضح كيفية تحويل ملفات PDF إلى صيغة PDF/X باستخدام Aspose.PDF في C# خطوة بخطوة.
 
 دليل شامل يوضح كيفية حفظ ملفات PDF باستخدام Aspose خطوة بخطوة باستخدام C#.
-### [حفظ PDF كـ HTML باستخدام Aspose.Pdf – دليل كامل C#](./save-pdf-as-html-with-aspose-pdf-complete-c-guide/)
 دليل شامل يوضح كيفية حفظ ملفات PDF كصفحات HTML باستخدام Aspose.Pdf في C# مع أمثلة عملية.
 
 ### [كيفية تصدير PDF إلى HTML في C# – دليل Aspose الكامل](./how-to-export-pdf-to-html-in-c-complete-aspose-guide/)

@@ -31,7 +31,6 @@ Ismerje meg, hogyan konvertálhat XML adatokat professzionális PDF dokumentumok
 ### [Átfogó útmutató: PDF konvertálása HTML-be Aspose.PDF .NET használatával egyéni stratégiákkal](./convert-pdf-html-aspose-dotnet-custom-strategies/)
 Tanuld meg, hogyan konvertálhatsz PDF fájlokat HTML-be egyéni stratégiákkal az Aspose.PDF for .NET segítségével. Tartsd fenn a magas minőséget, kezeld hatékonyan a képeket, betűtípusokat és CSS-t.
 
-### [PDF mentése HTML-ként az Aspose.PDF segítségével – Teljes C# útmutató](./save-pdf-as-html-with-aspose-pdf-complete-c-guide/)
 Tanulja meg, hogyan menthet PDF fájlokat HTML formátumba C#-ban az Aspose.PDF segítségével, lépésről lépésre útmutatóval.
 
 ### [PDF exportálása HTML-be C#-ban – Teljes Aspose útmutató](./how-to-export-pdf-to-html-in-c-complete-aspose-guide/)

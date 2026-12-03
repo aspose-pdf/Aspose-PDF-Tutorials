@@ -270,7 +270,6 @@ Aspose を使って PDF を保存する手順を詳しく解説し、コード�
 Aspose.PDF for .NET を使用し、C# で PDF を高速に HTML に変換する手順を紹介します。
 Aspose.PDF for .NET を使用して C# で DOCX ファイルをエクスポートする方法をステップバイステップで解説します。
 Aspose.PDF for .NET を使用して、PDF ドキュメントから HTML を抽出し保存する手順を詳しく解説します。
-### [Aspose.PDF .NET を使用して PDF を HTML に保存する：完全 C# ガイド](./save-pdf-as-html-with-aspose-pdf-complete-c-guide/)
 
 ### [C# で PDF を HTML にエクスポートする：完全 Aspose ガイド](./how-to-export-pdf-to-html-in-c-complete-aspose-guide/)
 Aspose.PDF for .NET を使い、C# で PDF を HTML にエクスポートする手順を詳しく解説します。
