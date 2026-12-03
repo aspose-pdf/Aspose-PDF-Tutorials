@@ -262,7 +262,6 @@ The following tutorials cover closely related topics that build on the technique
 
 - [pdfx4 변환 튜토리얼 – PDF 표준 설정 및 Aspose를 사용한 PDF 변환](/pdf/english/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/)
 - [C#에서 Aspose PDF 변환 – 로드, PDF/X-4로 변환, 저장](/pdf/english/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/)
-- [PDF를 HTML로 저장하고 Aspose.PDF를 사용해 C#에서 PDF/X‑4로 변환](/pdf/english/net/conversion-export/save-pdf-as-html-and-convert-to-pdf-x-4-with-aspose-pdf-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

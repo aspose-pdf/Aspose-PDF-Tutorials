@@ -225,7 +225,6 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 
 - [Tutorial de conversión pdfx4 – establecer estándar PDF y convertir PDF usando Aspose](/pdf/english/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/)
 - [Conversión de PDF Aspose en C#: cargar, convertir a PDF/X-4, guardar](/pdf/english/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/)
-- [Guardar PDF como HTML y convertir a PDF/X‑4 con Aspose.PDF en C#](/pdf/english/net/conversion-export/save-pdf-as-html-and-convert-to-pdf-x-4-with-aspose-pdf-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
