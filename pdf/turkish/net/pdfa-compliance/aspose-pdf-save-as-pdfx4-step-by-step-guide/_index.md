@@ -225,7 +225,6 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [pdfx4 dönüşüm öğreticisi – PDF standardını ayarlayın ve Aspose ile PDF dönüştürün](/pdf/english/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/)
 - [Aspose PDF Dönüşümü C#'ta: Yükle, PDF/X-4'e Dönüştür, Kaydet](/pdf/english/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/)
-- [PDF'yi HTML olarak kaydedin ve Aspose.PDF ile C#'ta PDF/X‑4'e Dönüştürün](/pdf/english/net/conversion-export/save-pdf-as-html-and-convert-to-pdf-x-4-with-aspose-pdf-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -225,7 +225,6 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 
 - [samouczek konwersji pdfx4 – ustaw standard PDF i konwertuj PDF przy użyciu Aspose](/pdf/english/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/)
 - [Konwersja Aspose PDF w C#: Ładowanie, konwersja do PDF/X-4, zapis](/pdf/english/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/)
-- [Zapisz PDF jako HTML i konwertuj do PDF/X‑4 przy użyciu Aspose.PDF w C#](/pdf/english/net/conversion-export/save-pdf-as-html-and-convert-to-pdf-x-4-with-aspose-pdf-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

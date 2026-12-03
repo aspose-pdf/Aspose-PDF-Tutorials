@@ -208,7 +208,6 @@ Pelajari cara mengonversi PDF ke HTML dan menghilangkan gambar secara otomatis m
 
 ### [Simpan PDF sebagai HTML – Buat PDF, tambahkan bentuk persegi panjang](./save-pdf-as-html-create-pdf-add-rectangle-shape/)
 Pelajari cara menyimpan PDF sebagai HTML, membuat PDF, dan menambahkan bentuk persegi panjang menggunakan Aspose.PDF untuk .NET.
-### [Simpan PDF sebagai HTML dan Konversi ke PDF/X‑4 dengan Aspose.PDF di C#](./save-pdf-as-html-and-convert-to-pdf-x-4-with-aspose-pdf-in-c/)
 
 ## Sumber Daya Tambahan
 

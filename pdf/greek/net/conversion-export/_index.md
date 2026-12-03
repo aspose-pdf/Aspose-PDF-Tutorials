@@ -224,7 +224,6 @@ Master Aspose.PDF για .NET για απρόσκοπτη μετατροπή δ�
 ### [Πώς να αποθηκεύσετε PDF ως HTML σε C# ενώ διατηρείτε τα διανύσματα](./how-to-save-pdf-as-html-in-c-while-preserving-vectors/)
 Μάθετε πώς να αποθηκεύσετε PDF ως HTML σε C# διατηρώντας τα διανύσματα για υψηλή ποιότητα.
 
-### [Αποθήκευση PDF ως HTML με Aspose – Πλήρης οδηγός C#](./save-pdf-as-html-and-convert-to-pdf-x-4-with-aspose-pdf-in-c/)
 Μάθετε πώς να αποθηκεύσετε PDF ως HTML και να το μετατρέψετε σε PDF/X‑4 χρησιμοποιώντας το Aspose.PDF σε C#.
 ### [πώς να αποθηκεύσετε HTML από PDF – Οδηγός βήμα προς βήμα](./how-to-save-html-from-pdf-step-by-step-guide/)
 Μάθετε πώς να εξάγετε HTML από αρχεία PDF με αναλυτικές οδηγίες βήμα προς βήμα.

@@ -225,7 +225,6 @@ Conversion completed successfully.
 
 - [pdfx4 रूपांतरण ट्यूटोरियल – PDF मानक सेट करें और Aspose का उपयोग करके PDF बदलें](/pdf/english/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/)
 - [C# में Aspose PDF रूपांतरण: लोड करें, PDF/X-4 में बदलें, सहेजें](/pdf/english/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/)
-- [PDF को HTML के रूप में सहेजें और C# में Aspose.PDF के साथ PDF/X‑4 में बदलें](/pdf/english/net/conversion-export/save-pdf-as-html-and-convert-to-pdf-x-4-with-aspose-pdf-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

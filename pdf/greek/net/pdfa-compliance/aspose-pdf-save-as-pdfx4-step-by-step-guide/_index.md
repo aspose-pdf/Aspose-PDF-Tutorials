@@ -225,7 +225,6 @@ Conversion completed successfully.
 
 - [tutorial μετατροπής pdfx4 – ορισμός προτύπου PDF και μετατροπή PDF με χρήση Aspose](/pdf/english/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/)
 - [Μετατροπή Aspose PDF σε C#: Φόρτωση, Μετατροπή σε PDF/X-4, Αποθήκευση](/pdf/english/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/)
-- [Αποθήκευση PDF ως HTML και Μετατροπή σε PDF/X‑4 με Aspose.PDF σε C#](/pdf/english/net/conversion-export/save-pdf-as-html-and-convert-to-pdf-x-4-with-aspose-pdf-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

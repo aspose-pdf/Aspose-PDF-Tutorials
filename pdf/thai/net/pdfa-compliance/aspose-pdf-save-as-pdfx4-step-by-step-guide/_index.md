@@ -225,7 +225,6 @@ Conversion completed successfully.
 
 - [บทแนะนำการแปลง pdfx4 – ตั้งค่ามาตรฐาน PDF และแปลง PDF ด้วย Aspose](/pdf/english/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/)
 - [การแปลง Aspose PDF ใน C#: โหลด, แปลงเป็น PDF/X-4, บันทึก](/pdf/english/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/)
-- [บันทึก PDF เป็น HTML และแปลงเป็น PDF/X‑4 ด้วย Aspose.PDF ใน C#](/pdf/english/net/conversion-export/save-pdf-as-html-and-convert-to-pdf-x-4-with-aspose-pdf-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
