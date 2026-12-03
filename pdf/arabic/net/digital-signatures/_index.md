@@ -35,7 +35,6 @@
 برنامج تعليمي لبرمجة Aspose.PDF Net
 ### [إتقان Aspose.PDF .NET: كيفية التحقق من التوقيعات الرقمية في ملفات PDF](./aspose-pdf-net-verify-digital-signature/)
 ### [التحقق من توقيع PDF في C# – دليل شامل للتحقق من صحة التوقيع الرقمي للملف PDF](./verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-### [التحقق من توقيع PDF في C# باستخدام Aspose.PDF – دليل كامل](./check-pdf-signature-in-c-with-aspose-pdf-full-guide/)
 ### [كيفية التحقق من توقيع PDF في C# – دليل خطوة بخطوة كامل](./how-to-verify-pdf-signature-in-c-complete-step-by-step-guide/)
 
 ### [التحقق من توقيع PDF في C# – دليل خطوة بخطوة](./verify-pdf-signature-in-c-step-by-step-guide/)

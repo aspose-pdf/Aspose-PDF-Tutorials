@@ -133,7 +133,6 @@ Learn how to extract the signer information from a PDF using Aspose.PDF for .NET
 
 Learn how to verify PDF signatures in C# using Aspose.PDF for .NET, ensuring document authenticity.
 
-### [Check PDF Signature in C# with Aspose.PDF – Full Guide](./check-pdf-signature-in-c-with-aspose-pdf-full-guide/)
 Learn how to check and validate PDF signatures in C# using Aspose.PDF with step‑by‑step instructions.
 
 ### [Validate PDF digital signature in C# – complete Aspose.Pdf guide](./validate-pdf-digital-signature-in-c-complete-aspose-pdf-guid/)
