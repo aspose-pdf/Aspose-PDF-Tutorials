@@ -36,9 +36,9 @@ In this tutorial we’ll walk through loading a PDF document in C#, creating a P
 
 ## What You’ll Need
 
-- **Aspose.PDF for .NET** (version 23.9 or later). The library is commercial, but there’s a free trial you can use for testing.
+- **Aspose.PDF for .NET** (the latest version). The library is commercial, but there’s a free trial you can use for testing.
 - A **code‑signing certificate** in `.pfx` format and its password.
-- .NET 6+ (or .NET Framework 4.7+). The API works on both, but the examples target .NET 6 for modern syntax.
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - An IDE such as Visual Studio 2022 – though any editor that can compile C# will do.
 
 That’s it. No extra NuGet packages beyond Aspose.PDF, no obscure configuration files. Let’s get cracking.
@@ -195,7 +195,7 @@ When you need PDF/A‑1b or PDF/A‑2b compliance, set the `PdfFileSignature`’
 - **Pro tip:** Always keep a copy of the original PDF. Even though signing is non‑destructive, a mis‑configured rectangle can make the signature invisible or oddly placed.
 - **Watch out for:** Using a weak hash algorithm (MD5) will cause modern viewers to flag the signature as insecure. Stick with SHA‑256 or SHA‑512.
 - **Performance tip:** If you only need an invisible signature, set `isVisible: false`. This skips the rendering of a form field and can shave a few milliseconds off large batch jobs.
-- **Debugging:** Aspose.PDF writes detailed logs if you enable `Aspose.Pdf.Logging`. Turn it on when you’re troubleshooting certificate chain issues.
+- **Debugging:** Aspose.PDF can write detailed logs by setting the `EnableNotificationLogging` property on the `Document` instance to `true`. Turn it on when you’re troubleshooting certificate chain issues.
 
 ## Conclusion
 
