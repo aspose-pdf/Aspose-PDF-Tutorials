@@ -85,7 +85,6 @@ C# में Aspose.PDF का उपयोग करके PDF को HTML म�
 ### [PDF को HTML के रूप में सहेजें – PDF बनाएं, आयताकार आकार जोड़ें](./save-pdf-as-html-create-pdf-add-rectangle-shape/)
 PDF बनाकर आयताकार आकार जोड़ें और उसे HTML फ़ाइल के रूप में सहेजें। Aspose.PDF .NET के साथ चरण-दर-स्टेप मार्गदर्शिका।
 
-### [C# में PDF को HTML के रूप में सहेजें, वेक्टर को संरक्षित रखते हुए](./how-to-save-pdf-as-html-in-c-while-preserving-vectors/)
 C# में Aspose.PDF का उपयोग करके PDF को HTML में सहेजें, जबकि वेक्टर ग्राफ़िक्स को बनाए रखें।
 
 ### [छवियों को सहेजे बिना Aspose.PDF का उपयोग करके .NET में PDF को HTML में बदलें](./convert-pdf-html-net-asposepdf-no-images/)

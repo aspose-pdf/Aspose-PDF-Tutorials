@@ -295,7 +295,6 @@ Aprenda a renderizar archivos PDF en imágenes PNG de alta calidad usando Aspose
 ### [Guardar PDF como HTML y convertir a PDF/X‑4 con Aspose.PDF en C#](./save-pdf-as-html-and-convert-to-pdf-x-4-with-aspose-pdf-in-c/)
 Aprenda a guardar un PDF como HTML y luego convertirlo a PDF/X‑4 usando Aspose.PDF en C#.
 
-### [Cómo guardar PDF como HTML en C# preservando vectores](./how-to-save-pdf-as-html-in-c-while-preserving-vectors/)
 Aprenda a guardar PDFs como HTML manteniendo los gráficos vectoriales usando Aspose.PDF en C#.
 
 ## Recursos adicionales

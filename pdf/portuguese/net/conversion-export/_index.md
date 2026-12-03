@@ -272,7 +272,6 @@ Aprenda a converter PDFs para HTML em C# usando Aspose.PDF, com instruções det
 ### [Como pular a exportação de imagens ao converter PDF para HTML – Guia completo em C#](./how-to-skip-image-export-in-pdf-to-html-complete-c-guide/)
 Aprenda a converter PDFs para HTML sem exportar imagens, usando C# e Aspose.PDF, com um guia passo a passo completo.
 
-### [Como salvar PDF como HTML em C# preservando vetores](./how-to-save-pdf-as-html-in-c-while-preserving-vectors/)
 
 ### [Conversão de PDF para TIFF no .NET usando Aspose.PDF: um guia passo a passo](./pdf-to-tiff-conversion-aspose-pdf-net/)
 Aprenda a converter documentos PDF em imagens TIFF usando o Aspose.PDF para .NET. Domine profundidades de cores personalizadas e técnicas avançadas de processamento de imagens.
