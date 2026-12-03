@@ -28,7 +28,6 @@ Hướng dẫn mã cho Aspose.PDF Net
 ### [Cách thay đổi ngôn ngữ chữ ký PDF bằng Aspose.PDF cho .NET](./change-pdf-signature-language-aspose-net/)
 Tìm hiểu cách tùy chỉnh văn bản chữ ký số trong PDF bằng Aspose.PDF cho .NET. Hoàn hảo cho việc chuẩn bị và bản địa hóa tài liệu đa ngôn ngữ.
 
-### [Cách tạo và xác minh chữ ký PDF bằng Aspose.PDF cho .NET](./create-verify-pdf-signatures-aspose-net/)
 Tìm hiểu cách tạo, ký và xác minh chữ ký PDF an toàn bằng Aspose.PDF cho .NET. Nâng cao quy trình làm việc tài liệu của bạn với hướng dẫn toàn diện này.
 
 ### [Cách trích xuất thông tin chữ ký PDF bằng Aspose.PDF .NET: Hướng dẫn từng bước](./extract-pdf-signature-info-aspose-pdf-net/)

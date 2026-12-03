@@ -31,7 +31,6 @@ Lär dig hur du med Aspose i C# extraherar signaturer från PDF-dokument på ett
 ### [Hur man ändrar PDF-signaturspråk med Aspose.PDF för .NET](./change-pdf-signature-language-aspose-net/)
 Lär dig hur du anpassar text för digital signatur i PDF-filer med Aspose.PDF för .NET. Perfekt för flerspråkig dokumentförberedelse och lokalisering.
 
-### [Hur man skapar och verifierar PDF-signaturer med Aspose.PDF för .NET](./create-verify-pdf-signatures-aspose-net/)
 Lär dig hur du säkert skapar, signerar och verifierar PDF-signaturer med Aspose.PDF för .NET. Förbättra dina dokumentarbetsflöden med den här omfattande guiden.
 
 ### [Hur man extraherar PDF-signaturinformation med Aspose.PDF .NET: En steg-för-steg-guide](./extract-pdf-signature-info-aspose-pdf-net/)

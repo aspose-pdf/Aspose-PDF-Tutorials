@@ -26,7 +26,6 @@ Výukový program pro kódování Aspose.PDF Net
 ### [Jak změnit jazyk podpisu PDF pomocí Aspose.PDF pro .NET](./change-pdf-signature-language-aspose-net/)
 Naučte se, jak přizpůsobit text digitálního podpisu v PDF souborech pomocí Aspose.PDF pro .NET. Ideální pro přípravu a lokalizaci vícejazyčných dokumentů.
 
-### [Jak vytvářet a ověřovat podpisy PDF pomocí Aspose.PDF pro .NET](./create-verify-pdf-signatures-aspose-net/)
 Naučte se, jak bezpečně vytvářet, podepisovat a ověřovat podpisy PDF pomocí Aspose.PDF pro .NET. Vylepšete své pracovní postupy s dokumenty s tímto komplexním průvodcem.
 
 ### [Jak extrahovat informace o podpisu PDF pomocí Aspose.PDF .NET: Podrobný návod](./extract-pdf-signature-info-aspose-pdf-net/)

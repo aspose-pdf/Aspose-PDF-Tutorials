@@ -231,7 +231,6 @@ Hãy tự do điều chỉnh mẫu code cho quy trình làm việc của bạn, 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước, giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo và xác minh chữ ký PDF bằng Aspose.PDF for .NET](/pdf/english/net/digital-signatures/create-verify-pdf-signatures-aspose-net/)
 - [Kiểm tra chữ ký PDF trong C# – Cách đọc tệp PDF đã ký](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Cách xóa chữ ký số PDF bằng Aspose.PDF .NET | Hướng dẫn đầy đủ](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
 

@@ -34,7 +34,6 @@ Aspose.PDF Net 代码教程
 ### [如何使用 Aspose.PDF for .NET 更改 PDF 签名语言](./change-pdf-signature-language-aspose-net/)
 了解如何使用 Aspose.PDF for .NET 自定义 PDF 中的数字签名文本。非常适合多语言文档的准备和本地化。
 
-### [如何使用 Aspose.PDF for .NET 创建和验证 PDF 签名](./create-verify-pdf-signatures-aspose-net/)
 了解如何使用 Aspose.PDF for .NET 安全地创建、签署和验证 PDF 签名。本指南将帮助您优化文档工作流程。
 
 ### [如何使用证书签署 PDF – 完整 C# 指南](./how-to-sign-pdf-using-certificate-complete-c-guide/)

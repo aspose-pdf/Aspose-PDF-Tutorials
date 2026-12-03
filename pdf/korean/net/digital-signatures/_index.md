@@ -28,7 +28,6 @@ Aspose.PDF Net에 대한 코드 튜토리얼
 ### [Aspose.PDF for .NET을 사용하여 PDF 서명 언어를 변경하는 방법](./change-pdf-signature-language-aspose-net/)
 Aspose.PDF for .NET을 사용하여 PDF의 디지털 서명 텍스트를 사용자 지정하는 방법을 알아보세요. 다국어 문서 준비 및 현지화에 적합합니다.
 
-### [Aspose.PDF for .NET을 사용하여 PDF 서명을 만들고 확인하는 방법](./create-verify-pdf-signatures-aspose-net/)
 Aspose.PDF for .NET을 사용하여 PDF 서명을 안전하게 생성, 서명 및 검증하는 방법을 알아보세요. 이 포괄적인 가이드를 통해 문서 워크플로를 개선하세요.
 
 ### [Aspose.PDF .NET을 사용하여 PDF 서명 정보를 추출하는 방법: 단계별 가이드](./extract-pdf-signature-info-aspose-pdf-net/)

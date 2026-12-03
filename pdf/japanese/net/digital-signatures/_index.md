@@ -31,7 +31,6 @@ Aspose.PDF を使用して PDF からデジタル署名を抽出する手順を�
 ### [Aspose.PDF for .NET で PDF 署名言語を変更する方法](./change-pdf-signature-language-aspose-net/)
 Aspose.PDF for .NET を使用して、PDF のデジタル署名テキストをカスタマイズする方法を学びましょう。多言語ドキュメントの作成とローカリゼーションに最適です。
 
-### [Aspose.PDF for .NET を使用して PDF 署名を作成および検証する方法](./create-verify-pdf-signatures-aspose-net/)
 Aspose.PDF for .NET を使って、PDF 署名を安全に作成、署名、検証する方法を学びましょう。この包括的なガイドで、ドキュメントワークフローを強化しましょう。
 
 ### [C# で PDF に署名する方法 – デジタル署名追加の完全ガイド](./how-to-sign-pdf-in-c-complete-guide-for-adding-digital-signa/)

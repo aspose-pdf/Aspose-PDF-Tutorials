@@ -31,7 +31,6 @@ Aspose.PDF Net 程式碼教學
 ### [如何使用 Aspose.PDF for .NET 變更 PDF 簽章語言](./change-pdf-signature-language-aspose-net/)
 了解如何使用 Aspose.PDF for .NET 自訂 PDF 中的數位簽章文字。非常適合多語言文件的準備和本地化。
 
-### [如何使用 Aspose.PDF for .NET 建立和驗證 PDF 簽名](./create-verify-pdf-signatures-aspose-net/)
 了解如何使用 Aspose.PDF for .NET 安全地建立、簽署和驗證 PDF 簽章。透過本綜合指南增強您的文件工作流程。
 
 ### [如何使用 Aspose.PDF .NET 提取 PDF 簽名資訊：逐步指南](./extract-pdf-signature-info-aspose-pdf-net/)
