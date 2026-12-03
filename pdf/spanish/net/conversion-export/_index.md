@@ -278,7 +278,6 @@ Aprenda a guardar archivos PDF como HTML usando Aspose.Pdf con ejemplos completo
 Un tutorial de código para Aspose.PDF Net
 
 Aprenda a extraer y guardar contenido HTML de un archivo PDF usando Aspose.PDF para .NET con ejemplos paso a paso.
-### [Guardar PDF como HTML – Crear PDF y añadir forma rectangular](./save-pdf-as-html-create-pdf-add-rectangle-shape/)
 Aprenda a crear un PDF, añadir una forma rectangular y guardarlo como HTML usando Aspose.PDF para .NET.
 
 ### [Conversión de PDF a TIFF en .NET con Aspose.PDF: guía paso a paso](./pdf-to-tiff-conversion-aspose-pdf-net/)

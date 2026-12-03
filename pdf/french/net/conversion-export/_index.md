@@ -113,7 +113,6 @@ Apprenez à convertir des fichiers PDF en images PNG de haute qualité avec Aspo
 Apprenez à convertir des fichiers DOCX en images PNG avec C# et Aspose.PDF, étape par étape.
 Apprenez à convertir une page PDF en image PNG de haute qualité avec Aspose.PDF, grâce à un guide complet pas à pas.
 Apprenez à convertir chaque page PDF en images PNG de haute qualité avec Aspose.PDF, étape par étape.
-### [Enregistrer le PDF en HTML – Créer un PDF, ajouter une forme rectangle](./save-pdf-as-html-create-pdf-add-rectangle-shape/)
 Apprenez à créer un PDF, y ajouter une forme rectangle, puis le sauvegarder au format HTML avec Aspose.PDF pour .NET.
 
 ### [Convertir un PDF en PPTX avec Aspose.PDF pour .NET : guide étape par étape](./convert-pdf-to-pptx-aspose-dotnet-guide/)

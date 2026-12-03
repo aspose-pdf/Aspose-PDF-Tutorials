@@ -202,7 +202,6 @@ Pelajari cara mengonversi file DOCX menjadi gambar PNG menggunakan C# dan Aspose
 
 Pelajari cara mengonversi PDF ke HTML dan menghilangkan gambar secara otomatis menggunakan Aspose.PDF untuk .NET.
 
-### [Simpan PDF sebagai HTML – Buat PDF, tambahkan bentuk persegi panjang](./save-pdf-as-html-create-pdf-add-rectangle-shape/)
 Pelajari cara menyimpan PDF sebagai HTML, membuat PDF, dan menambahkan bentuk persegi panjang menggunakan Aspose.PDF untuk .NET.
 
 ## Sumber Daya Tambahan

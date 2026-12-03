@@ -297,7 +297,6 @@ Scopri come convertire PDF in HTML utilizzando C# con Aspose.PDF, seguendo una g
 
 Scopri come convertire PDF in HTML e rimuovere le immagini indesiderate usando Aspose.PDF per .NET.
 
-### [Salva PDF come HTML – Crea PDF, aggiungi forma rettangolare](./save-pdf-as-html-create-pdf-add-rectangle-shape/)
 Scopri come salvare un PDF come HTML creando un PDF e aggiungendo una forma rettangolare con Aspose.PDF per .NET.
 
 ## Risorse aggiuntive
