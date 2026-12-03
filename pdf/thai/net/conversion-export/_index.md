@@ -281,7 +281,6 @@
 ### [แปลง docx เป็น html ใน C# – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์](./convert-docx-to-html-in-c-complete-programming-guide/)
 
 
-### [แปลง docx เป็น png ใน C# – คู่มือฉบับสมบูรณ์](./convert-docx-to-png-in-c-complete-guide/)
 เรียนรู้วิธีแปลงไฟล์ docx เป็นภาพ PNG ด้วย C# โดยใช้ Aspose.PDF สำหรับ .NET อย่างละเอียดและครบถ้วน
 ### [บันทึก PDF โดยไม่มีรูปภาพ – แปลง PDF เป็น HTML ด้วย Aspose](./save-pdf-without-images-convert-pdf-to-html-with-aspose/)
 เรียนรู้วิธีบันทึกไฟล์ PDF โดยไม่รวมรูปภาพและแปลงเป็น HTML ด้วย Aspose.PDF สำหรับ .NET
