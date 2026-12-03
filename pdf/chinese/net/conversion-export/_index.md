@@ -256,7 +256,6 @@ Aspose-PDF Net 代码教程
 ### [使用 Aspose.PDF .NET 将 PDF 保存为 HTML – 完整 C# 指南](./save-pdf-as-html-with-aspose-complete-c-guide/)
 了解如何使用 Aspose.PDF for .NET 在 C# 中将 PDF 保存为 HTML，保持布局和样式的完整性。
 
-### [如何在 C# 中将 PDF 保存为 HTML 并保留矢量](./how-to-save-pdf-as-html-in-c-while-preserving-vectors/)
 
 ### [使用 C# 将 PDF 保存为 HTML – 完整分步指南](./save-pdf-as-html-with-c-complete-step-by-step-guide/)
 学习如何使用 C# 将 PDF 文档转换并保存为 HTML，保持布局、样式和交互性，提供完整代码示例和最佳实践。

@@ -29,7 +29,6 @@ pdfDoc.Save("output.docx", saveOptions);
 ```
 
 ## Available Tutorials
-### [How to save PDF as HTML in C# while preserving vectors](./how-to-save-pdf-as-html-in-c-while-preserving-vectors/)
 
 
 
