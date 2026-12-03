@@ -34,7 +34,6 @@ C# का उपयोग करके PDF फ़ाइलों में ड�
 
 
 
-### [C# में Aspose.PDF के साथ PDF हस्ताक्षर जांचें – पूर्ण गाइड](./check-pdf-signature-in-c-with-aspose-pdf-full-guide/)
 C# और Aspose.PDF का उपयोग करके PDF हस्ताक्षर को सत्यापित करने की पूरी मार्गदर्शिका।
 ### [C# में PDF डिजिटल हस्ताक्षर सत्यापित करें – पूर्ण Aspose.Pdf गाइड](./validate-pdf-digital-signature-in-c-complete-aspose-pdf-guid/)
 C# का उपयोग करके PDF डिजिटल हस्ताक्षर को पूरी तरह से सत्यापित करने के लिए विस्तृत चरण‑दर‑चरण मार्गदर्शिका।

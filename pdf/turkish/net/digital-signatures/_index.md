@@ -76,7 +76,6 @@ C# kullanarak PDF dosyalarındaki dijital imzaları adım adım doğrulama yönt
 ### [PDF'yi Doğrulama – Aspose ile PDF İmzasını Doğrulama](./how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 Aspose.PDF for .NET kullanarak PDF dosyalarında dijital imzaları nasıl doğrulayacağınızı adım adım öğrenin.
 
-### [C# ile Aspose.PDF ile PDF İmzasını Kontrol Et – Tam Kılavuz](./check-pdf-signature-in-c-with-aspose-pdf-full-guide/)
 C# ve Aspose.PDF kullanarak PDF dosyalarındaki dijital imzaları nasıl kontrol edeceğinizi adım adım öğrenin.
 
 ### [PDF'den İmzaları Çıkarma – Tam C# Kılavuzu](./how-to-extract-signer-from-pdf-complete-c-guide/)

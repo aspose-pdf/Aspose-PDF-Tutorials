@@ -118,7 +118,6 @@
 ### [วิธีตรวจสอบลายเซ็น PDF ด้วย C# – คู่มือขั้นตอนเต็ม](./how-to-verify-pdf-signature-in-c-complete-step-by-step-guide/)
 เรียนรู้วิธีตรวจสอบลายเซ็น PDF อย่างละเอียดด้วย C# ผ่านขั้นตอนที่ชัดเจนและครบถ้วน
 
-### [ตรวจสอบลายเซ็น PDF ด้วย C# – คู่มือฉบับเต็ม](./check-pdf-signature-in-c-with-aspose-pdf-full-guide/)
 เรียนรู้วิธีตรวจสอบลายเซ็น PDF อย่างละเอียดด้วย C# และ Aspose.PDF ผ่านคู่มือฉบับเต็ม
 
 ### [วิธีอ่านลายเซ็นใน PDF ด้วย C# – คู่มือทีละขั้นตอน](./how-to-read-signatures-in-pdf-with-c-step-by-step-guide/)

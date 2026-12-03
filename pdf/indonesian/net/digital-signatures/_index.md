@@ -58,7 +58,6 @@ Panduan langkah demi langkah untuk memvalidasi tanda tangan PDF menggunakan Aspo
 ### [Cara Memverifikasi PDF – Validasi Tanda Tangan PDF dengan Aspose](./how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 Panduan langkah demi langkah untuk memverifikasi dan memvalidasi tanda tangan PDF menggunakan Aspose.
 
-### [Periksa Tanda Tangan PDF di C# dengan Aspose.PDF – Panduan Lengkap](./check-pdf-signature-in-c-with-aspose-pdf-full-guide/)
 Panduan langkah demi langkah memeriksa dan memvalidasi tanda tangan PDF menggunakan C# dan Aspose.PDF dengan contoh kode lengkap.
 
 ### [Verifikasi Tanda Tangan PDF di C# – Panduan Langkah demi Langkah](./verify-pdf-signature-in-c-step-by-step-guide/)
