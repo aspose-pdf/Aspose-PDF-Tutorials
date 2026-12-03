@@ -27,7 +27,6 @@ Naučte se, jak převést XML data do profesionálních PDF dokumentů pomocí A
 ### [Komplexní průvodce: Převod PDF do HTML pomocí Aspose.PDF .NET s vlastními strategiemi](./convert-pdf-html-aspose-dotnet-custom-strategies/)
 Naučte se, jak převádět PDF do HTML pomocí vlastních strategií pomocí Aspose.PDF pro .NET. Zachovejte vysokou věrnost, efektivně zpracovávejte obrázky, fonty a CSS.
 
-### [Uložení PDF jako HTML pomocí Aspose.PDF – Rychlý průvodce C#](./save-pdf-as-html-with-aspose-pdf-quick-c-guide/)
 Rychlý návod, jak pomocí Aspose.PDF v C# převést PDF soubor do HTML formátu.
 Rychlý návod, jak převést PDF soubory do HTML pomocí Aspose.PDF v C# s praktickými ukázkami kódu.
 Naučte se převádět PDF do HTML a ověřovat digitální podpisy pomocí Aspose.PDF pro .NET s podrobnými ukázkami kódu.

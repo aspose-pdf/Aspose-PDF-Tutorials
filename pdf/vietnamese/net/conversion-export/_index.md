@@ -222,7 +222,6 @@ Tìm hiểu cách quản lý phông chữ bị thiếu bằng cách thay thế c
 ### [Làm chủ chuyển đổi PDF sang HTML với xử lý phông chữ trong Aspose.PDF cho .NET](./optimize-pdf-to-html-font-handling-aspose-net/)
 Tìm hiểu cách tối ưu hóa việc chuyển đổi PDF sang HTML bằng Aspose.PDF cho .NET, tập trung vào việc xử lý tài nguyên phông chữ hiệu quả và tích hợp liền mạch.
 
-### [Lưu PDF dưới dạng HTML với Aspose.PDF – Hướng dẫn nhanh C#](./save-pdf-as-html-with-aspose-pdf-quick-c-guide/)
 Hướng dẫn nhanh cách lưu tài liệu PDF thành HTML bằng Aspose.PDF trong C# với các bước đơn giản.
 
 ### [Chuyển đổi PDF sang HTML trong .NET bằng Aspose.PDF mà không cần lưu hình ảnh](./convert-pdf-html-net-asposepdf-no-images/)

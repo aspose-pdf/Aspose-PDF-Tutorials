@@ -196,7 +196,6 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Konversi PDF ke HTML di .NET Menggunakan Aspose.PDF Tanpa Menyimpan Gambar](/pdf/english/net/conversion-export/convert-pdf-html-net-asposepdf-no-images/)
 - [Konversi PDF ke HTML Menggunakan Aspose.PDF .NET: Simpan Gambar sebagai PNG Eksternal](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
-- [Simpan PDF sebagai HTML dengan Aspose.PDF – Panduan Cepat C#](/pdf/english/net/conversion-export/save-pdf-as-html-with-aspose-pdf-quick-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
