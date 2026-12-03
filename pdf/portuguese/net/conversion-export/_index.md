@@ -255,7 +255,6 @@ Aprenda a salvar um PDF como HTML, criar um PDF e inserir uma forma retangular u
 
 Um tutorial de código para Aspose.PDF Net
 
-### [Salvar PDF como HTML com Aspose – Guia completo em C#](./save-pdf-as-html-with-aspose-complete-c-guide/)
 Aprenda a salvar PDFs como HTML usando Aspose.PDF em C#, com exemplos passo a passo e dicas de otimização.
 
 ### [Salvar PDF como HTML com C# – Guia Completo Passo a Passo](./save-pdf-as-html-with-c-complete-step-by-step-guide/)
