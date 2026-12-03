@@ -277,7 +277,6 @@ Apprenez à convertir un PDF au format PDF/X‑1a, à exporter une page en PNG e
 
 Apprenez à convertir un PDF en PDFX en C# avec Aspose.PDF, en suivant un guide détaillé pas à pas.
 
-### [Comment enregistrer un PDF avec Aspose – Guide étape par étape](./how-to-save-pdf-with-aspose-step-by-step-guide/)
 Apprenez à enregistrer un fichier PDF en utilisant Aspose avec un guide détaillé étape par étape.
 ### [Enregistrer un PDF en HTML avec Aspose.PDF – Guide rapide C#](./save-pdf-as-html-with-aspose-pdf-quick-c-guide/)
 Apprenez à enregistrer rapidement un PDF au format HTML en C# avec Aspose.PDF grâce à ce guide concis.
