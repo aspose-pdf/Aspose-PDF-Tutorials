@@ -279,7 +279,6 @@ Dowiedz się, jak konwertować pliki PDF na obrazy PNG przy użyciu Aspose, krok
 Dowiedz się, jak konwertować pliki PDF do HTML w C# przy użyciu Aspose.PDF, krok po kroku, z praktycznymi przykładami kodu.
 Dowiedz się, jak konwertować pliki PDF do HTML i usuwać obrazy, zachowując formatowanie przy użyciu Aspose.PDF dla .NET.
 Dowiedz się, jak zapisać PDF jako HTML, tworząc najpierw plik PDF i dodając kształt prostokąta.
-### [Zapisz PDF jako HTML przy użyciu Aspose.PDF – przewodnik krok po kroku](./save-pdf-as-html-with-aspose-pdf-step-by-step-guide/)
 Dowiedz się, jak zapisać plik PDF jako HTML przy użyciu Aspose.PDF w .NET.
 
 Dowiedz się, jak zapisać plik PDF jako HTML i następnie przekonwertować go do formatu PDF/X‑4 przy użyciu Aspose.PDF w C#.
