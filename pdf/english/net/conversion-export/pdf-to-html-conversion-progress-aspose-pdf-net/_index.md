@@ -105,7 +105,8 @@ Setting `SplitIntoPages` to `false` ensures the entire PDF is converted into one
 Assign a custom progress handler to monitor conversion status:
 
 ```csharp
-saveOptions.CustomProgressHandler = new HtmlSaveOptions.ConversionProgessEventHandler(ShowProgressOnConsole);
+using Aspose.Pdf;
+saveOptions.CustomProgressHandler = new UnifiedSaveOptions.ConversionProgressEventHandler(ShowProgressOnConsole);
 ```
 
 This connects the `CustomProgressHandler` with our method `ShowProgressOnConsole`, logging progress events.
@@ -124,9 +125,10 @@ doc.Save(outputDir + "/ProgressDetails_out_.html", saveOptions);
 Implement the progress event handler to log detailed status updates:
 
 ```csharp
+using Aspose.Pdf;
 class ProgressEventHandler
 {
-    public static void ShowProgressOnConsole(HtmlSaveOptions.ProgressEventHandlerInfo eventInfo)
+    public static void ShowProgressOnConsole(UnifiedSaveOptions.ProgressEventHandlerInfo eventInfo)
     {
         switch (eventInfo.EventType)
         {
