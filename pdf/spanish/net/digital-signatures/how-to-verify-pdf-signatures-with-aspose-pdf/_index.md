@@ -231,7 +231,6 @@ Siéntase libre de adaptar el ejemplo a su propio flujo de trabajo, y háganos s
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo crear y verificar firmas PDF usando Aspose.PDF para .NET](/pdf/english/net/digital-signatures/create-verify-pdf-signatures-aspose-net/)
 - [Comprobar firmas PDF en C# – Cómo leer archivos PDF firmados](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Cómo eliminar firmas digitales PDF usando Aspose.PDF .NET | Guía completa](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
 

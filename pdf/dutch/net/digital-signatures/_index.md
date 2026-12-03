@@ -32,7 +32,6 @@ Leer hoe u digitale handtekeningen uit PDF‑bestanden kunt uitlezen met C# en A
 ### [Hoe u de PDF-handtekeningtaal kunt wijzigen met Aspose.PDF voor .NET](./change-pdf-signature-language-aspose-net/)
 Leer hoe u de tekst van digitale handtekeningen in PDF's kunt aanpassen met Aspose.PDF voor .NET. Perfect voor het voorbereiden en lokaliseren van meertalige documenten.
 
-### [PDF-handtekeningen maken en verifiëren met Aspose.PDF voor .NET](./create-verify-pdf-signatures-aspose-net/)
 Leer hoe u veilig PDF-handtekeningen kunt maken, ondertekenen en verifiëren met Aspose.PDF voor .NET. Verbeter uw documentworkflows met deze uitgebreide handleiding.
 
 ### [PDF-handtekeninginformatie extraheren met Aspose.PDF .NET: een stapsgewijze handleiding](./extract-pdf-signature-info-aspose-pdf-net/)

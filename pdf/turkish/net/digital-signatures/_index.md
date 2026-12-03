@@ -31,7 +31,6 @@ C# kullanarak PDF dosyalarından dijital imzaları nasıl çıkaracağınızı �
 ### [Aspose.PDF for .NET ile PDF İmza Dili Nasıl Değiştirilir](./change-pdf-signature-language-aspose-net/)
 Aspose.PDF for .NET kullanarak PDF'lerdeki dijital imza metnini nasıl özelleştireceğinizi öğrenin. Çok dilli belge hazırlama ve yerelleştirme için mükemmeldir.
 
-### [Aspose.PDF for .NET Kullanarak PDF İmzaları Nasıl Oluşturulur ve Doğrulanır](./create-verify-pdf-signatures-aspose-net/)
 Aspose.PDF for .NET ile PDF imzalarını güvenli bir şekilde nasıl oluşturacağınızı, imzalayacağınızı ve doğrulayacağınızı öğrenin. Bu kapsamlı kılavuzla belge iş akışlarınızı geliştirin.
 
 ### [Aspose.PDF .NET Kullanarak PDF İmza Bilgilerini Nasıl Çıkarırsınız: Adım Adım Kılavuz](./extract-pdf-signature-info-aspose-pdf-net/)
