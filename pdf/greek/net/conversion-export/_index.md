@@ -187,7 +187,6 @@ Master Aspose.PDF για .NET για απρόσκοπτη μετατροπή δ�
 
 Μάθετε πώς να μετατρέψετε PDF σε HTML και να επαληθεύσετε την υπογραφή PDF με το Aspose.PDF για .NET.
 
-### [Αποθήκευση PDF ως HTML με το Aspose – Πλήρης οδηγός C#](./save-pdf-as-html-with-aspose-complete-c-guide/)
 Μάθετε πώς να αποθηκεύετε PDF ως HTML με το Aspose, ακολουθώντας έναν ολοκληρωμένο οδηγό C#.
 
 ### [Αποθήκευση PDF ως HTML με C# – Πλήρης οδηγός βήμα προς βήμα](./save-pdf-as-html-with-c-complete-step-by-step-guide/)

@@ -177,7 +177,6 @@ Eksik yazı tiplerini değiştirerek nasıl yöneteceğinizi öğrenin ve Aspose
 Aspose.PDF for .NET kullanarak PDF'yi HTML'ye dönüştürmeyi nasıl optimize edeceğinizi öğrenin; verimli yazı tipi kaynak kullanımı ve sorunsuz entegrasyona odaklanın.
 Aspose.PDF for .NET kullanarak PDF belgelerini DOCX formatına nasıl dışa aktaracağınızı C# örnekleriyle öğrenin.
 
-### [Aspose.PDF ile PDF'yi HTML'ye Dönüştürme: Tam C# Kılavuzu](./save-pdf-as-html-with-aspose-complete-c-guide/)
 Aspose.PDF for .NET kullanarak PDF dosyalarını HTML'ye kaydetmeyi ve özelleştirmeyi adım adım öğrenin.
 
 ### [Aspose.PDF .NET Kullanarak PDF'yi HTML'ye Kaydet – Hızlı C# Kılavuzu](./save-pdf-as-html-with-aspose-pdf-quick-c-guide/)

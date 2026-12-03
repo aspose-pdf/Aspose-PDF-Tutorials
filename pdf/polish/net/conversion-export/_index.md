@@ -85,7 +85,6 @@ Dowiedz się, jak konwertować pliki PDF do HTML za pomocą Aspose.PDF dla .NET,
 ### [Konwertuj PDF do HTML z niestandardowymi wymiarami za pomocą Aspose.PDF](./convert-pdf-html-custom-dimensions-asposepdf-net/)
 Samouczek dotyczący kodu dla Aspose.PDF Net
 
-### [Zapisz PDF jako HTML przy użyciu Aspose – Kompletny przewodnik C#](./save-pdf-as-html-with-aspose-complete-c-guide/)
 Kompletny przewodnik w C# pokazujący, jak zapisać plik PDF jako HTML przy użyciu biblioteki Aspose.PDF.
 
 ### [Zapisz PDF jako HTML przy użyciu C# – Kompletny przewodnik krok po kroku](./save-pdf-as-html-with-c-complete-step-by-step-guide/)

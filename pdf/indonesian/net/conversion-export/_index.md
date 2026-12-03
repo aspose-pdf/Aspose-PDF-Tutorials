@@ -172,7 +172,6 @@ Panduan lengkap C# untuk menyimpan PDF sebagai file HTML menggunakan Aspose.PDF 
 ### [Cara menyimpan PDF sebagai HTML di C# sambil mempertahankan vektor](./how-to-save-pdf-as-html-in-c-while-preserving-vectors/)
 Pelajari cara menyimpan PDF sebagai HTML di C# dengan mempertahankan vektor.
 
-### [Simpan PDF sebagai HTML dengan Aspose – Panduan Lengkap C#](./save-pdf-as-html-with-aspose-complete-c-guide/)
 Panduan lengkap C# untuk menyimpan PDF sebagai file HTML menggunakan Aspose.PDF .NET, mencakup contoh kode dan opsi konfigurasi.
 
 ### [Simpan PDF sebagai HTML dengan C# – Panduan Lengkap Langkah demi Langkah](./save-pdf-as-html-with-c-complete-step-by-step-guide/)

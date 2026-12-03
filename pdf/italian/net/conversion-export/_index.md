@@ -97,7 +97,6 @@ Scopri come convertire i PDF in HTML utilizzando Aspose.PDF per .NET, mantenendo
 ### [Converti PDF in HTML con dimensioni personalizzate utilizzando Aspose.PDF](./convert-pdf-html-custom-dimensions-asposepdf-net/)
 Un tutorial sul codice per Aspose.PDF Net
 
-### [Salva PDF come HTML con Aspose – Guida completa C#](./save-pdf-as-html-with-aspose-complete-c-guide/)
 Scopri come salvare PDF come HTML usando Aspose in C#, con esempi pratici e impostazioni avanzate.
 
 ### [Salva PDF come HTML con C# – Guida completa passo‑passo](./save-pdf-as-html-with-c-complete-step-by-step-guide/)

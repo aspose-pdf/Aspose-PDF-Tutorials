@@ -302,7 +302,6 @@ Learn how to convert PDF documents to TIFF images using Aspose.PDF for .NET. Mas
 ### [How to Save HTML from PDF – Step‑By‑Step Guide]({{< relref "how-to-save-html-from-pdf-step-by-step-guide.md" >}})
 Learn how to extract and save HTML content from a PDF using Aspose.PDF for .NET with clear step‑by‑step instructions.
 
-### [Save PDF as HTML with Aspose – Complete C# Guide]({{< relref "save-pdf-as-html-with-aspose-complete-c-guide.md" >}})
 Learn how to save PDF files as HTML using Aspose.PDF in C#, covering setup, conversion options, and code examples.
 
 ### [Save PDF as HTML with C# – Complete Step‑By‑Step Guide]({{< relref "save-pdf-as-html-with-c-complete-step-by-step-guide.md" >}})
