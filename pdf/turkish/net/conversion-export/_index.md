@@ -182,7 +182,6 @@ Aspose.PDF for .NET kullanarak PDF dosyalarını hızlı bir şekilde HTML'ye d�
 
 C# kullanarak PDF'yi HTML'ye kaydederken vektör grafikleri korumayı öğrenin.
 
-### [Aspose.PDF Kullanarak PDF'yi HTML Olarak Kaydetme – Tam C# Kılavuzu](./save-pdf-as-html-using-aspose-pdf-complete-c-guide/)
 Aspose.PDF for .NET ile PDF dosyalarını HTML formatına kaydetmeyi adım adım öğrenin.
 
 Aspose.PDF for .NET kullanarak PDF'yi HTML'ye dönüştürüp, aynı anda imzasını doğrulama adımlarını öğrenin.

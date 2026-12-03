@@ -243,7 +243,6 @@ namespace PdfHtmlAndSignatureDemo
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Проверка подписи PDF с Aspose – Конвертация PDF в HTML](/pdf/english/net/digital-signatures/validate-pdf-signature-with-aspose-convert-pdf-to-html/)
-- [Сохранить PDF как HTML с помощью Aspose.PDF – Полное руководство C#](/pdf/english/net/conversion-export/save-pdf-as-html-using-aspose-pdf-complete-c-guide/)
 - [Как сохранить PDF как HTML без изображений с помощью Aspose.PDF](/pdf/english/net/document-conversion/how-to-save-pdf-as-html-without-images-using-aspose-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

@@ -72,7 +72,6 @@ Aspose.PDF for .NET のストリーム出力を使用して PDF ファイルを 
 
 C# でベクター情報を保持しつつ PDF を HTML に保存する手順を解説します。
 
-### [Aspose.PDF を使用して PDF を HTML に変換する: 完全 C# ガイド](./save-pdf-as-html-using-aspose-pdf-complete-c-guide/)
 Aspose.PDF for .NET を使い、PDF を HTML に変換して保存する方法を C# で詳しく解説します。
 
 ### [Aspose.PDF を使用して PDF を HTML に変換する: 画像を保存せずに .NET で PDF を HTML に変換する](./convert-pdf-html-net-asposepdf-no-images/)

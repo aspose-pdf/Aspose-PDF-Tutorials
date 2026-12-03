@@ -270,7 +270,6 @@ Ismerje meg, hogyan konvertálhat PDF dokumentumokat HTML-be külső PNG képekk
 ### [PDF HTML-be konvertálása az Aspose.PDF .NET segítségével](./aspose-pdf-net-pdf-to-html-conversion/)
 Kód oktatóanyag az Aspose.PDF Nethez
 
-### [PDF mentése HTML-be az Aspose.PDF használatával – Teljes C# útmutató](./save-pdf-as-html-using-aspose-pdf-complete-c-guide/)
 Ismerje meg, hogyan menthet PDF-et HTML formátumba C#-ban az Aspose.PDF segítségével, lépésről lépésre útmutatóval.
 
 ### [PDF-ből PNG-be konvertálás .NET-ben az Aspose.PDF használatával: lépésről lépésre útmutató](./pdf-to-png-conversion-aspose-pdf-net/)
