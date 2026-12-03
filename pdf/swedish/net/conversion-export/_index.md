@@ -90,7 +90,6 @@ Lär dig hur du konverterar PDF‑dokument till högkvalitativa PNG‑bilder med
 Lär dig hur du sparar PDF som PNG och sedan konverterar till PDF/X‑1a med Aspose PDF i .NET.
 ### [Konvertera PDF till PNG med Aspose.PDF .NET: En omfattande guide](./convert-pdf-to-png-aspose-net/)
 Lär dig hur du konverterar PDF‑dokument till högkvalitativa PNG‑bilder med Aspose.PDF för .NET. Följ den här steg‑för‑steg‑guiden för att automatisera konverteringsprocessen effektivt.
-### [Hur man renderar PDF till PNG i C# – Komplett guide](./how-to-render-pdf-to-png-in-c-complete-guide/)
 Lär dig hur du renderar PDF‑filer till PNG‑bilder i C# med en komplett steg‑för‑steg‑guide.
 Lär dig hur du exporterar den första sidan i en PDF till PNG med 300 DPI med Aspose.PDF för .NET.
 ### [Hur man renderar PDF till PNG med Aspose – Komplett guide](./how-to-render-pdf-to-png-with-aspose-complete-guide/)

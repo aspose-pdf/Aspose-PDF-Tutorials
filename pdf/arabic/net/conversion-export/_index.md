@@ -71,7 +71,6 @@
 
 ### [حفظ PDF كـ PNG وتحويله إلى PDF/X‑1a باستخدام Aspose PDF](./save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/)
 دليل شامل يوضح كيفية تحويل ملفات PDF إلى صور PNG باستخدام C# و Aspose.PDF خطوة بخطوة.
-### [كيفية تحويل PDF إلى PNG في C# – دليل كامل](./how-to-render-pdf-to-png-in-c-complete-guide/)
 تعلم خطوة بخطوة كيفية تحويل ملفات PDF إلى صور PNG باستخدام C# و Aspose.PDF، مع أمثلة عملية وإعدادات متقدمة.
 
 دليل مختصر يوضح كيفية تحويل ملفات PDF إلى HTML باستخدام Aspose.Pdf في C# خطوة بخطوة.

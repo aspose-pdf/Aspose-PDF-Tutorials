@@ -269,7 +269,6 @@ Aspose.PDF for .NET を使用し、C# で PDF を HTML に変換するための�
 ### [Aspose.PDF .NET を使用して PDF を TIFF に変換する方法 (ステップバイステップ ガイド)](./convert-pdf-to-tiff-aspose-pdf-net/)
 Aspose.PDF for .NET を使用して PDF ファイルを高品質の TIFF 画像に変換する方法を学びましょう。コード例と設定のヒントを含むステップバイステップのガイドをご覧ください。
 
-### [C# で PDF を PNG にレンダリングする – 完全ガイド](./how-to-render-pdf-to-png-in-c-complete-guide/)
 
 ### [Aspose を使用して PDF を保存する方法 – ステップバイステップ ガイド](./how-to-save-pdf-with-aspose-step-by-step-guide/)
 Aspose を使って PDF を保存する手順を詳しく解説し、コード例とベストプラクティスを紹介します。

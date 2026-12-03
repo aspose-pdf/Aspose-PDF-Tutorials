@@ -115,7 +115,6 @@ Aspose.PDF for .NET을 사용하여 C#에서 PDF를 HTML로 내보내는 전체 
 
 ### [Aspose.PDF for .NET을 사용하여 PDF를 PPTX로 변환: 단계별 가이드](./convert-pdf-to-pptx-aspose-dotnet-guide/)
 Aspose.PDF for .NET을 사용하여 PDF 문서를 PowerPoint 프레젠테이션으로 효율적으로 변환하는 방법을 알아보세요. 이 단계별 가이드는 기본 변환, 이미지 슬라이드와 같은 고급 기능, 진행률 추적 등을 다룹니다.
-### [C#에서 PDF를 PNG로 렌더링하는 방법 – 완전 가이드](./how-to-render-pdf-to-png-in-c-complete-guide/)
 Aspose.PDF for .NET을 사용하여 C#에서 PDF를 PNG 이미지로 변환하는 방법을 단계별로 안내합니다.
 
 
