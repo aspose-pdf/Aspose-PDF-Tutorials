@@ -41,7 +41,6 @@ Aspose.PDF for .NET을 사용하여 PDF에 보안 디지털 서명을 구현하�
 Aspose.PDF .NET을 사용하여 PDF에서 디지털 서명을 효율적으로 제거하는 방법을 알아보세요. 이 종합 가이드에서는 단일 및 다중 서명 제거에 대한 단계별 지침을 제공합니다.
 
 ### [Aspose.PDF for .NET을 사용하여 PDF 서명을 확인하는 방법: 포괄적인 가이드](./verify-pdf-signatures-aspose-pdf-net/)
-### [Aspose.PDF를 사용하여 PDF 서명을 확인하는 방법 – 완전 가이드](./how-to-check-signature-in-a-pdf-with-aspose-pdf-complete-gui/)
 Aspose.PDF를 사용해 PDF 파일의 디지털 서명을 확인하는 단계별 완전 가이드.
 
 ### [Aspose.PDF .NET을 사용한 PDF 서명 및 검증 마스터](./mastering-aspose-pdf-net-sign-verify-smart-card-certificates/)

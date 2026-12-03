@@ -138,7 +138,6 @@ C# を使用して PDF にデジタル署名を行い、画像を埋め込む手
 ### [C# で PDF に署名する方法 – Aspose 完全ガイド](./how-to-sign-pdf-in-c-complete-guide-with-aspose/)
 C# と Aspose を使用して PDF にデジタル署名を行う手順をステップバイステップで解説します。
 
-### [Aspose.PDF を使用して PDF の署名を確認する方法 – 完全ガイド](./how-to-check-signature-in-a-pdf-with-aspose-pdf-complete-gui/)
 Aspose.PDF を利用して PDF のデジタル署名を検証する手順をステップバイステップで解説します。
 
 ### [Aspose.PDF を使用した PDF 署名の検証と署名一覧表示 – 完全ガイド](./validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)

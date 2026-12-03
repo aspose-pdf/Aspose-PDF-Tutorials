@@ -129,7 +129,6 @@ Scopri come firmare PDF usando un certificato con una guida completa in C#.
 ### [Come firmare PDF in C# – Guida completa con Aspose](./how-to-sign-pdf-in-c-complete-guide-with-aspose/)
 Scopri come firmare PDF in C# con una guida completa di Aspose, includendo esempi di codice, configurazione e best practice per firme sicure.
 
-### [Come verificare la firma in un PDF con Aspose.PDF – Guida completa](./how-to-check-signature-in-a-pdf-with-aspose-pdf-complete-gui/)
 Scopri come verificare la firma digitale di un PDF utilizzando Aspose.PDF con una guida passo passo completa.
 
 ### [Convalida la firma PDF e elenca le firme PDF con Aspose.PDF – Guida completa](./validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)
