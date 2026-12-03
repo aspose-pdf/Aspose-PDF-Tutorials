@@ -166,7 +166,6 @@ Pelajari cara mengonversi file PDF ke format XPS menggunakan Aspose.PDF untuk .N
 Pelajari cara mengonversi halaman web menjadi PDF menggunakan Aspose.PDF for .NET dengan tutorial langkah demi langkah ini. Sempurna untuk manajemen dokumen dan akses offline.
 Pelajari cara mengonversi PDF ke standar PDF/X-1a, mengekspor halaman sebagai PNG, dan menambahkan stempel teks menggunakan Aspose.PDF untuk .NET.
 
-### [Simpan PDF sebagai HTML menggunakan Aspose.PDF – Panduan Lengkap C#](./save-pdf-as-html-with-aspose-pdf-complete-c-guide/)
 Panduan lengkap C# untuk menyimpan PDF sebagai file HTML menggunakan Aspose.PDF .NET, mencakup contoh kode dan opsi konfigurasi.
 
 ### [Cara menyimpan PDF sebagai HTML di C# sambil mempertahankan vektor](./how-to-save-pdf-as-html-in-c-while-preserving-vectors/)
@@ -214,7 +213,6 @@ Pelajari cara menyimpan PDF sebagai HTML, membuat PDF, dan menambahkan bentuk pe
 
 Pelajari cara mengonversi PDF ke standar PDF/X-1a, mengekspor halaman sebagai PNG, dan menambahkan stempel teks menggunakan Aspose.PDF untuk .NET.
 
-### [Simpan PDF sebagai HTML dengan Aspose.Pdf – Panduan Lengkap C#](./save-pdf-as-html-with-aspose-pdf-complete-c-guide/)
 Pelajari cara menyimpan PDF menjadi HTML menggunakan Aspose.Pdf dengan contoh kode C# lengkap.
 
 ### [Konversi PDF ke PNG dengan Aspose.PDF .NET: Panduan Lengkap](./convert-pdf-to-png-aspose-net/)

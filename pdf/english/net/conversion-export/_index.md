@@ -289,7 +289,6 @@ A code tutorial for Aspose.PDF Net
 ### [How to Export PDF to HTML in C# – Complete Aspose Guide]({{< relref "how-to-export-pdf-to-html-in-c-complete-aspose-guide.md" >}})
 Learn how to export PDF files to HTML using Aspose.PDF in C# with step‑by‑step instructions and best practices.
 
-### [Save PDF as HTML with Aspose.Pdf – Complete C# Guide]({{< relref "save-pdf-as-html-with-aspose-pdf-complete-c-guide.md" >}})
 Learn how to save PDF files as HTML using Aspose.PDF in C#, with step‑by‑step code examples and best practices.
 
 ### [PDF to TIFF Conversion in .NET Using Aspose.PDF: A Step‑By‑Step Guide]({{< relref "pdf-to-tiff-conversion-aspose-pdf-net.md" >}})

@@ -249,7 +249,6 @@ Lär dig hur du snabbt konverterar PDF till HTML i C# med Aspose.Pdf.
 ### [Spara PDF som HTML med Aspose.PDF – Komplett C#-guide](./save-pdf-as-html-using-aspose-pdf-complete-c-guide/)
 Lär dig hur du konverterar PDF till HTML med Aspose.PDF i C#, steg för steg med kodexempel.
 
-### [Spara PDF som HTML med Aspose.Pdf – Komplett C#-guide](./save-pdf-as-html-with-aspose-pdf-complete-c-guide/)
 Lär dig hur du sparar PDF som HTML med Aspose.Pdf i C# med en komplett steg‑för‑steg‑guide.
 Lär dig hur du konverterar PDF till HTML och tar bort bilder med Aspose.PDF i .NET.
 

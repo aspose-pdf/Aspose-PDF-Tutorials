@@ -309,7 +309,6 @@
 Узнайте, как преобразовать PDF в HTML в C# с помощью Aspose.PDF, используя полные примеры кода и настройки.
 ### [Сохранить PDF как HTML с Aspose – Полное руководство на C#](./save-pdf-as-html-with-aspose-complete-c-guide/)
 Подробное руководство по сохранению PDF в HTML с помощью Aspose.PDF для .NET на C#, включая настройку параметров и примеры кода.
-### [Сохранить PDF как HTML с помощью Aspose.Pdf – Полное руководство на C#](./save-pdf-as-html-with-aspose-pdf-complete-c-guide/)
 Узнайте, как сохранить PDF в HTML с помощью Aspose.Pdf, используя C#. Подробный пошаговый пример.
 ### [Сохранить PDF как HTML с помощью Aspose.PDF – Быстрое руководство C#](./save-pdf-as-html-with-aspose-pdf-quick-c-guide/)
 Краткое руководство по сохранению PDF в HTML с использованием Aspose.PDF и C#.

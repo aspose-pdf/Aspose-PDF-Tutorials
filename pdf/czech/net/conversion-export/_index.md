@@ -205,7 +205,6 @@ Výukový program pro kódování Aspose.PDF Net
 ### [Jak exportovat PDF do HTML v C# – Kompletní průvodce Aspose](./how-to-export-pdf-to-html-in-c-complete-aspose-guide/)
 Naučte se, jak exportovat PDF soubory do HTML pomocí Aspose.PDF v C# s podrobnými ukázkami kódu a tipy pro optimalizaci.
 
-### [Uložení PDF jako HTML pomocí Aspose.Pdf – Kompletní průvodce C#](./save-pdf-as-html-with-aspose-pdf-complete-c-guide/)
 Naučte se, jak převést PDF do HTML pomocí Aspose.Pdf v C# s podrobnými ukázkami kódu a tipy pro optimalizaci.
 
 ### [Konverze PDF do TIFF v .NET pomocí Aspose.PDF: Podrobný návod](./pdf-to-tiff-conversion-aspose-pdf-net/)
