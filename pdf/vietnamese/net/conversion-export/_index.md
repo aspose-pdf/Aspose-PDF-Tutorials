@@ -259,7 +259,6 @@ Hướng dẫn chi tiết từng bước cách lưu PDF thành HTML bằng C# s�
 Hướng dẫn lưu PDF dưới dạng HTML, sau đó chuyển đổi sang định dạng PDF/X‑4 bằng Aspose.PDF trong C#.
 
 Hướng dẫn chi tiết cách lưu tài liệu PDF bằng Aspose trong .NET, bao gồm các bước cấu hình và ví dụ mã thực tế.
-### [Lưu PDF dưới dạng HTML bằng Aspose.PDF – Hướng dẫn C# đầy đủ](./save-pdf-as-html-using-aspose-pdf-complete-c-guide/)
 Tìm hiểu cách lưu tài liệu PDF dưới dạng HTML bằng Aspose.PDF trong C# với hướng dẫn chi tiết và ví dụ thực tế.
 ### [Lưu PDF không có hình ảnh – Chuyển đổi PDF sang HTML với Aspose](./save-pdf-without-images-convert-pdf-to-html-with-aspose/)
 Hướng dẫn lưu PDF không bao gồm hình ảnh và chuyển đổi sang HTML bằng Aspose.PDF cho .NET.

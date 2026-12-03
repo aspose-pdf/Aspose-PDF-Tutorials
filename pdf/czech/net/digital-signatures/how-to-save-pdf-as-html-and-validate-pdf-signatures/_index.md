@@ -243,7 +243,6 @@ Klidně experimentujte s různými `HtmlSaveOptions` (např. `PageMargins`, `Spl
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Validate PDF Signature with Aspose – Convert PDF to HTML](/pdf/english/net/digital-signatures/validate-pdf-signature-with-aspose-convert-pdf-to-html/)
-- [Save PDF as HTML using Aspose.PDF – Complete C# Guide](/pdf/english/net/conversion-export/save-pdf-as-html-using-aspose-pdf-complete-c-guide/)
 - [How to save PDF as HTML without images using Aspose.PDF](/pdf/english/net/document-conversion/how-to-save-pdf-as-html-without-images-using-aspose-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
