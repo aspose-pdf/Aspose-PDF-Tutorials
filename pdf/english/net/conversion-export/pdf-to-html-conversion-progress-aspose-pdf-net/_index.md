@@ -36,7 +36,7 @@ Let's start by checking the prerequisites!
 
 Before you begin, ensure the following:
 1. **Required Libraries**: Install Aspose.PDF for .NET to handle PDF manipulation tasks.
-2. **Environment Setup**: Use a development environment running .NET Framework or .NET Core/5+ with Visual Studio or similar IDEs.
+2. **Environment Setup**: Use a .NET development environment (e.g., Visual Studio, Visual Studio Code, or the `dotnet` CLI).
 3. **Knowledge Prerequisites**: Understand basic C# programming and event handling concepts.
 
 ## Setting Up Aspose.PDF for .NET
@@ -105,7 +105,8 @@ Setting `SplitIntoPages` to `false` ensures the entire PDF is converted into one
 Assign a custom progress handler to monitor conversion status:
 
 ```csharp
-saveOptions.CustomProgressHandler = new HtmlSaveOptions.ConversionProgessEventHandler(ShowProgressOnConsole);
+using Aspose.Pdf;
+saveOptions.CustomProgressHandler = new UnifiedSaveOptions.ConversionProgressEventHandler(ShowProgressOnConsole);
 ```
 
 This connects the `CustomProgressHandler` with our method `ShowProgressOnConsole`, logging progress events.
@@ -124,9 +125,10 @@ doc.Save(outputDir + "/ProgressDetails_out_.html", saveOptions);
 Implement the progress event handler to log detailed status updates:
 
 ```csharp
+using Aspose.Pdf;
 class ProgressEventHandler
 {
-    public static void ShowProgressOnConsole(HtmlSaveOptions.ProgressEventHandlerInfo eventInfo)
+    public static void ShowProgressOnConsole(UnifiedSaveOptions.ProgressEventHandlerInfo eventInfo)
     {
         switch (eventInfo.EventType)
         {
