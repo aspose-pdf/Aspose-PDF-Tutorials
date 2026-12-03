@@ -78,7 +78,6 @@ Tìm hiểu cách chuyển PDF sang HTML mà không xuất hình ảnh, sử d�
 ### [Chuyển đổi PDF sang PNG bằng Aspose.PDF .NET: Cải thiện tính năng gợi ý phông chữ để hiển thị văn bản sắc nét](./convert-pdf-png-aspose-net-font-hinting/)
 Tìm hiểu cách chuyển đổi tài liệu PDF thành hình ảnh PNG chất lượng cao bằng Aspose.PDF .NET, đảm bảo hiển thị văn bản sắc nét thông qua gợi ý phông chữ.
 
-### [Cách render PDF sang PNG với Aspose – Hướng dẫn toàn diện](./how-to-render-pdf-to-png-with-aspose-complete-guide/)
 Hướng dẫn chi tiết cách sử dụng Aspose để chuyển đổi PDF thành hình ảnh PNG chất lượng cao trong .NET.
 
 ### [Lưu PDF dưới dạng PNG và Chuyển đổi sang PDF/X‑1a với Aspose PDF](./save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/)
