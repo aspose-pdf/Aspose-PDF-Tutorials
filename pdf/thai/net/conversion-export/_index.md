@@ -303,7 +303,6 @@
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 ### [แปลงหน้า PDF เป็นรูปภาพด้วย Aspose.PDF ใน .NET](./convert-pdf-pages-to-images-aspose-dotnet/)
 บทช่วยสอนเกี่ยวกับโค้ดสำหรับ Aspose.PDF Net
-### [บันทึก PDF เป็น HTML ด้วย Aspose.PDF – คู่มือ C# ฉบับสมบูรณ์](./save-pdf-as-html-using-aspose-pdf-complete-c-guide/)
 เรียนรู้วิธีบันทึกไฟล์ PDF เป็น HTML อย่างครบถ้วนด้วย Aspose.PDF สำหรับ .NET และ C#
 
 {{< /blocks/products/pf/tutorial-page-section >}}

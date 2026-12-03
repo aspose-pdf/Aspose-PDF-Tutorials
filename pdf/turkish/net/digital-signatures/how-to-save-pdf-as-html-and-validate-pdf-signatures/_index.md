@@ -244,7 +244,6 @@ Feel free to experiment with different `HtmlSaveOptions` (e.g., `PageMargins`, `
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Aspose ile PDF İmzasını Doğrulama – PDF'yi HTML'ye Dönüştürme](/pdf/english/net/digital-signatures/validate-pdf-signature-with-aspose-convert-pdf-to-html/)
-- [Aspose.PDF ile PDF'yi HTML olarak kaydetme – Tam C# Kılavuzu](/pdf/english/net/conversion-export/save-pdf-as-html-using-aspose-pdf-complete-c-guide/)
 - [Aspose.PDF kullanarak PDF'yi HTML olarak resimsiz kaydetme](/pdf/english/net/document-conversion/how-to-save-pdf-as-html-without-images-using-aspose-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
