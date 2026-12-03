@@ -109,7 +109,6 @@ A code tutorial for Aspose.PDF Net
 ### [Convert PDF to HTML with Custom Image URLs Using Aspose.PDF .NET: A Comprehensive Guide]({{< relref "convert-pdf-html-custom-image-urls-aspose-pdf-net.md" >}})
 Learn how to convert PDF documents to HTML format using Aspose.PDF for .NET, including customizing image URLs and implementing a tailored resource‑saving strategy.
 
-### [Save PDF as HTML with Aspose.PDF – Quick C# Guide]({{< relref "save-pdf-as-html-with-aspose-pdf-quick-c-guide.md" >}})
 Learn how to quickly save a PDF document as HTML using Aspose.PDF for .NET with concise C# code examples.
 ### [Save PDF as HTML with Aspose.PDF – step‑by‑step guide](./save-pdf-as-html-with-aspose-pdf-step-by-step-guide/)
 

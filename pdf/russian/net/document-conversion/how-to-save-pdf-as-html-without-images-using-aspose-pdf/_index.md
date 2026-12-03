@@ -192,7 +192,6 @@ namespace PdfToHtmlNoImages
 
 - [Конвертировать PDF в HTML в .NET с помощью Aspose.PDF без сохранения изображений](/pdf/english/net/conversion-export/convert-pdf-html-net-asposepdf-no-images/)
 - [Конвертация PDF в HTML с использованием Aspose.PDF .NET: Сохранить изображения как внешние PNG](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
-- [Сохранить PDF в HTML с Aspose.PDF — Быстрое руководство C#](/pdf/english/net/conversion-export/save-pdf-as-html-with-aspose-pdf-quick-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
