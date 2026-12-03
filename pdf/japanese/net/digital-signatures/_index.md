@@ -25,7 +25,6 @@ Aspose.PDF for .NET を使用して、PDF にカスタムの外観でデジタ�
 ### [Aspose.PDF を使用して PDF からデジタル署名情報を抽出する](./extract-digital-signature-info-from-pdfs-aspose-pdf/)
 Aspose.PDF Net のコードチュートリアル
 
-### [PDF から署名を抽出する方法 – Aspose C# ガイド](./how-to-extract-signatures-from-pdf-aspose-c-guide/)
 Aspose.PDF を使用して PDF からデジタル署名を抽出する手順を解説します。
 
 ### [Aspose.PDF for .NET で PDF 署名言語を変更する方法](./change-pdf-signature-language-aspose-net/)

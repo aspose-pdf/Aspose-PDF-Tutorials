@@ -118,7 +118,6 @@ Erfahren Sie, wie Sie PDFs signieren und Bilder in die Signatur einbetten – Sc
 ### [PDF-Signatur überprüfen und Bates-Nummerierung hinzufügen – Vollständiger C#‑Leitfaden](./verify-pdf-signature-and-add-bates-numbering-complete-c-guid/)
 Erfahren Sie, wie Sie PDF‑Signaturen prüfen und gleichzeitig Bates‑Nummerierung in C# hinzufügen.
 
-### [So extrahieren Sie Signaturen aus PDF – Aspose C#‑Leitfaden](./how-to-extract-signatures-from-pdf-aspose-c-guide/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET Signaturen aus PDF‑Dateien extrahieren.
 
 ### [PDF in C# signieren – Vollständiger Leitfaden zum Hinzufügen digitaler Signaturen](./how-to-sign-pdf-in-c-complete-guide-for-adding-digital-signa/)

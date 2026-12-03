@@ -32,7 +32,6 @@ Naučte se, jak bezpečně vytvářet, podepisovat a ověřovat podpisy PDF pomo
 ### [Jak extrahovat informace o podpisu PDF pomocí Aspose.PDF .NET: Podrobný návod](./extract-pdf-signature-info-aspose-pdf-net/)
 Naučte se, jak extrahovat informace o digitálním podpisu z PDF souborů pomocí Aspose.PDF pro .NET. Tato podrobná příručka zahrnuje instalaci, implementaci a praktické aplikace.
 
-### [Jak extrahovat podpisy z PDF – Aspose C# průvodce](./how-to-extract-signatures-from-pdf-aspose-c-guide/)
 Naučte se, jak pomocí Aspose.PDF v C# extrahovat digitální podpisy z PDF souborů a získat jejich podrobnosti.
 
 ### [Jak implementovat digitální podpisy v .NET s Aspose.PDF: Komplexní průvodce](./implement-pdf-signatures-dotnet-aspose-pdf-guide/)

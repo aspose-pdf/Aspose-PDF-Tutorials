@@ -93,7 +93,6 @@
 ### [Επαλήθευση υπογραφής PDF και προσθήκη αριθμού Bates – Πλήρης οδηγός C#](./verify-pdf-signature-and-add-bates-numbering-complete-c-guid/)
 Μάθετε πώς να επαληθεύετε υπογραφές PDF και να προσθέτετε αριθμό Bates χρησιμοποιώντας το Aspose.PDF σε C#.
 
-### [Πώς να εξάγετε υπογραφές από PDF – Οδηγός Aspose C#](./how-to-extract-signatures-from-pdf-aspose-c-guide/)
 Μάθετε πώς να εξάγετε υπογραφές από αρχεία PDF με το Aspose.PDF για .NET χρησιμοποιώντας C#.
 
 ### [Πώς να υπογράψετε PDF και να προσθέσετε εικόνες – Πλήρης οδηγός C#](./how-to-sign-pdf-and-add-images-complete-c-guide/)
