@@ -112,7 +112,6 @@
 ### [วิธีดึงลายเซ็นจาก PDF ด้วย C# – คู่มือทีละขั้นตอน](./how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
 เรียนรู้วิธีดึงลายเซ็นดิจิทัลจากไฟล์ PDF ด้วย C# อย่างละเอียดด้วยขั้นตอนที่ชัดเจน
 
-### [ตรวจสอบลายเซ็น PDF ด้วย C# – ตรวจสอบความถูกต้องของลายเซ็นดิจิทัล PDF](./check-pdf-signature-in-c-validate-digital-signature-pdf/)
 เรียนรู้วิธีตรวจสอบลายเซ็น PDF ด้วย C# เพื่อยืนยันความถูกต้องของลายเซ็นดิจิทัล
 
 ### [วิธีตรวจสอบลายเซ็น PDF ด้วย C# – คู่มือขั้นตอนเต็ม](./how-to-verify-pdf-signature-in-c-complete-step-by-step-guide/)

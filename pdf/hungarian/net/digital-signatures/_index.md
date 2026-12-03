@@ -102,7 +102,6 @@ Ismerje meg, hogyan nyerheti ki a PDF-fájlok aláírásait az Aspose.Pdf haszn�
 
 ### [Aláírások kinyerése PDF-ből C#‑ban – Lépésről‑lépésre útmutató](./how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
 Ismerje meg, hogyan nyerhet ki aláírásokat PDF-dokumentumokból C#‑ban az Aspose.PDF for .NET használatával.
-### [PDF aláírás ellenőrzése C#‑ban – Digitális aláírás validálása PDF-ben](./check-pdf-signature-in-c-validate-digital-signature-pdf/)
 Ismerje meg, hogyan ellenőrizheti a PDF aláírást C#‑ban az Aspose.PDF for .NET segítségével.
 
 ### [Hogyan nyerhet ki aláírót PDF-ből – Teljes C# útmutató](./how-to-extract-signer-from-pdf-complete-c-guide/)

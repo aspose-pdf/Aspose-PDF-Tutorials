@@ -108,7 +108,6 @@ Naučte se, jak ověřovat PDF podpisy v C# pomocí Aspose.Pdf a zajistit integr
 ### [Extrahování podpisů z PDF pomocí Aspose.PDF – kompletní průvodce](./extract-signatures-from-pdf-with-aspose-pdf-complete-guide/)
 Naučte se, jak pomocí Aspose.PDF extrahovat všechny digitální podpisy z PDF souborů a zpracovat jejich data.
 
-### [Kontrola podpisu PDF v C# – Ověření digitálního podpisu PDF](./check-pdf-signature-in-c-validate-digital-signature-pdf/)
 Naučte se, jak v C# zkontrolovat a ověřit digitální podpis v PDF souboru pomocí Aspose.PDF.
 
 ### [Jak ověřit podpis PDF v C# – Kompletní průvodce krok za krokem](./how-to-verify-pdf-signature-in-c-complete-step-by-step-guide/)

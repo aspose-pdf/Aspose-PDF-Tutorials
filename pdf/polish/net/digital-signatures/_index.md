@@ -91,7 +91,6 @@ Dowiedz się, jak wyodrębnić wszystkie podpisy z plików PDF przy użyciu Aspo
 ### [Jak wyodrębnić sygnatariusza z PDF – Kompletny przewodnik C#](./how-to-extract-signer-from-pdf-complete-c-guide/)
 Dowiedz się, jak wyodrębnić informacje o sygnatariuszu z plików PDF przy użyciu Aspose.PDF i C#.
 
-### [Sprawdź podpis PDF w C# – Walidacja cyfrowego podpisu PDF](./check-pdf-signature-in-c-validate-digital-signature-pdf/)
 Dowiedz się, jak zweryfikować podpis cyfrowy w pliku PDF przy użyciu C# i Aspose.PDF.
 
 ### [Weryfikacja podpisu PDF w C# – przewodnik krok po kroku](./validate-pdf-signature-in-c-step-by-step-guide/)
