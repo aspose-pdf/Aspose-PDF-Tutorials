@@ -119,7 +119,6 @@ Aspose.PDF Net 程式碼教學
 ### [如何在 C# 中從 PDF 提取簽名 – 逐步指南](./how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
 本指南示範如何使用 Aspose.PDF for .NET 在 C# 中提取 PDF 檔案的數位簽名，提供完整程式碼範例。
 
-### [在 C# 中檢查 PDF 簽章：驗證數位簽名 PDF](./check-pdf-signature-in-c-validate-digital-signature-pdf/)
 了解如何在 C# 中使用 Aspose.PDF 檢查並驗證 PDF 數位簽章，確保文件完整性與真實性。
 ### [如何使用 C# 讀取 PDF 簽章 – 逐步指南](./how-to-read-signatures-in-pdf-with-c-step-by-step-guide/)
 了解如何使用 C# 讀取 PDF 中的數位簽章，提供完整步驟與範例程式碼。
