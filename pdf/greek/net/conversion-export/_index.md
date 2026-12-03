@@ -29,7 +29,6 @@ Master Aspose.PDF για .NET για απρόσκοπτη μετατροπή δ�
 
 ### [Αποθήκευση PDF ως HTML με το Aspose.Pdf – Πλήρης οδηγός C#](./save-pdf-as-html-with-aspose-pdf-complete-c-guide/)
 Μάθετε πώς να αποθηκεύετε αρχεία PDF ως HTML χρησιμοποιώντας το Aspose.Pdf σε C#, βήμα-βήμα οδηγίες.
-### [Αποθήκευση PDF ως HTML – Δημιουργία PDF, προσθήκη σχήματος ορθογωνίου](./save-pdf-as-html-create-pdf-add-rectangle-shape/)
 Μάθετε πώς να αποθηκεύσετε ένα PDF ως HTML, δημιουργώντας PDF και προσθέτοντας σχήμα ορθογωνίου με το Aspose.PDF για .NET.
 
 ### [Πλήρης οδηγός: Μετατροπή PDF σε TIFF χρησιμοποιώντας το Aspose.PDF .NET για απρόσκοπτη μετατροπή εγγράφων](./convert-pdf-to-tiff-aspose-dotnet-guide/)

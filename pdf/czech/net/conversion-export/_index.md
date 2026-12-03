@@ -39,7 +39,6 @@ Naučte se, jak efektivně převádět soubory PDF do vysoce kvalitních obrázk
 ### [Komplexní průvodce: Konverze PDF do HTML s aktualizacemi průběhu v reálném čase pomocí Aspose.PDF pro .NET](./pdf-to-html-conversion-progress-aspose-pdf-net/)
 Naučte se, jak převádět PDF soubory do interaktivních formátů HTML pomocí Aspose.PDF pro .NET s aktualizacemi průběhu v reálném čase. Ideální pro digitální marketéry a e-learningové platformy.
 
-### [Uložení PDF jako HTML – Vytvořte PDF a přidejte obdélníkový tvar](./save-pdf-as-html-create-pdf-add-rectangle-shape/)
 Naučte se, jak uložit PDF jako HTML a přidat do PDF obdélníkový tvar pomocí Aspose.PDF pro .NET.
 
 Naučte se uložit PDF jako HTML v C# a zachovat vektorovou grafiku.
