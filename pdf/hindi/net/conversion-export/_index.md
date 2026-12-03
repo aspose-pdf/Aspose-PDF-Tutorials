@@ -84,7 +84,6 @@ Aspose.PDF नेट के लिए एक कोड ट्यूटोरि�
 ### [C# के साथ PDF को HTML के रूप में सहेजें – पूर्ण चरण‑दर‑चरण गाइड](./save-pdf-as-html-with-c-complete-step-by-step-guide/)
 C# में Aspose.PDF का उपयोग करके PDF को HTML में बदलने की पूरी प्रक्रिया सीखें। कोड उदाहरण और सेटअप निर्देश शामिल हैं।
 
-### [PDF को HTML के रूप में सहेजें – PDF बनाएं, आयताकार आकार जोड़ें](./save-pdf-as-html-create-pdf-add-rectangle-shape/)
 PDF बनाकर आयताकार आकार जोड़ें और उसे HTML फ़ाइल के रूप में सहेजें। Aspose.PDF .NET के साथ चरण-दर-स्टेप मार्गदर्शिका।
 
 ### [C# में PDF को HTML के रूप में सहेजें, वेक्टर को संरक्षित रखते हुए](./how-to-save-pdf-as-html-in-c-while-preserving-vectors/)
