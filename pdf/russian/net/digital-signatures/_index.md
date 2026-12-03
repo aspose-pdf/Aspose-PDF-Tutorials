@@ -92,7 +92,6 @@
 ### [Проверка подписи PDF и добавление прямоугольника в PDF с помощью Aspose](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 Узнайте, как проверить цифровую подпись PDF и добавить прямоугольник в документ с помощью Aspose.PDF для .NET.
 
-### [Экспорт PDF в HTML и проверка подписи PDF с помощью Aspose](./export-pdf-to-html-validate-pdf-signature-with-aspose/)
 Узнайте, как экспортировать PDF в HTML и проверять цифровую подпись PDF с помощью Aspose.PDF для .NET.
 
 ### [Как сохранить PDF как HTML и проверить подписи PDF](./how-to-save-pdf-as-html-and-validate-pdf-signatures/)
