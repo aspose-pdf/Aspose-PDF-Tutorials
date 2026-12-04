@@ -34,8 +34,8 @@ In this tutorial we’ll walk through the exact steps to **how to verify pdf sig
 
 ## What You’ll Need
 
-- **.NET 6+** (or .NET Framework 4.6+).  
-- **Aspose.Pdf for .NET** NuGet package (version 23.9 or later).  
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
+- **Aspose.Pdf for .NET** NuGet package (the latest version).  
 - A signed PDF file you want to check (we’ll call it `SignedDocument.pdf`).  
 
 If you haven’t installed the NuGet package yet, run:
@@ -68,9 +68,11 @@ using (var document = new Document(inputPdfPath))
 
 ## Step 2: Create a `PdfFileSignature` instance
 
-Aspose separates the general PDF handling (`Document`) from signature‑specific operations (`PdfFileSignature`). By creating a signature façade we gain methods like `VerifySignature` and `IsSignatureCompromised`.
+Aspose separates the general PDF handling (`Document`) from signature‑specific operations (`PdfFileSignature`). By creating a signature façade we gain methods like `VerifySignature` and detailed verification results.
 
 ```csharp
+using Aspose.Pdf.Security; // for VerificationResult
+
 using (var signature = new PdfFileSignature(document))
 {
     // Signature verification code follows
@@ -81,22 +83,38 @@ using (var signature = new PdfFileSignature(document))
 
 ## Step 3: Verify that the signature is still intact
 
-The `VerifySignature(int index)` method checks whether the cryptographic hash stored in the signature matches the current document content. An index of `1` refers to the first signature in the file (Aspose uses 1‑based indexing).
+The `VerifySignature(SignatureName)` method checks whether the cryptographic hash stored in the signature matches the current document content. We first obtain the signature name from the document.
 
 ```csharp
+// Get the list of signatures present in the PDF
+var signatureNames = signature.GetSignatureNames(); // IList<SignatureName>
+
+// Assume we want to check the first signature
+var firstSignature = signatureNames[0];
+
 // Returns true if the signature cryptographically matches the document
-bool isSignatureIntact = signature.VerifySignature(1);
+bool isSignatureIntact = signature.VerifySignature(firstSignature);
 ```
 
 > **How it works:** The method recalculates the document’s hash and compares it to the signed hash. If they differ, the signature is considered broken.
 
 ## Step 4: Detect if the PDF was altered after signing
 
-Even if the cryptographic check passes, a PDF can still be “compromised” in ways that don’t affect the hash (e.g., adding invisible annotations). `IsSignatureCompromised` looks for such structural changes.
+Even if the cryptographic check passes, a PDF can still be “compromised” in ways that don’t affect the hash (e.g., adding invisible annotations). Use `TryVerifySignature` to obtain a `VerificationResult` that indicates structural compromise.
 
 ```csharp
-// Returns true if the document was modified after the signature was applied
-bool isSignatureCompromised = signature.IsSignatureCompromised(1);
+// Obtain detailed verification information
+if (signature.TryVerifySignature(firstSignature, out VerificationResult verificationResult))
+{
+    // Returns true if the document was modified after the signature was applied
+    bool isSignatureCompromised = verificationResult.IsCompromised;
+
+    // You can also inspect verificationResult.State and verificationResult.Message
+}
+else
+{
+    Console.WriteLine("Verification failed due to an unexpected error.");
+}
 ```
 
 > **Why you need this:** A signature might still be cryptographically valid but the file could have extra pages or altered metadata, which is a red flag for compliance.
@@ -129,6 +147,7 @@ Putting everything together, here’s the complete, runnable program. Copy it in
 using System;
 using Aspose.Pdf;
 using Aspose.Pdf.Facades;
+using Aspose.Pdf.Security; // for VerificationResult
 
 class Program
 {
@@ -148,11 +167,29 @@ class Program
         using (var document = new Document(inputPdfPath))
         using (var signature = new PdfFileSignature(document))
         {
+            // Get the first signature name
+            var signatureNames = signature.GetSignatureNames();
+            if (signatureNames.Count == 0)
+            {
+                Console.WriteLine("No signatures found in the document.");
+                return;
+            }
+
+            var firstSignature = signatureNames[0];
+
             // Step 2: Verify that the signature is still intact
-            bool isSignatureIntact = signature.VerifySignature(1); // checks first signature
+            bool isSignatureIntact = signature.VerifySignature(firstSignature); // checks first signature
 
             // Step 3: Detect if the document was altered after signing
-            bool isSignatureCompromised = signature.IsSignatureCompromised(1);
+            bool isSignatureCompromised = false;
+            if (signature.TryVerifySignature(firstSignature, out VerificationResult verificationResult))
+            {
+                isSignatureCompromised = verificationResult.IsCompromised;
+            }
+            else
+            {
+                Console.WriteLine("Unable to obtain detailed verification result.");
+            }
 
             // Step 4: Output the verification result
             Console.WriteLine(isSignatureIntact
@@ -170,25 +207,28 @@ Run the program (`dotnet run`) and you’ll see one of the three messages from t
 If your PDF contains more than one digital signature, simply loop over the signatures:
 
 ```csharp
-int totalSignatures = signature.GetSignatureCount();
-for (int i = 1; i <= totalSignatures; i++)
+var signatureNames = signature.GetSignatureNames();
+for (int i = 0; i < signatureNames.Count; i++)
 {
-    bool intact = signature.VerifySignature(i);
-    bool compromised = signature.IsSignatureCompromised(i);
-    Console.WriteLine($"Signature {i}: {(intact ? (compromised ? "Compromised" : "Valid") : "Invalid")}");
+    var sigName = signatureNames[i];
+    bool intact = signature.VerifySignature(sigName);
+    bool compromised = false;
+    if (signature.TryVerifySignature(sigName, out VerificationResult vr))
+        compromised = vr.IsCompromised;
+
+    Console.WriteLine($"Signature {i + 1}: {(intact ? (compromised ? "Compromised" : "Valid") : "Invalid")}");
 }
 ```
 
-> **Edge case tip:** Some PDFs store timestamps separate from the main signature. If you need to validate the timestamp, explore `PdfFileSignature.GetSignatureInfo(i)` for additional properties.
+> **Edge case tip:** Some PDFs store timestamps separate from the main signature. If you need to validate the timestamp, explore the properties of `VerificationResult` such as `Message` for additional details.
 
 ## Common Pitfalls & How to Avoid Them
 
 | Pitfall | Why it Happens | Fix |
 |---------|----------------|-----|
 | **Missing Aspose license** | The free trial limits verification to 5 pages. | Acquire a license or use the trial for testing only. |
-| **Incorrect signature index** | Aspose uses 1‑based indexing; using `0` returns false. | Always start counting at `1`. |
+| **Incorrect signature index** | Aspose uses 1‑based indexing in older examples; the current API works with `SignatureName` objects. | Use the `SignatureName` objects returned by `GetSignatureNames()`. |
 | **File locked by another process** | Opening the PDF in Adobe Reader can lock it. | Ensure the file is closed or copy it to a temp location before loading. |
-| **Unexpected exception on corrupted PDFs** | `Document` constructor throws if the file isn’t a valid PDF. | Wrap loading in a try‑catch and handle `FileFormatException`. |
 
 Addressing these issues up front saves hours of debugging in production.
 
@@ -200,7 +240,7 @@ Addressing these issues up front saves hours of debugging in production.
 
 ## Conclusion
 
-We’ve just **verified pdf signature** using Aspose.Pdf, shown how to **validate digital signature pdf**, and demonstrated the technique to **detect pdf alteration**. By following the five steps above you can confidently ensure that any signed PDF entering your system is both authentic and untampered.
+We’ve just **verified pdf signature** using Aspose.Pdf, shown how to **validate digital signature pdf**, and demonstrated the technique to **detect pdf alteration**. By following the steps above you can confidently ensure that any signed PDF entering your system is both authentic and untampered.
 
 Next, consider integrating this logic into a Web API so your front‑end can display real‑time verification status, or explore certificate revocation checks for an extra layer of security. The same pattern works for batch processing—just loop over a folder of PDFs and log each result.
 
