@@ -124,7 +124,6 @@ Leer hoe u PDF's ondertekent in C# met Aspose.PDF, stap‑voor‑stap met volled
 ### [PDF-handtekening valideren en PDF-handtekeningen weergeven met Aspose.PDF – Complete gids](./validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)
 Leer hoe u PDF-handtekeningen valideert en een lijst van alle handtekeningen in een PDF weergeeft met Aspose.PDF in .NET.
 
-### [Hoe handtekeningen uit een PDF te halen in C# – stap‑voor‑stap gids](./how-to-get-signatures-from-a-pdf-in-c-step-by-step-guide/)
 Leer hoe u handtekeningen uit een PDF-document haalt met C# en Aspose.PDF in een duidelijke stap‑voor‑stap tutorial.
 ### [Hoe PDF-handtekeningen te verifiëren met Aspose.PDF](./how-to-verify-pdf-signatures-with-aspose-pdf/)
 Leer hoe u PDF-handtekeningen kunt verifiëren met Aspose.PDF in .NET.
