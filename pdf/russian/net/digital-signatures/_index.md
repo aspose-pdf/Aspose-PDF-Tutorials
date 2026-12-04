@@ -90,7 +90,6 @@
 
 Узнайте, как экспортировать PDF в HTML и проверять цифровую подпись PDF с помощью Aspose.PDF для .NET.
 
-### [Как сохранить PDF как HTML и проверить подписи PDF](./how-to-save-pdf-as-html-and-validate-pdf-signatures/)
 Узнайте, как сохранить PDF в формате HTML и проверить цифровые подписи PDF с помощью Aspose.PDF.
 
 ### [Получить имена подписей PDF в C# – Полное руководство по программированию](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)

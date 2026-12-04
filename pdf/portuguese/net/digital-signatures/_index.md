@@ -153,7 +153,6 @@ Aprenda a validar a assinatura de PDFs usando Aspose.PDF em C#, verificando sua 
 ### [Como obter assinaturas de um documento Word em C#](./how-to-get-signatures-from-a-word-document-in-c/)
 Aprenda a extrair assinaturas de documentos Word usando Aspose.Words para .NET em C#.
 
-### [Como salvar PDF como HTML e validar assinaturas de PDF](./how-to-save-pdf-as-html-and-validate-pdf-signatures/)
 Aprenda a converter PDFs para HTML e validar assinaturas digitais usando Aspose.PDF para .NET.
 
 ## Recursos adicionais

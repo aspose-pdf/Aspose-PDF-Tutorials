@@ -141,7 +141,6 @@ Hướng dẫn chi tiết cách xác minh chữ ký số trong tài liệu PDF b
 ### [Cách xác thực PDF với Aspose.PDF – kiểm tra tính hợp lệ của chữ ký PDF trong C#](./how-to-validate-pdf-with-aspose-pdf-check-pdf-signature-vali/)
 Hướng dẫn cách kiểm tra tính hợp lệ của chữ ký PDF bằng Aspose.PDF trong C#.
 
-### [Cách lưu PDF dưới dạng HTML và xác thực chữ ký PDF](./how-to-save-pdf-as-html-and-validate-pdf-signatures/)
 Hướng dẫn chi tiết cách lưu PDF thành HTML và xác thực chữ ký PDF bằng Aspose.PDF.
 
 ## Tài nguyên bổ sung

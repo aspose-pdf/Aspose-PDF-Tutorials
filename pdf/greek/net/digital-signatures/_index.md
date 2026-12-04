@@ -155,5 +155,4 @@
 
 {{< blocks/products/products-backtop-button >}}
 
-### [Πώς να αποθηκεύσετε PDF ως HTML και να επικυρώσετε υπογραφές PDF](./how-to-save-pdf-as-html-and-validate-pdf-signatures/)
 Μάθετε πώς να μετατρέψετε PDF σε HTML και να ελέγξετε τις υπογραφές του με Aspose.PDF.

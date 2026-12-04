@@ -137,7 +137,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF in C# die Gültigkeit einer PDF‑Signatur 
 ### [Wie man Signaturen aus einem Word-Dokument in C# abruft](./how-to-get-signatures-from-a-word-document-in-c/)
 Erfahren Sie, wie Sie mit Aspose.Words für .NET Signaturen aus einem Word-Dokument in C# extrahieren.
 
-### [Wie man PDF als HTML speichert und PDF‑Signaturen validiert](./how-to-save-pdf-as-html-and-validate-pdf-signatures/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDFs nach HTML konvertieren und gleichzeitig die Signaturvalidierung durchführen.
 
 ## Weitere Ressourcen

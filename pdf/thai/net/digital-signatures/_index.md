@@ -148,7 +148,6 @@
 ### [วิธีดึงลายเซ็นจากเอกสาร Word ด้วย C#](./how-to-get-signatures-from-a-word-document-in-c/)
 เรียนรู้วิธีดึงลายเซ็นดิจิทัลจากไฟล์ Word โดยใช้ C# และ Aspose.Words
 
-### [วิธีบันทึก PDF เป็น HTML และตรวจสอบลายเซ็น PDF](./how-to-save-pdf-as-html-and-validate-pdf-signatures/)
 เรียนรู้วิธีแปลง PDF เป็น HTML และตรวจสอบลายเซ็น PDF ด้วย Aspose.PDF สำหรับ .NET
 
 ## แหล่งข้อมูลเพิ่มเติม
