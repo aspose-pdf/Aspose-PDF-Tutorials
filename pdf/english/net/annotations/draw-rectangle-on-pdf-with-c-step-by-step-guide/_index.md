@@ -1,7 +1,7 @@
 ---
 category: general
 date: 2026-06-21
-description: Draw rectangle on PDF using C# with Aspose.PDF. Learn how to load PDF document, create black rectangle annotation, and save modified PDF efficiently.
+description: Draw rectangle on PDF using C# with Aspose.PDF. Learn how to load PDF document, create a black rectangle annotation, and save modified PDF efficiently.
 draft: false
 keywords:
 - draw rectangle on pdf
@@ -15,14 +15,14 @@ og_title: Draw Rectangle on PDF with C# – Complete Programming Tutorial
 schemas:
 - author: Aspose
   dateModified: '2026-06-21'
-  description: Draw rectangle on PDF using C#. Learn how to load PDF document, create black rectangle annotation, and save modified PDF efficiently.
+  description: Draw rectangle on PDF using C#. Learn how to load PDF document, create a black rectangle annotation, and save modified PDF efficiently.
   headline: Draw Rectangle on PDF with C# – Step‑by‑Step Guide
   type: TechArticle
-- description: Draw rectangle on PDF using C#. Learn how to load PDF document, create black rectangle annotation, and save modified PDF efficiently.
+- description: Draw rectangle on PDF using C#. Learn how to load PDF document, create a black rectangle annotation, and save modified PDF efficiently.
   name: Draw Rectangle on PDF with C# – Step‑by‑Step Guide
   steps:
-  - name: .NET 6.0 SDK (or any recent .NET version) installed
-    text: .NET 6.0 SDK (or any recent .NET version) installed
+  - name: A .NET development environment (Visual Studio or the `dotnet` CLI).
+    text: A .NET development environment (Visual Studio or the `dotnet` CLI).
   - name: 'A reference to **Aspose.PDF for .NET** (available via NuGet: `Install-Package
       Aspose.PDF`)'
     text: 'A reference to **Aspose.PDF for .NET** (available via NuGet: `Install-Package
@@ -46,13 +46,13 @@ url: /net/annotations/draw-rectangle-on-pdf-with-c-step-by-step-guide/
 
 Ever needed to **draw rectangle on PDF** files from a .NET app but weren’t sure where to start? You’re not the only one. Whether it’s highlighting a section, redacting sensitive data, or simply adding a visual cue, learning how to *draw rectangle on PDF* programmatically can save you hours of manual editing.
 
-In this guide we’ll walk through a practical example that **loads a PDF document**, **creates a black rectangle**, and then **saves the modified PDF**. By the end you’ll have a reusable snippet you can drop into any C# project—no mystery, just clear code and explanations.
+In this guide we’ll walk through a practical example that **loads a PDF document**, **creates a black rectangle annotation**, and then **saves the modified PDF**. By the end you’ll have a reusable snippet you can drop into any C# project—no mystery, just clear code and explanations.
 
 ## What this tutorial covers
 
 - How to **load pdf document** using the Aspose.PDF for .NET library  
 - Defining a rectangle’s coordinates and ensuring it stays inside page bounds  
-- Using the **add black rectangle** method to annotate the page  
+- Adding a black rectangle annotation to the page  
 - **Save modified pdf** to a new file location  
 - Edge‑case handling (multiple pages, out‑of‑bounds rectangles, custom colors)  
 
@@ -64,7 +64,7 @@ No external tools, no vague references—just a complete, runnable example you c
 
 Before we dive in, make sure you have:
 
-1. .NET 6.0 SDK (or any recent .NET version) installed  
+1. A .NET development environment (Visual Studio or the `dotnet` CLI).
 2. A reference to **Aspose.PDF for .NET** (available via NuGet: `Install-Package Aspose.PDF`)  
 3. An existing PDF file (`input.pdf`) placed in a folder you can read/write  
 
@@ -138,16 +138,23 @@ else
 
 ## Step 5: add black rectangle annotation
 
-Now the fun part—**add black rectangle** to the page. Aspose provides `AddRectangle` which takes the geometry and a `Color`. We’ll use `Color.Black` to **create black rectangle**.
+Now the fun part—**add a black rectangle annotation** to the page. Aspose.PDF does not have an `AddRectangle` method; instead you create a `SquareAnnotation`, set its border and fill colors, and add it to the page’s annotation collection.
 
 ```csharp
-// Add a black rectangle annotation to the page
-targetPage.AddRectangle(boundingRect, Color.Black);
+// Create a square annotation representing the rectangle
+var rectAnnotation = new SquareAnnotation(targetPage, boundingRect)
+{
+    // Set the border color to black
+    Color = Aspose.Pdf.Color.Black,
+    // Set the fill (interior) color to black for a solid rectangle
+    InteriorColor = Aspose.Pdf.Color.Black
+};
+
+// Add the annotation to the page
+targetPage.Annotations.Add(rectAnnotation);
 ```
 
-That single line does the heavy lifting: it creates an annotation object, sets its border color to black, and inserts it into the page’s annotation collection.
-
-If you ever need a different fill or border style, explore the overload that accepts an `Annotation` object where you can tweak line width, dash pattern, or even opacity.
+If you ever need a different fill or border style, explore the other properties of `SquareAnnotation` such as `Border`, `Opacity`, or `DashArray`.
 
 ---
 
@@ -197,7 +204,12 @@ namespace PdfRectangleDemo
             }
 
             // 5️⃣ Add a black rectangle annotation
-            firstPage.AddRectangle(rect, Color.Black);
+            var annotation = new SquareAnnotation(firstPage, rect)
+            {
+                Color = Aspose.Pdf.Color.Black,
+                InteriorColor = Aspose.Pdf.Color.Black
+            };
+            firstPage.Annotations.Add(annotation);
 
             // 6️⃣ Save modified PDF
             pdfDocument.Save(@"C:\MyFiles\output.pdf");
@@ -223,10 +235,10 @@ Open `output.pdf` and you’ll see a black rectangle positioned at the coordinat
 | Situation | What to Change | Why |
 |-----------|----------------|-----|
 | **Multiple pages** | Loop through `pdfDocument.Pages` and apply the same logic to each `Page` object. | Allows batch annotation across a whole document. |
-| **Different colors** | Replace `Color.Black` with `Color.Red` or any `System.Drawing.Color`. | Useful for highlighting rather than redacting. |
-| **Transparent fill** | Use `new Annotation(rect) { Color = Color.Black, Opacity = 0.5 }`. | Gives a semi‑transparent overlay instead of a solid block. |
+| **Different colors** | Replace `Aspose.Pdf.Color.Black` with `Aspose.Pdf.Color.Red` or any other static color. | Useful for highlighting rather than redacting. |
+| **Transparent fill** | Set `annotation.InteriorColor = Aspose.Pdf.Color.Black; annotation.Opacity = 0.5;` (requires `annotation.Opacity` support). | Gives a semi‑transparent overlay instead of a solid block. |
 | **Dynamic rectangle size** | Compute `URX` and `URY` based on `PageInfo.Width * 0.5` etc. | Makes the rectangle adapt to various page dimensions. |
-| **Error handling** | Wrap the whole block in `try…catch` and log `Aspose.Pdf.IOException`. | Prevents crashes when the source file is missing or locked. |
+| **Error handling** | Wrap the whole block in `try…catch` and log `System.IO.IOException`. | Prevents crashes when the source file is missing or locked. |
 
 These tweaks illustrate how you can **create black rectangle** annotations in many contexts without rewriting the core logic.
 
@@ -243,7 +255,7 @@ These tweaks illustrate how you can **create black rectangle** annotations in ma
 
 ## Conclusion
 
-We’ve just demonstrated how to **draw rectangle on PDF** using C#—starting from **load pdf document**, defining geometry, **add black rectangle**, and finally **save modified pdf**. The example is complete, runnable, and adaptable to real‑world scenarios like batch processing or custom styling.
+We’ve just demonstrated how to **draw rectangle on PDF** using C#—starting from **load pdf document**, defining geometry, **add a black rectangle annotation**, and finally **save modified pdf**. The example is complete, runnable, and adaptable to real‑world scenarios like batch processing or custom styling.
 
 Next, you might explore adding other annotation types (text, highlights) or merging multiple PDFs after annotation. Both **load pdf document** and **save modified pdf** steps remain the same, so you can extend this pattern with confidence.
 
