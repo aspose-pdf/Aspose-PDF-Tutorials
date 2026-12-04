@@ -126,7 +126,6 @@ Aspose.PDF Net 程式碼教學
 ### [如何使用憑證簽署 PDF – 完整 C# 指南](./how-to-sign-pdf-using-certificate-complete-c-guide/)
 了解如何在 C# 中使用憑證簽署 PDF，提供完整步驟與範例程式碼。
 
-### [如何使用 Aspose.PDF 檢查 PDF 簽章 – 完整指南](./how-to-check-signature-in-a-pdf-with-aspose-pdf-complete-gui/)
 了解如何使用 Aspose.PDF 在 PDF 中檢查簽章的完整步驟與程式碼示例。
 
 ### [使用 Aspose.PDF 驗證 PDF 簽章並列出 PDF 簽章 – 完整指南](./validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)
