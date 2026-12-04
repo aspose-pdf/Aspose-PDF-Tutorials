@@ -36,7 +36,6 @@
 - [ขีดฆ่าคำ](./strikeoutwords/) | เรียนรู้วิธีการขีดฆ่าคำใน PDF โดยใช้ Aspose.PDF สำหรับ .NET ด้วยคู่มือทีละขั้นตอนที่ครอบคลุมนี้ พัฒนาทักษะการแก้ไขเอกสารของคุณ -  
 | [อัปเดตคำอธิบาย PDF ข้อความฟรี](./updatefreetextannotation/) เรียนรู้วิธีอัปเดตคำอธิบายข้อความอิสระในเอกสาร PDF โดยใช้ Aspose.PDF สำหรับ .NET ด้วยคู่มือทีละขั้นตอนนี้  
 - [วาดสี่เหลี่ยมบน PDF ด้วย C# – คู่มือแบบทีละขั้นตอน](./draw-rectangle-on-pdf-with-c-step-by-step-guide/) เรียนรู้วิธีวาดสี่เหลี่ยมบนไฟล์ PDF ด้วย C# ผ่านขั้นตอนละเอียดใน Aspose.PDF สำหรับ .NET
-| [เพิ่มคำอธิบาย PDF ด้วย Aspose.PDF - คู่มือฉบับสมบูรณ์](./add-annotation-pdf-with-aspose-pdf-complete-guide/) | เรียนรู้วิธีเพิ่มคำอธิบาย PDF อย่างละเอียดด้วย Aspose.PDF สำหรับ .NET ในคู่มือฉบับเต็มนี้ |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
