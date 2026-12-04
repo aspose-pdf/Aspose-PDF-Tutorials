@@ -77,7 +77,6 @@ Laden Sie ein PDF in C#, konvertieren Sie es zu PDF/X‑4 und listen Sie vorhand
 Erfahren Sie, wie Sie PDF‑Signaturen mit Aspose validieren und das PDF anschließend in HTML konvertieren.
 ### [Laden Sie ein signiertes PDF-Dokument und listen Sie dessen Signaturen – C#-Leitfaden](./load-signed-pdf-document-and-list-its-signatures-c-guide/)
 Erfahren Sie, wie Sie ein signiertes PDF öffnen und alle enthaltenen Signaturen mit Aspose.PDF für .NET auflisten.
-### [PDF-Signatur überprüfen und Rechteck in PDF mit Aspose hinzufügen](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDF‑Signaturen prüfen und ein Rechteck in das Dokument einfügen.
 Erfahren Sie, wie Sie PDFs mit Aspose in HTML konvertieren und anschließend die Signatur prüfen.
 ### [So überprüfen Sie die Signatur in PDF mit Aspose.PDF – C#‑Leitfaden](./how-to-verify-signature-in-pdf-with-aspose-pdf-c-guide/)

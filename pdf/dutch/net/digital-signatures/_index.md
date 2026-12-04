@@ -93,7 +93,6 @@ Leer hoe u PDF-handtekeningen valideert en Bates‑nummering toevoegt met Aspose
 
 ### [Ondertekend PDF-document laden en de handtekeningen weergeven – C#-gids](./load-signed-pdf-document-and-list-its-signatures-c-guide/)
 Leer hoe u een ondertekend PDF-document laadt en alle bijbehorende handtekeningen opsomt met Aspose.PDF voor .NET in C#.
-### [PDF-handtekening verifiëren en rechthoek toevoegen met Aspose.PDF voor .NET](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 Leer hoe u een PDF-handtekening verifieert en een rechthoek toevoegt met Aspose.PDF in .NET.
 Leer hoe u PDF-bestanden exporteert naar HTML en de digitale handtekening controleert met Aspose.PDF voor .NET.
 ### [Hoe handtekening in PDF te verifiëren met Aspose.Pdf – C#-gids](./how-to-verify-signature-in-pdf-with-aspose-pdf-c-guide/)

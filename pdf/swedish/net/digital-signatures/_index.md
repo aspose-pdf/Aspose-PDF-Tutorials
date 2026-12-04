@@ -112,7 +112,6 @@ Lär dig hur du validerar PDF-signaturer och konverterar PDF till HTML med Aspos
 ### [Läs in signerat PDF-dokument och lista dess signaturer – C#-guide](./load-signed-pdf-document-and-list-its-signatures-c-guide/)
 Lär dig hur du laddar ett signerat PDF-dokument och listar alla dess signaturer med C# och Aspose.PDF för .NET.
 
-### [Verifiera PDF-signatur och lägg till rektangel i PDF med Aspose](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 Lär dig hur du verifierar en PDF-signatur och ritar en rektangel i PDF-dokumentet med Aspose.
 
 Lär dig hur du konverterar PDF till HTML och samtidigt validerar PDF-signaturer med Aspose.PDF för .NET.

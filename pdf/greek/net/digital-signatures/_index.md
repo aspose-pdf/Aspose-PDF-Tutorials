@@ -101,7 +101,6 @@
 
 ### [Φόρτωση υπογεγραμμένου εγγράφου PDF και λίστα των υπογραφών – Οδηγός C#](./load-signed-pdf-document-and-list-its-signatures-c-guide/)
 Μάθετε πώς να φορτώνετε ένα υπογεγραμμένο PDF και να εμφανίζετε τις υπογραφές του με C#.
-### [Επαλήθευση υπογραφής PDF και προσθήκη ορθογώνιου PDF με το Aspose](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 Μάθετε πώς να επαληθεύετε υπογραφές PDF και να προσθέτετε ορθογώνιο σχήμα στο έγγραφο χρησιμοποιώντας το Aspose.PDF για .NET.
 Μάθετε πώς να μετατρέψετε PDF σε HTML και να επαληθεύσετε την ψηφιακή υπογραφή του PDF χρησιμοποιώντας το Aspose.
 ### [Πώς να επαληθεύσετε την υπογραφή σε PDF με το Aspose.Pdf – Οδηγός C#](./how-to-verify-signature-in-pdf-with-aspose-pdf-c-guide/)

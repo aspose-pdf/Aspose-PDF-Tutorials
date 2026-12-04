@@ -99,7 +99,6 @@ Aspose を利用して PDF の署名を検証し、PDF を HTML に変換する�
 ### [署名済み PDF ドキュメントをロードし、署名を一覧表示する – C# ガイド](./load-signed-pdf-document-and-list-its-signatures-c-guide/)
 C# を使用して署名済み PDF を読み込み、含まれる署名情報を取得して一覧表示する方法を解説します。
 
-### [Aspose.PDF を使用して PDF 署名を検証し、矩形を追加する](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 Aspose.PDF for .NET を使用して、PDF のデジタル署名を検証し、矩形注釈を追加する方法をステップバイステップで解説します。
 
 このチュートリアルでは、Aspose を使って PDF を HTML に変換し、同時に PDF のデジタル署名を検証する方法を学びます。

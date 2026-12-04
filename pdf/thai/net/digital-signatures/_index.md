@@ -91,7 +91,6 @@
 ### [โหลดเอกสาร PDF ที่ลงลายเซ็นและแสดงรายการลายเซ็น – คู่มือ C#](./load-signed-pdf-document-and-list-its-signatures-c-guide/)
 เรียนรู้วิธีโหลดไฟล์ PDF ที่ลงลายเซ็นแล้วและดึงข้อมูลลายเซ็นทั้งหมดด้วย Aspose.PDF สำหรับ .NET ใน C#
 
-### [ตรวจสอบลายเซ็น PDF และเพิ่มสี่เหลี่ยมใน PDF ด้วย Aspose](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 เรียนรู้วิธีตรวจสอบลายเซ็น PDF และเพิ่มรูปสี่เหลี่ยมบนเอกสารโดยใช้ Aspose.PDF สำหรับ .NET
 
 เรียนรู้วิธีส่งออก PDF เป็น HTML และตรวจสอบลายเซ็น PDF ด้วย Aspose.PDF สำหรับ .NET
