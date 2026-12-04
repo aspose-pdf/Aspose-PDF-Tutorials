@@ -71,7 +71,6 @@ Naučte se, jak v C# získat názvy digitálních podpisů v PDF souborech pomoc
 ### [Jak extrahovat podepisujícího z PDF – Kompletní průvodce C#](./how-to-extract-signer-from-pdf-complete-c-guide/)
 Naučte se, jak pomocí Aspose.PDF pro .NET extrahovat informace o podepisujícím z PDF souboru v C#.
 
-### [Jak ověřit PDF podpis v C# – Kompletní krok za krokem průvodce](./how-to-verify-pdf-signature-in-c-complete-step-by-step-tutor/)
 Naučte se, jak ověřit PDF podpisy v C# pomocí Aspose.PDF .NET v tomto podrobném krok‑za‑krokem průvodci.
 
 ### [Jak ověřit podpis v PDF pomocí Aspose.Pdf – C# průvodce](./how-to-verify-signature-in-pdf-with-aspose-pdf-c-guide/)

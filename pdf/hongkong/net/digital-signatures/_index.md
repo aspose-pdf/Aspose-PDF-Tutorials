@@ -75,7 +75,6 @@ Aspose.PDF Net 程式碼教學
 ### [在 C# 中檢索 PDF 簽名名稱 – 完整程式設計指南](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
 了解如何使用 Aspose.PDF for .NET 在 C# 中檢索 PDF 檔案的簽名名稱，協助簽章管理與驗證。
 
-### [如何在 C# 中驗證 PDF 簽章 – 完整步驟教學](./how-to-verify-pdf-signature-in-c-complete-step-by-step-tutor/)
 本完整指南示範如何在 C# 使用 Aspose.PDF for .NET 驗證 PDF 簽章，提供詳細程式碼範例與步驟說明。
 ### [在 C# 中驗證 PDF 數位簽章 – 完整 Aspose.Pdf 指南](./validate-pdf-digital-signature-in-c-complete-aspose-pdf-guid/)
 了解如何在 C# 中使用 Aspose.PDF 完整驗證 PDF 數位簽章，提供步驟說明與範例程式碼。

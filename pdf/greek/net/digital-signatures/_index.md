@@ -79,7 +79,6 @@
 ### [Ανάκτηση ονομάτων υπογραφών PDF σε C# – Πλήρης οδηγός προγραμματισμού](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
 Μάθετε πώς να ανακτάτε τα ονόματα των υπογραφών σε αρχεία PDF χρησιμοποιώντας C# με το Aspose.PDF.
 
-### [Πώς να επαληθεύσετε υπογραφή PDF σε C# – Πλήρης οδηγός βήμα‑βήμα](./how-to-verify-pdf-signature-in-c-complete-step-by-step-tutor/)
 Μάθετε πώς να επαληθεύσετε υπογραφές PDF χρησιμοποιώντας C# και Aspose.PDF, με πλήρη βήματα και παραδείγματα κώδικα.
 
 ### [Φόρτωση εγγράφου PDF C# – Μετατροπή σε PDF/X‑4 & Λίστα υπογραφών](./load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)

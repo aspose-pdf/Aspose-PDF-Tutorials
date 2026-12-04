@@ -64,7 +64,6 @@ Tìm hiểu cách xác minh chữ ký số trong tệp PDF bằng Aspose.PDF cho
 ### [Cách trích xuất người ký từ PDF – Hướng dẫn C# đầy đủ](./how-to-extract-signer-from-pdf-complete-c-guide/)
 Hướng dẫn chi tiết cách trích xuất thông tin người ký từ PDF bằng C# và Aspose.PDF.
 
-### [Cách xác minh chữ ký PDF trong C# – Hướng dẫn chi tiết từng bước](./how-to-verify-pdf-signature-in-c-complete-step-by-step-tutor/)
 Tìm hiểu cách xác minh chữ ký PDF trong C# một cách chi tiết, an toàn và dễ thực hiện với Aspose.PDF.
 
 ### [Truy xuất tên chữ ký PDF trong C# – Hướng dẫn lập trình đầy đủ](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)

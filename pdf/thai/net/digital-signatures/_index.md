@@ -67,7 +67,6 @@
 ### [ดึงชื่อลายเซ็น PDF ใน C# – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
 เรียนรู้วิธีดึงชื่อของลายเซ็น PDF ด้วย C# ด้วยคู่มือการเขียนโปรแกรมที่ครบถ้วน
 
-### [วิธีตรวจสอบลายเซ็น PDF ใน C# – คำแนะนำทีละขั้นตอนแบบครบถ้วน](./how-to-verify-pdf-signature-in-c-complete-step-by-step-tutor/)
 เรียนรู้วิธีตรวจสอบลายเซ็น PDF ด้วย C# อย่างละเอียดเพื่อรับรองความสมบูรณ์ของเอกสาร
 
 ### [ตรวจสอบลายเซ็น PDF ด้วย C# – คู่มือฉบับสมบูรณ์เพื่อยืนยันลายเซ็นดิจิทัล PDF](./verify-pdf-signature-in-c-complete-guide-to-validate-digital/)

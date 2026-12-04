@@ -68,7 +68,6 @@ C# और Aspose.PDF का उपयोग करके PDF फ़ाइलो�
 
 ### [C# में PDF हस्ताक्षर नाम प्राप्त करें – पूर्ण प्रोग्रामिंग गाइड](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
 
-### [C# में PDF हस्ताक्षर कैसे सत्यापित करें – पूर्ण चरण‑दर‑चरण ट्यूटोरियल](./how-to-verify-pdf-signature-in-c-complete-step-by-step-tutor/)
 Aspose.PDF का उपयोग करके PDF में डिजिटल हस्ताक्षर की जाँच करने की पूरी प्रक्रिया सीखें।
 
 ### [PDF दस्तावेज़ लोड करें C# – PDF/X‑4 में बदलें और हस्ताक्षर सूचीबद्ध करें](./load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
