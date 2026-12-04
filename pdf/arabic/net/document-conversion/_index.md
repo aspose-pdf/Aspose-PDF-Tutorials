@@ -67,7 +67,6 @@
 | [فتح مستند PDF C# – التحويل إلى PDF/X‑4 للطباعة](./open-pdf-document-c-convert-to-pdf-x-4-for-printing/) |تعلم كيفية فتح مستند PDF وتحويله إلى صيغة PDF/X‑4 للطباعة باستخدام Aspose.PDF لـ .NET مع C# خطوة بخطوة. |
 | [تحويل PDF إلى PDF/X‑4 باستخدام C#](./aspose-pdf-conversion-in-c-convert-pdf-to-pdf-x-4/) |تعرف على كيفية تحويل ملفات PDF إلى صيغة PDF/X‑4 باستخدام Aspose.PDF لـ .NET في دليل خطوة بخطوة. |  
 | [دليل تحويل تنسيق PDF – تحويل PDF إلى PDF/X‑4 باستخدام Aspose في C#](./pdf-format-conversion-tutorial-convert-pdf-to-pdf-x-4-with-a/) |تعرف على كيفية تحويل ملفات PDF إلى صيغة PDF/X‑4 باستخدام Aspose.PDF لـ .NET مع C# خطوة بخطوة. |  
-| [دليل تحويل Aspose PDF – تحويل ملفات PDF إلى PDF/X‑4 خطوة بخطوة](./aspose-pdf-conversion-tutorial-convert-pdfs-to-pdf-x-4-step/) |تعلم كيفية تحويل ملفات PDF إلى صيغة PDF/X‑4 باستخدام Aspose.PDF لـ .NET في دليل خطوة بخطوة. |  
 | [تحميل مستند PDF وتحويله إلى PDF/X‑4 – دليل كامل](./load-pdf-document-and-convert-to-pdf-x-4-complete-guide/) |تعلم كيفية تحميل مستند PDF وتحويله إلى صيغة PDF/X‑4 باستخدام Aspose.PDF لـ .NET خطوة بخطوة. |  
 | [تحويل PDF إلى PDF/X-4 باستخدام Aspose.PDF – دليل C# كامل](./convert-pdf-to-pdf-x-4-with-aspose-pdf-complete-c-guide/) |تعلم خطوة بخطوة كيفية تحويل ملفات PDF إلى صيغة PDF/X-4 باستخدام Aspose.PDF لـ .NET مع C#. |  
 | [تحويل PDF إلى PDF/X‑1A باستخدام C#](./convert-pdf-to-pdf-x-1a-in-c-complete-step-by-step-guide/) |تعرف على كيفية تحويل ملفات PDF إلى صيغة PDF/X‑1A باستخدام Aspose.PDF لـ .NET مع دليل خطوة بخطوة. |  
