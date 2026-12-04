@@ -253,7 +253,6 @@ Har du frågor eller vill dela ett coolt användningsfall? Lämna en kommentar n
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man verifierar PDF – Validera PDF‑signatur med Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [Hur man extraherar PDF‑signaturinformation med Aspose.PDF .NET&#58; En steg‑för‑steg‑guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Hur man extraherar bilder från PDF‑signaturfält med Aspose.PDF för .NET&#58; En steg‑för‑steg‑guide](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 

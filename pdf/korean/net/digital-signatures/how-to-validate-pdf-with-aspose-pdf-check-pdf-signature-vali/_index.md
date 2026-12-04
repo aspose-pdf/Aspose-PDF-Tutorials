@@ -255,7 +255,6 @@ class PdfSignatureValidator
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Verify PDF – Validate PDF Signature with Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step‑By‑Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
 

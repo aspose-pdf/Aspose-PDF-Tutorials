@@ -56,7 +56,6 @@
 ### [วิธีตรวจสอบลายเซ็น PDF ด้วย Aspose.PDF](./how-to-verify-pdf-signatures-with-aspose-pdf/)
 เรียนรู้วิธีตรวจสอบลายเซ็นดิจิทัลในไฟล์ PDF อย่างละเอียดโดยใช้ Aspose.PDF สำหรับ .NET
 
-### [วิธีตรวจสอบลายเซ็น PDF – ตรวจสอบลายเซ็น PDF ด้วย Aspose](./how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 เรียนรู้วิธีตรวจสอบลายเซ็น PDF อย่างละเอียดด้วย Aspose เพื่อยืนยันความสมบูรณ์ของเอกสาร
 ### [ตรวจสอบลายเซ็น PDF ด้วย C# – คู่มือทีละขั้นตอน](./verify-pdf-signature-in-c-step-by-step-guide/)
 เรียนรู้วิธีตรวจสอบลายเซ็น PDF อย่างละเอียดด้วย C# ด้วยขั้นตอนที่ชัดเจน

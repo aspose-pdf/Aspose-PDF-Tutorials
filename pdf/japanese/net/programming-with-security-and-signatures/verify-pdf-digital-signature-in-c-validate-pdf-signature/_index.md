@@ -226,7 +226,6 @@ Signature ID: 1, Compromised: False
 
 以下のチュートリアルは本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには完全な動作コード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [PDF の検証方法 – Aspose を使用した PDF 署名の検証](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [C# で PDF 署名を検証 – デジタル署名 PDF の検証完全ガイド](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net デジタル署名の検証](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

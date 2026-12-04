@@ -231,7 +231,6 @@ class Program
 
 您接下来可以探索的其他相关主题：
 
-- [如何验证 PDF – 使用 Aspose 验证 PDF 签名](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [如何使用 Aspose.PDF .NET&#58; 提取 PDF 签名信息：一步步指南](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [如何使用 Aspose.PDF for .NET&#58; 从 PDF 签名字段提取图像：一步步指南](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 

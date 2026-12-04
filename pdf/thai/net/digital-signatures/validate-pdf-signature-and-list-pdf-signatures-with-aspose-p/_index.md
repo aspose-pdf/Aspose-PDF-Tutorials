@@ -251,7 +251,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโครงการของคุณ.
 
-- [วิธีตรวจสอบ PDF – Validate PDF Signature กับ Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [วิธีดึงข้อมูลลายเซ็น PDF ด้วย Aspose.PDF .NET: คู่มือทีละขั้นตอน](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [วิธีดึงรูปภาพจากฟิลด์ลายเซ็น PDF ด้วย Aspose.PDF for .NET: คู่มือทีละขั้นตอน](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 

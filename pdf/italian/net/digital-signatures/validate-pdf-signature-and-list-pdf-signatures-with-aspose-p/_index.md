@@ -253,7 +253,6 @@ Hai domande o vuoi condividere un caso d'uso interessante? Lascia un commento qu
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci alternativi nei tuoi progetti.
 
-- [Come verificare un PDF – Convalida la firma PDF con Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [Come estrarre le informazioni della firma PDF usando Aspose.PDF .NET: Guida passo‑passo](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Come estrarre le immagini dai campi firma PDF usando Aspose.PDF per .NET: Guida passo‑passo](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 

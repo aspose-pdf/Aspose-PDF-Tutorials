@@ -254,7 +254,6 @@ Następnie, zapoznaj się z powiązanymi tematami, takimi jak **how to sign PDF*
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zweryfikować PDF – Walidacja podpisu PDF przy użyciu Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [Jak wyodrębnić informacje o podpisie PDF przy użyciu Aspose.PDF .NET: Przewodnik krok po kroku](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Jak usunąć cyfrowe podpisy PDF przy użyciu Aspose.PDF .NET | Kompletny przewodnik](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
 

@@ -253,7 +253,6 @@ Punya pertanyaan atau ingin berbagi kasus penggunaan menarik? Tinggalkan komenta
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Memverifikasi PDF – Validasi Tanda Tangan PDF dengan Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [Cara Mengekstrak Informasi Tanda Tangan PDF Menggunakan Aspose.PDF .NET: Panduan Langkah demi Langkah](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Cara Mengekstrak Gambar dari Kolom Tanda Tangan PDF menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 

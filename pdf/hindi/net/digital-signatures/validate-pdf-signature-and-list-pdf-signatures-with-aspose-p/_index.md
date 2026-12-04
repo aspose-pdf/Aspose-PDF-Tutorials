@@ -254,7 +254,6 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [PDF कैसे सत्यापित करें – Aspose के साथ PDF हस्ताक्षर सत्यापित करें](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [Aspose.PDF .NET का उपयोग करके PDF हस्ताक्षर जानकारी निकालें: चरण‑दर‑चरण गाइड](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Aspose.PDF for .NET का उपयोग करके PDF हस्ताक्षर फ़ील्ड से छवियां निकालें: चरण‑दर‑चरण गाइड](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 

@@ -243,7 +243,6 @@ if (info.Certificate != null)
 
 ## 関連チュートリアル
 
-- [PDF の検証方法 – Aspose で PDF 署名を検証](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [C# で pdf 署名を検証 – デジタル署名 PDF の完全ガイド](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose.PDF .NET マスターガイド: PDF ファイルのデジタル署名を検証する方法](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

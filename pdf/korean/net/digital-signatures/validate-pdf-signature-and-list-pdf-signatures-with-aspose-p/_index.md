@@ -252,7 +252,6 @@ UI에 **PDF 서명 목록**을 표시해야 한다면 `SignatureInfo` 객체를 
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 도와줍니다.
 
-- [PDF 검증 방법 – Aspose를 사용한 PDF 서명 검증](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [Aspose.PDF .NET을 사용한 PDF 서명 정보 추출 – 단계별 가이드](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Aspose.PDF for .NET을 사용한 PDF 서명 필드에서 이미지 추출 – 단계별 가이드](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 

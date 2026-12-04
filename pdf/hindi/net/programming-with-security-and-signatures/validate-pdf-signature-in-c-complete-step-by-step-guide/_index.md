@@ -228,7 +228,6 @@ Sig1: Valid ✅
 
 ## संबंधित ट्यूटोरियल
 
-- [PDF कैसे सत्यापित करें – Aspose के साथ PDF हस्ताक्षर सत्यापित करें](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [C# में PDF हस्ताक्षर सत्यापित करें – डिजिटल हस्ताक्षर PDF सत्यापित करने के लिए पूर्ण गाइड](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net डिजिटल हस्ताक्षर सत्यापित करें](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

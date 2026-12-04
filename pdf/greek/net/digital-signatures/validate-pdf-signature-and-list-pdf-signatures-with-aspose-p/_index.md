@@ -252,7 +252,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Επαληθεύσετε PDF – Επικύρωση Υπογραφής PDF με το Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [Πώς να Εξάγετε Πληροφορίες Υπογραφής PDF Χρησιμοποιώντας Aspose.PDF .NET&#58; Οδηγός Βήμα‑Βήμα](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Πώς να Εξάγετε Εικόνες από Πεδία Υπογραφής PDF χρησιμοποιώντας Aspose.PDF για .NET&#58; Οδηγός Βήμα‑Βήμα](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 
