@@ -47,6 +47,8 @@ pdf.Save("output.pdf");
 | [Set Free Text Annotation Formatting]({{< relref "setfreetextannotationformatting" >}}) | Learn how to set free text annotation formatting in PDF documents using Aspose.PDF for .NET with this step-by-step guide. |  
 | [Strike Out Words]({{< relref "strikeoutwords" >}}) | Learn how to strike out words in a PDF using Aspose.PDF for .NET with this comprehensive step-by-step guide. Enhance your document editing skills. |  
 | [Update Free Text PDF Annotation]({{< relref "updatefreetextannotation" >}}) | Learn how to update free text annotations in PDF documents using Aspose.PDF for .NET with this step-by-step guide. |  
+| [Add Annotation PDF with Aspose.PDF - Complete Guide]({{< relref "add-annotation-pdf-with-aspose-pdf-complete-guide" >}}) | Learn how to add annotations to PDF files using Aspose.PDF for .NET in this complete, step-by-step guide. |  
+| [Draw Rectangle on PDF with C# – Step‑by‑Step Guide]({{< relref "draw-rectangle-on-pdf-with-c-step-by-step-guide" >}}) | Learn how to draw rectangles on PDF files using Aspose.PDF for .NET with C#. Follow this step‑by‑step guide for precise annotation creation. |
 | [Add PDF Annotation](./addannotation/) | Easily add custom annotations to your PDFs using Aspose.PDF for .NET with this step-by-step guide. Customize your annotations with specific details and icons. |  
 | [Add lnk Annotation](./addlnkannotation/) | Learn to add ink annotations to PDF files with Aspose.PDF for .NET in this engaging, step-by-step guide. |  
 | [Add Swf File As PDF Annotation](./addswffileasannotation/) | Learn how to add SWF files as PDF annotations using Aspose.PDF for .NET. Enhance your PDFs with interactive multimedia content through this detailed, tutorial. |  

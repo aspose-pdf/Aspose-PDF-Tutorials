@@ -272,6 +272,7 @@ Siéntete libre de experimentar—cambia `0.5` por cualquier valor de opacidad, 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
+- [Cómo agregar archivos adjuntos a PDFs usando Aspose.PDF .NET: Guía completa para desarrolladores](/pdf/english/net/attachments-embedded-files/add-attachments-aspose-pdf-net/)
 - [Cómo agregar una marca de imagen a un PDF usando Aspose.PDF for .NET: Guía completa](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Cómo agregar una marca de texto a PDF usando Aspose.PDF .NET: Guía completa](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 

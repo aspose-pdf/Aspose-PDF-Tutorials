@@ -272,6 +272,7 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แหล่งข้อมูลแต่ละรายการมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจคของคุณ.
 
+- [วิธีเพิ่มไฟล์แนบลงใน PDF ด้วย Aspose.PDF .NET&#58; คู่มือฉบับสมบูรณ์สำหรับนักพัฒนา](/pdf/english/net/attachments-embedded-files/add-attachments-aspose-pdf-net/)
 - [วิธีเพิ่มตรารูปภาพลงใน PDF ด้วย Aspose.PDF for .NET&#58; คู่มือเชิงลึก](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [วิธีเพิ่มตราข้อความลงใน PDF ด้วย Aspose.PDF .NET&#58; คู่มือเชิงลึก](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 
