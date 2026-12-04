@@ -32,7 +32,6 @@ Aspose.PDF for .NET を使用して、PDF のデジタル署名テキストを�
 
 Aspose.PDF for .NET を使って、PDF 署名を安全に作成、署名、検証する方法を学びましょう。この包括的なガイドで、ドキュメントワークフローを強化しましょう。
 
-### [C# で PDF に署名する方法 – デジタル署名追加の完全ガイド](./how-to-sign-pdf-in-c-complete-guide-for-adding-digital-signa/)
 C# を使用して PDF にデジタル署名を追加する手順をステップバイステップで解説します。
 ### [証明書を使用して PDF に署名する方法 – 完全 C# ガイド](./how-to-sign-pdf-using-certificate-complete-c-guide/)
 C# で証明書を利用し、PDF にデジタル署名を行う手順をステップバイステップで解説します。

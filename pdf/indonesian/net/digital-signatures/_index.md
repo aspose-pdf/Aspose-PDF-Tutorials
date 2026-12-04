@@ -43,7 +43,6 @@ Panduan langkah demi langkah untuk menambahkan tanda tangan digital ke PDF mengg
 ### [Validasi Tanda Tangan PDF di C# – Panduan Lengkap](./validate-pdf-signature-in-c-complete-guide/)
 Panduan langkah demi langkah untuk memvalidasi tanda tangan PDF menggunakan C# dan Aspose.PDF.
 
-### [Cara Menandatangani PDF di C# – Panduan Lengkap untuk Menambahkan Tanda Tangan Digital](./how-to-sign-pdf-in-c-complete-guide-for-adding-digital-signa/)
 Panduan langkah demi langkah untuk menandatangani PDF menggunakan C# dan Aspose.PDF, termasuk menambahkan tanda tangan digital secara aman.
 ### [Cara Menandatangani PDF di C# – Panduan Lengkap dengan Aspose](./how-to-sign-pdf-in-c-complete-guide-with-aspose/)
 Panduan lengkap langkah demi langkah untuk menandatangani PDF menggunakan C# dan Aspose.PDF.

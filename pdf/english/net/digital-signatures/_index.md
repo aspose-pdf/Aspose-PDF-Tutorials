@@ -159,7 +159,6 @@ Learn how to verify a PDF signature and add Bates numbering using Aspose.PDF for
 ### [Validate PDF signature in C# – complete guide](./validate-pdf-signature-in-c-complete-guide/)
 Learn how to validate PDF signatures in C# using Aspose.PDF for .NET. This guide covers validation steps and best practices.
 
-### [How to Sign PDF in C# – Complete Guide for Adding Digital Signatures](./how-to-sign-pdf-in-c-complete-guide-for-adding-digital-signa/)
 Learn how to add digital signatures to PDF files using C# and Aspose.PDF for .NET with step‑by‑step instructions.
 
 ### [How to Sign PDF Using Certificate – Complete C# Guide](./how-to-sign-pdf-using-certificate-complete-c-guide/)

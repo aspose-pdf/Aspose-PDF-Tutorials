@@ -76,7 +76,6 @@ C#와 Aspose.Pdf를 사용하여 PDF 서명을 검증하는 방법을 단계별�
 ### [C#에서 PDF 디지털 서명 검증 – Aspose.Pdf 완전 가이드](./validate-pdf-digital-signature-in-c-complete-aspose-pdf-guid/)
 C#를 사용해 PDF 디지털 서명을 검증하는 전체 가이드를 제공합니다.
 
-### [C#에서 PDF 서명하기 – 디지털 서명 추가를 위한 완전 가이드](./how-to-sign-pdf-in-c-complete-guide-for-adding-digital-signa/)
 C#를 사용해 PDF에 디지털 서명을 추가하는 방법을 단계별로 안내합니다.
 
 ### [C#에서 PDF 서명 검증 – 완전 단계별 가이드](./verify-pdf-signature-in-c-complete-step-by-step-guide/)

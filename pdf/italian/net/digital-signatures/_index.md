@@ -115,7 +115,6 @@ Scopri come verificare la firma PDF e aggiungere la numerazione Bates usando C# 
 
 Scopri come estrarre le firme digitali dai PDF con Aspose.PDF per .NET usando C#, con esempi di codice chiari e pratici.
 
-### [Come firmare PDF in C# – Guida completa per aggiungere firme digitali](./how-to-sign-pdf-in-c-complete-guide-for-adding-digital-signa/)
 Scopri come firmare PDF in C# con una guida completa passo‑passo per aggiungere firme digitali.
 
 ### [Come firmare PDF usando un certificato – Guida completa C#](./how-to-sign-pdf-using-certificate-complete-c-guide/)
