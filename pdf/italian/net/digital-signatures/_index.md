@@ -113,7 +113,6 @@ Scopri come firmare PDF e inserire immagini con Aspose.PDF per .NET usando C# in
 ### [Verifica la firma PDF e aggiungi la numerazione Bates – Guida completa C#](./verify-pdf-signature-and-add-bates-numbering-complete-c-guid/)
 Scopri come verificare la firma PDF e aggiungere la numerazione Bates usando C# con Aspose.PDF.
 
-### [Come estrarre le firme da PDF – Guida Aspose C#](./how-to-extract-signatures-from-pdf-aspose-c-guide/)
 Scopri come estrarre le firme digitali dai PDF con Aspose.PDF per .NET usando C#, con esempi di codice chiari e pratici.
 
 ### [Come firmare PDF in C# – Guida completa per aggiungere firme digitali](./how-to-sign-pdf-in-c-complete-guide-for-adding-digital-signa/)

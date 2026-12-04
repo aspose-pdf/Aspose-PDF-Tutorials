@@ -111,7 +111,6 @@ Dowiedz się, jak dodać cyfrowy podpis do pliku PDF w C# przy użyciu Aspose.PD
 ### [Jak podpisać PDF i dodać obrazy – Kompletny przewodnik C#](./how-to-sign-pdf-and-add-images-complete-c-guide/)
 Dowiedz się, jak podpisać plik PDF i dodać obrazy przy użyciu Aspose.PDF w C#.
 
-### [Jak wyodrębnić podpisy z PDF – przewodnik Aspose C#](./how-to-extract-signatures-from-pdf-aspose-c-guide/)
 Dowiedz się, jak wyodrębnić podpisy z plików PDF przy użyciu Aspose w C#.
 
 ### [Jak podpisać PDF w C# – Kompletny przewodnik dodawania podpisów cyfrowych](./how-to-sign-pdf-in-c-complete-guide-for-adding-digital-signa/)
