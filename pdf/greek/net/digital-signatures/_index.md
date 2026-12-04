@@ -125,7 +125,6 @@
 Μάθετε πώς να προσθέσετε ψηφιακή υπογραφή σε PDF χρησιμοποιώντας C# και Aspose.PDF για .NET.
 ### [Πώς να υπογράψετε PDF σε C# – Πλήρης Οδηγός με Aspose](./how-to-sign-pdf-in-c-complete-guide-with-aspose/)
 
-### [Πώς να ελέγξετε την υπογραφή σε PDF με το Aspose.PDF – Πλήρης Οδηγός](./how-to-check-signature-in-a-pdf-with-aspose-pdf-complete-gui/)
 Μάθετε πώς να ελέγχετε την υπογραφή σε PDF χρησιμοποιώντας το Aspose.PDF με πλήρεις οδηγίες βήμα προς βήμα.
 
 ### [Επικύρωση υπογραφής PDF και λίστα υπογραφών PDF με το Aspose.PDF – Πλήρης Οδηγός](./validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)

@@ -126,7 +126,6 @@ Dowiedz się, jak w pełni podpisać dokument PDF w C# przy użyciu Aspose.PDF, 
 ### [Weryfikacja cyfrowego podpisu PDF – pełny przewodnik z Aspose.PDF](./verify-pdf-digital-signature-full-guide-with-aspose-pdf/)
 Dowiedz się, jak zweryfikować podpis cyfrowy w plikach PDF przy użyciu Aspose.PDF .NET.
 
-### [Jak sprawdzić podpis w pliku PDF za pomocą Aspose.PDF – Kompletny przewodnik](./how-to-check-signature-in-a-pdf-with-aspose-pdf-complete-gui/)
 Dowiedz się, jak sprawdzić podpis w pliku PDF przy użyciu Aspose.PDF – kompletny przewodnik krok po kroku.
 
 ### [Weryfikacja podpisu PDF w C# – Kompletny przewodnik krok po kroku](./verify-pdf-signature-in-c-complete-step-by-step-guide/)
