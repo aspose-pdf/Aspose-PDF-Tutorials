@@ -35,7 +35,6 @@ Una raccolta completa di tutorial che illustra come utilizzare le annotazioni ne
 | [Imposta la formattazione delle annotazioni di testo libero](./setfreetextannotationformatting/) | Scopri come impostare la formattazione delle annotazioni di testo libero nei documenti PDF utilizzando Aspose.PDF per .NET con questa guida dettagliata.  
 | [Parole cancellate](./strikeoutwords/) | Scopri come barrare le parole in un PDF usando Aspose.PDF per .NET con questa guida completa passo dopo passo. Migliora le tue capacità di editing dei documenti. |  
 | [Aggiorna annotazione PDF in testo libero](./updatefreetextannotation/) Scopri come aggiornare le annotazioni di testo libero nei documenti PDF utilizzando Aspose.PDF per .NET con questa guida dettagliata.  
-| [Disegna un rettangolo su PDF con C# – Guida passo‑passo](./draw-rectangle-on-pdf-with-c-step-by-step-guide/) | Impara a disegnare un rettangolo su un PDF usando Aspose.PDF per .NET con C# in questa guida dettagliata passo passo. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
