@@ -107,7 +107,6 @@ Aspose.PDF for .NET を使用して、PDF のデジタル署名を検証し、�
 ### [Aspose.Pdf で PDF の署名を検証する方法 – C# ガイド](./how-to-verify-signature-in-pdf-with-aspose-pdf-c-guide/)
 Aspose.Pdf を使用して PDF のデジタル署名を検証する手順とサンプルコードを解説します。
 
-### [PDF 署名チュートリアル – C# で Aspose.Pdf を使用して PDF 署名を検証する](./pdf-signature-tutorial-verify-pdf-signatures-in-c-with-aspos/)
 Aspose.Pdf を利用し、C# で PDF のデジタル署名を検証する手順とコード例を解説します。
 
 ### [C# で PDF から署名を抽出する方法 – ステップバイステップ ガイド](./how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)

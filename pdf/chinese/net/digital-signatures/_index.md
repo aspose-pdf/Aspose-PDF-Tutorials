@@ -89,7 +89,6 @@ Aspose.PDF .NET 代码教程
 
 ### [如何使用 Aspose.PDF for .NET 在 PDF 中验证签名 – C# 指南](./how-to-verify-signature-in-pdf-with-aspose-pdf-c-guide/)
 本指南展示了使用 Aspose.PDF for .NET 在 C# 中验证 PDF 签名的步骤和代码示例。
-### [PDF 签名教程 – 使用 Aspose.PDF 在 C# 中验证 PDF 签名](./pdf-signature-tutorial-verify-pdf-signatures-in-c-with-aspos/)
 了解如何使用 Aspose.PDF for .NET 在 C# 中验证 PDF 签名，确保文档的完整性和真实性。
 
 ### [使用 C# 检索 PDF 签名名称 – 完整编程指南](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
