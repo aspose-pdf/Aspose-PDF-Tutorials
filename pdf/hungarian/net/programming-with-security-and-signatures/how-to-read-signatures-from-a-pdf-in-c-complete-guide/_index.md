@@ -244,7 +244,6 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 
 - [Hogyan ellenőrizzük a PDF aláírásokat Aspose.PDF for .NET használatával: Átfogó útmutató](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [Hogyan nyerjük ki a PDF aláírási információkat Aspose.PDF .NET használatával: Lépésről‑lépésre útmutató](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [PDF dokumentum betöltése C#‑ban – Konvertálás PDF/X‑4‑re és aláírások listázása](/pdf/english/net/digital-signatures/load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

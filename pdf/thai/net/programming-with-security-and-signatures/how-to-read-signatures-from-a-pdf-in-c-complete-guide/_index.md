@@ -242,7 +242,6 @@ class Program
 
 - [วิธีตรวจสอบลายเซ็น PDF ด้วย Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [วิธีสกัดข้อมูลลายเซ็น PDF ด้วย Aspose.PDF .NET: คู่มือแบบขั้นตอน](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [โหลดเอกสาร PDF C# – แปลงเป็น PDF/X‑4 & รายการลายเซ็น](/pdf/english/net/digital-signatures/load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

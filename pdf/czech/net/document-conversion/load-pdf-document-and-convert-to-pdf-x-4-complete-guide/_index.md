@@ -220,7 +220,6 @@ Máte další otázky ohledně konverze PDF, nebo jste narazili na okrajový př
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Jak převést PDF na PDF/X-4 pomocí Aspose.PDF pro .NET: krok za krokem](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
-- [Načíst PDF dokument C# – převést na PDF/X‑4 a vypsat podpisy](/pdf/english/net/digital-signatures/load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 - [Jak převést stránky PDF na obrázky pomocí Aspose.PDF pro .NET (průvodce krok za krokem)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

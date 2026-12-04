@@ -220,7 +220,6 @@ Conversion complete! File saved to YOUR_DIRECTORY\converted-pdfx4.pdf
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ.
 
 - [วิธีแปลง PDF เป็น PDF/X-4 ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนโดยละเอียด](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
-- [โหลดเอกสาร PDF C# – แปลงเป็น PDF/X‑4 และแสดงลายเซ็น](/pdf/english/net/digital-signatures/load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 - [วิธีแปลงหน้าของ PDF เป็นภาพด้วย Aspose.PDF for .NET (คู่มือขั้นตอนโดยละเอียด)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

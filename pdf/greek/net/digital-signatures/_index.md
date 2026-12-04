@@ -82,7 +82,6 @@
 ### [Πώς να επαληθεύσετε υπογραφή PDF σε C# – Πλήρης οδηγός βήμα‑βήμα](./how-to-verify-pdf-signature-in-c-complete-step-by-step-tutor/)
 Μάθετε πώς να επαληθεύσετε υπογραφές PDF χρησιμοποιώντας C# και Aspose.PDF, με πλήρη βήματα και παραδείγματα κώδικα.
 
-### [Φόρτωση εγγράφου PDF C# – Μετατροπή σε PDF/X‑4 & Λίστα υπογραφών](./load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 ### [Επικύρωση υπογραφής PDF με το Aspose – Μετατροπή PDF σε HTML](./validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 Μάθετε πώς να επικυρώνετε υπογραφές PDF και να μετατρέπετε PDF σε HTML με το Aspose.PDF για .NET.
 ### [Πώς να υπογράψετε PDF με πιστοποιητικό – Πλήρης οδηγός C#](./how-to-sign-pdf-using-certificate-complete-c-guide/)

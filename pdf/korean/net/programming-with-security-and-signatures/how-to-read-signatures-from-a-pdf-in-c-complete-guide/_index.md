@@ -244,7 +244,6 @@ C#으로 PDF에서 **how to read signatures**하는 방법을 살펴보고, **li
 
 - [How to Verify PDF Signatures Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [Load PDF Document C# – Convert to PDF/X‑4 & List Signatures](/pdf/english/net/digital-signatures/load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

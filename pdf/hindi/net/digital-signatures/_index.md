@@ -71,7 +71,6 @@ C# और Aspose.PDF का उपयोग करके PDF फ़ाइलो�
 ### [C# में PDF हस्ताक्षर कैसे सत्यापित करें – पूर्ण चरण‑दर‑चरण ट्यूटोरियल](./how-to-verify-pdf-signature-in-c-complete-step-by-step-tutor/)
 Aspose.PDF का उपयोग करके PDF में डिजिटल हस्ताक्षर की जाँच करने की पूरी प्रक्रिया सीखें।
 
-### [PDF दस्तावेज़ लोड करें C# – PDF/X‑4 में बदलें और हस्ताक्षर सूचीबद्ध करें](./load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 C# में PDF दस्तावेज़ लोड करके उसे PDF/X‑4 में परिवर्तित करने और सभी डिजिटल हस्ताक्षरों को सूचीबद्ध करने का चरण-दर-चरण मार्गदर्शक।
 ### [Aspose के साथ PDF हस्ताक्षर सत्यापित करें – PDF को HTML में परिवर्तित करें](./validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 Aspose का उपयोग करके PDF हस्ताक्षर की वैधता जांचें और PDF को HTML में बदलें।

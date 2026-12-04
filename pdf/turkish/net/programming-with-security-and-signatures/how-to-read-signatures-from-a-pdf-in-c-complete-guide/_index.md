@@ -243,7 +243,6 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Aspose.PDF for .NET ile PDF İmzalarını Doğrulama: Kapsamlı Rehber](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [Aspose.PDF .NET ile PDF İmza Bilgilerini Çıkarma: Adım Adım Rehber](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [PDF Belgesi C# ile Yükleme – PDF/X‑4'e Dönüştürme ve İmzaları Listeleme](/pdf/english/net/digital-signatures/load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

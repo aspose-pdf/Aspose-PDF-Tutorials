@@ -221,7 +221,6 @@ PDF रूपांतरण के बारे में और प्रश�
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
 - [Aspose.PDF for .NET का उपयोग करके PDFs को PDF/X-4 में कैसे परिवर्तित करें: चरण‑दर‑चरण गाइड](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
-- [C# में PDF दस्तावेज़ लोड करें – PDF/X‑4 में रूपांतरण और सिग्नेचर सूची](/pdf/english/net/digital-signatures/load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 - [Aspose.PDF for .NET का उपयोग करके PDF पृष्ठों को इमेजेज़ में कैसे परिवर्तित करें (चरण‑दर‑चरण गाइड)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

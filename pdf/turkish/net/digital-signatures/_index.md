@@ -87,7 +87,6 @@ C# kullanarak PDF dosyalarındaki dijital imzaları nasıl doğrulayacağınız�
 ### [Aspose.PDF ile PDF'yi doğrulama – C#'ta PDF imza geçerliliğini kontrol edin](./how-to-validate-pdf-with-aspose-pdf-check-pdf-signature-vali/)
 C# ile PDF imzasının geçerliliğini kontrol etmeyi öğrenin.
 
-### [PDF Belgesi Yükle C# – PDF/X‑4'e Dönüştür ve İmzaları Listele](./load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 C# kullanarak PDF belgesini yükleyin, PDF/X‑4 formatına dönüştürün ve imzaları listeleyin.
 ### [Aspose ile PDF İmzasını Doğrulama – PDF'yi HTML'ye Dönüştür](./validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 Aspose kullanarak PDF imzasını doğrularken aynı zamanda PDF'yi HTML formatına dönüştürmeyi öğrenin.

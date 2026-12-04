@@ -324,7 +324,6 @@ class SignatureExtractor
 
 以下教程与本指南紧密相关，帮助你进一步掌握相关技术。每篇资源都提供完整的可运行代码示例，并配有逐步解释，助你在项目中灵活运用更多 API 功能或探索替代实现方案。
 
-- [Load PDF Document C# – Convert to PDF/X‑4 & List Signatures](/pdf/english/net/digital-signatures/load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 - [How to Verify PDF Signatures Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
 
