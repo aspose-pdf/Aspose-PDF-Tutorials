@@ -51,7 +51,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDF‑Signaturen in C# vollständ
 ### [Meistern Sie die PDF-Signierung und -Verifizierung mit Aspose.PDF .NET](./mastering-aspose-pdf-net-sign-verify-smart-card-certificates/)
 ### [Aspose.PDF .NET beherrschen: So überprüfen Sie digitale Signaturen in PDF-Dateien](./aspose-pdf-net-verify-digital-signature/)
 Erfahren Sie, wie Sie digitale Signaturen in PDF-Dateien mit Aspose.PDF für .NET überprüfen. Stellen Sie die Integrität und Authentizität von Dokumenten mit unserer Schritt‑für‑Schritt‑Anleitung sicher.
-### [PDF-Signaturnamen in C# abrufen – Vollständiger Programmierleitfaden](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET alle Signaturnamen aus einer PDF‑Datei auslesen.
 
 ### [PDF-Signatur in C# überprüfen – Schritt‑für‑Step‑Anleitung](./verify-pdf-signature-in-c-step-by-step-guide/)

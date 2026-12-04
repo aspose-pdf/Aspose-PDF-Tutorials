@@ -69,7 +69,6 @@ Aspose.Pdf を使用して PDF からデジタル署名を抽出する方法を�
 ### [PDF から署名者を抽出する方法 – 完全 C# ガイド](./how-to-extract-signer-from-pdf-complete-c-guide/)
 C# で PDF から署名者情報を抽出する方法をステップバイステップで解説します。
 
-### [C# で PDF の署名名を取得する – 完全プログラミングガイド](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
 C# を使用して PDF の署名名を取得する方法を学びます。コード例と手順を解説します。
 
 ### [C# で PDF 署名を検証する方法 – 完全ステップバイステップチュートリアル](./how-to-verify-pdf-signature-in-c-complete-step-by-step-tutor/)

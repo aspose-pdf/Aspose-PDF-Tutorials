@@ -65,7 +65,6 @@ Aspose를 사용하여 PDF 서명을 검증하고 문서 무결성을 확인하�
 C#와 Aspose.PDF를 사용하여 PDF 서명을 검증하는 방법을 단계별로 안내합니다.
 ### [Aspose.PDF를 사용하여 PDF 서명 확인하는 방법](./how-to-verify-pdf-signatures-with-aspose-pdf/)
 
-### [C#을 사용하여 PDF 서명 이름 검색 – 완전 프로그래밍 가이드](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
 C# 코드 예제로 PDF 파일에서 서명 이름을 추출하고 관리하는 방법을 단계별로 안내합니다.
 
 ### [C#에서 PDF 서명 확인 방법 – 완전 단계별 튜토리얼](./how-to-verify-pdf-signature-in-c-complete-step-by-step-tutor/)

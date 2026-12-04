@@ -76,7 +76,6 @@
 ### [Πώς να επαληθεύσετε PDF – Επικύρωση υπογραφής PDF με το Aspose](./how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 Μάθετε πώς να επαληθεύετε και να επικυρώνετε υπογραφές PDF χρησιμοποιώντας το Aspose.
 
-### [Ανάκτηση ονομάτων υπογραφών PDF σε C# – Πλήρης οδηγός προγραμματισμού](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
 Μάθετε πώς να ανακτάτε τα ονόματα των υπογραφών σε αρχεία PDF χρησιμοποιώντας C# με το Aspose.PDF.
 
 ### [Πώς να επαληθεύσετε υπογραφή PDF σε C# – Πλήρης οδηγός βήμα‑βήμα](./how-to-verify-pdf-signature-in-c-complete-step-by-step-tutor/)

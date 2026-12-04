@@ -117,7 +117,6 @@ A code tutorial for Aspose.PDF Net
 ### [Mastering Aspose.PDF .NET: how to verify digital signatures in PDF files](./aspose-pdf-net-verify-digital-signature/)
 Learn how to verify digital signatures in PDF files using Aspose.PDF for .NET. Ensure document integrity and authenticity with our step-by-step guide.
 
-### [Retrieve PDF signature names in C# – complete programming guide](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
 Learn how to retrieve the names of digital signatures in a PDF using C# and Aspose.PDF for .NET.
 
 ### [Load PDF document C# – convert to pDF/X‑4 & list signatures](./load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)

@@ -82,7 +82,6 @@ Lär dig hur du verifierar PDF-signaturer i C# med Aspose.PDF för .NET. En komp
 ### [PDF signaturhandledning – Verifiera PDF-signaturer i C# med Aspose.PDF](./pdf-signature-tutorial-verify-pdf-signatures-in-c-with-aspos/)
 Lär dig hur du verifierar PDF-signaturer i C# med Aspose.PDF, inklusive kodexempel och steg‑för‑steg‑instruktioner.
 
-### [Hämta PDF-signaturnamn i C# – Komplett programmeringsguide](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
 Lär dig hur du hämtar signaturnamn från PDF-filer med C# och Aspose.PDF för .NET.
 
 ### [Validera PDF-digital signatur i C# – Komplett Aspose.PDF-guide](./validate-pdf-digital-signature-in-c-complete-aspose-pdf-guid/)
