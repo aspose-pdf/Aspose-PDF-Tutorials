@@ -313,7 +313,6 @@ Lycka till med kodandet, och håll dina PDF‑filer pålitliga!
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Ladda signerat PDF‑dokument och lista dess signaturer med Aspose.Pdf för .NET – C#‑handledning](/pdf/english/net/digital-signatures/load-signed-pdf-document-and-list-its-signatures-c-guide/)
 - [Mästra Aspose.PDF .NET&#58; Hur man verifierar digitala signaturer i PDF‑filer](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Öppna signerat PDF – Hur man läser dess digitala signaturer](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 

@@ -82,7 +82,6 @@
 ### [Проверка подписи PDF с Aspose – конвертация PDF в HTML](./validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 Узнайте, как проверить подпись PDF и преобразовать документ в HTML с помощью Aspose.PDF для .NET.
 
-### [Загрузка подписанного PDF-документа и вывод списка его подписей – руководство C#](./load-signed-pdf-document-and-list-its-signatures-c-guide/)
 Узнайте, как загрузить подписанный PDF и получить список всех подписей с помощью Aspose.PDF для .NET на C#.
 
 ### [Проверка подписи PDF и добавление прямоугольника в PDF с помощью Aspose](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)

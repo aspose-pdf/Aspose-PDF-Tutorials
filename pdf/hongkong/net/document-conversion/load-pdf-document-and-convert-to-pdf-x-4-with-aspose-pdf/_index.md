@@ -208,7 +208,6 @@ The file is a valid PDF/X‑4 document.
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
 - [載入 PDF 文件 C# – 使用 Aspose 轉換為 PDF/X‑4](/pdf/english/net/document-conversion/load-pdf-document-c-convert-to-pdf-x-4-with-aspose/)
-- [載入已簽署的 PDF 文件並列出其簽章 – 使用 Aspose.Pdf for .NET – C# 教學](/pdf/english/net/digital-signatures/load-signed-pdf-document-and-list-its-signatures-c-guide/)
 - [如何使用 Aspose.PDF .NET 將 PDF 頁面尺寸轉換為 A4 | 文件操作指南](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

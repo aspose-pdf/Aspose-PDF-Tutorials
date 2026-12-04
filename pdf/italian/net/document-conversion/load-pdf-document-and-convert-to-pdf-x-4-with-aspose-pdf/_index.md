@@ -208,7 +208,6 @@ Se il PDF sorgente contiene funzionalità non supportate, il passo di validazion
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Carica documento PDF C# – Converti in PDF/X‑4 con Aspose](/pdf/english/net/document-conversion/load-pdf-document-c-convert-to-pdf-x-4-with-aspose/)
-- [Carica documento PDF firmato e elenca le sue firme usando Aspose.Pdf per .NET – Tutorial C#](/pdf/english/net/digital-signatures/load-signed-pdf-document-and-list-its-signatures-c-guide/)
 - [Come convertire le dimensioni della pagina PDF in A4 usando Aspose.PDF .NET | Guida alla manipolazione dei documenti](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

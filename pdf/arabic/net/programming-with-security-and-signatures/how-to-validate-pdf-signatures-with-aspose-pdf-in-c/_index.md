@@ -316,7 +316,6 @@ namespace PdfSignatureValidator
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحميل مستند PDF موقع وقائمة توقيعاته باستخدام Aspose.Pdf for .NET – دليل C#](/pdf/english/net/digital-signatures/load-signed-pdf-document-and-list-its-signatures-c-guide/)
 - [إتقان Aspose.PDF .NET: كيفية التحقق من التواقيع الرقمية في ملفات PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [فتح PDF موقع – كيفية قراءة تواقيعه الرقمية](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 

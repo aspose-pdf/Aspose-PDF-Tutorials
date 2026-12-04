@@ -314,7 +314,6 @@ Feliz codificação, e mantenha seus PDFs confiáveis!
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Carregar documento PDF assinado e listar suas assinaturas usando Aspose.Pdf para .NET – Tutorial C#](/pdf/english/net/digital-signatures/load-signed-pdf-document-and-list-its-signatures-c-guide/)
 - [Dominar Aspose.PDF .NET: Como verificar assinaturas digitais em arquivos PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Abrir PDF assinado – Como ler suas assinaturas digitais](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 

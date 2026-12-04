@@ -315,7 +315,6 @@ Happy coding, and keep your PDFs trustworthy!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Laad ondertekend PDF‑document en lijst de handtekeningen met Aspose.Pdf voor .NET – C#‑tutorial](/pdf/english/net/digital-signatures/load-signed-pdf-document-and-list-its-signatures-c-guide/)
 - [Beheersen van Aspose.PDF .NET&#58; Hoe digitale handtekeningen in PDF‑bestanden te verifiëren](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Open ondertekende PDF – Hoe de digitale handtekeningen te lezen](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 

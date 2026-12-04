@@ -100,7 +100,6 @@ C# kullanarak PDF dosyalarına dijital imza eklemenin adım adım rehberi, kod �
 ### [C# ile PDF İmzasını Doğrulama – Tam Kılavuz](./validate-pdf-signature-in-c-complete-guide/)
 C# kullanarak PDF dosyalarındaki dijital imzaları doğrulamanın adım adım rehberi, kod örnekleri ve güvenli yöntemler.
 
-### [İmzalı PDF Belgesini Yükleyin ve İmzalarını Listeleyin – C# Kılavuzu](./load-signed-pdf-document-and-list-its-signatures-c-guide/)
 C# kullanarak imzalı PDF dosyasını nasıl yükleyeceğinizi ve içindeki tüm dijital imzaları nasıl listeleyeceğinizi öğrenin.
 ### [Aspose ile PDF imzasını doğrulama ve PDF'ye dikdörtgen ekleme](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 Aspose.PDF for .NET kullanarak PDF imzasını doğrulama ve belgeye dikdörtgen şekli ekleme adımlarını öğrenin.

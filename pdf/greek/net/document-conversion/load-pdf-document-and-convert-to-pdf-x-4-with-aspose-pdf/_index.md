@@ -211,7 +211,6 @@ The file is a valid PDF/X‑4 document.
 Οι παρακάτω οδηγοί καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Φόρτωση εγγράφου PDF C# – Μετατροπή σε PDF/X‑4 με Aspose](/pdf/english/net/document-conversion/load-pdf-document-c-convert-to-pdf-x-4-with-aspose/)
-- [Φόρτωση υπογεγραμμένου PDF και λίστα των υπογραφών του με Aspose.Pdf for .NET – Οδηγός C#](/pdf/english/net/digital-signatures/load-signed-pdf-document-and-list-its-signatures-c-guide/)
 - [Πώς να μετατρέψετε το μέγεθος σελίδας PDF σε A4 χρησιμοποιώντας Aspose.PDF .NET | Οδηγός Διαχείρισης Εγγράφων](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

@@ -313,7 +313,6 @@ Happy coding, and keep your PDFs trustworthy!
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [โหลดเอกสาร PDF ที่มีลายเซ็นและแสดงรายการลายเซ็นด้วย Aspose.Pdf for .NET – คำแนะนำ C#](/pdf/english/net/digital-signatures/load-signed-pdf-document-and-list-its-signatures-c-guide/)
 - [เชี่ยวชาญ Aspose.PDF .NET: วิธีตรวจสอบลายเซ็นดิจิทัลในไฟล์ PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [เปิด PDF ที่มีลายเซ็น – วิธีอ่านลายเซ็นดิจิทัลของมัน](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 
