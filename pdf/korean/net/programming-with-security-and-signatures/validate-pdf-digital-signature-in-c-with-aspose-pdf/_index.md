@@ -221,7 +221,6 @@ class Program
 
 - [C#에서 PDF 서명 검증 – 디지털 서명 검증 완전 가이드](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [PDF 검증 방법 – Aspose로 PDF 서명 검증](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
-- [Aspose로 PDF 서명 검증 – PDF를 HTML로 변환](/pdf/english/net/digital-signatures/validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

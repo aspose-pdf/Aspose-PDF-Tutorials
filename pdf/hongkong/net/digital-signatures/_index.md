@@ -97,7 +97,6 @@ Aspose.PDF Net 程式碼教學
 
 ### [載入 PDF 文件 C# – 轉換為 PDF/X‑4 並列出簽章](./load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 了解如何載入 PDF 文件，將其轉換為 PDF/X‑4，並列出其中的簽章。
-### [使用 Aspose 驗證 PDF 簽章並將 PDF 轉換為 HTML](./validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 了解如何使用 Aspose 驗證 PDF 簽章，同時將 PDF 轉換為 HTML 以便於網頁顯示。
 ### [載入已簽署的 PDF 文件並列出其簽章 – C# 指南](./load-signed-pdf-document-and-list-its-signatures-c-guide/)
 了解如何在 C# 中載入已簽署的 PDF 文件，並列出其中的所有簽章資訊。

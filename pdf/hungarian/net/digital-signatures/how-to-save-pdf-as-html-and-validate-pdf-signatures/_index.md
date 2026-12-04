@@ -247,7 +247,6 @@ Kísérletezzen különböző `HtmlSaveOptions` beállításokkal (pl. `PageMarg
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeiben is könnyedén alkalmazhassa.
 
-- [Validate PDF Signature with Aspose – Convert PDF to HTML](/pdf/english/net/digital-signatures/validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 - [How to save PDF as HTML without images using Aspose.PDF](/pdf/english/net/document-conversion/how-to-save-pdf-as-html-without-images-using-aspose-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

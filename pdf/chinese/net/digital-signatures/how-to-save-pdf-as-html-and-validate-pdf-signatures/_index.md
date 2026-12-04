@@ -241,7 +241,6 @@ namespace PdfHtmlAndSignatureDemo
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [使用 Aspose 验证 PDF 签名 – 将 PDF 转换为 HTML](/pdf/english/net/digital-signatures/validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 - [如何使用 Aspose.PDF 将 PDF 保存为 HTML（无图像）](/pdf/english/net/document-conversion/how-to-save-pdf-as-html-without-images-using-aspose-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

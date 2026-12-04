@@ -79,7 +79,6 @@
 ### [Проверка подписи PDF и список подписей PDF с Aspose.PDF – Полное руководство](./validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)
 Узнайте, как проверять подписи PDF и получать список всех подписей в документе с помощью Aspose.PDF для .NET.
 
-### [Проверка подписи PDF с Aspose – конвертация PDF в HTML](./validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 Узнайте, как проверить подпись PDF и преобразовать документ в HTML с помощью Aspose.PDF для .NET.
 
 ### [Загрузка подписанного PDF-документа и вывод списка его подписей – руководство C#](./load-signed-pdf-document-and-list-its-signatures-c-guide/)
