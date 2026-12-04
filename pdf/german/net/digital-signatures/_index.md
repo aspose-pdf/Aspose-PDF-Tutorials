@@ -96,7 +96,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET den Unterzeichner einer PDF‑Dat
 
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDF‑Signaturen in C# vollständig prüfen und validieren.
 
-### [PDF-Signatur in C# prüfen – Vollständiger Schritt‑für‑Schritt‑Leitfaden](./how-to-verify-pdf-signature-in-c-complete-step-by-step-guide/)
 Lernen Sie, wie Sie PDF‑Signaturen in C# Schritt für Schritt mit Aspose.PDF prüfen und deren Authentizität sicherstellen.
 
 ### [Wie man Signaturen in PDF mit C# liest – Schritt‑für‑Schritt‑Anleitung](./how-to-read-signatures-in-pdf-with-c-step-by-step-guide/)

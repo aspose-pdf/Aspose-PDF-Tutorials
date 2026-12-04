@@ -96,7 +96,6 @@ Dowiedz się, jak w C# zweryfikować podpis PDF przy użyciu Aspose.PDF, krok po
 
 Dowiedz się, jak zweryfikować podpis PDF w C# przy użyciu Aspose.PDF, krok po kroku.
 
-### [Jak zweryfikować podpis PDF w C# – Kompletny przewodnik krok po kroku](./how-to-verify-pdf-signature-in-c-complete-step-by-step-guide/)
 Dowiedz się, jak zweryfikować podpis PDF w C# przy użyciu Aspose.PDF .NET, krok po kroku.
 
 ### [Jak odczytać podpisy w PDF za pomocą C# – przewodnik krok po kroku](./how-to-read-signatures-in-pdf-with-c-step-by-step-guide/)
