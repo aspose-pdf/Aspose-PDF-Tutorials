@@ -133,7 +133,6 @@
 ### [วิธีลงนาม PDF ด้วยใบรับรอง – คู่มือ C# ฉบับสมบูรณ์](./how-to-sign-pdf-using-certificate-complete-c-guide/)
 เรียนรู้วิธีการลงนามไฟล์ PDF ด้วยใบรับรองโดยใช้ C# อย่างละเอียดและปลอดภัย
 
-### [วิธีลงนาม PDF ด้วย C# – คู่มือฉบับสมบูรณ์กับ Aspose](./how-to-sign-pdf-in-c-complete-guide-with-aspose/)
 เรียนรู้วิธีลงนามไฟล์ PDF อย่างละเอียดด้วย C# โดยใช้ Aspose.PDF สำหรับ .NET พร้อมขั้นตอนครบถ้วน
 
 ### [ตรวจสอบลายเซ็น PDF และแสดงรายการลายเซ็น PDF ด้วย Aspose.PDF – คู่มือฉบับสมบูรณ์](./validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)

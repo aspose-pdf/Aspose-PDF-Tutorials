@@ -36,7 +36,6 @@ Naučte se, jak pomocí Aspose.PDF v C# extrahovat digitální podpisy z PDF sou
 ### [Jak implementovat digitální podpisy v .NET s Aspose.PDF: Komplexní průvodce](./implement-pdf-signatures-dotnet-aspose-pdf-guide/)
 Naučte se, jak implementovat zabezpečené digitální podpisy v PDF souborech pomocí Aspose.PDF pro .NET, včetně potlačení volitelných polí.
 
-### [Jak podepsat PDF v C# – Kompletní průvodce s Aspose](./how-to-sign-pdf-in-c-complete-guide-with-aspose/)
 Naučte se, jak podepsat PDF v C# pomocí Aspose.PDF, krok za krokem s praktickými ukázkami kódu.
 
 ### [Jak odstranit digitální podpisy PDF pomocí Aspose.PDF .NET | Kompletní průvodce](./remove-pdf-digital-signatures-aspose-pdf-net/)
