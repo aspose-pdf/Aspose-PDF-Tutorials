@@ -139,7 +139,6 @@ Aspose.PDF .NET 代码教程
 ### [如何使用 Aspose.PDF 验证 PDF 签名](./how-to-verify-pdf-signatures-with-aspose-pdf/)
 本指南展示如何使用 Aspose.PDF 验证 PDF 文件中的数字签名，确保文档完整性和真实性。
 
-### [如何使用 Aspose.PDF 验证 PDF – 在 C# 中检查 PDF 签名的有效性](./how-to-validate-pdf-with-aspose-pdf-check-pdf-signature-vali/)
 简要说明如何在 C# 中使用 Aspose.PDF 检查 PDF 签名的有效性，确保文档完整性。
 ### [如何在 C# 中从 Word 文档获取签名](./how-to-get-signatures-from-a-word-document-in-c/)
 学习如何使用 Aspose.Words for .NET 在 C# 中提取 Word 文档的签名信息。

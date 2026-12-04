@@ -253,7 +253,6 @@ Opanowując te rozszerzenia, przekształcisz prosty skrypt walidacji w solidne, 
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zweryfikować PDF przy użyciu Aspose.PDF – sprawdź ważność podpisu PDF w C#](/pdf/english/net/digital-signatures/how-to-validate-pdf-with-aspose-pdf-check-pdf-signature-vali/)
 - [Walidacja cyfrowego podpisu PDF w C# przy użyciu Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/validate-pdf-digital-signature-in-c-with-aspose-pdf/)
 - [tutorial podpisu PDF: weryfikacja cyfrowego podpisu PDF przy użyciu Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/pdf-signature-tutorial-validate-a-pdf-digital-signature-with/)
 
