@@ -52,7 +52,6 @@
 
 ### [Επαλήθευση υπογραφής PDF σε C# – Πλήρης Οδηγός για την Επικύρωση Ψηφιακής Υπογραφής PDF](./verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 
-### [Επικύρωση υπογραφής PDF σε C# – Πλήρης Οδηγός](./validate-pdf-signature-in-c-complete-guide/)
 Μάθετε πώς να επαληθεύετε υπογραφές PDF σε C# με το Aspose.PDF για .NET.
 
 ### [Πώς να υπογράψετε PDF σε C# – Πλήρης οδηγός για την προσθήκη ψηφιακών υπογραφών](./how-to-sign-pdf-in-c-complete-guide-for-adding-digital-signa/)
