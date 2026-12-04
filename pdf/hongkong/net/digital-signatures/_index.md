@@ -77,7 +77,6 @@ Aspose.PDF Net 程式碼教學
 
 ### [如何在 C# 中驗證 PDF 簽章 – 完整步驟教學](./how-to-verify-pdf-signature-in-c-complete-step-by-step-tutor/)
 本完整指南示範如何在 C# 使用 Aspose.PDF for .NET 驗證 PDF 簽章，提供詳細程式碼範例與步驟說明。
-### [在 C# 中驗證 PDF 數位簽章 – 完整 Aspose.Pdf 指南](./validate-pdf-digital-signature-in-c-complete-aspose-pdf-guid/)
 了解如何在 C# 中使用 Aspose.PDF 完整驗證 PDF 數位簽章，提供步驟說明與範例程式碼。
 ### [在 C# 中新增數位簽章 PDF – 完整指南](./add-digital-signature-pdf-in-c-complete-guide/)
 了解如何在 C# 使用 Aspose.PDF 為 PDF 添加數位簽章，提供完整步驟與範例程式碼。

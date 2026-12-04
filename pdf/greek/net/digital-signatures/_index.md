@@ -96,7 +96,6 @@
 ### [Πώς να υπογράψετε PDF και να προσθέσετε εικόνες – Πλήρης οδηγός C#](./how-to-sign-pdf-and-add-images-complete-c-guide/)
 Μάθετε πώς να υπογράψετε PDF και να ενσωματώσετε εικόνες χρησιμοποιώντας C# και Aspose.PDF.
 
-### [Επικύρωση ψηφιακής υπογραφής PDF σε C# – Πλήρης οδηγός Aspose.Pdf](./validate-pdf-digital-signature-in-c-complete-aspose-pdf-guid/)
 Μάθετε πώς να επικυρώσετε ψηφιακές υπογραφές PDF σε C# με το Aspose.PDF.
 
 ### [Φόρτωση υπογεγραμμένου εγγράφου PDF και λίστα των υπογραφών – Οδηγός C#](./load-signed-pdf-document-and-list-its-signatures-c-guide/)
