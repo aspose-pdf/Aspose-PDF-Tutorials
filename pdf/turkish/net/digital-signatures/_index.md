@@ -25,7 +25,6 @@ Aspose.PDF for .NET kullanarak özel görünümle bir PDF'yi dijital olarak nas�
 ### [Aspose.PDF ile PDF'lerden Dijital İmza Bilgilerini Çıkarın](./extract-digital-signature-info-from-pdfs-aspose-pdf/)
 Aspose.PDF Net için bir kod öğreticisi
 
-### [PDF'den İmzaları Çıkarma – Aspose C# Kılavuzu](./how-to-extract-signatures-from-pdf-aspose-c-guide/)
 C# kullanarak PDF dosyalarından dijital imzaları nasıl çıkaracağınızı öğrenin.
 
 ### [Aspose.PDF for .NET ile PDF İmza Dili Nasıl Değiştirilir](./change-pdf-signature-language-aspose-net/)

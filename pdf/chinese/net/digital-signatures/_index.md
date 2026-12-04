@@ -28,7 +28,6 @@
 ### [使用 Aspose.PDF 从 PDF 中提取数字签名信息](./extract-digital-signature-info-from-pdfs-aspose-pdf/)
 Aspose.PDF Net 代码教程
 
-### [如何从 PDF 中提取签名 – Aspose C# 指南](./how-to-extract-signatures-from-pdf-aspose-c-guide/)
 学习使用 Aspose.PDF for .NET 在 C# 中提取 PDF 文件的数字签名信息，帮助您分析和验证签名。
 
 ### [如何使用 Aspose.PDF for .NET 更改 PDF 签名语言](./change-pdf-signature-language-aspose-net/)
