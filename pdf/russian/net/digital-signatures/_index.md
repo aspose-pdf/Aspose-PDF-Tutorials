@@ -63,7 +63,6 @@
 ### [Как извлечь подписанта из PDF – Полное руководство на C#](./how-to-extract-signer-from-pdf-complete-c-guide/)
 Подробный пример кода на C# для извлечения информации о подписанте из PDF‑документа с помощью Aspose.PDF.
 
-### [Как проверить подписи PDF с помощью Aspose.PDF для .NET: руководство на C#](./how-to-verify-pdf-signatures-with-aspose-pdf/)
 Узнайте, как проверять цифровые подписи в PDF‑файлах с помощью Aspose.PDF для .NET на C#.
 
 ### [Как проверить подпись PDF в C# – Полное пошаговое руководство](./how-to-verify-pdf-signature-in-c-complete-step-by-step-tutor/)
@@ -98,7 +97,6 @@
 
 ### [Как проверить подписи PDF в C# с помощью Aspose.PDF](./pdf-signature-tutorial-verify-pdf-signatures-in-c-with-aspos/)
 
-### [Как проверить подписи PDF с помощью Aspose.PDF](./how-to-verify-pdf-signatures-with-aspose-pdf/)
 
 ### [Извлечение подписей из PDF с Aspose.Pdf – Полное руководство](./extract-signatures-from-pdf-with-aspose-pdf-complete-guide/)
 Подробное руководство по извлечению всех подписей из PDF‑документов с использованием Aspose.Pdf.

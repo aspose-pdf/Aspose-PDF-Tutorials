@@ -53,7 +53,6 @@
 ### [วิธีการดึงผู้ลงนามจาก PDF – คู่มือ C# ฉบับสมบูรณ์](./how-to-extract-signer-from-pdf-complete-c-guide/)
 เรียนรู้วิธีดึงข้อมูลผู้ลงนามจากไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET ด้วย C# อย่างละเอียด
 
-### [วิธีตรวจสอบลายเซ็น PDF ด้วย Aspose.PDF](./how-to-verify-pdf-signatures-with-aspose-pdf/)
 เรียนรู้วิธีตรวจสอบลายเซ็นดิจิทัลในไฟล์ PDF อย่างละเอียดโดยใช้ Aspose.PDF สำหรับ .NET
 
 ### [วิธีตรวจสอบลายเซ็น PDF – ตรวจสอบลายเซ็น PDF ด้วย Aspose](./how-to-verify-pdf-validate-pdf-signature-with-aspose/)

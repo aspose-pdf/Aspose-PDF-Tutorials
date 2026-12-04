@@ -132,7 +132,6 @@
 ### [Πώς να εξάγετε υπογραφές από PDF σε C# – οδηγός βήμα προς βήμα](./how-to-get-signatures-from-a-pdf-in-c-step-by-step-guide/)
 Μάθετε πώς να εξάγετε υπογραφές από PDF με C# χρησιμοποιώντας το Aspose.PDF για .NET.
 
-### [Πώς να επαληθεύσετε υπογραφές PDF με το Aspose.PDF](./how-to-verify-pdf-signatures-with-aspose-pdf/)
 Μάθετε πώς να επαληθεύετε ψηφιακές υπογραφές PDF χρησιμοποιώντας το Aspose.PDF για .NET.
 ### [Πώς να επαληθεύσετε PDF με το Aspose.PDF – έλεγχος εγκυρότητας υπογραφής PDF σε C#](./how-to-validate-pdf-with-aspose-pdf-check-pdf-signature-vali/)
 Μάθετε πώς να ελέγξετε την εγκυρότητα της ψηφιακής υπογραφής PDF χρησιμοποιώντας το Aspose.PDF σε C#.

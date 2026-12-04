@@ -41,7 +41,6 @@ Découvrez comment supprimer efficacement les signatures numériques des PDF ave
 ### [Comment vérifier les signatures PDF avec Aspose.PDF pour .NET : guide complet](./verify-pdf-signatures-aspose-pdf-net/)
 Découvrez comment vérifier les signatures numériques dans les fichiers PDF avec Aspose.PDF pour .NET. Ce guide couvre la configuration, la mise en œuvre et les applications pratiques.
 
-### [Comment vérifier les signatures PDF avec Aspose.PDF](./how-to-verify-pdf-signatures-with-aspose-pdf/)
 Apprenez à vérifier les signatures PDF avec Aspose.PDF en C#.
 ### [Maîtrisez la signature et la vérification PDF avec Aspose.PDF .NET](./mastering-aspose-pdf-net-sign-verify-smart-card-certificates/)
 Un tutoriel de code pour Aspose.PDF Net
