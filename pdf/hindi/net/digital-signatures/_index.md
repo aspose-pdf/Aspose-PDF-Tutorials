@@ -97,7 +97,6 @@ C# का उपयोग करके PDF हस्ताक्षर को �
 ### [C# में डिजिटल हस्ताक्षर PDF जोड़ें – पूर्ण गाइड](./add-digital-signature-pdf-in-c-complete-guide/)
 C# का उपयोग करके PDF में डिजिटल हस्ताक्षर जोड़ने की पूरी प्रक्रिया सीखें।
 
-### [PDF पर हस्ताक्षर कैसे करें और छवियाँ जोड़ें – पूर्ण C# गाइड](./how-to-sign-pdf-and-add-images-complete-c-guide/)
 C# में PDF पर डिजिटल हस्ताक्षर जोड़ने और छवियों को सम्मिलित करने की पूरी प्रक्रिया सीखें।
 
 ### [PDF हस्ताक्षर सत्यापित करें और Bates नंबरिंग जोड़ें – पूर्ण C# गाइड](./verify-pdf-signature-and-add-bates-numbering-complete-c-guid/)

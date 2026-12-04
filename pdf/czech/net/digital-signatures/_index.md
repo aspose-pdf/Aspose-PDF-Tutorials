@@ -114,7 +114,6 @@ Naučte se, jak pomocí C# načíst a analyzovat digitální podpisy v PDF soubo
 ### [Přidání digitálního podpisu PDF v C# – Kompletní průvodce](./add-digital-signature-pdf-in-c-complete-guide/)
 Naučte se, jak přidat digitální podpis do PDF pomocí C# s Aspose.PDF v tomto kompletním průvodci.
 
-### [Jak podepsat PDF a přidat obrázky – Kompletní průvodce C#](./how-to-sign-pdf-and-add-images-complete-c-guide/)
 Naučte se, jak v C# pomocí Aspose.PDF podepsat PDF soubor a vložit do něj obrázky, krok za krokem.
 
 ### [Ověření podpisu PDF a přidání Batesova číslování – Kompletní průvodce v C#](./verify-pdf-signature-and-add-bates-numbering-complete-c-guid/)

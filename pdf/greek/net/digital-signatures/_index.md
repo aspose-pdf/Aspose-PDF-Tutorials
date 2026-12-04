@@ -93,7 +93,6 @@
 
 Μάθετε πώς να εξάγετε υπογραφές από αρχεία PDF με το Aspose.PDF για .NET χρησιμοποιώντας C#.
 
-### [Πώς να υπογράψετε PDF και να προσθέσετε εικόνες – Πλήρης οδηγός C#](./how-to-sign-pdf-and-add-images-complete-c-guide/)
 Μάθετε πώς να υπογράψετε PDF και να ενσωματώσετε εικόνες χρησιμοποιώντας C# και Aspose.PDF.
 
 ### [Επικύρωση ψηφιακής υπογραφής PDF σε C# – Πλήρης οδηγός Aspose.Pdf](./validate-pdf-digital-signature-in-c-complete-aspose-pdf-guid/)
