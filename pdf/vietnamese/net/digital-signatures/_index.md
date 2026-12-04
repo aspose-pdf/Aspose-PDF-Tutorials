@@ -129,7 +129,6 @@ Hướng dẫn chi tiết cách ký tài liệu PDF bằng chứng chỉ số tr
 ### [Cách ký PDF trong C# – Hướng dẫn toàn diện với Aspose](./how-to-sign-pdf-in-c-complete-guide-with-aspose/)
 Hướng dẫn chi tiết cách ký PDF bằng C# sử dụng Aspose, bao gồm các bước cài đặt và triển khai.
 
-### [Xác minh chữ ký số PDF – Hướng dẫn đầy đủ với Aspose.PDF](./verify-pdf-digital-signature-full-guide-with-aspose-pdf/)
 Hướng dẫn chi tiết cách xác minh chữ ký số PDF bằng Aspose.PDF, bao gồm các bước thiết lập, kiểm tra và xác thực tính toàn vẹn.
 
 ### [Xác thực chữ ký PDF và liệt kê các chữ ký PDF với Aspose.PDF – Hướng dẫn đầy đủ](./validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)

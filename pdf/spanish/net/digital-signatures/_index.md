@@ -131,7 +131,6 @@ Aprenda a extraer firmas digitales de PDFs usando Aspose.PDF con C#.
 ### [Cómo firmar PDF en C# – Guía completa para añadir firmas digitales](./how-to-sign-pdf-in-c-complete-guide-for-adding-digital-signa/)
 Aprenda paso a paso a firmar documentos PDF en C# usando Aspose.PDF, con ejemplos de código y mejores prácticas.
 
-### [Verificar firma digital de PDF – Guía completa con Aspose.PDF](./verify-pdf-digital-signature-full-guide-with-aspose-pdf/)
 Aprenda a verificar firmas digitales de PDF con Aspose.PDF mediante una guía completa paso a paso.
 
 Aprenda a verificar la firma de un PDF usando Aspose.PDF con una guía paso a paso y ejemplos de código C#.

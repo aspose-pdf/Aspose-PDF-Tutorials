@@ -75,7 +75,6 @@ Ismerje meg, hogyan ellenőrizheti a PDF aláírásokat C#-ban az Aspose.Pdf seg
 
 ### [PDF aláírásnevek lekérése C#-ban – Teljes programozási útmutató](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
 Ismerje meg, hogyan kérheti le a PDF aláírások neveit C#-ban az Aspose.PDF for .NET segítségével.
-### [PDF digitális aláírás ellenőrzése – Teljes útmutató az Aspose.PDF használatával](./verify-pdf-digital-signature-full-guide-with-aspose-pdf/)
 Ismerje meg, hogyan ellenőrizheti a PDF digitális aláírását lépésről lépésre az Aspose.PDF segítségével.
 
 ### [Hogyan validáljuk a PDF-et az Aspose.PDF segítségével – ellenőrizze a PDF aláírás érvényességét C#-ban](./how-to-validate-pdf-with-aspose-pdf-check-pdf-signature-vali/)

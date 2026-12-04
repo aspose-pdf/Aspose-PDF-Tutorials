@@ -41,7 +41,6 @@
 ### [Πώς να επαληθεύσετε υπογραφές PDF χρησιμοποιώντας το Aspose.PDF για .NET: Ένας πλήρης οδηγός](./verify-pdf-signatures-aspose-pdf-net/)
 Μάθετε πώς να επαληθεύετε ψηφιακές υπογραφές σε αρχεία PDF χρησιμοποιώντας το Aspose.PDF για .NET. Αυτός ο οδηγός καλύπτει την εγκατάσταση, την υλοποίηση και τις πρακτικές εφαρμογές.
 
-### [Επαλήθευση Ψηφιακής Υπογραφής PDF – Πλήρης Οδηγός με Aspose.PDF](./verify-pdf-digital-signature-full-guide-with-aspose-pdf/)
 Μάθετε πώς να επαληθεύετε ψηφιακές υπογραφές PDF χρησιμοποιώντας το Aspose.PDF σε .NET, με βήμα‑βήμα οδηγίες και παραδείγματα κώδικα.
 
 ### [Υπογραφή και επαλήθευση κύριων PDF με το Aspose.PDF .NET](./mastering-aspose-pdf-net-sign-verify-smart-card-certificates/)
