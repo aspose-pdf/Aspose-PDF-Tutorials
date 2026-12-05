@@ -26,7 +26,6 @@
 | [EPUB를 PDF로](./epub-to-pdf/) Aspose.PDF for .NET을 사용하여 EPUB를 PDF로 변환하는 방법을 단계별 가이드를 통해 알아보세요. 모든 사용자에게 쉽고 효율적이며 완벽한 솔루션입니다. |  
 | [SVG 크기 가져오기](./get-svg-dimensions/) | Aspose.PDF for .NET을 사용하여 SVG 파일을 PDF로 변환하는 방법을 단계별 가이드를 통해 알아보세요. PDF를 조작하려는 개발자에게 적합합니다. |  
 | [HTML을 PDF로](./html-to-pdf/) | 이 포괄적인 단계별 가이드를 통해 Aspose.PDF for .NET을 사용하여 HTML을 PDF로 변환하는 방법을 알아보세요. |
-| [Word에서 HTML 만들기 – DOCX를 HTML로 변환하는 완전 가이드](./create-html-from-word-complete-guide-to-convert-docx-to-html/) | Aspose.PDF for .NET을 사용하여 DOCX 파일을 HTML로 변환하는 단계별 완전 가이드입니다. |
 | [마크다운을 PDF로](./markdown-to-pdf/) | 이 단계별 튜토리얼에서는 Aspose.PDF for .NET을 사용하여 마크다운을 PDF로 변환하는 방법을 알아봅니다. 문서 변환을 간소화하려는 개발자에게 적합합니다. |  
 | [MHT를 PDF로](./mht-to-pdf/) | Aspose.PDF for .NET을 사용하여 MHT 파일을 PDF로 변환하는 방법을 단계별 튜토리얼에서 알아보세요. 쉽고 효율적인 문서 변환. |  
 | [이미지 크기에 따른 페이지 방향](./page-orientation-according-image-dimensions/) Aspose.PDF for .NET을 사용하여 PDF를 만드는 방법과 이 단계별 가이드에서 이미지 크기에 따라 페이지 방향을 설정하는 방법을 알아보세요. |  
