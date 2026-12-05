@@ -223,7 +223,6 @@ class Program
 
 - [επαλήθευση υπογραφής pdf σε C# – Πλήρης Οδηγός για την Επικύρωση Ψηφιακής Υπογραφής PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Πώς να Επαληθεύσετε PDF – Επικύρωση Υπογραφής PDF με το Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
-- [Επικύρωση Υπογραφής PDF με το Aspose – Μετατροπή PDF σε HTML](/pdf/english/net/digital-signatures/validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

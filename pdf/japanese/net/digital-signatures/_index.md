@@ -87,7 +87,6 @@ C# で Aspose.PDF を利用し、PDF のデジタル署名が有効かどうか�
 
 PDF ドキュメントを読み込み、PDF/X‑4 に変換し、署名情報を一覧表示する方法を学びます。
 
-### [Aspose を使用した PDF 署名の検証 – PDF を HTML に変換](./validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 Aspose を利用して PDF の署名を検証し、PDF を HTML に変換する手順を解説します。
 
 C# を使用して署名済み PDF を読み込み、含まれる署名情報を取得して一覧表示する方法を解説します。

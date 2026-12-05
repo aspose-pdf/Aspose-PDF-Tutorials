@@ -68,7 +68,6 @@ Erfahren Sie, wie Sie mit Aspose PDF die Signatur einer PDF‑Datei prüfen und 
 Erfahren Sie, wie Sie mit Aspose.PDF PDF‑Signaturen verifizieren – Schritt‑für‑Schritt‑Anleitung mit C#‑Beispielen.
 
 Laden Sie ein PDF in C#, konvertieren Sie es zu PDF/X‑4 und listen Sie vorhandene Signaturen auf.
-### [PDF-Signatur validieren mit Aspose – PDF in HTML konvertieren](./validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 Erfahren Sie, wie Sie PDF‑Signaturen mit Aspose validieren und das PDF anschließend in HTML konvertieren.
 Erfahren Sie, wie Sie ein signiertes PDF öffnen und alle enthaltenen Signaturen mit Aspose.PDF für .NET auflisten.
 ### [PDF-Signatur überprüfen und Rechteck in PDF mit Aspose hinzufügen](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)

@@ -80,7 +80,6 @@
 
 Μάθετε πώς να επαληθεύσετε υπογραφές PDF χρησιμοποιώντας C# και Aspose.PDF, με πλήρη βήματα και παραδείγματα κώδικα.
 
-### [Επικύρωση υπογραφής PDF με το Aspose – Μετατροπή PDF σε HTML](./validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 Μάθετε πώς να επικυρώνετε υπογραφές PDF και να μετατρέπετε PDF σε HTML με το Aspose.PDF για .NET.
 ### [Πώς να υπογράψετε PDF με πιστοποιητικό – Πλήρης οδηγός C#](./how-to-sign-pdf-using-certificate-complete-c-guide/)
 Μάθετε πώς να υπογράψετε PDF με πιστοποιητικό σε C# χρησιμοποιώντας το Aspose.PDF για .NET.

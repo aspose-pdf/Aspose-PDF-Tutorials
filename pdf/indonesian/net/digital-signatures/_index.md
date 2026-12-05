@@ -94,7 +94,6 @@ Panduan lengkap langkah demi langkah untuk memverifikasi tanda tangan digital PD
 Panduan langkah demi langkah untuk memeriksa tanda tangan digital dalam PDF menggunakan Aspose.PDF.
 
 Pelajari cara memuat dokumen PDF, mengonversinya ke format PDF/X‑4, dan menampilkan daftar tanda tangan menggunakan C# dan Aspose.PDF.
-### [Validasi Tanda Tangan PDF dengan Aspose – Konversi PDF ke HTML](./validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 Pelajari cara memvalidasi tanda tangan PDF dan mengonversi PDF ke HTML menggunakan Aspose.
 Pelajari cara memuat dokumen PDF yang telah ditandatangani dan menampilkan semua tanda tangan yang ada menggunakan Aspose.PDF untuk .NET dengan C#.
 ### [Verifikasi Tanda Tangan PDF dan Tambahkan Persegi Panjang pada PDF dengan Aspose](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
