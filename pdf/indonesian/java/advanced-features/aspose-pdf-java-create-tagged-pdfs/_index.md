@@ -1,23 +1,29 @@
 ---
-date: '2026-05-18'
-description: Pelajari cara menandai dokumen PDF dengan Aspose PDF menggunakan lisensi
-  sementara di Java. Panduan langkah demi langkah mencakup penyiapan, penandaan, dan
-  praktik terbaik aksesibilitas.
+date: '2026-12-05'
+description: Pelajari cara menandai dokumen PDF dengan Aspose.PDF menggunakan lisensi
+  sementara di Java, dan buat PDF berlabel yang memenuhi standar aksesibilitas.
 keywords:
 - how to tag pdf
-- temporary license aspose pdf
-- tagged PDFs Java
-- Aspose PDF accessibility
+- create tagged pdf
+- generate tagged pdf
+- optimize large pdf
+- add accessibility tags
+lastmod: '2026-12-05'
+og_description: Cara menandai PDF menggunakan lisensi sementara Aspose.PDF di Java—panduan
+  langkah demi langkah untuk membuat PDF berlabel, mengatur bahasa, judul, dan memastikan
+  kepatuhan aksesibilitas.
+og_image_alt: 'Developer guide: Tag PDF with temporary Aspose.PDF license in Java'
+og_title: Cara menandai PDF menggunakan lisensi sementara Aspose.PDF di Java
 schemas:
 - author: Aspose
-  dateModified: '2026-05-18'
+  dateModified: '2026-12-05'
   description: Learn how to tag PDF documents with Aspose PDF using a temporary license
     in Java. Step‑by‑step guide covers setup, tagging, and accessibility best practices.
-  headline: How to Tag PDF using Aspose Temporary License – Java
+  headline: Create Tagged Documents Using a Temporary License – Java
   type: TechArticle
 - description: Learn how to tag PDF documents with Aspose PDF using a temporary license
     in Java. Step‑by‑step guide covers setup, tagging, and accessibility best practices.
-  name: How to Tag PDF using Aspose Temporary License – Java
+  name: Create Tagged Documents Using a Temporary License – Java
   steps:
   - name: Import Necessary Packages
     text: The `Document` class is Aspose.PDF's core object that represents a PDF file
@@ -53,46 +59,48 @@ schemas:
       for help from the community and Aspose engineers.
     question: Is support available if I encounter issues?
   type: FAQPage
-title: Cara Menandai PDF menggunakan Lisensi Sementara Aspose – Java
+tags:
+- tag PDF
+- Aspose.PDF
+- Java document processing
+- accessibility
+- temporary license
+title: Cara menandai PDF menggunakan lisensi sementara Aspose.PDF di Java
 url: /id/java/advanced-features/aspose-pdf-java-create-tagged-pdfs/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
-# Cara Menandai PDF menggunakan Lisensi Sementara Aspose – Java
+
+# Cara menandai PDF menggunakan lisensi Aspose.PDF sementara di Java
 
 ## Pendahuluan
-Dalam tutorial ini Anda akan menemukan **cara menandai pdf** dengan Aspose.PDF untuk Java sambil menggunakan **lisensi sementara**. Penandaan menambahkan struktur logis yang bergantung pada pembaca layar, membuat PDF Anda mematuhi PDF/UA dan WCAG. Kami akan membimbing Anda melalui memperoleh lisensi, mengonfigurasi pustaka, membangun dokumen ber‑tag, dan menyimpannya untuk penggunaan dunia nyata—semua dengan penjelasan yang jelas dan percakapan yang dapat Anda ikuti langkah demi langkah.
+Dalam tutorial ini Anda akan menemukan **cara menandai PDF** dengan Aspose.PDF untuk Java sambil menggunakan **lisensi sementara**. Penandaan menambahkan struktur logis yang bergantung pada pembaca layar, menjadikan PDF Anda sesuai dengan PDF/UA dan WCAG. Kami akan memandu Anda melalui proses memperoleh lisensi, mengkonfigurasi pustaka, membangun dokumen yang ditandai, dan menyimpannya untuk penggunaan dunia nyata—semua dengan penjelasan yang jelas dan percakapan yang dapat Anda ikuti langkah demi langkah.
 
-**Apa yang Akan Anda Pelajari**
-- Cara memperoleh dan menerapkan lisensi sementara Aspose PDF  
+**Apa yang akan Anda pelajari**
+- Cara memperoleh dan menerapkan lisensi Aspose PDF sementara  
 - Menyiapkan Aspose.PDF untuk Java dengan Maven atau Gradle  
 - Membangun struktur logis (judul, bahasa, bagian, divisi)  
-- Menyimpan PDF ber‑tag lengkap yang siap untuk teknologi bantu  
-- Skenario dunia nyata di mana PDF ber‑tag menambah nilai yang dapat diukur  
-
----
+- Menyimpan PDF yang sepenuhnya ditandai siap untuk teknologi bantu  
+- Skenario dunia nyata di mana PDF yang ditandai menambah nilai yang dapat diukur  
 
 ## Jawaban Cepat
-- **Apa itu lisensi sementara Aspose PDF?** Kunci gratis yang terbatas waktu yang membuka seluruh API Aspose.PDF, termasuk fitur aksesibilitas.  
-- **Apakah saya memerlukan lisensi untuk membuat PDF ber‑tag?** Ya – API penandaan hanya tersedia setelah lisensi (sementara atau permanen) diterapkan.  
-- **Alat build Java mana yang didukung?** Baik Maven maupun Gradle didukung sepenuhnya.  
+- **Apa itu lisensi Aspose PDF sementara?** Kunci gratis dengan batas waktu yang membuka seluruh API Aspose.PDF, termasuk fitur aksesibilitas.  
+- **Apakah saya memerlukan lisensi untuk membuat PDF yang ditandai?** Ya – API penandaan hanya tersedia setelah lisensi (sementara atau permanen) diterapkan.  
+- **Alat build Java mana yang didukung?** Baik Maven maupun Gradle sepenuhnya didukung.  
 - **Bisakah saya mengatur bahasa dan judul dokumen?** Tentu – API menyediakan metode eksplisit untuk keduanya.  
-- **Apakah PDF yang dihasilkan mematuhi PDF/UA?** Struktur ber‑tag mengikuti rekomendasi PDF/UA, secara signifikan meningkatkan kepatuhan.  
+- **Apakah PDF yang dihasilkan sesuai dengan PDF/UA?** Struktur yang ditandai mengikuti rekomendasi PDF/UA, secara signifikan meningkatkan kepatuhan.  
 
----
+## Apa itu lisensi Aspose PDF sementara?
+**Lisensi Aspose PDF sementara** adalah kunci dengan batas waktu yang memberikan akses tak terbatas ke setiap fitur Aspose.PDF untuk Java, termasuk alat aksesibilitas lanjutan seperti penandaan, pengaturan bahasa, dan manipulasi struktur logis. Ini ideal untuk proyek proof‑of‑concept atau evaluasi pustaka sebelum membeli lisensi permanen.
 
-## Apa itu Lisensi Sementara Aspose PDF?
-Lisensi sementara **Aspose PDF** adalah kunci terbatas waktu yang memberikan akses tak terbatas ke setiap fitur Aspose.PDF untuk Java, termasuk alat aksesibilitas lanjutan seperti penandaan, pengaturan bahasa, dan manipulasi struktur logis. Ini ideal untuk proyek proof‑of‑concept atau mengevaluasi pustaka sebelum membeli lisensi permanen.
-
-## Mengapa Menggunakan Lisensi Sementara untuk PDF Ber‑Tag?
+## Mengapa menggunakan lisensi sementara untuk PDF yang ditandai?
 Lisensi sementara memungkinkan Anda mengevaluasi kemampuan penandaan penuh tanpa biaya, memastikan Anda dapat memverifikasi kepatuhan PDF/UA, menguji kinerja pada dokumen besar, dan menunjukkan perbaikan aksesibilitas kepada pemangku kepentingan sebelum berkomitmen membeli. Selain itu, lisensi memberikan akses tak terbatas ke semua fitur API, memungkinkan integrasi penandaan secara mulus ke dalam alur kerja yang ada dan mengevaluasi penyesuaian yang diperlukan untuk persyaratan kepatuhan spesifik Anda.
 
----
+## Bagaimana lisensi sementara berbeda dari lisensi permanen?
+Lisensi sementara berlaku selama 30 hari dan tidak memerlukan transaksi kartu kredit, sementara lisensi permanen bersifat seumur hidup dan mencakup dukungan prioritas. Kedua lisensi membuka permukaan API yang sama, sehingga Anda dapat mengembangkan, menguji, bahkan mengirim solusi prototipe dengan kunci sementara sebelum memutuskan pembelian penuh.
 
 ## Prasyarat
 Sebelum memulai, pastikan Anda memiliki:
@@ -100,9 +108,9 @@ Sebelum memulai, pastikan Anda memiliki:
 - **Java Development Kit (JDK) 8+** terpasang.  
 - **Aspose.PDF untuk Java 25.3** (atau versi lebih baru).  
 - **Maven atau Gradle** untuk manajemen dependensi.  
-- **File lisensi sementara** – peroleh dari halaman lisensi Aspose (tautan di bawah).  
+- **File lisensi sementara** – dapatkan dari halaman lisensi Aspose (tautan di bawah).  
 
-### Perpustakaan dan Dependensi yang Diperlukan
+### Perpustakaan dan dependensi yang diperlukan
 Tambahkan Aspose.PDF ke proyek Anda menggunakan salah satu alat build yang didukung.
 
 #### Maven
@@ -122,8 +130,6 @@ implementation 'com.aspose:aspose-pdf:25.3'
 ### Akuisisi Lisensi
 Dapatkan **lisensi sementara** untuk percobaan gratis atau beli lisensi penuh untuk membuka semua fitur. Kunjungi [halaman lisensi Aspose](https://purchase.aspose.com/temporary-license/) untuk detail lebih lanjut.
 
----
-
 ## Menyiapkan Aspose.PDF untuk Java
 Tambahkan dependensi dalam alat manajemen proyek Anda (Maven/Gradle). Kemudian, inisialisasi pustaka:
 
@@ -140,22 +146,22 @@ public class SetupAspose {
 }
 ```
 
----
-
 ## Panduan Implementasi
 
-### Buat dan Konfigurasikan Dokumen PDF Ber‑Tag
-**Gambaran Umum:** Mulailah dengan membuat PDF dengan konten ber‑tag untuk memastikan aksesibilitas.
+### Buat dan konfigurasikan dokumen PDF yang ditandai
+**Gambaran Umum:** Mulailah dengan membuat PDF dengan konten yang ditandai untuk memastikan aksesibilitas.
 
-#### Langkah 1: Impor Paket yang Diperlukan
+#### Langkah 1: impor paket yang diperlukan
 Kelas `Document` adalah objek inti Aspose.PDF yang mewakili file PDF dalam memori. Mengimpor paket yang tepat memberi Anda akses ke semua metode penandaan.
+
 ```java
 import com.aspose.pdf.Document;
 import com.aspose.pdf.tagged.ITaggedContent;
 ```
 
-#### Langkah 2: Siapkan Direktori Dokumen
+#### Langkah 2: siapkan direktori dokumen
 Tentukan folder tempat PDF output akan disimpan. Menggunakan direktori khusus secara konsisten menyederhanakan manajemen sumber daya dan memudahkan pengujian otomatis.
+
 ```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Document document = new Document();
@@ -167,19 +173,20 @@ taggedContent.setLanguage("en-US");
 ```
 - **Mengapa:** Menetapkan judul dan bahasa memastikan pembaca layar dapat menginterpretasikan metadata dokumen Anda dengan benar.
 
-### Bangun Struktur Logis dari Bagian dan Divisi
+### Bangun struktur logis dari bagian dan divisi
 **Gambaran Umum:** Atur konten ke dalam bagian dan divisi sehingga teknologi bantu dapat menavigasi secara efisien.
 
-#### Langkah 1: Impor Elemen Struktur Logis
-`LogicalStructureElement` mewakili elemen struktural seperti bagian atau divisi dalam PDF ber‑tag.
+#### Langkah 1: impor elemen struktur logis
+`LogicalStructureElement` mewakili elemen struktural seperti bagian atau divisi dalam PDF yang ditandai.
 ```java
 import com.aspose.pdf.tagged.logicalstructure.elements.StructureElement;
 import com.aspose.pdf.tagged.logicalstructure.elements.grouping.DivElement;
 import com.aspose.pdf.tagged.logicalstructure.elements.grouping.SectElement;
 ```
 
-#### Langkah 2: Bangun Struktur Dokumen
+#### Langkah 2: bangun struktur dokumen
 Buat bagian dan divisi dalam PDF Anda, lalu lampirkan ke struktur logis dokumen. Hierarki ini mencerminkan cara pembaca manusia akan memahami dokumen.
+
 ```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY";
 StructureElement rootElement = taggedContent.getRootElement();
@@ -222,86 +229,78 @@ sect3.appendChild(div31);
 ```
 - **Mengapa:** Struktur logis sangat penting untuk aksesibilitas, memungkinkan pengguna melompat antar judul, tabel, dan gambar dengan mudah.
 
-### Simpan Dokumen PDF Ber‑Tag
+### Simpan dokumen PDF yang ditandai
 **Gambaran Umum:** Simpan dokumen terstruktur ke disk, memastikan semua tag ditulis dengan benar.
+
 ```java
 document.save(outputDir + "/StructureElementsTree.pdf");
 ```
 
----
-
 ## Aplikasi Praktis
-PDF ber‑tag bermanfaat dalam berbagai skenario:
+PDF yang ditandai bermanfaat dalam berbagai skenario:
 
-1. **Materi Pendidikan:** Meningkatkan aksesibilitas bagi siswa yang menggunakan pembaca layar.  
-2. **Publikasi Pemerintah:** Memenuhi kepatuhan PDF/UA wajib untuk dokumen publik.  
-3. **Laporan Korporat:** Menyediakan pengalaman yang dapat dinavigasi dan dicari bagi investor dan analis.
+1. **Materi pendidikan:** Meningkatkan aksesibilitas bagi siswa yang menggunakan pembaca layar.  
+2. **Publikasi pemerintah:** Memenuhi kepatuhan PDF/UA wajib untuk dokumen publik.  
+3. **Laporan korporat:** Menyediakan pengalaman yang dapat dinavigasi dan dicari bagi investor dan analis.  
 
 Mengintegrasikan Aspose.PDF menyederhanakan manajemen dokumen di seluruh kasus penggunaan ini, mengurangi upaya penandaan manual hingga **80 %** dalam proyek berskala besar.
 
----
-
 ## Pertimbangan Kinerja
-- **Optimalkan Penggunaan Memori:** Aspose.PDF dapat memproses dokumen dengan **500 + halaman** tanpa memuat seluruh file ke memori, berkat arsitektur streamingnya.  
-- **Manajemen Sumber Daya:** Panggil secara eksplisit `document.dispose()` setelah menyimpan untuk segera membebaskan sumber daya native.  
-- **Tetap Terbaru:** Setiap rilis utama menambahkan peningkatan kinerja; memperbarui setiap kuartal dapat meningkatkan kecepatan pemrosesan rata‑rata **15–20 %**.
-
----
+- **Optimalkan penggunaan memori:** Aspose.PDF dapat memproses dokumen dengan **500 + halaman** tanpa memuat seluruh file ke memori, berkat arsitektur streamingnya.  
+- **Manajemen sumber daya:** Secara eksplisit panggil `document.dispose()` setelah menyimpan untuk segera membebaskan sumber daya native.  
+- **Tetap diperbarui:** Setiap rilis utama menambahkan peningkatan kinerja; memperbarui setiap kuartal dapat meningkatkan kecepatan pemrosesan rata‑rata **15–20 %**.
 
 ## Masalah Umum dan Solusinya
-Kelas `License` digunakan untuk menerapkan lisensi sementara atau permanen Anda ke pustaka Aspose.PDF.
-
 | Masalah | Solusi |
 |-------|----------|
 | **Lisensi tidak diterapkan** | Verifikasi jalur file lisensi sementara dan panggil `License license = new License(); license.setLicense("Aspose.Total.lic");` sebelum membuat `Document` apa pun. |
 | **Tag hilang dalam output** | Pastikan Anda memanggil `document.getTaggedContent()` dan mengatur judul serta bahasa dokumen **sebelum** menambahkan elemen struktur apa pun. |
-| **PDF besar menyebabkan OutOfMemoryError** | Gunakan `document.optimizeResources()` dan, bila memungkinkan, bagi proses menjadi potongan yang lebih kecil. |
-| **Kode bahasa tidak tepat** | Gunakan kode ISO‑639‑1 (mis., `en-US`, `fr-FR`) untuk menyesuaikan harapan pembaca layar. |
-
----
+| **PDF besar menyebabkan OutOfMemoryError** | Gunakan `document.optimizeResources()` dan, bila memungkinkan, bagi pemrosesan menjadi potongan yang lebih kecil. |
+| **Kode bahasa tidak tepat** | Gunakan kode ISO‑639‑1 (mis., `en-US`, `fr-FR`) untuk memenuhi harapan pembaca layar. |
 
 ## Pertanyaan yang Sering Diajukan
 
-**T: Apa itu PDF ber‑tag?**  
-J: PDF ber‑tag mencakup struktur semantik yang memungkinkan pembaca layar menginterpretasikan judul, tabel, dan urutan baca dengan benar.
+**Q: Apa itu PDF yang ditandai?**  
+A: PDF yang ditandai mencakup struktur semantik yang memungkinkan pembaca layar menginterpretasikan judul, tabel, dan urutan bacaan dengan benar.
 
-**T: Bisakah saya menggunakan Aspose.PDF dengan kerangka kerja Java lain?**  
-J: Ya – pustaka ini bekerja dengan Spring, Jakarta EE, dan aplikasi Java apa pun yang mendukung Maven atau Gradle.
+**Q: Bisakah saya menggunakan Aspose.PDF dengan kerangka kerja Java lain?**  
+A: Ya – pustaka ini bekerja dengan Spring, Jakarta EE, dan aplikasi Java apa pun yang mendukung Maven atau Gradle.
 
-**T: Bagaimana cara menangani dokumen besar secara efisien?**  
-J: Panggil `document.optimizeResources()` dan proses PDF dalam mode streaming untuk menjaga konsumsi memori tetap rendah.
+**Q: Bagaimana cara menangani dokumen besar secara efisien?**  
+A: Panggil `document.optimizeResources()` dan proses PDF dalam mode streaming untuk menjaga konsumsi memori tetap rendah.
 
-**T: Apa manfaat utama menggunakan Aspose.PDF untuk penandaan?**  
-J: Ini mengotomatisasi pembuatan tag, mendukung **50+** format input/output, dan menjamin output yang kompatibel dengan PDF/UA tanpa manipulasi XML manual.
+**Q: Apa manfaat utama menggunakan Aspose.PDF untuk penandaan?**  
+A: Ini mengotomatisasi pembuatan tag, mendukung **50+** format input/output, dan menjamin output yang kompatibel dengan PDF/UA tanpa manipulasi XML manual.
 
-**T: Apakah dukungan tersedia jika saya mengalami masalah?**  
-J: Tentu – kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan dari komunitas dan insinyur Aspose.
+**Q: Apakah dukungan tersedia jika saya mengalami masalah?**  
+A: Tentu – kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan dari komunitas dan insinyur Aspose.
+
+## Sumber Daya
+- **Dokumentasi:** Jelajahi panduan terperinci di [Aspose PDF Java Documentation](https://reference.aspose.com/pdf/java/).  
+- **Unduh pustaka:** Dapatkan rilis terbaru dari [Aspose Downloads](https://releases.aspose.com/pdf/java/).  
+- **Pembelian:** Dapatkan lisensi permanen melalui [Aspose Purchase Page](https://purchase.aspose.com/buy).  
+- **Uji coba gratis:** Mulai dengan percobaan dari [Aspose Free Trials](https://releases.aspose.com/pdf/java/).  
+- **Lisensi sementara:** Dapatkan akses sementara untuk evaluasi di [Aspose Temporary License](https://purchase.aspose.com/temporary-license/).  
+- **Konversi PDF ke PDF/A:** Pelajari cara mengonversi PDF ke PDF/A di Java dengan [How to Convert PDFs to PDF/A Using Aspose.PDF for Java: Step-by-Step Guide](/pdf/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/).  
+- **Buat daftar isi:** Ikuti panduan membuat TOC dalam PDF dengan [Create a Table of Contents (TOC) in PDFs Using Aspose.PDF for Java: A Developer's Guide](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/).  
+- **Tanda tangan digital:** Tambahkan tanda tangan menggunakan [Create and Sign PDFs with Aspose.PDF for Java: A Complete Guide to Digital Signatures in Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/).
 
 ---
 
-## Sumber Daya
-- **Dokumentasi:** Jelajahi panduan terperinci di [Dokumentasi Aspose PDF Java](https://reference.aspose.com/pdf/java/).  
-- **Unduh Pustaka:** Dapatkan rilis terbaru dari [Unduhan Aspose](https://releases.aspose.com/pdf/java/).  
-- **Pembelian:** Dapatkan lisensi permanen melalui [Halaman Pembelian Aspose](https://purchase.aspose.com/buy).  
-- **Percobaan Gratis:** Mulai dengan percobaan dari [Percobaan Gratis Aspose](https://releases.aspose.com/pdf/java/).  
-- **Lisensi Sementara:** Dapatkan akses sementara untuk evaluasi di [Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< blocks/products/products-backtop-button >}}
+**Terakhir Diperbarui:** 2026-12-05  
+**Diuji Dengan:** Aspose.PDF for Java 25.3  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
-- [Cara Mengonversi PDF ke PDF/A Menggunakan Aspose.PDF untuk Java: Panduan Langkah demi Langkah](/pdf/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
-- [Buat Daftar Isi (TOC) dalam PDF Menggunakan Aspose.PDF untuk Java: Panduan Pengembang](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-- [Buat dan Tanda Tangani PDF dengan Aspose.PDF untuk Java: Panduan Lengkap Tanda Tangan Digital di Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
+- [Buat dan Kelola PDF yang Ditandai Menggunakan Aspose.PDF untuk Java: Tingkatkan Aksesibilitas dalam Dokumen Anda](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
+- [Buat PDF yang Dapat Diakses dengan Gambar Menggunakan Aspose.PDF untuk Java: Panduan Lengkap Pembuatan PDF yang Ditandai](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
+- [Buat Tabel yang Ditandai Dapat Diakses dalam PDF Menggunakan Aspose.PDF untuk Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
----
-**Terakhir Diperbarui:** 2026-05-18  
-**Diuji Dengan:** Aspose.PDF for Java 25.3  
-**Penulis:** Aspose
+{{< blocks/products/products-backtop-button >}}

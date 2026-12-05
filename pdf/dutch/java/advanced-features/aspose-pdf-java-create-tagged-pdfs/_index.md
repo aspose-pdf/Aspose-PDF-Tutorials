@@ -1,23 +1,29 @@
 ---
-date: '2026-05-18'
-description: Leer hoe u PDF‑documenten tagt met Aspose PDF met een tijdelijke licentie
-  in Java. Stapsgewijze handleiding behandelt installatie, tagging en best practices
-  voor toegankelijkheid.
+date: '2026-12-05'
+description: Leer hoe u PDF‑documenten tagt met Aspose.PDF met een temporary license
+  in Java, en maak tagged PDFs die voldoen aan accessibility standards.
 keywords:
 - how to tag pdf
-- temporary license aspose pdf
-- tagged PDFs Java
-- Aspose PDF accessibility
+- create tagged pdf
+- generate tagged pdf
+- optimize large pdf
+- add accessibility tags
+lastmod: '2026-12-05'
+og_description: Hoe PDF te taggen met een temporary Aspose.PDF license in Java—step‑by‑step
+  gids om tagged PDFs te maken, language, title in te stellen, en te zorgen voor accessibility
+  compliance.
+og_image_alt: 'Developer guide: Tag PDF with temporary Aspose.PDF license in Java'
+og_title: Hoe PDF te taggen met een temporary Aspose.PDF license in Java
 schemas:
 - author: Aspose
-  dateModified: '2026-05-18'
+  dateModified: '2026-12-05'
   description: Learn how to tag PDF documents with Aspose PDF using a temporary license
     in Java. Step‑by‑step guide covers setup, tagging, and accessibility best practices.
-  headline: How to Tag PDF using Aspose Temporary License – Java
+  headline: Create Tagged Documents Using a Temporary License – Java
   type: TechArticle
 - description: Learn how to tag PDF documents with Aspose PDF using a temporary license
     in Java. Step‑by‑step guide covers setup, tagging, and accessibility best practices.
-  name: How to Tag PDF using Aspose Temporary License – Java
+  name: Create Tagged Documents Using a Temporary License – Java
   steps:
   - name: Import Necessary Packages
     text: The `Document` class is Aspose.PDF's core object that represents a PDF file
@@ -53,54 +59,56 @@ schemas:
       for help from the community and Aspose engineers.
     question: Is support available if I encounter issues?
   type: FAQPage
-title: Hoe PDF te taggen met Aspose tijdelijke licentie – Java
+tags:
+- tag PDF
+- Aspose.PDF
+- Java document processing
+- accessibility
+- temporary license
+title: Hoe PDF te taggen met een temporary Aspose.PDF license in Java
 url: /nl/java/advanced-features/aspose-pdf-java-create-tagged-pdfs/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
-# Hoe PDF taggen met Aspose Temporary License – Java
 
-## Inleiding
-In deze tutorial ontdek je **hoe PDF te taggen** bestanden met Aspose.PDF for Java terwijl je een **temporary license** gebruikt. Tagging voegt een logische structuur toe waar screenreaders op vertrouwen, waardoor je PDF's voldoen aan PDF/UA en WCAG. We lopen door het verkrijgen van de licentie, het configureren van de bibliotheek, het bouwen van een getagd document, en het opslaan voor gebruik in de echte wereld — allemaal met duidelijke, gesprekachtige uitleg die je stap voor stap kunt volgen.
+# Hoe PDF te taggen met een tijdelijke Aspose.PDF-licentie in Java
+
+## Introductie
+In deze tutorial ontdek je **hoe je PDF's kunt taggen** met Aspose.PDF voor Java terwijl je een **tijdelijke licentie** gebruikt. Taggen voegt een logische structuur toe waar schermlezers op vertrouwen, waardoor je PDF's voldoen aan PDF/UA en WCAG. We lopen door het verkrijgen van de licentie, het configureren van de bibliotheek, het bouwen van een getagd document, en het opslaan voor gebruik in de praktijk — allemaal met duidelijke, gesprekachtige uitleg die je stap voor stap kunt volgen.
 
 **Wat je zult leren**
-- Hoe je een Aspose PDF temporary license verkrijgt en toepast  
+- Hoe je een tijdelijke Aspose PDF-licentie verkrijgt en toepast  
 - Aspose.PDF voor Java instellen met Maven of Gradle  
 - Een logische structuur bouwen (titels, taal, secties, divisies)  
 - Een volledig getagde PDF opslaan die klaar is voor hulpmiddelen  
-- Praktijkscenario's waarin getagde PDF's meetbare waarde toevoegen  
-
----
+- Praktijkvoorbeelden waarbij getagde PDF's meetbare waarde toevoegen  
 
 ## Snelle antwoorden
-- **Wat is een Aspose PDF temporary license?** Een gratis, tijd‑beperkte sleutel die de volledige Aspose.PDF API ontgrendelt, inclusief toegankelijkheidsfuncties.  
-- **Heb ik een licentie nodig om getagde PDF's te maken?** Ja – de tagging‑API is alleen beschikbaar nadat een licentie (temporary of permanent) is toegepast.  
-- **Welke Java‑build‑tools worden ondersteund?** Zowel Maven als Gradle worden volledig ondersteund.  
-- **Kan ik de documenttaal en titel instellen?** Absoluut – de API biedt expliciete methoden voor beide.  
-- **Is de gegenereerde PDF PDF/UA‑compliant?** De getagde structuur volgt de PDF/UA‑aanbevelingen, waardoor de naleving sterk verbetert.
+- **Wat is een tijdelijke Aspose PDF-licentie?** Een gratis, tijd‑beperkte sleutel die de volledige Aspose.PDF API ontgrendelt, inclusief toegankelijkheidsfuncties.  
+- **Heb ik een licentie nodig om getagde PDF's te maken?** Ja – de tagging‑API is alleen beschikbaar nadat een licentie (tijdelijk of permanent) is toegepast.  
+- **Welke Java‑buildtools worden ondersteund?** Zowel Maven als Gradle worden volledig ondersteund.  
+- **Kan ik de documenttaal en -titel instellen?** Absoluut – de API biedt expliciete methoden hiervoor.  
+- **Is de gegenereerde PDF PDF/UA‑conform?** De getagde structuur volgt de PDF/UA‑aanbevelingen, waardoor de conformiteit sterk verbetert.  
 
----
+## Wat is een tijdelijke Aspose PDF-licentie?
+Een **Aspose PDF tijdelijke licentie** is een tijd‑beperkte sleutel die onbeperkte toegang geeft tot elke functie van Aspose.PDF voor Java, inclusief geavanceerde toegankelijkheidstools zoals taggen, taalinstellingen en manipulatie van de logische structuur. Het is ideaal voor proof‑of‑concept‑projecten of om de bibliotheek te evalueren voordat je een permanente licentie aanschaft.
 
-## Wat is een Aspose PDF Temporary License?
-Een **Aspose PDF temporary license** is een tijd‑beperkte sleutel die onbeperkte toegang geeft tot elke functie van Aspose.PDF for Java, inclusief geavanceerde toegankelijkheidstools zoals tagging, taalinstellingen en manipulatie van logische structuren. Het is ideaal voor proof‑of‑concept‑projecten of om de bibliotheek te evalueren voordat je een permanente licentie aanschaft.
+## Waarom een tijdelijke licentie gebruiken voor getagde PDF's?
+Een tijdelijke licentie stelt je in staat de volledige tagging‑functionaliteit te evalueren zonder kosten, zodat je PDF/UA‑conformiteit kunt verifiëren, prestaties op grote documenten kunt testen, en toegankelijkheidsverbeteringen kunt demonstreren aan belanghebbenden voordat je een aankoop doet. Bovendien biedt de licentie onbeperkte toegang tot alle API‑functies, waardoor je tagging naadloos kunt integreren in bestaande workflows en eventuele aanpassingen kunt evalueren die nodig zijn voor jouw specifieke compliance‑eisen.
 
-## Waarom een Temporary License gebruiken voor getagde PDF's?
-Een temporary license laat je de volledige tagging‑mogelijkheden evalueren zonder kosten, zodat je PDF/UA‑naleving kunt verifiëren, de prestaties op grote documenten kunt testen en toegankelijkheidsverbeteringen kunt demonstreren aan belanghebbenden voordat je tot aankoop overgaat. Bovendien biedt de licentie onbeperkte toegang tot alle API‑functies, waardoor je tagging naadloos kunt integreren in bestaande workflows en eventuele aanpassingen kunt evalueren die nodig zijn voor jouw specifieke nalevingsvereisten.
-
----
+## Hoe verschilt een tijdelijke licentie van een permanente licentie?
+Een tijdelijke licentie is 30 dagen geldig en vereist geen creditcardtransactie, terwijl een permanente licentie levenslang is en prioritaire ondersteuning omvat. Beide ontgrendelen dezelfde API‑functionaliteit, zodat je met een tijdelijke sleutel kunt ontwikkelen, testen en zelfs prototype‑oplossingen kunt leveren voordat je beslist tot een volledige aankoop over te gaan.
 
 ## Vereisten
-Voor je begint, zorg dat je het volgende hebt:
+Voor je begint, controleer of je het volgende hebt:
 
 - **Java Development Kit (JDK) 8+** geïnstalleerd.  
 - **Aspose.PDF for Java 25.3** (of een latere versie).  
 - **Maven of Gradle** voor afhankelijkheidsbeheer.  
-- **Een temporary license‑bestand** – haal het op van de licentiepagina van Aspose (link hieronder).  
+- **Een tijdelijk licentiebestand** – verkrijg het van de licentiepagina van Aspose (link hieronder).  
 
 ### Vereiste bibliotheken en afhankelijkheden
 Voeg Aspose.PDF toe aan je project met een van de ondersteunde build‑tools.
@@ -120,14 +128,12 @@ implementation 'com.aspose:aspose-pdf:25.3'
 ```
 
 ### Licentie‑acquisitie
-Verkrijg een **temporary license** voor gratis proefversies of koop een volledige licentie om alle functies te ontgrendelen. Bezoek [Aspose's licensing page](https://purchase.aspose.com/temporary-license/) voor meer details.
-
----
+Verkrijg een **tijdelijke licentie** voor gratis proefversies of koop een volledige licentie om alle functies te ontgrendelen. Bezoek [Aspose's licensing page](https://purchase.aspose.com/temporary-license/) voor meer details.
 
 ## Aspose.PDF voor Java instellen
-Voeg de afhankelijkheid toe in je projectbeheertool (Maven/Gradle). Initialise vervolgens de bibliotheek:
+Voeg de afhankelijkheid toe in je projectmanagement‑tool (Maven/Gradle). Initialise­er vervolgens de bibliotheek:
 
-De `Document`‑klasse vertegenwoordigt een PDF‑bestand in het geheugen en biedt methoden voor tagging en opslaan.
+De `Document`‑klasse vertegenwoordigt een PDF‑bestand in het geheugen en biedt methoden voor taggen en opslaan.
 ```java
 import com.aspose.pdf.Document;
 
@@ -140,14 +146,12 @@ public class SetupAspose {
 }
 ```
 
----
-
 ## Implementatie‑gids
 
-### Een getagd PDF‑document maken en configureren
+### Maak en configureer een getagd PDF‑document
 **Overzicht:** Begin met het maken van een PDF met getagde inhoud om toegankelijkheid te waarborgen.
 
-#### Stap 1: Vereiste pakketten importeren
+#### Stap 1: importeer benodigde pakketten
 De `Document`‑klasse is het kernobject van Aspose.PDF dat een PDF‑bestand in het geheugen vertegenwoordigt. Het importeren van de juiste pakketten geeft je toegang tot alle tagging‑methoden.
 
 ```java
@@ -155,8 +159,8 @@ import com.aspose.pdf.Document;
 import com.aspose.pdf.tagged.ITaggedContent;
 ```
 
-#### Stap 2: De documentmap instellen
-Definieer de map waar de output‑PDF wordt opgeslagen. Consistent gebruik van een speciale map vereenvoudigt resource‑beheer en maakt geautomatiseerd testen makkelijker.
+#### Stap 2: stel de documentmap in
+Definieer de map waarin de uitvoer‑PDF wordt opgeslagen. Het consequent gebruiken van een dedicated map vereenvoudigt resource‑beheer en maakt geautomatiseerd testen makkelijker.
 
 ```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
@@ -167,12 +171,12 @@ ITaggedContent taggedContent = document.getTaggedContent();
 taggedContent.setTitle("Tagged Pdf Document");
 taggedContent.setLanguage("en-US");
 ```
-- **Waarom:** Het instellen van de titel en taal zorgt ervoor dat screenreaders de metadata van je document correct kunnen interpreteren.
+- **Waarom:** Het instellen van de titel en taal zorgt ervoor dat schermlezers de metadata van je document correct kunnen interpreteren.
 
-### Een logische structuur van secties en divisies opbouwen
+### Bouw een logische structuur van secties en divisies
 **Overzicht:** Organiseer inhoud in secties en divisies zodat hulpmiddelen efficiënt kunnen navigeren.
 
-#### Stap 1: Logische structuur‑elementen importeren
+#### Stap 1: importeer logische structuur‑elementen
 `LogicalStructureElement` vertegenwoordigt een structureel element zoals een sectie of divisie binnen een getagde PDF.
 ```java
 import com.aspose.pdf.tagged.logicalstructure.elements.StructureElement;
@@ -180,8 +184,8 @@ import com.aspose.pdf.tagged.logicalstructure.elements.grouping.DivElement;
 import com.aspose.pdf.tagged.logicalstructure.elements.grouping.SectElement;
 ```
 
-#### Stap 2: Documentstructuur bouwen
-Maak secties en divisies binnen je PDF, en koppel ze vervolgens aan de logische structuur van het document. Deze hiërarchie weerspiegelt hoe een menselijke lezer het document zou waarnemen.
+#### Stap 2: bouw de documentstructuur
+Maak secties en divisies binnen je PDF, en koppel ze aan de logische structuur van het document. Deze hiërarchie weerspiegelt hoe een menselijke lezer het document zou waarnemen.
 
 ```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY";
@@ -223,87 +227,79 @@ rootElement.appendChild(sect3);
 DivElement div31 = taggedContent.createDivElement();
 sect3.appendChild(div31);
 ```
-- **Waarom:** Een logische structuur is cruciaal voor toegankelijkheid, waardoor gebruikers gemakkelijk tussen koppen, tabellen en figuren kunnen navigeren.
+- **Waarom:** Een logische structuur is cruciaal voor toegankelijkheid, waardoor gebruikers gemakkelijk tussen koppen, tabellen en figuren kunnen springen.
 
-### Het getagde PDF‑document opslaan
-**Overzicht:** Sla het gestructureerde document op schijf op, zodat alle tags correct worden weggeschreven.
+### Sla het getagde PDF‑document op
+**Overzicht:** Sla het gestructureerde document op schijf, zodat alle tags correct worden weggeschreven.
 
 ```java
 document.save(outputDir + "/StructureElementsTree.pdf");
 ```
 
----
-
 ## Praktische toepassingen
-1. **Educatief materiaal:** Verbeter de toegankelijkheid voor studenten die screenreaders gebruiken.  
-2. **Overheidspublicaties:** Voldoen aan verplichte PDF/UA‑naleving voor openbare documenten.  
-3. **Bedrijfsrapporten:** Bied een navigeerbare, doorzoekbare ervaring voor investeerders en analisten.
+Getagde PDF's zijn nuttig in diverse scenario's:
 
-Het integreren van Aspose.PDF stroomlijnt documentbeheer in deze scenario's, waardoor handmatige tag‑inspanningen tot wel **80 %** worden verminderd in grootschalige projecten.
+1. **Educatief materiaal:** Verbeter de toegankelijkheid voor studenten die schermlezers gebruiken.  
+2. **Overheidspublicaties:** Voldoen aan de verplichte PDF/UA‑conformiteit voor openbare documenten.  
+3. **Bedrijfsrapporten:** Bied een navigeerbare, doorzoekbare ervaring voor investeerders en analisten.  
 
----
+Het integreren van Aspose.PDF stroomlijnt documentbeheer over deze use‑cases, waardoor handmatige tagging‑inspanning tot wel **80 %** wordt verminderd in grootschalige projecten.
 
 ## Prestatie‑overwegingen
 - **Geheugengebruik optimaliseren:** Aspose.PDF kan documenten van **500 + pagina's** verwerken zonder het volledige bestand in het geheugen te laden, dankzij de streaming‑architectuur.  
 - **Resource‑beheer:** Roep expliciet `document.dispose()` aan na het opslaan om native resources direct vrij te geven.  
-- **Blijf up‑to‑date:** Elke grote release voegt prestatieverbeteringen toe; elk kwartaal upgraden kan de verwerkingssnelheid gemiddeld met **15–20 %** verbeteren.
-
----
+- **Blijf up‑to‑date:** Elke grote release voegt prestatie‑verbeteringen toe; elk kwartaal upgraden kan de verwerkingssnelheid gemiddeld met **15–20 %** verbeteren.
 
 ## Veelvoorkomende problemen en oplossingen
-De `License`‑klasse wordt gebruikt om je temporary of permanente licentie toe te passen op de Aspose.PDF‑bibliotheek.
-
 | Probleem | Oplossing |
 |----------|-----------|
-| **Licentie niet toegepast** | Controleer het pad naar het temporary license‑bestand en roep `License license = new License(); license.setLicense("Aspose.Total.lic");` aan vóór het aanmaken van een `Document`. |
-| **Tags ontbreken in output** | Zorg ervoor dat je `document.getTaggedContent()` aanroept en de titel en taal van het document **vóór** het toevoegen van structurele elementen instelt. |
+| **Licentie niet toegepast** | Controleer het pad van het tijdelijke licentiebestand en roep `License license = new License(); license.setLicense("Aspose.Total.lic");` aan voordat je een `Document` maakt. |
+| **Ontbrekende tags in output** | Zorg ervoor dat je `document.getTaggedContent()` aanroept en de titel en taal van het document **vóór** het toevoegen van structuur‑elementen instelt. |
 | **Grote PDF's veroorzaken OutOfMemoryError** | Gebruik `document.optimizeResources()` en splits, waar mogelijk, de verwerking in kleinere delen. |
-| **Onjuiste taalcode** | Gebruik ISO‑639‑1‑codes (bijv. `en-US`, `fr-FR`) om te voldoen aan de verwachtingen van screenreaders. |
-
----
+| **Onjuiste taalcodes** | Gebruik ISO‑639‑1‑codes (bijv. `en-US`, `fr-FR`) om te voldoen aan de verwachtingen van schermlezers. |
 
 ## Veelgestelde vragen
 
 **V: Wat is een getagde PDF?**  
-Een getagde PDF bevat een semantische structuur die screenreaders in staat stelt koppen, tabellen en leesvolgorde correct te interpreteren.
+A: Een getagde PDF bevat een semantische structuur die schermlezers in staat stelt koppen, tabellen en leesvolgorde correct te interpreteren.
 
 **V: Kan ik Aspose.PDF gebruiken met andere Java‑frameworks?**  
-Ja – de bibliotheek werkt met Spring, Jakarta EE en elke Java‑applicatie die Maven of Gradle ondersteunt.
+A: Ja – de bibliotheek werkt met Spring, Jakarta EE en elke Java‑applicatie die Maven of Gradle ondersteunt.
 
 **V: Hoe ga ik efficiënt om met grote documenten?**  
-Roep `document.optimizeResources()` aan en verwerk de PDF in streaming‑modus om het geheugengebruik laag te houden.
+A: Roep `document.optimizeResources()` aan en verwerk de PDF in streaming‑modus om het geheugenverbruik laag te houden.
 
 **V: Wat zijn de belangrijkste voordelen van het gebruik van Aspose.PDF voor tagging?**  
-Het automatiseert het maken van tags, ondersteunt **50+** invoer‑/uitvoerformaten en levert PDF/UA‑compatibele output zonder handmatige XML‑manipulatie.
+A: Het automatiseert het aanmaken van tags, ondersteunt **50+** invoer‑/uitvoerformaten, en garandeert PDF/UA‑compatibele output zonder handmatige XML‑manipulatie.
 
-**V: Is er ondersteuning beschikbaar als ik problemen tegenkom?**  
-Absoluut – bezoek [Aspose's Support Forum](https://forum.aspose.com/c/pdf/10) voor hulp van de community en Aspose‑engineers.
+**V: Is er ondersteuning beschikbaar als ik problemen ondervind?**  
+A: Absoluut – bezoek [Aspose's Support Forum](https://forum.aspose.com/c/pdf/10) voor hulp van de community en Aspose‑engineers.
 
----
-
-## Bronnen
+## Resources
 - **Documentatie:** Verken gedetailleerde handleidingen op [Aspose PDF Java Documentation](https://reference.aspose.com/pdf/java/).  
 - **Bibliotheek downloaden:** Haal de nieuwste release op van [Aspose Downloads](https://releases.aspose.com/pdf/java/).  
 - **Aankoop:** Verkrijg een permanente licentie via de [Aspose Purchase Page](https://purchase.aspose.com/buy).  
 - **Gratis proefversie:** Begin met een proefversie van [Aspose Free Trials](https://releases.aspose.com/pdf/java/).  
-- **Temporary License:** Verkrijg tijdelijke toegang voor evaluatie op [Aspose Temporary License](https://purchase.aspose.com/temporary-license/).
+- **Tijdelijke licentie:** Verkrijg tijdelijke toegang voor evaluatie op [Aspose Temporary License](https://purchase.aspose.com/temporary-license/).  
+- **PDF's naar PDF/A converteren:** Leer hoe je PDF's naar PDF/A converteert in Java met de [How to Convert PDFs to PDF/A Using Aspose.PDF for Java: Step-by-Step Guide](/pdf/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/).  
+- **Maak een inhoudsopgave:** Volg de gids voor het maken van een TOC in PDF's met de [Create a Table of Contents (TOC) in PDFs Using Aspose.PDF for Java: A Developer's Guide](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/).  
+- **Digitale handtekeningen:** Voeg handtekeningen toe met de [Create and Sign PDFs with Aspose.PDF for Java: A Complete Guide to Digital Signatures in Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/).
 
-{{< blocks/products/products-backtop-button >}}
+---
+
+**Laatst bijgewerkt:** 2026-12-05  
+**Getest met:** Aspose.PDF for Java 25.3  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
-- [Hoe PDF's te converteren naar PDF/A met Aspose.PDF voor Java: Stapsgewijze gids](/pdf/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
-- [Een inhoudsopgave (TOC) maken in PDF's met Aspose.PDF voor Java: Een ontwikkelaarsgids](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-- [PDF's maken en ondertekenen met Aspose.PDF voor Java: Een complete gids voor digitale handtekeningen in Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
-
+- [Create and Manage Tagged PDFs Using Aspose.PDF for Java: Enhance Accessibility in Your Documents](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
+- [Create Accessible PDFs with Images Using Aspose.PDF for Java: A Complete Guide to Tagged PDF Creation](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
+- [Create Accessible Tagged Tables in PDFs Using Aspose.PDF for Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
----
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+{{< blocks/products/products-backtop-button >}}
