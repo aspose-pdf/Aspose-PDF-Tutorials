@@ -112,7 +112,6 @@ Ismerje meg, hogyan nyerhet ki aláírásokat PDF-fájlokból C#-ban az Aspose.P
 ### [PDF aláírás C#-ban – Teljes útmutató a digitális aláírások hozzáadásához](./how-to-sign-pdf-in-c-complete-guide-for-adding-digital-signa/)
 Ismerje meg, hogyan adhat hozzá digitális aláírásokat PDF-fájlokhoz C#-ban az Aspose.PDF for .NET segítségével, lépésről lépésre útmutatóval.
 
-### [PDF aláírás ellenőrzése C#‑ban – Teljes útmutató](./validate-pdf-signature-in-c-complete-guide/)
 Ismerje meg, hogyan ellenőrizheti a PDF digitális aláírását C#-ban az Aspose.PDF for .NET segítségével, lépésről lépésre útmutatóval.
 
 ### [PDF aláírása tanúsítvánnyal – Teljes C# útmutató](./how-to-sign-pdf-using-certificate-complete-c-guide/)
