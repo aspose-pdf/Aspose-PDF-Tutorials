@@ -209,7 +209,6 @@ Pokud zdrojové PDF obsahuje nepodporované funkce, validační krok je nahlás�
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Načtení PDF dokumentu C# – Konverze na PDF/X‑4 pomocí Aspose](/pdf/english/net/document-conversion/load-pdf-document-c-convert-to-pdf-x-4-with-aspose/)
-- [Načtení podepsaného PDF dokumentu a výpis jeho podpisů pomocí Aspose.Pdf for .NET – C# tutoriál](/pdf/english/net/digital-signatures/load-signed-pdf-document-and-list-its-signatures-c-guide/)
 - [Jak převést velikost stránky PDF na A4 pomocí Aspose.PDF .NET | Průvodce manipulací s dokumenty](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

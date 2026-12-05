@@ -208,7 +208,6 @@ The file is a valid PDF/X‑4 document.
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [Загрузить PDF документ C# – Конвертировать в PDF/X‑4 с Aspose](/pdf/english/net/document-conversion/load-pdf-document-c-convert-to-pdf-x-4-with-aspose/)
-- [Загрузить подписанный PDF документ и перечислить его подписи с помощью Aspose.Pdf for .NET – Руководство C#](/pdf/english/net/digital-signatures/load-signed-pdf-document-and-list-its-signatures-c-guide/)
 - [Как изменить размер страницы PDF на A4 с помощью Aspose.PDF .NET | Руководство по манипуляции документами](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

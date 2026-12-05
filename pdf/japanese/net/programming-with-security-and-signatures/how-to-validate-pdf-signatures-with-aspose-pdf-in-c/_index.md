@@ -312,7 +312,6 @@ Happy coding, and keep your PDFs trustworthy!
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Aspose.Pdf for .NET を使用して署名済み PDF ドキュメントをロードし、署名を一覧表示する – C# チュートリアル](/pdf/english/net/digital-signatures/load-signed-pdf-document-and-list-its-signatures-c-guide/)
 - [Aspose.PDF .NET のマスタリング：PDF ファイルのデジタル署名を検証する方法](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [署名済み PDF を開く – デジタル署名の読み取り方法](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 

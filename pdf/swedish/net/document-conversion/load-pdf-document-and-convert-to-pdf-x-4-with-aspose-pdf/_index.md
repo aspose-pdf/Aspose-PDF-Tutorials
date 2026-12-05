@@ -208,7 +208,6 @@ Om käll‑PDF‑filen innehåller funktioner som inte stöds, kommer validering
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Ladda PDF-dokument C# – Konvertera till PDF/X‑4 med Aspose](/pdf/english/net/document-conversion/load-pdf-document-c-convert-to-pdf-x-4-with-aspose/)
-- [Ladda signerat PDF-dokument och lista dess signaturer med Aspose.Pdf för .NET – C#‑handledning](/pdf/english/net/digital-signatures/load-signed-pdf-document-and-list-its-signatures-c-guide/)
 - [Hur man konverterar PDF‑sidstorlek till A4 med Aspose.PDF .NET | Dokumentmanipuleringsguide](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

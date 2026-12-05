@@ -209,7 +209,6 @@ Ha a forrás PDF nem támogatott funkciókat tartalmaz, a validációs lépés j
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [PDF dokumentum betöltése C# – Konvertálás PDF/X‑4-re Aspose segítségével](/pdf/english/net/document-conversion/load-pdf-document-c-convert-to-pdf-x-4-with-aspose/)
-- [Aláírt PDF dokumentum betöltése és aláírásainak listázása Aspose.Pdf for .NET használatával – C# oktatóanyag](/pdf/english/net/digital-signatures/load-signed-pdf-document-and-list-its-signatures-c-guide/)
 - [Hogyan konvertáljuk a PDF oldalméretet A4-re Aspose.PDF .NET használatával | Dokumentumkezelési útmutató](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

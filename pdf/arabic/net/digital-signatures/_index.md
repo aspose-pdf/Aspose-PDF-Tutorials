@@ -52,7 +52,6 @@
 تعلم كيفية تحميل مستند PDF في C#، تحويله إلى صيغة PDF/X‑4 واستخراج قائمة التوقيعات المضمنة.
 ### [التحقق من توقيع PDF باستخدام Aspose – تحويل PDF إلى HTML](./validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 تعرّف على كيفية التحقق من توقيع PDF وتحويله إلى HTML باستخدام Aspose.
-### [تحميل مستند PDF موقع وعرض توقيعاته – دليل C#](./load-signed-pdf-document-and-list-its-signatures-c-guide/)
 تعرف على كيفية تحميل مستند PDF موقع واستخراج قائمة التوقيعات باستخدام Aspose.PDF في C#.
 ### [التحقق من توقيع PDF وإضافة مستطيل إلى PDF باستخدام Aspose](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 تعلم كيفية التحقق من توقيع PDF وإدراج شكل مستطيل في المستند باستخدام مكتبة Aspose.PDF لـ .NET.

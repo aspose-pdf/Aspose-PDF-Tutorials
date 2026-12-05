@@ -121,7 +121,6 @@ Learn how to load a PDF in C#, convert it to PDF/X‑4 format, and list its digi
 ### [Validate PDF signature with aspose – convert PDF to hTML](./validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 Learn how to validate a PDF signature using Aspose and convert the PDF to HTML in a single workflow.
 
-### [Load signed PDF document and list its signatures – C# guide](./load-signed-pdf-document-and-list-its-signatures-c-guide/)
 Learn how to load a signed PDF and enumerate its digital signatures using Aspose.PDF for .NET in C#.
 
 ### [verify pdf signature and add rectangle pdf with Aspose](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
