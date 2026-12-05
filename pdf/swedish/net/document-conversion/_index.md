@@ -104,7 +104,6 @@ Du lär dig hur du anger konverteringsinställningar, extraherar text och bilder
 | [Spara dokument som HTML – Komplett C#-guide för att exportera Word till HTML](./save-document-as-html-complete-c-guide-to-export-word-to-htm/) | Lär dig hur du sparar ett Word-dokument som HTML med Aspose.PDF för .NET i en komplett C#‑guide. |  
 | [Konvertera docx till pdf i C# – Komplett steg‑för‑steg‑guide](./convert-docx-to-pdf-in-c-complete-step-by-step-guide/) | Lär dig hur du konverterar DOCX-filer till PDF med Aspose.PDF för .NET i en komplett steg‑för‑steg‑guide för C#. |
 | [Spara dokument PDF – Hur man lägger till ellips & konverterar DOCX till PDF](./save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/) | Lär dig spara ett PDF-dokument, lägga till en ellips och konvertera DOCX-filer till PDF med Aspose.PDF för .NET. |
-| [Skapa HTML från PDF i C#](./create-html-from-pdf-in-c-complete-step-by-step-guide/) | Lär dig hur du skapar HTML från en PDF med Aspose.PDF för .NET i en komplett steg‑för‑steg‑guide. |
 | [Hur man ställer in ICC i Aspose PDF-konvertering – Komplett guide](./how-to-set-icc-in-aspose-pdf-conversion-complete-guide/) | Lär dig hur du konfigurerar ICC-profiler vid PDF‑konvertering med Aspose.PDF för .NET i denna kompletta guide. |
 | [Ladda PDF-dokument och konvertera till PDF/X‑4 med Aspose.PDF](./load-pdf-document-and-convert-to-pdf-x-4-with-aspose-pdf/) | Lär dig hur du laddar ett PDF-dokument och konverterar det till PDF/X‑4 med Aspose.PDF för .NET i en steg‑för‑steg‑guide. |
 
