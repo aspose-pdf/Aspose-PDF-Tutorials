@@ -100,7 +100,6 @@ Lär dig hur du verifierar PDF-signaturer i C# med en komplett guide för att va
 
 Lär dig hur du laddar en PDF, konverterar den till PDF/X‑4 och listar befintliga signaturer med Aspose.PDF för .NET i C#.
 
-### [Validera PDF-signatur med Aspose – Konvertera PDF till HTML](./validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 Lär dig hur du validerar PDF-signaturer och konverterar PDF till HTML med Aspose.PDF för .NET.
 
 Lär dig hur du laddar ett signerat PDF-dokument och listar alla dess signaturer med C# och Aspose.PDF för .NET.

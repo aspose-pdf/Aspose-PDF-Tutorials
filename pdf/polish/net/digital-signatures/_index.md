@@ -66,7 +66,6 @@ Dowiedz się, jak weryfikować podpisy PDF przy użyciu Aspose, zapewniając int
 Dowiedz się, jak sprawdzić ważność podpisu PDF przy użyciu Aspose.PDF w C#.
 
 Dowiedz się, jak wczytać dokument PDF w C#, przekonwertować go do formatu PDF/X‑4 oraz wyświetlić listę podpisów cyfrowych.
-### [Weryfikacja podpisu PDF za pomocą Aspose – konwersja PDF do HTML](./validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 Dowiedz się, jak zweryfikować podpis PDF i jednocześnie przekonwertować dokument do formatu HTML przy użyciu Aspose.PDF.
 ### [Jak zapisać PDF jako HTML i zweryfikować podpisy PDF](./how-to-save-pdf-as-html-and-validate-pdf-signatures/)
 Dowiedz się, jak konwertować plik PDF do HTML i jednocześnie weryfikować jego podpisy cyfrowe przy użyciu Aspose.PDF.

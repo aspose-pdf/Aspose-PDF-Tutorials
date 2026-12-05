@@ -221,7 +221,6 @@ class Program
 
 - [在 C# 中驗證 PDF 簽章 – 完整驗證數位簽章 PDF 指南](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [如何驗證 PDF – 使用 Aspose 驗證 PDF 簽章](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
-- [使用 Aspose 驗證 PDF 簽章 – 將 PDF 轉換為 HTML](/pdf/english/net/digital-signatures/validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
