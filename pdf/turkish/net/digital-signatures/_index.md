@@ -93,7 +93,6 @@ C# ve Aspose.PDF ile sertifika kullanarak PDF imzalama adımlarını öğrenin.
 ### [C# ile PDF İmzalama – Dijital İmzalar Eklemek İçin Tam Kılavuz](./how-to-sign-pdf-in-c-complete-guide-for-adding-digital-signa/)
 C# kullanarak PDF dosyalarına dijital imza eklemenin adım adım rehberi, kod örnekleri ve en iyi uygulamalar.
 
-### [C# ile PDF İmzasını Doğrulama – Tam Kılavuz](./validate-pdf-signature-in-c-complete-guide/)
 C# kullanarak PDF dosyalarındaki dijital imzaları doğrulamanın adım adım rehberi, kod örnekleri ve güvenli yöntemler.
 
 C# kullanarak imzalı PDF dosyasını nasıl yükleyeceğinizi ve içindeki tüm dijital imzaları nasıl listeleyeceğinizi öğrenin.

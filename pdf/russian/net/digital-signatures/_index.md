@@ -44,7 +44,6 @@
 
 ### [Проверка подписи PDF в C# – Полное пошаговое руководство](./how-to-verify-pdf-signature-in-c-complete-step-by-step-guide/)
 Подробное руководство по полной проверке подписи PDF в C# с Aspose.PDF, включая пошаговые инструкции и примеры кода.
-### [Проверка подписи PDF в C# – Полное руководство](./validate-pdf-signature-in-c-complete-guide/)
 Полное руководство по проверке цифровой подписи PDF в C# с Aspose.PDF.
 ### [Проверка подписи PDF в C# – Полное пошаговое руководство](./verify-pdf-signature-in-c-complete-step-by-step-guide/)
 Полное пошаговое руководство по проверке подписи PDF в C# с помощью Aspose.PDF.

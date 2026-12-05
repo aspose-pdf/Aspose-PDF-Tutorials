@@ -84,7 +84,6 @@ Lär dig hur du hämtar signaturnamn från PDF-filer med C# och Aspose.PDF för 
 ### [Validera PDF-digital signatur i C# – Komplett Aspose.PDF-guide](./validate-pdf-digital-signature-in-c-complete-aspose-pdf-guid/)
 Lär dig hur du validerar digitala PDF-signaturer i C# med en komplett Aspose.PDF-guide.
 
-### [Validera PDF-signatur i C# – Komplett guide](./validate-pdf-signature-in-c-complete-guide/)
 Lär dig hur du validerar PDF-signaturer i C# med en komplett steg-för-steg-guide.
 
 ### [Hur man signerar PDF i C# – Komplett guide för att lägga till digitala signaturer](./how-to-sign-pdf-in-c-complete-guide-for-adding-digital-signa/)
