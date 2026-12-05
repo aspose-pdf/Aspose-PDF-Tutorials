@@ -224,7 +224,6 @@ Signature 0 compromised: False
 
 - [Πώς να εξάγετε πληροφορίες υπογραφής PDF χρησιμοποιώντας το Aspose.PDF .NET: Οδηγός βήμα-βήμα](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Έλεγχος PDF για υπογραφές – Πώς να καταγράψετε τις υπογραφές σε C# με το Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-- [Πώς να επαληθεύσετε την υπογραφή PDF σε C# – Πλήρης οδηγός βήμα-βήμα](/pdf/english/net/digital-signatures/how-to-verify-pdf-signature-in-c-complete-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
