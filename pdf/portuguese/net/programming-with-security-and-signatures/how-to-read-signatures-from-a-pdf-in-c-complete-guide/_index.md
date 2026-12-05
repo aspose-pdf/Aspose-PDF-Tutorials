@@ -243,7 +243,6 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 
 - [Como Verificar Assinaturas PDF Usando Aspose.PDF para .NET: Um Guia Abrangente](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [Como Extrair Informações de Assinatura PDF Usando Aspose.PDF .NET: Um Guia Passo a Passo](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [Carregar Documento PDF C# – Converter para PDF/X‑4 & Listar Assinaturas](/pdf/english/net/digital-signatures/load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

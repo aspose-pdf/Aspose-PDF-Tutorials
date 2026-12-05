@@ -220,7 +220,6 @@ Tem mais perguntas sobre conversão de PDF, ou encontrou um caso de borda que n�
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Como Converter PDFs para PDF/X-4 Usando Aspose.PDF for .NET: Guia Passo a Passo](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
-- [Carregar Documento PDF C# – Converter para PDF/X‑4 & Listar Assinaturas](/pdf/english/net/digital-signatures/load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 - [Como Converter Páginas PDF em Imagens Usando Aspose.PDF for .NET (Guia Passo a Passo)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

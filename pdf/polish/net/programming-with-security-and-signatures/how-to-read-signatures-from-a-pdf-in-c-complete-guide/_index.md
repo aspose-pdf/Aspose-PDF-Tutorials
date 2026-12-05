@@ -244,7 +244,6 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Jak zweryfikować podpisy PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [Jak wyodrębnić informacje o podpisie PDF przy użyciu Aspose.PDF .NET: Przewodnik krok po kroku](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [Ładowanie dokumentu PDF C# – Konwersja do PDF/X‑4 i lista podpisów](/pdf/english/net/digital-signatures/load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

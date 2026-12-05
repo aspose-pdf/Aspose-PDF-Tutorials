@@ -220,7 +220,6 @@ Ahora sabes cómo **cargar documento pdf**, configurar los ajustes correctos par
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Cómo convertir PDFs a PDF/X-4 usando Aspose.PDF for .NET: Guía paso a paso](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
-- [Cargar documento PDF C# – Convertir a PDF/X‑4 y listar firmas](/pdf/english/net/digital-signatures/load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 - [Cómo convertir páginas PDF a imágenes usando Aspose.PDF for .NET (Guía paso a paso)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

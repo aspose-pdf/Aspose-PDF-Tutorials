@@ -317,7 +317,6 @@ class SignatureExtractor
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Φόρτωση PDF Εγγράφου C# – Μετατροπή σε PDF/X‑4 & Λίστα Υπογραφών](/pdf/english/net/digital-signatures/load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 - [Πώς να Επαληθεύσετε τις Υπογραφές PDF Χρησιμοποιώντας το Aspose.PDF για .NET: Ένας Πλήρης Οδηγός](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [Πώς να Αφαιρέσετε τις Ψηφιακές Υπογραφές PDF Χρησιμοποιώντας το Aspose.PDF .NET | Πλήρης Οδηγός](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
 

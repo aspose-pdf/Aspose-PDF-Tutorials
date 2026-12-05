@@ -244,7 +244,6 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Wie man PDF‑Signaturen mit Aspose.PDF für .NET verifiziert: Ein umfassender Leitfaden](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [Wie man PDF‑Signaturinformationen mit Aspose.PDF .NET extrahiert: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [PDF‑Dokument in C# laden – Konvertieren zu PDF/X‑4 & Signaturen auflisten](/pdf/english/net/digital-signatures/load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
