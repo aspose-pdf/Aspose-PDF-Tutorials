@@ -79,7 +79,6 @@ C# ve Aspose.PDF kullanarak PDF dosyalarındaki dijital imzaları nasıl kontrol
 ### [PDF'den İmzaları Çıkarma – Tam C# Kılavuzu](./how-to-extract-signer-from-pdf-complete-c-guide/)
 C# kullanarak PDF dosyasından imzalayan bilgilerini nasıl çıkaracağınızı adım adım öğrenin.
 
-### [C# ile PDF İmza Adlarını Alın – Tam Programlama Kılavuzu](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
 C# kullanarak PDF dosyalarındaki imza adlarını nasıl alacağınızı adım adım gösteren kapsamlı bir rehber.
 
 C# kullanarak PDF dosyalarındaki dijital imzaları nasıl doğrulayacağınızı adım adım gösteren kapsamlı bir rehber.
