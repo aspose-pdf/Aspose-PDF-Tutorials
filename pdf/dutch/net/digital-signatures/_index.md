@@ -94,7 +94,6 @@ Leer hoe u een ondertekend PDF-document laadt en alle bijbehorende handtekeninge
 Leer hoe u een PDF-handtekening verifieert en een rechthoek toevoegt met Aspose.PDF in .NET.
 Leer hoe u PDF-bestanden exporteert naar HTML en de digitale handtekening controleert met Aspose.PDF voor .NET.
 Leer hoe u digitale handtekeningen in PDF's kunt verifiëren met Aspose.Pdf in C#.
-### [PDF-handtekening tutorial – PDF-handtekeningen verifiëren in C# met Aspose.Pdf](./pdf-signature-tutorial-verify-pdf-signatures-in-c-with-aspos/)
 
 Leer hoe u alle handtekeningen uit een PDF-document kunt halen met Aspose.Pdf in een stapsgewijze handleiding.
 

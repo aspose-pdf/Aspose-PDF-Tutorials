@@ -102,7 +102,6 @@ Pelajari cara memuat dokumen PDF yang telah ditandatangani dan menampilkan semua
 Pelajari cara memverifikasi tanda tangan PDF dan menambahkan bentuk persegi panjang ke dokumen menggunakan Aspose.PDF untuk .NET.
 Pelajari cara mengekspor PDF ke HTML dan memvalidasi tanda tangan PDF menggunakan Aspose.PDF untuk .NET.
 Pelajari cara memverifikasi tanda tangan digital dalam file PDF menggunakan Aspose.Pdf dengan contoh kode C#.
-### [Tutorial Tanda Tangan PDF – Verifikasi Tanda Tangan PDF di C# dengan Aspose.Pdf](./pdf-signature-tutorial-verify-pdf-signatures-in-c-with-aspos/)
 Pelajari cara memverifikasi tanda tangan PDF menggunakan C# dan Aspose.Pdf, memastikan integritas dokumen dengan contoh kode lengkap.
 
 ### [Cara Memvalidasi Tanda Tangan PDF dan Menambahkan Penomoran Bates ke PDF](./how-to-validate-pdf-signature-and-add-bates-numbering-to-pdf/)

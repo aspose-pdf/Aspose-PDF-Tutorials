@@ -89,7 +89,6 @@ Apprenez à charger un PDF signé et à répertorier toutes ses signatures à l'
 Apprenez à vérifier une signature PDF et à dessiner un rectangle autour de la zone signée à l'aide d'Aspose.PDF pour .NET.
 Apprenez à convertir un PDF en HTML puis à vérifier sa signature numérique à l'aide d'Aspose.PDF pour .NET.
 Apprenez à vérifier les signatures numériques dans les fichiers PDF en utilisant Aspose.Pdf avec C#.
-### [Tutoriel de signature PDF – Vérifier les signatures PDF en C# avec Aspose.Pdf](./pdf-signature-tutorial-verify-pdf-signatures-in-c-with-aspos/)
 Apprenez à vérifier les signatures PDF en C# avec Aspose.Pdf grâce à un guide pratique.
 
 Découvrez comment extraire les signatures d'un PDF avec Aspose.PDF. Ce guide complet couvre les étapes de récupération et d'analyse des signatures.
