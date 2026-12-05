@@ -127,7 +127,6 @@ Naučte se, jak získat seznam digitálních podpisů z PDF souboru v C# pomocí
 Naučte se, jak ověřit podpisy PDF pomocí Aspose.PDF v C#.
 Naučte se, jak ověřit platnost podpisu PDF v C# pomocí Aspose.PDF.
 
-### [Jak uložit PDF jako HTML a ověřit podpisy PDF](./how-to-save-pdf-as-html-and-validate-pdf-signatures/)
 Naučte se, jak uložit PDF jako HTML a ověřit digitální podpisy PDF pomocí Aspose.PDF pro .NET.
 
 ## Další zdroje

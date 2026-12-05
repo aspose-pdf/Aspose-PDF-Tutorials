@@ -131,7 +131,6 @@ Apprenez à valider la signature d'un PDF en C# avec Aspose.PDF, étape par éta
 ### [Comment obtenir les signatures d'un document Word en C#](./how-to-get-signatures-from-a-word-document-in-c/)
 Un guide complet pour extraire les signatures d'un document Word en C# avec Aspose.
 
-### [Comment enregistrer un PDF en HTML et valider les signatures PDF](./how-to-save-pdf-as-html-and-validate-pdf-signatures/)
 Apprenez à convertir un PDF en HTML puis à valider ses signatures numériques avec Aspose.PDF pour .NET.
 
 ## Ressources supplémentaires

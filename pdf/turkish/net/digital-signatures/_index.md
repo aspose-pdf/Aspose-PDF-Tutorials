@@ -129,7 +129,6 @@ C# kullanarak PDF'den imzaları çıkarmayı adım adım öğrenin.
 ### [C# ile Word Belgesinden İmzaları Nasıl Alırsınız](./how-to-get-signatures-from-a-word-document-in-c/)
 C# kullanarak bir Word belgesinden dijital imzaları nasıl çıkaracağınızı öğrenin.
 
-### [PDF'yi HTML olarak kaydetme ve PDF imzalarını doğrulama](./how-to-save-pdf-as-html-and-validate-pdf-signatures/)
 PDF dosyasını HTML'ye dönüştürüp, dijital imzalarını nasıl doğrulayacağınızı öğrenin.
 
 ## Ek Kaynaklar
