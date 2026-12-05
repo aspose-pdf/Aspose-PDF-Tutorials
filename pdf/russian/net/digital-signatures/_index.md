@@ -100,7 +100,6 @@
 
 ### [Как проверить подписи PDF с помощью Aspose.PDF](./how-to-verify-pdf-signatures-with-aspose-pdf/)
 
-### [Извлечение подписей из PDF с Aspose.Pdf – Полное руководство](./extract-signatures-from-pdf-with-aspose-pdf-complete-guide/)
 Подробное руководство по извлечению всех подписей из PDF‑документов с использованием Aspose.Pdf.
 
 ### [Как извлечь подписи из PDF в C# – пошаговое руководство](./how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)

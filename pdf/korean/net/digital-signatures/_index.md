@@ -98,7 +98,6 @@ Aspose.PDF를 활용해 PDF를 HTML로 변환하고 서명을 검증하는 단�
 
 ### [Aspose.Pdf를 사용한 PDF 서명 검증 방법 – C# 가이드](./how-to-verify-signature-in-pdf-with-aspose-pdf-c-guide/)
 Aspose.Pdf를 사용하여 PDF 파일의 디지털 서명을 검증하는 방법을 단계별로 안내합니다.
-### [Aspose.Pdf를 사용한 PDF 서명 추출 – 완전 가이드](./extract-signatures-from-pdf-with-aspose-pdf-complete-guide/)
 Aspose.Pdf를 활용해 PDF 파일에서 디지털 서명을 추출하는 방법을 단계별로 안내합니다.
 
 ### [C#에서 PDF 서명을 추출하는 방법 – 단계별 가이드](./how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)

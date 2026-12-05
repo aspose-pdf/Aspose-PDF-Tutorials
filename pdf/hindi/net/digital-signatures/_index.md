@@ -49,7 +49,6 @@ C# और Aspose.PDF का उपयोग करके PDF हस्ताक�
 ### [C# में PDF हस्ताक्षर सत्यापित करें – चरण‑दर‑चरण गाइड](./validate-pdf-signature-in-c-step-by-step-guide/)
 C# का उपयोग करके PDF हस्ताक्षर को सत्यापित करने की विस्तृत प्रक्रिया सीखें।
 
-### [Aspose.PDF के साथ PDF से हस्ताक्षर निकालें – पूर्ण गाइड](./extract-signatures-from-pdf-with-aspose-pdf-complete-guide/)
 Aspose.PDF का उपयोग करके PDF फ़ाइलों से सभी डिजिटल हस्ताक्षर निकालने की पूरी प्रक्रिया सीखें।
 
 ### [C# में PDF से हस्ताक्षर निकालने का तरीका – चरण-दर-चरण गाइड](./how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
