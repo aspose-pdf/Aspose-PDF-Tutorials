@@ -120,7 +120,6 @@ Aspose.PDF का उपयोग करके PDF हस्ताक्षर �
 ### [C# में PDF हस्ताक्षर सत्यापित करें – चरण‑दर‑चरण गाइड](./verify-pdf-signature-in-c-step-by-step-guide/)
 C# का उपयोग करके PDF हस्ताक्षर को सत्यापित करने की विस्तृत प्रक्रिया सीखें।
 
-### [Aspose.PDF के साथ PDF को मान्य कैसे करें – C# में PDF हस्ताक्षर वैधता जांचें](./how-to-validate-pdf-with-aspose-pdf-check-pdf-signature-vali/)
 ### [C# में Word दस्तावेज़ से हस्ताक्षर प्राप्त करें](./how-to-get-signatures-from-a-word-document-in-c/)
 C# का उपयोग करके Word दस्तावेज़ में डिजिटल हस्ताक्षर निकालने की प्रक्रिया सीखें।
 

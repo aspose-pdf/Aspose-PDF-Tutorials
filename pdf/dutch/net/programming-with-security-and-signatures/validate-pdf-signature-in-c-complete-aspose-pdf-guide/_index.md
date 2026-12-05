@@ -260,7 +260,6 @@ Door deze uitbreidingen onder de knie te krijgen, transformeer je een simpel val
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies te beheersen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to validate PDF with Aspose.PDF – check pdf signature validity in C#](/pdf/english/net/digital-signatures/how-to-validate-pdf-with-aspose-pdf-check-pdf-signature-vali/)
 - [Validate PDF Digital Signature in C# with Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/validate-pdf-digital-signature-in-c-with-aspose-pdf/)
 - [pdf signature tutorial: validate a PDF digital signature with Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/pdf-signature-tutorial-validate-a-pdf-digital-signature-with/)
 
