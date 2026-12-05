@@ -73,7 +73,6 @@
 ### [كيفية توقيع ملف PDF في C# – دليل شامل لإضافة التوقيعات الرقمية](./how-to-sign-pdf-in-c-complete-guide-for-adding-digital-signa/)
 دليل خطوة بخطوة لتوقيع ملفات PDF باستخدام C# وإضافة توقيعات رقمية آمنة.
 
-### [كيفية توقيع ملف PDF باستخدام شهادة – دليل كامل بلغة C#](./how-to-sign-pdf-using-certificate-complete-c-guide/)
 دليل شامل يوضح كيفية توقيع ملفات PDF باستخدام شهادة رقمية في C# مع أمثلة عملية.
 ### [كيفية توقيع PDF في C# – دليل شامل مع Aspose](./how-to-sign-pdf-in-c-complete-guide-with-aspose/)
 
