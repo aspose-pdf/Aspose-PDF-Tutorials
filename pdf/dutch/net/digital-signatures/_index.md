@@ -76,7 +76,6 @@ Leer hoe u met C# alle handtekeningnamen uit een PDF kunt ophalen en verwerken.
 Leer hoe u digitale handtekeningen in PDF's valideert met C# en Aspose.PDF voor .NET in een uitgebreide stap‑voor‑stap gids.
 ### [PDF-handtekening valideren in C# – Complete gids](./validate-pdf-signature-in-c-complete-guide/)
 Leer hoe u PDF-handtekeningen valideert met C# en Aspose.PDF in een volledige stap‑voor‑stap gids.
-### [PDF digitale handtekening verifiëren – volledige gids met Aspose.PDF](./verify-pdf-digital-signature-full-guide-with-aspose-pdf/)
 Leer hoe u digitale handtekeningen in PDF's kunt verifiëren met een volledige gids en Aspose.PDF.
 Leer hoe u een handtekening in een PDF controleert met Aspose.PDF in een volledige stap‑voor‑stap gids.
 ### [PDF-handtekening verifiëren in C# – Complete stap‑voor‑stap gids](./verify-pdf-signature-in-c-complete-step-by-step-guide/)

@@ -27,7 +27,6 @@
 ### [كيفية تنفيذ التوقيعات الرقمية في .NET باستخدام Aspose.PDF: دليل شامل](./implement-pdf-signatures-dotnet-aspose-pdf-guide/)
 ### [كيفية إزالة التوقيعات الرقمية من ملفات PDF باستخدام Aspose.PDF .NET | دليل شامل](./remove-pdf-digital-signatures-aspose-pdf-net/)
 ### [كيفية التحقق من توقيعات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل](./verify-pdf-signatures-aspose-pdf-net/)
-### [التحقق من التوقيع الرقمي لملف PDF – دليل كامل مع Aspose.PDF](./verify-pdf-digital-signature-full-guide-with-aspose-pdf/)
 دليل شامل يشرح كيفية التحقق من صحة التوقيع الرقمي لملفات PDF باستخدام Aspose.PDF في .NET
 ### [إتقان التوقيع والتحقق من ملفات PDF باستخدام Aspose.PDF .NET](./mastering-aspose-pdf-net-sign-verify-smart-card-certificates/)
 برنامج تعليمي لبرمجة Aspose.PDF Net
