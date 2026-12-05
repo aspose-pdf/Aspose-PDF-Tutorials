@@ -24,7 +24,6 @@ Imparerai come specificare le impostazioni di conversione, estrarre testo e imma
 | [Aggiungi allegato al PDFA](./add-attachment-to-pdfa/) | Scopri come aggiungere allegati a un documento PDF/A utilizzando Aspose.PDF per .NET con questa guida dettagliata.  |
 | [File CGM in PDF](./cgm-to-pdf/) | Scopri come convertire i file CGM in PDF utilizzando Aspose.PDF per .NET con questa guida passo passo. Perfetta sia per sviluppatori che per designer. |  
 | [Da EPUB a PDF](./epub-to-pdf/) Scopri come convertire EPUB in PDF utilizzando Aspose.PDF per .NET con questa guida passo passo. Facile, efficiente e perfetta per tutti gli utenti. |
-| [Crea elemento span e aggiungilo alla pagina – Converti DOCX in PDF](./create-span-element-and-add-to-page-convert-docx-to-pdf/) | Scopri come creare un elemento span e aggiungerlo a una pagina durante la conversione di DOCX in PDF con Aspose.PDF per .NET. |
 | [Ottieni le dimensioni SVG](./get-svg-dimensions/) | Scopri come usare Aspose.PDF per .NET per convertire file SVG in PDF con questa guida passo passo. Perfetto per gli sviluppatori che desiderano manipolare i PDF. |
 | [HTML in PDF](./html-to-pdf/) | Scopri come convertire HTML in PDF utilizzando Aspose.PDF per .NET con questa guida completa passo dopo passo. |
 | [Crea HTML da Word – Guida completa per convertire DOCX in HTML](./create-html-from-word-complete-guide-to-convert-docx-to-html/) | Scopri come trasformare file DOCX in HTML con Aspose.PDF per .NET, passo passo e con esempi di codice. |

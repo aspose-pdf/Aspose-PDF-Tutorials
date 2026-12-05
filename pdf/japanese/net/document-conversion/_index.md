@@ -33,7 +33,6 @@ Aspose.PDF の .NET 向けドキュメント変換チュートリアルでは、
 | [PCLからPDFへ](./pcl-to-pdf/) Aspose.PDF for .NET を使用してPCLファイルをPDFに変換する方法を、ステップバイステップで解説するガイドです。開発者にも企業にも最適です。 |  
 | [PDFAからPDFへ](./pdfa-to-pdf/) この包括的なステップバイステップ ガイドでは、Aspose.PDF for .NET を使用して PDF/A を PDF に変換する方法を学習します。 |  
 | [PDFからDOCへ](./pdf-to-doc/) Aspose.PDF for .NET を使用してPDFをDOCに変換する方法を、この包括的なガイドで学びましょう。ステップバイステップの説明とヒントも含まれています。 |  
-| [スパン要素を作成してページに追加 – DOCX を PDF に変換](./create-span-element-and-add-to-page-convert-docx-to-pdf/) Aspose.PDF for .NET を使用して、DOCX ファイルからスパン要素を作成し、PDF に変換する手順をステップバイステップで解説します。 |  
 | [PDFからEPUBへ](./pdf-to-epub/) Aspose.PDF for .NET を使用してPDFをEPUBに変換する方法をステップバイステップで解説するチュートリアルです。開発者やコンテンツ作成者に最適です。 |  
 | [PDFからHTMLへ](./pdf-to-html/) Aspose.PDF for .NET を使用してPDFをHTMLに変換する方法をステップバイステップで解説します。開発者やコンテンツ作成者に最適です。 |
 | [Aspose.PDFでPDFをHTMLに保存 – ステップバイステップ C# ガイド](./save-pdf-as-html-with-aspose-pdf-step-by-step-c-guide/) Aspose.PDF for .NET を使用して、PDF を HTML に変換し保存する方法をステップバイステップで解説します。 |
