@@ -95,7 +95,6 @@
 | [C#에서 DOCX를 HTML로 변환하는 완전 가이드](./convert-docx-to-html-in-c-complete-guide/) | Aspose.PDF for .NET을 사용하여 C#에서 DOCX 파일을 HTML로 변환하는 단계별 가이드를 제공합니다. |  
 | [Aspose.Pdf로 PDF 이미지 만들기 – 단계별 가이드](./create-pdf-image-with-aspose-pdf-step-by-step-guide/) | Aspose.PDF를 사용하여 PDF에 이미지를 삽입하고 생성하는 방법을 단계별로 안내합니다. |
 | [Aspose로 PDF 변환하기 – 완전 단계별 가이드](./how-to-convert-pdf-with-aspose-complete-step-by-step-guide/) | Aspose.PDF for .NET을 활용해 PDF를 변환하는 완전한 단계별 가이드를 제공합니다. |
-| [Aspose PDF 변환: C#에서 PDF를 PDF/X‑4로 변환](./aspose-pdf-conversion-convert-pdf-to-pdf-x-4-in-c/) | Aspose.PDF for .NET을 사용하여 PDF를 PDF/X‑4 형식으로 변환하는 단계별 가이드를 확인하세요. |  
 | [c# PDF 변환 튜토리얼 – PDF를 PDF/X-4로 변환](./c-pdf-conversion-tutorial-convert-pdf-to-pdf-x-4/) | Aspose.PDF for .NET을 사용하여 PDF 파일을 PDF/X-4 형식으로 변환하는 단계별 가이드입니다. |  
 | [PDF를 HTML로 저장 – 벡터 유지 및 래스터화 비활성화](./save-pdf-as-html-keep-vectors-disable-rasterization/) | Aspose.PDF for .NET을 사용하여 PDF를 HTML로 저장하면서 벡터를 유지하고 래스터화를 비활성화하는 방법을 단계별로 안내합니다. |  
 | [C#에서 PDF를 HTML로 만들기 – 완전 단계별 가이드](./create-html-from-pdf-in-c-complete-step-by-step-guide/) | Aspose.PDF for .NET을 사용하여 PDF 파일을 HTML로 변환하는 방법을 단계별 가이드로 알아보세요. |  
