@@ -128,7 +128,6 @@ Apprenez à valider les signatures numériques des fichiers PDF avec Aspose.PDF,
 
 Apprenez à vérifier la signature numérique d'un PDF avec Aspose.PDF grâce à ce guide complet.
 
-### [Valider la signature PDF et lister les signatures PDF avec Aspose.PDF – Guide complet](./validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)
 Apprenez à valider une signature PDF et à répertorier toutes les signatures présentes à l'aide d'Aspose.PDF pour .NET.
 
 Apprenez à valider la signature d'un PDF en C# avec Aspose.PDF, étape par étape.

@@ -250,7 +250,6 @@ En suivant ce guide, vous savez maintenant comment **valider une signature numé
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos projets.
 
 - [Comment utiliser OCSP pour valider une signature numérique PDF en C#](/pdf/english/net/programming-with-security-and-signatures/how-to-use-ocsp-to-validate-pdf-digital-signature-in-c/)
-- [Valider une signature PDF et lister les signatures PDF avec Aspose.PDF – Guide complet](/pdf/english/net/digital-signatures/validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)
 - [Créer et signer un PDF avec une signature numérique personnalisée en C# en utilisant Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/save-signed-pdf-with-a-custom-digital-signature-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

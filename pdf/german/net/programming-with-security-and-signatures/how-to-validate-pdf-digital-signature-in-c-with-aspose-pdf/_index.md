@@ -250,7 +250,6 @@ Durch das Befolgen dieser Anleitung wissen Sie jetzt, wie Sie **PDF‑Digitale S
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man OCSP verwendet, um digitale PDF‑Signatur in C# zu validieren](/pdf/english/net/programming-with-security-and-signatures/how-to-use-ocsp-to-validate-pdf-digital-signature-in-c/)
-- [PDF‑Signatur validieren und PDF‑Signaturen auflisten mit Aspose.PDF – Komplett‑Leitfaden](/pdf/english/net/digital-signatures/validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)
 - [PDF mit einer benutzerdefinierten digitalen Signatur in C# erstellen und signieren mit Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/save-signed-pdf-with-a-custom-digital-signature-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

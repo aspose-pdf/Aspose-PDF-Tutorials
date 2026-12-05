@@ -120,7 +120,6 @@ Aspose.PDF Net 程式碼教學
 
 了解如何使用 Aspose.PDF 在 PDF 中檢查簽章的完整步驟與程式碼示例。
 
-### [使用 Aspose.PDF 驗證 PDF 簽章並列出 PDF 簽章 – 完整指南](./validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)
 了解如何使用 Aspose.PDF 驗證 PDF 簽章並列出所有簽章，提供完整步驟與範例程式碼。
 
 本指南說明如何使用 C# 透過 Aspose.PDF 從 PDF 檔案中提取數位簽章，提供完整程式碼範例。
