@@ -134,7 +134,6 @@ Aspose.PDF ile PDF dosyalarındaki imzaları kontrol etmeyi adım adım öğreni
 ### [Aspose.PDF ile PDF İmzasını Doğrulama ve PDF İmzalarını Listeleme – Tam Kılavuz](./validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)
 
 C# kullanarak PDF'den imzaları çıkarmayı adım adım öğrenin.
-### [Aspose.PDF ile PDF İmzalarını Doğrulama](./how-to-verify-pdf-signatures-with-aspose-pdf/)
 ### [C# ile Word Belgesinden İmzaları Nasıl Alırsınız](./how-to-get-signatures-from-a-word-document-in-c/)
 C# kullanarak bir Word belgesinden dijital imzaları nasıl çıkaracağınızı öğrenin.
 
