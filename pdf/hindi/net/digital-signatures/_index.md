@@ -59,7 +59,6 @@ C# और Aspose.PDF का उपयोग करके PDF फ़ाइलो�
 जानें कि Aspose.PDF .NET का उपयोग करके PDF से डिजिटल हस्ताक्षरों को कुशलतापूर्वक कैसे हटाया जाए। यह व्यापक गाइड चरण-दर-चरण निर्देशों के साथ एकल और एकाधिक हस्ताक्षर हटाने को कवर करता है।
 
 ### [.NET के लिए Aspose.PDF का उपयोग करके PDF हस्ताक्षरों को कैसे सत्यापित करें: एक व्यापक गाइड](./verify-pdf-signatures-aspose-pdf-net/)
-### [Aspose.PDF के साथ PDF हस्ताक्षर कैसे सत्यापित करें](./how-to-verify-pdf-signatures-with-aspose-pdf/)
 
 ### [Aspose.PDF .NET के साथ PDF हस्ताक्षर और सत्यापन में महारत हासिल करें](./mastering-aspose-pdf-net-sign-verify-smart-card-certificates/)
 ### [Aspose.PDF .NET में महारत हासिल करना: PDF फ़ाइलों में डिजिटल हस्ताक्षरों को कैसे सत्यापित करें](./aspose-pdf-net-verify-digital-signature/)

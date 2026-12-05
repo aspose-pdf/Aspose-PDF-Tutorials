@@ -128,7 +128,6 @@ Scopri come verificare la firma digitale di un PDF utilizzando Aspose.PDF con un
 Scopri come convalidare le firme PDF e elencare tutte le firme presenti usando Aspose.PDF per .NET.
 
 Scopri come estrarre le firme da un PDF in C# con una guida passo‑passo.
-### [Come verificare le firme PDF con Aspose.PDF](./how-to-verify-pdf-signatures-with-aspose-pdf/)
 Scopri come verificare le firme PDF con Aspose.PDF, passo dopo passo, per garantire l'integrità dei documenti.
 Scopri come verificare la validità delle firme PDF in C# utilizzando Aspose.PDF.
 ### [Come ottenere le firme da un documento Word in C#](./how-to-get-signatures-from-a-word-document-in-c/)

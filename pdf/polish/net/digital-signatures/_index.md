@@ -131,7 +131,6 @@ Poznaj kompletny przewodnik krok po kroku, jak zweryfikować podpis PDF w C# prz
 Dowiedz się, jak zweryfikować podpis PDF oraz wyświetlić listę podpisów w dokumencie przy użyciu Aspose.PDF dla .NET.
 
 Dowiedz się, jak pobrać podpisy z pliku PDF przy użyciu C# i Aspose.PDF.
-### [Jak zweryfikować podpisy PDF przy użyciu Aspose.PDF](./how-to-verify-pdf-signatures-with-aspose-pdf/)
 Dowiedz się, jak zweryfikować podpisy PDF przy użyciu Aspose.PDF.
 ### [Jak uzyskać podpisy z dokumentu Word w C#](./how-to-get-signatures-from-a-word-document-in-c/)
 Dowiedz się, jak pobrać podpisy z dokumentu Word przy użyciu Aspose.Words w C#.

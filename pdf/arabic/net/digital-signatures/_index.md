@@ -91,7 +91,6 @@
 
 تعلم كيفية استخراج جميع التوقيعات من ملفات PDF باستخدام C# خطوة بخطوة.
 
-### [كيفية التحقق من توقيعات PDF باستخدام Aspose.PDF](./how-to-verify-pdf-signatures-with-aspose-pdf/)
 دليل شامل للتحقق من صحة توقيعات PDF باستخدام Aspose.PDF.
 دليل شامل للتحقق من صحة توقيع PDF باستخدام C# و Aspose.PDF.
 ### [كيفية الحصول على التوقيعات من مستند Word في C#](./how-to-get-signatures-from-a-word-document-in-c/)
