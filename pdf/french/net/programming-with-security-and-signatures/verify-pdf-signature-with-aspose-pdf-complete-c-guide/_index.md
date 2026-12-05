@@ -252,7 +252,6 @@ Des questions sur un cas particulier, ou vous souhaitez voir comment **verify di
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment vérifier PDF – Valider la signature PDF avec Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [Aspose Pdf Net Vérifier la signature numérique](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Aspose Pdf Net Vérifier la signature numérique](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

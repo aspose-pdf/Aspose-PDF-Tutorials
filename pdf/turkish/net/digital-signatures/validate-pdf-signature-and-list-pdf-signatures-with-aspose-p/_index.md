@@ -252,7 +252,6 @@ Sorularınız mı var ya da ilginç bir kullanım senaryosu paylaşmak mı istiy
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [PDF'yi Doğrulama – Aspose ile PDF İmzasını Doğrulama](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [Aspose.PDF .NET Kullanarak PDF İmza Bilgilerini Çıkarma – Adım Adım Kılavuz](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Aspose.PDF for .NET ile PDF İmza Alanlarından Görüntü Çıkarma – Adım Adım Kılavuz](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 

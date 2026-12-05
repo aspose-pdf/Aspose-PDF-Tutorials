@@ -241,7 +241,6 @@ We hebben zojuist behandeld hoe je **PDF digitale handtekening valideert** met A
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [How to Verify PDF – Validate PDF Signature with Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [Validate PDF Signature with Aspose – Convert PDF to HTML](/pdf/english/net/digital-signatures/validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

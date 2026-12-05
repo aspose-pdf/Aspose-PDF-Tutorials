@@ -234,7 +234,6 @@ Jeśli potrzebujesz **list PDF signatures** w interfejsie użytkownika, po prost
 
 Inne powiązane tematy, które możesz zbadać dalej:
 
-- [Jak zweryfikować PDF – Walidacja podpisu PDF przy użyciu Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [Jak wyodrębnić informacje o podpisie PDF przy użyciu Aspose.PDF .NET: Przewodnik krok po kroku](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Jak wyodrębnić obrazy z pól podpisu PDF przy użyciu Aspose.PDF dla .NET: Przewodnik krok po kroku](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 

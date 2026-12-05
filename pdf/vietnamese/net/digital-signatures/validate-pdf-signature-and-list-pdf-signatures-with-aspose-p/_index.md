@@ -256,7 +256,6 @@ Có câu hỏi hoặc muốn chia sẻ trường hợp sử dụng thú vị? Đ
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ cùng giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Xác Thực PDF – Xác Thực Chữ Ký PDF với Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [Cách Trích Xuất Thông Tin Chữ Ký PDF Sử Dụng Aspose.PDF .NET: Hướng Dẫn Từng Bước](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Cách Trích Xuất Hình Ảnh Từ Trường Chữ Ký PDF Sử Dụng Aspose.PDF cho .NET: Hướng Dẫn Từng Bước](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 

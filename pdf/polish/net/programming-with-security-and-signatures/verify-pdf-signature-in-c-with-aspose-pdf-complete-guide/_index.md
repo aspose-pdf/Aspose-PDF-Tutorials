@@ -252,7 +252,6 @@ Kolejne kroki, które możesz rozważyć:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zweryfikować PDF – Walidacja podpisu PDF przy użyciu Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [zweryfikuj podpis PDF w C# – Kompletny przewodnik do walidacji cyfrowego podpisu PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net weryfikacja cyfrowego podpisu](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

@@ -253,7 +253,6 @@ UI に **list PDF signatures** を表示したい場合は、`SignatureInfo` オ
 
 以下のチュートリアルは、本ガイドで示した手法を基に、さらに関連するトピックを深掘りできる内容です。各リソースは完全なコード例とステップバイステップの解説を含んでおり、API の追加機能習得や代替実装アプローチの検証に役立ちます。
 
-- [How to Verify PDF – Validate PDF Signature with Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [How to Extract Images from PDF Signature Fields using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 

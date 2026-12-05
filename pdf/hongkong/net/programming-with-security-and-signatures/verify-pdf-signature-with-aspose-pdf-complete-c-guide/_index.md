@@ -249,7 +249,6 @@ Signature2 – valid? True
 
 以下教學與本指南的技術緊密相關，提供完整可執行的程式碼範例與逐步說明，助你進一步掌握 API 功能並探索其他實作方式。
 
-- [How to Verify PDF – Validate PDF Signature with Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [Aspose Pdf Net Verify Digital Signature](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Aspose Pdf Net Verify Digital Signature](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

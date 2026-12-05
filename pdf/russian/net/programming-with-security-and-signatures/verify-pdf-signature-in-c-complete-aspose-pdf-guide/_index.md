@@ -219,7 +219,6 @@ Console.WriteLine($"Certificate thumbprint: {verificationInfo.Certificate.Thumbp
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как проверить PDF – Валидация подписи PDF с Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [Проверка подписи PDF в C# – Полное руководство по валидации цифровой подписи PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Проверка цифровой подписи](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

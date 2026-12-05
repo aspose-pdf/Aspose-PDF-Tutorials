@@ -215,7 +215,6 @@ Console.WriteLine($"Certificate thumbprint: {verificationInfo.Certificate.Thumbp
 
 以下教學涵蓋與本指南緊密相關的主題，並以完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [如何驗證 PDF – 使用 Aspose 驗證 PDF 簽章](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [在 C# 中驗證 PDF 簽章 – 完整驗證數位簽章 PDF 指南](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf .NET 驗證數位簽章](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

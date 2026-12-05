@@ -223,7 +223,6 @@ Di seguito trovi un’app console autonoma che puoi copiare‑incollare in un nu
 
 I tutorial seguenti trattano argomenti strettamente correlati che approfondiscono le tecniche illustrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Come verificare PDF – Convalidare la firma PDF con Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [Verifica della firma PDF in C# – Guida completa per convalidare la firma digitale PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verifica della firma digitale](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

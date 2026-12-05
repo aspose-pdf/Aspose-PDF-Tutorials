@@ -223,7 +223,6 @@ class Program
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन तरीकों का पता लगाने में मदद करेंगे।
 
 - [C# में PDF सिग्नेचर को वैरिफ़ाई करें – डिजिटल सिग्नेचर PDF को वैलिडेट करने की पूरी गाइड](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [PDF को वैरिफ़ाई कैसे करें – Aspose के साथ PDF सिग्नेचर वैलिडेट करें](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [Aspose के साथ PDF सिग्नेचर वैलिडेट करें – PDF को HTML में कनवर्ट करें](/pdf/english/net/digital-signatures/validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

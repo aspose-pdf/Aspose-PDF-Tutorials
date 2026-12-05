@@ -223,7 +223,6 @@ Most bemutattuk, hogyan **validate PDF digital signature** az Aspose.PDF for .NE
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [pdf aláírás ellenőrzése C#‑ban – Teljes útmutató a digitális aláírás PDF ellenőrzéséhez](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [Hogyan ellenőrizd a PDF‑et – PDF aláírás ellenőrzése Aspose‑szal](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [PDF aláírás ellenőrzése Aspose‑szal – PDF konvertálása HTML‑re](/pdf/english/net/digital-signatures/validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
