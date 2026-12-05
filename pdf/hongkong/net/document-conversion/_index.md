@@ -102,7 +102,6 @@
 | [如何使用 Aspose.Pdf 轉換 PDF – 完整 C# 指南](./how-to-convert-pdf-with-aspose-pdf-complete-c-guide/) |透過本完整 C# 教學了解如何使用 Aspose.PDF 轉換 PDF 為其他格式，涵蓋程式碼範例與最佳實踐。 |  
 | [Aspose PDF 轉換（C#）- 逐步指南](./aspose-pdf-conversion-in-c-step-by-step-guide/) |透過本逐步指南了解如何使用 Aspose.PDF for .NET 在 C# 中執行 PDF 轉換。 |  
 | [PDF 轉 PDF/X‑4](./how-to-convert-pdf-to-pdf-x-4-in-c-step-by-step-guide/) |透過本逐步指南了解如何使用 Aspose.PDF for .NET 將 PDF 轉換為 PDF/X‑4。 |  
-| [Aspose PDF 轉 HTML（C#）完整指南](./aspose-pdf-to-html-conversion-in-c-complete-guide/) |透過本完整指南了解如何使用 Aspose.PDF for .NET 在 C# 中將 PDF 轉換為 HTML。 |  
 | [將 PDF 另存為 HTML – 保留向量並停用點陣化](./save-pdf-as-html-keep-vectors-disable-rasterization/) |透過本逐步指南了解如何使用 Aspose.PDF for .NET 將 PDF 另存為 HTML，保留向量圖形並停用點陣化。 |  
 | [如何使用 Aspose 儲存 PDF – 完整 C# 轉換指南](./how-to-save-pdf-with-aspose-complete-c-conversion-guide/) |透過本完整指南了解如何使用 Aspose.PDF for .NET 以 C# 將檔案儲存為 PDF，涵蓋步驟與最佳實踐。 |  
 | [將 Bates 編號新增至 DOCX 並轉換為 PDF – 完整 C# 指南](./add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/) |透過本逐步指南了解如何使用 Aspose.PDF for .NET 為 DOCX 添加 Bates 編號並轉換為 PDF。 |  

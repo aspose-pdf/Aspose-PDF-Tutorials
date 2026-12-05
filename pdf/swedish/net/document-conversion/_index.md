@@ -96,7 +96,6 @@ Du lär dig hur du anger konverteringsinställningar, extraherar text och bilder
 
 | [Lägg till ICC-profil och konvertera PDF till PDF/X‑4 – C#-guide](./add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/) | Lär dig hur du lägger till en ICC-profil och konverterar PDF till PDF/X‑4 med Aspose.PDF för .NET i C#. |  
 | [Lägg till Bates-nummerering i DOCX och konvertera till PDF – Komplett C#-guide](./add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/) | Lär dig hur du lägger till Bates-nummerering i DOCX-filer och konverterar dem till PDF med Aspose.PDF för .NET i en komplett C#‑guide. |
-| [Aspose PDF till HTML‑konvertering i C# – Komplett guide](./aspose-pdf-to-html-conversion-in-c-complete-guide/) | Lär dig hur du konverterar PDF till HTML i C# med Aspose.PDF i denna kompletta steg‑för‑steg‑guide. |
 | [Ladda PDF-dokument C# – Konvertera till PDF/X-4 steg‑för‑steg‑guide](./load-pdf-document-c-convert-to-pdf-x-4-step-by-step-guide/) | Lär dig hur du laddar ett PDF-dokument i C# och konverterar det till PDF/X-4 med Aspose.PDF för .NET i denna steg-för-steg-guide. |
 | [Hur du konverterar PDF med Aspose.Pdf – Komplett C#-guide](./how-to-convert-pdf-with-aspose-pdf-complete-c-guide/) | Lär dig steg för steg hur du konverterar PDF-filer med Aspose.Pdf i C#. |
 | [Spara PDF som HTML – Behåll vektorer och inaktivera rasterisering](./save-pdf-as-html-keep-vectors-disable-rasterization/) | Lär dig hur du sparar PDF som HTML med vektorgrafik bevarad och utan rasterisering med Aspose.PDF för .NET. |  
