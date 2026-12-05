@@ -107,7 +107,6 @@ Lär dig hur du verifierar en PDF-signatur och ritar en rektangel i PDF-dokument
 
 Lär dig hur du konverterar PDF till HTML och samtidigt validerar PDF-signaturer med Aspose.PDF för .NET.
 
-### [Hur du sparar PDF som HTML och validerar PDF‑signaturer](./how-to-save-pdf-as-html-and-validate-pdf-signatures/)
 Lär dig hur du konverterar PDF till HTML och samtidigt validerar PDF‑signaturer med Aspose.PDF för .NET.
 
 Lär dig hur du verifierar en digital signatur i PDF-filer med Aspose.Pdf i C#.
