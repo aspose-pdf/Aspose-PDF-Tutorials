@@ -34,7 +34,6 @@ htmlDoc.Save("output.pdf");
 | --- | --- | 
 | [Add Attachment to PDFA]({{< relref "./add-attachment-to-pdfa/" >}}) | Learn how to add attachments to a PDF/A document using Aspose.PDF for .NET with this step-by-step guide. |  
 | [Aspose PDF Conversion in C#: Load, Convert to PDF/X-4, Save]({{< relref "./aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/" >}}) | Learn how to load a document, convert it to PDF/X‑4, and save using Aspose.PDF for .NET in C#. |  
-| [Aspose PDF Tutorial: Load and Convert PDFs to PDF/X‑4 in C#]({{< relref "./aspose-pdf-tutorial-load-and-convert-pdfs-to-pdf-x-4-in-c/" >}}) | Learn how to load PDFs and convert them to PDF/X‑4 using Aspose.PDF for .NET in C# with this step‑by‑step tutorial. |
 | [CGM To PDF Files]({{< relref "./cgm-to-pdf/" >}}) | Learn how to convert CGM files to PDF using Aspose.PDF for .NET with this step‑by‑step guide. Perfect for developers and designers alike. |  
 | [Convert PDF to 2.0 – Full ASP.NET Guide with Error Logging]({{< relref "./convert-pdf-to-2-0-full-asp-net-guide-with-error-logging/" >}}) | Learn how to convert PDF to PDF 2.0 in ASP.NET with comprehensive steps and error logging using Aspose.PDF for .NET. |
 | [Convert PDF to PDF/X‑1a – Full Step‑by‑Step Guide]({{< relref "./convert-pdf-to-pdf-x-1a-full-step-by-step-guide/" >}}) | Learn how to convert PDF to PDF/X‑1a using Aspose.PDF for .NET in this comprehensive step‑by‑step guide. |
