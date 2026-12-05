@@ -237,7 +237,6 @@ foreach (var name in allNames)
 
 以下教程与本指南紧密相关，基于相同技术构建，提供完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [How to Verify PDF – Validate PDF Signature with Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verify Digital Signature](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

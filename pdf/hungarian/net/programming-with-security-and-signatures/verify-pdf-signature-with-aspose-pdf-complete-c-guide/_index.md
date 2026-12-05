@@ -246,7 +246,6 @@ Van kérdésed egy konkrét szélsőséges esettel kapcsolatban, vagy szeretnéd
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan ellenőrizd a PDF‑et – PDF aláírás ellenőrzése Aspose‑szal](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [Aspose Pdf Net Digitális aláírás ellenőrzése](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Aspose Pdf Net Digitális aláírás ellenőrzése](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

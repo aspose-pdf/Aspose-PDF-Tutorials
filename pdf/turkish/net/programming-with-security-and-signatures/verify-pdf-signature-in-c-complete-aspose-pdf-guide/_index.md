@@ -221,7 +221,6 @@ Aşağıda, yeni bir .NET projesine kopyalayıp yapıştırabileceğiniz, bağı
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar ve tam çalışan kod örnekleri içerir.
 
-- [PDF'yi Doğrulama – Aspose ile PDF İmzasını Doğrulama](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [C#'ta PDF imzasını doğrulama – Dijital İmza PDF'yi Doğrulama için Tam Kılavuz](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Dijital İmzayı Doğrulama](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

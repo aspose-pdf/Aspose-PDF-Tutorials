@@ -219,7 +219,6 @@ Unten finden Sie eine eigenständige Konsolen‑App, die Sie in ein neues .NET�
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man PDF überprüft – PDF‑Signatur mit Aspose validieren](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [PDF‑Signatur in C# prüfen – Vollständiger Leitfaden zur Validierung digitaler PDF‑Signaturen](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Digitale Signatur prüfen](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

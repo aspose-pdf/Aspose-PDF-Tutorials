@@ -247,7 +247,6 @@ Siéntete libre de experimentar: prueba con un nombre de firma diferente, introd
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo verificar PDF – Validar firma PDF con Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [verificar firma PDF en C# – Guía completa para validar firma digital PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Cómo extraer información de la firma PDF usando Aspose.PDF .NET: Guía paso a paso](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 
