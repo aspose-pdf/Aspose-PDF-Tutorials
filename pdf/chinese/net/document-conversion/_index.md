@@ -70,7 +70,6 @@
 | [如何在 C# 中设置 PDF 转换选项 – Aspose 指南](./how-to-set-options-for-pdf-conversion-in-c-aspose-guide/) | 通过本分步指南了解如何在 C# 中使用 Aspose.PDF for .NET 设置 PDF 转换选项，实现自定义输出。|
 | [如何使用 Aspose 将 PDF 转换为 PDF/X‑1A 并使用 ICC](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) | 通过本分步指南了解如何使用 Aspose.PDF for .NET 将 PDF 转换为符合 PDF/X‑1A 标准并嵌入 ICC 配置文件。|  
 
-| [Aspose PDF 转 HTML 转换（C#）完整指南](./aspose-pdf-to-html-conversion-in-c-complete-guide/) | 通过本完整分步指南，了解如何使用 Aspose.PDF for .NET 在 C# 中将 PDF 转换为 HTML，实现高质量网页输出。|  
 | [加载 PDF 文档 C# – 转换为 PDF/X-4 步骤指南](./load-pdf-document-c-convert-to-pdf-x-4-step-by-step-guide/) | 通过本分步指南学习使用 Aspose.PDF for .NET 在 C# 中加载 PDF 并将其转换为 PDF/X-4。|  
 | [加载 PDF 文档并转换为 PDF/X‑4 – Aspose.PDF](./load-pdf-document-and-convert-to-pdf-x-4-with-aspose-pdf/) | 通过本分步指南了解如何使用 Aspose.PDF for .NET 加载 PDF 文档并将其转换为 PDF/X‑4。|  
 
