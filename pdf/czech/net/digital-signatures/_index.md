@@ -120,7 +120,6 @@ Naučte se, jak ověřit digitální podpis PDF a přidat Batesovo číslování
 ### [Jak podepsat PDF pomocí certifikátu – Kompletní průvodce C#](./how-to-sign-pdf-using-certificate-complete-c-guide/)
 Naučte se, jak podepsat PDF soubor pomocí certifikátu v C# s Aspose.PDF pro .NET.
 
-### [Ověření digitálního podpisu PDF – Kompletní průvodce s Aspose.PDF](./verify-pdf-digital-signature-full-guide-with-aspose-pdf/)
 Naučte se, jak ověřovat digitální podpisy PDF pomocí Aspose.PDF, krok za krokem s praktickými ukázkami kódu.
 
 Naučte se, jak ověřit podpis PDF a získat seznam podpisů pomocí Aspose.PDF v .NET.

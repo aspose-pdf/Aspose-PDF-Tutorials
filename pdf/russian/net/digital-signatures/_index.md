@@ -114,7 +114,6 @@
 ### [Как подписать PDF в C# – Полное руководство с Aspose](./how-to-sign-pdf-in-c-complete-guide-with-aspose/)
 Узнайте, как подписать PDF-файлы в C# с помощью Aspose.PDF, следуя полному пошаговому руководству.
 
-### [Проверка цифровой подписи PDF – Полное руководство с Aspose.PDF](./verify-pdf-digital-signature-full-guide-with-aspose-pdf/)
 Узнайте, как полностью проверить цифровую подпись PDF с помощью Aspose.PDF, следуя подробному пошаговому руководству.
 
 ### [Как получить подписи из документа Word в C#](./how-to-get-signatures-from-a-word-document-in-c/)

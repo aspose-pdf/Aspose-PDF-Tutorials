@@ -89,7 +89,6 @@ Pelajari cara mengekstrak nama tanda tangan dari file PDF menggunakan C# dengan 
 Panduan lengkap untuk memverifikasi tanda tangan PDF menggunakan C# dengan Aspose.PDF, mencakup instalasi, kode contoh, dan verifikasi keamanan.
 ### [Verifikasi Tanda Tangan PDF dan Tambahkan Penomoran Bates – Panduan Lengkap C#](./verify-pdf-signature-and-add-bates-numbering-complete-c-guid/)
 Panduan langkah demi langkah untuk memverifikasi tanda tangan PDF dan menambahkan penomoran Bates menggunakan C# dan Aspose.PDF.
-### [Verifikasi Tanda Tangan Digital PDF – Panduan Lengkap dengan Aspose.PDF](./verify-pdf-digital-signature-full-guide-with-aspose-pdf/)
 Panduan lengkap langkah demi langkah untuk memverifikasi tanda tangan digital PDF menggunakan Aspose.PDF.
 Panduan langkah demi langkah untuk memeriksa tanda tangan digital dalam PDF menggunakan Aspose.PDF.
 

@@ -121,7 +121,6 @@ C# kullanarak PDF dosyalarına dijital imza eklemeyi adım adım öğrenin. Güv
 ### [PDF'i İmzalama ve Görüntü Ekleme – Tam C# Kılavuzu](./how-to-sign-pdf-and-add-images-complete-c-guide/)
 C# kullanarak PDF'ye nasıl imza ekleyip, görüntü yerleştireceğinizi adım adım öğrenin.
 
-### [PDF Dijital İmzasını Doğrulama – Aspose.PDF ile Tam Kılavuz](./verify-pdf-digital-signature-full-guide-with-aspose-pdf/)
 Aspose.PDF ile PDF dosyalarındaki dijital imzaları doğrulamak için adım adım tam kılavuz. C# kod örnekleri ve güvenli doğrulama teknikleri içerir.
 
 Aspose.PDF ile PDF dosyalarındaki imzaları kontrol etmeyi adım adım öğrenin ve doğrulama sürecini yönetin.
