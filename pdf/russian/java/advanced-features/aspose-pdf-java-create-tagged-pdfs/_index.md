@@ -1,23 +1,29 @@
 ---
-date: '2026-05-18'
-description: Узнайте, как добавлять теги в PDF‑документы с помощью Aspose PDF, используя
-  temporary license в Java. Пошаговое руководство охватывает настройку, тегирование
-  и лучшие практики доступности.
+date: '2026-12-05'
+description: Узнайте, как помечать PDF‑документы с помощью Aspose.PDF, используя временную
+  лицензию в Java, и создавать tagged PDFs, соответствующие стандартам доступности.
 keywords:
 - how to tag pdf
-- temporary license aspose pdf
-- tagged PDFs Java
-- Aspose PDF accessibility
+- create tagged pdf
+- generate tagged pdf
+- optimize large pdf
+- add accessibility tags
+lastmod: '2026-12-05'
+og_description: Как пометить PDF с помощью временной лицензии Aspose.PDF в Java —
+  пошаговое руководство по созданию tagged PDFs, установке language, title и обеспечению
+  соответствия требованиям доступности.
+og_image_alt: 'Developer guide: Tag PDF with temporary Aspose.PDF license in Java'
+og_title: Как пометить PDF с помощью временной лицензии Aspose.PDF в Java
 schemas:
 - author: Aspose
-  dateModified: '2026-05-18'
+  dateModified: '2026-12-05'
   description: Learn how to tag PDF documents with Aspose PDF using a temporary license
     in Java. Step‑by‑step guide covers setup, tagging, and accessibility best practices.
-  headline: How to Tag PDF using Aspose Temporary License – Java
+  headline: Create Tagged Documents Using a Temporary License – Java
   type: TechArticle
 - description: Learn how to tag PDF documents with Aspose PDF using a temporary license
     in Java. Step‑by‑step guide covers setup, tagging, and accessibility best practices.
-  name: How to Tag PDF using Aspose Temporary License – Java
+  name: Create Tagged Documents Using a Temporary License – Java
   steps:
   - name: Import Necessary Packages
     text: The `Document` class is Aspose.PDF's core object that represents a PDF file
@@ -53,55 +59,57 @@ schemas:
       for help from the community and Aspose engineers.
     question: Is support available if I encounter issues?
   type: FAQPage
-title: Как добавить теги в PDF с использованием temporary license Aspose – Java
+tags:
+- tag PDF
+- Aspose.PDF
+- Java document processing
+- accessibility
+- temporary license
+title: Как пометить PDF с помощью временной лицензии Aspose.PDF в Java
 url: /ru/java/advanced-features/aspose-pdf-java-create-tagged-pdfs/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
-# Как пометить PDF с помощью временной лицензии Aspose – Java
+
+# Как пометить PDF, используя временную лицензию Aspose.PDF в Java
 
 ## Введение
-В этом руководстве вы узнаете **как пометить pdf** файлы с помощью Aspose.PDF для Java, используя **временную лицензию**. Пометка добавляет логическую структуру, на которую опираются скрин‑ридеры, делая ваши PDF‑файлы соответствующими PDF/UA и WCAG. Мы пройдём процесс получения лицензии, настройки библиотеки, создания помеченного документа и его сохранения для реального использования — всё с понятными, разговорными объяснениями, которые вы сможете следовать шаг за шагом.
+В этом руководстве вы узнаете **как пометить PDF** файлы с помощью Aspose.PDF for Java, используя **временную лицензию**. Пометка добавляет логическую структуру, на которую опираются программы чтения с экрана, делая ваши PDF‑файлы соответствующими PDF/UA и WCAG. Мы пройдем процесс получения лицензии, настройки библиотеки, создания помеченного документа и его сохранения для реального использования — всё с ясными, разговорными объяснениями, которые вы сможете следовать шаг за шагом.
 
 **Что вы узнаете**
 - Как получить и применить временную лицензию Aspose PDF  
-- Настройка Aspose.PDF для Java с Maven или Gradle  
+- Настройка Aspose.PDF for Java с Maven или Gradle  
 - Создание логической структуры (заголовки, язык, разделы, подразделы)  
 - Сохранение полностью помеченного PDF, готового для вспомогательных технологий  
 - Реальные сценарии, где помеченные PDF приносят измеримую ценность  
 
----
-
-## Быстрые ответы
-- **Что такое временная лицензия Aspose PDF?** Бесплатный ключ с ограниченным сроком действия, который разблокирует полный API Aspose.PDF, включая функции доступности.  
-- **Нужна ли лицензия для создания помеченных PDF?** Да — API пометок доступен только после применения лицензии (временной или постоянной).  
-- **Какие инструменты сборки Java поддерживаются?** Полностью поддерживаются как Maven, так и Gradle.  
-- **Могу ли я задать язык и заголовок документа?** Конечно — API предоставляет явные методы для обоих.  
+## Краткие ответы
+- **Что такое временная лицензия Aspose PDF?** Бесплатный, ограниченный по времени ключ, который открывает полный API Aspose.PDF, включая функции доступности.  
+- **Нужна ли лицензия для создания помеченных PDF?** Да — API пометок доступно только после применения лицензии (временной или постоянной).  
+- **Какие инструменты сборки Java поддерживаются?** И Maven, и Gradle полностью поддерживаются.  
+- **Могу ли я задать язык и заголовок документа?** Абсолютно — API предоставляет явные методы для обоих.  
 - **Соответствует ли сгенерированный PDF стандарту PDF/UA?** Помеченная структура следует рекомендациям PDF/UA, значительно улучшая соответствие.  
 
----
-
 ## Что такое временная лицензия Aspose PDF?
-Временная лицензия **Aspose PDF** — это ключ с ограниченным сроком действия, предоставляющий неограниченный доступ ко всем функциям Aspose.PDF для Java, включая расширенные инструменты доступности, такие как пометка, настройки языка и манипуляцию логической структурой. Она идеальна для проектов доказательства концепции или оценки библиотеки перед покупкой постоянной лицензии.
+Временная лицензия **Aspose PDF** — это ограниченный по времени ключ, который предоставляет неограниченный доступ ко всем функциям Aspose.PDF for Java, включая расширенные инструменты доступности, такие как пометка, настройка языка и манипуляция логической структурой. Она идеальна для проектов‑прототипов или оценки библиотеки перед покупкой постоянной лицензии.
 
 ## Почему использовать временную лицензию для помеченных PDF?
-Временная лицензия позволяет оценить полные возможности пометок без каких‑либо затрат, гарантируя возможность проверить соответствие PDF/UA, протестировать производительность на больших документах и продемонстрировать улучшения доступности заинтересованным сторонам перед принятием решения о покупке. Кроме того, лицензия предоставляет неограниченный доступ ко всем функциям API, позволяя бесшовно интегрировать пометку в существующие рабочие процессы и оценить любые необходимые настройки для ваших конкретных требований к соответствию.
+Временная лицензия позволяет оценить полные возможности пометок без каких‑либо затрат, гарантируя возможность проверки соответствия PDF/UA, тестирования производительности на больших документах и демонстрации улучшений доступности заинтересованным сторонам до принятия решения о покупке. Кроме того, лицензия предоставляет неограниченный доступ ко всем функциям API, позволяя бесшовно интегрировать пометку в существующие рабочие процессы и оценить любые необходимые настройки для ваших конкретных требований к соответствию.
 
----
+## Чем временная лицензия отличается от постоянной?
+Временная лицензия действительна 30 дней и не требует транзакции с кредитной картой, тогда как постоянная лицензия бессрочная и включает приоритетную поддержку. Обе открывают одинаковый набор API, поэтому вы можете разрабатывать, тестировать и даже поставлять прототипные решения с временным ключом перед принятием решения о полной покупке.
 
-## Требования
+## Предварительные требования
 - **Java Development Kit (JDK) 8+** установлен.  
 - **Aspose.PDF for Java 25.3** (или более поздняя версия).  
 - **Maven или Gradle** для управления зависимостями.  
-- **Временный файл лицензии** — получите его на странице лицензирования Aspose (см. ниже).  
+- **Временный файл лицензии** – получите его на странице лицензирования Aspose (см. ниже).  
 
-### Необходимые библиотеки и зависимости
-Add Aspose.PDF to your project using one of the supported build tools.
+### Требуемые библиотеки и зависимости
+Добавьте Aspose.PDF в ваш проект, используя один из поддерживаемых инструментов сборки.
 
 #### Maven
 ```xml
@@ -118,9 +126,7 @@ implementation 'com.aspose:aspose-pdf:25.3'
 ```
 
 ### Получение лицензии
-Получите **временную лицензию** для бесплатных пробных версий или приобретите полную лицензию, чтобы разблокировать все функции. Посетите [Aspose's licensing page](https://purchase.aspose.com/temporary-license/) для получения дополнительной информации.
-
----
+Получите **временную лицензию** для бесплатных пробных версий или приобретите полную лицензию для разблокировки всех функций. Посетите [Aspose's licensing page](https://purchase.aspose.com/temporary-license/) для получения дополнительной информации.
 
 ## Настройка Aspose.PDF для Java
 Добавьте зависимость в ваш инструмент управления проектом (Maven/Gradle). Затем инициализируйте библиотеку:
@@ -138,24 +144,20 @@ public class SetupAspose {
 }
 ```
 
----
-
 ## Руководство по реализации
 
 ### Создание и настройка помеченного PDF‑документа
-**Обзор:** Начните с создания PDF с помеченным содержимым, чтобы обеспечить доступность.
+**Overview:** Начните с создания PDF с помеченным содержимым, чтобы обеспечить доступность.
 
-#### Шаг 1: Импортировать необходимые пакеты
-Класс `Document` — основной объект Aspose.PDF, представляющий PDF‑файл в памяти. Импорт правильных пакетов предоставляет доступ ко всем методам пометок.
-
+#### Шаг 1: импортировать необходимые пакеты
+Класс `Document` является основным объектом Aspose.PDF, представляющим PDF‑файл в памяти. Импорт правильных пакетов дает вам доступ ко всем методам пометки.
 ```java
 import com.aspose.pdf.Document;
 import com.aspose.pdf.tagged.ITaggedContent;
 ```
 
-#### Шаг 2: Настроить каталог документа
-Определите папку, в которой будет сохранён выходной PDF. Последовательное использование выделенного каталога упрощает управление ресурсами и облегчает автоматическое тестирование.
-
+#### Шаг 2: настроить каталог документа
+Определите папку, в которой будет сохранён результирующий PDF. Последовательное использование выделенного каталога упрощает управление ресурсами и облегчает автоматическое тестирование.
 ```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Document document = new Document();
@@ -165,23 +167,21 @@ ITaggedContent taggedContent = document.getTaggedContent();
 taggedContent.setTitle("Tagged Pdf Document");
 taggedContent.setLanguage("en-US");
 ```
-- **Почему:** Установка заголовка и языка гарантирует, что скрин‑ридеры правильно интерпретируют метаданные вашего документа.
+- **Почему:** Установка заголовка и языка гарантирует, что программы чтения с экрана смогут правильно интерпретировать метаданные вашего документа.
 
 ### Построение логической структуры разделов и подразделов
-**Обзор:** Организуйте содержимое в разделы и подразделы, чтобы вспомогательные технологии могли эффективно навигировать.
+**Overview:** Организуйте содержание в разделы и подразделы, чтобы вспомогательные технологии могли эффективно навигировать.
 
-#### Шаг 1: Импортировать элементы логической структуры
+#### Шаг 1: импортировать элементы логической структуры
 `LogicalStructureElement` представляет структурный элемент, такой как раздел или подраздел, внутри помеченного PDF.
-
 ```java
 import com.aspose.pdf.tagged.logicalstructure.elements.StructureElement;
 import com.aspose.pdf.tagged.logicalstructure.elements.grouping.DivElement;
 import com.aspose.pdf.tagged.logicalstructure.elements.grouping.SectElement;
 ```
 
-#### Шаг 2: Построить структуру документа
-Создайте разделы и подразделы в вашем PDF, затем привяжите их к логической структуре документа. Эта иерархия отражает то, как человек воспринимает документ.
-
+#### Шаг 2: построить структуру документа
+Создайте разделы и подразделы внутри вашего PDF, затем привяжите их к логической структуре документа. Эта иерархия отражает то, как человек‑читатель воспринимает документ.
 ```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY";
 StructureElement rootElement = taggedContent.getRootElement();
@@ -222,86 +222,78 @@ rootElement.appendChild(sect3);
 DivElement div31 = taggedContent.createDivElement();
 sect3.appendChild(div31);
 ```
-- **Почему:** Логическая структура критически важна для доступности, позволяя пользователям легко переходить между заголовками, таблицами и рисунками.
+- **Почему:** Логическая структура критична для доступности, позволяя пользователям легко переходить между заголовками, таблицами и рисунками.
 
-### Сохранить помеченный PDF‑документ
-**Обзор:** Сохраните структурированный документ на диск, гарантируя корректную запись всех тегов.
-
+### Сохранение помеченного PDF‑документа
+**Overview:** Сохраните структурированный документ на диск, гарантируя корректную запись всех тегов.
 ```java
 document.save(outputDir + "/StructureElementsTree.pdf");
 ```
 
----
-
 ## Практические применения
-1. **Учебные материалы:** Повышение доступности для студентов, использующих скрин‑ридеры.  
+1. **Учебные материалы:** Повышение доступности для студентов, использующих программы чтения с экрана.  
 2. **Государственные публикации:** Соответствие обязательным требованиям PDF/UA для публичных документов.  
-3. **Корпоративные отчёты:** Обеспечение навигации и возможности поиска для инвесторов и аналитиков.
+3. **Корпоративные отчёты:** Обеспечение навигационного, удобного для поиска опыта для инвесторов и аналитиков.  
 
-Интеграция Aspose.PDF упрощает управление документами в этих сценариях, сокращая ручные усилия по пометке до **80 %** в масштабных проектах.
-
----
+Интеграция Aspose.PDF упрощает управление документами во всех этих сценариях, сокращая ручные усилия по пометке до **80 %** в крупномасштабных проектах.
 
 ## Соображения по производительности
-- **Оптимизация использования памяти:** Aspose.PDF может обрабатывать документы более **500 страниц** без загрузки всего файла в память благодаря потоковой архитектуре.  
+- **Оптимизация использования памяти:** Aspose.PDF может обрабатывать документы более **500 страниц** без загрузки всего файла в память благодаря своей потоковой архитектуре.  
 - **Управление ресурсами:** Явно вызывайте `document.dispose()` после сохранения, чтобы быстро освободить нативные ресурсы.  
-- **Будьте в курсе обновлений:** Каждый крупный релиз добавляет улучшения производительности; обновление раз в квартал может увеличить скорость обработки в среднем на **15–20 %**.
-
----
+- **Оставайтесь в актуальном состоянии:** Каждый крупный релиз добавляет улучшения производительности; обновление раз в квартал может увеличить скорость обработки в среднем на **15–20 %**.
 
 ## Распространённые проблемы и решения
-The `License` class is used to apply your temporary or permanent license to the Aspose.PDF library.
-| Проблема | Решение |
-|----------|---------|
-| **Лицензия не применена** | Проверьте путь к файлу временной лицензии и вызовите `License license = new License(); license.setLicense("Aspose.Total.lic");` перед созданием любого `Document`. |
-| **Отсутствуют теги в выводе** | Убедитесь, что вызываете `document.getTaggedContent()` и задаёте заголовок и язык документа **до** добавления любых элементов структуры. |
-| **Большие PDF вызывают OutOfMemoryError** | Используйте `document.optimizeResources()` и, по возможности, разбивайте обработку на более мелкие части. |
-| **Неправильный код языка** | Используйте коды ISO‑639‑1 (например, `en-US`, `fr-FR`), соответствующие ожиданиям скрин‑ридеров. |
+Класс `License` используется для применения вашей временной или постоянной лицензии к библиотеке Aspose.PDF.
 
----
+| Issue | Solution |
+|-------|----------|
+| **License not applied** | Verify the temporary license file path and call `License license = new License(); license.setLicense("Aspose.Total.lic");` before creating any `Document`. |
+| **Missing tags in output** | Ensure you invoke `document.getTaggedContent()` and set the document’s title and language **before** adding any structure elements. |
+| **Large PDFs cause OutOfMemoryError** | Use `document.optimizeResources()` and, when possible, split processing into smaller chunks. |
+| **Incorrect language code** | Use ISO‑639‑1 codes (e.g., `en-US`, `fr-FR`) to match screen‑reader expectations. |
 
 ## Часто задаваемые вопросы
 
-**В: Что такое помеченный PDF?**  
-**О:** Помеченный PDF содержит семантическую структуру, позволяющую скрин‑ридерам правильно интерпретировать заголовки, таблицы и порядок чтения.
+**Q: Что такое помеченный PDF?**  
+A: Помеченный PDF включает семантическую структуру, позволяющую программам чтения с экрана правильно интерпретировать заголовки, таблицы и порядок чтения.
 
-**В: Можно ли использовать Aspose.PDF с другими Java‑фреймворками?**  
-**О:** Да — библиотека работает со Spring, Jakarta EE и любым Java‑приложением, поддерживающим Maven или Gradle.
+**Q: Могу ли я использовать Aspose.PDF с другими Java‑фреймворками?**  
+A: Да — библиотека работает с Spring, Jakarta EE и любым Java‑приложением, поддерживающим Maven или Gradle.
 
-**В: Как эффективно обрабатывать большие документы?**  
-**О:** Вызовите `document.optimizeResources()` и обрабатывайте PDF в потоковом режиме, чтобы снизить потребление памяти.
+**Q: Как эффективно обрабатывать большие документы?**  
+A: Вызовите `document.optimizeResources()` и обрабатывайте PDF в потоковом режиме, чтобы снизить потребление памяти.
 
-**В: Каковы основные преимущества использования Aspose.PDF для пометок?**  
-**О:** Он автоматизирует создание тегов, поддерживает **50+** форматов ввода/вывода и гарантирует вывод, совместимый с PDF/UA, без ручного управления XML.
+**Q: Каковы основные преимущества использования Aspose.PDF для пометок?**  
+A: Он автоматизирует создание тегов, поддерживает **50+** форматов ввода/вывода и гарантирует совместимый с PDF/UA вывод без ручного XML‑манипулирования.
 
-**В: Доступна ли поддержка при возникновении проблем?**  
-**О:** Конечно — посетите [Aspose's Support Forum](https://forum.aspose.com/c/pdf/10) для получения помощи от сообщества и инженеров Aspose.
+**Q: Доступна ли поддержка при возникновении проблем?**  
+A: Абсолютно — посетите [Aspose's Support Forum](https://forum.aspose.com/c/pdf/10) для получения помощи от сообщества и инженеров Aspose.
+
+## Ресурсы
+- **Documentation:** Explore detailed guides at [Aspose PDF Java Documentation](https://reference.aspose.com/pdf/java/).  
+- **Download library:** Get the latest release from [Aspose Downloads](https://releases.aspose.com/pdf/java/).  
+- **Purchase:** Obtain a permanent license via the [Aspose Purchase Page](https://purchase.aspose.com/buy).  
+- **Free trial:** Start with a trial from [Aspose Free Trials](https://releases.aspose.com/pdf/java/).  
+- **Temporary license:** Get temporary access for evaluation at [Aspose Temporary License](https://purchase.aspose.com/temporary-license/).  
+- **Convert PDFs to PDF/A:** Learn how to convert PDFs to PDF/A in Java with the [How to Convert PDFs to PDF/A Using Aspose.PDF for Java: Step-by-Step Guide](/pdf/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/).  
+- **Create a table of contents:** Follow the guide on creating a TOC in PDFs with the [Create a Table of Contents (TOC) in PDFs Using Aspose.PDF for Java: A Developer's Guide](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/).  
+- **Digital signatures:** Add signatures using the [Create and Sign PDFs with Aspose.PDF for Java: A Complete Guide to Digital Signatures in Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/).
 
 ---
 
-## Ресурсы
-- **Документация:** Изучите подробные руководства на [Aspose PDF Java Documentation](https://reference.aspose.com/pdf/java/).  
-- **Скачать библиотеку:** Получите последнюю версию с [Aspose Downloads](https://releases.aspose.com/pdf/java/).  
-- **Покупка:** Приобретите постоянную лицензию через [Aspose Purchase Page](https://purchase.aspose.com/buy).  
-- **Бесплатная пробная версия:** Начните с пробной версии на [Aspose Free Trials](https://releases.aspose.com/pdf/java/).  
-- **Временная лицензия:** Получите временный доступ для оценки на [Aspose Temporary License](https://purchase.aspose.com/temporary-license/).
-
-{{< blocks/products/products-backtop-button >}}
+**Last Updated:** 2026-12-05  
+**Tested With:** Aspose.PDF for Java 25.3  
+**Author:** Aspose
 
 ## Связанные руководства
 
-- [How to Convert PDFs to PDF/A Using Aspose.PDF for Java: Step-by-Step Guide](/pdf/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
-- [Create a Table of Contents (TOC) in PDFs Using Aspose.PDF for Java: A Developer's Guide](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-- [Create and Sign PDFs with Aspose.PDF for Java: A Complete Guide to Digital Signatures in Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
-
+- [Create and Manage Tagged PDFs Using Aspose.PDF for Java: Enhance Accessibility in Your Documents](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
+- [Create Accessible PDFs with Images Using Aspose.PDF for Java: A Complete Guide to Tagged PDF Creation](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
+- [Create Accessible Tagged Tables in PDFs Using Aspose.PDF for Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
----
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+{{< blocks/products/products-backtop-button >}}

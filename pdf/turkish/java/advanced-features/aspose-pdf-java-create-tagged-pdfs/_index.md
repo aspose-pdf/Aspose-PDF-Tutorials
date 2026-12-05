@@ -1,23 +1,30 @@
 ---
-date: '2026-05-18'
-description: Java'da geçici bir lisans kullanarak Aspose PDF ile PDF belgelerini nasıl
-  etiketleyeceğinizi öğrenin. Adım adım rehber, kurulum, etiketleme ve erişilebilirlik
-  en iyi uygulamalarını kapsar.
+date: '2026-12-05'
+description: Java'da temporary bir lisans kullanarak Aspose.PDF ile PDF belgelerini
+  nasıl etiketleyeceğinizi öğrenin ve accessibility standards'ı karşılayan tagged
+  PDF'ler oluşturun.
 keywords:
 - how to tag pdf
-- temporary license aspose pdf
-- tagged PDFs Java
-- Aspose PDF accessibility
+- create tagged pdf
+- generate tagged pdf
+- optimize large pdf
+- add accessibility tags
+lastmod: '2026-12-05'
+og_description: Java'da temporary Aspose.PDF lisansı kullanarak PDF'yi nasıl etiketlersiniz—tagged
+  PDF'ler oluşturmak, language, title ayarlamak ve accessibility compliance'ı sağlamak
+  için adım adım rehber.
+og_image_alt: 'Developer guide: Tag PDF with temporary Aspose.PDF license in Java'
+og_title: Java'da temporary Aspose.PDF lisansı kullanarak PDF'yi nasıl etiketlersiniz
 schemas:
 - author: Aspose
-  dateModified: '2026-05-18'
+  dateModified: '2026-12-05'
   description: Learn how to tag PDF documents with Aspose PDF using a temporary license
     in Java. Step‑by‑step guide covers setup, tagging, and accessibility best practices.
-  headline: How to Tag PDF using Aspose Temporary License – Java
+  headline: Create Tagged Documents Using a Temporary License – Java
   type: TechArticle
 - description: Learn how to tag PDF documents with Aspose PDF using a temporary license
     in Java. Step‑by‑step guide covers setup, tagging, and accessibility best practices.
-  name: How to Tag PDF using Aspose Temporary License – Java
+  name: Create Tagged Documents Using a Temporary License – Java
   steps:
   - name: Import Necessary Packages
     text: The `Document` class is Aspose.PDF's core object that represents a PDF file
@@ -53,56 +60,58 @@ schemas:
       for help from the community and Aspose engineers.
     question: Is support available if I encounter issues?
   type: FAQPage
-title: Aspose Geçici Lisansı Kullanarak PDF Etiketleme – Java
+tags:
+- tag PDF
+- Aspose.PDF
+- Java document processing
+- accessibility
+- temporary license
+title: Java'da temporary Aspose.PDF lisansı kullanarak PDF'yi nasıl etiketlersiniz
 url: /tr/java/advanced-features/aspose-pdf-java-create-tagged-pdfs/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
-# Aspose Geçici Lisansı Kullanarak PDF Etiketleme – Java
+
+# Java'da geçici bir Aspose.PDF lisansı kullanarak PDF'yi nasıl etiketlersiniz
 
 ## Giriş
-Bu öğreticide, Aspose.PDF for Java ile **pdf etiketleme** işlemini **geçici lisans** kullanarak keşfedeceksiniz. Etiketleme, ekran okuyucuların dayandığı mantıksal bir yapı ekler ve PDF'lerinizi PDF/UA ve WCAG uyumlu hâle getirir. Lisansı edinme, kütüphaneyi yapılandırma, etiketli bir belge oluşturma ve gerçek dünyada kullanım için kaydetme adımlarını adım adım, net ve sohbet tarzı açıklamalarla göstereceğiz.
+Bu öğreticide, **PDF'yi nasıl etiketlersiniz** Aspose.PDF for Java ile **geçici bir lisans** kullanarak keşfedeceksiniz. Etiketleme, ekran okuyucuların dayandığı mantıksal bir yapı ekler ve PDF'lerinizi PDF/UA ve WCAG uyumlu hâle getirir. Lisans alımını, kütüphaneyi yapılandırmayı, etiketli bir belge oluşturmayı ve gerçek dünyada kullanım için kaydetmeyi adım adım açıklayan net, konuşma tarzı açıklamalarla sizlere rehberlik edeceğiz.
 
-**Öğrenecekleriniz**
-- Aspose PDF geçici lisansını edinme ve uygulama  
-- Maven veya Gradle ile Aspose.PDF for Java kurma  
-- Mantıksal bir yapı oluşturma (başlıklar, dil, bölümler, alt bölümler)  
-- Yardımcı teknolojilere hazır, tamamen etiketli bir PDF kaydetme  
-- Etiketli PDF'lerin ölçülebilir değer kattığı gerçek dünya senaryoları  
+**Neler öğreneceksiniz**
+- Aspose PDF geçici lisansını nasıl alıp uygularsınız
+- Maven veya Gradle ile Aspose.PDF for Java'ı kurma
+- Mantıksal bir yapı (başlıklar, dil, bölümler, alt bölümler) oluşturma
+- Yardımcı teknolojiler için hazır, tam etiketli bir PDF kaydetme
+- Etiketli PDF'lerin ölçülebilir değer kattığı gerçek dünya senaryoları
 
----
+## Hızlı cevaplar
+- **Aspose PDF geçici lisansı nedir?** Tam Aspose.PDF API'sını, erişilebilirlik özellikleri dahil, açan ücretsiz, zaman sınırlı bir anahtardır.
+- **Etiketli PDF'ler oluşturmak için lisansa ihtiyacım var mı?** Evet – etiketleme API'sı yalnızca bir lisans (geçici veya kalıcı) uygulandıktan sonra kullanılabilir.
+- **Hangi Java yapı araçları destekleniyor?** Maven ve Gradle tamamen desteklenir.
+- **Belge dilini ve başlığını ayarlayabilir miyim?** Kesinlikle – API her ikisi için de açık yöntemler sunar.
+- **Oluşturulan PDF PDF/UA uyumlu mu?** Etiketli yapı PDF/UA önerilerine uyar, uyumu büyük ölçüde artırır.
 
-## Hızlı Yanıtlar
-- **Aspose PDF geçici lisansı nedir?** Tam Aspose.PDF API'sını, erişilebilirlik özellikleri dahil, açan ücretsiz, zaman sınırlı bir anahtar.  
-- **Etiketli PDF'ler oluşturmak için lisansa ihtiyacım var mı?** Evet – etiketleme API'sı yalnızca bir lisans (geçici veya kalıcı) uygulandıktan sonra kullanılabilir.  
-- **Hangi Java yapı araçları destekleniyor?** Maven ve Gradle tamamen desteklenir.  
-- **Belge dilini ve başlığını ayarlayabilir miyim?** Kesinlikle – API her ikisi için açık yöntemler sunar.  
-- **Oluşturulan PDF PDF/UA uyumlu mu?** Etiketli yapı PDF/UA önerilerine uyar, uyumu büyük ölçüde artırır.  
+## Aspose PDF geçici lisansı nedir?
+**Aspose PDF geçici lisansı**, Aspose.PDF for Java'nın her özelliğine, etiketleme, dil ayarları ve mantıksal yapı manipülasyonu gibi gelişmiş erişilebilirlik araçları dahil, sınırsız erişim sağlayan zaman sınırlı bir anahtardır. Kanıt‑konsepti projeleri veya kalıcı bir lisans satın almadan kütüphaneyi değerlendirmek için idealdir.
 
----
+## Etiketli PDF'ler için geçici lisans neden kullanılmalı?
+Geçici bir lisans, tam etiketleme yeteneklerini hiçbir maliyet olmadan değerlendirmenizi sağlar; PDF/UA uyumluluğunu doğrulamanıza, büyük belgelerde performansı test etmenize ve satın alma kararı vermeden önce paydaşlara erişilebilirlik iyileştirmelerini göstererek fayda sağlar. Ayrıca, lisans tüm API özelliklerine sınırsız erişim sunar, böylece etiketlemeyi mevcut iş akışlarına sorunsuz bir şekilde entegre edebilir ve belirli uyumluluk gereksinimleriniz için gerekli özelleştirmeleri değerlendirebilirsiniz.
 
-## Aspose PDF Geçici Lisansı Nedir?
-**Aspose PDF geçici lisansı**, Aspose.PDF for Java'nın her özelliğine, etiketleme, dil ayarları ve mantıksal‑yapı manipülasyonu gibi gelişmiş erişilebilirlik araçları dahil, sınırsız erişim sağlayan zaman sınırlı bir anahtardır. Kanıt‑konsept projeleri veya kalıcı bir lisans satın almadan kütüphaneyi değerlendirmek için idealdir.
-
-## Etiketli PDF'ler İçin Neden Geçici Lisans Kullanmalısınız?
-Geçici bir lisans, tam etiketleme yeteneklerini ücretsiz olarak değerlendirmenizi sağlar; PDF/UA uyumluluğunu doğrulayabilir, büyük belgelerde performansı test edebilir ve satın alma kararı vermeden önce paydaşlara erişilebilirlik iyileştirmelerini gösterebilirsiniz. Ayrıca, lisans tüm API özelliklerine sınırsız erişim sunar, böylece etiketlemeyi mevcut iş akışlarınıza sorunsuz entegre edebilir ve belirli uyumluluk gereksinimleriniz için gerekli özelleştirmeleri değerlendirebilirsiniz.
-
----
+## Geçici lisans kalıcı lisandan nasıl farklıdır?
+Geçici bir lisans 30 gün geçerlidir ve kredi kartı işlemi gerektirmez, kalıcı lisans ise süresizdir ve öncelikli destek içerir. Her ikisi de aynı API yüzeyinin kilidini açar, bu yüzden tam bir satın alma kararı vermeden önce geçici bir anahtarla prototip çözümler geliştirebilir, test edebilir ve hatta dağıtabilirsiniz.
 
 ## Önkoşullar
-Başlamadan önce aşağıdakilerin kurulu olduğundan emin olun:
+Başlamadan önce, aşağıdakilere sahip olduğunuzu doğrulayın:
 
-- **Java Development Kit (JDK) 8+** yüklü.  
-- **Aspose.PDF for Java 25.3** (veya daha yeni bir sürüm).  
-- **Maven veya Gradle** bağımlılık yönetimi için.  
-- **Geçici bir lisans dosyası** – aşağıdaki Aspose lisans sayfasından edinin.  
+- **Java Development Kit (JDK) 8+** yüklü.
+- **Aspose.PDF for Java 25.3** (veya daha yeni bir sürüm).
+- **Maven veya Gradle** bağımlılık yönetimi için.
+- **Geçici bir lisans dosyası** – aşağıdaki linkten Aspose'un lisans sayfasından edinin.
 
-### Gerekli Kütüphaneler ve Bağımlılıklar
+### Gerekli kütüphaneler ve bağımlılıklar
 Desteklenen yapı araçlarından birini kullanarak projenize Aspose.PDF ekleyin.
 
 #### Maven
@@ -119,15 +128,12 @@ Desteklenen yapı araçlarından birini kullanarak projenize Aspose.PDF ekleyin.
 implementation 'com.aspose:aspose-pdf:25.3'
 ```
 
-### Lisans Edinimi
-Ücretsiz denemeler için **geçici lisans** edinin veya tüm özelliklerin kilidini açmak için tam lisans satın alın. Daha fazla ayrıntı için [Aspose'un lisans sayfasını](https://purchase.aspose.com/temporary-license/) ziyaret edin.
+### Lisans edinimi
+**Geçici bir lisans** ücretsiz denemeler için edinin veya tüm özelliklerin kilidini açmak için tam lisans satın alın. Daha fazla detay için [Aspose'un lisans sayfasını](https://purchase.aspose.com/temporary-license/) ziyaret edin.
 
----
-
-## Aspose.PDF for Java Kurulumu
-Bağımlılığı projenize ekleyin... Ardından, kütüphaneyi başlatın:
-
-`Document` sınıfı, bellekte bir PDF dosyasını temsil eder ve etiketleme ve kaydetme yöntemleri sağlar.
+## Aspose.PDF for Java'ı kurma
+Proje yönetim aracınıza (Maven/Gradle) bağımlılığı ekleyin. Ardından, kütüphaneyi başlatın:
+`Document` sınıfı bellekte bir PDF dosyasını temsil eder ve etiketleme ve kaydetme yöntemleri sağlar.
 ```java
 import com.aspose.pdf.Document;
 
@@ -140,24 +146,20 @@ public class SetupAspose {
 }
 ```
 
----
+## Uygulama rehberi
 
-## Uygulama Kılavuzu
+### Etiketli bir PDF belgesi oluşturma ve yapılandırma
+**Genel Bakış:** Erişilebilirliği sağlamak için etiketli içerikle bir PDF oluşturarak başlayın.
 
-### Etiketli PDF Belgesi Oluşturma ve Yapılandırma
-**Genel Bakış:** Erişilebilirliği sağlamak için etiketli içerikli bir PDF oluşturarak başlayın.
-
-#### Adım 1: Gerekli Paketleri İçe Aktarın
-`Document` sınıfı, Aspose.PDF'nin temel nesnesidir ve bir PDF dosyasını bellekte temsil eder. Doğru paketleri içe aktarmak, tüm etiketleme yöntemlerine erişmenizi sağlar.
-
+#### Adım 1: gerekli paketleri içe aktar
+`Document` sınıfı, bellekte bir PDF dosyasını temsil eden Aspose.PDF'nin temel nesnesidir. Doğru paketleri içe aktarmak, tüm etiketleme yöntemlerine erişmenizi sağlar.
 ```java
 import com.aspose.pdf.Document;
 import com.aspose.pdf.tagged.ITaggedContent;
 ```
 
-#### Adım 2: Belge Dizini Ayarlama
-Çıktı PDF'nin kaydedileceği klasörü tanımlayın. Ayrı bir dizin kullanmak kaynak yönetimini basitleştirir ve otomatik testleri kolaylaştırır.
-
+#### Adım 2: belge dizinini ayarla
+Çıktı PDF'sinin kaydedileceği klasörü tanımlayın. Sürekli olarak özel bir dizin kullanmak, kaynak yönetimini basitleştirir ve otomatik testleri kolaylaştırır.
 ```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Document document = new Document();
@@ -167,23 +169,21 @@ ITaggedContent taggedContent = document.getTaggedContent();
 taggedContent.setTitle("Tagged Pdf Document");
 taggedContent.setLanguage("en-US");
 ```
-- **Neden:** Başlık ve dili ayarlamak, ekran okuyucuların belge meta verilerinizi doğru yorumlamasını sağlar.
+- **Neden:** Başlığı ve dili ayarlamak, ekran okuyucuların belge meta verilerinizi doğru yorumlamasını sağlar.
 
-### Bölümler ve Alt Bölümler İçin Mantıksal Bir Yapı Oluşturma
-**Genel Bakış:** İçeriği bölümler ve alt bölümlere organize edin, böylece yardımcı teknolojiler verimli bir şekilde gezinebilir.
+### Bölümler ve alt bölümler için mantıksal bir yapı oluşturma
+**Genel Bakış:** Yardımcı teknolojilerin verimli bir şekilde gezinmesi için içeriği bölümlere ve alt bölümlere düzenleyin.
 
-#### Adım 1: Mantıksal Yapı Öğelerini İçe Aktarın
-`LogicalStructureElement`, etiketli bir PDF içinde bir bölüm veya alt bölüm gibi yapısal bir öğeyi temsil eder.
-
+#### Adım 1: mantıksal yapı öğelerini içe aktar
+`LogicalStructureElement`, etiketli bir PDF içinde bölüm veya alt bölüm gibi yapısal bir öğeyi temsil eder.
 ```java
 import com.aspose.pdf.tagged.logicalstructure.elements.StructureElement;
 import com.aspose.pdf.tagged.logicalstructure.elements.grouping.DivElement;
 import com.aspose.pdf.tagged.logicalstructure.elements.grouping.SectElement;
 ```
 
-#### Adım 2: Belge Yapısını Oluşturun
+#### Adım 2: belge yapısını oluştur
 PDF'nizde bölümler ve alt bölümler oluşturun, ardından bunları belgenin mantıksal yapısına ekleyin. Bu hiyerarşi, bir insan okuyucunun belgeyi algılayışına benzer.
-
 ```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY";
 StructureElement rootElement = taggedContent.getRootElement();
@@ -224,89 +224,80 @@ rootElement.appendChild(sect3);
 DivElement div31 = taggedContent.createDivElement();
 sect3.appendChild(div31);
 ```
-- **Neden:** Mantıksal bir yapı erişilebilirlik için kritiktir, kullanıcıların başlıklar, tablolar ve şekiller arasında kolayca geçiş yapmasını sağlar.
+- **Neden:** Mantıksal bir yapı, erişilebilirlik için kritiktir; kullanıcıların başlıklar, tablolar ve şekiller arasında kolayca geçiş yapmasını sağlar.
 
-### Etiketli PDF Belgesini Kaydetme
+### Etiketli PDF belgesini kaydet
 **Genel Bakış:** Yapılandırılmış belgeyi diske kaydedin, tüm etiketlerin doğru yazıldığından emin olun.
-
 ```java
 document.save(outputDir + "/StructureElementsTree.pdf");
 ```
 
----
-
-## Pratik Uygulamalar
+## Pratik uygulamalar
 Etiketli PDF'ler çeşitli senaryolarda faydalıdır:
 
-1. **Eğitim Materyalleri:** Ekran okuyucu kullanan öğrenciler için erişilebilirliği artırır.  
-2. **Kamu Yayınları:** Kamu belgeleri için zorunlu PDF/UA uyumluluğunu karşılar.  
-3. **Kurumsal Raporlar:** Yatırımcılar ve analistler için gezinilebilir, aranabilir bir deneyim sunar.
+1. **Eğitim materyalleri:** Ekran okuyucu kullanan öğrenciler için erişilebilirliği artırır.
+2. **Kamu yayınları:** Kamu belgeleri için zorunlu PDF/UA uyumluluğunu karşılar.
+3. **Kurumsal raporlar:** Yatırımcılar ve analistler için gezilebilir, aranabilir bir deneyim sunar.
 
-Aspose.PDF'yi entegre etmek, bu kullanım durumlarında belge yönetimini kolaylaştırır ve büyük ölçekli projelerde manuel etiketleme çabasını **%80** kadar azaltabilir.
+Aspose.PDF'yi entegre etmek, bu kullanım senaryolarında belge yönetimini kolaylaştırır ve büyük ölçekli projelerde manuel etiketleme çabasını **%80**'e kadar azaltır.
 
----
+## Performans değerlendirmeleri
+- **Bellek kullanımını optimize et:** Aspose.PDF, akış mimarisi sayesinde tüm dosyayı belleğe yüklemeden **500 + sayfa** belge işleyebilir.
+- **Kaynak yönetimi:** Kaydettikten sonra yerel kaynakları hızlıca serbest bırakmak için `document.dispose()` metodunu açıkça çağırın.
+- **Güncel kal:** Her büyük sürüm performans iyileştirmeleri ekler; üç ayda bir yükseltmek ortalama **%15–20** işlem hızı artışı sağlayabilir.
 
-## Performans Düşünceleri
-- **Bellek Kullanımını Optimize Et:** Aspose.PDF, akış mimarisi sayesinde tüm dosyayı belleğe yüklemeden **500 + sayfa** belge işleyebilir.  
-- **Kaynak Yönetimi:** Kaydettikten sonra yerel kaynakları hızlıca serbest bırakmak için `document.dispose()` metodunu açıkça çağırın.  
-- **Güncel Kalın:** Her büyük sürüm performans iyileştirmeleri ekler; üç ayda bir yükseltmek ortalama **%15–20** işlem hızı artışı sağlayabilir.
-
----
-
-## Yaygın Sorunlar ve Çözümler
+## Yaygın sorunlar ve çözümler
 `License` sınıfı, geçici veya kalıcı lisansınızı Aspose.PDF kütüphanesine uygulamak için kullanılır.
 
 | Sorun | Çözüm |
 |-------|----------|
-| **Lisans uygulanmadı** | Geçici lisans dosya yolunu doğrulayın ve herhangi bir `Document` oluşturmadan önce `License license = new License(); license.setLicense("Aspose.Total.lic");` kodunu çağırın. |
-| **Çıktıda etiket eksik** | `document.getTaggedContent()` metodunu çağırdığınızdan ve yapı öğeleri eklemeden **önce** belgenin başlığını ve dilini ayarladığınızdan emin olun. |
-| **Büyük PDF'ler OutOfMemoryError verir** | `document.optimizeResources()` kullanın ve mümkün olduğunda işlemi daha küçük parçalara bölün. |
+| **Lisans uygulanmadı** | Geçici lisans dosyası yolunu doğrulayın ve herhangi bir `Document` oluşturmadan önce `License license = new License(); license.setLicense("Aspose.Total.lic");` kodunu çağırın. |
+| **Çıktıda etiket eksik** | `document.getTaggedContent()` metodunu çağırdığınızdan ve belge başlığını ve dilini **herhangi bir yapı öğesi eklemeden önce** ayarladığınızdan emin olun. |
+| **Büyük PDF'ler OutOfMemoryError hatası verir** | `document.optimizeResources()` kullanın ve mümkün olduğunda işleme daha küçük parçalara bölün. |
 | **Yanlış dil kodu** | Ekran okuyucu beklentileriyle eşleşmesi için ISO‑639‑1 kodlarını (ör. `en-US`, `fr-FR`) kullanın. |
-
----
 
 ## Sıkça Sorulan Sorular
 
-**S:** Etiketli PDF nedir?  
-**C:** Etiketli bir PDF, ekran okuyucuların başlıkları, tabloları ve okuma sırasını doğru yorumlamasını sağlayan anlamsal bir yapı içerir.
+**S: Etiketli PDF nedir?**  
+C: Etiketli bir PDF, ekran okuyucuların başlıkları, tabloları ve okuma sırasını doğru bir şekilde yorumlamasını sağlayan anlamsal bir yapı içerir.
 
-**S:** Aspose.PDF'yi diğer Java çerçeveleriyle kullanabilir miyim?  
-**C:** Evet – kütüphane Spring, Jakarta EE ve Maven veya Gradle destekleyen herhangi bir Java uygulamasıyla çalışır.
+**S: Aspose.PDF'yi diğer Java çerçeveleriyle kullanabilir miyim?**  
+C: Evet – kütüphane Spring, Jakarta EE ve Maven veya Gradle destekleyen herhangi bir Java uygulamasıyla çalışır.
 
-**S:** Büyük belgeleri verimli nasıl işlerim?  
-**C:** `document.optimizeResources()` metodunu çağırın ve bellek tüketimini düşük tutmak için PDF'yi akış modunda işleyin.
+**S: Büyük belgeleri verimli bir şekilde nasıl yönetirim?**  
+C: `document.optimizeResources()` metodunu çağırın ve bellek tüketimini düşük tutmak için PDF'yi akış modunda işleyin.
 
-**S:** Etiketleme için Aspose.PDF kullanmanın temel faydaları nelerdir?  
-**C:** Etiket oluşturmayı otomatikleştirir, **50+** giriş/çıkış formatını destekler ve manuel XML manipülasyonu olmadan PDF/UA uyumlu çıktı garantiler.
+**S: Etiketleme için Aspose.PDF kullanmanın temel faydaları nelerdir?**  
+C: Etiket oluşturmayı otomatikleştirir, **50+** giriş/çıkış formatını destekler ve manuel XML manipülasyonu olmadan PDF/UA uyumlu çıktı garantiler.
 
-**S:** Sorun yaşarsam destek mevcut mu?  
-**C:** Kesinlikle – topluluktan ve Aspose mühendislerinden yardım almak için [Aspose Destek Forumunu](https://forum.aspose.com/c/pdf/10) ziyaret edin.
+**S: Sorun yaşarsam destek mevcut mu?**  
+C: Kesinlikle – topluluktan ve Aspose mühendislerinden yardım almak için [Aspose Destek Forumunu](https://forum.aspose.com/c/pdf/10) ziyaret edin.
+
+## Kaynaklar
+- **Dokümantasyon:** Ayrıntılı kılavuzları [Aspose PDF Java Documentation](https://reference.aspose.com/pdf/java/) adresinde keşfedin.
+- **Kütüphaneyi indirin:** En son sürümü [Aspose Downloads](https://releases.aspose.com/pdf/java/) adresinden alın.
+- **Satın al:** Kalıcı bir lisansı [Aspose Purchase Page](https://purchase.aspose.com/buy) üzerinden edinin.
+- **Ücretsiz deneme:** [Aspose Free Trials](https://releases.aspose.com/pdf/java/) adresinden bir deneme başlatın.
+- **Geçici lisans:** Değerlendirme için geçici erişim almayı [Aspose Temporary License](https://purchase.aspose.com/temporary-license/) adresinden sağlayın.
+- **PDF'leri PDF/A'ya dönüştür:** Java'da PDF'leri PDF/A'ya dönüştürmeyi [How to Convert PDFs to PDF/A Using Aspose.PDF for Java: Step-by-Step Guide](/pdf/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/) ile öğrenin.
+- **İçindekiler tablosu oluştur:** PDF'lerde TOC oluşturma rehberini [Create a Table of Contents (TOC) in PDFs Using Aspose.PDF for Java: A Developer's Guide](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/) ile izleyin.
+- **Dijital imzalar:** İmzaları eklemek için [Create and Sign PDFs with Aspose.PDF for Java: A Complete Guide to Digital Signatures in Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/) rehberini kullanın.
 
 ---
 
-## Kaynaklar
-- **Dokümantasyon:** Ayrıntılı kılavuzları [Aspose PDF Java Documentation](https://reference.aspose.com/pdf/java/) adresinde keşfedin.  
-- **Kütüphane İndir:** En son sürümü [Aspose Downloads](https://releases.aspose.com/pdf/java/) adresinden alın.  
-- **Satın Al:** Kalıcı bir lisansı [Aspose Purchase Page](https://purchase.aspose.com/buy) üzerinden edinin.  
-- **Ücretsiz Deneme:** [Aspose Free Trials](https://releases.aspose.com/pdf/java/) adresinden bir deneme başlatın.  
-- **Geçici Lisans:** Değerlendirme için geçici erişim almayı [Aspose Temporary License](https://purchase.aspose.com/temporary-license/) üzerinden yapın.
-
-{{< blocks/products/products-backtop-button >}}
+**Son Güncelleme:** 2026-12-05  
+**Test Edilen Versiyon:** Aspose.PDF for Java 25.3  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 
-- [Aspose.PDF for Java Kullanarak PDF'leri PDF/A'ya Dönüştürme: Adım Adım Kılavuz](/pdf/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
-- [Aspose.PDF for Java Kullanarak PDF'lerde İçindekiler Tablosu (TOC) Oluşturma: Geliştirici Kılavuzu](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-- [Aspose.PDF for Java ile PDF Oluşturma ve İmzalama: Java'da Dijital İmzalar İçin Tam Kılavuz](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
-
+- [Aspose.PDF for Java Kullanarak Etiketli PDF'ler Oluşturma ve Yönetme: Belgelerinizde Erişilebilirliği Artırın](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
+- [Aspose.PDF for Java Kullanarak Görsellerle Erişilebilir PDF'ler Oluşturma: Etiketli PDF Oluşturma İçin Tam Kılavuz](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
+- [Aspose.PDF for Java Kullanarak PDF'lerde Erişilebilir Etiketli Tablolar Oluşturma](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
----
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+{{< blocks/products/products-backtop-button >}}

@@ -1,22 +1,29 @@
 ---
-date: '2026-05-18'
-description: تعلم كيفية وضع علامات على مستندات PDF باستخدام Aspose PDF و temporary
-  license في Java. دليل خطوة بخطوة يغطي الإعداد، وضع العلامات، وأفضل ممارسات الوصول.
+date: '2026-12-05'
+description: تعلم كيفية وضع علامة على مستندات PDF باستخدام Aspose.PDF وترخيص مؤقت
+  في Java، وإنشاء ملفات PDF معلمة تلبي معايير إمكانية الوصول.
 keywords:
 - how to tag pdf
-- temporary license aspose pdf
-- tagged PDFs Java
-- Aspose PDF accessibility
+- create tagged pdf
+- generate tagged pdf
+- optimize large pdf
+- add accessibility tags
+lastmod: '2026-12-05'
+og_description: كيفية وضع علامة على ملفات PDF باستخدام ترخيص مؤقت لـ Aspose.PDF في
+  Java — دليل خطوة بخطوة لإنشاء ملفات PDF معلمة، وتعيين اللغة والعنوان، وضمان الامتثال
+  لمعايير إمكانية الوصول.
+og_image_alt: 'Developer guide: Tag PDF with temporary Aspose.PDF license in Java'
+og_title: كيفية وضع علامة على ملفات PDF باستخدام ترخيص مؤقت لـ Aspose.PDF في Java
 schemas:
 - author: Aspose
-  dateModified: '2026-05-18'
+  dateModified: '2026-12-05'
   description: Learn how to tag PDF documents with Aspose PDF using a temporary license
     in Java. Step‑by‑step guide covers setup, tagging, and accessibility best practices.
-  headline: How to Tag PDF using Aspose Temporary License – Java
+  headline: Create Tagged Documents Using a Temporary License – Java
   type: TechArticle
 - description: Learn how to tag PDF documents with Aspose PDF using a temporary license
     in Java. Step‑by‑step guide covers setup, tagging, and accessibility best practices.
-  name: How to Tag PDF using Aspose Temporary License – Java
+  name: Create Tagged Documents Using a Temporary License – Java
   steps:
   - name: Import Necessary Packages
     text: The `Document` class is Aspose.PDF's core object that represents a PDF file
@@ -52,56 +59,58 @@ schemas:
       for help from the community and Aspose engineers.
     question: Is support available if I encounter issues?
   type: FAQPage
-title: كيفية وضع علامات PDF باستخدام Aspose Temporary License – Java
+tags:
+- tag PDF
+- Aspose.PDF
+- Java document processing
+- accessibility
+- temporary license
+title: كيفية وضع علامة على ملفات PDF باستخدام ترخيص مؤقت لـ Aspose.PDF في Java
 url: /ar/java/advanced-features/aspose-pdf-java-create-tagged-pdfs/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
-# كيفية وضع علامات على PDF باستخدام ترخيص Aspose المؤقت – Java
 
-## مقدمة
-في هذا الدرس ستكتشف **كيفية وضع علامات على pdf** باستخدام Aspose.PDF for Java مع **ترخيص مؤقت**. تضيف العلامات بنية منطقية يعتمد عليها قارئات الشاشة، مما يجعل ملفات PDF الخاصة بك متوافقة مع PDF/UA و WCAG. سنستعرض الحصول على الترخيص، تكوين المكتبة، بناء مستند مع علامات، وحفظه للاستخدام الفعلي — كل ذلك بشرح واضح ومحادث يمكنك اتباعه خطوة بخطوة.
+# كيفية وضع علامة على PDF باستخدام ترخيص مؤقت لـ Aspose.PDF في Java
+
+## المقدمة
+في هذا الدرس ستكتشف **كيفية وضع علامة على ملفات PDF** باستخدام Aspose.PDF للـ Java مع **ترخيص مؤقت**. تضيف العلامات بنية منطقية يعتمد عليها قارئو الشاشة، مما يجعل ملفات PDF الخاصة بك متوافقة مع PDF/UA و WCAG. سنستعرض الحصول على الترخيص، تكوين المكتبة، بناء مستند مع علامات، وحفظه للاستخدام الفعلي — كل ذلك بشرح واضح ومحادث يمكنك متابعته خطوة بخطوة.
 
 **ما ستتعلمه**
-- كيفية الحصول على ترخيص Aspose PDF المؤقت وتطبيقه
-- إعداد Aspose.PDF for Java باستخدام Maven أو Gradle
-- بناء بنية منطقية (العناوين، اللغة، الأقسام، التقسيمات)
-- حفظ PDF مع علامات كاملة جاهز لتقنيات المساعدة
-- سيناريوهات واقعية حيث تضيف ملفات PDF ذات العلامات قيمة قابلة للقياس
-
----
+- كيفية الحصول على ترخيص Aspose PDF مؤقت وتطبيقه  
+- إعداد Aspose.PDF للـ Java باستخدام Maven أو Gradle  
+- إنشاء بنية منطقية (العناوين، اللغة، الأقسام، التقسيمات)  
+- حفظ PDF مع علامات كاملة جاهز لتقنيات المساعدة  
+- سيناريوهات واقعية حيث تضيف ملفات PDF ذات العلامات قيمة قابلة للقياس  
 
 ## إجابات سريعة
-- **ما هو ترخيص Aspose PDF المؤقت؟** مفتاح مجاني ومحدود الوقت يفتح كامل Aspose.PDF API، بما في ذلك ميزات إمكانية الوصول.  
+- **ما هو ترخيص Aspose PDF المؤقت؟** مفتاح مجاني ومحدود الوقت يفتح كامل API الخاص بـ Aspose.PDF، بما في ذلك ميزات إمكانية الوصول.  
 - **هل أحتاج إلى ترخيص لإنشاء ملفات PDF ذات العلامات؟** نعم – واجهة برمجة تطبيقات العلامات متاحة فقط بعد تطبيق ترخيص (مؤقت أو دائم).  
 - **ما أدوات بناء Java المدعومة؟** كل من Maven و Gradle مدعومان بالكامل.  
-- **هل يمكنني تعيين لغة المستند والعنوان؟** بالتأكيد – توفر API طرقًا صريحة لكليهما.  
-- **هل PDF الناتج متوافق مع PDF/UA؟** تتبع البنية ذات العلامات توصيات PDF/UA، مما يحسن التوافق بشكل كبير.
-
----
+- **هل يمكنني ضبط لغة المستند والعنوان؟** بالتأكيد – توفر API طرقًا صريحة لكليهما.  
+- **هل PDF الناتج متوافق مع PDF/UA؟** البنية ذات العلامات تتبع توصيات PDF/UA، مما يحسن التوافق بشكل كبير.  
 
 ## ما هو ترخيص Aspose PDF المؤقت؟
-ترخيص **Aspose PDF المؤقت** هو مفتاح محدود الوقت يمنح وصولًا غير مقيد إلى جميع ميزات Aspose.PDF for Java، بما في ذلك أدوات إمكانية الوصول المتقدمة مثل وضع العلامات، إعدادات اللغة، وتعديل البنية المنطقية. إنه مثالي لمشاريع إثبات المفهوم أو تقييم المكتبة قبل شراء ترخيص دائم.
+**ترخيص Aspose PDF المؤقت** هو مفتاح محدود الوقت يمنح وصولًا غير مقيد إلى كل ميزة في Aspose.PDF للـ Java، بما في ذلك أدوات إمكانية الوصول المتقدمة مثل العلامات، إعدادات اللغة، وتعديل البنية المنطقية. إنه مثالي لمشاريع إثبات المفهوم أو لتقييم المكتبة قبل شراء ترخيص دائم.
 
 ## لماذا تستخدم ترخيصًا مؤقتًا لملفات PDF ذات العلامات؟
-يسمح لك الترخيص المؤقت بتقييم كامل قدرات وضع العلامات دون أي تكلفة، مما يضمن إمكانية التحقق من توافق PDF/UA، اختبار الأداء على مستندات كبيرة، وإظهار تحسينات إمكانية الوصول لأصحاب المصلحة قبل الالتزام بالشراء. بالإضافة إلى ذلك، يمنح الترخيص وصولًا غير مقيد إلى جميع ميزات API، مما يتيح دمج وضع العلامات بسلاسة في سير العمل الحالي وتقييم أي تخصيصات مطلوبة لتلبية متطلبات الامتثال الخاصة بك.
+يتيح لك الترخيص المؤقت تقييم كامل قدرات العلامات دون أي تكلفة، مما يضمن إمكانية التحقق من توافق PDF/UA، اختبار الأداء على مستندات كبيرة، وإظهار تحسينات إمكانية الوصول لأصحاب المصلحة قبل الالتزام بالشراء. بالإضافة إلى ذلك، يوفر الترخيص وصولًا غير مقيد إلى جميع ميزات API، مما يسمح بدمج العلامات بسلاسة في سير العمل الحالي وتقييم أي تخصيصات مطلوبة لمتطلبات الامتثال الخاصة بك.
 
----
+## كيف يختلف الترخيص المؤقت عن الترخيص الدائم؟
+الترخيص المؤقت صالح لمدة 30 يومًا ولا يتطلب معاملة ببطاقة ائتمان، بينما الترخيص الدائم دائم ويتضمن دعمًا أولويًا. كلاهما يفتح نفس سطح API، لذا يمكنك التطوير، الاختبار، وحتى شحن حلول نمطية باستخدام مفتاح مؤقت قبل اتخاذ قرار الشراء الكامل.
 
 ## المتطلبات المسبقة
-قبل البدء، تأكد من أنك تمتلك:
+قبل البدء، تأكد من أن لديك:
 
-- **Java Development Kit (JDK) 8+** مثبت.
-- **Aspose.PDF for Java 25.3** (أو أي إصدار أحدث).
-- **Maven أو Gradle** لإدارة التبعيات.
-- **ملف ترخيص مؤقت** – احصل عليه من صفحة الترخيص الخاصة بـ Aspose (الرابط أدناه).
+- **Java Development Kit (JDK) 8+** مثبت.  
+- **Aspose.PDF for Java 25.3** (أو أي إصدار أحدث).  
+- **Maven أو Gradle** لإدارة الاعتمادات.  
+- **ملف ترخيص مؤقت** – احصل عليه من صفحة الترخيص الخاصة بـ Aspose (الرابط أدناه).  
 
-### المكتبات المطلوبة والاعتمادات
+### المكتبات والاعتمادات المطلوبة
 أضف Aspose.PDF إلى مشروعك باستخدام إحدى أدوات البناء المدعومة.
 
 #### Maven
@@ -121,12 +130,10 @@ implementation 'com.aspose:aspose-pdf:25.3'
 ### الحصول على الترخيص
 احصل على **ترخيص مؤقت** للتجارب المجانية أو اشترِ ترخيصًا كاملاً لفتح جميع الميزات. زر [صفحة ترخيص Aspose](https://purchase.aspose.com/temporary-license/) لمزيد من التفاصيل.
 
----
+## إعداد Aspose.PDF للـ Java
+أضف الاعتماد في أداة إدارة المشروع الخاصة بك (Maven/Gradle). ثم، قم بتهيئة المكتبة:
 
-## إعداد Aspose.PDF for Java
-أضف الاعتماد في أداة إدارة المشروع (Maven/Gradle). ثم، قم بتهيئة المكتبة:
-
-تمثل فئة `Document` ملف PDF في الذاكرة وتوفر طرقًا لوضع العلامات والحفظ.
+فئة `Document` تمثل ملف PDF في الذاكرة وتوفر طرقًا للعلامات والحفظ.
 ```java
 import com.aspose.pdf.Document;
 
@@ -139,22 +146,20 @@ public class SetupAspose {
 }
 ```
 
----
-
 ## دليل التنفيذ
 
 ### إنشاء وتكوين مستند PDF مع علامات
-**نظرة عامة:** ابدأ بإنشاء PDF بمحتوى معلم لضمان إمكانية الوصول.
+نظرة عامة: ابدأ بإنشاء PDF بمحتوى مع علامات لضمان إمكانية الوصول.
 
-#### الخطوة 1: استيراد الحزم الضرورية
-فئة `Document` هي الكائن الأساسي في Aspose.PDF الذي يمثل ملف PDF في الذاكرة. استيراد الحزم الصحيحة يمنحك الوصول إلى جميع طرق وضع العلامات.
+#### الخطوة 1: استيراد الحزم اللازمة
+فئة `Document` هي الكائن الأساسي في Aspose.PDF الذي يمثل ملف PDF في الذاكرة. استيراد الحزم الصحيحة يمنحك الوصول إلى جميع طرق العلامات.
 ```java
 import com.aspose.pdf.Document;
 import com.aspose.pdf.tagged.ITaggedContent;
 ```
 
 #### الخطوة 2: إعداد دليل المستند
-حدد المجلد الذي سيتم حفظ PDF الناتج فيه. يسهّل الاستخدام المتسق لدليل مخصص إدارة الموارد ويجعل الاختبار الآلي أسهل.
+حدد المجلد الذي سيُحفظ فيه ملف PDF الناتج. الاستخدام المتسق لدليل مخصص يبسط إدارة الموارد ويجعل الاختبار الآلي أسهل.
 ```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Document document = new Document();
@@ -164,13 +169,13 @@ ITaggedContent taggedContent = document.getTaggedContent();
 taggedContent.setTitle("Tagged Pdf Document");
 taggedContent.setLanguage("en-US");
 ```
-- **لماذا:** يضمن تعيين العنوان واللغة أن قارئات الشاشة يمكنها تفسير بيانات التعريف الخاصة بالمستند بشكل صحيح.
+- **لماذا:** ضبط العنوان واللغة يضمن أن قارئات الشاشة يمكنها تفسير بيانات التعريف في المستند بشكل صحيح.
 
 ### إنشاء بنية منطقية للأقسام والتقسيمات
-**نظرة عامة:** تنظيم المحتوى إلى أقسام وتقسيمات حتى تتمكن تقنيات المساعدة من التنقل بفعالية.
+نظرة عامة: نظم المحتوى في أقسام وتقسيمات حتى تتمكن تقنيات المساعدة من التنقل بفعالية.
 
 #### الخطوة 1: استيراد عناصر البنية المنطقية
-`LogicalStructureElement` تمثل عنصرًا هيكليًا مثل قسم أو تقسيم داخل PDF معلم.
+`LogicalStructureElement` يمثل عنصرًا هيكليًا مثل قسم أو تقسيم داخل PDF مع علامات.
 ```java
 import com.aspose.pdf.tagged.logicalstructure.elements.StructureElement;
 import com.aspose.pdf.tagged.logicalstructure.elements.grouping.DivElement;
@@ -178,7 +183,7 @@ import com.aspose.pdf.tagged.logicalstructure.elements.grouping.SectElement;
 ```
 
 #### الخطوة 2: بناء بنية المستند
-أنشئ أقسامًا وتقسيمات داخل PDF الخاص بك، ثم اربطها بالبنية المنطقية للمستند. تعكس هذه الهرمية كيفية إدراك القارئ البشري للمستند.
+أنشئ أقسامًا وتقسيمات داخل PDF، ثم اربطها بالبنية المنطقية للمستند. هذه التسلسل الهرمي يعكس كيفية إدراك القارئ البشري للمستند.
 ```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY";
 StructureElement rootElement = taggedContent.getRootElement();
@@ -221,86 +226,71 @@ sect3.appendChild(div31);
 ```
 - **لماذا:** البنية المنطقية ضرورية لإمكانية الوصول، مما يسمح للمستخدمين بالقفز بين العناوين والجداول والرسوم بسهولة.
 
-### حفظ مستند PDF مع علامات
-**نظرة عامة:** حفظ المستند المهيكل على القرص، مع ضمان كتابة جميع العلامات بشكل صحيح.
+### حفظ مستند PDF مع العلامات
+نظرة عامة: احفظ المستند المهيكل على القرص، مع ضمان كتابة جميع العلامات بشكل صحيح.
 ```java
 document.save(outputDir + "/StructureElementsTree.pdf");
 ```
 
----
-
 ## التطبيقات العملية
-تكون ملفات PDF ذات العلامات مفيدة في سيناريوهات متعددة:
-
 1. **المواد التعليمية:** تحسين إمكانية الوصول للطلاب الذين يستخدمون قارئات الشاشة.  
-2. **المنشورات الحكومية:** تلبية متطلبات الامتثال الإلزامي لـ PDF/UA للوثائق العامة.  
-3. **التقارير المؤسسية:** توفير تجربة تنقل وبحث للمستثمرين والمحللين.
+2. **المنشورات الحكومية:** تلبية الالتزام الإلزامي بـ PDF/UA للوثائق العامة.  
+3. **تقارير الشركات:** توفير تجربة قابلة للتنقل والبحث للمستثمرين والمحللين.  
 
-يعمل دمج Aspose.PDF على تبسيط إدارة المستندات عبر هذه الاستخدامات، مما يقلل من الجهد اليدوي للوسم بنسبة تصل إلى **80 %** في المشاريع الكبيرة.
-
----
+دمج Aspose.PDF يبسط إدارة المستندات عبر هذه الحالات، ويقلل من الجهد اليدوي للعلامات بنسبة تصل إلى **80 %** في المشاريع واسعة النطاق.
 
 ## اعتبارات الأداء
-- **تحسين استخدام الذاكرة:** يمكن لـ Aspose.PDF معالجة مستندات **أكثر من 500 صفحة** دون تحميل الملف بالكامل في الذاكرة، بفضل بنية البث الخاصة به.  
-- **إدارة الموارد:** استدعِ صراحةً `document.dispose()` بعد الحفظ لتحرير الموارد الأصلية بسرعة.  
-- **ابقَ محدثًا:** كل إصدار رئيسي يضيف تحسينات في الأداء؛ التحديث ربع السنوي يمكن أن يحسن سرعة المعالجة بمعدل **15–20 %** في المتوسط.
-
----
+- **تحسين استخدام الذاكرة:** يمكن لـ Aspose.PDF معالجة مستندات بأكثر من **500 صفحة** دون تحميل الملف بالكامل في الذاكرة، بفضل بنية البث الخاصة به.  
+- **إدارة الموارد:** استدعِ `document.dispose()` صراحةً بعد الحفظ لتحرير الموارد الأصلية بسرعة.  
+- **ابقَ محدثًا:** كل إصدار رئيسي يضيف تحسينات في الأداء؛ التحديث كل ثلاثة أشهر يمكن أن يحسن سرعة المعالجة بنسبة **15–20 %** في المتوسط.
 
 ## المشكلات الشائعة والحلول
-يتم استخدام الفئة `License` لتطبيق الترخيص المؤقت أو الدائم على مكتبة Aspose.PDF.
-
 | المشكلة | الحل |
 |-------|----------|
 | **لم يتم تطبيق الترخيص** | تحقق من مسار ملف الترخيص المؤقت واستدعِ `License license = new License(); license.setLicense("Aspose.Total.lic");` قبل إنشاء أي `Document`. |
-| **العلامات مفقودة في المخرجات** | تأكد من استدعاء `document.getTaggedContent()` وتعيين عنوان المستند ولغته **قبل** إضافة أي عناصر بنية. |
+| **العلامات مفقودة في المخرجات** | تأكد من استدعاء `document.getTaggedContent()` وضبط عنوان المستند ولغته **قبل** إضافة أي عناصر بنية. |
 | **ملفات PDF الكبيرة تسبب OutOfMemoryError** | استخدم `document.optimizeResources()` وعند الإمكان، قسّم المعالجة إلى أجزاء أصغر. |
-| **رمز اللغة غير صحيح** | استخدم رموز ISO‑639‑1 (مثل `en-US`, `fr-FR`) لتتناسب مع توقعات قارئات الشاشة. |
-
----
+| **رمز لغة غير صحيح** | استخدم رموز ISO‑639‑1 (مثل `en-US`، `fr-FR`) لتتناسب مع توقعات قارئات الشاشة. |
 
 ## الأسئلة المتكررة
 
-**س: ما هو PDF المعلم؟**  
-ج: PDF المعلم يتضمن بنية دلالية تمكّن قارئات الشاشة من تفسير العناوين والجداول وترتيب القراءة بشكل صحيح.
+**س: ما هو PDF مع العلامات؟**  
+A: PDF مع العلامات يحتوي على بنية دلالية تمكّن قارئات الشاشة من تفسير العناوين والجداول وترتيب القراءة بشكل صحيح.
 
 **س: هل يمكنني استخدام Aspose.PDF مع أطر Java أخرى؟**  
-ج: نعم – المكتبة تعمل مع Spring و Jakarta EE وأي تطبيق Java يدعم Maven أو Gradle.
+A: نعم – المكتبة تعمل مع Spring، Jakarta EE، وأي تطبيق Java يدعم Maven أو Gradle.
 
-**س: كيف أتعامل مع المستندات الكبيرة بكفاءة؟**  
-ج: استدعِ `document.optimizeResources()` وعالج PDF في وضع البث للحفاظ على استهلاك الذاكرة منخفضًا.
+**س: كيف يمكنني التعامل مع المستندات الكبيرة بكفاءة؟**  
+A: استدعِ `document.optimizeResources()` وعالج PDF في وضع البث للحفاظ على استهلاك الذاكرة منخفضًا.
 
-**س: ما هي الفوائد الرئيسية لاستخدام Aspose.PDF للوسم؟**  
-ج: يقوم بأتمتة إنشاء العلامات، يدعم **أكثر من 50** تنسيقًا للمدخلات/المخرجات، ويضمن مخرجات متوافقة مع PDF/UA دون الحاجة لتعديل XML يدويًا.
+**س: ما هي الفوائد الرئيسية لاستخدام Aspose.PDF للعلامات؟**  
+A: إنه ي automatisates إنشاء العلامات، يدعم **أكثر من 50** تنسيق إدخال/إخراج، ويضمن مخرجات متوافقة مع PDF/UA دون الحاجة إلى تعديل XML يدوي.
 
 **س: هل يتوفر الدعم إذا واجهت مشاكل؟**  
-ج: بالتأكيد – زر [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10) للحصول على مساعدة من المجتمع ومهندسي Aspose.
-
----
+A: بالطبع – زر [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10) للحصول على مساعدة من المجتمع ومهندسي Aspose.
 
 ## الموارد
-- **التوثيق:** استكشف أدلة مفصلة في [توثيق Aspose PDF Java](https://reference.aspose.com/pdf/java/).  
-- **تنزيل المكتبة:** احصل على أحدث إصدار من [تنزيلات Aspose](https://releases.aspose.com/pdf/java/).  
-- **الشراء:** احصل على ترخيص دائم عبر [صفحة شراء Aspose](https://purchase.aspose.com/buy).  
-- **تجربة مجانية:** ابدأ بتجربة من [تجارب Aspose المجانية](https://releases.aspose.com/pdf/java/).  
-- **ترخيص مؤقت:** احصل على وصول مؤقت للتقييم عبر [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/).
+- **الوثائق:** استكشف أدلة مفصلة في [Aspose PDF Java Documentation](https://reference.aspose.com/pdf/java/).  
+- **تنزيل المكتبة:** احصل على أحدث إصدار من [Aspose Downloads](https://releases.aspose.com/pdf/java/).  
+- **الشراء:** احصل على ترخيص دائم عبر [Aspose Purchase Page](https://purchase.aspose.com/buy).  
+- **تجربة مجانية:** ابدأ تجربة من [Aspose Free Trials](https://releases.aspose.com/pdf/java/).  
+- **ترخيص مؤقت:** احصل على وصول مؤقت للتقييم عبر [Aspose Temporary License](https://purchase.aspose.com/temporary-license/).  
+- **تحويل PDFs إلى PDF/A:** تعرف على كيفية تحويل PDFs إلى PDF/A في Java عبر [How to Convert PDFs to PDF/A Using Aspose.PDF for Java: Step-by-Step Guide](/pdf/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/).  
+- **إنشاء جدول محتويات:** اتبع الدليل لإنشاء TOC في PDFs عبر [Create a Table of Contents (TOC) in PDFs Using Aspose.PDF for Java: A Developer's Guide](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/).  
+- **التوقيعات الرقمية:** أضف توقيعات باستخدام [Create and Sign PDFs with Aspose.PDF for Java: A Complete Guide to Digital Signatures in Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/).  
 
-{{< blocks/products/products-backtop-button >}}
+**آخر تحديث:** 2026-12-05  
+**تم الاختبار مع:** Aspose.PDF for Java 25.3  
+**المؤلف:** Aspose  
 
 ## الدروس ذات الصلة
-
-- [كيفية تحويل ملفات PDF إلى PDF/A باستخدام Aspose.PDF for Java: دليل خطوة بخطوة](/pdf/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
-- [إنشاء جدول محتويات (TOC) في ملفات PDF باستخدام Aspose.PDF for Java: دليل المطور](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-- [إنشاء وتوقيع ملفات PDF باستخدام Aspose.PDF for Java: دليل شامل للتوقيعات الرقمية في Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
-
+- [إنشاء وإدارة ملفات PDF ذات العلامات باستخدام Aspose.PDF للـ Java: تحسين إمكانية الوصول في مستنداتك](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
+- [إنشاء PDFs قابلة للوصول مع الصور باستخدام Aspose.PDF للـ Java: دليل كامل لإنشاء PDF مع علامات](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
+- [إنشاء جداول مع علامات قابلة للوصول في PDFs باستخدام Aspose.PDF للـ Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
----
-**آخر تحديث:** 2026-05-18  
-**تم الاختبار مع:** Aspose.PDF for Java 25.3  
-**المؤلف:** Aspose
+{{< blocks/products/products-backtop-button >}}
