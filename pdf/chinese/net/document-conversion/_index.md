@@ -98,7 +98,6 @@
 | [将 PDF 转换为 2.0 – 完整 ASP.NET 指南及错误日志记录](./convert-pdf-to-2-0-full-asp-net-guide-with-error-logging/) | 通过本分步指南了解如何使用 Aspose.PDF for .NET 在 ASP.NET 中将 PDF 转换为 PDF 2.0，并实现错误日志记录。|
 | [加载 PDF 文档并转换为 PDF/X‑4 – 完整指南](./load-pdf-document-and-convert-to-pdf-x-4-complete-guide/) | 通过本分步教程了解如何使用 Aspose.PDF for .NET 加载 PDF 文档并将其转换为 PDF/X‑4 格式。|
 | [在 C# 中将 PDF 转换为 PDF/X‑1A 并进行颜色管理](./convert-pdf-to-pdf-x-1a-with-color-management-in-c/) | 通过本分步指南了解如何使用 Aspose.PDF for .NET 在 C# 中将 PDF 转换为 PDF/X‑1A 并进行颜色管理。|  
-| [在 C# 中将 DOCX 转换为 HTML – 完整指南](./convert-docx-to-html-in-c-complete-guide/) | 通过本完整分步指南，学习使用 Aspose.PDF for .NET 在 C# 中将 DOCX 文档转换为 HTML。|
 | [使用 Aspose.Pdf 创建 PDF 图像 – 步骤指南](./create-pdf-image-with-aspose-pdf-step-by-step-guide/) | 通过本分步指南了解如何使用 Aspose.Pdf 在 C# 中创建 PDF 图像并进行自定义设置。|  
 | [如何使用 Aspose 转换 PDF – 完整分步指南](./how-to-convert-pdf-with-aspose-complete-step-by-step-guide/) | 通过本完整分步指南了解如何使用 Aspose 将 PDF 文件进行转换。|
 | [使用 Aspose.PDF 将 PDF 转换为 PDF/X-4 – 完整 C# 指南](./convert-pdf-to-pdf-x-4-with-aspose-pdf-complete-c-guide/) 通过本分步教程，学习在 C# 中使用 Aspose.PDF 将 PDF 转换为 PDF/X-4，涵盖关键设置和示例代码。|  
