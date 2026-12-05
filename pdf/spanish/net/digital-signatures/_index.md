@@ -95,7 +95,6 @@ Aprenda a validar firmas digitales en documentos PDF usando Aspose.PDF con ejemp
 
 Aprenda a cargar un PDF en C#, convertirlo a PDF/X‑4 y listar sus firmas digitales usando Aspose.PDF.
 
-### [Validar la firma de PDF y listar firmas PDF con Aspose.PDF – Guía completa](./validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)
 Aprenda a validar la firma de un PDF y a enumerar todas sus firmas usando Aspose.PDF en .NET.
 
 ### [Validar firma PDF con Aspose – Convertir PDF a HTML](./validate-pdf-signature-with-aspose-convert-pdf-to-html/)

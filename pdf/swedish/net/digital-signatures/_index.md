@@ -140,7 +140,6 @@ Lär dig steg-för-steg hur du signerar PDF-filer i C# med Aspose, inklusive kod
 
 Lär dig hur du kontrollerar och validerar digitala signaturer i PDF-filer med Aspose.PDF för .NET i en komplett steg-för-steg-guide.
 
-### [Validera PDF-signatur och lista PDF-signaturer med Aspose.PDF – Komplett guide](./validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)
 Lär dig hur du validerar PDF-signaturer och listar befintliga signaturer med Aspose.PDF för .NET i en komplett guide.
 
 ### [Hur man hämtar signaturer från ett Word-dokument i C#](./how-to-get-signatures-from-a-word-document-in-c/)
