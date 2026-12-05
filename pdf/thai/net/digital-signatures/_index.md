@@ -68,7 +68,6 @@
 เรียนรู้วิธีตรวจสอบลายเซ็น PDF ด้วย C# อย่างละเอียดเพื่อรับรองความสมบูรณ์ของเอกสาร
 
 ### [ตรวจสอบลายเซ็น PDF ด้วย C# – คู่มือฉบับสมบูรณ์เพื่อยืนยันลายเซ็นดิจิทัล PDF](./verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-### [ตรวจสอบลายเซ็น PDF ด้วย C# – คู่มือ Aspose.Pdf ฉบับสมบูรณ์](./validate-pdf-digital-signature-in-c-complete-aspose-pdf-guid/)
 เรียนรู้วิธีตรวจสอบลายเซ็นดิจิทัลในไฟล์ PDF ด้วย C# อย่างครบถ้วนด้วยคู่มือ Aspose.Pdf
 
 ### [ตรวจสอบลายเซ็น PDF ด้วย C# – คู่มือฉบับสมบูรณ์](./validate-pdf-signature-in-c-complete-guide/)

@@ -94,7 +94,6 @@ Lernen Sie, wie Sie PDF‑Signaturen in C# Schritt für Schritt mit Aspose.PDF p
 ### [Wie man Signaturen in PDF mit C# liest – Schritt‑für‑Schritt‑Anleitung](./how-to-read-signatures-in-pdf-with-c-step-by-step-guide/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDF‑Signaturen in C# auslesen und analysieren.
 
-### [PDF-Digitale Signatur in C# validieren – Vollständiger Aspose.Pdf-Leitfaden](./validate-pdf-digital-signature-in-c-complete-aspose-pdf-guid/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET digitale Signaturen in PDFs in C# vollständig validieren.
 
 ### [Digitale Signatur zu PDF in C# hinzufügen – Vollständiger Leitfaden](./add-digital-signature-pdf-in-c-complete-guide/)
