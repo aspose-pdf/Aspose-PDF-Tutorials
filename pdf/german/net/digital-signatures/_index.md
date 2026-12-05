@@ -30,7 +30,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET digitalen Signaturtext in PDFs an
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDF-Signaturen sicher erstellen, signieren und verifizieren. Optimieren Sie Ihre Dokumenten-Workflows mit diesem umfassenden Leitfaden.
 ### [So extrahieren Sie PDF-Signaturinformationen mit Aspose.PDF .NET: Eine Schritt‑für‑Schritt‑Anleitung](./extract-pdf-signature-info-aspose-pdf-net/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET digitale Signaturinformationen aus PDFs extrahieren. Diese Schritt‑für‑Schritt‑Anleitung behandelt Installation, Implementierung und praktische Anwendungen.
-### [So erhalten Sie Signaturen aus einer PDF in C# – Schritt‑für‑Schritt‑Anleitung](./how-to-get-signatures-from-a-pdf-in-c-step-by-step-guide/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET Signaturen aus einer PDF‑Datei auslesen und verarbeiten.
 
 ### [So implementieren Sie digitale Signaturen in .NET mit Aspose.PDF: Ein umfassender Leitfaden](./implement-pdf-signatures-dotnet-aspose-pdf-guide/)
