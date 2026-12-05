@@ -37,8 +37,8 @@ Here’s the thing: Aspose.Pdf makes it surprisingly straightforward. In this gu
 
 ## What You’ll Need Before You Start
 
-- **.NET 6** (or any recent .NET runtime) – the API we’ll use targets .NET Standard 2.0, so newer runtimes are fine.  
-- **Aspose.Pdf for .NET** NuGet package – version 23.5 or later is recommended.  
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
+- **Aspose.Pdf for .NET** NuGet package – the latest version is recommended.  
 - A signed PDF file (we’ll call it `signed.pdf`).  
 - A favorite IDE (Visual Studio, Rider, or VS Code will do).  
 
@@ -73,6 +73,7 @@ Create a new file named `Program.cs` (or replace the auto‑generated one) and a
 ```csharp
 using System;
 using Aspose.Pdf;
+using Aspose.Pdf.Facades;
 ```
 
 Now, inside the `Main` method, load the PDF:
@@ -98,12 +99,12 @@ catch (Exception ex)
 
 ### Step 3: Retrieve PDF Digital Signatures
 
-Now we’ll ask the library for the list of signature names. This is the core of **how to get PDF signatures**:
+The signature information is accessed through the `PdfFileSignature` class:
 
 ```csharp
 // Step 3: Retrieve the list of signature names embedded in the document
-// The GetSignatureNames method returns a collection of strings.
-var signatureNames = pdfDocument.Signatures.GetSignatureNames();
+var pdfSignature = new PdfFileSignature(pdfDocument);
+var signatureNames = pdfSignature.GetSignatureNames(); // IList<SignatureName>
 
 // If no signatures are found, inform the user.
 if (signatureNames == null || signatureNames.Count == 0)
@@ -113,7 +114,7 @@ if (signatureNames == null || signatureNames.Count == 0)
 }
 ```
 
-The `GetSignatureNames` call is the magic that **retrieves PDF digital signatures**. It returns identifiers like `"Signature1"` or `"DocSignature"` depending on how the PDF was signed.
+`GetSignatureNames` returns a collection of `SignatureName` objects representing each digital signature present in the PDF.
 
 ### Step 4: Display Each Signature Name
 
@@ -122,9 +123,9 @@ Finally, iterate over the collection and print each name to the console:
 ```csharp
 // Step 4: Iterate through the signatures and display each name
 Console.WriteLine("Digital signatures found in the PDF:");
-foreach (var signatureName in signatureNames)
+foreach (var sigName in signatureNames)
 {
-    Console.WriteLine($"- {signatureName}");
+    Console.WriteLine($"- {sigName.Name}");
 }
 ```
 
@@ -145,6 +146,7 @@ Putting it all together, here’s the complete, ready‑to‑run program:
 ```csharp
 using System;
 using Aspose.Pdf;
+using Aspose.Pdf.Facades;
 
 class Program
 {
@@ -165,7 +167,8 @@ class Program
         }
 
         // Retrieve the list of signature names.
-        var signatureNames = pdfDocument.Signatures.GetSignatureNames();
+        var pdfSignature = new PdfFileSignature(pdfDocument);
+        var signatureNames = pdfSignature.GetSignatureNames();
 
         if (signatureNames == null || signatureNames.Count == 0)
         {
@@ -174,9 +177,9 @@ class Program
         }
 
         Console.WriteLine("Digital signatures found in the PDF:");
-        foreach (var signatureName in signatureNames)
+        foreach (var sigName in signatureNames)
         {
-            Console.WriteLine($"- {signatureName}");
+            Console.WriteLine($"- {sigName.Name}");
         }
     }
 }
@@ -196,36 +199,34 @@ You should see the signature names printed, confirming that you have successfull
 
 ### What If the PDF Is Password‑Protected?
 
-Aspose.Pdf lets you open encrypted PDFs by supplying a password:
+Aspose.Pdf lets you open encrypted PDFs by supplying the password directly to the `Document` constructor:
 
 ```csharp
-var loadOptions = new Aspose.Pdf.LoadOptions { Password = "mySecret" };
-Document protectedDoc = new Document(pdfPath, loadOptions);
+string password = "mySecret";
+Document protectedDoc = new Document(pdfPath, password);
 ```
 
-After loading, the same `Signatures.GetSignatureNames()` call works as usual.
+After loading, you can retrieve the signatures in the same way as shown in the main example.
 
-### Large Documents and Performance
+### Reducing Memory Usage for Large Documents
 
-If you’re processing thousands of PDFs in a batch, consider re‑using the `Document` object’s stream instead of loading from disk each time. Also, enable **lazy loading**:
+The library does not provide a lazy‑loading option. To keep memory consumption low when processing large PDFs, you can enable object unload:
 
 ```csharp
-var loadOptions = new Aspose.Pdf.LoadOptions { EnableLazyLoading = true };
-Document lazyDoc = new Document(pdfPath, loadOptions);
+pdfDocument.EnableObjectUnload = true;
 ```
 
-Lazy loading reduces memory pressure, especially when you only need the signature metadata.
+This tells Aspose.Pdf to release objects that are no longer needed during processing.
 
 ### Verifying Signature Integrity (Beyond Extraction)
 
-The tutorial’s focus is on **how to get PDF signatures**, but you might eventually need to validate them. Aspose.Pdf provides a `ValidateSignature` method you can call on each signature name:
+The tutorial’s focus is on **how to get PDF signatures**, but you might eventually need to validate them. Aspose.Pdf provides a `VerifySignature` method you can call on each `SignatureName`:
 
 ```csharp
-foreach (var name in signatureNames)
+foreach (var sigName in signatureNames)
 {
-    var signature = pdfDocument.Signatures[name];
-    bool isValid = signature.ValidateSignature();
-    Console.WriteLine($"{name} is {(isValid ? "valid" : "invalid")}");
+    bool isValid = pdfSignature.VerifySignature(sigName);
+    Console.WriteLine($"{sigName.Name} is {(isValid ? "valid" : "invalid")}");
 }
 ```
 
