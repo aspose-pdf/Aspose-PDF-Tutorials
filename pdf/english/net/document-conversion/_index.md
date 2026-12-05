@@ -106,7 +106,6 @@ htmlDoc.Save("output.pdf");
 | [Create PDF/X-4 docx conversion in C# – complete guide](./create-pdf-x-4-docx-conversion-in-c-complete-guide/) | Learn how to convert DOCX to PDF/X‑4 using Aspose.PDF for .NET in this comprehensive C# guide. |
 | [Convert PDF to PDF/X-4 with Aspose.PDF – Complete C# Guide](./convert-pdf-to-pdf-x-4-with-aspose-pdf-complete-c-guide/) | Learn how to convert PDF to PDF/X‑4 with Aspose.PDF for .NET using a complete C# guide. |
 | [Convert PDF to PDF/X‑1A in C# – Complete Step‑by‑Step Guide](./convert-pdf-to-pdf-x-1a-in-c-complete-step-by-step-guide/) | Learn how to convert PDF to PDF/X‑1A using Aspose.PDF for .NET with this complete step‑by‑step C# guide. |
-| [Convert PDF to PDF/X-1a with C# – Step‑by‑Step Guide](./convert-pdf-to-pdf-x-1a-with-c-step-by-step-guide/) | Learn how to convert PDF to PDF/X‑1a using Aspose.PDF for .NET with this step‑by‑step guide. |
 | [Convert PDF to PDFX with Aspose.Pdf – Complete Guide](./convert-pdf-to-pdfx-with-aspose-pdf-complete-guide/) | Learn how to convert PDF to PDF/X using Aspose.PDF for .NET with this comprehensive step‑by‑step guide. |  
 | [convert pdf to pdf/x-1a in C# – Complete Guide](./convert-pdf-to-pdf-x-1a-in-c-complete-guide/) | Learn how to convert PDF to PDF/X‑1A using Aspose.PDF for .NET in C# with this complete step‑by‑step guide. |
 | [Convert PDF to PDF/X-4 with C# – Complete Aspose.Pdf Guide](./convert-pdf-to-pdf-x-4-with-c-complete-aspose-pdf-guide/) | Learn how to convert PDF to PDF/X‑4 using Aspose.PDF for .NET with a comprehensive C# guide. |

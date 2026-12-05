@@ -89,7 +89,6 @@ Vous apprendrez à définir les paramètres de conversion, à extraire du texte 
 | [Convertir PDF en PDF/X‑1A avec gestion des couleurs en C#](./convert-pdf-to-pdf-x-1a-with-color-management-in-c/) | Apprenez à convertir un PDF en PDF/X‑1A avec gestion des couleurs en C# à l'aide d'Aspose.PDF pour .NET. |
 | [Créer une image PDF avec Aspose.Pdf – Guide étape par étape](./create-pdf-image-with-aspose-pdf-step-by-step-guide/) | Apprenez à générer une image PDF à l'aide d'Aspose.Pdf avec ce guide détaillé étape par étape. |
 | [Comment convertir un PDF avec Aspose – Guide complet étape par étape](./how-to-convert-pdf-with-aspose-complete-step-by-step-guide/) | Apprenez à convertir un PDF avec Aspose grâce à ce guide complet étape par étape. |
-| [Convertir un PDF en PDF/X‑1a avec C# – Guide étape par étape](./convert-pdf-to-pdf-x-1a-with-c-step-by-step-guide/) | Apprenez à convertir un PDF en PDF/X‑1a avec C# grâce à ce guide détaillé étape par étape. |  
 | [Comment enregistrer un PDF en HTML sans images avec Aspose.PDF](./how-to-save-pdf-as-html-without-images-using-aspose-pdf/) | Apprenez à convertir un PDF en HTML sans inclure les images à l'aide d'Aspose.PDF pour .NET, guide étape par étape. |
 
 | [Ajouter une numérotation Bates à DOCX et convertir en PDF – Guide complet C#](./add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/) | Apprenez à ajouter une numérotation Bates à un fichier DOCX puis le convertir en PDF avec Aspose.PDF pour .NET en C#. |
