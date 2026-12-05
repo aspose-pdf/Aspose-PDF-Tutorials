@@ -237,7 +237,6 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 
 - [Cách Trích Xuất Thông Tin Chữ Ký PDF Sử Dụng Aspose.PDF .NET: Hướng Dẫn Từng Bước](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Cách Sử Dụng OCSP Để Xác Thực Chữ Ký Số PDF Trong C#](/pdf/english/net/programming-with-security-and-signatures/how-to-use-ocsp-to-validate-pdf-digital-signature-in-c/)
-- [Xác Thực Chữ Ký Số PDF Trong C# – Hướng Dẫn Đầy Đủ Aspose.PDF](/pdf/english/net/digital-signatures/validate-pdf-digital-signature-in-c-complete-aspose-pdf-guid/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

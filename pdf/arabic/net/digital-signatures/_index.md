@@ -40,7 +40,6 @@
 
 ### [دروس توقيع PDF – التحقق من توقيعات PDF في C# باستخدام Aspose.Pdf](./pdf-signature-tutorial-verify-pdf-signatures-in-c-with-aspos/)
 
-### [التحقق من التوقيع الرقمي لملف PDF في C# – دليل Aspose.Pdf الكامل](./validate-pdf-digital-signature-in-c-complete-aspose-pdf-guid/)
 تعرّف على كيفية التحقق من صحة التوقيع الرقمي لملفات PDF باستخدام Aspose.PDF في C# من خلال دليل شامل خطوة بخطوة.
 
 ### [التحقق من توقيع PDF في C# – دليل شامل](./validate-pdf-signature-in-c-complete-guide/)
