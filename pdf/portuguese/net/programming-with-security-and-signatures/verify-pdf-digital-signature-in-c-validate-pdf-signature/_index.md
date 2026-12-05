@@ -229,7 +229,6 @@ Feliz codificação, e mantenha seus PDFs confiáveis!
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como verificar PDF – Validar assinatura de PDF com Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [verificar assinatura de PDF em C# – Guia completo para validar assinatura digital de PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verificar assinatura digital](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

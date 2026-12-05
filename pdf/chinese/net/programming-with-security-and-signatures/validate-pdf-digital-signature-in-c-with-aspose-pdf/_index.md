@@ -237,7 +237,6 @@ class Program
 以下教程与本指南紧密相关，进一步扩展了本篇所示的技术。每篇资源都提供完整的代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [How to Verify PDF – Validate PDF Signature with Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

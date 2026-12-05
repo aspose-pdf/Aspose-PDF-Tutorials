@@ -245,7 +245,6 @@ if (info.Certificate != null)
 
 ## Related Tutorials
 
-- [如何驗證 PDF – 使用 Aspose 驗證 PDF 簽章](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [C# 中的 verify pdf signature – 完整驗證數位簽章 PDF 指南](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [精通 Aspose.PDF .NET：如何驗證 PDF 檔案中的數位簽章](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 
