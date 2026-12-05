@@ -229,7 +229,6 @@ Boldog kódolást, és tartsd megbízhatóan a PDF‑jeidet!
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan ellenőrizzük a PDF-et – PDF aláírás validálása Aspose-szal](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [PDF aláírás ellenőrzése C#‑ban – Teljes útmutató a digitális aláírás PDF validálásához](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose PDF .NET digitális aláírás ellenőrzése](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

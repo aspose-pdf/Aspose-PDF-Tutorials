@@ -246,7 +246,6 @@ Neváhejte experimentovat: vyzkoušejte jiný název podpisu, udělejte drobnou 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak ověřit PDF – Validovat podpis PDF s Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [ověřit podpis PDF v C# – Kompletní průvodce validací digitálního podpisu PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Jak extrahovat informace o podpisu PDF pomocí Aspose.PDF .NET: Průvodce krok za krokem](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 

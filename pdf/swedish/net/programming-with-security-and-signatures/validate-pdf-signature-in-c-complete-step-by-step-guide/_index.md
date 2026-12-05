@@ -228,7 +228,6 @@ Känn dig fri att justera OCSP‑endpointen, ansluta din egen certifikatbutik el
 
 ## Relaterade handledningar
 
-- [Hur man verifierar PDF – Validera PDF‑signatur med Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [verifiera pdf‑signatur i C# – Komplett guide för att validera digital signatur PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net verifiera digital signatur](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

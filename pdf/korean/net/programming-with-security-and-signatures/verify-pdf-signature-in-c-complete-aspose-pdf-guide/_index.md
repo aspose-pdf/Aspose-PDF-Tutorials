@@ -217,7 +217,6 @@ Console.WriteLine($"Certificate thumbprint: {verificationInfo.Certificate.Thumbp
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [PDF 검증 방법 – Aspose로 PDF 서명 검증](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [C#에서 PDF 서명 검증 – 디지털 서명 검증 완전 가이드](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net 디지털 서명 검증](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 
