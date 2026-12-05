@@ -38,7 +38,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET sichere digitale Signaturen in PD
 Erfahren Sie, wie Sie mit Aspose.PDF .NET digitale Signaturen effizient aus PDFs entfernen. Diese umfassende Anleitung behandelt das Entfernen einzelner und mehrerer Signaturen mit Schritt‑für‑Schritt‑Anleitungen.
 ### [So überprüfen Sie PDF-Signaturen mit Aspose.PDF für .NET: Ein umfassender Leitfaden](./verify-pdf-signatures-aspose-pdf-net/)
 Erfahren Sie, wie Sie digitale Signaturen in PDF-Dateien mit Aspose.PDF für .NET überprüfen. Diese Anleitung behandelt Einrichtung, Implementierung und praktische Anwendungen.
-### [So überprüfen Sie PDF‑Signaturen in C# – Vollständiges Schritt‑für‑Schritt‑Tutorial](./how-to-verify-pdf-signature-in-c-complete-step-by-step-tutor/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDF‑Signaturen in C# vollständig prüfen – Schritt‑für‑Schritt‑Anleitung mit Codebeispielen.
 
 ### [PDF-Signatur in C# prüfen – Vollständiger Leitfaden zur Validierung digitaler Signaturen](./verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
