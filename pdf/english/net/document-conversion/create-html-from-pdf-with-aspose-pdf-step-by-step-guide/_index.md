@@ -34,7 +34,7 @@ In this guide we’ll walk through everything you need to know: loading the PDF 
 
 ## What You’ll Need  
 
-- **Aspose.PDF for .NET** (the latest version – 23.12 at the time of writing).  
+- **Aspose.PDF for .NET** (the latest version).  
 - A .NET development environment (Visual Studio, Rider, or the `dotnet` CLI).  
 - A source PDF you want to transform; for demo purposes we’ll use `input.pdf` placed in a folder called `YOUR_DIRECTORY`.  
 
@@ -67,31 +67,28 @@ catch (Exception ex)
 
 ## Step 2 – Configure HTML Save Options  
 
-Aspose.PDF gives you granular control over the HTML output through `HtmlSaveOptions`. For many web projects you’ll want a lightweight file, so we’ll **skip embedding images**. That means images stay as separate files, making the HTML easier to cache and style.
+Aspose.PDF gives you granular control over the HTML output through `HtmlSaveOptions`. For many web projects you’ll want a lightweight file, so we’ll **save raster images as external files**. That keeps the HTML smaller while still providing the images as separate resources.
 
 ```csharp
-using Aspose.Pdf.Saving;
 
 // Step 2: Create HTML save options and configure them
 var htmlSaveOptions = new HtmlSaveOptions
 {
-    // Skip embedding images to produce a lighter HTML file
-    SkipImages = true,
+    // Save raster images as external PNG files referenced via SVG (default behavior)
+    RasterImagesSavingMode = HtmlSaveOptions.RasterImagesSavingModes.AsExternalPngFilesReferencedViaSvg,
 
-    // Optional: set the base folder for extracted resources
-    ResourcesFolder = @"YOUR_DIRECTORY\html_resources",
-    ResourcesFolderAlias = "resources"
+    // Set the folder where extracted image resources will be written
+    SpecialFolderForAllImages = @"YOUR_DIRECTORY\html_resources"
 };
 ```
 
 > **Why you might change these defaults:**  
-> - **`SkipImages = false`** – embed images as Base64 strings; useful for a single‑file export.  
+> - **`RasterImagesSavingMode = HtmlSaveOptions.RasterImagesSavingModes.DontSave`** – no images are saved at all.  
 > - **`SplitIntoPages = true`** – generate one HTML file per PDF page, handy for pagination.  
-> - **`Compress = true`** – minify the HTML output for production environments.  
 
 ## Step 3 – Save the PDF as an HTML File  
 
-Now that the document is loaded and the options are set, the conversion is a single method call. Aspose.PDF writes the HTML file and, because we told it to skip images, creates a folder with the extracted image assets.
+Now that the document is loaded and the options are set, the conversion is a single method call. Aspose.PDF writes the HTML file and, because we are saving images as external files, creates a folder with the extracted image assets.
 
 ```csharp
 // Step 3: Save the PDF as an HTML file using the configured options
@@ -113,7 +110,6 @@ Below is the complete, ready‑to‑run program. Copy‑paste it into a new Cons
 ```csharp
 using System;
 using Aspose.Pdf;
-using Aspose.Pdf.Saving;
 
 namespace PdfToHtmlDemo
 {
@@ -138,13 +134,11 @@ namespace PdfToHtmlDemo
             // 2️⃣ Configure HTML export options
             var htmlOptions = new HtmlSaveOptions
             {
-                SkipImages = true,
-                ResourcesFolder = @"YOUR_DIRECTORY\html_resources",
-                ResourcesFolderAlias = "resources",
+                RasterImagesSavingMode = HtmlSaveOptions.RasterImagesSavingModes.AsExternalPngFilesReferencedViaSvg,
+                SpecialFolderForAllImages = @"YOUR_DIRECTORY\html_resources",
                 // Uncomment any of the following for advanced scenarios
                 // SplitIntoPages = true,
-                // Compress = true,
-                // PageMargin = new MarginInfo(0, 0, 0, 0)
+                // PageMarginIfAny = new MarginInfo(0, 0, 0, 0)
             };
 
             // 3️⃣ Perform the conversion
@@ -172,22 +166,22 @@ Loaded PDF (3 pages).
 Successfully created HTML at: YOUR_DIRECTORY\output.html
 ```
 
-Open the generated `output.html` – you’ll see the text layout, headings, and any tables preserved. Images will appear as `<img src="resources/image1.png">` references.
+Open the generated `output.html` – you’ll see the text layout, headings, and any tables preserved. Images will appear as `<img src="html_resources/image1.png">` references.
 
 ## Common Variations & Edge Cases  
 
 | Situation | What to tweak | Why |
 |-----------|---------------|-----|
-| **You need inline images** | Set `SkipImages = false` | Embeds each image as a Base64 string, producing a single HTML file. |
+| **You need inline images** | Set `RasterImagesSavingMode = HtmlSaveOptions.RasterImagesSavingModes.DontSave` and embed images manually | No images are saved; you can embed them as Base64 strings yourself. |
 | **Large PDFs with many pages** | Enable `SplitIntoPages = true` | Generates `output_page1.html`, `output_page2.html`, … making navigation easier. |
-| **You want a CSS‑only layout** | Adjust `HtmlSaveOptions.FontEmbeddingMode` or use `ExportEmbeddedCss = true` | Controls whether fonts are embedded or referenced, affecting page size and styling. |
-| **PDF contains form fields** | Use `htmlOptions.PreserveFormFields = true` | Keeps interactive form elements in the HTML output. |
-| **Conversion throws “Invalid PDF file”** | Verify the file isn’t password‑protected, or pass the password via `Document(string, string)` constructor. | Aspose.PDF needs the correct credentials to open encrypted PDFs. |
+| **You want a CSS‑only layout** | Adjust `HtmlSaveOptions.FontSavingMode` or `PartsEmbeddingMode` | Controls whether fonts are embedded or referenced, affecting page size and styling. |
+| **PDF contains form fields** | Use `htmlOptions.PreserveFormFields = true` (if supported in future releases) | Keeps interactive form elements in the HTML output. |
+| **Conversion throws “Invalid PDF file”** | Verify the file isn’t password‑protected, or pass the password via `new Document(string, string)` constructor. | Aspose.PDF needs the correct credentials to open encrypted PDFs. |
 
 ## Pro Tips (From the Trenches)  
 
 - **Reuse `HtmlSaveOptions`** when converting many PDFs in a batch; it saves object allocation overhead.  
-- **Clean the resources folder** after each run if you enable `SkipImages = false`; otherwise you’ll accumulate orphaned image files.  
+- **Clean the resources folder** after each run if you change `RasterImagesSavingMode`; otherwise you’ll accumulate orphaned image files.  
 - **Test with PDFs that contain complex tables** – Aspose.PDF does a solid job, but you may need to post‑process the generated CSS for perfect alignment.  
 - **Log the conversion time** (`Stopwatch`) if you’re processing large documents; it helps spot performance bottlenecks.  
 
@@ -195,7 +189,7 @@ Open the generated `output.html` – you’ll see the text layout, headings, and
 
 We’ve just shown you how to **create HTML from PDF** using Aspose.PDF for .NET, covering the entire pipeline: **load PDF document**, configure **convert PDF to HTML** options, and finally **export PDF as HTML**. The snippet is complete, self‑contained, and ready for production use.  
 
-Next steps? Try swapping `SkipImages` for inline images, experiment with `SplitIntoPages`, or chain this conversion into a web API that accepts user‑uploaded PDFs and returns HTML on the fly. You could also explore the **aspose pdf to html** advanced settings like custom CSS, font embedding, or form preservation.  
+Next steps? Try swapping `RasterImagesSavingMode` for inline images, experiment with `SplitIntoPages`, or chain this conversion into a web API that accepts user‑uploaded PDFs and returns HTML on the fly. You could also explore the **aspose pdf to html** advanced settings like custom CSS, font embedding, or form preservation.  
 
 Got questions or a tricky PDF that didn’t render as expected? Drop a comment below – happy coding!  
 
