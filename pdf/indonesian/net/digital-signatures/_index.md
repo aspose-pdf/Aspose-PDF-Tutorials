@@ -65,7 +65,6 @@ Panduan lengkap untuk memverifikasi tanda tangan PDF menggunakan C# dengan Aspos
 ### [Validasi Tanda Tangan PDF di C# – Panduan Langkah demi Langkah](./validate-pdf-signature-in-c-step-by-step-guide/)
 Panduan lengkap untuk memvalidasi tanda tangan PDF menggunakan C# dengan Aspose.PDF, mencakup contoh kode dan langkah praktis.
 
-### [Ekstrak tanda tangan dari PDF dengan Aspose.Pdf – Panduan Lengkap](./extract-signatures-from-pdf-with-aspose-pdf-complete-guide/)
 Pelajari cara mengekstrak tanda tangan dari PDF menggunakan Aspose.Pdf dengan panduan lengkap langkah demi langkah.
 
 ### [Cara Mengubah Bahasa Tanda Tangan PDF dengan Aspose.PDF untuk .NET](./change-pdf-signature-language-aspose-net/)

@@ -65,7 +65,6 @@ Um tutorial de código para Aspose.PDF Net
 ### [Dominando o Aspose.PDF .NET: Como verificar assinaturas digitais em arquivos PDF](./aspose-pdf-net-verify-digital-signature/)
 Aprenda a verificar assinaturas digitais em arquivos PDF usando o Aspose.PDF para .NET. Garanta a integridade e a autenticidade do documento com nosso guia passo a passo.
 
-### [Extrair assinaturas de PDF com Aspose.PDF – Guia completo](./extract-signatures-from-pdf-with-aspose-pdf-complete-guide/)
 Aprenda a extrair assinaturas digitais de arquivos PDF usando Aspose.PDF, com exemplos de código e instruções passo a passo.
 
 Aprenda a validar a assinatura digital de um PDF usando C# e Aspose.PDF para .NET, passo a passo.

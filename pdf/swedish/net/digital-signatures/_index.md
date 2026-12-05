@@ -69,7 +69,6 @@ Lär dig hur du validerar PDF‑signaturer i C# med en tydlig steg‑för‑steg
 ### [Hur man verifierar PDF – Validera PDF-signatur med Aspose](./how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 Lär dig hur du verifierar PDF‑signaturer med Aspose i en steg‑för‑steg‑guide.
 
-### [Extrahera signaturer från PDF med Aspose.Pdf – Komplett guide](./extract-signatures-from-pdf-with-aspose-pdf-complete-guide/)
 Lär dig hur du extraherar alla digitala signaturer från PDF-dokument med Aspose.Pdf i .NET, inklusive kodexempel och steg‑för‑steg‑instruktioner.
 
 ### [Hur man extraherar signatär från PDF – Komplett C#‑guide](./how-to-extract-signer-from-pdf-complete-c-guide/)
