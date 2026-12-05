@@ -62,7 +62,6 @@ Leer hoe u PDF-handtekeningen kunt controleren met C# en Aspose.PDF in een uitge
 ### [PDF-handtekening verifiëren in C# – Complete stap‑voor‑stap gids](./how-to-verify-pdf-signature-in-c-complete-step-by-step-guide/)
 Leer hoe u digitale handtekeningen in PDF's kunt valideren met C# en Aspose.PDF voor .NET in deze uitgebreide stap‑voor‑stap gids.
 
-### [PDF-handtekening valideren in C# – een stapsgewijze handleiding](./validate-pdf-signature-in-c-step-by-step-guide/)
 
 ### [Hoe PDF te verifiëren – PDF-handtekening valideren met Aspose](./how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 Leer hoe u een PDF-handtekening kunt verifiëren met Aspose.

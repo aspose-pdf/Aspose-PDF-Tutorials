@@ -81,7 +81,6 @@ Dowiedz się, jak wyodrębnić informacje o sygnatariuszu z plików PDF przy uż
 
 Dowiedz się, jak zweryfikować podpis cyfrowy w pliku PDF przy użyciu C# i Aspose.PDF.
 
-### [Weryfikacja podpisu PDF w C# – przewodnik krok po kroku](./validate-pdf-signature-in-c-step-by-step-guide/)
 Dowiedz się, jak w C# zweryfikować podpis PDF przy użyciu Aspose.PDF, krok po kroku.
 
 Dowiedz się, jak zweryfikować podpis PDF w C# przy użyciu Aspose.PDF, krok po kroku.
