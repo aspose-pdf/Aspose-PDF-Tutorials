@@ -36,7 +36,6 @@ Bạn sẽ học cách chỉ định cài đặt chuyển đổi, trích xuất 
 | [PDF sang HTML](./pdf-to-html/) | Tìm hiểu cách chuyển đổi PDF sang HTML bằng Aspose.PDF cho .NET với hướng dẫn từng bước này. Hoàn hảo cho các nhà phát triển và người sáng tạo nội dung. |  
 | [PDF sang PDFA](./pdf-to-pdfa/) Tìm hiểu cách chuyển đổi tệp PDF sang định dạng PDF/A bằng Aspose.PDF cho .NET với hướng dẫn từng bước này. |
 | [Chuyển đổi PDF sang HTML trong C# – Hướng dẫn từng bước đơn giản](./convert-pdf-to-html-in-c-simple-step-by-step-guide/) | Tìm hiểu cách chuyển đổi tệp PDF sang HTML bằng Aspose.PDF cho .NET trong C# với hướng dẫn chi tiết từng bước. |
-| [Chuyển đổi DOCX sang HTML trong C# – Hướng dẫn đầy đủ](./convert-docx-to-html-in-c-complete-guide/) | Tìm hiểu cách chuyển đổi tệp DOCX sang HTML bằng Aspose.PDF cho .NET trong C# với hướng dẫn chi tiết từng bước. |
 | [PDF sang PDFA3b](./pdf-to-pdfa3b/) | Học cách chuyển đổi tệp PDF sang định dạng PDF/A-3B dễ dàng với Aspose.PDF cho .NET trong hướng dẫn từng bước này. |  
 | [Gợi ý phông chữ PDF sang PNG](./pdf-to-png-font-hinting/) | Học cách chuyển đổi PDF sang PNG với gợi ý phông chữ bằng Aspose.PDF cho .NET theo hướng dẫn từng bước dễ dàng. |  
 | [Hướng dẫn PDF sang PNG – Chuyển đổi các trang PDF sang PNG trong C#](./pdf-to-png-tutorial-convert-pdf-pages-to-png-in-c/) | Tìm hiểu cách chuyển đổi các trang PDF sang định dạng PNG bằng Aspose.PDF cho .NET trong C# với hướng dẫn chi tiết từng bước. |  
