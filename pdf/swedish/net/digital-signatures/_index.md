@@ -57,7 +57,6 @@ Lär dig hur du verifierar digitala signaturer i PDF-filer med Aspose.PDF för .
 
 Lär dig hur du kontrollerar PDF-signatur i C# med Aspose.PDF i en komplett steg-för-steg-guide.
 
-### [Hur man verifierar PDF-signatur i C# – Komplett steg‑för‑steg‑guide](./how-to-verify-pdf-signature-in-c-complete-step-by-step-guide/)
 Lär dig hur du verifierar PDF-signaturer i C# med en komplett steg‑för‑steg‑guide.
 
 ### [Verifiera PDF-signatur i C# – Steg‑för‑steg‑guide](./verify-pdf-signature-in-c-step-by-step-guide/)
