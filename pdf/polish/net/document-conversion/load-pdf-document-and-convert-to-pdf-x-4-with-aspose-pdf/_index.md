@@ -208,7 +208,6 @@ Jeśli źródłowy PDF zawiera nieobsługiwane funkcje, krok walidacji zgłosi
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Wczytaj dokument PDF C# – Konwertuj do PDF/X‑4 przy użyciu Aspose](/pdf/english/net/document-conversion/load-pdf-document-c-convert-to-pdf-x-4-with-aspose/)
-- [Wczytaj podpisany dokument PDF i wyświetl jego podpisy przy użyciu Aspose.Pdf for .NET – Samouczek C#](/pdf/english/net/digital-signatures/load-signed-pdf-document-and-list-its-signatures-c-guide/)
 - [Jak przekonwertować rozmiar strony PDF na A4 przy użyciu Aspose.PDF .NET | Przewodnik po manipulacji dokumentami](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

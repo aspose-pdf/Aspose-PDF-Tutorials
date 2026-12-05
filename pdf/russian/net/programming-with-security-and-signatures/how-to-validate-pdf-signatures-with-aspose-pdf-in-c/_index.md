@@ -313,7 +313,6 @@ namespace PdfSignatureValidator
 
 Следующие учебники охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Загрузить подписанный PDF‑документ и перечислить его подписи с помощью Aspose.Pdf for .NET – учебник C#](/pdf/english/net/digital-signatures/load-signed-pdf-document-and-list-its-signatures-c-guide/)
 - [Мастерство Aspose.PDF .NET: Как проверять цифровые подписи в PDF‑файлах](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Открыть подписанный PDF — Как читать его цифровые подписи](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 

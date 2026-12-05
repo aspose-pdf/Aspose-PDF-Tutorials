@@ -209,7 +209,6 @@ Jika PDF sumber mengandung fitur yang tidak didukung, langkah validasi akan mela
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Muat Dokumen PDF C# – Konversi ke PDF/X‑4 dengan Aspose](/pdf/english/net/document-conversion/load-pdf-document-c-convert-to-pdf-x-4-with-aspose/)
-- [Muat Dokumen PDF yang Ditandatangani dan Daftar Tandatangan Menggunakan Aspose.Pdf untuk .NET – Tutorial C#](/pdf/english/net/digital-signatures/load-signed-pdf-document-and-list-its-signatures-c-guide/)
 - [Cara Mengonversi Ukuran Halaman PDF ke A4 Menggunakan Aspose.PDF .NET | Panduan Manipulasi Dokumen](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
