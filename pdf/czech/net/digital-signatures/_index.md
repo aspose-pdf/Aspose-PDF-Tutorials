@@ -73,7 +73,6 @@ Naučte se, jak pomocí Aspose.PDF pro .NET extrahovat informace o podepisujíc�
 
 Naučte se, jak ověřit PDF podpisy v C# pomocí Aspose.PDF .NET v tomto podrobném krok‑za‑krokem průvodci.
 
-### [Jak ověřit podpis v PDF pomocí Aspose.Pdf – C# průvodce](./how-to-verify-signature-in-pdf-with-aspose-pdf-c-guide/)
 Naučte se, jak pomocí Aspose.Pdf v C# ověřit digitální podpisy v PDF souborech a zajistit integritu dokumentu.
 ### [Ověření podpisu PDF v C# – Kompletní průvodce validací digitálního podpisu PDF](./verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 Naučte se, jak ověřit digitální podpis PDF pomocí C# s Aspose.PDF pro .NET. Kompletní průvodce krok za krokem.
