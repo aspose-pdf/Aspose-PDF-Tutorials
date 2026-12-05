@@ -81,7 +81,6 @@ Hướng dẫn chi tiết cách lấy các chữ ký từ tệp PDF bằng C# v�
 Hướng dẫn cách tải tài liệu PDF, chuyển đổi sang định dạng PDF/X‑4 và liệt kê các chữ ký trong tài liệu bằng C#.
 Hướng dẫn cách xác thực chữ ký PDF và chuyển đổi tài liệu PDF sang HTML bằng Aspose.
 Hướng dẫn cách tải tài liệu PDF đã ký và liệt kê các chữ ký trong đó bằng C# với Aspose.PDF.
-### [Cách xác minh chữ ký PDF và thêm hình chữ nhật vào PDF với Aspose](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 Hướng dẫn cách xác minh chữ ký số trong PDF và vẽ hình chữ nhật lên tài liệu bằng Aspose.PDF cho .NET.
 Hướng dẫn cách xuất PDF sang HTML và xác thực chữ ký PDF bằng Aspose.
 Hướng dẫn chi tiết cách xác minh chữ ký số trong tài liệu PDF bằng Aspose.Pdf sử dụng C#.

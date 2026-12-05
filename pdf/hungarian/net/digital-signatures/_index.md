@@ -80,7 +80,6 @@ Ismerje meg, hogyan ellenőrizheti egy PDF aláírásának érvényességét C#-
 Ismerje meg, hogyan tölthet be PDF-et C#-ban, konvertálhatja PDF/X‑4-re, és listázhatja a benne lévő aláírásokat az Aspose.PDF for .NET használatával.
 Ismerje meg, hogyan ellenőrizheti a PDF aláírását és konvertálhatja a dokumentumot HTML formátumba az Aspose.PDF for .NET használatával.
 Ismerje meg, hogyan tölthet be aláírt PDF-fájlt, és listázhatja ki benne található aláírásokat C#-ban az Aspose.PDF használatával.
-### [PDF aláírás ellenőrzése és téglalap hozzáadása PDF-hez az Aspose-szal](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 Ismerje meg, hogyan ellenőrizheti a PDF aláírást, és adhat hozzá téglalap alakú megjegyzést az Aspose.PDF segítségével.
 Ismerje meg, hogyan exportálhat PDF-et HTML formátumba, és ellenőrizheti a PDF-aláírást az Aspose használatával.
 ### [PDF mentése HTML-ként és a PDF-aláírások ellenőrzése](./how-to-save-pdf-as-html-and-validate-pdf-signatures/)

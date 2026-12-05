@@ -102,7 +102,6 @@ Aspose.PDF .NET 代码教程
 演示如何使用 Aspose.PDF 将 PDF 转换为 HTML 并验证其数字签名。
 
 了解如何使用 Aspose.PDF for .NET 加载已签名的 PDF 并列出所有签名信息的分步指南。
-### [使用 Aspose 验证 PDF 签名并在 PDF 中添加矩形](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 学习如何使用 Aspose.PDF 验证 PDF 的数字签名并在文档中绘制矩形标记。
 了解如何使用 Aspose.PDF 将 PDF 转换为 HTML，并在转换后验证其数字签名。
 ### [如何从 PDF 中提取签署者 – 完整 C# 指南](./how-to-extract-signer-from-pdf-complete-c-guide/)
