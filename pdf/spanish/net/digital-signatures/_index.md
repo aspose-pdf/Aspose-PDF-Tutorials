@@ -30,7 +30,6 @@ Aprenda a personalizar el texto de la firma digital en archivos PDF con Aspose.P
 
 Aprenda a crear, firmar y verificar firmas PDF de forma segura con Aspose.PDF para .NET. Optimice sus flujos de trabajo con esta guía completa.
 
-### [Cómo firmar PDF usando certificado – Guía completa en C#](./how-to-sign-pdf-using-certificate-complete-c-guide/)
 Aprenda a firmar PDFs con un certificado digital usando Aspose.PDF para .NET en C# paso a paso.
 
 ### [Cómo extraer información de firma de PDF con Aspose.PDF .NET: guía paso a paso](./extract-pdf-signature-info-aspose-pdf-net/)
