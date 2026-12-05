@@ -317,7 +317,6 @@ Haben Sie Fragen oder stoßen Sie auf ein Problem? Hinterlassen Sie unten einen 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [PDF-Dokument laden C# – Konvertieren zu PDF/X‑4 & Signaturen auflisten](/pdf/english/net/digital-signatures/load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 - [Wie man PDF‑Signaturen mit Aspose.PDF für .NET verifiziert : Ein umfassender Leitfaden](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [Wie man PDF‑Digitale Signaturen mit Aspose.PDF .NET entfernt | Vollständige Anleitung](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
 

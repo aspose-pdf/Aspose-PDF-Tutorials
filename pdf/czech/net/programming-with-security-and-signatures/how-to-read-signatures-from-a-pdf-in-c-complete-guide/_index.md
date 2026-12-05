@@ -240,7 +240,6 @@ Neváhejte experimentovat, klást otázky v komentářích nebo sdílet své vla
 
 - [Jak ověřit PDF podpisy pomocí Aspose.PDF pro .NET: Kompletní průvodce](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [Jak extrahovat informace o PDF podpisu pomocí Aspose.PDF .NET: Krok za krokem průvodce](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [Načíst PDF dokument C# – převést na PDF/X‑4 a vypsat podpisy](/pdf/english/net/digital-signatures/load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

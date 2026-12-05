@@ -244,7 +244,6 @@ class Program
 
 - [Как проверить подписи PDF с помощью Aspose.PDF для .NET: Полное руководство](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [Как извлечь информацию о подписи PDF с помощью Aspose.PDF .NET: Пошаговое руководство](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [Загрузка PDF‑документа C# – Конвертация в PDF/X‑4 и перечисление подписей](/pdf/english/net/digital-signatures/load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

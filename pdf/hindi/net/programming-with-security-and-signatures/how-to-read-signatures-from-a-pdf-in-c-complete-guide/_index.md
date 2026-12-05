@@ -244,7 +244,6 @@ class Program
 
 - [Aspose.PDF for .NET के साथ PDF सिग्नेचर वेरिफ़ाई कैसे करें: एक व्यापक गाइड](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [Aspose.PDF .NET का उपयोग करके PDF सिग्नेचर जानकारी निकालना: चरण‑दर‑चरण गाइड](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [PDF दस्तावेज़ C# लोड करें – PDF/X‑4 में कनवर्ट करें & सिग्नेचर सूचीबद्ध करें](/pdf/english/net/digital-signatures/load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

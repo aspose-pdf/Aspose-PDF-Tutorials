@@ -242,7 +242,6 @@ class Program
 
 - [كيفية التحقق من توقيعات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [كيفية استخراج معلومات توقيع PDF باستخدام Aspose.PDF .NET: دليل خطوة بخطوة](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [تحميل مستند PDF C# – التحويل إلى PDF/X‑4 & سرد التوقيعات](/pdf/english/net/digital-signatures/load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

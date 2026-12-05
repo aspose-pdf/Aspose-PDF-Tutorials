@@ -240,7 +240,6 @@ class Program
 
 - [如何使用 Aspose.PDF for .NET 驗證 PDF 簽名：完整指南](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [如何使用 Aspose.PDF .NET 提取 PDF 簽名資訊：一步步指南](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [載入 PDF 文件 C# – 轉換為 PDF/X‑4 並列出簽名](/pdf/english/net/digital-signatures/load-pdf-document-c-convert-to-pdf-x-4-list-signatures/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
