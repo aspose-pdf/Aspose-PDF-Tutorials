@@ -86,7 +86,6 @@
 | [تحويل PDF إلى PDF/X-1A مع إدارة الألوان في C#](./convert-pdf-to-pdf-x-1a-with-color-management-in-c/) |تعرف على كيفية تحويل ملفات PDF إلى صيغة PDF/X-1A مع إدارة الألوان باستخدام Aspose.PDF لـ .NET في دليل خطوة بخطوة. |  
 | [إنشاء صورة PDF باستخدام Aspose.Pdf – دليل خطوة بخطوة](./create-pdf-image-with-aspose-pdf-step-by-step-guide/) |تعلم كيفية إنشاء صورة PDF باستخدام Aspose.PDF لـ .NET من خلال هذا الدليل خطوة بخطوة. |  
 | [كيفية تحويل PDF باستخدام Aspose – دليل شامل خطوة بخطوة](./how-to-convert-pdf-with-aspose-complete-step-by-step-guide/) |تعرف على كيفية تحويل ملفات PDF باستخدام Aspose خطوة بخطوة مع شرح مفصل وأمثلة برمجية. |
-| [تحويل PDF إلى PDF/X‑1A باستخدام C# – دليل كامل](./convert-pdf-to-pdf-x-1a-in-c-complete-guide/) |تعرف على كيفية تحويل ملفات PDF إلى صيغة PDF/X‑1A باستخدام Aspose.PDF لـ .NET مع دليل خطوة بخطوة. |
 | [دليل تحويل PDFX4 – تعيين معيار PDF وتحويل PDF باستخدام Aspose](./pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/) |تعلم كيفية تعيين معيار PDF/X‑4 وتحويل ملفات PDF باستخدام Aspose.PDF لـ .NET. |
 | [كيفية تضمين ملف تعريف ICC وتحويل PDF إلى PDF/X-1 باستخدام Aspose.Pdf](./how-to-embed-icc-profile-and-convert-pdf-to-pdf-x-1-with-asp/) |تعرف على كيفية تضمين ملف تعريف ICC وتحويل ملفات PDF إلى PDF/X-1 باستخدام Aspose.Pdf لـ .NET خطوة بخطوة. |
 | [كيفية حفظ PDF كـ HTML دون صور باستخدام Aspose.PDF](./how-to-save-pdf-as-html-without-images-using-aspose-pdf/) |تعلم كيفية حفظ ملفات PDF كـ HTML دون تضمين الصور باستخدام Aspose.PDF لـ .NET خطوة بخطوة. |
