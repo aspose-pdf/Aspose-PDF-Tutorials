@@ -102,7 +102,6 @@ C# kullanarak imzalı PDF dosyasını nasıl yükleyeceğinizi ve içindeki tüm
 Aspose.PDF for .NET kullanarak PDF imzasını doğrulama ve belgeye dikdörtgen şekli ekleme adımlarını öğrenin.
 Aspose.PDF for .NET ile PDF'yi HTML'ye dönüştürün ve PDF imzasını doğrulama adımlarını öğrenin.
 Aspose.PDF kullanarak PDF dosyalarındaki dijital imzaları C# ile nasıl doğrulayacağınızı adım adım öğrenin.
-### [PDF İmza Öğreticisi – C# ile Aspose.PDF Kullanarak PDF İmzalarını Doğrulama](./pdf-signature-tutorial-verify-pdf-signatures-in-c-with-aspos/)
 C# ve Aspose.PDF ile PDF imzalarını doğrulamak için adım adım kılavuz.
 
 Aspose.Pdf kullanarak PDF dosyalarından dijital imzaları nasıl çıkaracağınızı öğrenin. Bu kılavuz adım adım örnekler içerir.
