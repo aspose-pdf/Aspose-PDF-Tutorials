@@ -58,7 +58,6 @@
 ### [التحقق من توقيع PDF وإضافة مستطيل إلى PDF باستخدام Aspose](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 تعلم كيفية التحقق من توقيع PDF وإدراج شكل مستطيل في المستند باستخدام مكتبة Aspose.PDF لـ .NET.
 تعلم كيفية تصدير ملفات PDF إلى HTML والتحقق من صحة توقيع PDF باستخدام مكتبة Aspose.
-### [كيفية التحقق من التوقيع في PDF باستخدام Aspose.PDF – دليل C#](./how-to-verify-signature-in-pdf-with-aspose-pdf-c-guide/)
 تعرف على كيفية استخراج جميع التوقيعات من ملفات PDF باستخدام Aspose.Pdf خطوة بخطوة في هذا الدليل الكامل.
 
 ### [كيفية استخراج التوقيعات من ملف PDF باستخدام C# – دليل خطوة بخطوة](./how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)

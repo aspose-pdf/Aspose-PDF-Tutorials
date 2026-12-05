@@ -42,7 +42,6 @@ Dowiedz się, jak skutecznie usuwać podpisy cyfrowe z plików PDF za pomocą As
 Dowiedz się, jak weryfikować podpisy cyfrowe w plikach PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania.
 ### [Weryfikacja podpisu PDF w C# – Kompletny przewodnik walidacji cyfrowego podpisu PDF](./verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 Dowiedz się, jak zweryfikować podpis cyfrowy w plikach PDF przy użyciu C# i Aspose.PDF .NET.
-### [Jak zweryfikować podpis w PDF przy użyciu Aspose.Pdf – przewodnik C#](./how-to-verify-signature-in-pdf-with-aspose-pdf-c-guide/)
 Dowiedz się, jak weryfikować podpisy w plikach PDF przy użyciu Aspose.Pdf w C#.
 ### [Weryfikacja podpisu PDF w C# – Kompletny przewodnik](./validate-pdf-signature-in-c-complete-guide/)
 Dowiedz się, jak zweryfikować podpis PDF przy użyciu C# i Aspose.PDF .NET, krok po kroku.
