@@ -82,7 +82,6 @@ C# kullanarak PDF dosyasından imzalayan bilgilerini nasıl çıkaracağınızı
 ### [C# ile PDF İmza Adlarını Alın – Tam Programlama Kılavuzu](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
 C# kullanarak PDF dosyalarındaki imza adlarını nasıl alacağınızı adım adım gösteren kapsamlı bir rehber.
 
-### [C# ile PDF İmzasını Doğrulama – Tam Adım Adım Kılavuz](./how-to-verify-pdf-signature-in-c-complete-step-by-step-tutor/)
 C# kullanarak PDF dosyalarındaki dijital imzaları nasıl doğrulayacağınızı adım adım gösteren kapsamlı bir rehber.
 C# ile PDF imzasının geçerliliğini kontrol etmeyi öğrenin.
 

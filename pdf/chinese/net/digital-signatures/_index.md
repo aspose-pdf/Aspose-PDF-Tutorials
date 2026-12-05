@@ -81,7 +81,6 @@ Aspose.PDF .NET 代码教程
 ### [如何在 C# 中从 PDF 提取签名 – 分步指南](./how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
 了解如何使用 C# 从 PDF 中提取数字签名的步骤和示例代码。
 
-### [如何在 C# 中验证 PDF 签名 – 完整分步教程](./how-to-verify-pdf-signature-in-c-complete-step-by-step-tutor/)
 本完整分步指南展示如何使用 Aspose.PDF for .NET 在 C# 中验证 PDF 签名，确保文档完整性和真实性。
 
 了解如何使用 C# 与 Aspose.PDF for .NET 检查并验证 PDF 的数字签名，确保文档安全。
