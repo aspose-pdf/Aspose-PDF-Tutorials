@@ -78,7 +78,6 @@ Aspose का उपयोग करके PDF को HTML में बदल�
 Aspose.Pdf का उपयोग करके C# में PDF हस्ताक्षरों को सत्यापित करने के चरण-दर-चरण मार्गदर्शन।
 ### [pdf हस्ताक्षर ट्यूटोरियल – C# में Aspose.Pdf के साथ PDF हस्ताक्षरों को सत्यापित करें](./pdf-signature-tutorial-verify-pdf-signatures-in-c-with-aspos/)
 
-### [PDF हस्ताक्षर को सत्यापित करने और PDF में Bates नंबरिंग जोड़ने की विधि](./how-to-validate-pdf-signature-and-add-bates-numbering-to-pdf/)
 PDF हस्ताक्षर की वैधता जांचें और Bates नंबरिंग जोड़ने के चरण-दर-चरण मार्गदर्शन।
 
 ### [PDF से साइनर निकालने का तरीका – पूर्ण C# गाइड](./how-to-extract-signer-from-pdf-complete-c-guide/)
