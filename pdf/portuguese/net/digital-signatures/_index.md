@@ -70,7 +70,6 @@ Aprenda a extrair assinaturas digitais de arquivos PDF usando Aspose.PDF, com ex
 Aprenda a validar a assinatura digital de um PDF usando C# e Aspose.PDF para .NET, passo a passo.
 
 Aprenda a validar assinaturas digitais em PDFs usando Aspose.Pdf para .NET com exemplos em C# passo a passo.
-### [Recuperar nomes de assinaturas PDF em C# – Guia completo de programação](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
 Aprenda a extrair os nomes das assinaturas de documentos PDF usando C# e Aspose.PDF, com exemplos completos de código.
 
 Aprenda a verificar assinaturas de PDF em C# usando Aspose.PDF, garantindo a integridade e autenticidade dos documentos passo a passo.
