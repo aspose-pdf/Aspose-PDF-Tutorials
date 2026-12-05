@@ -256,7 +256,6 @@ Ezeknek a kiegészítőknek a elsajátításával egy egyszerű ellenőrző szkr
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan validáljuk a PDF-et az Aspose.PDF‑vel – PDF aláírás érvényességének ellenőrzése C#‑ban](/pdf/english/net/digital-signatures/how-to-validate-pdf-with-aspose-pdf-check-pdf-signature-vali/)
 - [PDF digitális aláírás ellenőrzése C#‑ban az Aspose.PDF‑vel](/pdf/english/net/programming-with-security-and-signatures/validate-pdf-digital-signature-in-c-with-aspose-pdf/)
 - [PDF aláírás tutorial: PDF digitális aláírás ellenőrzése az Aspose.PDF‑vel](/pdf/english/net/programming-with-security-and-signatures/pdf-signature-tutorial-validate-a-pdf-digital-signature-with/)
 
