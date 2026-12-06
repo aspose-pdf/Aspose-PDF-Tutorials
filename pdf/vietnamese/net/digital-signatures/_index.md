@@ -114,7 +114,6 @@ Hướng dẫn chi tiết cách xác thực chữ ký PDF và thêm số Bates v
 
 ### [Cách lấy chữ ký từ tài liệu Word trong C#](./how-to-get-signatures-from-a-word-document-in-c/)
 
-### [Cách ký PDF bằng chứng chỉ – Hướng dẫn C# toàn diện](./how-to-sign-pdf-using-certificate-complete-c-guide/)
 Hướng dẫn chi tiết cách ký tài liệu PDF bằng chứng chỉ số trong C#, bao gồm cài đặt, ký và xác thực.
 
 ### [Cách ký PDF trong C# – Hướng dẫn toàn diện với Aspose](./how-to-sign-pdf-in-c-complete-guide-with-aspose/)
