@@ -76,7 +76,6 @@ Dowiedz się, jak w Aspose.PDF dla .NET dodać nową stronę i narysować prosto
 Dowiedz się, jak w Aspose.PDF dodać nową stronę, rysować kształty i zapisać dokument PDF w aplikacji .NET.
 ### [Tworzenie dokumentu PDF przy użyciu Aspose w C# – przewodnik krok po kroku](./create-pdf-document-with-aspose-in-c-step-by-step-guide/)
 Dowiedz się, jak krok po kroku utworzyć dokument PDF w C# przy użyciu Aspose, dodając strony i zapisując plik.
-### [Tworzenie dokumentu PDF w C# – Dodaj pustą stronę i narysuj prostokąt](./create-pdf-document-c-add-blank-page-draw-rectangle/)
 Dowiedz się, jak w C# utworzyć dokument PDF, dodać pustą stronę i narysować prostokąt przy użyciu Aspose.PDF.
 ### [Utwórz dokument PDF w C# – Dodaj pustą stronę, tagi i zakres](./create-pdf-document-in-c-add-blank-page-tags-and-span/)
 Dowiedz się, jak w C# dodać pustą stronę, tagi i element span do dokumentu PDF przy użyciu Aspose.PDF.

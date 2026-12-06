@@ -32,7 +32,6 @@ Lär dig hur du skapar professionella PDF-dokument med exakta layouter med Aspos
 ### [Skapa professionella PDF-filer med text och bilder med Aspose.PDF för .NET](./create-pdfs-text-images-aspose-pdf-net/)
 Lär dig hur du genererar dynamiska PDF-dokument med text och bilder med Aspose.PDF för .NET. Effektivisera din dokumentskapandeprocess.
 
-### [Skapa PDF-dokument C# – Lägg till tom sida och rita rektangel](./create-pdf-document-c-add-blank-page-draw-rectangle/)
 Lär dig hur du skapar ett PDF-dokument i C#, lägger till en tom sida och ritar en rektangel med Aspose.PDF för .NET.
 
 ### [Skapa PDF-dokument med en tom sida och rektangel](./how-to-create-pdf-document-with-a-blank-page-and-rectangle/)

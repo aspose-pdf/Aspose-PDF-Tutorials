@@ -86,7 +86,6 @@
 ### [สร้างเอกสาร PDF ด้วย Aspose ใน C# – คู่มือทีละขั้นตอน](./create-pdf-document-with-aspose-in-c-step-by-step-guide/)
 เรียนรู้วิธีสร้างเอกสาร PDF อย่างละเอียดด้วย Aspose ใน C# ผ่านขั้นตอนที่ชัดเจนและตัวอย่างโค้ด
 
-### [สร้างเอกสาร PDF ด้วย C# – เพิ่มหน้าว่างและวาดสี่เหลี่ยม](./create-pdf-document-c-add-blank-page-draw-rectangle/)
 เรียนรู้วิธีเพิ่มหน้าว่างและวาดสี่เหลี่ยมในเอกสาร PDF ด้วย Aspose.PDF สำหรับ .NET
 
 ### [วิธีสร้างเอกสาร PDF ด้วยหน้าเปล่าและสี่เหลี่ยม](./how-to-create-pdf-document-with-a-blank-page-and-rectangle/)
