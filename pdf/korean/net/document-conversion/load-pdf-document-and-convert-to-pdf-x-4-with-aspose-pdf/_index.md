@@ -206,7 +206,6 @@ The file is a valid PDF/X‑4 document.
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스에는 단계별 설명이 포함된 완전한 코드 예제가 제공되어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [PDF 문서 로드 C# – Aspose로 PDF/X‑4 변환](/pdf/english/net/document-conversion/load-pdf-document-c-convert-to-pdf-x-4-with-aspose/)
 - [Aspose.PDF .NET을 사용하여 PDF 페이지 크기를 A4로 변환하는 방법 | 문서 조작 가이드](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
