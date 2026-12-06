@@ -335,7 +335,6 @@ using (var ms = new MemoryStream())
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند PDF C# – دليل إضافة ترقيم بايتس](/pdf/english/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/)
 - [كيفية إضافة ترقيم بايتس في PDF باستخدام C# – دليل كامل](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-c-complete-guide/)
 - [دروس Aspose PDF – إدراج صفحة فارغة وتحديث ترقيم بايتس](/pdf/english/net/programming-with-pdf-pages/aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/)
 

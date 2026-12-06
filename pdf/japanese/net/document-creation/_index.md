@@ -48,7 +48,6 @@
 ### [C# で PDF ドキュメントを作成 – 空白ページの追加と矩形の描画](./create-pdf-document-c-add-blank-page-draw-rectangle/)
 ### [C# で PDF ドキュメントを作成 – 空白ページ、タグ、スパンの追加](./create-pdf-document-in-c-add-blank-page-tags-and-span/)
 ### [C# で PDF を作成する方法 – ページ追加、矩形描画、保存](./how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-### [C# で PDF ドキュメントにベーツ番号を付与するガイド](./create-pdf-document-c-add-bates-numbering-guide/)
 ### [Aspose.PDF を使用して PDF ドキュメントを作成する: ステップバイステップ ガイド](./create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 ### [PDF ドキュメントの作成 – 空白ページを追加し、矩形を描画して保存](./create-pdf-document-add-blank-page-draw-rectangle-save/)
 ### [Aspose.PDF を使用して PDF ドキュメントを作成する – 完全 C# ガイド](./create-pdf-document-with-aspose-pdf-full-c-guide/)

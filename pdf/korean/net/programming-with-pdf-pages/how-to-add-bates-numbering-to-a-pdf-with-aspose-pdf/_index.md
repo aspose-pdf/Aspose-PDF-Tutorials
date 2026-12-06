@@ -335,7 +335,6 @@ using (var ms = new MemoryStream())
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 리소스는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [PDF 문서 만들기 C# – Bates Numbering 가이드](/pdf/english/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/)
 - [C#로 PDF에 Bates Numbering 추가 방법 – 완전 가이드](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-c-complete-guide/)
 - [Aspose PDF 튜토리얼 – 빈 페이지 삽입 및 Bates Numbering 업데이트](/pdf/english/net/programming-with-pdf-pages/aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/)
 

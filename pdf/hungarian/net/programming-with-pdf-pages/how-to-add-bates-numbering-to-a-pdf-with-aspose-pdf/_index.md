@@ -337,7 +337,6 @@ Kísérletezzen különböző előtagokkal, utótagokkal és számjegyhosszakkal
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [PDF dokumentum létrehozása C# – Bates számozás útmutató](/pdf/english/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/)
 - [Hogyan adjon hozzá Bates számozást PDF-hez C#-ban – Teljes útmutató](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-c-complete-guide/)
 - [Aspose PDF útmutató – Üres oldal beszúrása és Bates számozás frissítése](/pdf/english/net/programming-with-pdf-pages/aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/)
 

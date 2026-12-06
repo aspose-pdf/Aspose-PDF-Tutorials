@@ -342,7 +342,6 @@ N'hésitez pas à expérimenter différents préfixes, suffixes et longueurs de 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer un document PDF C# – Guide d'ajout de numérotation Bates](/pdf/english/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/)
 - [Comment ajouter une numérotation Bates dans un PDF avec C# – Guide complet](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-c-complete-guide/)
 - [Tutoriel Aspose PDF – Insérer une page blanche et mettre à jour la numérotation Bates](/pdf/english/net/programming-with-pdf-pages/aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/)
 

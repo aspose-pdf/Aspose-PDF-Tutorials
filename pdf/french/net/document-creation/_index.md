@@ -80,7 +80,6 @@ Apprenez à créer un document PDF en C# avec Aspose grâce à un guide complet 
 
 ### [Créer un document PDF C# – Ajouter une page vierge et dessiner un rectangle](./create-pdf-document-c-add-blank-page-draw-rectangle/)
 Apprenez à créer un PDF, ajouter une page blanche et dessiner un rectangle avec Aspose.PDF pour .NET en C#.
-### [Créer un document PDF C# – Guide d'ajout de la numérotation Bates](./create-pdf-document-c-add-bates-numbering-guide/)
 Apprenez à ajouter une numérotation Bates à vos PDF en C# avec Aspose.PDF.
 
 ### [Créer un document PDF – Ajouter une page vierge, dessiner un rectangle et enregistrer](./create-pdf-document-add-blank-page-draw-rectangle-save/)

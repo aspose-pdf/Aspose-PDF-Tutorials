@@ -88,7 +88,6 @@ Scopri come creare un documento PDF in C# aggiungendo una pagina vuota, tag e sp
 ### [Come creare PDF in C# – Aggiungi pagina, disegna rettangolo e salva](./how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 Scopri come creare un PDF in C# aggiungendo una pagina, disegnando un rettangolo e salvando il documento.
 
-### [Crea documento PDF C# – Guida all'aggiunta della numerazione Bates](./create-pdf-document-c-add-bates-numbering-guide/)
 Scopri come aggiungere la numerazione Bates ai PDF con Aspose.PDF per .NET usando C#.
 
 ### [Creare documento PDF – Aggiungere pagina vuota, disegnare rettangolo e salvare](./create-pdf-document-add-blank-page-draw-rectangle-save/)

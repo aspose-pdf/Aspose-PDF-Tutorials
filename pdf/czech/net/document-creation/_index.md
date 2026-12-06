@@ -92,7 +92,6 @@ Naučte se, jak v C# vytvořit PDF dokument, přidat prázdnou stránku, tagy a 
 ### [Jak vytvořit PDF v C# – Přidat stránku, nakreslit obdélník a uložit](./how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 Naučte se, jak v C# vytvořit PDF, přidat novou stránku, nakreslit obdélník a soubor uložit.
 
-### [Vytvoření PDF dokumentu v C# – Průvodce přidáním Batesova číslování](./create-pdf-document-c-add-bates-numbering-guide/)
 Naučte se, jak přidat Batesovo číslování do PDF dokumentů v C# pomocí Aspose.PDF.
 
 ### [Vytvořte PDF dokument – přidejte prázdnou stránku, nakreslete obdélník a uložte](./create-pdf-document-add-blank-page-draw-rectangle-save/)

@@ -337,7 +337,6 @@ Farklı önekler, sonekler ve basamak uzunlukları deneyerek kuruluşunuzun dosy
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili konuları ayrıntılı örnek kodlarla ve adım‑adım açıklamalarla ele alır.
 
-- [PDF Belgesi Oluşturma C# – Bates Numaralandırma Rehberi](/pdf/english/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/)
 - [PDF'de C# ile Bates Numaralandırma Nasıl Eklenir – Tam Rehber](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-c-complete-guide/)
 - [Aspose PDF Öğreticisi – Boş Sayfa Ekleme ve Bates Numaralandırmayı Güncelleme](/pdf/english/net/programming-with-pdf-pages/aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/)
 

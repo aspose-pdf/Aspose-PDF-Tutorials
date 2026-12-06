@@ -333,7 +333,6 @@ using (var ms = new MemoryStream())
 
 以下教程与本指南紧密相关，帮助您进一步掌握 API 功能并探索替代实现方式：
 
-- [创建 PDF 文档 C# – 添加 Bates 编号指南](/pdf/english/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/)
 - [如何在 PDF 中使用 C# 添加 Bates 编号 – 完整指南](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-c-complete-guide/)
 - [Aspose PDF 教程 – 插入空白页并更新 Bates 编号](/pdf/english/net/programming-with-pdf-pages/aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/)
 
