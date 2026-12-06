@@ -62,7 +62,6 @@ Ismerje meg, hogyan ellenőrizheti a PDF aláírását C#-ban az Aspose.PDF for 
 ### [PDF aláírás ellenőrzése C#‑ban – Lépésről‑lépésre útmutató](./verify-pdf-signature-in-c-step-by-step-guide/)
 Ismerje meg, hogyan ellenőrizheti a PDF aláírásokat C#‑ban az Aspose.PDF for .NET segítségével, részletes lépésekkel.
 
-### [PDF aláírás ellenőrzése C#‑ban – Lépésről‑lépésre útmutató](./validate-pdf-signature-in-c-step-by-step-guide/)
 Ismerje meg, hogyan ellenőrizheti a PDF aláírásokat C#‑ban az Aspose.PDF for .NET segítségével, részletes lépésekkel.
 
 ### [Hogyan ellenőrizze a PDF-et – PDF aláírás validálása az Aspose segítségével](./how-to-verify-pdf-validate-pdf-signature-with-aspose/)
