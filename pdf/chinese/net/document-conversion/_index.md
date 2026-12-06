@@ -63,7 +63,6 @@
 | [XML 转 PDFSet 图像路径](./xml-to-pdfset-image-path/) 学习如何使用 Aspose.PDF for .NET 轻松将 XML 转换为 PDF。本指南将逐步指导您完成从设置到完成的整个过程。|  
 | [XPS 转 PDF](./xps-to-pdf/) 学习如何使用 Aspose.PDF for .NET 将 XPS 文件转换为 PDF，本教程循序渐进，非常适合开发人员和文档爱好者。|  
 | [添加 ICC 配置文件并将 PDF 转换为 PDF/X‑4 – C# 指南](./add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/) | 通过本分步指南了解如何使用 Aspose.PDF for .NET 添加 ICC 配置文件并将 PDF 转换为 PDF/X‑4（C#）。|  
-| [如何使用 Aspose 将 PDF 转换为 PDF/X-4 – 步骤指南](./how-to-convert-pdf-to-pdf-x-4-with-aspose-step-by-step-guide/) | 通过本分步指南了解如何使用 Aspose.PDF for .NET 将 PDF 转换为 PDF/X‑4，适用于各种 .NET 项目。|  
 | [PDF 转 PNG 教程 – 在 C# 中将 PDF 页面转换为 PNG](./pdf-to-png-tutorial-convert-pdf-pages-to-png-in-c/) | 在本分步教程中学习如何使用 Aspose.PDF for .NET 将 PDF 页面转换为 PNG 图像。|  
 | [如何在 C# 中设置 PDF 转换选项 – Aspose 指南](./how-to-set-options-for-pdf-conversion-in-c-aspose-guide/) | 通过本分步指南了解如何在 C# 中使用 Aspose.PDF for .NET 设置 PDF 转换选项，实现自定义输出。|
 | [如何使用 Aspose 将 PDF 转换为 PDF/X‑1A 并使用 ICC](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) | 通过本分步指南了解如何使用 Aspose.PDF for .NET 将 PDF 转换为符合 PDF/X‑1A 标准并嵌入 ICC 配置文件。|  
