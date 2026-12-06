@@ -106,7 +106,6 @@ leert hoe u conversie-instellingen opgeeft, tekst en afbeeldingen extraheert, de
 | [Aspose PDF-conversie in C# – Stapsgewijze handleiding](./aspose-pdf-conversion-in-c-step-by-step-guide/) | Leer hoe u PDF-bestanden converteert met Aspose.PDF voor .NET in C# met deze stapsgewijze handleiding. |
 | [Hoe PDF naar PDF/X‑4 converteren in C# – Stapsgewijze handleiding](./how-to-convert-pdf-to-pdf-x-4-in-c-step-by-step-guide/) | Leer hoe u PDF-bestanden naar PDF/X‑4 converteert met Aspose.PDF voor .NET in C# met deze stapsgewijze handleiding. |
 | [ICC-profiel instellen bij conversie van Word naar PDF – Complete C#-handleiding](./set-icc-profile-when-converting-word-to-pdf-complete-c-guide/) | Leer hoe u een ICC-profiel instelt bij het converteren van Word naar PDF met Aspose.PDF voor .NET in deze uitgebreide C#-handleiding. |
-| [Document opslaan als HTML – Complete C#-handleiding voor het exporteren van Word naar HTML](./save-document-as-html-complete-c-guide-to-export-word-to-htm/) | Leer hoe u een Word-document opslaat als HTML met Aspose.PDF voor .NET in deze complete C#-handleiding. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
