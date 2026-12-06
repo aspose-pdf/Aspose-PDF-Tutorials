@@ -118,7 +118,6 @@ Aspose.PDF .NET 代码教程
 ### [如何在 C# 中签署 PDF – 添加数字签名的完整指南](./how-to-sign-pdf-in-c-complete-guide-for-adding-digital-signa/)
 了解在 C# 中使用 Aspose.PDF 添加数字签名的完整步骤和示例代码。
 
-### [在 C# 中验证 PDF 签名 – 完整指南](./validate-pdf-signature-in-c-complete-guide/)
 提供在 C# 环境下使用 Aspose.PDF 完整验证 PDF 签名的步骤和代码示例。
 
 提供在 C# 环境下使用 Aspose.PDF 完整验证 PDF 数字签名的步骤、代码示例和最佳实践。
