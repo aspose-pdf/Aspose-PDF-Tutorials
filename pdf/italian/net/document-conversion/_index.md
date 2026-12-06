@@ -91,7 +91,6 @@ Imparerai come specificare le impostazioni di conversione, estrarre testo e imma
 | [Converti PDF in PDF/X-1A con gestione del colore in C#](./convert-pdf-to-pdf-x-1a-with-color-management-in-c/) | Scopri come convertire PDF in PDF/X‑1A gestendo i colori con Aspose.PDF per .NET in C#. |
 | [Crea immagine PDF con Aspose.Pdf – Guida passo‑passo](./create-pdf-image-with-aspose-pdf-step-by-step-guide/) | Scopri come creare un'immagine PDF con Aspose.Pdf seguendo questa guida dettagliata passo passo. |
 | [Come convertire PDF con Aspose – Guida completa passo‑passo](./how-to-convert-pdf-with-aspose-complete-step-by-step-guide/) | Scopri come convertire PDF utilizzando Aspose con questa guida dettagliata passo‑passo. |
-| [Come salvare PDF come HTML senza immagini usando Aspose.PDF](./how-to-save-pdf-as-html-without-images-using-aspose-pdf/) | Scopri come convertire un PDF in HTML mantenendo il testo ma escludendo le immagini con Aspose.PDF per .NET. |
 
 | [Salva documento come HTML – Guida completa C# per esportare Word in HTML](./save-document-as-html-complete-c-guide-to-export-word-to-htm/) | Scopri come salvare un documento Word come HTML usando Aspose.PDF per .NET con una guida passo passo in C#. |
 | [PDF in PDF/X‑4](./how-to-convert-pdf-to-pdf-x-4-in-c-step-by-step-guide/) | Scopri come convertire PDF in PDF/X‑4 usando Aspose.PDF per .NET con questa guida passo passo in C#. |

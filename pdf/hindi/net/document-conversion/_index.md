@@ -107,7 +107,6 @@
 | [Aspose PDF रूपांतरण में ICC सेट करें – पूर्ण गाइड](./how-to-set-icc-in-aspose-pdf-conversion-complete-guide/) | इस चरण‑दर‑चरण मार्गदर्शिका के साथ .NET के लिए Aspose.PDF का उपयोग करके PDF रूपांतरण में ICC प्रोफ़ाइल सेट करना सीखें। |
 | [Aspose का उपयोग करके PDF को PDF/X‑1A में ICC के साथ कैसे बदलें](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) | Aspose का उपयोग करके PDF को ICC प्रोफ़ाइल के साथ PDF/X‑1A में परिवर्तित करने का तरीका सीखें। |
 
-| [PDF को HTML के रूप में सहेजें – बिना छवियों के Aspose.PDF का उपयोग करके](./how-to-save-pdf-as-html-without-images-using-aspose-pdf/) | इस ट्यूटोरियल में .NET के लिए Aspose.PDF का उपयोग करके PDF को बिना छवियों के HTML में सहेजना सीखें। |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

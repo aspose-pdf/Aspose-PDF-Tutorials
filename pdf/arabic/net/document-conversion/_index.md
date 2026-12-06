@@ -89,7 +89,6 @@
 | [تحويل PDF إلى PDF/X‑1A باستخدام C# – دليل كامل](./convert-pdf-to-pdf-x-1a-in-c-complete-guide/) |تعرف على كيفية تحويل ملفات PDF إلى صيغة PDF/X‑1A باستخدام Aspose.PDF لـ .NET مع دليل خطوة بخطوة. |
 | [دليل تحويل PDFX4 – تعيين معيار PDF وتحويل PDF باستخدام Aspose](./pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/) |تعلم كيفية تعيين معيار PDF/X‑4 وتحويل ملفات PDF باستخدام Aspose.PDF لـ .NET. |
 | [كيفية تضمين ملف تعريف ICC وتحويل PDF إلى PDF/X-1 باستخدام Aspose.Pdf](./how-to-embed-icc-profile-and-convert-pdf-to-pdf-x-1-with-asp/) |تعرف على كيفية تضمين ملف تعريف ICC وتحويل ملفات PDF إلى PDF/X-1 باستخدام Aspose.Pdf لـ .NET خطوة بخطوة. |
-| [كيفية حفظ PDF كـ HTML دون صور باستخدام Aspose.PDF](./how-to-save-pdf-as-html-without-images-using-aspose-pdf/) |تعلم كيفية حفظ ملفات PDF كـ HTML دون تضمين الصور باستخدام Aspose.PDF لـ .NET خطوة بخطوة. |
 | [حفظ PDF كـ HTML باستخدام Aspose.PDF – دليل خطوة بخطوة بلغة C#](./save-pdf-as-html-with-aspose-pdf-step-by-step-c-guide/) |تعرف على كيفية تحويل ملفات PDF إلى HTML باستخدام Aspose.PDF لـ .NET عبر دليل شامل خطوة بخطوة بلغة C#. |
 
 | [إضافة ملف تعريف ICC وتحويل PDF إلى PDF/X‑4 – دليل C#](./add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/) |تعرف على كيفية إضافة ملف تعريف ICC وتحويل ملفات PDF إلى PDF/X‑4 باستخدام Aspose.PDF لـ .NET في دليل C# خطوة بخطوة. |  

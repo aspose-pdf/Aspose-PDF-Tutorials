@@ -140,7 +140,6 @@ htmlDoc.Save("output.pdf");
 | [Web Page To PDF](./web-page-to-pdf/) | Learn how to convert web pages to PDF using Aspose.PDF for .NET in this detailed, step‑by‑step tutorial. |  
 | [XML To PDF](./xml-to-pdf/) | Learn how to convert XML to PDF using Aspose.PDF for .NET in this comprehensive step‑by‑step tutorial, complete with code examples and detailed explanations. |  
 | [XPS To PDF](./xps-to-pdf/) | Learn how to convert XPS files to PDF using Aspose.PDF for .NET with this step‑by‑step tutorial. Perfect for developers and document enthusiasts. |  
-| [How to save PDF as HTML without images using Aspose.PDF](./how-to-save-pdf-as-html-without-images-using-aspose-pdf/) | Learn how to save a PDF as HTML without embedding images using Aspose.PDF for .NET. |
 
 | [Load PDF Document C# – Convert to PDF/X-4 Step‑by‑Step Guide](./load-pdf-document-c-convert-to-pdf-x-4-step-by-step-guide/) | Learn how to load a PDF document and convert it to PDF/X-4 using Aspose.PDF for .NET with this step-by-step guide. |  
 | [How to Save PDF with Aspose – Complete C# Conversion Guide](./how-to-save-pdf-with-aspose-complete-c-conversion-guide/) | Learn how to save PDFs using Aspose.PDF for .NET with a complete C# conversion guide, covering essential steps and best practices. |
