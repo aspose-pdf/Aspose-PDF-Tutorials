@@ -102,7 +102,6 @@ Sie lernen, wie Sie Konvertierungseinstellungen festlegen, Text und Bilder extra
 | [HTML aus PDF in C# erstellen – Vollständige Schritt‑für‑Schritt‑Anleitung](./create-html-from-pdf-in-c-complete-step-by-step-guide/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET HTML aus einer PDF-Datei in C# generieren – detaillierte Schritt‑für‑Schritt‑Anleitung. |
 | [Dokument als HTML speichern – Vollständige C#‑Anleitung zum Exportieren von Word nach HTML](./save-document-as-html-complete-c-guide-to-export-word-to-htm/) | Erfahren Sie in dieser Schritt‑für‑Schritt‑Anleitung, wie Sie mit Aspose.PDF für .NET ein Word‑Dokument als HTML speichern. |
 | [PDF zu PDF/X‑1A mit ICC konvertieren](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDF‑Dateien in das PDF/X‑1A‑Format mit ICC‑Profil konvertieren. |
-| [PDF zu PDF/X‑4 in C# – Schritt‑für‑Schritt ASP.NET PDF‑Tutorial](./convert-pdf-to-pdf-x-4-in-c-step-by-step-asp-net-pdf-tutoria/) | Erfahren Sie in dieser Schritt‑für‑Schritt‑Anleitung, wie Sie PDF‑Dateien mit Aspose.PDF für .NET in das PDF/X‑4‑Format konvertieren. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
