@@ -107,7 +107,6 @@ Dowiedz się, jak konwertować obrazy HEIC na pliki PDF w C# przy użyciu Aspose
 
 ### [Utwórz dokument PDF przy użyciu Aspose.PDF – pełny przewodnik krok po kroku](./create-pdf-document-with-aspose-pdf-full-step-by-step-guide/)
 Dowiedz się, jak kompleksowo tworzyć dokument PDF przy użyciu Aspose.PDF w .NET, od konfiguracji po zapis.
-### [Utwórz nowy dokument PDF z numeracją Bates w C#](./create-new-pdf-document-with-bates-numbering-in-c/)
 
 
 ### [Tworzenie dokumentu PDF/X‑4 w C# – przewodnik krok po kroku](./create-pdf-x-4-document-c-step-by-step-guide/)
