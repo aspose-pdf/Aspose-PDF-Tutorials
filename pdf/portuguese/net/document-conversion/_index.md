@@ -98,7 +98,6 @@ Você aprenderá a especificar configurações de conversão, extrair texto e im
 
 | [Adicionar perfil ICC e converter PDF para PDF/X‑4 – Guia C#](./add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/) | Aprenda a adicionar um perfil ICC e converter PDF para PDF/X‑4 usando Aspose.PDF para .NET em C# com este guia passo a passo. |  
 | [PDF para PDF/X‑4](./how-to-convert-pdf-to-pdf-x-4-in-c-step-by-step-guide/) | Aprenda a converter PDF para PDF/X‑4 usando Aspose.PDF para .NET em C# com este guia passo a passo. |
-| [Definir perfil ICC ao converter Word para PDF – Guia completo em C#](./set-icc-profile-when-converting-word-to-pdf-complete-c-guide/) | Aprenda a definir o perfil ICC ao converter documentos Word para PDF usando Aspose.PDF para .NET em C# passo a passo. |
 | [Salvar documento como HTML – Guia completo em C# para exportar Word para HTML](./save-document-as-html-complete-c-guide-to-export-word-to-htm/) | Aprenda a salvar documentos Word como HTML usando Aspose.PDF para .NET com este guia passo a passo completo em C#. |
 | [Como salvar PDF com Aspose – Guia completo de conversão em C#](./how-to-save-pdf-with-aspose-complete-c-conversion-guide/) | Aprenda a salvar PDFs usando Aspose.PDF para .NET com este guia passo a passo completo em C#. |  
 | [Salvar PDF como HTML – Manter Vetores e Desativar Rasterização](./save-pdf-as-html-keep-vectors-disable-rasterization/) | Aprenda a salvar PDFs como HTML preservando vetores e desativando a rasterização usando Aspose.PDF para .NET. |

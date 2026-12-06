@@ -104,7 +104,6 @@ Aprenderá a especificar la configuración de conversión, extraer texto e imág
 | [Guardar documento PDF – Cómo agregar una elipse y convertir DOCX a PDF](./save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/) | Aprenda a guardar un PDF, añadir una elipse y convertir DOCX a PDF con Aspose.PDF para .NET paso a paso. |
 | [Cómo establecer ICC en la conversión de PDF de Aspose – Guía completa](./how-to-set-icc-in-aspose-pdf-conversion-complete-guide/) | Aprenda a establecer perfiles ICC al convertir PDFs con Aspose.PDF para .NET en esta guía paso a paso. |
 | [Conversión de PDF Aspose en C# – Guía paso a paso](./aspose-pdf-conversion-in-c-step-by-step-guide/) | Aprenda a convertir PDFs con Aspose.PDF para .NET en C# mediante esta guía paso a paso. |
-| [Establecer perfil ICC al convertir Word a PDF – Guía completa en C#](./set-icc-profile-when-converting-word-to-pdf-complete-c-guide/) Aprenda a aplicar un perfil ICC al convertir documentos Word a PDF usando Aspose.PDF para .NET en C#. |
 | [Cómo convertir PDF a PDF/X‑4 en C# – Guía paso a paso](./how-to-convert-pdf-to-pdf-x-4-in-c-step-by-step-guide/) | Aprenda a convertir PDF a PDF/X‑4 con Aspose.PDF para .NET en esta guía paso a paso. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -94,7 +94,6 @@
 | [使用 C# 將 PDF 轉換為 PDF/X‑4 – 完整 Aspose.Pdf 教學](./convert-pdf-to-pdf-x-4-with-c-complete-aspose-pdf-guide/) |本完整指南示範如何在 C# 中使用 Aspose.PDF 將 PDF 轉換為 PDF/X‑4，涵蓋設定與最佳實踐。 |
 | [PDF/X‑4 轉換教學 – 設定 PDF 標準並使用 Aspose 轉換 PDF](./pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/) |了解如何使用 Aspose.PDF for .NET 在 C# 中設定 PDF/X‑4 標準並將 PDF 轉換為符合該標準的文件。 |
 | [將文件另存為 HTML – 完整 C# 指南：將 Word 匯出為 HTML](./save-document-as-html-complete-c-guide-to-export-word-to-htm/) |透過本完整 C# 教學了解如何使用 Aspose.PDF for .NET 將 Word 文件匯出為 HTML 格式。 |
-| [將 ICC 配置檔設定於 Word 轉 PDF – 完整 C# 指南](./set-icc-profile-when-converting-word-to-pdf-complete-c-guide/) |透過本完整的 C# 教學了解如何在將 Word 轉換為 PDF 時設定 ICC 配置檔。 |  
 | [將 docx 轉換為 pdf（C#）– 完整分步指南](./convert-docx-to-pdf-in-c-complete-step-by-step-guide/) |在本完整分步指南中了解如何使用 Aspose.PDF for .NET 將 DOCX 轉換為 PDF（C#）。適合需要精確控制轉換流程的開發者。 |  
 | [新增 ICC 配置檔並將 PDF 轉換為 PDF/X‑4 – C# 指南](./add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/) |透過本逐步指南了解如何使用 Aspose.PDF for .NET 新增 ICC 配置檔並將 PDF 轉換為 PDF/X‑4。 |  
 | [如何使用 Aspose.Pdf 轉換 PDF – 完整 C# 指南](./how-to-convert-pdf-with-aspose-pdf-complete-c-guide/) |透過本完整 C# 教學了解如何使用 Aspose.PDF 轉換 PDF 為其他格式，涵蓋程式碼範例與最佳實踐。 |  

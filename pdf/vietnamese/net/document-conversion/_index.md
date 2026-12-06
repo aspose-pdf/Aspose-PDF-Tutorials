@@ -105,7 +105,6 @@ Bạn sẽ học cách chỉ định cài đặt chuyển đổi, trích xuất 
 | [Tạo HTML từ PDF trong C# – Hướng dẫn chi tiết từng bước](./create-html-from-pdf-in-c-complete-step-by-step-guide/) | Tìm hiểu cách tạo tệp HTML từ PDF bằng Aspose.PDF cho .NET trong hướng dẫn chi tiết từng bước này. |
 | [Cách thiết lập ICC trong chuyển đổi Aspose PDF – Hướng dẫn đầy đủ](./how-to-set-icc-in-aspose-pdf-conversion-complete-guide/) | Tìm hiểu cách thiết lập ICC trong quá trình chuyển đổi PDF bằng Aspose.PDF cho .NET trong hướng dẫn chi tiết này. |
 | [Hướng dẫn chuyển đổi PDF Aspose trong C# – Bước‑bước](./aspose-pdf-conversion-in-c-step-by-step-guide/) | Tìm hiểu cách chuyển đổi PDF bằng thư viện Aspose.PDF trong C# qua hướng dẫn chi tiết từng bước. |
-| [Đặt ICC Profile Khi Chuyển Đổi Word sang PDF – Hướng Dẫn C# Toàn Diện](./set-icc-profile-when-converting-word-to-pdf-complete-c-guide/) | Hướng dẫn chi tiết cách đặt ICC Profile khi chuyển đổi tài liệu Word sang PDF bằng C# với Aspose.PDF. |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
