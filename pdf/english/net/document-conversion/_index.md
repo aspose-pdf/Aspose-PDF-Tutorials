@@ -64,7 +64,6 @@ htmlDoc.Save("output.pdf");
 | [PDF To PDFA3b]({{< relref "./pdf-to-pdfa3b/" >}}) | Learn to convert PDF files to PDF/A-3B format effortlessly with Aspose.PDF for .NET in this step‑by‑step guide. |  
 | [PDF To PNG Font Hinting]({{< relref "./pdf-to-png-font-hinting/" >}}) | Learn how to convert PDF to PNG with font hinting using Aspose.PDF for .NET in an easy step‑by‑step guide. |
 | [Create HTML from PDF with Aspose.PDF – Step‑by‑Step Guide]({{< relref "./create-html-from-pdf-with-aspose-pdf-step-by-step-guide/" >}}) | Learn how to create HTML from a PDF using Aspose.PDF for .NET in this step‑by‑step guide. |
-| [pdf to png tutorial – Convert PDF pages to PNG in C#]({{< relref "./pdf-to-png-tutorial-convert-pdf-pages-to-png-in-c/" >}}) | Learn how to convert PDF pages to PNG images using Aspose.PDF for .NET in C# with this step‑by‑step guide. |
 | [PDF To PPT]({{< relref "./pdf-to-ppt/" >}}) | Learn how to convert PDF to PPT using Aspose.PDF for .NET with this step‑by‑step guide. Easy, efficient, and perfect for presentations. |  
 | [PDF To SVG]({{< relref "./pdf-to-svg/" >}}) | Learn how to convert PDF files to SVG format using Aspose.PDF for .NET in this step‑by‑step tutorial. Perfect for developers and designers. |  
 | [PDF To TeX]({{< relref "./pdf-to-tex/" >}}) | Learn how to convert PDF to TeX using Aspose.PDF for .NET with a step‑by‑step guide. Perfect for developers looking to enhance document processing skills. |  
@@ -151,7 +150,6 @@ htmlDoc.Save("output.pdf");
 | [PDF To DOC](./pdf-to-doc/) | Learn how to convert PDF to DOC using Aspose.PDF for .NET in this comprehensive guide. Step-by-step instructions and tips included.  |  
 | [Convert PDF to HTML in C# – Complete Guide with Aspose](./convert-pdf-to-html-in-c-complete-guide-with-aspose/) | Learn how to convert PDF files to HTML using C# and Aspose.PDF for .NET in this comprehensive step-by-step guide. |  
 | [PDF To PDFA](./pdf-to-pdfa/) | Learn how to convert PDF files to PDF/A format using Aspose.PDF for .NET with this step-by-step tutorial. |  
-| [pdf to png tutorial – Convert PDF pages to PNG in C#](./pdf-to-png-tutorial-convert-pdf-pages-to-png-in-c/) | Learn how to convert PDF pages to PNG images using Aspose.PDF for .NET in C# with this step‑by‑step guide. |
 | [XML To PDFSet Image Path](./xml-to-pdfset-image-path/) | Learn how to effortlessly convert XML to PDF using Aspose.PDF for .NET. This detailed guide walks you through the process step by step, from setup to completion. |  
 | [Create PDF Image with Aspose.Pdf – Step‑by‑Step Guide](./create-pdf-image-with-aspose-pdf-step-by-step-guide/) | Learn how to create a PDF image using Aspose.PDF for .NET with this step‑by‑step guide. |
 | [How to Convert PDF with Aspose – Complete Step‑by‑Step Guide](./how-to-convert-pdf-with-aspose-complete-step-by-step-guide/) | Learn how to convert PDFs using Aspose.PDF for .NET with this comprehensive step‑by‑step guide. |

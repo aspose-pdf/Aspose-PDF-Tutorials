@@ -38,7 +38,6 @@ Bạn sẽ học cách chỉ định cài đặt chuyển đổi, trích xuất 
 | [Chuyển đổi PDF sang HTML trong C# – Hướng dẫn từng bước đơn giản](./convert-pdf-to-html-in-c-simple-step-by-step-guide/) | Tìm hiểu cách chuyển đổi tệp PDF sang HTML bằng Aspose.PDF cho .NET trong C# với hướng dẫn chi tiết từng bước. |
 | [PDF sang PDFA3b](./pdf-to-pdfa3b/) | Học cách chuyển đổi tệp PDF sang định dạng PDF/A-3B dễ dàng với Aspose.PDF cho .NET trong hướng dẫn từng bước này. |  
 | [Gợi ý phông chữ PDF sang PNG](./pdf-to-png-font-hinting/) | Học cách chuyển đổi PDF sang PNG với gợi ý phông chữ bằng Aspose.PDF cho .NET theo hướng dẫn từng bước dễ dàng. |  
-| [Hướng dẫn PDF sang PNG – Chuyển đổi các trang PDF sang PNG trong C#](./pdf-to-png-tutorial-convert-pdf-pages-to-png-in-c/) | Tìm hiểu cách chuyển đổi các trang PDF sang định dạng PNG bằng Aspose.PDF cho .NET trong C# với hướng dẫn chi tiết từng bước. |  
 | [Tạo PDF từ JPG trong C# – Hướng dẫn đầy đủ với cắt và tạo trang mới](./create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/) | Học cách tạo PDF từ ảnh JPG trong C# bằng Aspose.PDF, bao gồm cắt ảnh và thêm trang mới, qua các bước chi tiết. |  
 | [PDF sang PPT](./pdf-to-ppt/) | Tìm hiểu cách chuyển đổi PDF sang PPT bằng Aspose.PDF cho .NET với hướng dẫn từng bước này. Dễ dàng, hiệu quả và hoàn hảo cho các bài thuyết trình. |  
 | [PDF sang SVG](./pdf-to-svg/) | Tìm hiểu cách chuyển đổi tệp PDF sang định dạng SVG bằng Aspose.PDF cho .NET trong hướng dẫn từng bước này. Hoàn hảo cho các nhà phát triển và nhà thiết kế. |  
