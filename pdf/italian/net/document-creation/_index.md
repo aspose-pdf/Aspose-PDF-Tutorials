@@ -70,7 +70,6 @@ Impara a creare un PDF in C#, aggiungere una pagina, disegnare un rettangolo e s
 ### [Crea documento PDF con una pagina vuota e un rettangolo](./how-to-create-pdf-document-with-a-blank-page-and-rectangle/)
 Impara a generare un PDF in C# aggiungendo una pagina vuota e disegnando un rettangolo con Aspose.PDF per .NET.
 
-### [Creare documento PDF – Aggiungere pagina al PDF, etichettare intestazione e posizionare elementi](./create-pdf-document-add-page-to-pdf-tag-heading-and-position/)
 Scopri come aggiungere una pagina a un PDF, impostare un tag di intestazione e posizionare elementi con Aspose.PDF per .NET.
 
 ### [Creare documento PDF in C# – Guida passo passo](./create-pdf-document-in-c-step-by-step-guide/)

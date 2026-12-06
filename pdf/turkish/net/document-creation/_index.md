@@ -83,7 +83,6 @@ Aspose.PDF for .NET kullanarak boş bir sayfa ekleyip, dikdörtgen çizen ve PDF
 ### [PDF Belgesi Oluşturma C# – Sayfa Ekle, Dikdörtgen Çiz ve Kaydet](./create-pdf-document-c-add-page-draw-rectangle-save/)
 C# kullanarak bir PDF belgesi oluşturun, sayfa ekleyin, dikdörtgen çizin ve dosyayı kaydedin.
 
-### [PDF Belgesi Oluşturma – PDF'ye Sayfa Ekleme, Başlığı Etiketleme ve Öğeleri Konumlandırma](./create-pdf-document-add-page-to-pdf-tag-heading-and-position/)
 PDF belgesi oluşturmayı, sayfa eklemeyi, başlık etiketlemeyi ve öğeleri konumlandırmayı öğrenin.
 
 ### [C# ile PDF Belgesi Oluşturma – Adım Adım Kılavuz](./create-pdf-document-in-c-step-by-step-guide/)

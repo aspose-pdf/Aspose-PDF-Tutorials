@@ -63,7 +63,6 @@ Samouczek dotyczący kodu dla Aspose.PDF Net
 ### [Tworzenie dokumentu PDF w C# – Dodaj stronę, narysuj prostokąt i zapisz](./create-pdf-document-c-add-page-draw-rectangle-save/)
 Dowiedz się, jak programowo tworzyć dokument PDF w C#, dodawać strony, rysować prostokąty i zapisywać plik.
 
-### [Utwórz dokument PDF – Dodaj stronę do PDF, oznacz nagłówek i pozycjonuj elementy](./create-pdf-document-add-page-to-pdf-tag-heading-and-position/)
 Dowiedz się, jak tworzyć dokument PDF, dodawać strony, oznaczać nagłówki i pozycjonować elementy przy użyciu Aspose.PDF dla .NET.
 
 ### [Tworzenie dokumentu PDF w C# – przewodnik krok po kroku](./create-pdf-document-in-c-step-by-step-guide/)

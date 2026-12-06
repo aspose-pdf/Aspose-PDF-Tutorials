@@ -62,7 +62,6 @@ Ein Code-Tutorial für Aspose.PDF Net
 ### [PDF-Dokument in C# erstellen – Seite hinzufügen, Rechteck zeichnen & speichern](./create-pdf-document-c-add-page-draw-rectangle-save/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET ein PDF-Dokument erstellen, eine Seite hinzufügen, ein Rechteck zeichnen und das Dokument speichern.
 
-### [PDF-Dokument erstellen – Seite zum PDF hinzufügen, Überschrift taggen und Elemente positionieren](./create-pdf-document-add-page-to-pdf-tag-heading-and-position/)
 Erfahren Sie, wie Sie ein PDF-Dokument erstellen, eine Seite hinzufügen, Überschriften taggen und Elemente exakt positionieren.
 
 ### [PDF-Dokument in C# erstellen – Schritt‑für‑Schritt‑Anleitung](./create-pdf-document-in-c-step-by-step-guide/)

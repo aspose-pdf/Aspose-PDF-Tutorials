@@ -79,7 +79,6 @@ Leer hoe u een PDF-document in C# maakt en lege pagina's, tags en spans toevoegt
 
 ### [Hoe OpenAI-client te initialiseren en PDF samen te vatten met AI](./how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 
-### [PDF-document maken – Pagina toevoegen aan PDF, koptekst taggen en elementen positioneren](./create-pdf-document-add-page-to-pdf-tag-heading-and-position/)
 Leer hoe u een PDF-document maakt, een pagina toevoegt, kopteksten tagt en elementen nauwkeurig positioneert met Aspose.PDF voor .NET.
 
 ### [PDF-document maken met Aspose.PDF – Pagina toevoegen, vorm toevoegen & opslaan](./create-pdf-document-with-aspose-pdf-add-page-shape-save/)

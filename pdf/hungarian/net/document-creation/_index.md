@@ -69,7 +69,6 @@ Tanulja meg, hogyan hozhat létre PDF dokumentumot C#-ban, adjon hozzá oldalt, 
 ### [PDF dokumentum létrehozása C#‑ban – Lépésről‑lépésre útmutató](./create-pdf-document-in-c-step-by-step-guide/)
 Tanulja meg, hogyan hozhat létre PDF dokumentumot C#‑ban részletes, lépésről‑lépésre útmutatóval.
 
-### [PDF dokumentum létrehozása – Oldal hozzáadása PDF-hez, Fejléc címkézése és elemek pozicionálása](./create-pdf-document-add-page-to-pdf-tag-heading-and-position/)
 Tanulja meg, hogyan adhat hozzá oldalt PDF-hez, címkézheti a fejléceket, és helyezheti el az elemeket a kívánt pozícióba.
 
 ### [PDF dokumentum létrehozása Aspose.PDF segítségével – Oldal, alakzat hozzáadása és mentés](./create-pdf-document-with-aspose-pdf-add-page-shape-save/)

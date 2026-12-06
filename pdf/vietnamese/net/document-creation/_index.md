@@ -73,7 +73,6 @@ Hướng dẫn mã cho Aspose.PDF Net
 ### [Tạo tài liệu PDF C# – Thêm trang, Vẽ hình chữ nhật & Lưu](./create-pdf-document-c-add-page-draw-rectangle-save/)
 Tìm hiểu cách tạo tài liệu PDF bằng C#, thêm trang, vẽ hình chữ nhật và lưu lại.
 
-### [Tạo tài liệu PDF – Thêm trang vào PDF, Gắn thẻ tiêu đề và Định vị các phần tử](./create-pdf-document-add-page-to-pdf-tag-heading-and-position/)
 Hướng dẫn cách tạo tài liệu PDF, thêm trang, gắn thẻ tiêu đề và định vị các phần tử trong Aspose.PDF cho .NET.
 
 ### [Tạo tài liệu PDF với Aspose.PDF – Thêm trang, hình dạng & Lưu](./create-pdf-document-with-aspose-pdf-add-page-shape-save/)

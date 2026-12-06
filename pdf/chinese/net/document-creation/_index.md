@@ -37,7 +37,6 @@
 ### [使用 Aspose.PDF 在 .NET 中创建具有自动分页功能的结构化 PDF](./create-pdfs-page-breaks-net-aspose-pdf/)
 了解如何使用 Aspose.PDF 在 .NET 环境中以编程方式创建结构化 PDF 文档，并具有自动分页功能以实现精确格式化。
 
-### [创建 PDF 文档 – 添加页面、标记标题和定位元素](./create-pdf-document-add-page-to-pdf-tag-heading-and-position/)
 学习如何在 PDF 中添加页面、为标题添加标签并精确定位元素，实现灵活的文档布局。
 
 ### [使用 Aspose.PDF .NET 创建 PDF 小册子：精简的分步指南](./create-pdf-booklet-aspose-pdf-net-guide/)
