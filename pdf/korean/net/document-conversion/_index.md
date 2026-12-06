@@ -36,7 +36,6 @@
 | [PDF에서 DOC로](./pdf-to-doc/) | 이 포괄적인 가이드에서 Aspose.PDF for .NET을 사용하여 PDF를 DOC로 변환하는 방법을 알아보세요. 단계별 지침과 팁이 포함되어 있습니다. |  
 | [PDF에서 EPUB로](./pdf-to-epub/) | Aspose.PDF for .NET을 사용하여 PDF를 EPUB로 변환하는 방법을 단계별 튜토리얼에서 알아보세요. 개발자와 콘텐츠 제작자에게 적합합니다. |  
 | [PDF를 HTML로](./pdf-to-html/) | Aspose.PDF for .NET을 사용하여 PDF를 HTML로 변환하는 방법을 단계별 가이드를 통해 알아보세요. 개발자와 콘텐츠 제작자에게 적합합니다. |  
-| [Aspose.PDF로 PDF에서 HTML 만들기 – 단계별 가이드](./create-html-from-pdf-with-aspose-pdf-step-by-step-guide/) | Aspose.PDF for .NET을 사용하여 PDF를 HTML로 변환하는 단계별 가이드입니다. |
 | [PDF에서 PDFA로](./pdf-to-pdfa/) 이 단계별 튜토리얼을 통해 Aspose.PDF for .NET을 사용하여 PDF 파일을 PDF/A 형식으로 변환하는 방법을 알아보세요. |  
 | [PDF에서 PDFA3b로](./pdf-to-pdfa3b/) | 이 단계별 가이드를 통해 Aspose.PDF for .NET을 사용하여 PDF 파일을 PDF/A-3B 형식으로 손쉽게 변환하는 방법을 알아보세요. |  
 | [C#에서 Aspose PDF 변환: 로드, PDF/X‑4 변환, 저장](./aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/) | 이 단계별 가이드를 통해 C#에서 PDF를 로드하고 PDF/X‑4로 변환한 뒤 저장하는 방법을 배웁니다. |
