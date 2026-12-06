@@ -81,7 +81,6 @@
 - [แปลง PDF เป็น PDF/X‑1A ด้วย C# – คู่มือขั้นตอนเต็ม](./convert-pdf-to-pdf-x-1a-in-c-complete-step-by-step-guide/) | เรียนรู้วิธีแปลง PDF เป็น PDF/X‑1A ด้วย Aspose.PDF สำหรับ .NET ในคู่มือขั้นตอนเต็มนี้  
 - [แปลง PDF เป็น PDFX ด้วย Aspose.Pdf – คู่มือฉบับสมบูรณ์](./convert-pdf-to-pdfx-with-aspose-pdf-complete-guide/) | เรียนรู้วิธีแปลงไฟล์ PDF เป็น PDF/X ด้วย Aspose.PDF สำหรับ .NET อย่างละเอียด  
 - [สร้างการแปลง docx เป็น PDF/X-4 ใน C# – คู่มือฉบับสมบูรณ์](./create-pdf-x-4-docx-conversion-in-c-complete-guide/) | เรียนรู้วิธีแปลงไฟล์ DOCX เป็น PDF/X‑4 ด้วย Aspose.PDF สำหรับ .NET ในคู่มือทีละขั้นตอนนี้  
-- [แปลง PDF เป็น PDF/X‑4 ด้วย C# – คู่มือ Aspose.Pdf ฉบับสมบูรณ์](./convert-pdf-to-pdf-x-4-with-c-complete-aspose-pdf-guide/) | เรียนรู้วิธีแปลงไฟล์ PDF เป็น PDF/X‑4 ด้วย C# โดยใช้ Aspose.PDF สำหรับ .NET อย่างละเอียดและครบถ้วน  
 - [บทแนะนำการแปลง PDFX4 – ตั้งค่ามาตรฐาน PDF และแปลง PDF ด้วย Aspose](./pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/) | เรียนรู้วิธีตั้งค่ามาตรฐาน PDF/X‑4 และแปลงไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET  
 - [วิธีใช้ Aspose แปลง PDF เป็น PDF/X‑1A พร้อม ICC](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) | เรียนรู้วิธีแปลง PDF เป็น PDF/X‑1A พร้อมโปรไฟล์ ICC ด้วย Aspose.PDF สำหรับ .NET  
 - [บันทึกเอกสาร PDF – วิธีเพิ่มรูปวงรีและแปลง DOCX เป็น PDF](./save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/) | เรียนรู้วิธีบันทึกเอกสาร PDF, เพิ่มรูปวงรี และแปลงไฟล์ DOCX เป็น PDF ด้วย Aspose.PDF สำหรับ .NET ในคู่มือทีละขั้นตอนนี้  
