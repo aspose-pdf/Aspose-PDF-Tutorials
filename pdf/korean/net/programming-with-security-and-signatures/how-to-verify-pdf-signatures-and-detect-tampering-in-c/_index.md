@@ -220,7 +220,6 @@ Signature 0 compromised: False
 
 - [Aspose.PDF .NET를 사용한 PDF 서명 정보 추출 방법: 단계별 가이드](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [PDF 서명 확인 – Aspose.PDF와 함께 C#에서 서명 목록 나열하기](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-- [C#에서 PDF 서명 검증 방법 – 완전한 단계별 가이드](/pdf/english/net/digital-signatures/how-to-verify-pdf-signature-in-c-complete-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

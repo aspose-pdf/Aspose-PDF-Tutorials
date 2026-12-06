@@ -222,7 +222,6 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 
 - [Aspose.PDF .NET Kullanarak PDF İmza Bilgilerini Çıkarma: Adım Adım Kılavuz](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [PDF'de İmzaları Kontrol Et – Aspose.PDF ile C#'ta İmzaları Listeleme](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-- [C#'ta PDF İmzasını Doğrulama – Tam Adım Adım Kılavuz](/pdf/english/net/digital-signatures/how-to-verify-pdf-signature-in-c-complete-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
