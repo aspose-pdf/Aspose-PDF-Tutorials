@@ -44,9 +44,6 @@ Before you begin, ensure that you have the following:
 - **Aspose.PDF for .NET**: The core library to handle PDF operations.
 - **.NET Development Environment**: Visual Studio or any compatible IDE.
 
-### Environment Setup Requirements
-- Ensure your system supports C# development with .NET Framework 4.5 or higher, or .NET Core.
-
 ### Knowledge Prerequisites
 - Basic understanding of C# and .NET programming.
 - Familiarity with file handling in C#.
@@ -97,7 +94,7 @@ This feature allows you to take an existing PDF and reorganize its pages into a 
 **1. Set Up Paths and Create FileStreams**
 ```csharp
 // Define paths for input and output files
-string dataDir = RunExamples.GetDataDir_AsposePdfFacades_Pages();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 FileStream inputStream = new FileStream(dataDir + "input.pdf", FileMode.Open);
 FileStream outputStream = new FileStream(dataDir + "MakeBookletUsingStreams_out.pdf", FileMode.Create);
 ```
@@ -115,8 +112,7 @@ pdfEditor.MakeBooklet(inputStream, outputStream);
 ```
 
 #### Key Configuration Options
-- **Page Range**: Customize which pages to include.
-- **Output Format**: Define the format of your output file.
+- **Page Range**: If you need a custom page order, use the overload `MakeBooklet(string inputFile, string outputFile, int[] leftPages, int[] rightPages)` or the corresponding stream overload to specify left‑ and right‑hand page sequences.
 
 ### Troubleshooting Tips
 - Ensure input paths are correctly defined.
