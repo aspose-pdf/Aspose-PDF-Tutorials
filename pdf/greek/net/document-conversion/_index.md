@@ -35,7 +35,6 @@
 | [PDF σε EPUB](./pdf-to-epub/) | Μάθετε πώς να μετατρέψετε PDF σε EPUB χρησιμοποιώντας το Aspose.PDF για .NET σε αυτό το βήμα προς βήμα σεμινάριο. Ιδανικό για προγραμματιστές και δημιουργούς περιεχομένου. |  
 | [PDF σε HTML](./pdf-to-html/) | Μάθετε πώς να μετατρέψετε PDF σε HTML χρησιμοποιώντας το Aspose.PDF για .NET με αυτόν τον οδηγό βήμα προς βήμα. Ιδανικό για προγραμματιστές και δημιουργούς περιεχομένου. |  
 | [Μετατροπή PDF σε HTML σε C# – Απλός Οδηγός Βήμα‑βήμα](./convert-pdf-to-html-in-c-simple-step-by-step-guide/) | Μάθετε πώς να μετατρέψετε PDF σε HTML χρησιμοποιώντας το Aspose.PDF για .NET σε C# με αυτόν τον απλό βήμα‑βήμα οδηγό. |
-| [Αποθήκευση PDF ως HTML με Aspose.PDF – Οδηγός βήμα‑βήμα C#](./save-pdf-as-html-with-aspose-pdf-step-by-step-c-guide/) | Μάθετε πώς να αποθηκεύσετε PDF ως HTML χρησιμοποιώντας το Aspose.PDF για .NET με αυτόν τον οδηγό βήμα‑βήμα. |  
 | [Μετατροπή PDF σε HTML σε C# – Πλήρης Οδηγός με Aspose](./convert-pdf-to-html-in-c-complete-guide-with-aspose/) | Μάθετε πώς να μετατρέψετε PDF σε HTML χρησιμοποιώντας C# και Aspose.PDF για .NET σε αυτόν τον πλήρη οδηγό. |
 | [Αποθήκευση PDF ως HTML χωρίς εικόνες με Aspose.PDF](./how-to-save-pdf-as-html-without-images-using-aspose-pdf/) | Μάθετε πώς να αποθηκεύσετε PDF ως HTML χωρίς ενσωματωμένες εικόνες χρησιμοποιώντας το Aspose.PDF για .NET. |
 | [PDF σε PDFA](./pdf-to-pdfa/) Μάθετε πώς να μετατρέψετε αρχεία PDF σε μορφή PDF/A χρησιμοποιώντας το Aspose.PDF για .NET με αυτό το βήμα προς βήμα εκπαιδευτικό βίντεο. |  
