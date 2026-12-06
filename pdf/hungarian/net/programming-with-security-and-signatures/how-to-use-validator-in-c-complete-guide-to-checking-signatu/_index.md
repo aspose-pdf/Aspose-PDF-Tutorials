@@ -258,7 +258,6 @@ Ezek a témák természetesen beépítik másodlagos kulcsszavainkat – így a 
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd és alternatív megvalósítási megközelítéseket felfedezhess.
 
-- [How to Verify PDF – Validate PDF Signature with Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 

@@ -245,7 +245,6 @@ Selamat coding, semoga PDF Anda tetap bebas dari manipulasi!
 
 ## Tutorial Terkait
 
-- [Cara Memverifikasi PDF – Validasi Tanda Tangan PDF dengan Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [verifikasi tanda tangan pdf di C# – Panduan Lengkap untuk Memvalidasi Tanda Tangan Digital PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Menguasai Aspose.PDF .NET: Cara Memverifikasi Tanda Tangan Digital dalam File PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

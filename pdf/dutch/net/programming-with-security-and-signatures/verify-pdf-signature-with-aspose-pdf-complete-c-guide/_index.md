@@ -250,7 +250,6 @@ Heb je vragen over een specifiek randgeval, of wil je zien hoe je **digitale han
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF te verifiëren – PDF-handtekening valideren met Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [Aspose Pdf Net Digitale Handtekening Verifiëren](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Aspose Pdf Net Digitale Handtekening Verifiëren](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

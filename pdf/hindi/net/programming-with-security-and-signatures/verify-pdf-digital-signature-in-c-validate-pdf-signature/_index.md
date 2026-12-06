@@ -229,7 +229,6 @@ Signature ID: 1, Compromised: False
 
 निम्नलिखित ट्यूटोरियल्स निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑बद्ध व्याख्याएँ शामिल हैं ताकि आप अतिरिक्त API सुविधाओं में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [PDF कैसे सत्यापित करें – Aspose के साथ PDF सिग्नेचर को वैध करें](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [C# में PDF सिग्नेचर को सत्यापित करें – डिजिटल सिग्नेचर PDF को वैध करने के लिए पूर्ण गाइड](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose PDF .NET डिजिटल सिग्नेचर को सत्यापित करें](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 
