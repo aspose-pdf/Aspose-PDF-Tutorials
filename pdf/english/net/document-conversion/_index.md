@@ -156,7 +156,6 @@ htmlDoc.Save("output.pdf");
 | [Create PDF Image with Aspose.Pdf – Step‑by‑Step Guide](./create-pdf-image-with-aspose-pdf-step-by-step-guide/) | Learn how to create a PDF image using Aspose.PDF for .NET with this step‑by‑step guide. |
 | [How to Convert PDF with Aspose – Complete Step‑by‑Step Guide](./how-to-convert-pdf-with-aspose-complete-step-by-step-guide/) | Learn how to convert PDFs using Aspose.PDF for .NET with this comprehensive step‑by‑step guide. |
 
-| [Load pdf document and convert to PDF/X‑4 with Aspose.PDF](./load-pdf-document-and-convert-to-pdf-x-4-with-aspose-pdf/) | Learn how to load a PDF and convert it to PDF/X‑4 using Aspose.PDF for .NET in C#. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
