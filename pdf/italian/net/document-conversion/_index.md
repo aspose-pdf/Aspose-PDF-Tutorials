@@ -87,7 +87,6 @@ Imparerai come specificare le impostazioni di conversione, estrarre testo e imma
 | [Come salvare PDF come HTML senza immagini usando Aspose.PDF](./how-to-save-pdf-as-html-without-images-using-aspose-pdf/) | Scopri come convertire un PDF in HTML mantenendo il testo ma escludendo le immagini con Aspose.PDF per .NET. |
 
 | [Salva documento come HTML – Guida completa C# per esportare Word in HTML](./save-document-as-html-complete-c-guide-to-export-word-to-htm/) | Scopri come salvare un documento Word come HTML usando Aspose.PDF per .NET con una guida passo passo in C#. |
-| [PDF in PDF/X‑4](./how-to-convert-pdf-to-pdf-x-4-in-c-step-by-step-guide/) | Scopri come convertire PDF in PDF/X‑4 usando Aspose.PDF per .NET con questa guida passo passo in C#. |
 | [Imposta profilo ICC durante la conversione da Word a PDF – Guida completa C#](./set-icc-profile-when-converting-word-to-pdf-complete-c-guide/) | Scopri come impostare il profilo ICC durante la conversione da Word a PDF utilizzando Aspose.PDF per .NET con una guida completa in C#. |
 | [Aggiungi profilo ICC e converti PDF in PDF/X‑4 – Guida C#](./add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/) | Scopri come aggiungere un profilo ICC a un PDF e convertirlo in PDF/X‑4 usando Aspose.PDF per .NET con C#. |
 | [Carica documento PDF C# – Converti in PDF/X-4 Guida passo‑passo](./load-pdf-document-c-convert-to-pdf-x-4-step-by-step-guide/) | Scopri come caricare un PDF in C# e convertirlo in PDF/X‑4 usando Aspose.PDF per .NET passo dopo passo. |
