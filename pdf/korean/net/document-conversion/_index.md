@@ -60,7 +60,6 @@
 | [C#에서 PDF를 PDF/X‑1a로 변환 – 완전 가이드](./convert-pdf-to-pdf-x-1a-in-c-complete-guide/) | Aspose.PDF for .NET을 사용하여 C#에서 PDF를 PDF/X‑1a 형식으로 변환하는 단계별 가이드입니다. |
 | [C#를 사용한 PDF를 PDF/X‑4로 변환 – 완전한 Aspose.PDF 가이드](./convert-pdf-to-pdf-x-4-with-c-complete-aspose-pdf-guide/) | Aspose.PDF for .NET을 활용해 C#로 PDF를 PDF/X‑4 형식으로 변환하는 전체 가이드입니다. |
 | [PDFX4 변환 튜토리얼 – PDF 표준 설정 및 Aspose를 사용한 PDF 변환](./pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/) | Aspose.PDF for .NET을 사용하여 PDF 표준을 설정하고 PDF를 PDF/X‑4로 변환하는 단계별 가이드입니다. |  
-| [Aspose.Pdf를 사용하여 ICC 프로파일을 삽입하고 PDF를 PDF/X-1로 변환하는 방법](./how-to-embed-icc-profile-and-convert-pdf-to-pdf-x-1-with-asp/) | Aspose.PDF for .NET을 사용하여 ICC 프로파일을 삽입하고 PDF를 PDF/X-1 형식으로 변환하는 단계별 가이드입니다. |
 | [PDF 문서 로드 C# – 인쇄용 PDF/X‑4 로 변환](./open-pdf-document-c-convert-to-pdf-x-4-for-printing/) | Aspose.PDF for .NET을 사용하여 C#에서 PDF 문서를 열고 인쇄용 PDF/X‑4 형식으로 변환하는 단계별 가이드를 제공합니다. |
 | [PDF 문서 로드 및 PDF/X‑4 변환 (Aspose.PDF 사용)](./load-pdf-document-and-convert-to-pdf-x-4-with-aspose-pdf/) | Aspose.PDF를 사용하여 PDF 문서를 로드하고 PDF/X‑4 형식으로 변환하는 방법을 단계별로 안내합니다. |
 | [PDF를 PNG로 변환하는 글꼴 힌팅](./pdf-to-png-font-hinting/) | Aspose.PDF for .NET을 사용하여 간단한 단계별 가이드로 글꼴 힌팅을 적용하여 PDF를 PNG로 변환하는 방법을 알아보세요. |  
