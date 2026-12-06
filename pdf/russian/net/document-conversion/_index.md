@@ -105,7 +105,6 @@
 | [Установить ICC профиль при конвертации Word в PDF – Полное руководство на C#](./set-icc-profile-when-converting-word-to-pdf-complete-c-guide/) | Узнайте, как установить ICC профиль при конвертации Word в PDF с помощью Aspose.PDF для .NET в этом пошаговом руководстве. |
 | [Сохранить документ как HTML – Полное руководство на C# по экспорту Word в HTML](./save-document-as-html-complete-c-guide-to-export-word-to-htm/) | Узнайте, как сохранить документ Word в HTML с помощью Aspose.PDF для .NET, используя полное пошаговое руководство на C#. |
 | [Загрузка PDF-документа C# – Конвертация в PDF/X-4 пошаговое руководство](./load-pdf-document-c-convert-to-pdf-x-4-step-by-step-guide/) | Узнайте, как загрузить PDF-документ в C# и конвертировать его в формат PDF/X-4 с помощью Aspose.PDF для .NET в этом пошаговом руководстве. |
-| [Как конвертировать PDF с Aspose.Pdf – Полное руководство на C#](./how-to-convert-pdf-with-aspose-pdf-complete-c-guide/) | Узнайте, как конвертировать PDF с помощью Aspose.PDF для .NET в этом полном руководстве на C#. |  
 | [Как использовать Aspose для конвертации PDF в PDF/X‑1A с ICC](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) | Узнайте, как конвертировать PDF в PDF/X‑1A с использованием ICC профиля с помощью Aspose.PDF для .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
