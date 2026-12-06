@@ -96,7 +96,6 @@ Ismerje meg, hogyan hozhat létre PDF dokumentumot az Aspose.Pdf könyvtárral .
 ### [PDF dokumentum létrehozása C# – Lépésről‑lépésre útmutató üres oldal hozzáadásához és téglalap rajzolásához](./create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/)
 Tanulja meg, hogyan adhat hozzá üres oldalt egy PDF-hez, és rajzolhat téglalapot C#-ban az Aspose.PDF for .NET használatával.
 
-### [PDF dokumentum létrehozása – Üres oldal hozzáadása, téglalap rajzolása és mentés](./create-pdf-document-add-blank-page-draw-rectangle-save/)
 Ismerje meg, hogyan hozhat létre PDF dokumentumot, adhat hozzá üres oldalt, rajzolhat téglalapot, majd mentheti azt az Aspose.PDF for .NET segítségével.
 
 ### [PDF dokumentum létrehozása Aspose.PDF – Teljes C# útmutató](./create-pdf-document-with-aspose-pdf-full-c-guide/)

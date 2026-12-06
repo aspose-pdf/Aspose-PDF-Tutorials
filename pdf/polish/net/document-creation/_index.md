@@ -87,7 +87,6 @@ Dowiedz się, jak w C# utworzyć plik PDF, dodać nową stronę, narysować pros
 ### [Tworzenie dokumentu PDF w C# – Przewodnik dodawania numeracji Batesa](./create-pdf-document-c-add-bates-numbering-guide/)
 Dowiedz się, jak dodać numerację Bates do dokumentu PDF w C# przy użyciu Aspose.PDF.
 
-### [Utwórz dokument PDF – dodaj pustą stronę, narysuj prostokąt i zapisz](./create-pdf-document-add-blank-page-draw-rectangle-save/)
 Dowiedz się, jak w Aspose.PDF dla .NET utworzyć dokument PDF, dodać pustą stronę, narysować prostokąt i zapisać plik.
 
 ### [Utwórz dokument PDF przy użyciu Aspose.PDF – przewodnik krok po kroku](./create-pdf-document-with-aspose-pdf-step-by-step-guide/)

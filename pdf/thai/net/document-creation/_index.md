@@ -80,7 +80,6 @@
 ### [สร้างเอกสาร PDF ด้วย Aspose.PDF – เพิ่มหน้า รูปร่างและบันทึก](./create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 เรียนรู้วิธีเพิ่มหน้า รูปร่างและบันทึกไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET
 
-### [สร้างเอกสาร PDF – เพิ่มหน้าเปล่า, วาดสี่เหลี่ยมและบันทึก](./create-pdf-document-add-blank-page-draw-rectangle-save/)
 เรียนรู้วิธีสร้างไฟล์ PDF เพิ่มหน้าเปล่า วาดสี่เหลี่ยม แล้วบันทึกโดยใช้ Aspose.PDF สำหรับ .NET
 
 ### [สร้างเอกสาร PDF ด้วย Aspose ใน C# – คู่มือทีละขั้นตอน](./create-pdf-document-with-aspose-in-c-step-by-step-guide/)

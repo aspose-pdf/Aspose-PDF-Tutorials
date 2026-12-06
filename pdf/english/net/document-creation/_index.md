@@ -86,7 +86,6 @@ Learn how to add a blank page, set tags, and create a span in a PDF document usi
 Learn how to add a new page, draw a rectangle, and save the PDF using Aspose.PDF for .NET in C#.
 ### [Create PDF document C# – add bates numbering guide]({{< relref "create-pdf-document-c-add-bates-numbering-guide" >}})
 Learn how to add Bates numbering to PDF documents using Aspose.PDF for .NET in C#. Step‑by‑step implementation guide.
-### [Create PDF document – add blank page, draw rectangle & save]({{< relref "create-pdf-document-add-blank-page-draw-rectangle-save" >}})
 Learn how to add a blank page, draw a rectangle, and save the PDF using Aspose.PDF for .NET.
 ### [Create PDF document in C# – add page to PDF & draw rectangle]({{< relref "create-pdf-document-in-c-add-page-to-pdf-draw-rectangle" >}})
 Learn how to add a new page and draw a rectangle in a PDF using Aspose.PDF for .NET with C#.

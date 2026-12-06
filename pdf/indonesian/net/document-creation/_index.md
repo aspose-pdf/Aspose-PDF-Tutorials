@@ -88,7 +88,6 @@ Pelajari cara membuat file PDF di C# dengan menambahkan halaman baru, menggambar
 ### [Buat Dokumen PDF C# – Panduan Penambahan Penomoran Bates](./create-pdf-document-c-add-bates-numbering-guide/)
 Pelajari cara menambahkan penomoran Bates ke dokumen PDF menggunakan Aspose.PDF untuk .NET dengan C# dalam panduan langkah demi langkah.
 
-### [Buat Dokumen PDF – Tambahkan Halaman Kosong, Gambar Persegi Panjang & Simpan](./create-pdf-document-add-blank-page-draw-rectangle-save/)
 Pelajari cara membuat dokumen PDF, menambahkan halaman kosong, menggambar persegi panjang, dan menyimpannya menggunakan Aspose.PDF untuk .NET.
 
 ### [Buat Dokumen PDF dengan Aspose.PDF – Panduan Lengkap C#](./create-pdf-document-with-aspose-pdf-full-c-guide/)

@@ -86,7 +86,6 @@ Aspose.PDF Net 程式碼教學
 ### [建立 PDF 文件 C# – 添加 Bates 編號指南](./create-pdf-document-c-add-bates-numbering-guide/)
 了解如何在 C# 中使用 Aspose.PDF 為 PDF 文件添加 Bates 編號，以便於文件追蹤與管理。
 
-### [建立 PDF 文件 – 新增空白頁面、繪製矩形並儲存](./create-pdf-document-add-blank-page-draw-rectangle-save/)
 了解如何使用 Aspose.PDF for .NET 建立 PDF，新增空白頁面、繪製矩形，最後儲存檔案。
 ### [在 C# 中建立 PDF 文件 – 新增頁面至 PDF 並繪製矩形](./create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/)
 了解如何使用 Aspose.PDF for .NET 在 C# 中新增頁面並繪製矩形，以建立 PDF 文件。

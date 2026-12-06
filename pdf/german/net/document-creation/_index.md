@@ -83,7 +83,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET ein PDF in C# erstellen, eine Sei
 ### [Erstellen Sie ein PDF‑Dokument in C# – Leitfaden zum Hinzufügen von Bates‑Nummerierung](./create-pdf-document-c-add-bates-numbering-guide/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET in C# Bates‑Nummerierung zu PDF‑Dokumenten hinzufügen.
 
-### [PDF‑Dokument erstellen – Leere Seite hinzufügen, Rechteck zeichnen & speichern](./create-pdf-document-add-blank-page-draw-rectangle-save/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET ein PDF‑Dokument erstellen, eine leere Seite hinzufügen, ein Rechteck zeichnen und das Dokument speichern.
 
 ### [Erstellen Sie ein PDF‑Dokument mit Aspose.PDF – Schritt‑für‑Schritt‑Leitfaden](./create-pdf-document-with-aspose-pdf-step-by-step-guide/)

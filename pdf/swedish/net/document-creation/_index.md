@@ -88,7 +88,6 @@ Lär dig hur du skapar en PDF i C#, lägger till en ny sida, ritar en rektangel 
 ### [Skapa PDF-dokument i C# – Guide för att lägga till Bates-nummerering](./create-pdf-document-c-add-bates-numbering-guide/)
 Lär dig hur du lägger till Bates-nummer i PDF-dokument med Aspose.PDF för .NET i C#.
 
-### [Skapa PDF-dokument – Lägg till tom sida, rita rektangel och spara](./create-pdf-document-add-blank-page-draw-rectangle-save/)
 Lär dig hur du skapar ett PDF-dokument, lägger till en tom sida, ritar en rektangel och sparar filen med Aspose.PDF för .NET.
 ### [Skapa PDF-dokument i C# – Lägg till sida till PDF och rita rektangel](./create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/)
 Lär dig hur du i C# skapar ett PDF-dokument, lägger till en sida och ritar en rektangel med Aspose.PDF för .NET.
