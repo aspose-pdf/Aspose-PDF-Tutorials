@@ -38,7 +38,6 @@ Aprenda a automatizar la creación de folletos PDF con Aspose.PDF para .NET. Est
 ### [Creación dinámica de PDF con HTML en Aspose.PDF .NET](./aspose-pdf-net-dynamic-html-pdfs/)
 Un tutorial de código para Aspose.PDF Net
 
-### [Crear documento PDF en C# – Añadir página en blanco, etiquetas y span](./create-pdf-document-in-c-add-blank-page-tags-and-span/)
 Aprenda a crear un documento PDF en C#, agregar una página en blanco, etiquetas y spans para contenido estructurado.
 
 ### [Cómo crear PDF en C# – Añadir página, dibujar rectángulo y guardar](./how-to-create-pdf-in-c-add-page-draw-rectangle-save/)

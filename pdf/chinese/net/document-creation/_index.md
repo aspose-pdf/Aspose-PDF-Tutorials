@@ -81,7 +81,6 @@ Aspose.PDF Net 代码教程
 学习如何使用 Aspose 在 C# 中一步步创建 PDF 文档，涵盖设置、页面添加和内容写入。
 ### [创建 PDF 文档 C# – 添加空白页并绘制矩形](./create-pdf-document-c-add-blank-page-draw-rectangle/)
 学习如何在 C# 中使用 Aspose.PDF for .NET 添加空白页并绘制矩形到 PDF 文档。
-### [在 C# 中创建 PDF 文档 – 添加空白页、标签和跨度](./create-pdf-document-in-c-add-blank-page-tags-and-span/)
 学习如何在 C# 中使用 Aspose.PDF for .NET 添加空白页、标签和跨度，以创建自定义 PDF 文档。
 
 ### [如何在 C# 中创建 PDF – 添加页面、绘制矩形并保存](./how-to-create-pdf-in-c-add-page-draw-rectangle-save/)

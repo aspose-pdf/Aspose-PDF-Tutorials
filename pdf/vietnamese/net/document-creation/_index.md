@@ -59,7 +59,6 @@ Học cách tạo tài liệu PDF phức tạp bằng Aspose.PDF cho .NET. Hư�
 ### [Làm chủ việc tạo PDF có gắn thẻ với Aspose.PDF cho .NET: Hướng dẫn toàn diện về khả năng truy cập và SEO](./master-tagged-pdf-creation-aspose-pdf-dotnet/)
 Tìm hiểu cách tạo PDF có gắn thẻ có cấu trúc tốt, dễ truy cập bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập thuộc tính tài liệu, thêm liên kết và nhúng hình ảnh.
 
-### [Tạo tài liệu PDF trong C# – Thêm trang trắng, thẻ và span](./create-pdf-document-in-c-add-blank-page-tags-and-span/)
 Hướng dẫn cách tạo tài liệu PDF trong C#, thêm trang trắng, gắn thẻ và sử dụng span để tùy chỉnh nội dung.
 
 ### [Tạo tài liệu PDF trong C# – Hướng dẫn từng bước](./create-pdf-document-in-c-step-by-step-guide/)

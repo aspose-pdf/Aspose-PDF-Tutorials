@@ -97,7 +97,6 @@
 ### [Создание PDF‑документа с пустой страницей и прямоугольником](./how-to-create-pdf-document-with-a-blank-page-and-rectangle/)
 Узнайте, как добавить пустую страницу и нарисовать прямоугольник в PDF‑документе с помощью Aspose.PDF для .NET.
 
-### [Создание PDF-документа в C# – Добавление пустой страницы, тегов и Span](./create-pdf-document-in-c-add-blank-page-tags-and-span/)
 Узнайте, как программно создать PDF-документ в C#, добавить пустую страницу, теги и элемент Span с помощью Aspose.PDF для .NET.
 
 ### [Создание PDF-документа в C# – пошаговое руководство](./create-pdf-document-in-c-step-by-step-guide/)

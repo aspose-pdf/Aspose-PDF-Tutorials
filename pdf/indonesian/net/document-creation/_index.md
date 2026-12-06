@@ -79,7 +79,6 @@ Pelajari cara membuat dokumen PDF menggunakan Aspose di C# dengan panduan langka
 
 ### [Buat Dokumen PDF C# – Tambahkan Halaman Kosong & Gambar Persegi Panjang](./create-pdf-document-c-add-blank-page-draw-rectangle/)
 Pelajari cara menambahkan halaman kosong ke dokumen PDF dan menggambar persegi panjang menggunakan Aspose.PDF untuk .NET dengan C#.
-### [Buat Dokumen PDF di C# – Tambahkan Halaman Kosong, Tag, dan Span](./create-pdf-document-in-c-add-blank-page-tags-and-span/)
 Pelajari cara menambahkan halaman kosong, tag, dan span ke dokumen PDF menggunakan Aspose.PDF untuk .NET dalam C#.
 
 ### [Cara Membuat PDF di C# – Tambahkan Halaman, Gambar Persegi Panjang & Simpan](./how-to-create-pdf-in-c-add-page-draw-rectangle-save/)

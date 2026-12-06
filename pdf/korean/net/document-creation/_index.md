@@ -80,7 +80,6 @@ C#을 사용해 메모리 내에서 PDF 문서를 생성하는 전체 단계별 
 Aspose를 활용해 C#에서 PDF 문서를 처음부터 생성하고 저장하는 방법을 단계별로 안내합니다.
 ### [PDF 문서 만들기 C# – 빈 페이지 추가 및 사각형 그리기](./create-pdf-document-c-add-blank-page-draw-rectangle/)
 C#에서 Aspose.PDF를 사용해 빈 페이지를 추가하고 사각형을 그리는 방법을 단계별로 안내합니다.
-### [C#에서 PDF 문서 만들기 – 빈 페이지, 태그 및 스팬 추가](./create-pdf-document-in-c-add-blank-page-tags-and-span/)
 C#을 사용하여 빈 페이지와 태그, 스팬을 포함한 PDF 문서를 생성하는 방법을 단계별로 안내합니다.
 
 ### [C#에서 PDF 만들기 – 페이지 추가, 사각형 그리기 및 저장](./how-to-create-pdf-in-c-add-page-draw-rectangle-save/)

@@ -70,7 +70,6 @@ Leer hoe u toegankelijke, goed gestructureerde, getagde PDF's maakt met Aspose.P
 Een codetutorial voor Aspose.PDF Net
 ### [PDF-document maken in C# – Pagina toevoegen, rechthoek tekenen & opslaan](./create-pdf-document-c-add-page-draw-rectangle-save/)
 Leer hoe u met Aspose.PDF voor .NET een PDF-document maakt in C#, een pagina toevoegt, een rechthoek tekent en het bestand opslaat.
-### [PDF-document maken in C# – lege pagina, tags en span toevoegen](./create-pdf-document-in-c-add-blank-page-tags-and-span/)
 Leer hoe u een PDF-document in C# maakt en lege pagina's, tags en spans toevoegt voor geavanceerde opmaak.
 
 ### [Hoe een OpenAI-client te maken en een PDF-samenvatting te genereren in C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
