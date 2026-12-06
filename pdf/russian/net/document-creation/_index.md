@@ -118,7 +118,6 @@
 ### [Создание PDF‑документа в C# – Полное руководство по генерации в памяти](./create-pdf-document-in-c-full-guide-to-in-memory-generation/)
 Узнайте, как создавать PDF‑документы полностью в памяти с помощью Aspose.PDF для .NET на C#.
 
-### [Создание PDF‑документа C# – пошаговое руководство по добавлению пустой страницы и рисованию прямоугольника](./create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/)
 Узнайте, как добавить пустую страницу и нарисовать прямоугольник в PDF‑документе с помощью Aspose.PDF для .NET.
 
 ### [Создание PDF‑изображения из HEIC – Полное руководство на C#](./create-pdf-image-from-heic-complete-c-guide/)

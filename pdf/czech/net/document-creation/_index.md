@@ -108,7 +108,6 @@ Naučte se, jak pomocí Aspose.PDF pro .NET vytvořit PDF, přidat stránku a na
 ### [Vytvořte PDF dokument v C# – Kompletní průvodce generováním v paměti](./create-pdf-document-in-c-full-guide-to-in-memory-generation/)
 Naučte se, jak v C# vytvořit PDF dokument přímo v paměti bez ukládání na disk.
 
-### [Vytvořte PDF dokument v C# – krok za krokem průvodce přidáním prázdné stránky a nakreslením obdélníku](./create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/)
 Naučte se, jak vytvořit PDF dokument, přidat prázdnou stránku a nakreslit obdélník pomocí Aspose.PDF pro .NET.
 
 ### [Vytvořte PDF dokument pomocí Aspose.Pdf – Kompletní krok‑za‑krokem průvodce](./create-pdf-document-with-aspose-pdf-full-step-by-step-guide/)

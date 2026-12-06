@@ -128,7 +128,6 @@ Hướng dẫn khởi tạo client OpenAI và sử dụng AI để tóm tắt n�
 - [Tải xuống Aspose.PDF cho Net](https://releases.aspose.com/pdf/net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-### [Tạo tài liệu PDF C# – Hướng dẫn từng bước để thêm trang trống và vẽ hình chữ nhật](./create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/)
 Hướng dẫn chi tiết cách thêm một trang trống và vẽ hình chữ nhật vào tài liệu PDF bằng Aspose.PDF trong .NET.
 ### [Tạo tài liệu PDF trong C# – Hướng dẫn đầy đủ về tạo trong bộ nhớ](./create-pdf-document-in-c-full-guide-to-in-memory-generation/)
 Hướng dẫn chi tiết cách tạo tài liệu PDF trong bộ nhớ bằng C# và Aspose.PDF.

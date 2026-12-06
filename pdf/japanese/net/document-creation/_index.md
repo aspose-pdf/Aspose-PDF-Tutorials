@@ -54,7 +54,6 @@
 ### [Aspose.PDF を使用して PDF ドキュメントを作成する – 完全 C# ガイド](./create-pdf-document-with-aspose-pdf-full-c-guide/)
 ### [C# で PDF ドキュメントを作成 – PDF にページを追加し矩形を描画](./create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/)
 ### [C# で PDF ドキュメントを作成 – メモリ内生成の完全ガイド](./create-pdf-document-in-c-full-guide-to-in-memory-generation/)
-### [PDF ドキュメントを作成する C# – 空白ページの追加と矩形の描画 ステップバイステップ ガイド](./create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/)
 ### [HEIC 画像から PDF を作成 – 完全 C# ガイド](./create-pdf-image-from-heic-complete-c-guide/)
 
 {{< tutorial-card link="./how-to-create-openai-client-and-generate-pdf-summary-in-c/" title="C# で OpenAI クライアントを作成し、PDF 要約を生成する方法" imgSrc="./how-to-create-openai-client-and-generate-pdf-summary-in-c/images/thumb.png" >}}
