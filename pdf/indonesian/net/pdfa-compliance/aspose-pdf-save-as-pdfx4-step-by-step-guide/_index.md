@@ -223,7 +223,6 @@ Dengan menguasai **aspose.pdf save as pdfx4**, Anda dapat secara andal menghasil
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [tutorial konversi pdfx4 – atur standar PDF dan konversi PDF menggunakan Aspose](/pdf/english/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/)
 - [Konversi PDF Aspose di C#: Muat, Konversi ke PDF/X-4, Simpan](/pdf/english/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

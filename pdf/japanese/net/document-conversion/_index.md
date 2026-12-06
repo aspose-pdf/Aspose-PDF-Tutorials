@@ -88,7 +88,6 @@ Aspose.PDF の .NET 向けドキュメント変換チュートリアルでは、
 | [C#でPDF/X‑4へのdocx変換を作成 – 完全ガイド](./create-pdf-x-4-docx-conversion-in-c-complete-guide/) この包括的なステップバイステップ ガイドでは、Aspose.PDF for .NET を使用して C# で docx を PDF/X‑4 に変換する方法を学びます。 |
 | [C#でPDFをPDF/X‑1Aに変換 – 完全ガイド](./convert-pdf-to-pdf-x-1a-in-c-complete-guide/) Aspose.PDF for .NET を使用して、C#でPDFをPDF/X‑1A形式に変換する方法をステップバイステップで解説します。 |  
 | [C#でPDFをPDF/X‑4に変換 – 完全なAspose.PDFガイド](./convert-pdf-to-pdf-x-4-with-c-complete-aspose-pdf-guide/) C# と Aspose.PDF for .NET を使用して、PDF を PDF/X‑4 に変換する完全ガイドです。 |  
-| [pdfx4 変換チュートリアル – PDF 標準を設定し、Aspose で PDF を変換](./pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/) PDF 標準を設定し、Aspose.PDF for .NET で PDF を変換する方法を学びます。 |
 | [Aspose を使用して PDF を PDF/X‑1A に ICC 付きで変換する方法](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) Aspose.PDF for .NET を使用して、PDF を ICC プロファイル付きの PDF/X‑1A 形式に変換する手順を解説します。 |  
 | [ICC プロファイルを埋め込み、PDF を PDF/X‑1 に変換する方法 – Aspose.Pdf](./how-to-embed-icc-profile-and-convert-pdf-to-pdf-x-1-with-asp/) Aspose.PDF for .NET を使用して ICC プロファイルを埋め込み、PDF を PDF/X‑1 に変換する手順を学びます。 |
 | [Aspose.PDFでPDFをHTMLに保存 – 画像なしで PDF を HTML として保存する方法](./how-to-save-pdf-as-html-without-images-using-aspose-pdf/) Aspose.PDF for .NET を使用して、画像を除外して PDF を HTML に保存する手順を解説します。 |  

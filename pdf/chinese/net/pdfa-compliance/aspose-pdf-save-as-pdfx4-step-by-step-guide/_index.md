@@ -222,7 +222,6 @@ Conversion completed successfully.
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在自己的项目中进一步掌握 API 功能并探索替代实现方式。
 
-- [pdfx4 转换教程 – 设置 PDF 标准并使用 Aspose 转换 PDF](/pdf/english/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/)
 - [Aspose PDF 在 C# 中的转换：加载、转换为 PDF/X-4、保存](/pdf/english/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

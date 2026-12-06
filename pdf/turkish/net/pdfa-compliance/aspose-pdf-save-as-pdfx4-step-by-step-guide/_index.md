@@ -223,7 +223,6 @@ Uyumluluk kontrolü “failed” (başarısız) mesajı verirse, kaynak PDF'yi d
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [pdfx4 dönüşüm öğreticisi – PDF standardını ayarlayın ve Aspose ile PDF dönüştürün](/pdf/english/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/)
 - [Aspose PDF Dönüşümü C#'ta: Yükle, PDF/X-4'e Dönüştür, Kaydet](/pdf/english/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
