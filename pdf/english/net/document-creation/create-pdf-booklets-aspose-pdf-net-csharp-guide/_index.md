@@ -40,8 +40,7 @@ Before starting, ensure you have all necessary libraries, versions, and dependen
 - **Aspose.PDF for .NET**: A robust library for PDF manipulation.
   
 ### Environment Setup Requirements
-- **Development Environment**: Visual Studio or any IDE supporting .NET development
-- **Target Framework**: .NET Framework 4.5 or later, or .NET Core/Standard
+- **Development Environment**: Visual Studio, Visual Studio Code, or any IDE supporting .NET development
 
 ### Knowledge Prerequisites
 - Basic understanding of C# programming
@@ -95,7 +94,7 @@ Start by setting up file streams for input and output files, allowing direct man
 
 ```csharp
 // Define paths for your documents directory
-string dataDir = RunExamples.GetDataDir_AsposePdfFacades_Pages();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 // Create FileStreams for input and output PDFs
 using (FileStream inputStream = new FileStream(dataDir + "MultiplePages.pdf", FileMode.Open))
