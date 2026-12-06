@@ -92,7 +92,6 @@
 ### [วิธีสร้างเอกสาร PDF ด้วยหน้าเปล่าและสี่เหลี่ยม](./how-to-create-pdf-document-with-a-blank-page-and-rectangle/)
 เรียนรู้วิธีสร้างเอกสาร PDF พร้อมหน้าเปล่าและวาดสี่เหลี่ยมโดยใช้ Aspose.PDF สำหรับ .NET
 
-### [สร้างเอกสาร PDF ด้วย C# – เพิ่มหน้า, วาดสี่เหลี่ยมและบันทึก](./create-pdf-document-c-add-page-draw-rectangle-save/)
 เรียนรู้วิธีสร้าง PDF ด้วย C# เพิ่มหน้า วาดสี่เหลี่ยมและบันทึกไฟล์โดยใช้ Aspose.PDF สำหรับ .NET
 
 ### [สร้างเอกสาร PDF – เพิ่มหน้าใน PDF, แท็กหัวเรื่อง, และกำหนดตำแหน่งองค์ประกอบ](./create-pdf-document-add-page-to-pdf-tag-heading-and-position/)

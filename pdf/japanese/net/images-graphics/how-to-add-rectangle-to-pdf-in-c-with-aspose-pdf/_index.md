@@ -211,7 +211,6 @@ C# で **PDF に長方形を追加** する方法を、PDF を読み込むとこ
 
 - [C# で PDF ドキュメントを作成 – PDF にページと長方形を追加](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-in-c-add-page-to-pdf-rectangle/)
 - [C# で PDF ドキュメントを作成 – 空白ページを追加し長方形を描画](/pdf/english/net/document-creation/create-pdf-document-c-add-blank-page-draw-rectangle/)
-- [C# で PDF ドキュメントを作成 – ページを追加、長方形を描画し保存](/pdf/english/net/document-creation/create-pdf-document-c-add-page-draw-rectangle-save/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

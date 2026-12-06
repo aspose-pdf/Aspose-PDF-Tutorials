@@ -214,7 +214,6 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [PDF‑Dokument in C# erstellen – Seite zum PDF hinzufügen & Rechteck](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-in-c-add-page-to-pdf-rectangle/)
 - [PDF‑Dokument C# erstellen – Leere Seite hinzufügen & Rechteck zeichnen](/pdf/english/net/document-creation/create-pdf-document-c-add-blank-page-draw-rectangle/)
-- [PDF‑Dokument C# erstellen – Seite hinzufügen, Rechteck zeichnen & speichern](/pdf/english/net/document-creation/create-pdf-document-c-add-page-draw-rectangle-save/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

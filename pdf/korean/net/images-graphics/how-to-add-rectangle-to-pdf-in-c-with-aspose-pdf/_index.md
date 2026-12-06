@@ -213,7 +213,6 @@ The following tutorials cover closely related topics that build on the technique
 
 - [C#에서 PDF 문서 만들기 – 페이지 추가 및 사각형](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-in-c-add-page-to-pdf-rectangle/)
 - [C#에서 PDF 문서 만들기 – 빈 페이지 추가 및 사각형 그리기](/pdf/english/net/document-creation/create-pdf-document-c-add-blank-page-draw-rectangle/)
-- [C#에서 PDF 문서 만들기 – 페이지 추가, 사각형 그리기 및 저장](/pdf/english/net/document-creation/create-pdf-document-c-add-page-draw-rectangle-save/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -240,7 +240,6 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को खोजने में मदद करती हैं।
 
-- [PDF दस्तावेज़ C# बनाएं – पेज जोड़ें, आयत बनाएं और सहेजें](/pdf/english/net/document-creation/create-pdf-document-c-add-page-draw-rectangle-save/)
 - [Aspose.PDF के साथ PDF दस्तावेज़ बनाएं – चरण‑दर‑चरण गाइड](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [Aspose के साथ PDF दस्तावेज़ बनाएं – पेज जोड़ें, टेक्स्ट बॉक्स, और फ़ॉर्म](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 

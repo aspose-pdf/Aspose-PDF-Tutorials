@@ -62,7 +62,6 @@ Aspose.PDF Net에 대한 코드 튜토리얼
 {{< tutorial-card link="./how-to-create-openai-client-and-generate-pdf-summary-in-c/" title="C#에서 OpenAI 클라이언트를 생성하고 PDF 요약을 만들기" imgSrc="./how-to-create-openai-client-and-generate-pdf-summary-in-c/images/thumb.png" >}}
 {{< tutorial-card link="./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/" title="Aspose.Pdf.AI 및 OpenAI를 사용하여 요약 PDF 만들기" imgSrc="./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/images/thumb.png" >}}
 
-### [PDF 문서 만들기 C# – 페이지 추가, 사각형 그리기 및 저장](./create-pdf-document-c-add-page-draw-rectangle-save/)
 
 ### [PDF 문서 만들기 – PDF에 페이지 추가, 헤딩 태그 지정 및 요소 위치 지정](./create-pdf-document-add-page-to-pdf-tag-heading-and-position/)
 

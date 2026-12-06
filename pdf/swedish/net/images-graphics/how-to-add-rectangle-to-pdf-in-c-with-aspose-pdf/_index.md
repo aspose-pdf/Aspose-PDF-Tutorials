@@ -214,7 +214,6 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 
 - [Skapa PDF-dokument i C# – Lägg till sida i PDF & rektangel](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-in-c-add-page-to-pdf-rectangle/)
 - [Skapa PDF-dokument C# – Lägg till tom sida & rita rektangel](/pdf/english/net/document-creation/create-pdf-document-c-add-blank-page-draw-rectangle/)
-- [Skapa PDF-dokument C# – Lägg till sida, rita rektangel & spara](/pdf/english/net/document-creation/create-pdf-document-c-add-page-draw-rectangle-save/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

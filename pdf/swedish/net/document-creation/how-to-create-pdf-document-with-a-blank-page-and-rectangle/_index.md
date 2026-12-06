@@ -240,7 +240,6 @@ Nästa steg, utforska relaterade ämnen som **adding text**, **embedding images*
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa PDF-dokument C# – Lägg till sida, rita rektangel & spara](/pdf/english/net/document-creation/create-pdf-document-c-add-page-draw-rectangle-save/)
 - [Skapa PDF-dokument med Aspose.PDF – Steg‑för‑steg‑guide](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [Skapa PDF-dokument med Aspose – Lägg till sida, textruta och formulär](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 

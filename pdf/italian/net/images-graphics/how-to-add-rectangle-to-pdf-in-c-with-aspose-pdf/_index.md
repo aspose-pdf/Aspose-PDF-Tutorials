@@ -214,7 +214,6 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Crea documento PDF in C# – Aggiungi pagina a PDF e rettangolo](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-in-c-add-page-to-pdf-rectangle/)
 - [Crea documento PDF C# – Aggiungi pagina vuota e disegna rettangolo](/pdf/english/net/document-creation/create-pdf-document-c-add-blank-page-draw-rectangle/)
-- [Crea documento PDF C# – Aggiungi pagina, disegna rettangolo e salva](/pdf/english/net/document-creation/create-pdf-document-c-add-page-draw-rectangle-save/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

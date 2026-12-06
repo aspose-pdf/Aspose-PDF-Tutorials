@@ -214,7 +214,6 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [PDF-document maken in C# – Pagina toevoegen aan PDF & Rechthoek](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-in-c-add-page-to-pdf-rectangle/)
 - [PDF-document maken C# – Lege pagina toevoegen & Rechthoek tekenen](/pdf/english/net/document-creation/create-pdf-document-c-add-blank-page-draw-rectangle/)
-- [PDF-document maken C# – Pagina toevoegen, Rechthoek tekenen & Opslaan](/pdf/english/net/document-creation/create-pdf-document-c-add-page-draw-rectangle-save/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

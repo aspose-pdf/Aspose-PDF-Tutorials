@@ -240,7 +240,6 @@ Selanjutnya, jelajahi topik terkait seperti **adding text**, **embedding images*
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Dokumen PDF C# – Tambah Halaman, Gambar Persegi Panjang & Simpan](/pdf/english/net/document-creation/create-pdf-document-c-add-page-draw-rectangle-save/)
 - [Buat Dokumen PDF dengan Aspose.PDF – Panduan Langkah‑per‑Langkah](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [Buat Dokumen PDF dengan Aspose – Tambah Halaman, Kotak Teks, dan Formulir](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 

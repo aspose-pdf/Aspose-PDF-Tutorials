@@ -213,7 +213,6 @@ class AddRectangleExample
 
 - [إنشاء مستند PDF في C# – إضافة صفحة إلى PDF ومستطيل](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-in-c-add-page-to-pdf-rectangle/)
 - [إنشاء مستند PDF C# – إضافة صفحة فارغة ورسم مستطيل](/pdf/english/net/document-creation/create-pdf-document-c-add-blank-page-draw-rectangle/)
-- [إنشاء مستند PDF C# – إضافة صفحة، رسم مستطيل وحفظ](/pdf/english/net/document-creation/create-pdf-document-c-add-page-draw-rectangle-save/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

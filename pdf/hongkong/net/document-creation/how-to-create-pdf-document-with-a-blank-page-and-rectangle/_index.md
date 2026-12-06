@@ -240,7 +240,6 @@ class Program
 
 以下教學與本指南所示技巧緊密相關，能進一步深化您的能力。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索替代實作方式。
 
-- [建立 PDF 文件 C# – 新增頁面、繪製矩形與儲存](/pdf/english/net/document-creation/create-pdf-document-c-add-page-draw-rectangle-save/)
 - [使用 Aspose.PDF 建立 PDF 文件 – 步驟說明指南](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [使用 Aspose 建立 PDF 文件 – 新增頁面、文字方塊與表單](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 

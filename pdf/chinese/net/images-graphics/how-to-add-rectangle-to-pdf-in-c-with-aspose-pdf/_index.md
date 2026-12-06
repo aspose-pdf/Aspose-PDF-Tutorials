@@ -211,7 +211,6 @@ class AddRectangleExample
 
 - [在 C# 中创建 PDF 文档 – 向 PDF 添加页面和矩形](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-in-c-add-page-to-pdf-rectangle/)
 - [在 C# 中创建 PDF 文档 – 添加空白页并绘制矩形](/pdf/english/net/document-creation/create-pdf-document-c-add-blank-page-draw-rectangle/)
-- [在 C# 中创建 PDF 文档 – 添加页面、绘制矩形并保存](/pdf/english/net/document-creation/create-pdf-document-c-add-page-draw-rectangle-save/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

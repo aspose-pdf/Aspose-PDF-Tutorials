@@ -213,7 +213,6 @@ class AddRectangleExample
 
 - [C# में PDF दस्तावेज़ बनाएं – PDF में पृष्ठ जोड़ें और आयत](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-in-c-add-page-to-pdf-rectangle/)
 - [C# में PDF दस्तावेज़ बनाएं – खाली पृष्ठ जोड़ें और आयत बनाएं](/pdf/english/net/document-creation/create-pdf-document-c-add-blank-page-draw-rectangle/)
-- [C# में PDF दस्तावेज़ बनाएं – पृष्ठ जोड़ें, आयत बनाएं और सहेजें](/pdf/english/net/document-creation/create-pdf-document-c-add-page-draw-rectangle-save/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -214,7 +214,6 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Vytvořit PDF dokument v C# – Přidat stránku do PDF a obdélník](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-in-c-add-page-to-pdf-rectangle/)
 - [Vytvořit PDF dokument C# – Přidat prázdnou stránku a nakreslit obdélník](/pdf/english/net/document-creation/create-pdf-document-c-add-blank-page-draw-rectangle/)
-- [Vytvořit PDF dokument C# – Přidat stránku, nakreslit obdélník a uložit](/pdf/english/net/document-creation/create-pdf-document-c-add-page-draw-rectangle-save/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
