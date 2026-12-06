@@ -121,7 +121,6 @@ Tanuld meg, hogyan hozhatsz létre PDF dokumentumot Bates-számozással C#-ban a
 Tanulja meg, hogyan hozhat létre PDF dokumentumot C#-ban, üres oldallal és téglalap rajzolásával az Aspose.PDF for .NET segítségével.
 ### [PDF dokumentum létrehozása C#-ban az Aspose.Pdf segítségével](./create-pdf-document-in-c-with-aspose-pdf/)
 Tanulja meg, hogyan hozhat létre PDF dokumentumot C#-ban az Aspose.Pdf használatával.
-### [Paragrafus PDF létrehozása Aspose: grafika hozzáadása és oldal beszúrása](./create-paragraph-pdf-aspose-add-graphics-and-insert-page/)
 Tanulja meg, hogyan hozhat létre bekezdés PDF-et, grafikai elemeket adhat hozzá, és oldalt szúrhat be az Aspose.PDF for .NET használatával.
 ### [OpenAI kliens létrehozása és PDF összefoglaló generálása C#-ban](./how-to-create-openai-client-and-generate-pdf-summary-in-c/)
 ### [Hogyan inicializáljuk az OpenAI klienst és összefoglaljuk a PDF-et AI segítségével](./how-to-initialize-openai-client-and-summarize-pdf-with-ai/)

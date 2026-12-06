@@ -136,7 +136,6 @@
 ### [Δημιουργία εγγράφου PDF σε C# με το Aspose.PDF](./create-pdf-document-in-c-with-aspose-pdf/)
 Μάθετε πώς να δημιουργήσετε ένα έγγραφο PDF σε C# χρησιμοποιώντας το Aspose.PDF.
 
-### [Δημιουργία παραγράφου PDF με Aspose: προσθήκη γραφικών και εισαγωγή σελίδας](./create-paragraph-pdf-aspose-add-graphics-and-insert-page/)
 Μάθετε πώς να δημιουργήσετε παράγραφο PDF, να προσθέσετε γραφικά και να εισάγετε σελίδες με Aspose.PDF για .NET.
 ### [Πώς να δημιουργήσετε πελάτη OpenAI και να δημιουργήσετε σύνοψη PDF σε C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 Μάθετε πώς να δημιουργήσετε έναν πελάτη OpenAI και να χρησιμοποιήσετε AI για σύνοψη αρχείων PDF με Aspose.PDF για .NET.

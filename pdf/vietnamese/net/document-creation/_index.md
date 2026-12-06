@@ -94,7 +94,6 @@ Tìm hiểu cách thêm số Bates vào tài liệu PDF bằng Aspose.PDF cho .N
 ### [Tạo tài liệu PDF – Thêm trang trắng, vẽ hình chữ nhật và lưu](./create-pdf-document-add-blank-page-draw-rectangle-save/)
 Hướng dẫn cách tạo PDF, chèn trang trắng, vẽ hình chữ nhật và lưu lại bằng Aspose.PDF cho .NET.
 
-### [Tạo đoạn văn PDF bằng Aspose: thêm đồ họa và chèn trang](./create-paragraph-pdf-aspose-add-graphics-and-insert-page/)
 Hướng dẫn tạo đoạn văn trong PDF, thêm đồ họa và chèn trang mới bằng Aspose.PDF cho .NET.
 
 ### [Tạo hình ảnh PDF từ HEIC – Hướng dẫn C# đầy đủ](./create-pdf-image-from-heic-complete-c-guide/)

@@ -108,7 +108,6 @@ Learn how to add Bates numbering to a new PDF document using Aspose.PDF for .NET
 Learn how to generate PDF/X‑4 documents using Aspose.PDF for .NET in C# with a step‑by‑step guide.
 ### [How to create PDF document with a blank page and rectangle]({{< relref "how-to-create-pdf-document-with-a-blank-page-and-rectangle" >}})
 ### [Create pdf document in C# with Aspose.Pdf]({{< relref "create-pdf-document-in-c-with-aspose-pdf" >}})
-### [Create paragraph PDF aspose&#58; add graphics and insert page]({{< relref "create-paragraph-pdf-aspose-add-graphics-and-insert-page" >}})
 Learn how to add graphics and insert pages while creating paragraph PDFs using Aspose.PDF for .NET.
 ### [How to create OpenAI client and generate PDF summary in C#]({{< relref "how-to-create-openai-client-and-generate-pdf-summary-in-c" >}})
 
