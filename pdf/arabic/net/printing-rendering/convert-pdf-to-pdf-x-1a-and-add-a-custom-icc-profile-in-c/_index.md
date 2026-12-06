@@ -195,7 +195,6 @@ class PdfX1AConverter
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [إدراج ملف تعريف ICC وتحويل PDF إلى PDF/X-1 باستخدام Aspose.Pdf](/pdf/english/net/document-conversion/how-to-embed-icc-profile-and-convert-pdf-to-pdf-x-1-with-asp/)
-- [تعيين ملف تعريف ICC في تحويل PDF/X‑1A – دليل C# كامل](/pdf/english/net/document-conversion/set-icc-profile-in-pdf-x-1a-conversion-complete-c-guide/)
 - [إضافة ملف تعريف ICC وتحويل PDF إلى PDF/X‑4 – دليل C#](/pdf/english/net/document-conversion/add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

@@ -210,7 +210,6 @@ The following tutorials cover closely related topics that build on the technique
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
 - [ICC プロファイルを埋め込み、Aspose.Pdf で PDF を PDF/X-1 に変換する](/pdf/english/net/document-conversion/how-to-embed-icc-profile-and-convert-pdf-to-pdf-x-1-with-asp/)
-- [PDF/X‑1A 変換で ICC プロファイルを設定 – 完全な C# ガイド](/pdf/english/net/document-conversion/set-icc-profile-in-pdf-x-1a-conversion-complete-c-guide/)
 - [ICC プロファイルを追加し PDF を PDF/X‑4 に変換する – C# ガイド](/pdf/english/net/document-conversion/add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

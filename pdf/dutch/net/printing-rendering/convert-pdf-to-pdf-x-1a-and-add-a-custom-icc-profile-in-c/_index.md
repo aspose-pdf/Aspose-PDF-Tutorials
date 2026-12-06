@@ -194,7 +194,6 @@ Hieronder staat het volledige programma dat je kunt plakken in een nieuw console
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [ICC‑profiel insluiten en PDF naar PDF/X‑1 converteren met Aspose.Pdf](/pdf/english/net/document-conversion/how-to-embed-icc-profile-and-convert-pdf-to-pdf-x-1-with-asp/)
-- [ICC‑profiel instellen bij PDF/X‑1A-conversie – Complete C#‑gids](/pdf/english/net/document-conversion/set-icc-profile-in-pdf-x-1a-conversion-complete-c-guide/)
 - [ICC‑profiel toevoegen en PDF naar PDF/X‑4 converteren – C#‑gids](/pdf/english/net/document-conversion/add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

@@ -196,7 +196,6 @@ Berikut adalah program lengkap yang dapat Anda tempel ke dalam proyek konsol bar
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Menyematkan profil ICC dan mengonversi PDF ke PDF/X-1 menggunakan Aspose.Pdf](/pdf/english/net/document-conversion/how-to-embed-icc-profile-and-convert-pdf-to-pdf-x-1-with-asp/)
-- [Mengatur Profil ICC dalam Konversi PDF/X‑1A – Panduan C# Lengkap](/pdf/english/net/document-conversion/set-icc-profile-in-pdf-x-1a-conversion-complete-c-guide/)
 - [menambahkan profil icc dan mengonversi PDF ke PDF/X‑4 – Panduan C#](/pdf/english/net/document-conversion/add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
