@@ -59,7 +59,6 @@ Apprenez à vérifier la signature d'un PDF en C# avec Aspose.PDF grâce à un g
 ### [Vérifier la signature PDF en C# – Guide étape par étape](./verify-pdf-signature-in-c-step-by-step-guide/)
 Apprenez à vérifier les signatures PDF en C# avec un guide détaillé étape par étape.
 
-### [Valider la signature PDF en C# – Guide étape par étape](./validate-pdf-signature-in-c-step-by-step-guide/)
 Apprenez à valider les signatures PDF en C# grâce à un guide détaillé étape par étape.
 
 ### [Comment vérifier un PDF – Valider la signature PDF avec Aspose](./how-to-verify-pdf-validate-pdf-signature-with-aspose/)
