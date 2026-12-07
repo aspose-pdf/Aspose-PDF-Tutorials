@@ -221,7 +221,6 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak extrahovat informace o PDF podpisu pomocí Aspose.PDF .NET: Průvodce krok za krokem](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Kontrola PDF na podpisy – Jak vypsat podpisy v C# s Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-- [Jak ověřit PDF podpis v C# – Kompletní průvodce krok za krokem](/pdf/english/net/digital-signatures/how-to-verify-pdf-signature-in-c-complete-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
