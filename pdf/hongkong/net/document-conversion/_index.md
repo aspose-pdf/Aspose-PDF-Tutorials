@@ -68,7 +68,6 @@
 | [在 C# 中開啟 PDF 文件 – 轉換為 PDF/X‑4 以列印](./open-pdf-document-c-convert-to-pdf-x-4-for-printing/) |透過本逐步指南了解如何在 C# 中開啟 PDF 並將其轉換為適合列印的 PDF/X‑4 格式。 |
 | [如何在 C# 中使用 Aspose PDF 將 PDF 轉換為 PDF/X‑4](./how-to-convert-pdf-to-pdf-x-4-in-c-with-aspose-pdf/) |透過本逐步指南了解如何使用 Aspose.PDF for .NET 在 C# 中將 PDF 轉換為 PDF/X‑4 格式。 |
 | [PDF 格式轉換教學 – 使用 Aspose 在 C# 中將 PDF 轉換為 PDF/X‑4](./pdf-format-conversion-tutorial-convert-pdf-to-pdf-x-4-with-a/) |本教學示範如何在 C# 中使用 Aspose.PDF 將 PDF 檔案轉換為 PDF/X‑4 格式。 |
-| [在 C# 中將 PDF 轉換為 HTML – 簡單逐步指南](./convert-pdf-to-html-in-c-simple-step-by-step-guide/) |透過本逐步指南了解如何使用 Aspose.PDF for .NET 在 C# 中將 PDF 轉換為 HTML。 |
 | [將 PDF 轉換為 PDF/X‑1a – 完整分步指南](./convert-pdf-to-pdf-x-1a-full-step-by-step-guide/) |透過本完整分步指南了解如何使用 Aspose.PDF for .NET 將 PDF 轉換為 PDF/X‑1a 格式。 |
 | [將 PDF 轉換為 2.0 – 完整 ASP.NET 指南與錯誤記錄](./convert-pdf-to-2-0-full-asp-net-guide-with-error-logging/) |透過本完整的 ASP.NET 教學，了解如何使用 Aspose.PDF for .NET 將 PDF 轉換為 2.0 並實作錯誤記錄。 |  
 | [載入 PDF 文件並轉換為 PDF/X‑4 – 完整指南](./load-pdf-document-and-convert-to-pdf-x-4-complete-guide/) |透過本逐步指南了解如何使用 Aspose.PDF for .NET 在 C# 中載入 PDF 並將其轉換為 PDF/X‑4 格式。 |

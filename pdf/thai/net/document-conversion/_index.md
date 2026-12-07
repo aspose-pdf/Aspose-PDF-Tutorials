@@ -59,7 +59,6 @@
 | [XML เป็น PDF ตั้งค่าเส้นทางของรูปภาพ](./xml-to-pdfset-image-path/) | เรียนรู้วิธีการแปลง XML เป็น PDF ได้อย่างง่ายดายโดยใช้ Aspose.PDF สำหรับ .NET คำแนะนำโดยละเอียดนี้จะแนะนำคุณทีละขั้นตอนตั้งแต่การตั้งค่จนถึงการเสร็จสมบูรณ์ -  
 | [XPS เป็น PDF](./xps-to-pdf/) เรียนรู้วิธีแปลงไฟล์ XPS เป็น PDF โดยใช้ Aspose.PDF สำหรับ .NET ด้วยบทช่วยสอนแบบทีละขั้นตอนนี้ เหมาะสำหรับนักพัฒนาและผู้ที่ชื่นชอบเอกสาร |  
 - [บทแนะนำการแปลงรูปแบบ PDF – แปลง PDF เป็น PDF/X‑4 ด้วย Aspose ใน C#](./pdf-format-conversion-tutorial-convert-pdf-to-pdf-x-4-with-a/) | เรียนรู้วิธีแปลง PDF เป็น PDF/X‑4 ด้วย Aspose.PDF สำหรับ .NET ในบทช่วยสอนทีละขั้นตอนนี้  
-- [แปลง PDF เป็น HTML ด้วย C# – คู่มือทีละขั้นตอนง่าย](./convert-pdf-to-html-in-c-simple-step-by-step-guide/) | เรียนรู้วิธีแปลง PDF เป็น HTML ด้วย C# และ Aspose.PDF สำหรับ .NET ด้วยคู่มือขั้นตอนง่ายๆ
 - [วิธีแปลง PDF เป็น PDF/X‑4 ด้วย C# และ Aspose PDF](./how-to-convert-pdf-to-pdf-x-4-in-c-with-aspose-pdf/) | เรียนรู้วิธีแปลง PDF เป็น PDF/X‑4 ด้วย C# และ Aspose PDF ในบทช่วยสอนแบบทีละขั้นตอน
 - [บทช่วยสอน Aspose PDF: แปลง PDF เป็น PDF/X‑4 ด้วย C#](./aspose-pdf-tutorial-convert-pdf-to-pdf-x-4-in-c/) | เรียนรู้วิธีแปลงไฟล์ PDF เป็น PDF/X‑4 ด้วย C# โดยใช้ Aspose.PDF สำหรับ .NET ในบทช่วยสอนขั้นตอนโดยละเอียด  
 - [โหลดเอกสาร PDF C# – แปลงเป็น PDF/X‑4 ด้วย Aspose](./load-pdf-document-c-convert-to-pdf-x-4-with-aspose/) | เรียนรู้วิธีโหลดไฟล์ PDF ด้วย C# แล้วแปลงเป็น PDF/X‑4 ด้วย Aspose.PDF สำหรับ .NET อย่างละเอียด  
