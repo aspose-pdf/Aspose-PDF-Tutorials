@@ -35,7 +35,6 @@
 | [PDF إلى EPUB](./pdf-to-epub/) تعلّم كيفية تحويل ملفات PDF إلى EPUB باستخدام Aspose.PDF لـ .NET في هذا البرنامج التعليمي خطوة بخطوة. مثالي للمطورين ومنشئي المحتوى.  
 | [PDF إلى HTML](./pdf-to-html/) تعلّم كيفية تحويل ملفات PDF إلى HTML باستخدام Aspose.PDF لـ .NET من خلال هذا الدليل المفصل. مثالي للمطورين ومنشئي المحتوى.  
 | [تحويل PDF إلى HTML باستخدام C# – دليل خطوة بخطوة بسيط](./convert-pdf-to-html-in-c-simple-step-by-step-guide/) تعلّم كيفية تحويل ملفات PDF إلى HTML باستخدام C# مع Aspose.PDF في دليل مبسّط خطوة بخطوة.  
-| [تحويل PDF إلى HTML باستخدام C# – دليل كامل مع Aspose](./convert-pdf-to-html-in-c-complete-guide-with-aspose/) تعلم كيفية تحويل ملفات PDF إلى HTML باستخدام Aspose.PDF لـ .NET مع C# في هذا الدليل الشامل خطوة بخطوة.  
 | [PDF إلى PDFA](./pdf-to-pdfa/) |تعرف على كيفية تحويل ملفات PDF إلى تنسيق PDF/A باستخدام Aspose.PDF لـ .NET من خلال هذا البرنامج التعليمي خطوة بخطوة. |  
 | [PDF إلى PDFA3b](./pdf-to-pdfa3b/) |تعلم كيفية تحويل ملفات PDF إلى تنسيق PDF/A-3B بسهولة باستخدام Aspose.PDF لـ .NET في هذا الدليل خطوة بخطوة. |  
 | [تلميحات حول تحويل الخط من PDF إلى PNG](./pdf-to-png-font-hinting/) |تعلم كيفية تحويل PDF إلى PNG مع تلميحات الخط باستخدام Aspose.PDF لـ .NET في دليل سهل خطوة بخطوة. |  

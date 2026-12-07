@@ -36,7 +36,6 @@ Dowiesz się, jak określać ustawienia konwersji, wyodrębniać tekst i obrazy,
 | [PDF do HTML](./pdf-to-html/) | Dowiedz się, jak konwertować PDF do HTML za pomocą Aspose.PDF dla .NET dzięki temu przewodnikowi krok po kroku. Idealne dla programistów i twórców treści. |  
 | [PDF do PDFA](./pdf-to-pdfa/) Dowiedz się, jak konwertować pliki PDF do formatu PDF/A za pomocą Aspose.PDF dla .NET, korzystając z tego samouczka krok po kroku. |  
 | [PDF do PDFA3b](./pdf-to-pdfa3b/) | Naucz się bez wysiłku konwertować pliki PDF do formatu PDF/A-3B dzięki Aspose.PDF dla .NET w tym przewodniku krok po kroku. |  
-| [Konwertuj PDF do HTML w C# – Kompletny przewodnik z Aspose](./convert-pdf-to-html-in-c-complete-guide-with-aspose/) | Dowiedz się, jak konwertować PDF do HTML w C# przy użyciu Aspose.PDF dla .NET w tym kompletnym przewodniku krok po kroku. |
 | [Wskazówki dotyczące czcionki PDF do PNG](./pdf-to-png-font-hinting/) | Naucz się konwertować pliki PDF do PNG ze wskazówkami dotyczącymi czcionek za pomocą Aspose.PDF dla platformy .NET dzięki prostemu przewodnikowi krok po kroku. |
 | [PDF do PNG – konwertuj strony PDF na PNG w C#](./pdf-to-png-tutorial-convert-pdf-pages-to-png-in-c/) | Dowiedz się, jak konwertować strony PDF na obrazy PNG w C# przy użyciu Aspose.PDF dla .NET. |
 | [Tworzenie PDF z JPG w C# – Pełny przewodnik z przycinaniem i nowymi stronami](./create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/) | Dowiedz się, jak konwertować obrazy JPG do PDF w C#, przycinać je i dodawać nowe strony w tym szczegółowym samouczku. |
