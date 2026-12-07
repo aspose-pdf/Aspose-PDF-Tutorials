@@ -73,7 +73,7 @@ The core functionality of this tutorial is to verify digital signatures within P
 First, you need to bind your PDF document using `PdfFileSignature`.
 ```csharp
 // The path to your documents directory
-string dataDir = RunExamples.GetDataDir_AsposePdfFacades_SecuritySignatures();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 PdfFileSignature pdfSign = new PdfFileSignature();
 
 // Bind the PDF file
