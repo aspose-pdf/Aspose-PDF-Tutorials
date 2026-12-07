@@ -45,7 +45,6 @@ htmlDoc.Save("output.pdf");
 | [EPUB To PDF]({{< relref "./epub-to-pdf/" >}}) | Learn how to convert EPUB to PDF using Aspose.PDF for .NET with this step‑by‑step guide. Easy, efficient, and perfect for all users. |  
 | [Get SVG Dimensions]({{< relref "./get-svg-dimensions/" >}}) | Learn how to use Aspose.PDF for .NET to convert SVG files to PDF with this step‑by‑step guide. Perfect for developers looking to manipulate PDFs. |  
 | [HTML To PDF]({{< relref "./html-to-pdf/" >}}) | Learn how to convert HTML to PDF using Aspose.PDF for .NET with this comprehensive step‑by‑step guide. |
-| [How to Set Options for PDF Conversion in C# – Aspose Guide]({{< relref "./how-to-set-options-for-pdf-conversion-in-c-aspose-guide/" >}}) | Learn how to set conversion options for PDF generation using Aspose.PDF for .NET in C# with this step‑by‑step guide. |
 | [PDF format conversion tutorial – Convert PDF to PDF/X-4 in C#]({{< relref "./pdf-format-conversion-tutorial-convert-pdf-to-pdf-x-4-in-c/" >}}) | Learn how to convert PDF to PDF/X‑4 using Aspose.PDF for .NET in C# with this step‑by‑step tutorial. |
 | [Markdown To PDF]({{< relref "./markdown-to-pdf/" >}}) | Learn how to convert Markdown to PDF using Aspose.PDF for .NET in this step‑by‑step tutorial. Perfect for developers looking to streamline document conversion. |  
 | [MHT To PDF]({{< relref "./mht-to-pdf/" >}}) | Learn how to convert MHT files to PDF using Aspose.PDF for .NET in this step‑by‑step tutorial. Easy and efficient document conversion. |  
