@@ -64,7 +64,6 @@
 | [PDF 转 PNG 教程 – 在 C# 中将 PDF 页面转换为 PNG](./pdf-to-png-tutorial-convert-pdf-pages-to-png-in-c/) | 在本分步教程中学习如何使用 Aspose.PDF for .NET 将 PDF 页面转换为 PNG 图像。|  
 | [如何使用 Aspose 将 PDF 转换为 PDF/X‑1A 并使用 ICC](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) | 通过本分步指南了解如何使用 Aspose.PDF for .NET 将 PDF 转换为符合 PDF/X‑1A 标准并嵌入 ICC 配置文件。|  
 
-| [加载 PDF 文档并转换为 PDF/X‑4 – Aspose.PDF](./load-pdf-document-and-convert-to-pdf-x-4-with-aspose-pdf/) | 通过本分步指南了解如何使用 Aspose.PDF for .NET 加载 PDF 文档并将其转换为 PDF/X‑4。|  
 
 | [向 DOCX 添加 Bates 编号并转换为 PDF – 完整 C# 指南](./add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/) | 通过本完整的 C# 指南学习如何在 DOCX 文档中添加 Bates 编号并将其转换为 PDF。|  
 | [保存文档 PDF – 如何添加椭圆并将 DOCX 转换为 PDF](./save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/) | 通过本分步指南了解如何在 PDF 中添加椭圆形状并将 DOCX 文档转换为 PDF。|  
