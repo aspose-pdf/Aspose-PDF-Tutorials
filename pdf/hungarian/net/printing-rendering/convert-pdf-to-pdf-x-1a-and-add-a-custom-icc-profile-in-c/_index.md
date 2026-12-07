@@ -213,7 +213,6 @@ class PdfX1AConverter
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [ICC profil beállítása PDF/X‑1A konvertálásnál – Teljes C# útmutató](/pdf/english/net/document-conversion/set-icc-profile-in-pdf-x-1a-conversion-complete-c-guide/)
 - [ICC profil hozzáadása és PDF konvertálása PDF/X‑4-re – C# útmutató](/pdf/english/net/document-conversion/add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
