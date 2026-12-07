@@ -84,7 +84,6 @@
 | [在 C# 中从 JPG 创建 PDF – 完整指南，包含裁剪和新页面](./create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/) | 通过本分步指南了解如何使用 Aspose.PDF for .NET 在 C# 中将 JPG 图像转换为 PDF，并实现裁剪和添加新页面。|
 | [打开 PDF 文档 C# – 转换为 PDF/X‑4 以进行打印](./open-pdf-document-c-convert-to-pdf-x-4-for-printing/) | 通过本分步指南了解如何使用 Aspose.PDF for .NET 在 C# 中将 PDF 文档转换为 PDF/X‑4，以满足打印需求。|
 | [在 C# 中使用 Aspose PDF 将 PDF 转换为 PDF/X‑4](./how-to-convert-pdf-to-pdf-x-4-in-c-with-aspose-pdf/) | 通过本分步指南学习如何在 C# 中使用 Aspose PDF 将 PDF 文件转换为 PDF/X‑4 格式。|  
-| [使用 Aspose.PDF 将 PDF 转换为 HTML – 分步指南](./create-html-from-pdf-with-aspose-pdf-step-by-step-guide/) | 通过本分步指南了解如何使用 Aspose.PDF for .NET 将 PDF 文件转换为 HTML。|
 | [PDF 格式转换教程 – 使用 Aspose 在 C# 中将 PDF 转换为 PDF/X‑4](./pdf-format-conversion-tutorial-convert-pdf-to-pdf-x-4-with-a/) | 通过本分步指南了解如何使用 Aspose.PDF for .NET 在 C# 中将 PDF 文件转换为 PDF/X‑4，适用于 ASP.NET 项目。|  
 | [PDF 格式转换教程 – 在 C# 中将 PDF 转换为 PDF/X-4](./pdf-format-conversion-tutorial-convert-pdf-to-pdf-x-4-in-c/) | 通过本分步指南了解如何使用 Aspose.PDF for .NET 在 C# 中将 PDF 文件转换为 PDF/X-4。|  
 | [从 Word 创建 HTML – 将 DOCX 转换为 HTML 的完整指南](./create-html-from-word-complete-guide-to-convert-docx-to-html/) | 通过本分步指南了解如何使用 Aspose.PDF for .NET 将 DOCX 文档转换为 HTML。|

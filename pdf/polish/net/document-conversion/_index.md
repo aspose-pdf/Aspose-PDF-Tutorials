@@ -35,7 +35,6 @@ Dowiesz się, jak określać ustawienia konwersji, wyodrębniać tekst i obrazy,
 | [PDF do DOC](./pdf-to-doc/) | Dowiedz się, jak przekonwertować PDF na DOC za pomocą Aspose.PDF dla .NET w tym kompleksowym przewodniku. Zawiera instrukcje krok po kroku i wskazówki. |  
 | [PDF do EPUB](./pdf-to-epub/) | Dowiedz się, jak przekonwertować PDF na EPUB za pomocą Aspose.PDF dla .NET w tym samouczku krok po kroku. Idealne dla programistów i twórców treści. |  
 | [PDF do HTML](./pdf-to-html/) | Dowiedz się, jak konwertować PDF do HTML za pomocą Aspose.PDF dla .NET dzięki temu przewodnikowi krok po kroku. Idealne dla programistów i twórców treści. |  
-| [Utwórz HTML z PDF przy użyciu Aspose.PDF – przewodnik krok po kroku](./create-html-from-pdf-with-aspose-pdf-step-by-step-guide/) | Dowiedz się, jak wygenerować plik HTML z dokumentu PDF przy użyciu Aspose.PDF w tym przewodniku krok po kroku. |
 | [PDF do PDFA](./pdf-to-pdfa/) Dowiedz się, jak konwertować pliki PDF do formatu PDF/A za pomocą Aspose.PDF dla .NET, korzystając z tego samouczka krok po kroku. |  
 | [PDF do PDFA3b](./pdf-to-pdfa3b/) | Naucz się bez wysiłku konwertować pliki PDF do formatu PDF/A-3B dzięki Aspose.PDF dla .NET w tym przewodniku krok po kroku. |  
 | [Konwertuj PDF do HTML w C# – Kompletny przewodnik z Aspose](./convert-pdf-to-html-in-c-complete-guide-with-aspose/) | Dowiedz się, jak konwertować PDF do HTML w C# przy użyciu Aspose.PDF dla .NET w tym kompletnym przewodniku krok po kroku. |
