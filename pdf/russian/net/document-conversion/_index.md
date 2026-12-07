@@ -81,7 +81,6 @@
 | [Добавить нумерацию Бейтса в DOCX и конвертировать в PDF – Полное руководство C#](./add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/) | Узнайте, как добавить нумерацию Бейтса в документы DOCX и конвертировать их в PDF с помощью Aspose.PDF для .NET в этом полном руководстве на C#. |
 | [Конвертировать DOCX в PDF на C# – Полное пошаговое руководство](./convert-docx-to-pdf-in-c-complete-step-by-step-guide/) | Узнайте, как конвертировать файлы DOCX в PDF с помощью Aspose.PDF для .NET в этом полном пошаговом руководстве на C#. |
 | [Сохранить документ PDF – Как добавить эллипс и конвертировать DOCX в PDF](./save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/) | Узнайте, как добавить эллипс в PDF‑документ и конвертировать DOCX в PDF с помощью Aspose.PDF для .NET. |
-| [Установить ICC профиль при конвертации Word в PDF – Полное руководство на C#](./set-icc-profile-when-converting-word-to-pdf-complete-c-guide/) | Узнайте, как установить ICC профиль при конвертации Word в PDF с помощью Aspose.PDF для .NET в этом пошаговом руководстве. |
 | [Как использовать Aspose для конвертации PDF в PDF/X‑1A с ICC](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) | Узнайте, как конвертировать PDF в PDF/X‑1A с использованием ICC профиля с помощью Aspose.PDF для .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}

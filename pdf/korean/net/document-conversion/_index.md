@@ -81,7 +81,6 @@
 | [C#에서 docx를 PDF로 변환 – 완전 단계별 가이드](./convert-docx-to-pdf-in-c-complete-step-by-step-guide/) | Aspose.PDF for .NET을 사용하여 C#에서 DOCX 파일을 PDF로 변환하는 완전한 단계별 가이드를 제공합니다. |
 | [Aspose PDF 변환에서 ICC 설정 방법 – 완전 가이드](./how-to-set-icc-in-aspose-pdf-conversion-complete-guide/) | Aspose.PDF for .NET을 사용하여 PDF 변환 시 ICC 프로파일을 설정하는 방법을 단계별로 안내합니다. |
 | [C#에서 Aspose PDF 변환 – 단계별 가이드](./aspose-pdf-conversion-in-c-step-by-step-guide/) | Aspose.PDF for .NET을 사용하여 C#에서 PDF 변환을 단계별로 수행하는 방법을 안내합니다. |
-| [Word를 PDF로 변환할 때 ICC 프로파일 설정 – 완전한 C# 가이드](./set-icc-profile-when-converting-word-to-pdf-complete-c-guide/) | Aspose.PDF for .NET을 사용하여 Word 문서를 PDF로 변환할 때 ICC 프로파일을 지정하는 방법을 단계별로 안내합니다. |
 | [Aspose를 사용하여 PDF를 ICC와 함께 PDF/X‑1A로 변환하는 방법](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) | Aspose.PDF for .NET을 사용하여 PDF를 ICC 프로파일과 함께 PDF/X‑1A 형식으로 변환하는 단계별 가이드를 제공합니다. |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}

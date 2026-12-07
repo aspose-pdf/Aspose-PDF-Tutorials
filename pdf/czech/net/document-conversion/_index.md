@@ -81,7 +81,6 @@ Naučíte se, jak nastavit převod, extrahovat text a obrázky, zachovat původn
 | [Uložit dokument PDF – Jak přidat elipsu a převést DOCX do PDF](./save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/) | Naučte se, jak přidat elipsu do PDF a převést soubor DOCX do PDF pomocí Aspose.PDF pro .NET. |  
 | [Jak nastavit ICC v konverzi Aspose PDF – Kompletní průvodce](./how-to-set-icc-in-aspose-pdf-conversion-complete-guide/) | Naučte se, jak nastavit ICC při konverzi PDF pomocí Aspose.PDF pro .NET v tomto kompletním průvodci. |  
 | [Aspose PDF konverze v C# – krok za krokem](./aspose-pdf-conversion-in-c-step-by-step-guide/) | Naučte se, jak provést konverzi PDF v C# pomocí Aspose.PDF krok za krokem. |
-| [Nastavení ICC profilu při převodu Wordu do PDF – Kompletní průvodce C#](./set-icc-profile-when-converting-word-to-pdf-complete-c-guide/) | Naučte se, jak nastavit ICC profil při převodu dokumentů Word do PDF pomocí Aspose.PDF pro .NET v tomto podrobném průvodci C#. |  
 | [Jak použít Aspose k převodu PDF na PDF/X‑1A s ICC](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) | Naučte se převádět PDF na PDF/X‑1A s ICC pomocí Aspose.PDF pro .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
