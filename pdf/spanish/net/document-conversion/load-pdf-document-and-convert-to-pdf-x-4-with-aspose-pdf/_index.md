@@ -211,7 +211,6 @@ Si el PDF de origen contiene características no compatibles, el paso de validac
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Load PDF Document C# – Convert to PDF/X‑4 with Aspose](/pdf/english/net/document-conversion/load-pdf-document-c-convert-to-pdf-x-4-with-aspose/)
 - [How to Convert PDF Page Size to A4 Using Aspose.PDF .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

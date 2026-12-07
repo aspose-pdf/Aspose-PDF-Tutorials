@@ -209,7 +209,6 @@ The file is a valid PDF/X‑4 document.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [تحميل مستند PDF C# – تحويل إلى PDF/X‑4 باستخدام Aspose](/pdf/english/net/document-conversion/load-pdf-document-c-convert-to-pdf-x-4-with-aspose/)
 - [كيفية تحويل حجم صفحة PDF إلى A4 باستخدام Aspose.PDF .NET | دليل معالجة المستندات](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

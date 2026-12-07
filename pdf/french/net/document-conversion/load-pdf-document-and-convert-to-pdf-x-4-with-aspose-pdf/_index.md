@@ -208,7 +208,6 @@ Si le PDF source contient des fonctionnalités non prises en charge, l’étape 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Charger le document PDF C# – Convertir en PDF/X‑4 avec Aspose](/pdf/english/net/document-conversion/load-pdf-document-c-convert-to-pdf-x-4-with-aspose/)
 - [Comment convertir la taille de page PDF en A4 avec Aspose.PDF .NET | Guide de manipulation de documents](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

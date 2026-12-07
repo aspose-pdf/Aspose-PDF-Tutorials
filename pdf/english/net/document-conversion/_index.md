@@ -49,7 +49,6 @@ htmlDoc.Save("output.pdf");
 | [MHT To PDF]({{< relref "./mht-to-pdf/" >}}) | Learn how to convert MHT files to PDF using Aspose.PDF for .NET in this step‑by‑step tutorial. Easy and efficient document conversion. |  
 | [Page Orientation According Image Dimensions]({{< relref "./page-orientation-according-image-dimensions/" >}}) | Learn how to create PDFs with Aspose.PDF for .NET, setting page orientation based on image dimensions in this step‑by‑step guide. |  
 | [PCL To PDF]({{< relref "./pcl-to-pdf/" >}}) | Learn how to convert PCL files to PDF using Aspose.PDF for .NET with this step‑by‑step guide. Perfect for developers and businesses alike. |  
-| [Load PDF Document C# – Convert to PDF/X‑4 with Aspose]({{< relref "./load-pdf-document-c-convert-to-pdf-x-4-with-aspose/" >}}) | Learn how to load a PDF in C# and convert it to PDF/X‑4 using Aspose.PDF for .NET. |
 | [PDFA To PDF]({{< relref "./pdfa-to-pdf/" >}}) | Learn how to convert PDF/A to PDF using Aspose.PDF for .NET in this comprehensive, step-by-step guide. |  
 | [PDF To DOC]({{< relref "./pdf-to-doc/" >}}) | Learn how to convert PDF to DOC using Aspose.PDF for .NET in this comprehensive guide. Step-by-step instructions and tips included.  |  
 | [PDF To EPUB]({{< relref "./pdf-to-epub/" >}}) | Learn how to convert PDF to EPUB using Aspose.PDF for .NET in this step‑by‑step tutorial. Perfect for developers and content creators. |  

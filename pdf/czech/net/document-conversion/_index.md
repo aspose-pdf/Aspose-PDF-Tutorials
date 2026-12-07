@@ -58,7 +58,6 @@ Naučíte se, jak nastavit převod, extrahovat text a obrázky, zachovat původn
 | [Cesta k obrázku z XML do PDF](./xml-to-pdfset-image-path/) | Naučte se, jak snadno převést XML do PDF pomocí Aspose.PDF pro .NET. Tato podrobná příručka vás krok za krokem provede celým procesem, od nastavení až po dokončení. |
 | [XPS do PDF](./xps-to-pdf/) Naučte se, jak převést soubory XPS do PDF pomocí Aspose.PDF pro .NET v tomto podrobném návodu. Ideální pro vývojáře a nadšence do dokumentů. |
 | [Jak ... PDF/X‑4 ...] ... |
-| [Načíst PDF dokument C# – Převést na PDF/X‑4 pomocí Aspose](./load-pdf-document-c-convert-to-pdf-x-4-with-aspose/) | Naučte se, jak načíst PDF dokument v C# a převést jej na PDF/X‑4 pomocí Aspose.PDF pro .NET. |
 | [Načíst PDF dokument a převést na PDF/X‑4 pomocí Aspose.PDF](./load-pdf-document-and-convert-to-pdf-x-4-with-aspose-pdf/) | Naučte se, jak načíst PDF soubor a převést jej na PDF/X‑4 pomocí Aspose.PDF pro .NET. |
 | [Aspose PDF konverze v C#: načtení, převod na PDF/X-4, uložení](./aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/) | Naučte se, jak načíst soubor, převést jej na PDF/X‑4 a uložit pomocí Aspose.PDF pro .NET v C#. |
 | [Otevřít PDF dokument C# – Převod na PDF/X‑4 pro tisk](./open-pdf-document-c-convert-to-pdf-x-4-for-printing/) | Naučte se, jak otevřít PDF dokument v C# a převést jej do PDF/X‑4 pro tisk pomocí Aspose.PDF pro .NET. |
