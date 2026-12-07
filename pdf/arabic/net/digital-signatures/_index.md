@@ -66,7 +66,6 @@
 
 ### [تحقق من توقيع PDF وإضافة ترقيم Bates – دليل C# كامل](./verify-pdf-signature-and-add-bates-numbering-complete-c-guid/)
 دليل شامل يوضح كيفية التحقق من توقيع PDF وإضافة ترقيم Bates باستخدام C# و Aspose.PDF.
-### [كيفية توقيع ملف PDF في C# – دليل شامل لإضافة التوقيعات الرقمية](./how-to-sign-pdf-in-c-complete-guide-for-adding-digital-signa/)
 دليل خطوة بخطوة لتوقيع ملفات PDF باستخدام C# وإضافة توقيعات رقمية آمنة.
 
 ### [كيفية توقيع ملف PDF باستخدام شهادة – دليل كامل بلغة C#](./how-to-sign-pdf-using-certificate-complete-c-guide/)

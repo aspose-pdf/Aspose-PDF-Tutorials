@@ -104,7 +104,6 @@ Aspose.PDF Net 程式碼教學
 ### [如何使用 C# 讀取 PDF 簽章 – 逐步指南](./how-to-read-signatures-in-pdf-with-c-step-by-step-guide/)
 了解如何使用 C# 讀取 PDF 中的數位簽章，提供完整步驟與範例程式碼。
 
-### [如何在 C# 中簽署 PDF – 添加數位簽章的完整指南](./how-to-sign-pdf-in-c-complete-guide-for-adding-digital-signa/)
 了解如何在 C# 使用 Aspose.PDF 為 PDF 添加數位簽章，提供完整步驟與範例程式碼。
 
 ### [如何使用憑證簽署 PDF – 完整 C# 指南](./how-to-sign-pdf-using-certificate-complete-c-guide/)

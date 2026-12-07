@@ -99,7 +99,6 @@ Leer hoe u een digitale handtekening aan een PDF toevoegt met C# en Aspose.PDF v
 
 Leer stap‑voor‑stap hoe u PDF‑bestanden ondertekent en afbeeldingen toevoegt met C# en Aspose.PDF.
 
-### [Hoe PDF te ondertekenen in C# – Complete gids voor het toevoegen van digitale handtekeningen](./how-to-sign-pdf-in-c-complete-guide-for-adding-digital-signa/)
 Leer hoe u PDF's ondertekent in C# met Aspose.PDF, inclusief een volledige gids voor het toevoegen van digitale handtekeningen.
 
 ### [Hoe PDF te ondertekenen met een certificaat – Complete C#‑handleiding](./how-to-sign-pdf-using-certificate-complete-c-guide/)

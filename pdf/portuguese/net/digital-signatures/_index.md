@@ -115,7 +115,6 @@ Aprenda a ler assinaturas de PDFs usando C# e Aspose.PDF, passo a passo, com exe
 ### [Verificar assinatura de PDF e adicionar numeração Bates – Guia completo em C#](./verify-pdf-signature-and-add-bates-numbering-complete-c-guid/)
 Aprenda a verificar assinaturas de PDF e adicionar numeração Bates em C# usando Aspose.PDF.
 
-### [Como assinar PDF em C# – Guia completo para adicionar assinaturas digitais](./how-to-sign-pdf-in-c-complete-guide-for-adding-digital-signa/)
 Aprenda passo a passo como assinar PDFs em C# usando Aspose.PDF, cobrindo criação e aplicação de assinaturas digitais seguras.
 
 ### [Como assinar PDF usando certificado – Guia completo em C#](./how-to-sign-pdf-using-certificate-complete-c-guide/)

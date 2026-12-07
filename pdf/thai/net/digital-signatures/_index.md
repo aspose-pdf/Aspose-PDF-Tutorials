@@ -112,7 +112,6 @@
 ### [ตรวจสอบลายเซ็น PDF และเพิ่มหมายเลข Bates – คู่มือ C# ฉบับสมบูรณ์](./verify-pdf-signature-and-add-bates-numbering-complete-c-guid/)
 เรียนรู้วิธีตรวจสอบลายเซ็น PDF พร้อมเพิ่มหมายเลข Bates ด้วย C# อย่างละเอียดและครบถ้วน
 
-### [วิธีลงนาม PDF ด้วย C# – คู่มือฉบับสมบูรณ์สำหรับการเพิ่มลายเซ็นดิจิทัล](./how-to-sign-pdf-in-c-complete-guide-for-adding-digital-signa/)
 เรียนรู้วิธีการลงนามไฟล์ PDF ด้วย C# อย่างละเอียด พร้อมขั้นตอนการเพิ่มลายเซ็นดิจิทัลอย่างปลอดภัย
 
 ### [วิธีลงนาม PDF ด้วยใบรับรอง – คู่มือ C# ฉบับสมบูรณ์](./how-to-sign-pdf-using-certificate-complete-c-guide/)
