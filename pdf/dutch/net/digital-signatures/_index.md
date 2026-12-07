@@ -104,7 +104,6 @@ Leer hoe u PDF's ondertekent in C# met Aspose.PDF, inclusief een volledige gids 
 ### [Hoe PDF te ondertekenen met een certificaat – Complete C#‑handleiding](./how-to-sign-pdf-using-certificate-complete-c-guide/)
 Leer hoe u een PDF ondertekent met een certificaat in C# met Aspose.PDF voor .NET.
 
-### [Hoe PDF ondertekenen in C# – Complete gids met Aspose](./how-to-sign-pdf-in-c-complete-guide-with-aspose/)
 Leer hoe u PDF's ondertekent in C# met Aspose.PDF, stap‑voor‑stap met volledige codevoorbeelden.
 
 Leer hoe u PDF-handtekeningen valideert en een lijst van alle handtekeningen in een PDF weergeeft met Aspose.PDF in .NET.
