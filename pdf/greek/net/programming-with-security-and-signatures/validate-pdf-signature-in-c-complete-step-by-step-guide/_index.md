@@ -228,7 +228,6 @@ Sig1: Valid ✅
 
 ## Σχετικά Μαθήματα
 
-- [Πώς να Επαληθεύσετε PDF – Επικύρωση Υπογραφής PDF με Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [verify pdf signature in C# – Πλήρης Οδηγός για Επικύρωση Ψηφιακής Υπογραφής PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Επαλήθευση Ψηφιακής Υπογραφής](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

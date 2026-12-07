@@ -221,7 +221,6 @@ Níže je samostatná konzolová aplikace, kterou můžete zkopírovat a vložit
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak ověřit PDF – Validace PDF podpisu s Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [ověření pdf podpisu v C# – Kompletní průvodce validací digitálního podpisu PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Ověření digitálního podpisu](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

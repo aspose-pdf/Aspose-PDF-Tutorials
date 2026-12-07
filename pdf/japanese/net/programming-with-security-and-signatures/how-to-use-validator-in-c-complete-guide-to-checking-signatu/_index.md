@@ -251,7 +251,6 @@ Press any key to exit...
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [PDF の検証方法 – Aspose で PDF 署名を検証する](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [C# で PDF 署名を検証 – デジタル署名 PDF を検証する完全ガイド](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose.PDF .NET を使用して PDF 署名情報を抽出する方法：ステップバイステップガイド](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 

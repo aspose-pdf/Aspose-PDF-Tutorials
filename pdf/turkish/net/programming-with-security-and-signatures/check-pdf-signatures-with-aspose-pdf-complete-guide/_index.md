@@ -246,7 +246,6 @@ Kodlamanız keyifli olsun ve PDF'leriniz bozulmasın!
 
 ## İlgili Öğreticiler
 
-- [PDF'i Doğrulama – Aspose ile PDF İmzasını Doğrulama](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [C#'ta pdf imzasını doğrulama – Dijital İmza PDF'yi Doğrulama Tam Kılavuzu](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose.PDF .NET'de Ustalık: PDF Dosyalarında Dijital İmzaları Doğrulama](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

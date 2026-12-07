@@ -229,7 +229,6 @@ Kodlamaktan keyif alın ve PDF'lerinizi güvenilir tutun!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [PDF Nasıl Doğrulanır – Aspose ile PDF İmzasını Doğrulama](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [C#'ta PDF imzasını doğrulama – Dijital İmza PDF'yi Doğrulama için Tam Kılavuz](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Dijital İmza Doğrulama](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

@@ -58,7 +58,6 @@ C#와 Aspose.PDF를 활용해 PDF 서명을 검증하는 전체 단계와 코드
 ### [C#에서 PDF 서명 검증 – 단계별 가이드](./verify-pdf-signature-in-c-step-by-step-guide/)
 C#와 Aspose.PDF를 사용하여 PDF 서명을 검증하는 방법을 단계별로 안내합니다.
 
-### [PDF 검증 방법 – Aspose를 사용한 PDF 서명 검증](./how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 Aspose를 사용하여 PDF 서명을 검증하고 문서 무결성을 확인하는 방법을 단계별로 안내합니다.
 
 C#와 Aspose.PDF를 사용하여 PDF 서명을 검증하는 방법을 단계별로 안내합니다.

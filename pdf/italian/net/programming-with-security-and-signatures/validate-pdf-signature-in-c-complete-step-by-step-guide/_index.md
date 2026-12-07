@@ -228,7 +228,6 @@ Sentiti libero di modificare l'endpoint OCSP, collegare il tuo archivio di certi
 
 ## Tutorial correlati
 
-- [Come verificare PDF – Convalida firma PDF con Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [verifica firma PDF in C# – Guida completa per convalidare la firma digitale PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verifica firma digitale](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 
