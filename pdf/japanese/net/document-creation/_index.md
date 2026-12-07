@@ -62,7 +62,6 @@
 ### [Aspose.Pdf を使用した PDF ドキュメントの作成 – 完全ステップバイステップガイド](./create-pdf-document-with-aspose-pdf-full-step-by-step-guide/)
 Aspose.Pdf を使って .NET で PDF ドキュメントを最初から作成する方法を、詳細な手順で解説します。
 
-### [C# でベーツ番号付けされた新しい PDF ドキュメントを作成する](./create-new-pdf-document-with-bates-numbering-in-c/)
 C# でベーツ番号付けを行いながら新しい PDF ドキュメントを作成する方法をステップバイステップで解説します。
 
 ### [C# で PDF/X‑4 ドキュメントを作成する – ステップバイステップ ガイド](./create-pdf-x-4-document-c-step-by-step-guide/)

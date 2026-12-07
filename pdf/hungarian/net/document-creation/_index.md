@@ -115,7 +115,6 @@ Tanulja meg, hogyan hozhat létre PDF képet HEIC formátumból C#-ban az Aspose
 ### [PDF/X‑4 dokumentum létrehozása C#‑ban – lépésről‑lépésre útmutató](./create-pdf-x-4-document-c-step-by-step-guide/)
 Tanulja meg, hogyan hozhat létre PDF/X‑4 dokumentumot C#‑ban az Aspose.PDF for .NET segítségével.
 
-### [Új PDF dokumentum létrehozása Bates-számozással C#-ban](./create-new-pdf-document-with-bates-numbering-in-c/)
 Tanuld meg, hogyan hozhatsz létre PDF dokumentumot Bates-számozással C#-ban az Aspose.PDF for .NET segítségével.
 ### [PDF dokumentum létrehozása üres oldallal és téglalappal](./how-to-create-pdf-document-with-a-blank-page-and-rectangle/)
 Tanulja meg, hogyan hozhat létre PDF dokumentumot C#-ban, üres oldallal és téglalap rajzolásával az Aspose.PDF for .NET segítségével.

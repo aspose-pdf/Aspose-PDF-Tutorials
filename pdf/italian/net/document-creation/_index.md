@@ -114,7 +114,6 @@ Impara a generare un PDF contenente un'immagine HEIC usando Aspose.PDF per .NET 
 
 ### [Creare documento PDF con Aspose.Pdf – Guida completa passo‑passo](./create-pdf-document-with-aspose-pdf-full-step-by-step-guide/)
 Scopri come generare un documento PDF da zero utilizzando Aspose.Pdf con questa guida completa passo‑passo.
-### [Crea nuovo documento PDF con numerazione Bates in C#](./create-new-pdf-document-with-bates-numbering-in-c/)
 Scopri come aggiungere numerazione Bates a un documento PDF generato con Aspose.PDF per .NET in C#.
 
 
