@@ -75,7 +75,6 @@
 | [إنشاء HTML من PDF باستخدام Aspose.PDF – دليل خطوة بخطوة](./create-html-from-pdf-with-aspose-pdf-step-by-step-guide/) |تعرّف على كيفية استخراج HTML من ملف PDF باستخدام Aspose.PDF لـ .NET من خلال هذا الدليل خطوة بخطوة. |
 | [دليل تحويل تنسيق PDF – تحويل PDF إلى PDF/X-4 باستخدام C#](./pdf-format-conversion-tutorial-convert-pdf-to-pdf-x-4-in-c/) |تعرف على كيفية تحويل ملفات PDF إلى صيغة PDF/X‑4 باستخدام Aspose.PDF لـ .NET في دليل خطوة بخطوة. |
 | [إنشاء HTML من Word – دليل كامل لتحويل DOCX إلى HTML](./create-html-from-word-complete-guide-to-convert-docx-to-html/) | تعلم كيفية تحويل ملفات DOCX إلى HTML باستخدام Aspose.PDF لـ .NET خطوة بخطوة. |
-| [تحويل PDF إلى PDF/X‑1a – دليل خطوة بخطوة كامل](./convert-pdf-to-pdf-x-1a-full-step-by-step-guide/) |تعرف على كيفية تحويل ملفات PDF إلى صيغة PDF/X‑1a باستخدام Aspose.PDF لـ .NET في دليل شامل خطوة بخطوة. |
 | [تحويل PDF إلى 2.0 – دليل كامل لـ ASP.NET مع تسجيل الأخطاء](./convert-pdf-to-2-0-full-asp-net-guide-with-error-logging/) |تعلم كيفية تحويل ملفات PDF إلى الإصدار 2.0 باستخدام Aspose.PDF لـ .NET مع توثيق الأخطاء في دليل شامل. |
 | [إنشاء صورة PDF باستخدام Aspose.Pdf – دليل خطوة بخطوة](./create-pdf-image-with-aspose-pdf-step-by-step-guide/) |تعلم كيفية إنشاء صورة PDF باستخدام Aspose.PDF لـ .NET من خلال هذا الدليل خطوة بخطوة. |  
 | [كيفية تحويل PDF باستخدام Aspose – دليل شامل خطوة بخطوة](./how-to-convert-pdf-with-aspose-complete-step-by-step-guide/) |تعرف على كيفية تحويل ملفات PDF باستخدام Aspose خطوة بخطوة مع شرح مفصل وأمثلة برمجية. |
