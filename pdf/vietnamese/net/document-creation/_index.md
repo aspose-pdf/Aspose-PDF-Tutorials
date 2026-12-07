@@ -106,7 +106,6 @@ Hướng dẫn chi tiết toàn bộ các bước để tạo tài liệu PDF b�
 ### [Tạo tài liệu PDF/X‑4 bằng C# – hướng dẫn từng bước](./create-pdf-x-4-document-c-step-by-step-guide/)
 Hướng dẫn chi tiết cách tạo tài liệu PDF/X‑4 bằng C# sử dụng Aspose.PDF cho .NET.
 
-### [Tạo tài liệu PDF mới với đánh số Bates trong C#](./create-new-pdf-document-with-bates-numbering-in-c/)
 Hướng dẫn tạo tài liệu PDF mới và áp dụng đánh số Bates bằng C# với Aspose.PDF.
 ### [Cách tạo tài liệu PDF với trang trắng và hình chữ nhật](./how-to-create-pdf-document-with-a-blank-page-and-rectangle/)
 Hướng dẫn cách tạo tài liệu PDF với trang trắng và hình chữ nhật bằng Aspose.PDF cho .NET.

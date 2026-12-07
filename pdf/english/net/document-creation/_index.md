@@ -102,7 +102,6 @@ Learn how to add a blank page and draw a rectangle in a PDF using Aspose.PDF for
 Learn how to convert HEIC images to PDF using Aspose.PDF for .NET with a complete C# implementation.
 ### [Create PDF document with Aspose.Pdf – full step‑By‑Step guide]({{< relref "create-pdf-document-with-aspose-pdf-full-step-by-step-guide" >}})
 Learn how to create a PDF document from scratch using Aspose.PDF for .NET with a comprehensive step‑by‑step tutorial.
-### [Create new PDF document with Bates numbering in C#]({{< relref "create-new-pdf-document-with-bates-numbering-in-c" >}})
 Learn how to add Bates numbering to a new PDF document using Aspose.PDF for .NET in C#.
 ### [Create PDF/X‑4 document C# – step‑by‑step guide]({{< relref "create-pdf-x-4-document-c-step-by-step-guide" >}})
 Learn how to generate PDF/X‑4 documents using Aspose.PDF for .NET in C# with a step‑by‑step guide.
