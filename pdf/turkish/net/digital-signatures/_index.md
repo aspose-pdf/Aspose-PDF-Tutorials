@@ -86,7 +86,6 @@ C# ile PDF imzasının geçerliliğini kontrol etmeyi öğrenin.
 
 C# kullanarak PDF belgesini yükleyin, PDF/X‑4 formatına dönüştürün ve imzaları listeleyin.
 Aspose kullanarak PDF imzasını doğrularken aynı zamanda PDF'yi HTML formatına dönüştürmeyi öğrenin.
-### [Sertifika Kullanarak PDF İmzalama – Tam C# Kılavuzu](./how-to-sign-pdf-using-certificate-complete-c-guide/)
 C# ve Aspose.PDF ile sertifika kullanarak PDF imzalama adımlarını öğrenin.
 
 ### [C# ile PDF İmzalama – Dijital İmzalar Eklemek İçin Tam Kılavuz](./how-to-sign-pdf-in-c-complete-guide-for-adding-digital-signa/)
