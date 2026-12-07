@@ -34,7 +34,6 @@ Vous apprendrez à définir les paramètres de conversion, à extraire du texte 
 | [PDF en DOC](./pdf-to-doc/) | Découvrez comment convertir un PDF en DOC avec Aspose.PDF pour .NET dans ce guide complet. Instructions et conseils étape par étape inclus. |  
 | [PDF vers EPUB](./pdf-to-epub/) | Découvrez comment convertir un PDF en EPUB avec Aspose.PDF pour .NET grâce à ce tutoriel étape par étape. Idéal pour les développeurs et les créateurs de contenu. |  
 | [PDF en HTML](./pdf-to-html/) | Apprenez à convertir un PDF en HTML avec Aspose.PDF pour .NET grâce à ce guide étape par étape. Idéal pour les développeurs et les créateurs de contenu. |  
-| [Convertir un PDF en HTML en C#](./convert-pdf-to-html-in-c-simple-step-by-step-guide/) | Apprenez à convertir un PDF en HTML en C# avec Aspose.PDF pour .NET grâce à ce guide étape par étape. |  
 | [PDF vers PDFA](./pdf-to-pdfa/) Apprenez à convertir des fichiers PDF au format PDF/A à l'aide d'Aspose.PDF pour .NET avec ce didacticiel étape par étape. |  
 | [PDF vers PDFA3b](./pdf-to-pdfa3b/) | Apprenez à convertir des fichiers PDF au format PDF/A-3B sans effort avec Aspose.PDF pour .NET dans ce guide étape par étape. |
 | [Ouvrir un document PDF C# – Convertir en PDF/X‑4 pour l'impression](./open-pdf-document-c-convert-to-pdf-x-4-for-printing/) | Apprenez à ouvrir un document PDF et le convertir en PDF/X‑4 pour l'impression avec Aspose.PDF pour .NET. |
