@@ -38,7 +38,6 @@ leert hoe u conversie-instellingen opgeeft, tekst en afbeeldingen extraheert, de
 | [PDF naar PDFA](./pdf-to-pdfa/) Leer hoe u PDF-bestanden naar PDF/A-formaat kunt converteren met Aspose.PDF voor .NET met deze stapsgewijze tutorial. |  
 | [PDF naar PDFA3b](./pdf-to-pdfa3b/) | Leer hoe u moeiteloos PDF-bestanden naar PDF/A-3B-formaat kunt converteren met Aspose.PDF voor .NET in deze stapsgewijze handleiding. |  
 | [Aspose PDF-tutorial: PDF naar PDF/X‑4 converteren in C#](./aspose-pdf-tutorial-convert-pdf-to-pdf-x-4-in-c/) | Leer hoe u PDF-bestanden naar PDF/X‑4 converteert met Aspose.PDF voor .NET in C# met deze stapsgewijze handleiding. |
-| [PDF-document laden en converteren naar PDF/X‑4 met Aspose.PDF](./load-pdf-document-and-convert-to-pdf-x-4-with-aspose-pdf/) | Leer hoe u een PDF-document laadt en converteert naar PDF/X‑4 met Aspose.PDF voor .NET in C#. |
 | [Aspose PDF-conversie in C#: Laden, converteren naar PDF/X-4, opslaan](./aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/) | Leer hoe u een PDF laadt, converteert naar PDF/X‑4 en opslaat met Aspose.PDF voor .NET in C#. |
 | [Open PDF-document C# – Converteren naar PDF/X‑4 voor afdrukken](./open-pdf-document-c-convert-to-pdf-x-4-for-printing/) | Leer hoe u een PDF-document opent en converteert naar PDF/X‑4 voor afdrukken met Aspose.PDF voor .NET in C#. |
 | [Hoe PDF naar PDF/X‑4 converteren in C# met Aspose PDF](./how-to-convert-pdf-to-pdf-x-4-in-c-with-aspose-pdf/) | Leer hoe u PDF-bestanden naar PDF/X‑4 converteert met Aspose.PDF voor .NET in C#. |

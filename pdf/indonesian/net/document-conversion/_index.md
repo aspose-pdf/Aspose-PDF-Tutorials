@@ -73,7 +73,6 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Mengonversi PDF ke 2.0 – Panduan Lengkap ASP.NET dengan Pencatatan Kesalahan](./convert-pdf-to-2-0-full-asp-net-guide-with-error-logging/) | Pelajari cara mengonversi PDF ke format 2.0 menggunakan Aspose.PDF untuk .NET dengan panduan lengkap termasuk pencatatan kesalahan. |
 | [Buat Gambar PDF dengan Aspose.Pdf – Panduan Langkah‑per‑Langkah](./create-pdf-image-with-aspose-pdf-step-by-step-guide/) | Pelajari cara membuat gambar PDF menggunakan Aspose.Pdf dengan panduan langkah demi langkah ini. Bahasa Indonesia:  
 | [Cara Mengonversi PDF dengan Aspose – Panduan Lengkap Langkah‑per‑Langkah](./how-to-convert-pdf-with-aspose-complete-step-by-step-guide/) | Pelajari cara mengonversi PDF menggunakan Aspose dengan panduan langkah demi langkah yang lengkap dan mudah diikuti. Bahasa Indonesia:  
-| [Muat dokumen PDF dan konversi ke PDF/X‑4 dengan Aspose.PDF](./load-pdf-document-and-convert-to-pdf-x-4-with-aspose-pdf/) | Pelajari cara memuat dokumen PDF dan mengonversinya ke PDF/X‑4 menggunakan Aspose.PDF untuk .NET dalam panduan langkah demi langkah. |
 
 
 
