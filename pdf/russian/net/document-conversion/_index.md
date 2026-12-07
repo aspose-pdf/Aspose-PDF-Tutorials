@@ -36,7 +36,6 @@
 | [PDF в HTML](./pdf-to-html/) | Узнайте, как преобразовать PDF в HTML с помощью Aspose.PDF для .NET с этим пошаговым руководством. Идеально подходит для разработчиков и создателей контента. |  
 | [PDF в PDFA](./pdf-to-pdfa/) Узнайте, как преобразовать файлы PDF в формат PDF/A с помощью Aspose.PDF для .NET с этим пошаговым руководством. |  
 | [Сохранить PDF как HTML с Aspose.PDF – пошаговое руководство C#](./save-pdf-as-html-with-aspose-pdf-step-by-step-c-guide/) | Узнайте, как сохранить PDF в HTML с помощью Aspose.PDF для .NET в этом пошаговом руководстве на C#. |  
-| [Сохранить PDF как HTML без изображений с помощью Aspose.PDF](./how-to-save-pdf-as-html-without-images-using-aspose-pdf/) | Узнайте, как сохранить PDF в HTML без включения изображений, используя Aspose.PDF для .NET в этом пошаговом руководстве. |  
 | [PDF в PDFA3b](./pdf-to-pdfa3b/) | Научитесь легко конвертировать файлы PDF в формат PDF/A-3B с помощью Aspose.PDF для .NET в этом пошаговом руководстве. |  
 | [Подсказка шрифта PDF в PNG](./pdf-to-png-font-hinting/) | Узнайте, как преобразовать PDF в PNG с подсказками шрифтов с помощью Aspose.PDF для .NET в простом пошаговом руководстве. |
 | [PDF в PNG – Конвертировать страницы PDF в PNG на C#](./pdf-to-png-tutorial-convert-pdf-pages-to-png-in-c/) | Узнайте, как конвертировать страницы PDF в PNG с помощью Aspose.PDF для .NET на C# в этом пошаговом руководстве. |

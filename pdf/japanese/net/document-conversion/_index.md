@@ -79,7 +79,6 @@ Aspose.PDF の .NET 向けドキュメント変換チュートリアルでは、
 | [C#でPDFをPDF/X‑1Aに変換 – 完全ステップバイステップ ガイド](./convert-pdf-to-pdf-x-1a-in-c-complete-step-by-step-guide/) Aspose.PDF for .NET と C# を使用して、PDF を PDF/X‑1A 形式に変換する方法を完全に解説します。 |
 | [pdfx4 変換チュートリアル – PDF 標準を設定し、Aspose で PDF を変換](./pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/) PDF 標準を設定し、Aspose.PDF for .NET で PDF を変換する方法を学びます。 |
 | [Aspose を使用して PDF を PDF/X‑1A に ICC 付きで変換する方法](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) Aspose.PDF for .NET を使用して、PDF を ICC プロファイル付きの PDF/X‑1A 形式に変換する手順を解説します。 |  
-| [Aspose.PDFでPDFをHTMLに保存 – 画像なしで PDF を HTML として保存する方法](./how-to-save-pdf-as-html-without-images-using-aspose-pdf/) Aspose.PDF for .NET を使用して、画像を除外して PDF を HTML に保存する手順を解説します。 |  
 
 | [DOCXにベーツ番号を追加してPDFへ変換 – 完全C#ガイド](./add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/) このステップバイステップ ガイドでは、Aspose.PDF for .NET を使用して DOCX にベーツ番号を追加し、PDF に変換する方法を学習します。 |  
 | [ドキュメント PDF を保存 – 楕円を追加し DOCX を PDF に変換する方法](./save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/) Aspose.PDF for .NET を使用して、DOCX ファイルを PDF に変換し、PDF に楕円形を追加して保存する手順を解説します。 |  
