@@ -79,7 +79,6 @@ Imparerai come specificare le impostazioni di conversione, estrarre testo e imma
 | [Converti PDF in 2.0 – Guida completa ASP.NET con registrazione errori](./convert-pdf-to-2-0-full-asp-net-guide-with-error-logging/) | Scopri come convertire PDF in formato 2.0 usando Aspose.PDF per .NET con una guida completa ASP.NET e gestione dei log degli errori. |
 | [Crea immagine PDF con Aspose.Pdf – Guida passo‑passo](./create-pdf-image-with-aspose-pdf-step-by-step-guide/) | Scopri come creare un'immagine PDF con Aspose.Pdf seguendo questa guida dettagliata passo passo. |
 | [Come convertire PDF con Aspose – Guida completa passo‑passo](./how-to-convert-pdf-with-aspose-complete-step-by-step-guide/) | Scopri come convertire PDF utilizzando Aspose con questa guida dettagliata passo‑passo. |
-| [Come salvare PDF come HTML senza immagini usando Aspose.PDF](./how-to-save-pdf-as-html-without-images-using-aspose-pdf/) | Scopri come convertire un PDF in HTML mantenendo il testo ma escludendo le immagini con Aspose.PDF per .NET. |
 
 | [Salva documento come HTML – Guida completa C# per esportare Word in HTML](./save-document-as-html-complete-c-guide-to-export-word-to-htm/) | Scopri come salvare un documento Word come HTML usando Aspose.PDF per .NET con una guida passo passo in C#. |
 | [Imposta profilo ICC durante la conversione da Word a PDF – Guida completa C#](./set-icc-profile-when-converting-word-to-pdf-complete-c-guide/) | Scopri come impostare il profilo ICC durante la conversione da Word a PDF utilizzando Aspose.PDF per .NET con una guida completa in C#. |
