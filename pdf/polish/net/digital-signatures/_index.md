@@ -50,7 +50,6 @@ Dowiedz się, jak zweryfikować podpis PDF przy użyciu C# i Aspose.PDF .NET, kr
 Samouczek dotyczący kodu dla Aspose.PDF Net
 ### [Opanowanie Aspose.PDF .NET: Jak weryfikować podpisy cyfrowe w plikach PDF](./aspose-pdf-net-verify-digital-signature/)
 Dowiedz się, jak weryfikować podpisy cyfrowe w plikach PDF za pomocą Aspose.PDF dla .NET. Zapewnij integralność i autentyczność dokumentu dzięki naszemu przewodnikowi krok po kroku.
-### [Pobieranie nazw podpisów PDF w C# – Kompletny przewodnik programistyczny](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
 Dowiedz się, jak pobrać nazwy podpisów w plikach PDF przy użyciu C# i Aspose.PDF.
 
 Dowiedz się, jak weryfikować podpisy PDF w C# przy użyciu Aspose.PDF, zapewniając integralność dokumentu.
@@ -67,12 +66,9 @@ Dowiedz się, jak weryfikować podpisy PDF przy użyciu Aspose, zapewniając int
 Dowiedz się, jak sprawdzić ważność podpisu PDF przy użyciu Aspose.PDF w C#.
 
 Dowiedz się, jak wczytać dokument PDF w C#, przekonwertować go do formatu PDF/X‑4 oraz wyświetlić listę podpisów cyfrowych.
-### [Weryfikacja podpisu PDF za pomocą Aspose – konwersja PDF do HTML](./validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 Dowiedz się, jak zweryfikować podpis PDF i jednocześnie przekonwertować dokument do formatu HTML przy użyciu Aspose.PDF.
-### [Jak zapisać PDF jako HTML i zweryfikować podpisy PDF](./how-to-save-pdf-as-html-and-validate-pdf-signatures/)
 Dowiedz się, jak konwertować plik PDF do HTML i jednocześnie weryfikować jego podpisy cyfrowe przy użyciu Aspose.PDF.
 Dowiedz się, jak wczytać podpisany plik PDF i wylistować wszystkie jego podpisy przy użyciu Aspose.PDF w C#.
-### [Weryfikacja podpisu PDF i dodawanie prostokąta do PDF przy użyciu Aspose](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 Dowiedz się, jak zweryfikować podpis PDF i dodać prostokąt do dokumentu przy użyciu Aspose.PDF dla .NET.
 Dowiedz się, jak wyeksportować plik PDF do HTML i zweryfikować jego podpis cyfrowy przy użyciu Aspose.PDF.
 Dowiedz się, jak weryfikować podpisy PDF w aplikacjach C# przy użyciu biblioteki Aspose.Pdf, zapewniając integralność dokumentów.
@@ -115,7 +111,6 @@ Dowiedz się, jak w C# podpisać plik PDF przy użyciu certyfikatu, krok po krok
 ### [Jak podpisać PDF w C# – Kompletny przewodnik z Aspose](./how-to-sign-pdf-in-c-complete-guide-with-aspose/)
 Dowiedz się, jak w pełni podpisać dokument PDF w C# przy użyciu Aspose.PDF, krok po kroku.
 
-### [Weryfikacja cyfrowego podpisu PDF – pełny przewodnik z Aspose.PDF](./verify-pdf-digital-signature-full-guide-with-aspose-pdf/)
 Dowiedz się, jak zweryfikować podpis cyfrowy w plikach PDF przy użyciu Aspose.PDF .NET.
 
 Dowiedz się, jak sprawdzić podpis w pliku PDF przy użyciu Aspose.PDF – kompletny przewodnik krok po kroku.
@@ -123,7 +118,6 @@ Dowiedz się, jak sprawdzić podpis w pliku PDF przy użyciu Aspose.PDF – komp
 ### [Weryfikacja podpisu PDF w C# – Kompletny przewodnik krok po kroku](./verify-pdf-signature-in-c-complete-step-by-step-guide/)
 Poznaj kompletny przewodnik krok po kroku, jak zweryfikować podpis PDF w C# przy użyciu Aspose.PDF .NET.
 
-### [Walidacja podpisu PDF i lista podpisów PDF przy użyciu Aspose.PDF – Kompletny przewodnik](./validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)
 Dowiedz się, jak zweryfikować podpis PDF oraz wyświetlić listę podpisów w dokumencie przy użyciu Aspose.PDF dla .NET.
 
 Dowiedz się, jak pobrać podpisy z pliku PDF przy użyciu C# i Aspose.PDF.

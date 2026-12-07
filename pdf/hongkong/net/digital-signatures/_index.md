@@ -71,7 +71,6 @@ Aspose.PDF Net 程式碼教學
 ### [如何從 PDF 中提取簽署者 – 完整 C# 指南](./how-to-extract-signer-from-pdf-complete-c-guide/)
 了解如何使用 Aspose.PDF for .NET 在 C# 中從 PDF 提取簽署者資訊，提供完整步驟與程式碼範例。
 
-### [在 C# 中檢索 PDF 簽名名稱 – 完整程式設計指南](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
 了解如何使用 Aspose.PDF for .NET 在 C# 中檢索 PDF 檔案的簽名名稱，協助簽章管理與驗證。
 
 本完整指南示範如何在 C# 使用 Aspose.PDF for .NET 驗證 PDF 簽章，提供詳細程式碼範例與步驟說明。
@@ -83,7 +82,6 @@ Aspose.PDF Net 程式碼教學
 了解如何使用 Aspose.PDF for .NET 在 C# 中驗證 PDF 簽章並添加 Bates 編號，提供完整步驟與範例程式碼。
 ### [在 C# 中驗證 PDF 簽章 – 完整指南](./validate-pdf-signature-in-c-complete-guide/)
 學習在 C# 中使用 Aspose.PDF 完整驗證 PDF 簽章的步驟與範例程式碼。
-### [驗證 PDF 數位簽章 – 使用 Aspose.PDF 的完整指南](./verify-pdf-digital-signature-full-guide-with-aspose-pdf/)
 了解如何使用 Aspose.PDF 完整驗證 PDF 數位簽章，提供步驟說明與範例程式碼。
 
 ### [如何在 C# 中簽署 PDF – Aspose 完整指南](./how-to-sign-pdf-in-c-complete-guide-with-aspose/)
@@ -93,10 +91,8 @@ Aspose.PDF Net 程式碼教學
 了解如何在 C# 中使用 Aspose.PDF 檢查 PDF 簽章的有效性，提供步驟與範例程式碼。
 
 了解如何載入 PDF 文件，將其轉換為 PDF/X‑4，並列出其中的簽章。
-### [使用 Aspose 驗證 PDF 簽章並將 PDF 轉換為 HTML](./validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 了解如何使用 Aspose 驗證 PDF 簽章，同時將 PDF 轉換為 HTML 以便於網頁顯示。
 了解如何在 C# 中載入已簽署的 PDF 文件，並列出其中的所有簽章資訊。
-### [使用 Aspose 驗證 PDF 簽章並在 PDF 中添加矩形](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 了解如何使用 Aspose.PDF for .NET 驗證 PDF 簽章，同時在文件中繪製矩形以突出顯示簽章位置。
 了解如何使用 Aspose 將 PDF 轉換為 HTML，並驗證 PDF 簽章的完整性與真偽。
 了解如何使用 Aspose.PDF 在 PDF 中驗證簽章，提供 C# 程式碼範例與實作步驟，確保文件完整性。
@@ -120,7 +116,6 @@ Aspose.PDF Net 程式碼教學
 
 了解如何使用 Aspose.PDF 在 PDF 中檢查簽章的完整步驟與程式碼示例。
 
-### [使用 Aspose.PDF 驗證 PDF 簽章並列出 PDF 簽章 – 完整指南](./validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)
 了解如何使用 Aspose.PDF 驗證 PDF 簽章並列出所有簽章，提供完整步驟與範例程式碼。
 
 本指南說明如何使用 C# 透過 Aspose.PDF 從 PDF 檔案中提取數位簽章，提供完整程式碼範例。
@@ -132,7 +127,6 @@ Aspose.PDF Net 程式碼教學
 
 了解如何使用 Aspose.PDF 驗證 PDF 文件中的數位簽章，提供完整步驟與程式碼範例。
 
-### [如何將 PDF 儲存為 HTML 並驗證 PDF 簽章](./how-to-save-pdf-as-html-and-validate-pdf-signatures/)
 說明如何將 PDF 轉換為 HTML 並驗證其簽章。
 
 {{< /blocks/products/pf/tutorial-page-section >}}

@@ -249,7 +249,6 @@ Bu kılavuzu izleyerek artık C#'ta Aspose.Pdf kullanarak **PDF dijital imzasın
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
 - [C#'ta PDF Dijital İmzasını Doğrulamak İçin OCSP Kullanımı](/pdf/english/net/programming-with-security-and-signatures/how-to-use-ocsp-to-validate-pdf-digital-signature-in-c/)
-- [Aspose.PDF ile PDF İmzasını Doğrulama ve PDF İmzalarını Listeleme – Tam Kılavuz](/pdf/english/net/digital-signatures/validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)
 - [Aspose.PDF Kullanarak C#'ta Özel Dijital İmza ile PDF Oluşturma ve İmzalama](/pdf/english/net/programming-with-security-and-signatures/save-signed-pdf-with-a-custom-digital-signature-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

@@ -224,7 +224,6 @@ class Program
 
 - [C# में PDF सिग्नेचर को वैरिफ़ाई करें – डिजिटल सिग्नेचर PDF को वैलिडेट करने की पूरी गाइड](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [PDF को वैरिफ़ाई कैसे करें – Aspose के साथ PDF सिग्नेचर वैलिडेट करें](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
-- [Aspose के साथ PDF सिग्नेचर वैलिडेट करें – PDF को HTML में कनवर्ट करें](/pdf/english/net/digital-signatures/validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

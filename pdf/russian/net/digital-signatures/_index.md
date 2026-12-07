@@ -72,23 +72,18 @@
 
 Узнайте, как загрузить PDF‑документ, преобразовать его в формат PDF/X‑4 и получить список цифровых подписей с помощью Aspose.PDF для .NET.
 
-### [Проверка подписи PDF и список подписей PDF с Aspose.PDF – Полное руководство](./validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)
 Узнайте, как проверять подписи PDF и получать список всех подписей в документе с помощью Aspose.PDF для .NET.
 
-### [Проверка подписи PDF с Aspose – конвертация PDF в HTML](./validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 Узнайте, как проверить подпись PDF и преобразовать документ в HTML с помощью Aspose.PDF для .NET.
 
 Узнайте, как загрузить подписанный PDF и получить список всех подписей с помощью Aspose.PDF для .NET на C#.
 
-### [Проверка подписи PDF и добавление прямоугольника в PDF с помощью Aspose](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 Узнайте, как проверить цифровую подпись PDF и добавить прямоугольник в документ с помощью Aspose.PDF для .NET.
 
 Узнайте, как экспортировать PDF в HTML и проверять цифровую подпись PDF с помощью Aspose.PDF для .NET.
 
-### [Как сохранить PDF как HTML и проверить подписи PDF](./how-to-save-pdf-as-html-and-validate-pdf-signatures/)
 Узнайте, как сохранить PDF в формате HTML и проверить цифровые подписи PDF с помощью Aspose.PDF.
 
-### [Получить имена подписей PDF в C# – Полное руководство по программированию](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
 Узнайте, как извлечь имена цифровых подписей из PDF-файлов с помощью C# и Aspose.PDF.
 
 
@@ -116,7 +111,6 @@
 ### [Как подписать PDF в C# – Полное руководство с Aspose](./how-to-sign-pdf-in-c-complete-guide-with-aspose/)
 Узнайте, как подписать PDF-файлы в C# с помощью Aspose.PDF, следуя полному пошаговому руководству.
 
-### [Проверка цифровой подписи PDF – Полное руководство с Aspose.PDF](./verify-pdf-digital-signature-full-guide-with-aspose-pdf/)
 Узнайте, как полностью проверить цифровую подпись PDF с помощью Aspose.PDF, следуя подробному пошаговому руководству.
 
 ### [Как получить подписи из документа Word в C#](./how-to-get-signatures-from-a-word-document-in-c/)

@@ -85,7 +85,7 @@ This section will guide you through creating a PDF from XML and XSLT using Aspos
 
    ```csharp
    // Define paths for XML and XSLT files
-   string dataDir = RunExamples.GetDataDir_AsposePdf_WorkingDocuments();
+   string dataDir = "YOUR DOCUMENT DIRECTORY";
    
    // Bind XML and XSLT to the document
    pdf.BindXml(dataDir + "\HelloWorld.xml", dataDir + "\HelloWorld.xslt");
@@ -114,7 +114,6 @@ Creating PDFs from XML and XSLT can be useful in scenarios such as:
 When working with Aspose.PDF, consider:
 - Optimizing your XML/XSLT files for efficient processing.
 - Managing memory usage by disposing of objects when not needed.
-- Utilizing asynchronous methods if supported in future releases for non-blocking operations.
 
 ## Conclusion
 By following this guide, you've learned how to transform XML data using XSLT into PDF format with Aspose.PDF for .NET. This skill enhances your document processing capabilities and opens up new possibilities for integrating dynamic content into applications.

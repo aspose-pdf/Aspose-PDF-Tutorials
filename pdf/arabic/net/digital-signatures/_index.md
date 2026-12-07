@@ -27,7 +27,6 @@
 ### [كيفية تنفيذ التوقيعات الرقمية في .NET باستخدام Aspose.PDF: دليل شامل](./implement-pdf-signatures-dotnet-aspose-pdf-guide/)
 ### [كيفية إزالة التوقيعات الرقمية من ملفات PDF باستخدام Aspose.PDF .NET | دليل شامل](./remove-pdf-digital-signatures-aspose-pdf-net/)
 ### [كيفية التحقق من توقيعات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل](./verify-pdf-signatures-aspose-pdf-net/)
-### [التحقق من التوقيع الرقمي لملف PDF – دليل كامل مع Aspose.PDF](./verify-pdf-digital-signature-full-guide-with-aspose-pdf/)
 دليل شامل يشرح كيفية التحقق من صحة التوقيع الرقمي لملفات PDF باستخدام Aspose.PDF في .NET
 ### [إتقان التوقيع والتحقق من ملفات PDF باستخدام Aspose.PDF .NET](./mastering-aspose-pdf-net-sign-verify-smart-card-certificates/)
 برنامج تعليمي لبرمجة Aspose.PDF Net
@@ -39,7 +38,7 @@
 ### [كيفية التحقق من PDF – التحقق من توقيع PDF باستخدام Aspose](./how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 ### [التحقق من توقيع PDF في C# – دليل خطوة بخطوة](./validate-pdf-signature-in-c-step-by-step-guide/)
 
-### [استخراج أسماء توقيع PDF في C# – دليل برمجة كامل](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
+### [دروس توقيع PDF – التحقق من توقيعات PDF في C# باستخدام Aspose.Pdf](./pdf-signature-tutorial-verify-pdf-signatures-in-c-with-aspos/)
 
 ### [التحقق من التوقيع الرقمي لملف PDF في C# – دليل Aspose.Pdf الكامل](./validate-pdf-digital-signature-in-c-complete-aspose-pdf-guid/)
 تعرّف على كيفية التحقق من صحة التوقيع الرقمي لملفات PDF باستخدام Aspose.PDF في C# من خلال دليل شامل خطوة بخطوة.
@@ -49,10 +48,8 @@
 ### [التحقق من توقيع PDF في C# – دليل خطوة بخطوة كامل](./verify-pdf-signature-in-c-complete-step-by-step-guide/)
 تعرّف على كيفية التحقق من توقيع PDF في C# خطوة بخطوة باستخدام Aspose.PDF لضمان صحة التوقيع الرقمي.
 تعلم كيفية تحميل مستند PDF في C#، تحويله إلى صيغة PDF/X‑4 واستخراج قائمة التوقيعات المضمنة.
-### [التحقق من توقيع PDF باستخدام Aspose – تحويل PDF إلى HTML](./validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 تعرّف على كيفية التحقق من توقيع PDF وتحويله إلى HTML باستخدام Aspose.
 تعرف على كيفية تحميل مستند PDF موقع واستخراج قائمة التوقيعات باستخدام Aspose.PDF في C#.
-### [التحقق من توقيع PDF وإضافة مستطيل إلى PDF باستخدام Aspose](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 تعلم كيفية التحقق من توقيع PDF وإدراج شكل مستطيل في المستند باستخدام مكتبة Aspose.PDF لـ .NET.
 تعلم كيفية تصدير ملفات PDF إلى HTML والتحقق من صحة توقيع PDF باستخدام مكتبة Aspose.
 تعرف على كيفية استخراج جميع التوقيعات من ملفات PDF باستخدام Aspose.Pdf خطوة بخطوة في هذا الدليل الكامل.
@@ -82,7 +79,6 @@
 
 تعرف على خطوات التحقق من صحة التوقيع الرقمي في ملفات PDF باستخدام Aspose.PDF في دليل شامل ومفصل.
 
-### [التحقق من توقيع PDF وإدراج قائمة توقيعات PDF باستخدام Aspose.PDF – دليل شامل](./validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)
 دليل كامل يوضح كيفية التحقق من توقيع PDF واستخراج جميع التوقيعات المضمنة باستخدام Aspose.PDF في .NET.
 
 تعلم كيفية استخراج جميع التوقيعات من ملفات PDF باستخدام C# خطوة بخطوة.
@@ -91,7 +87,6 @@
 دليل شامل للتحقق من صحة توقيع PDF باستخدام C# و Aspose.PDF.
 ### [كيفية الحصول على التوقيعات من مستند Word في C#](./how-to-get-signatures-from-a-word-document-in-c/)
 
-### [كيفية حفظ ملف PDF كـ HTML والتحقق من توقيعات PDF](./how-to-save-pdf-as-html-and-validate-pdf-signatures/)
 
 ## موارد إضافية
 

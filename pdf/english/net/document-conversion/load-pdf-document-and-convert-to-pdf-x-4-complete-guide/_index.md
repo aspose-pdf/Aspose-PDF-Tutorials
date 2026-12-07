@@ -70,7 +70,7 @@ We’ll cover everything from reading the source file, configuring the conversio
 
 ## Prerequisites
 
-- .NET 6.0 or later (the API works the same on .NET Framework 4.7+)
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - A PDF processing library that provides `Document`, `PdfFormatConversionOptions`, `PdfFormat`, and `ConvertErrorAction` classes (for example, **Aspose.PDF for .NET**)
 - Basic familiarity with C# syntax and Visual Studio (or your favorite IDE)
 
@@ -149,7 +149,6 @@ Putting it all together, here’s a complete, self‑contained snippet you can c
 
 ```csharp
 using Aspose.Pdf;                       // Adjust namespace if using a different library
-using Aspose.Pdf.Conversion;
 
 class Program
 {

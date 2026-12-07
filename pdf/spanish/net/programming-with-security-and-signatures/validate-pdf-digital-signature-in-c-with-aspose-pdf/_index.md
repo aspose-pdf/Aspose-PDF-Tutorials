@@ -240,7 +240,6 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [verificar firma pdf en C# – Guía completa para validar firma digital PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Cómo verificar PDF – Validar firma PDF con Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
-- [Validar firma PDF con Aspose – Convertir PDF a HTML](/pdf/english/net/digital-signatures/validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

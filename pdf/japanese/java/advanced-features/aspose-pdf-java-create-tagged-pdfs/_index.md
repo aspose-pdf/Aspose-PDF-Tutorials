@@ -1,21 +1,28 @@
 ---
-date: '2026-05-18'
-description: Java で一時ライセンスを使用して Aspose PDF により PDF ドキュメントにタグ付けする方法を学びます。セットアップ、タグ付け、アクセシビリティのベストプラクティスをカバーしたステップバイステップガイドです。
+date: '2026-12-05'
+description: Javaで一時的なライセンスを使用して Aspose.PDF により PDF ドキュメントにタグ付けする方法を学び、アクセシビリティ基準を満たすタグ付き
+  PDF を作成します。
 keywords:
 - how to tag pdf
-- temporary license aspose pdf
-- tagged PDFs Java
-- Aspose PDF accessibility
+- create tagged pdf
+- generate tagged pdf
+- optimize large pdf
+- add accessibility tags
+lastmod: '2026-12-05'
+og_description: Javaで一時的な Aspose.PDF ライセンスを使用して PDF にタグ付けする方法—ステップバイステップのガイドで、タグ付き
+  PDF の作成、言語やタイトルの設定、アクセシビリティ遵守を実現します。
+og_image_alt: 'Developer guide: Tag PDF with temporary Aspose.PDF license in Java'
+og_title: Javaで一時的な Aspose.PDF ライセンスを使用して PDF にタグ付けする方法
 schemas:
 - author: Aspose
-  dateModified: '2026-05-18'
+  dateModified: '2026-12-05'
   description: Learn how to tag PDF documents with Aspose PDF using a temporary license
     in Java. Step‑by‑step guide covers setup, tagging, and accessibility best practices.
-  headline: How to Tag PDF using Aspose Temporary License – Java
+  headline: Create Tagged Documents Using a Temporary License – Java
   type: TechArticle
 - description: Learn how to tag PDF documents with Aspose PDF using a temporary license
     in Java. Step‑by‑step guide covers setup, tagging, and accessibility best practices.
-  name: How to Tag PDF using Aspose Temporary License – Java
+  name: Create Tagged Documents Using a Temporary License – Java
   steps:
   - name: Import Necessary Packages
     text: The `Document` class is Aspose.PDF's core object that represents a PDF file
@@ -51,45 +58,51 @@ schemas:
       for help from the community and Aspose engineers.
     question: Is support available if I encounter issues?
   type: FAQPage
-title: Aspose の一時ライセンスを使用して PDF にタグ付けする方法 – Java
+tags:
+- tag PDF
+- Aspose.PDF
+- Java document processing
+- accessibility
+- temporary license
+title: Javaで一時的な Aspose.PDF ライセンスを使用して PDF にタグ付けする方法
 url: /ja/java/advanced-features/aspose-pdf-java-create-tagged-pdfs/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
-# Aspose の一時ライセンスを使用した PDF のタグ付け方法 – Java
+
+# Java で一時的な Aspose.PDF ライセンスを使用して PDF にタグ付けする方法
 
 ## はじめに
-このチュートリアルでは、**一時ライセンス**を使用しながら、Aspose.PDF for Javaで **PDF にタグ付けする方法** を学びます。タグ付けにより、スクリーンリーダーが依存する論理構造が追加され、PDF が PDF/UA および WCAG に準拠します。ライセンスの取得、ライブラリの設定、タグ付きドキュメントの作成、実際の使用向けの保存までを順を追って説明します。分かりやすく会話調の解説で、ステップバイステップで進められます。
+このチュートリアルでは、**一時ライセンス**を使用しながら Aspose.PDF for Java で **PDF にタグ付け**する方法を紹介します。タグ付けはスクリーンリーダーが依存する論理構造を追加し、PDF を PDF/UA および WCAG に準拠させます。ライセンスの取得、ライブラリの設定、タグ付きドキュメントの作成、実際の使用向けの保存までを順を追って説明します。すべて分かりやすく会話調でステップバイステップで進めます。
 
 **学べること**
 - Aspose PDF の一時ライセンスの取得と適用方法  
 - Maven または Gradle を使用した Aspose.PDF for Java の設定  
 - 論理構造の構築（タイトル、言語、セクション、ディビジョン）  
 - 支援技術向けに準備された完全にタグ付けされた PDF の保存  
-- タグ付き PDF が測定可能な価値を提供する実際のシナリオ  
-
----
+- タグ付けされた PDF が測定可能な価値を提供する実際のシナリオ  
 
 ## クイック回答
-- **Aspose PDF の一時ライセンスとは何ですか？** 無料で期間限定のキーで、アクセシビリティ機能を含む Aspose.PDF API 全体を利用可能にします。  
-- **タグ付き PDF を作成するのにライセンスは必要ですか？** はい – タグ付け API は、ライセンス（一時または永続）が適用された後にのみ利用可能です。  
+- **Aspose PDF の一時ライセンスとは何ですか？** 無料で期間限定のキーで、アクセシビリティ機能を含む Aspose.PDF API のすべてを利用可能にします。  
+- **タグ付き PDF を作成するのにライセンスは必要ですか？** はい – タグ付け API はライセンス（一時または永続）が適用された後にのみ利用可能です。  
 - **サポートされている Java ビルドツールはどれですか？** Maven と Gradle の両方が完全にサポートされています。  
-- **ドキュメントの言語とタイトルを設定できますか？** もちろんです – API は両方に対する明示的なメソッドを提供しています。  
-- **生成された PDF は PDF/UA に準拠していますか？** タグ構造は PDF/UA の推奨に従っており、コンプライアンスが大幅に向上します。
+- **ドキュメントの言語とタイトルを設定できますか？** もちろんです – API は両方に対する明示的なメソッドを提供します。  
+- **生成された PDF は PDF/UA に準拠していますか？** タグ構造は PDF/UA の推奨に従っており、コンプライアンスが大幅に向上します。  
 
-## Aspose PDF の一時ライセンスとは何ですか？
-**Aspose PDF の一時ライセンス** は、期間限定のキーで、Aspose.PDF for Java のすべての機能、タグ付け、言語設定、論理構造操作などの高度なアクセシビリティツールへの無制限アクセスを提供します。概念実証プロジェクトや、永続ライセンス購入前の評価に最適です。
+## Aspose PDF の一時ライセンスとは？
+**Aspose PDF の一時ライセンス**は、期間限定のキーで、Aspose.PDF for Java のすべての機能、特にタグ付け、言語設定、論理構造操作といった高度なアクセシビリティツールへの無制限アクセスを提供します。概念実証プロジェクトや永続ライセンス購入前の評価に最適です。
 
 ## タグ付き PDF に一時ライセンスを使用する理由
-一時ライセンスを使用すると、費用をかけずにフルタグ付け機能を評価でき、PDF/UA の準拠を検証し、大規模文書でのパフォーマンスをテストし、購入前にステークホルダーへアクセシビリティ向上を示すことができます。さらに、ライセンスはすべての API 機能への無制限アクセスを提供し、既存のワークフローにシームレスにタグ付けを統合し、特定のコンプライアンス要件に必要なカスタマイズを評価できます。
+一時ライセンスを使用すれば、費用をかけずにフルタグ付け機能を評価でき、PDF/UA 準拠を検証したり、大規模文書でのパフォーマンスをテストしたり、ステークホルダーにアクセシビリティ向上を示すことができます。また、すべての API 機能への無制限アクセスにより、既存のワークフローにシームレスにタグ付けを統合し、特定のコンプライアンス要件に合わせたカスタマイズを評価できます。
+
+## 一時ライセンスと永続ライセンスの違いは？
+一時ライセンスは 30 日間有効でクレジットカード取引は不要です。一方、永続ライセンスは永久的に有効で優先サポートが含まれます。どちらも同じ API をアンロックするため、一時キーでプロトタイプを開発・テスト・出荷し、フル購入を検討できます。
 
 ## 前提条件
-開始する前に、以下が揃っていることを確認してください：
+開始する前に、以下が揃っていることを確認してください。
 
 - **Java Development Kit (JDK) 8+** がインストールされていること。  
 - **Aspose.PDF for Java 25.3**（またはそれ以降のバージョン）。  
@@ -97,7 +110,7 @@ weight: 1
 - **一時ライセンスファイル** – Aspose のライセンスページから取得してください（下記リンク）。
 
 ### 必要なライブラリと依存関係
-サポートされているビルドツールのいずれかを使用して、Aspose.PDF をプロジェクトに追加します。
+サポートされているビルドツールのいずれかを使用して、プロジェクトに Aspose.PDF を追加します。
 
 #### Maven
 ```xml
@@ -114,10 +127,10 @@ implementation 'com.aspose:aspose-pdf:25.3'
 ```
 
 ### ライセンス取得
-**一時ライセンス** を取得して無料トライアルを行うか、フルライセンスを購入してすべての機能をアンロックしてください。詳細は [Aspose のライセンスページ](https://purchase.aspose.com/temporary-license/) をご覧ください。
+無料トライアル用の **一時ライセンス** を取得するか、すべての機能をアンロックするフルライセンスを購入してください。詳細は [Aspose のライセンスページ](https://purchase.aspose.com/temporary-license/) をご覧ください。
 
 ## Aspose.PDF for Java の設定
-プロジェクト管理ツール（Maven/Gradle）に依存関係を追加します。その後、ライブラリを初期化します：
+プロジェクト管理ツール（Maven/Gradle）に依存関係を追加します。その後、ライブラリを初期化します。
 
 `Document` クラスはメモリ内の PDF ファイルを表し、タグ付けや保存のためのメソッドを提供します。
 ```java
@@ -137,15 +150,17 @@ public class SetupAspose {
 ### タグ付き PDF ドキュメントの作成と設定
 **概要:** アクセシビリティを確保するために、タグ付きコンテンツを持つ PDF を作成します。
 
-#### 手順 1: 必要なパッケージのインポート
+#### 手順 1: 必要なパッケージをインポート
 `Document` クラスは Aspose.PDF のコアオブジェクトで、メモリ内の PDF ファイルを表します。正しいパッケージをインポートすることで、すべてのタグ付けメソッドにアクセスできます。
+
 ```java
 import com.aspose.pdf.Document;
 import com.aspose.pdf.tagged.ITaggedContent;
 ```
 
-#### 手順 2: ドキュメントディレクトリの設定
-出力 PDF を保存するフォルダーを定義します。専用ディレクトリを一貫して使用することで、リソース管理が簡素化され、テストの自動化が容易になります。
+#### 手順 2: ドキュメントディレクトリを設定
+出力 PDF を保存するフォルダーを定義します。専用ディレクトリを一貫して使用することで、リソース管理が簡素化され、テストの自動化も容易になります。
+
 ```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Document document = new Document();
@@ -155,21 +170,23 @@ ITaggedContent taggedContent = document.getTaggedContent();
 taggedContent.setTitle("Tagged Pdf Document");
 taggedContent.setLanguage("en-US");
 ```
-- **理由:** タイトルと語言語を設定することで、スクリーンリーダーがドキュメントのメタデータを正しく解釈できます。
+- **なぜ:** タイトルと語言語を設定することで、スクリーンリーダーがメタデータを正しく解釈できるようになります。
 
-### セクションとディビジョンの論理構造の構築
+### セクションとディビジョンの論理構造を構築
 **概要:** コンテンツをセクションとディビジョンに整理し、支援技術が効率的にナビゲートできるようにします。
 
-#### 手順 1: 論理構造要素のインポート
+#### 手順 1: 論理構造要素をインポート
 `LogicalStructureElement` は、タグ付き PDF 内のセクションやディビジョンなどの構造要素を表します。
+
 ```java
 import com.aspose.pdf.tagged.logicalstructure.elements.StructureElement;
 import com.aspose.pdf.tagged.logicalstructure.elements.grouping.DivElement;
 import com.aspose.pdf.tagged.logicalstructure.elements.grouping.SectElement;
 ```
 
-#### 手順 2: ドキュメント構造の構築
-PDF 内にセクションとディビジョンを作成し、それらをドキュメントの論理構造に添付します。この階層は、人間の読者が文書を認識する方法を反映しています。
+#### 手順 2: ドキュメント構造を構築
+PDF 内にセクションとディビジョンを作成し、ドキュメントの論理構造に結び付けます。この階層は、人間の読者が文書を認識する方法を反映します。
+
 ```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY";
 StructureElement rootElement = taggedContent.getRootElement();
@@ -210,78 +227,81 @@ rootElement.appendChild(sect3);
 DivElement div31 = taggedContent.createDivElement();
 sect3.appendChild(div31);
 ```
-- **理由:** 論理構造はアクセシビリティに不可欠で、ユーザーが見出し、表、図の間を簡単にジャンプできるようにします。
+- **なぜ:** 論理構造はアクセシビリティに不可欠で、ユーザーが見出し、表、図の間を容易にジャンプできるようにします。
 
 ### タグ付き PDF ドキュメントの保存
-**概要:** 構造化されたドキュメントをディスクに保存し、すべてのタグが正しく書き込まれるようにします。
+**概要:** 構造化されたドキュメントをディスクに永続化し、すべてのタグが正しく書き込まれることを保証します。
+
 ```java
 document.save(outputDir + "/StructureElementsTree.pdf");
 ```
 
 ## 実用的な応用例
-タグ付き PDF はさまざまなシナリオで有益です：
+タグ付き PDF はさまざまなシナリオで有益です。
 
 1. **教育資料:** スクリーンリーダーを使用する学生のアクセシビリティを向上させます。  
-2. **政府出版物:** 公的文書の必須 PDF/UA 準拠を満たします。  
-3. **企業レポート:** 投資家やアナリストに対し、ナビゲート可能で検索可能な体験を提供します。
+2. **政府出版物:** 公的文書の必須 PDF/UA コンプライアンスを満たします。  
+3. **企業レポート:** 投資家やアナリストに対し、ナビゲート可能で検索可能な体験を提供します。  
 
-Aspose.PDF を統合することで、これらのユースケース全体で文書管理が効率化され、大規模プロジェクトで手動タグ付けの作業を最大 **80 %** 削減できます。
+Aspose.PDF を統合することで、これらのユースケース全体で文書管理が効率化され、大規模プロジェクトでの手動タグ付け作業が最大 **80 %** 削減されます。
 
 ## パフォーマンス上の考慮点
-- **メモリ使用量の最適化:** Aspose.PDF はストリーミングアーキテクチャにより、全ファイルをメモリに読み込まずに **500 ページ以上** の文書を処理できます。  
+- **メモリ使用量の最適化:** Aspose.PDF はストリーミングアーキテクチャにより、ファイル全体をメモリにロードせずに **500 ページ以上** のドキュメントを処理できます。  
 - **リソース管理:** 保存後に `document.dispose()` を明示的に呼び出し、ネイティブリソースを速やかに解放します。  
-- **最新状態を保つ:** 各メジャーリリースでパフォーマンス向上が追加され、四半期ごとのアップグレードで処理速度が平均 **15–20 %** 向上します。
+- **最新状態を保つ:** 各メジャーリリースでパフォーマンス向上が追加され、四半期ごとのアップグレードで平均 **15–20 %** の処理速度向上が期待できます。
 
-## 一般的な問題と解決策
+## よくある問題と解決策
 `License` クラスは、一時または永続ライセンスを Aspose.PDF ライブラリに適用するために使用されます。
 
 | 問題 | 解決策 |
 |-------|----------|
 | **ライセンスが適用されていない** | 一時ライセンスファイルのパスを確認し、`Document` を作成する前に `License license = new License(); license.setLicense("Aspose.Total.lic");` を呼び出してください。 |
 | **出力にタグが欠落している** | `document.getTaggedContent()` を呼び出し、構造要素を追加する **前に** ドキュメントのタイトルと語言語を設定してください。 |
-| **大きな PDF で OutOfMemoryError が発生** | `document.optimizeResources()` を使用し、可能な場合は処理を小さなチャンクに分割してください。 |
-| **言語コードが正しくない** | ISO‑639‑1 コード（例: `en-US`, `fr-FR`）を使用して、スクリーンリーダーの期待に合わせてください。 |
+| **大きな PDF が OutOfMemoryError を引き起こす** | `document.optimizeResources()` を使用し、可能な場合は処理を小さなチャンクに分割してください。 |
+| **言語コードが正しくない** | スクリーンリーダーの期待に合わせて ISO‑639‑1 コード（例: `en-US`, `fr-FR`）を使用してください。 |
 
 ## よくある質問
 
 **Q: タグ付き PDF とは何ですか？**  
-タグ付き PDF には意味的構造が含まれ、スクリーンリーダーが見出し、表、読み順を正しく解釈できるようになります。
+A: タグ付き PDF には、見出し、表、読み順などをスクリーンリーダーが正しく解釈できるようにするセマンティック構造が含まれます。
 
 **Q: Aspose.PDF を他の Java フレームワークと併用できますか？**  
-はい – ライブラリは Spring、Jakarta EE、Maven または Gradle をサポートする任意の Java アプリケーションで動作します。
+A: はい – ライブラリは Spring、Jakarta EE、Maven または Gradle をサポートする任意の Java アプリケーションで動作します。
 
 **Q: 大きなドキュメントを効率的に処理するには？**  
-`document.optimizeResources()` を呼び出し、ストリーミングモードで PDF を処理してメモリ消費を抑えてください。
+A: `document.optimizeResources()` を呼び出し、ストリーミングモードで PDF を処理することでメモリ消費を抑えられます。
 
-**Q: Aspose.PDF をタグ付けに使用する主な利点は何ですか？**  
-タグ作成を自動化し、**50 以上** の入出力フォーマットをサポートし、手動の XML 操作なしで PDF/UA 準拠の出力を保証します。
+**Q: タグ付けに Aspose.PDF を使用する主な利点は何ですか？**  
+A: タグ作成を自動化し、**50+** の入出力フォーマットをサポートし、手動 XML 操作なしで PDF/UA 準拠の出力を保証します。
 
 **Q: 問題が発生した場合、サポートは利用できますか？**  
-もちろんです – コミュニティや Aspose エンジニアからの支援は、[Aspose のサポートフォーラム](https://forum.aspose.com/c/pdf/10) で受けられます。
+A: もちろんです – コミュニティと Aspose エンジニアからの支援を受けられる [Aspose のサポートフォーラム](https://forum.aspose.com/c/pdf/10) をご利用ください。
 
 ## リソース
-- **ドキュメント:** 詳細ガイドは [Aspose PDF Java Documentation](https://reference.aspose.com/pdf/java/) で確認できます。  
+- **ドキュメント:** 詳細なガイドは [Aspose PDF Java Documentation](https://reference.aspose.com/pdf/java/) で確認できます。  
 - **ライブラリのダウンロード:** 最新リリースは [Aspose Downloads](https://releases.aspose.com/pdf/java/) から取得できます。  
-- **購入:** 永続ライセンスは [Aspose Purchase Page](https://purchase.aspose.com/buy) から取得してください。  
-- **無料トライアル:** [Aspose Free Trials](https://releases.aspose.com/pdf/java/) で試用を開始してください。  
-- **一時ライセンス:** 評価用の一時アクセスは [Aspose Temporary License](https://purchase.aspose.com/temporary-license/) で取得してください。
+- **購入:** 永続ライセンスは [Aspose Purchase Page](https://purchase.aspose.com/buy) から取得できます。  
+- **無料トライアル:** [Aspose Free Trials](https://releases.aspose.com/pdf/java/) で試すことができます。  
+- **一時ライセンス:** 評価用の一時アクセスは [Aspose Temporary License](https://purchase.aspose.com/temporary-license/) で取得できます。  
+- **PDF を PDF/A に変換:** Java で PDF を PDF/A に変換する方法は [How to Convert PDFs to PDF/A Using Aspose.PDF for Java: Step-by-Step Guide](/pdf/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/) を参照してください。  
+- **目次の作成:** PDF に目次 (TOC) を作成するガイドは [Create a Table of Contents (TOC) in PDFs Using Aspose.PDF for Java: A Developer's Guide](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/) をご覧ください。  
+- **デジタル署名:** 署名を追加する方法は [Create and Sign PDFs with Aspose.PDF for Java: A Complete Guide to Digital Signatures in Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/) を参照してください。
 
-{{< blocks/products/products-backtop-button >}}
+---
+
+**最終更新日:** 2026-12-05  
+**テスト環境:** Aspose.PDF for Java 25.3  
+**作者:** Aspose
 
 ## 関連チュートリアル
 
-- [Aspose.PDF for Java を使用して PDF を PDF/A に変換する方法：ステップバイステップガイド](/pdf/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
-- [Aspose.PDF for Java を使用して PDF に目次 (TOC) を作成する：開発者向けガイド](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-- [Aspose.PDF for Java で PDF を作成および署名する：Java のデジタル署名完全ガイド](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
-
+- [Aspose.PDF for Java を使用したタグ付き PDF の作成と管理: ドキュメントのアクセシビリティを向上](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
+- [Aspose.PDF for Java を使用した画像付きアクセシブル PDF の作成: タグ付き PDF 作成の完全ガイド](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
+- [Aspose.PDF for Java を使用したアクセシブルなタグ付きテーブルの作成](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
----
-**最終更新日:** 2026-05-18  
-**テスト環境:** Aspose.PDF for Java 25.3  
-**作者:** Aspose
+{{< blocks/products/products-backtop-button >}}

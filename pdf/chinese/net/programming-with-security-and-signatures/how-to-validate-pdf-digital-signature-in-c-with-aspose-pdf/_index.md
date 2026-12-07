@@ -247,7 +247,6 @@ namespace PdfSignatureValidation
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并探索在项目中的替代实现方式。
 
 - [如何在 C# 中使用 OCSP 验证 PDF 数字签名](/pdf/english/net/programming-with-security-and-signatures/how-to-use-ocsp-to-validate-pdf-digital-signature-in-c/)
-- [使用 Aspose.PDF 验证 PDF 签名并列出 PDF 签名 – 完整指南](/pdf/english/net/digital-signatures/validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)
 - [使用 Aspose.PDF 在 C# 中创建并使用自定义数字签名签署 PDF](/pdf/english/net/programming-with-security-and-signatures/save-signed-pdf-with-a-custom-digital-signature-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

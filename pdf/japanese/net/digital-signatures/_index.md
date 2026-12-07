@@ -67,7 +67,6 @@ Aspose.Pdf を使用して PDF からデジタル署名を抽出する方法を�
 ### [PDF から署名者を抽出する方法 – 完全 C# ガイド](./how-to-extract-signer-from-pdf-complete-c-guide/)
 C# で PDF から署名者情報を抽出する方法をステップバイステップで解説します。
 
-### [C# で PDF の署名名を取得する – 完全プログラミングガイド](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
 C# を使用して PDF の署名名を取得する方法を学びます。コード例と手順を解説します。
 
 C# を使用して PDF 署名の検証手順を詳細に解説し、コード例とベストプラクティスを提供します。
@@ -80,7 +79,6 @@ C# で PDF の署名を検証し、ベーツ番号を付与する手順をステ
 
 ### [C# で PDF 署名を検証する – 完全ガイド](./validate-pdf-signature-in-c-complete-guide/)
 C# で PDF 署名の検証手順を詳しく解説し、安全な検証プロセスを実装する方法を紹介します。
-### [PDF デジタル署名を検証する – Aspose.PDF 完全ガイド](./verify-pdf-digital-signature-full-guide-with-aspose-pdf/)
 Aspose.PDF を活用し、PDF のデジタル署名を検証するためのステップバイステップガイドです。
 ### [C# で PDF 署名を検証する – 完全ステップバイステップガイド](./verify-pdf-signature-in-c-complete-step-by-step-guide/)
 C# で PDF のデジタル署名を検証する手順をステップバイステップで解説します。信頼性の高い検証方法を学びましょう。
@@ -88,12 +86,10 @@ C# で Aspose.PDF を利用し、PDF のデジタル署名が有効かどうか�
 
 PDF ドキュメントを読み込み、PDF/X‑4 に変換し、署名情報を一覧表示する方法を学びます。
 
-### [Aspose を使用した PDF 署名の検証 – PDF を HTML に変換](./validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 Aspose を利用して PDF の署名を検証し、PDF を HTML に変換する手順を解説します。
 
 C# を使用して署名済み PDF を読み込み、含まれる署名情報を取得して一覧表示する方法を解説します。
 
-### [Aspose.PDF を使用して PDF 署名を検証し、矩形を追加する](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 Aspose.PDF for .NET を使用して、PDF のデジタル署名を検証し、矩形注釈を追加する方法をステップバイステップで解説します。
 
 このチュートリアルでは、Aspose を使って PDF を HTML に変換し、同時に PDF のデジタル署名を検証する方法を学びます。
@@ -127,13 +123,11 @@ C# と Aspose を使用して PDF にデジタル署名を行う手順をステ�
 
 Aspose.PDF を利用して PDF のデジタル署名を検証する手順をステップバイステップで解説します。
 
-### [Aspose.PDF を使用した PDF 署名の検証と署名一覧表示 – 完全ガイド](./validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)
 Aspose.PDF を使用して PDF 署名を検証し、署名情報を一覧表示する方法を学びます。
 Aspose.PDF を使用して PDF のデジタル署名を検証する手順とサンプルコードを解説します。
 ### [C# で Word 文書から署名を取得する方法](./how-to-get-signatures-from-a-word-document-in-c/)
 C# を使用して Word 文書からデジタル署名情報を抽出する手順をステップバイステップで解説します。
 
-### [PDF を HTML に保存し、PDF 署名を検証する方法](./how-to-save-pdf-as-html-and-validate-pdf-signatures/)
 PDF を HTML に変換し、署名の有効性を検証する手順を解説します。
 
 ## 追加リソース

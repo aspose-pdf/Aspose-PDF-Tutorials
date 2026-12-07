@@ -71,26 +71,22 @@ Leer hoe u een PDF-handtekening in C# kunt verifiëren met een gedetailleerde, s
 
 Leer hoe u PDF-handtekeningen valideert met C# en Aspose.PDF voor .NET in een stapsgewijze tutorial.
 
-### [PDF-handtekeningnamen ophalen in C# – Complete programmeergids](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
 Leer hoe u met C# alle handtekeningnamen uit een PDF kunt ophalen en verwerken.
 ### [PDF digitale handtekening valideren in C# – Complete Aspose.Pdf-gids](./validate-pdf-digital-signature-in-c-complete-aspose-pdf-guid/)
 Leer hoe u digitale handtekeningen in PDF's valideert met C# en Aspose.PDF voor .NET in een uitgebreide stap‑voor‑stap gids.
 ### [PDF-handtekening valideren in C# – Complete gids](./validate-pdf-signature-in-c-complete-guide/)
 Leer hoe u PDF-handtekeningen valideert met C# en Aspose.PDF in een volledige stap‑voor‑stap gids.
-### [PDF digitale handtekening verifiëren – volledige gids met Aspose.PDF](./verify-pdf-digital-signature-full-guide-with-aspose-pdf/)
 Leer hoe u digitale handtekeningen in PDF's kunt verifiëren met een volledige gids en Aspose.PDF.
 Leer hoe u een handtekening in een PDF controleert met Aspose.PDF in een volledige stap‑voor‑stap gids.
 ### [PDF-handtekening verifiëren in C# – Complete stap‑voor‑stap gids](./verify-pdf-signature-in-c-complete-step-by-step-guide/)
 Leer hoe u PDF-handtekeningen in C# kunt verifiëren met Aspose.PDF voor .NET via een volledige stap‑voor‑stap handleiding.
 
 Leer hoe u een PDF-document laadt, converteert naar PDF/X‑4 en de aanwezige handtekeningen opsomt met Aspose.PDF voor .NET.
-### [PDF-handtekening valideren met Aspose – PDF naar HTML converteren](./validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 Leer hoe u een PDF-handtekening valideert en het document naar HTML converteert met Aspose.PDF voor .NET.
 ### [PDF-handtekening verifiëren en Bates‑nummering toevoegen – Complete C#‑gids](./verify-pdf-signature-and-add-bates-numbering-complete-c-guid/)
 Leer hoe u PDF-handtekeningen valideert en Bates‑nummering toevoegt met Aspose.PDF voor .NET in een volledige C#‑stap‑voor‑stap gids.
 
 Leer hoe u een ondertekend PDF-document laadt en alle bijbehorende handtekeningen opsomt met Aspose.PDF voor .NET in C#.
-### [PDF-handtekening verifiëren en rechthoek toevoegen met Aspose.PDF voor .NET](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 Leer hoe u een PDF-handtekening verifieert en een rechthoek toevoegt met Aspose.PDF in .NET.
 Leer hoe u PDF-bestanden exporteert naar HTML en de digitale handtekening controleert met Aspose.PDF voor .NET.
 Leer hoe u digitale handtekeningen in PDF's kunt verifiëren met Aspose.Pdf in C#.
@@ -115,7 +111,6 @@ Leer hoe u een PDF ondertekent met een certificaat in C# met Aspose.PDF voor .NE
 ### [Hoe PDF ondertekenen in C# – Complete gids met Aspose](./how-to-sign-pdf-in-c-complete-guide-with-aspose/)
 Leer hoe u PDF's ondertekent in C# met Aspose.PDF, stap‑voor‑stap met volledige codevoorbeelden.
 
-### [PDF-handtekening valideren en PDF-handtekeningen weergeven met Aspose.PDF – Complete gids](./validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)
 Leer hoe u PDF-handtekeningen valideert en een lijst van alle handtekeningen in een PDF weergeeft met Aspose.PDF in .NET.
 
 Leer hoe u handtekeningen uit een PDF-document haalt met C# en Aspose.PDF in een duidelijke stap‑voor‑stap tutorial.
@@ -123,7 +118,6 @@ Leer hoe u PDF-handtekeningen kunt verifiëren met Aspose.PDF in .NET.
 Leer hoe u een PDF valideert en de handtekeninggeldigheid controleert met Aspose.PDF in C#.
 ### [Hoe handtekeningen uit een Word-document halen in C#](./how-to-get-signatures-from-a-word-document-in-c/)
 
-### [Hoe PDF op te slaan als HTML en PDF-handtekeningen te valideren](./how-to-save-pdf-as-html-and-validate-pdf-signatures/)
 
 ## Aanvullende bronnen
 

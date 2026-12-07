@@ -46,7 +46,6 @@ Lär dig hur du effektivt tar bort digitala signaturer från PDF-filer med Aspos
 ### [Hur man verifierar PDF-signaturer med Aspose.PDF för .NET: En omfattande guide](./verify-pdf-signatures-aspose-pdf-net/)
 Lär dig hur du verifierar digitala signaturer i PDF-filer med Aspose.PDF för .NET. Den här guiden behandlar installation, implementering och praktiska tillämpningar.
 
-### [Verifiera PDF-digital signatur – Fullständig guide med Aspose.PDF](./verify-pdf-digital-signature-full-guide-with-aspose-pdf/)
 Lär dig hur du verifierar digitala signaturer i PDF-filer med Aspose.PDF i en komplett steg-för-steg-guide.
 
 ### [Master PDF-signering och verifiering med Aspose.PDF .NET](./mastering-aspose-pdf-net-sign-verify-smart-card-certificates/)
@@ -78,7 +77,6 @@ Lär dig hur du verifierar PDF-signaturer i C# med Aspose.PDF för .NET. En komp
 
 Lär dig hur du verifierar PDF-signaturer i C# med Aspose.PDF, inklusive kodexempel och steg‑för‑steg‑instruktioner.
 
-### [Hämta PDF-signaturnamn i C# – Komplett programmeringsguide](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
 Lär dig hur du hämtar signaturnamn från PDF-filer med C# och Aspose.PDF för .NET.
 
 ### [Validera PDF-digital signatur i C# – Komplett Aspose.PDF-guide](./validate-pdf-digital-signature-in-c-complete-aspose-pdf-guid/)
@@ -100,17 +98,14 @@ Lär dig hur du verifierar PDF-signaturer i C# med en komplett guide för att va
 
 Lär dig hur du laddar en PDF, konverterar den till PDF/X‑4 och listar befintliga signaturer med Aspose.PDF för .NET i C#.
 
-### [Validera PDF-signatur med Aspose – Konvertera PDF till HTML](./validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 Lär dig hur du validerar PDF-signaturer och konverterar PDF till HTML med Aspose.PDF för .NET.
 
 Lär dig hur du laddar ett signerat PDF-dokument och listar alla dess signaturer med C# och Aspose.PDF för .NET.
 
-### [Verifiera PDF-signatur och lägg till rektangel i PDF med Aspose](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 Lär dig hur du verifierar en PDF-signatur och ritar en rektangel i PDF-dokumentet med Aspose.
 
 Lär dig hur du konverterar PDF till HTML och samtidigt validerar PDF-signaturer med Aspose.PDF för .NET.
 
-### [Hur du sparar PDF som HTML och validerar PDF‑signaturer](./how-to-save-pdf-as-html-and-validate-pdf-signatures/)
 Lär dig hur du konverterar PDF till HTML och samtidigt validerar PDF‑signaturer med Aspose.PDF för .NET.
 
 Lär dig hur du verifierar en digital signatur i PDF-filer med Aspose.Pdf i C#.
@@ -140,7 +135,6 @@ Lär dig steg-för-steg hur du signerar PDF-filer i C# med Aspose, inklusive kod
 
 Lär dig hur du kontrollerar och validerar digitala signaturer i PDF-filer med Aspose.PDF för .NET i en komplett steg-för-steg-guide.
 
-### [Validera PDF-signatur och lista PDF-signaturer med Aspose.PDF – Komplett guide](./validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)
 Lär dig hur du validerar PDF-signaturer och listar befintliga signaturer med Aspose.PDF för .NET i en komplett guide.
 
 ### [Hur man hämtar signaturer från ett Word-dokument i C#](./how-to-get-signatures-from-a-word-document-in-c/)

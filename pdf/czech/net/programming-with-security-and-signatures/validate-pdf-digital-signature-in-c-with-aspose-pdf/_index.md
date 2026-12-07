@@ -240,7 +240,6 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [ověřit podpis PDF v C# – Kompletní průvodce ověřením digitálního podpisu PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Jak ověřit PDF – Ověřit podpis PDF pomocí Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
-- [Ověřit podpis PDF pomocí Aspose – Převod PDF na HTML](/pdf/english/net/digital-signatures/validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

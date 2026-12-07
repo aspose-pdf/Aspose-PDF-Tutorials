@@ -70,7 +70,6 @@ Aprenda a extrair assinaturas digitais de arquivos PDF usando Aspose.PDF, com ex
 Aprenda a validar a assinatura digital de um PDF usando C# e Aspose.PDF para .NET, passo a passo.
 
 Aprenda a validar assinaturas digitais em PDFs usando Aspose.Pdf para .NET com exemplos em C# passo a passo.
-### [Recuperar nomes de assinaturas PDF em C# – Guia completo de programação](./retrieve-pdf-signature-names-in-c-complete-programming-guide/)
 Aprenda a extrair os nomes das assinaturas de documentos PDF usando C# e Aspose.PDF, com exemplos completos de código.
 
 Aprenda a verificar assinaturas de PDF em C# usando Aspose.PDF, garantindo a integridade e autenticidade dos documentos passo a passo.
@@ -84,7 +83,6 @@ Aprenda a validar assinaturas digitais de PDFs usando C# e Aspose.PDF, passo a p
 ### [Validar assinatura de PDF em C# – Guia completo](./validate-pdf-signature-in-c-complete-guide/)
 Aprenda a validar assinaturas digitais de PDFs em C# usando Aspose.PDF, com exemplos passo a passo e boas práticas.
 
-### [Verificar assinatura digital de PDF – Guia completo com Aspose.PDF](./verify-pdf-digital-signature-full-guide-with-aspose-pdf/)
 Aprenda a validar assinaturas digitais em PDFs usando Aspose.PDF, com exemplos detalhados em C# e melhores práticas.
 
 Aprenda a verificar assinaturas em PDFs usando Aspose.PDF, passo a passo, garantindo a integridade e autenticidade do documento.
@@ -94,12 +92,10 @@ Aprenda a validar assinaturas de PDF em C# usando Aspose.PDF para .NET, com inst
 
 Aprenda a carregar um PDF em C#, convertê‑lo para o padrão PDF/X‑4 e listar as assinaturas presentes.
 
-### [Validar assinatura PDF com Aspose – Converter PDF para HTML](./validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 Aprenda a validar assinaturas PDF e converter documentos PDF para HTML usando Aspose.PDF.
 
 Aprenda a carregar um PDF assinado e enumerar todas as assinaturas presentes usando Aspose.PDF para .NET em C#.
 
-### [Verificar assinatura de PDF e adicionar retângulo ao PDF com Aspose](./verify-pdf-signature-and-add-rectangle-pdf-with-aspose/)
 Aprenda a validar a assinatura de um PDF e a desenhar um retângulo sobre ele usando Aspose.PDF para .NET.
 
 Aprenda a converter PDFs para HTML e validar assinaturas digitais usando Aspose.PDF para .NET.
@@ -132,7 +128,6 @@ Aprenda a assinar PDFs com certificados digitais usando Aspose.PDF para .NET em 
 ### [Como assinar PDF em C# – Guia completo com Aspose](./how-to-sign-pdf-in-c-complete-guide-with-aspose/)
 Aprenda a assinar PDFs em C# usando Aspose.PDF, passo a passo, com exemplos de código completos.
 
-### [Validar assinatura de PDF e listar assinaturas de PDF com Aspose.PDF – Guia completo](./validate-pdf-signature-and-list-pdf-signatures-with-aspose-p/)
 Aprenda a validar assinaturas de PDF e listar todas as assinaturas presentes usando Aspose.PDF para .NET.
 
 Aprenda a extrair assinaturas de arquivos PDF usando C# com Aspose.PDF, passo a passo.
@@ -144,7 +139,6 @@ Aprenda a validar a assinatura de PDFs usando Aspose.PDF em C#, verificando sua 
 ### [Como obter assinaturas de um documento Word em C#](./how-to-get-signatures-from-a-word-document-in-c/)
 Aprenda a extrair assinaturas de documentos Word usando Aspose.Words para .NET em C#.
 
-### [Como salvar PDF como HTML e validar assinaturas de PDF](./how-to-save-pdf-as-html-and-validate-pdf-signatures/)
 Aprenda a converter PDFs para HTML e validar assinaturas digitais usando Aspose.PDF para .NET.
 
 ## Recursos adicionais

@@ -224,7 +224,6 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [pdf aláírás ellenőrzése C#‑ban – Teljes útmutató a digitális aláírás PDF ellenőrzéséhez](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Hogyan ellenőrizd a PDF‑et – PDF aláírás ellenőrzése Aspose‑szal](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
-- [PDF aláírás ellenőrzése Aspose‑szal – PDF konvertálása HTML‑re](/pdf/english/net/digital-signatures/validate-pdf-signature-with-aspose-convert-pdf-to-html/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
