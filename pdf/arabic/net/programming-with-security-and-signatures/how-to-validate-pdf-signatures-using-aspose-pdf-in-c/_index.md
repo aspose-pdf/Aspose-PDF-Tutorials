@@ -237,7 +237,6 @@ Hash algorithm used: Sha3_256
 
 - [كيفية استخراج معلومات توقيع PDF باستخدام Aspose.PDF .NET: دليل خطوة بخطوة](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [كيفية استخدام OCSP للتحقق من توقيع PDF الرقمي في C#](/pdf/english/net/programming-with-security-and-signatures/how-to-use-ocsp-to-validate-pdf-digital-signature-in-c/)
-- [التحقق من توقيع PDF الرقمي في C# – دليل Aspose.PDF الكامل](/pdf/english/net/digital-signatures/validate-pdf-digital-signature-in-c-complete-aspose-pdf-guid/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

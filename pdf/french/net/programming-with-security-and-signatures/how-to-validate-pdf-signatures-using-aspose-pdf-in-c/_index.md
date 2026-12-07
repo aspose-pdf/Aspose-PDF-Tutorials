@@ -239,7 +239,6 @@ Les tutoriels suivants traitent de sujets étroitement liés qui s’appuient su
 
 - [Comment extraire les informations de signature PDF avec Aspose.PDF .NET : guide étape par étape](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Comment utiliser OCSP pour valider la signature numérique PDF en C#](/pdf/english/net/programming-with-security-and-signatures/how-to-use-ocsp-to-validate-pdf-digital-signature-in-c/)
-- [Valider la signature numérique PDF en C# – Guide complet Aspose.PDF](/pdf/english/net/digital-signatures/validate-pdf-digital-signature-in-c-complete-aspose-pdf-guid/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
