@@ -76,7 +76,6 @@ C# を使用して PDF のデジタル署名を検証する手順を詳しく解
 ### [PDF 署名を検証しベーツ番号を追加する – 完全 C# ガイド](./verify-pdf-signature-and-add-bates-numbering-complete-c-guid/)
 C# で PDF の署名を検証し、ベーツ番号を付与する手順をステップバイステップで解説します。
 
-### [C# で PDF 署名を検証する – 完全ガイド](./validate-pdf-signature-in-c-complete-guide/)
 C# で PDF 署名の検証手順を詳しく解説し、安全な検証プロセスを実装する方法を紹介します。
 Aspose.PDF を活用し、PDF のデジタル署名を検証するためのステップバイステップガイドです。
 ### [C# で PDF 署名を検証する – 完全ステップバイステップガイド](./verify-pdf-signature-in-c-complete-step-by-step-guide/)

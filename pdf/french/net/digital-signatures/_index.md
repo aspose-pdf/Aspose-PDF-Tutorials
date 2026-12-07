@@ -70,7 +70,6 @@ Apprenez à extraire les noms des signatures PDF à l'aide de C# avec Aspose.PDF
 Apprenez à vérifier les signatures PDF en C# avec un guide détaillé, incluant du code complet et des explications pas à pas.
 Apprenez à valider les signatures numériques des PDF en C# avec Aspose.PDF, étape par étape.
 
-### [Valider la signature PDF en C# – Guide complet](./validate-pdf-signature-in-c-complete-guide/)
 Apprenez à valider les signatures numériques des fichiers PDF en C# avec Aspose.PDF, étape par étape.
 
 ### [Vérifier la signature PDF en C# – Guide complet étape par étape](./verify-pdf-signature-in-c-complete-step-by-step-guide/)
