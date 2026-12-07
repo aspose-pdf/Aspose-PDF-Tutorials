@@ -54,7 +54,6 @@ Aprenda a verificar assinaturas de PDF em C# usando Aspose.PDF para .NET, passo 
 
 Aprenda a validar assinaturas digitais em PDFs em C# usando Aspose.PDF para .NET, passo a passo.
 
-### [Como Verificar PDF – Validar Assinatura de PDF com Aspose](./how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 Aprenda a validar assinaturas digitais de PDFs usando Aspose, garantindo a integridade e autenticidade dos documentos.
 
 ### [Domine a assinatura e verificação de PDF com Aspose.PDF .NET](./mastering-aspose-pdf-net-sign-verify-smart-card-certificates/)

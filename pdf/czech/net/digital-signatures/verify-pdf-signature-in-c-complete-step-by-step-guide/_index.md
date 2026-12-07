@@ -239,7 +239,6 @@ Klidně experimentujte s více podpisy, kontrolou časových razítek nebo vlast
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak ověřit PDF – Validovat PDF podpis pomocí Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [verify pdf signature v C# – Kompletní průvodce validací digitálního podpisu PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verify Digital Signature](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

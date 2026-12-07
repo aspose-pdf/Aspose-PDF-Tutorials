@@ -35,7 +35,6 @@
 ### [كيفية التحقق من توقيع PDF في C# – دليل خطوة بخطوة كامل](./how-to-verify-pdf-signature-in-c-complete-step-by-step-guide/)
 
 ### [التحقق من توقيع PDF في C# – دليل خطوة بخطوة](./verify-pdf-signature-in-c-step-by-step-guide/)
-### [كيفية التحقق من PDF – التحقق من توقيع PDF باستخدام Aspose](./how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 
 ### [دروس توقيع PDF – التحقق من توقيعات PDF في C# باستخدام Aspose.Pdf](./pdf-signature-tutorial-verify-pdf-signatures-in-c-with-aspos/)
 

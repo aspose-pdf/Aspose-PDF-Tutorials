@@ -59,7 +59,6 @@ Dowiedz się, jak weryfikować podpisy PDF w C# przy użyciu Aspose.PDF dla .NET
 ### [Weryfikacja podpisu PDF i dodanie numeracji Bates – Kompletny przewodnik C#](./verify-pdf-signature-and-add-bates-numbering-complete-c-guid/)
 Dowiedz się, jak zweryfikować podpis PDF i jednocześnie dodać numerację Bates przy użyciu Aspose.PDF w C#.
 
-### [Jak zweryfikować PDF – zweryfikuj podpis PDF przy użyciu Aspose](./how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 Dowiedz się, jak weryfikować podpisy PDF przy użyciu Aspose, zapewniając integralność dokumentu.
 
 Dowiedz się, jak sprawdzić ważność podpisu PDF przy użyciu Aspose.PDF w C#.
