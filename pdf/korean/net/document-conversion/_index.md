@@ -42,7 +42,6 @@
 | [PDF 문서 로드 C# – Aspose로 PDF/X‑4 변환](./load-pdf-document-c-convert-to-pdf-x-4-with-aspose/) | Aspose.PDF for .NET을 사용하여 C#에서 PDF 문서를 로드하고 PDF/X‑4 형식으로 변환하는 단계별 가이드입니다. |
 | [PDF를 PDF/X‑4로 변환하는 방법 – C# Aspose PDF 튜토리얼](./how-to-convert-pdf-to-pdf-x-4-in-c-with-aspose-pdf/) | Aspose.PDF for .NET을 사용하여 C#에서 PDF를 PDF/X‑4 형식으로 변환하는 단계별 가이드를 제공합니다. |
 | [C#에서 PDF를 HTML로 변환 – 간단한 단계별 가이드](./convert-pdf-to-html-in-c-simple-step-by-step-guide/) | Aspose.PDF for .NET을 사용하여 C#에서 PDF를 HTML로 변환하는 간단한 단계별 가이드를 확인하세요. |  
-| [PDF 형식 변환 튜토리얼 – Aspose를 사용한 C#에서 PDF를 PDF/X‑4로 변환](./pdf-format-conversion-tutorial-convert-pdf-to-pdf-x-4-with-a/) | Aspose.PDF for .NET을 활용해 C#에서 PDF를 PDF/X‑4 형식으로 변환하는 단계별 가이드를 제공합니다. |
 | [PDF 형식 변환 튜토리얼 – C#에서 PDF를 PDF/X‑4로 변환](./pdf-format-conversion-tutorial-convert-pdf-to-pdf-x-4-in-c/) | Aspose.PDF for .NET을 활용해 C#에서 PDF를 PDF/X‑4 형식으로 변환하는 방법을 단계별로 안내합니다. |  
 | [PDF를 PDF/X-1a로 변환 – 전체 단계별 가이드](./convert-pdf-to-pdf-x-1a-full-step-by-step-guide/) | Aspose.PDF for .NET을 사용하여 PDF를 PDF/X-1a 형식으로 변환하는 전체 단계별 가이드입니다. |
 | [PDF 문서를 로드하고 PDF/X‑4로 변환 – 완전 가이드](./load-pdf-document-and-convert-to-pdf-x-4-complete-guide/) | Aspose.PDF for .NET을 사용하여 PDF 문서를 로드하고 PDF/X‑4 형식으로 변환하는 단계별 완전 가이드입니다. |
