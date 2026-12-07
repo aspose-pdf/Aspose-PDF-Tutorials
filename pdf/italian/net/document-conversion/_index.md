@@ -35,7 +35,6 @@ Imparerai come specificare le impostazioni di conversione, estrarre testo e imma
 | [PDF in DOC](./pdf-to-doc/) | Scopri come convertire PDF in DOC utilizzando Aspose.PDF per .NET in questa guida completa. Istruzioni passo passo e suggerimenti inclusi. |
 | [PDF in EPUB](./pdf-to-epub/) | Scopri come convertire PDF in EPUB utilizzando Aspose.PDF per .NET in questo tutorial passo passo. Perfetto per sviluppatori e creatori di contenuti. |
 | [PDF in HTML](./pdf-to-html/) | Scopri come convertire PDF in HTML utilizzando Aspose.PDF per .NET con questa guida passo passo. Perfetta per sviluppatori e creatori di contenuti. |
-| [Crea HTML da PDF con Aspose.PDF – Guida passo‑passo](./create-html-from-pdf-with-aspose-pdf-step-by-step-guide/) | Scopri come creare HTML da un PDF utilizzando Aspose.PDF per .NET con questa guida passo passo. |
 | [PDF in PDFA](./pdf-to-pdfa/) Scopri come convertire i file PDF nel formato PDF/A utilizzando Aspose.PDF per .NET con questo tutorial passo dopo passo. |
 | [PDF in PDFA3b](./pdf-to-pdfa3b/) | Impara a convertire i file PDF nel formato PDF/A-3B senza sforzo con Aspose.PDF per .NET in questa guida passo passo. |
 | [Come impostare le opzioni per la conversione PDF in C# – Guida Aspose](./how-to-set-options-for-pdf-conversion-in-c-aspose-guide/) | Scopri come impostare le opzioni di conversione PDF in C# con Aspose.PDF per .NET in questa guida passo passo. |

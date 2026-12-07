@@ -37,7 +37,6 @@
 | [PDF в PDFA](./pdf-to-pdfa/) Узнайте, как преобразовать файлы PDF в формат PDF/A с помощью Aspose.PDF для .NET с этим пошаговым руководством. |  
 | [Сохранить PDF как HTML с Aspose.PDF – пошаговое руководство C#](./save-pdf-as-html-with-aspose-pdf-step-by-step-c-guide/) | Узнайте, как сохранить PDF в HTML с помощью Aspose.PDF для .NET в этом пошаговом руководстве на C#. |  
 | [Сохранить PDF как HTML без изображений с помощью Aspose.PDF](./how-to-save-pdf-as-html-without-images-using-aspose-pdf/) | Узнайте, как сохранить PDF в HTML без включения изображений, используя Aspose.PDF для .NET в этом пошаговом руководстве. |  
-| [Создать HTML из PDF с помощью Aspose.PDF – пошаговое руководство](./create-html-from-pdf-with-aspose-pdf-step-by-step-guide/) | Узнайте, как создать HTML из PDF с помощью Aspose.PDF для .NET в этом пошаговом руководстве. |
 | [PDF в PDFA3b](./pdf-to-pdfa3b/) | Научитесь легко конвертировать файлы PDF в формат PDF/A-3B с помощью Aspose.PDF для .NET в этом пошаговом руководстве. |  
 | [Создать HTML из Word – Полное руководство по конвертации DOCX в HTML](./create-html-from-word-complete-guide-to-convert-docx-to-html/) | Узнайте, как конвертировать DOCX в HTML с помощью Aspose.PDF для .NET в этом подробном пошаговом руководстве. |
 | [Подсказка шрифта PDF в PNG](./pdf-to-png-font-hinting/) | Узнайте, как преобразовать PDF в PNG с подсказками шрифтов с помощью Aspose.PDF для .NET в простом пошаговом руководстве. |
