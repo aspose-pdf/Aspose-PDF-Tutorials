@@ -58,7 +58,6 @@ Bạn sẽ học cách chỉ định cài đặt chuyển đổi, trích xuất 
 | [XML sang PDF](./xml-to-pdf/) | Tìm hiểu cách chuyển đổi XML sang PDF bằng Aspose.PDF cho .NET trong hướng dẫn toàn diện này, kèm theo các ví dụ mã và giải thích chi tiết. |  
 | [XML To PDFĐặt Đường dẫn hình ảnh](./xml-to-pdfset-image-path/) | Tìm hiểu cách chuyển đổi XML sang PDF dễ dàng bằng Aspose.PDF cho .NET. Hướng dẫn chi tiết này hướng dẫn bạn từng bước trong quy trình, từ thiết lập đến hoàn tất. |  
 | [XPS sang PDF](./xps-to-pdf/) Tìm hiểu cách chuyển đổi tệp XPS sang PDF bằng Aspose.PDF cho .NET với hướng dẫn từng bước này. Hoàn hảo cho các nhà phát triển và những người đam mê tài liệu. |
-| [Tải tài liệu PDF C# – Chuyển đổi sang PDF/X‑4 với Aspose](./load-pdf-document-c-convert-to-pdf-x-4-with-aspose/) | Tìm hiểu cách tải tài liệu PDF và chuyển đổi sang định dạng PDF/X‑4 bằng Aspose.PDF cho .NET trong hướng dẫn chi tiết này. |
 | [Tải tài liệu PDF và chuyển đổi sang PDF/X‑4 với Aspose.PDF](./load-pdf-document-and-convert-to-pdf-x-4-with-aspose-pdf/) | Tìm hiểu cách tải tài liệu PDF và chuyển đổi sang định dạng PDF/X‑4 bằng Aspose.PDF cho .NET. |
 | [Hướng dẫn Aspose PDF: Chuyển đổi PDF sang PDF/X‑4 trong C#](./aspose-pdf-tutorial-convert-pdf-to-pdf-x-4-in-c/) | Tìm hiểu cách chuyển đổi PDF sang PDF/X‑4 bằng Aspose.PDF cho .NET trong hướng dẫn chi tiết. |
 | [Chuyển đổi PDF Aspose trong C#: Tải, Chuyển đổi sang PDF/X-4, Lưu](./aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/) | Tìm hiểu cách tải tài liệu, chuyển đổi sang PDF/X‑4 và lưu bằng Aspose.PDF cho .NET trong C#. |

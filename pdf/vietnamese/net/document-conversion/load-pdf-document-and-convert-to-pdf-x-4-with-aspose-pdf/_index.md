@@ -207,7 +207,6 @@ Nếu PDF nguồn chứa các tính năng không được hỗ trợ, bước x�
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tải Tài liệu PDF C# – Chuyển đổi sang PDF/X‑4 với Aspose](/pdf/english/net/document-conversion/load-pdf-document-c-convert-to-pdf-x-4-with-aspose/)
 - [Cách Chuyển đổi Kích thước Trang PDF sang A4 Sử dụng Aspose.PDF .NET | Hướng dẫn Thao tác Tài liệu](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

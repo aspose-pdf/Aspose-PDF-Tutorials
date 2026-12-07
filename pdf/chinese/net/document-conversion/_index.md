@@ -73,7 +73,6 @@
 | [Aspose PDF 转换（C#）——分步指南](./aspose-pdf-conversion-in-c-step-by-step-guide/) | 通过本分步指南了解如何使用 Aspose.PDF for .NET 在 C# 中执行 PDF 转换。|  
 | [在将 Word 转换为 PDF 时设置 ICC 配置文件 – 完整 C# 指南](./set-icc-profile-when-converting-word-to-pdf-complete-c-guide/) | 通过本分步指南学习在使用 Aspose.PDF for .NET 将 Word 转换为 PDF 时设置 ICC 配置文件，确保颜色准确。|  
 | [Aspose PDF 教程：在 C# 中将 PDF 转换为 PDF/X‑4](./aspose-pdf-tutorial-convert-pdf-to-pdf-x-4-in-c/) | 通过本分步指南了解如何使用 Aspose.PDF for .NET 在 C# 中将 PDF 转换为 PDF/X‑4。|  
-| [加载 PDF 文档 C# – 使用 Aspose 转换为 PDF/X‑4](./load-pdf-document-c-convert-to-pdf-x-4-with-aspose/) | 通过本分步指南了解如何在 C# 中使用 Aspose.PDF for .NET 将 PDF 文档加载并转换为 PDF/X‑4 格式。|  
 | [Aspose PDF 转换（C#）：加载、转换为 PDF/X-4、保存](./aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/) | 通过本分步指南学习如何在 C# 中使用 Aspose.PDF 加载文档、转换为 PDF/X-4 并保存。|  
 | [使用 Aspose.PDF 将 PDF 保存为 HTML – C# 分步指南](./save-pdf-as-html-with-aspose-pdf-step-by-step-c-guide/) | 通过本分步指南了解如何使用 Aspose.PDF for .NET 将 PDF 保存为 HTML，并提供完整代码示例。|
 | [在 C# 中从 JPG 创建 PDF – 完整指南，包含裁剪和新页面](./create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/) | 通过本分步指南了解如何使用 Aspose.PDF for .NET 在 C# 中将 JPG 图像转换为 PDF，并实现裁剪和添加新页面。|
