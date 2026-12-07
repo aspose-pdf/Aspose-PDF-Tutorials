@@ -26,7 +26,6 @@ Du lär dig hur du anger konverteringsinställningar, extraherar text och bilder
 | [EPUB till PDF](./epub-to-pdf/) Lär dig hur du konverterar EPUB till PDF med Aspose.PDF för .NET med den här steg-för-steg-guiden. Enkelt, effektivt och perfekt för alla användare. |
 | [Hämta SVG-dimensioner](./get-svg-dimensions/) | Lär dig hur du använder Aspose.PDF för .NET för att konvertera SVG-filer till PDF med den här steg-för-steg-guiden. Perfekt för utvecklare som vill manipulera PDF-filer. |
 | [HTML till PDF](./html-to-pdf/) | Lär dig hur du konverterar HTML till PDF med Aspose.PDF för .NET med den här omfattande steg-för-steg-guiden. |
-| [Skapa HTML från Word – Komplett guide för att konvertera DOCX till HTML](./create-html-from-word-complete-guide-to-convert-docx-to-html/) | Lär dig hur du konverterar DOCX-filer till HTML med Aspose.PDF för .NET i en detaljerad steg-för-steg-guide. |
 | [Nedskrivning till PDF](./markdown-to-pdf/) | Lär dig hur du konverterar Markdown till PDF med Aspose.PDF för .NET i den här steg-för-steg-handledningen. Perfekt för utvecklare som vill effektivisera dokumentkonvertering. |
 | [MHT till PDF](./mht-to-pdf/) | Lär dig hur du konverterar MHT-filer till PDF med Aspose.PDF för .NET i den här steg-för-steg-handledningen. Enkel och effektiv dokumentkonvertering. |
 | [Sidorientering enligt bildens dimensioner](./page-orientation-according-image-dimensions/) Lär dig hur du skapar PDF-filer med Aspose.PDF för .NET och ställer in sidorientering baserat på bildens dimensioner i den här steg-för-steg-guiden. |
