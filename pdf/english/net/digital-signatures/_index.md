@@ -125,7 +125,6 @@ Learn how to export PDFs to HTML and validate PDF signatures using Aspose.PDF fo
 
 Learn how to verify PDF signatures using C# and Aspose.Pdf with step-by-step code examples.
 
-### [How to Extract Signer from PDF – Complete C# Guide](./how-to-extract-signer-from-pdf-complete-c-guide/)
 Learn how to extract the signer information from a PDF using Aspose.PDF for .NET with a complete C# example.
 
 Learn how to verify PDF signatures in C# using Aspose.PDF for .NET, ensuring document authenticity.
