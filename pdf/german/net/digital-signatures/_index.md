@@ -79,7 +79,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF alle Signaturen aus PDF‑Dokumenten extrah
 ### [Wie man Signaturen aus einer PDF in C# extrahiert – Schritt‑für‑Schritt‑Anleitung](./how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET Signaturen aus PDF‑Dateien in C# extrahieren. Praktische Schritt‑für‑Schritt‑Anleitung.
 
-### [Wie man den Unterzeichner aus einer PDF extrahiert – Vollständige C#‑Anleitung](./how-to-extract-signer-from-pdf-complete-c-guide/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET den Unterzeichner einer PDF‑Datei extrahieren und Signaturdetails auswerten.
 
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDF‑Signaturen in C# vollständig prüfen und validieren.
