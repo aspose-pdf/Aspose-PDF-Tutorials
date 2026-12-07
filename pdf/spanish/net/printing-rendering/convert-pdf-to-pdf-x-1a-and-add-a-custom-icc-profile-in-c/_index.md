@@ -192,7 +192,6 @@ A continuación se muestra el programa completo que puedes pegar en un nuevo pro
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Incrustar perfil ICC y convertir PDF a PDF/X-1 usando Aspose.Pdf](/pdf/english/net/document-conversion/how-to-embed-icc-profile-and-convert-pdf-to-pdf-x-1-with-asp/)
 - [Establecer perfil ICC en la conversión PDF/X‑1A – Guía completa en C#](/pdf/english/net/document-conversion/set-icc-profile-in-pdf-x-1a-conversion-complete-c-guide/)
 - [Agregar perfil ICC y convertir PDF a PDF/X‑4 – guía en C#](/pdf/english/net/document-conversion/add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/)
 

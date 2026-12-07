@@ -192,7 +192,6 @@ Aşağıda yeni bir konsol projesine yapıştırabileceğiniz tam program yer al
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [ICC profili göm ve PDF'yi Aspose.Pdf ile PDF/X-1'e dönüştür](/pdf/english/net/document-conversion/how-to-embed-icc-profile-and-convert-pdf-to-pdf-x-1-with-asp/)
 - [PDF/X‑1A Dönüşümünde ICC Profilini Ayarlama – Tam C# Kılavuzu](/pdf/english/net/document-conversion/set-icc-profile-in-pdf-x-1a-conversion-complete-c-guide/)
 - [ICC profili ekle ve PDF'yi PDF/X‑4'e dönüştür – C# kılavuzu](/pdf/english/net/document-conversion/add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/)
 

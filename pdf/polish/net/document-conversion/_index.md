@@ -78,7 +78,6 @@ Dowiesz się, jak określać ustawienia konwersji, wyodrębniać tekst i obrazy,
 | [Konwertuj PDF do PDF/X‑4 przy użyciu Aspose.PDF – Kompletny przewodnik C#](./convert-pdf-to-pdf-x-4-with-aspose-pdf-complete-c-guide/) | Dowiedz się, jak w C# konwertować pliki PDF do formatu PDF/X‑4 przy użyciu Aspose.PDF w pełnym przewodniku krok po kroku. |
 | [Konwertuj PDF do PDF/X‑1A w C# – Kompletny przewodnik krok po kroku](./convert-pdf-to-pdf-x-1a-in-c-complete-step-by-step-guide/) | Dowiedz się, jak w C# konwertować PDF do formatu PDF/X‑1A przy użyciu Aspose.PDF dla .NET, korzystając z tego kompletniego przewodnika krok po kroku. |
 | [Samouczek konwersji PDF/X‑4 – ustaw standard PDF i konwertuj PDF przy użyciu Aspose](./pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/) | Dowiedz się, jak ustawić standard PDF/X‑4 i konwertować pliki PDF przy użyciu Aspose.PDF dla .NET. |
-| [Jak osadzić profil ICC i przekonwertować PDF do PDF/X‑1 przy użyciu Aspose.Pdf](./how-to-embed-icc-profile-and-convert-pdf-to-pdf-x-1-with-asp/) | Dowiedz się, jak dodać profil ICC i konwertować pliki PDF do formatu PDF/X‑1 przy użyciu Aspose.Pdf dla .NET. |
 | [Konwersja Aspose PDF w C# – Przewodnik krok po kroku](./aspose-pdf-conversion-in-c-step-by-step-guide/) | Dowiedz się, jak konwertować pliki PDF przy użyciu Aspose.PDF w C# dzięki szczegółowemu przewodnikowi krok po kroku. |
 
 

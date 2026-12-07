@@ -192,7 +192,6 @@ Dưới đây là chương trình hoàn chỉnh mà bạn có thể dán vào m�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Nhúng hồ sơ ICC và chuyển PDF sang PDF/X-1 bằng Aspose.Pdf](/pdf/english/net/document-conversion/how-to-embed-icc-profile-and-convert-pdf-to-pdf-x-1-with-asp/)
 - [Đặt hồ sơ ICC trong chuyển đổi PDF/X‑1A – Hướng dẫn C# đầy đủ](/pdf/english/net/document-conversion/set-icc-profile-in-pdf-x-1a-conversion-complete-c-guide/)
 - [thêm hồ sơ icc và chuyển PDF sang PDF/X‑4 – Hướng dẫn C#](/pdf/english/net/document-conversion/add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/)
 
