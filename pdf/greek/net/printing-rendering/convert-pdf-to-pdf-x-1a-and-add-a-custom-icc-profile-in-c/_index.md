@@ -194,7 +194,6 @@ class PdfX1AConverter
 
 Οι παρακάτω οδηγοί καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Ορισμός προφίλ ICC στη μετατροπή PDF/X‑1A – Πλήρης οδηγός C#](/pdf/english/net/document-conversion/set-icc-profile-in-pdf-x-1a-conversion-complete-c-guide/)
 - [Προσθήκη προφίλ ICC και μετατροπή PDF σε PDF/X‑4 – οδηγός C#](/pdf/english/net/document-conversion/add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

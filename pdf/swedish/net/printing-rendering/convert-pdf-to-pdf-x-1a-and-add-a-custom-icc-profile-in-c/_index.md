@@ -192,7 +192,6 @@ Nedan är det kompletta programmet som du kan klistra in i ett nytt konsolprojek
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Ställ in ICC-profil i PDF/X‑1A-konvertering – Komplett C#-guide](/pdf/english/net/document-conversion/set-icc-profile-in-pdf-x-1a-conversion-complete-c-guide/)
 - [Lägg till ICC-profil och konvertera PDF till PDF/X‑4 – C#-guide](/pdf/english/net/document-conversion/add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

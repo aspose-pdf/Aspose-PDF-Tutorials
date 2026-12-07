@@ -192,7 +192,6 @@ class PdfX1AConverter
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方案，每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [在 PDF/X‑1A 转换中设置 ICC 配置文件 – 完整 C# 指南](/pdf/english/net/document-conversion/set-icc-profile-in-pdf-x-1a-conversion-complete-c-guide/)
 - [添加 ICC 配置文件并将 PDF 转换为 PDF/X‑4 – C# 指南](/pdf/english/net/document-conversion/add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

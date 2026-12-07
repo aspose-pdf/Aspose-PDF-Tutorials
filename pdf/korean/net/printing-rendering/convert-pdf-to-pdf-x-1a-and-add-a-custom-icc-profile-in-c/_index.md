@@ -192,7 +192,6 @@ Now run the conversion and write the PDF/X‑1A file to disk.
 
 다음 튜토리얼은 이 가이드에서 소개한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [PDF/X‑1A 변환 시 ICC 프로파일 설정 – 완전한 C# 가이드](/pdf/english/net/document-conversion/set-icc-profile-in-pdf-x-1a-conversion-complete-c-guide/)
 - [ICC 프로파일을 추가하고 PDF를 PDF/X‑4로 변환 – C# 가이드](/pdf/english/net/document-conversion/add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
