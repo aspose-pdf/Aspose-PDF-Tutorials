@@ -38,7 +38,6 @@ Aspose.PDF の .NET 向けドキュメント変換チュートリアルでは、
 | [Aspose.PDFでPDFをHTMLに保存 – ステップバイステップ C# ガイド](./save-pdf-as-html-with-aspose-pdf-step-by-step-c-guide/) Aspose.PDF for .NET を使用して、PDF を HTML に変換し保存する方法をステップバイステップで解説します。 |
 | [Aspose.PDFでPDFからHTMLを作成 – ステップバイステップ ガイド](./create-html-from-pdf-with-aspose-pdf-step-by-step-guide/) Aspose.PDF for .NET を使用して PDF を HTML に変換する方法をステップバイステップで学びます。 |  
 | [C#でPDFをHTMLに変換 – シンプルなステップバイステップガイド](./convert-pdf-to-html-in-c-simple-step-by-step-guide/) Aspose.PDF for .NET を使用して C# で PDF を HTML に変換する方法をステップバイステップで解説します。 |  
-| [C#でPDFをHTMLに変換 – Aspose 完全ガイド](./convert-pdf-to-html-in-c-complete-guide-with-aspose/) Aspose.PDF for .NET を使用して、C#で PDF を HTML に変換する方法をステップバイステップで解説します。 |
 | [PDFからPDFAへ](./pdf-to-pdfa/) このステップバイステップのチュートリアルで、Aspose.PDF for .NET を使用して PDF ファイルを PDF/A 形式に変換する方法を学習します。 |  
 | [PDFからPDFA3bへ](./pdf-to-pdfa3b/) このステップバイステップ ガイドでは、Aspose.PDF for .NET を使用して PDF ファイルを PDF/A-3B 形式に簡単に変換する方法を学習します。 |  
 | [PDFからPNGへのフォントヒント](./pdf-to-png-font-hinting/) Aspose.PDF for .NET を使用して、フォントヒント付きの PDF を PNG に変換する方法を簡単なステップバイステップ ガイドで学習します。 |  

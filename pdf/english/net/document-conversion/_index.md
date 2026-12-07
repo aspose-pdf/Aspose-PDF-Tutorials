@@ -137,7 +137,6 @@ htmlDoc.Save("output.pdf");
 | [How to use Aspose to convert PDF to PDF/X‑1A with ICC](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) | Learn how to convert PDF to PDF/X‑1A with ICC profiles using Aspose.PDF for .NET in this step‑by‑step guide. |
 | [PDFA To PDF](./pdfa-to-pdf/) | Learn how to convert PDF/A to PDF using Aspose.PDF for .NET in this comprehensive, step-by-step guide. |  
 | [PDF To DOC](./pdf-to-doc/) | Learn how to convert PDF to DOC using Aspose.PDF for .NET in this comprehensive guide. Step-by-step instructions and tips included.  |  
-| [Convert PDF to HTML in C# – Complete Guide with Aspose](./convert-pdf-to-html-in-c-complete-guide-with-aspose/) | Learn how to convert PDF files to HTML using C# and Aspose.PDF for .NET in this comprehensive step-by-step guide. |  
 | [PDF To PDFA](./pdf-to-pdfa/) | Learn how to convert PDF files to PDF/A format using Aspose.PDF for .NET with this step-by-step tutorial. |  
 | [pdf to png tutorial – Convert PDF pages to PNG in C#](./pdf-to-png-tutorial-convert-pdf-pages-to-png-in-c/) | Learn how to convert PDF pages to PNG images using Aspose.PDF for .NET in C# with this step‑by‑step guide. |
 | [XML To PDFSet Image Path](./xml-to-pdfset-image-path/) | Learn how to effortlessly convert XML to PDF using Aspose.PDF for .NET. This detailed guide walks you through the process step by step, from setup to completion. |  

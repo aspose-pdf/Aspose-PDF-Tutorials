@@ -37,7 +37,6 @@ Du lär dig hur du anger konverteringsinställningar, extraherar text och bilder
 | [PDF till EPUB](./pdf-to-epub/) | Lär dig hur du konverterar PDF till EPUB med Aspose.PDF för .NET i den här steg-för-steg-handledningen. Perfekt för utvecklare och innehållsskapare. |
 | [PDF till HTML](./pdf-to-html/) | Lär dig hur du konverterar PDF till HTML med Aspose.PDF för .NET med den här steg-för-steg-guiden. Perfekt för utvecklare och innehållsskapare. |
 | [Skapa HTML från PDF med Aspose.PDF – Steg‑för‑steg‑guide](./create-html-from-pdf-with-aspose-pdf-step-by-step-guide/) | Lär dig hur du konverterar PDF till HTML med Aspose.PDF för .NET i en detaljerad steg‑för‑steg‑guide. |
-| [Konvertera PDF till HTML i C# – Komplett guide med Aspose](./convert-pdf-to-html-in-c-complete-guide-with-aspose/) | Lär dig hur du konverterar PDF till HTML i C# med Aspose.PDF för .NET i en komplett steg‑för‑steg‑guide. |
 | [PDF till PDFA3b](./pdf-to-pdfa3b/) | Lär dig att konvertera PDF-filer till PDF/A-3B-format utan problem med Aspose.PDF för .NET i den här steg-för-steg-guiden. |
 | [Konvertera PDF till PDF/X‑1A i C# – Komplett steg‑för‑steg‑guide](./convert-pdf-to-pdf-x-1a-in-c-complete-step-by-step-guide/) | Lär dig hur du konverterar PDF till PDF/X‑1A med Aspose.PDF för .NET i en komplett steg‑för‑steg‑guide. |
 | [PDF-formatkonverteringshandledning – Konvertera PDF till PDF/X-4 i C#](./pdf-format-conversion-tutorial-convert-pdf-to-pdf-x-4-in-c/) | Lär dig hur du konverterar PDF till PDF/X-4 med Aspose.PDF för .NET i C# i en enkel steg-för-steg-guide. |
