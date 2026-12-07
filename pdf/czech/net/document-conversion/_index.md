@@ -82,7 +82,6 @@ Naučíte se, jak nastavit převod, extrahovat text a obrázky, zachovat původn
 | [Jak nastavit ICC v konverzi Aspose PDF – Kompletní průvodce](./how-to-set-icc-in-aspose-pdf-conversion-complete-guide/) | Naučte se, jak nastavit ICC při konverzi PDF pomocí Aspose.PDF pro .NET v tomto kompletním průvodci. |  
 | [Aspose PDF konverze v C# – krok za krokem](./aspose-pdf-conversion-in-c-step-by-step-guide/) | Naučte se, jak provést konverzi PDF v C# pomocí Aspose.PDF krok za krokem. |
 | [Nastavení ICC profilu při převodu Wordu do PDF – Kompletní průvodce C#](./set-icc-profile-when-converting-word-to-pdf-complete-c-guide/) | Naučte se, jak nastavit ICC profil při převodu dokumentů Word do PDF pomocí Aspose.PDF pro .NET v tomto podrobném průvodci C#. |  
-| [Uložit dokument jako HTML – Kompletní průvodce C# pro export Word do HTML](./save-document-as-html-complete-c-guide-to-export-word-to-htm/) | Naučte se, jak pomocí Aspose.PDF pro .NET uložit dokument Word jako HTML v podrobném průvodci pro C#. |  
 | [Jak použít Aspose k převodu PDF na PDF/X‑1A s ICC](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) | Naučte se převádět PDF na PDF/X‑1A s ICC pomocí Aspose.PDF pro .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}

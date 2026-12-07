@@ -37,7 +37,6 @@
 | [PDF 转 DOC](./pdf-to-doc/) | 在本指南中学习如何使用 Aspose.PDF for .NET 将 PDF 转换为 DOC。其中包含分步说明和技巧。|  
 | [PDF转EPUB](./pdf-to-epub/) | 在本分步教程中学习如何使用 Aspose.PDF for .NET 将 PDF 转换为 EPUB。非常适合开发人员和内容创建者。|  
 | [PDF 转 HTML](./pdf-to-html/) | 学习如何使用 Aspose.PDF for .NET 将 PDF 转换为 HTML，本指南一步步讲解。非常适合开发人员和内容创作者。|  
-| [将文档保存为 HTML – 完整的 C# 指南将 Word 导出为 HTML](./save-document-as-html-complete-c-guide-to-export-word-to-htm/) | 通过本分步教程了解如何使用 Aspose.PDF for .NET 将 Word 文档导出为 HTML，提供完整的 C# 示例。|  
 | [PDF 转 PDFA](./pdf-to-pdfa/) 通过本分步教程了解如何使用 Aspose.PDF for .NET 将 PDF 文件转换为 PDF/A 格式。|  
 | [PDF 转 PDFA3b](./pdf-to-pdfa3b/) | 在本分步指南中学习如何使用 Aspose.PDF for .NET 轻松地将 PDF 文件转换为 PDF/A-3B 格式。|  
 | [PDF 转 PNG 字体提示](./pdf-to-png-font-hinting/) 通过简单的分步指南学习如何使用 Aspose.PDF for .NET 将 PDF 转换为带有字体提示的 PNG。|  

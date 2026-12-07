@@ -74,7 +74,6 @@ Imparerai come specificare le impostazioni di conversione, estrarre testo e imma
 | [Crea immagine PDF con Aspose.Pdf – Guida passo‑passo](./create-pdf-image-with-aspose-pdf-step-by-step-guide/) | Scopri come creare un'immagine PDF con Aspose.Pdf seguendo questa guida dettagliata passo passo. |
 | [Come convertire PDF con Aspose – Guida completa passo‑passo](./how-to-convert-pdf-with-aspose-complete-step-by-step-guide/) | Scopri come convertire PDF utilizzando Aspose con questa guida dettagliata passo‑passo. |
 
-| [Salva documento come HTML – Guida completa C# per esportare Word in HTML](./save-document-as-html-complete-c-guide-to-export-word-to-htm/) | Scopri come salvare un documento Word come HTML usando Aspose.PDF per .NET con una guida passo passo in C#. |
 | [Imposta profilo ICC durante la conversione da Word a PDF – Guida completa C#](./set-icc-profile-when-converting-word-to-pdf-complete-c-guide/) | Scopri come impostare il profilo ICC durante la conversione da Word a PDF utilizzando Aspose.PDF per .NET con una guida completa in C#. |
 | [Aggiungi profilo ICC e converti PDF in PDF/X‑4 – Guida C#](./add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/) | Scopri come aggiungere un profilo ICC a un PDF e convertirlo in PDF/X‑4 usando Aspose.PDF per .NET con C#. |
 | [Come salvare PDF con Aspose – Guida completa alla conversione C#](./how-to-save-pdf-with-aspose-complete-c-conversion-guide/) | Scopri come salvare PDF utilizzando Aspose.PDF per .NET con questa guida completa passo passo in C#. |
