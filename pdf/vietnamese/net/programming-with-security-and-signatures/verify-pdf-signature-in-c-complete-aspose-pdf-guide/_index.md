@@ -221,7 +221,6 @@ Dưới đây là một ứng dụng console tự chứa mà bạn có thể sao
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách xác thực PDF – Xác thực chữ ký PDF với Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [xác thực chữ ký pdf trong C# – Hướng dẫn đầy đủ để xác thực chữ ký số PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Xác thực chữ ký số](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

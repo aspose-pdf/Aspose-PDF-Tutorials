@@ -237,7 +237,6 @@ foreach (var name in allNames)
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하도록 돕습니다.
 
-- [PDF 검증 방법 – Aspose로 PDF 서명 검증](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [C#에서 PDF 서명 검증 – 디지털 서명 PDF 검증 완전 가이드](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf .NET 디지털 서명 검증](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

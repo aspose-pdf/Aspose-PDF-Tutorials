@@ -240,7 +240,6 @@ foreach (var name in allNames)
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर में महारत हासिल करने और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [PDF कैसे सत्यापित करें – Aspose के साथ PDF हस्ताक्षर सत्यापित करें](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [C# में PDF हस्ताक्षर सत्यापित करें – डिजिटल सिग्नेचर PDF सत्यापित करने के लिए पूर्ण गाइड](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose PDF .NET डिजिटल सिग्नेचर सत्यापित करें](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

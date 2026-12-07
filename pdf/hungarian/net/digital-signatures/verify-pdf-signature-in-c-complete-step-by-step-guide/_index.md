@@ -241,7 +241,6 @@ Kísérletezz több aláírással, időbélyeg ellenőrzéssel vagy egyedi CA sz
 
 A következő oktatóanyagok szorosan kapcsolódnak a jelen útmutatóban bemutatott technikákhoz, és további API funkciók elsajátítását, valamint alternatív megvalósítási megközelítéseket kínálnak saját projektjeidhez.
 
-- [Hogyan ellenőrizzük a PDF‑et – PDF aláírás validálása Aspose‑szal](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [PDF aláírás ellenőrzése C#‑ban – Teljes útmutató a digitális aláírás PDF validálásához](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Digitális aláírás ellenőrzése](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

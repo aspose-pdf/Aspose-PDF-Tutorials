@@ -253,7 +253,6 @@ Press any key to exit...
 
 以下教程涵盖了与本指南密切相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均包含完整的可运行代码示例和逐步解释。
 
-- [How to Verify PDF – Validate PDF Signature with Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 

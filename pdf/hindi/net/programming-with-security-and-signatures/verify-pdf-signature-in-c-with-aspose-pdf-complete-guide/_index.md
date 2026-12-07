@@ -257,7 +257,6 @@ Signature compromised
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [PDF कैसे सत्यापित करें – Aspose के साथ PDF हस्ताक्षर वैलिडेट करें](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [C# में PDF हस्ताक्षर सत्यापित करें – डिजिटल सिग्नेचर PDF वैलिडेट करने का पूर्ण गाइड](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net डिजिटल हस्ताक्षर सत्यापित करें](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 

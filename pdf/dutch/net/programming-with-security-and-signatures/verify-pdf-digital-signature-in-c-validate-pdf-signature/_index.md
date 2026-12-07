@@ -229,7 +229,6 @@ Veel programmeerplezier, en houd je PDF’s betrouwbaar!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF te verifiëren – PDF-handtekening valideren met Aspose](/pdf/english/net/digital-signatures/how-to-verify-pdf-validate-pdf-signature-with-aspose/)
 - [PDF-handtekening verifiëren in C# – Complete gids om digitale PDF-handtekening te valideren](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose PDF .NET digitale handtekening verifiëren](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 
