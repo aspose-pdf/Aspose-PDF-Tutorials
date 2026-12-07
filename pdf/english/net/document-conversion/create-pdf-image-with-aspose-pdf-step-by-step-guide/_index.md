@@ -43,7 +43,7 @@ We'll use the Aspose.Pdf library because it handles image streams, rectangle mat
 
 Before we dive in, make sure you have:
 
-* .NET 6.0 SDK or later (the code works with .NET Core and .NET Framework 4.7+)
+* A .NET development environment (Visual Studio or the `dotnet` CLI).
 * A valid Aspose.Pdf for .NET license (you can start with a free evaluation key)
 * A JPEG image you want to manipulate (place it in a folder you can reference)
 * Visual Studio 2022, VS Code, or any IDE you prefer
@@ -180,7 +180,7 @@ Running the program produces `cropped.pdf` in `C:\Images`. Open it with any PDF 
 | Issue | Why it Happens | How to Fix |
 |-------|----------------|------------|
 | **Image appears blank** | The source rectangle exceeds the image dimensions. | Verify `srcRect` values are within the JPEG’s width/height (use `ImageInfo` from Aspose to read size). |
-| **PDF is huge** | Uncompressed images inflate file size. | Call `doc.Compress();` before saving, or set `doc.Compression = CompressionType.Zip;`. |
+| **PDF is huge** | Uncompressed images inflate file size. | Use optimization options to compress images: <br>`var opt = new Aspose.Pdf.Optimization.OptimizationOptions();`<br>`opt.ImageCompressionOptions.CompressImages = true;`<br>`doc.OptimizeResources(opt);` |
 | **Coordinates seem upside‑down** | PDF uses bottom‑left origin, while many image tools use top‑left. | Swap the Y‑coordinates or use `srcRect = new Rectangle(0, imgHeight - 400, 400, imgHeight);`. |
 | **License exception** | Using the evaluation version may add a watermark. | Apply a license file: `License lic = new License(); lic.SetLicense("Aspose.Pdf.lic");`. |
 
