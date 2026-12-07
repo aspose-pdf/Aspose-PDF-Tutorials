@@ -221,7 +221,6 @@ Signature 0 compromised: False
 
 - [Aspose.PDF .NET का उपयोग करके PDF हस्ताक्षर जानकारी निकालने का तरीका: एक चरण-दर-चरण गाइड](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [PDF में हस्ताक्षरों की जाँच – Aspose.PDF के साथ C# में हस्ताक्षर सूचीबद्ध करने का तरीका](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-- [C# में PDF हस्ताक्षर को सत्यापित करने का तरीका – पूर्ण चरण-दर-चरण गाइड](/pdf/english/net/digital-signatures/how-to-verify-pdf-signature-in-c-complete-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
