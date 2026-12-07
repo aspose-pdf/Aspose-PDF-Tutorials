@@ -69,7 +69,6 @@
 | [إنشاء PDF من JPG في C# – دليل كامل مع القص وإضافة صفحات جديدة](./create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/) |تعلم كيفية تحويل صور JPG إلى ملفات PDF باستخدام C# مع قص الصور وإنشاء صفحات جديدة في دليل خطوة بخطوة. |
 | [كيفية تحويل PDF إلى PDF/X‑4 باستخدام C# و Aspose PDF](./how-to-convert-pdf-to-pdf-x-4-in-c-with-aspose-pdf/) |تعرف على كيفية تحويل ملفات PDF إلى صيغة PDF/X‑4 باستخدام Aspose.PDF لـ .NET مع C# خطوة بخطوة. |
 | [دليل تحويل تنسيق PDF – تحويل PDF إلى PDF/X-4 باستخدام C#](./pdf-format-conversion-tutorial-convert-pdf-to-pdf-x-4-in-c/) |تعرف على كيفية تحويل ملفات PDF إلى صيغة PDF/X‑4 باستخدام Aspose.PDF لـ .NET في دليل خطوة بخطوة. |
-| [تحويل PDF إلى PDF/X‑1a – دليل خطوة بخطوة كامل](./convert-pdf-to-pdf-x-1a-full-step-by-step-guide/) |تعرف على كيفية تحويل ملفات PDF إلى صيغة PDF/X‑1a باستخدام Aspose.PDF لـ .NET في دليل شامل خطوة بخطوة. |
 | [تحويل PDF إلى 2.0 – دليل كامل لـ ASP.NET مع تسجيل الأخطاء](./convert-pdf-to-2-0-full-asp-net-guide-with-error-logging/) |تعلم كيفية تحويل ملفات PDF إلى الإصدار 2.0 باستخدام Aspose.PDF لـ .NET مع توثيق الأخطاء في دليل شامل. |
 | [إنشاء صورة PDF باستخدام Aspose.Pdf – دليل خطوة بخطوة](./create-pdf-image-with-aspose-pdf-step-by-step-guide/) |تعلم كيفية إنشاء صورة PDF باستخدام Aspose.PDF لـ .NET من خلال هذا الدليل خطوة بخطوة. |  
 | [كيفية تحويل PDF باستخدام Aspose – دليل شامل خطوة بخطوة](./how-to-convert-pdf-with-aspose-complete-step-by-step-guide/) |تعرف على كيفية تحويل ملفات PDF باستخدام Aspose خطوة بخطوة مع شرح مفصل وأمثلة برمجية. |
