@@ -80,7 +80,6 @@ Dönüştürme ayarlarını nasıl belirleyeceğinizi, metin ve görüntüleri n
 | [Aspose.Pdf ile PDF Görüntüsü Oluşturma – Adım Adım Kılavuz](./create-pdf-image-with-aspose-pdf-step-by-step-guide/) | Bu adım adım kılavuzla Aspose.Pdf kullanarak PDF görüntüsü oluşturmayı öğrenin. |
 | [PDF'yi C#'ta PDF/X‑4'e Dönüştür – Tam Kılavuz](./convert-pdf-to-pdf-x-4-with-aspose-pdf-complete-c-guide/) | Bu kapsamlı C# rehberi ile PDF dosyalarını PDF/X‑4 formatına nasıl dönüştüreceğinizi adım adım öğrenin. |
 | [PDF'yi C#'ta PDF/X‑1A'ye Dönüştür – Tam Kılavuz](./convert-pdf-to-pdf-x-1a-in-c-complete-step-by-step-guide/) | Aspose.PDF for .NET kullanarak PDF dosyalarını PDF/X‑1A formatına C# ile nasıl dönüştüreceğinizi adım adım öğrenin. |
-| [Aspose.PDF ile PDF'yi PDFX'e Dönüştür – Tam Kılavuz](./convert-pdf-to-pdfx-with-aspose-pdf-complete-guide/) | Bu adım adım kılavuzda Aspose.PDF for .NET kullanarak PDF'yi PDFX formatına nasıl dönüştüreceğinizi öğrenin. |
 | [PDF/X‑4'e Dönüştürme Öğreticisi – PDF Standardını Ayarlayın ve Aspose Kullanarak PDF Dönüştürün](./pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/) | Aspose.PDF for .NET ile PDF standardını ayarlayıp PDF'yi dönüştürmeyi adım adım öğrenin. |
 | [Aspose kullanarak PDF'yi ICC ile PDF/X‑1A'ya Dönüştürme](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) |  |
 | [ICC profili ekleyin ve PDF'yi PDF/X-1'e dönüştürün Aspose.Pdf ile](./how-to-embed-icc-profile-and-convert-pdf-to-pdf-x-1-with-asp/) | Aspose.Pdf kullanarak PDF dosyasına ICC profili ekleyip PDF/X-1 formatına dönüştürmeyi öğrenin. |
