@@ -86,7 +86,6 @@
 
 Узнайте, как извлечь имена цифровых подписей из PDF-файлов с помощью C# и Aspose.PDF.
 
-### [Как проверить подписи PDF в C# с помощью Aspose.PDF](./pdf-signature-tutorial-verify-pdf-signatures-in-c-with-aspos/)
 
 
 Подробное руководство по извлечению всех подписей из PDF‑документов с использованием Aspose.Pdf.
