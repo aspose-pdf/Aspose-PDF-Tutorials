@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-06
 description: Save PDF as HTML using Aspose.PDF in C#. Learn how to convert PDF to
-  HTML, skip raster images, and keep vector graphics as SVG for clean web output.
+  HTML and skip raster images for clean web output.
 draft: false
 keywords:
 - save pdf as html
@@ -12,7 +12,7 @@ keywords:
 - save pdf html
 language: en
 og_description: Save PDF as HTML in C# quickly. This guide shows how to convert PDF
-  to HTML, handle raster images, and export vectors as SVG.
+  to HTML and handle raster images.
 og_title: Save PDF as HTML with Aspose.PDF – Complete C# Tutorial
 tags:
 - Aspose.PDF
@@ -30,14 +30,14 @@ url: /net/document-conversion/save-pdf-as-html-with-aspose-pdf-step-by-step-c-gu
 
 Ever needed to **save PDF as HTML** but weren't sure which library would give you clean, web‑ready markup? You're not alone. Many developers wrestle with raster images bloating the output or lose vector quality when they simply dump a PDF into an HTML file.  
 
-In this guide we’ll walk through a complete, ready‑to‑run solution that **converts PDF to HTML** using Aspose.PDF for .NET. We'll skip embedding raster images, keep vector graphics as scalable SVG, and end up with a tidy HTML page you can drop straight into any website.  
+In this guide we’ll walk through a complete, ready‑to‑run solution that **converts PDF to HTML** using Aspose.PDF for .NET. We'll skip embedding raster images and end up with a tidy HTML page you can drop straight into any website.  
 
-By the end of this tutorial you’ll know exactly how to **save PDF as HTML**, why each option matters, and how to adapt the code for edge cases like password‑protected PDFs or custom CSS styling.
+By the end of this tutorial you’ll know exactly how to **save PDF as HTML**, why each option matters, and how to adapt the code for edge cases like password‑protected PDFs.
 
 ## Prerequisites – What You Need Before You Start
 
-- **.NET 6+** (or .NET Framework 4.7.2+). The code compiles with any recent SDK.
-- **Aspose.PDF for .NET** NuGet package (version 23.9 or newer). Install it with `dotnet add package Aspose.PDF`.
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
+- **Aspose.PDF for .NET** NuGet package (the latest version). Install it with `dotnet add package Aspose.PDF`.
 - A sample PDF named `input.pdf` placed in a folder you control (e.g., `C:\Docs\`).
 - Basic familiarity with C# and Visual Studio (or VS Code). No special PDF knowledge required.
 
@@ -45,12 +45,11 @@ By the end of this tutorial you’ll know exactly how to **save PDF as HTML**, w
 
 ## Save PDF as HTML – Core Concepts
 
-Before diving into code, let’s clarify the two main concepts that make this conversion reliable:
+Before diving into code, let’s clarify the main concept that makes this conversion reliable:
 
-1. **RasterImagesSavingMode** – Controls how bitmap images (JPEG, PNG) are treated. Setting it to `Skip` prevents these images from being embedded directly into the HTML, keeping the file size small. You can later serve the images from a CDN if needed.
-2. **VectorGraphicsSavingMode** – Determines how vector shapes (lines, curves) are exported. Using `AsSvg` preserves their scalability and ensures the HTML looks crisp on any screen resolution.
+1. **RasterImagesSavingMode** – Controls how bitmap images (JPEG, PNG) are treated. Setting it to `DontSave` prevents these images from being embedded directly into the HTML, keeping the file size small. You can later serve the images from a CDN if needed.
 
-Understanding *why* we pick these settings helps you decide whether to change them later (e.g., embed raster images for offline use).  
+Understanding *why* we pick this setting helps you decide whether to change it later (e.g., embed raster images for offline use).  
 
 Now, let’s see the code in action.
 
@@ -60,7 +59,6 @@ The first step is simply loading the PDF you want to transform. Aspose.PDF’s `
 
 ```csharp
 using Aspose.Pdf;
-using Aspose.Pdf.HtmlSaveOptions;
 
 // Replace with the path to your PDF file
 string inputPath = @"C:\Docs\input.pdf";
@@ -73,23 +71,17 @@ using var pdfDocument = new Document(inputPath);
 
 ## Step 2 – Configure HTML Save Options
 
-Here we create an `HtmlSaveOptions` instance and tweak the raster and vector handling. This is the heart of the **convert pdf to html** process.
+Here we create an `HtmlSaveOptions` instance and tweak the raster handling. This is the heart of the **convert pdf to html** process.
 
 ```csharp
 var htmlSaveOptions = new HtmlSaveOptions
 {
     // Skip embedding raster images – reduces HTML size dramatically
-    RasterImagesSavingMode = HtmlSaveOptions.RasterImagesSavingModes.Skip,
-
-    // Preserve vector graphics as SVG for scalability on retina displays
-    VectorGraphicsSavingMode = HtmlSaveOptions.VectorGraphicsSavingModes.AsSvg,
-
-    // Optional: set a custom CSS file to keep styles separate (makes the HTML cleaner)
-    // CssFileName = "styles.css"
+    RasterImagesSavingMode = HtmlSaveOptions.RasterImagesSavingModes.DontSave
 };
 ```
 
-> **Edge case:** If your PDF contains many raster images and you *do* need them inline, change `Skip` to `EmbedAll`. The HTML will grow, but you’ll have a self‑contained file.
+> **Edge case:** If your PDF contains many raster images and you *do* need them inline, change `DontSave` to `HtmlSaveOptions.RasterImagesSavingModes.AsPngImagesEmbeddedIntoSvg`. The HTML will grow, but raster images will be embedded as Base64 strings inside SVG wrappers.
 
 ## Step 3 – Save the PDF as an HTML File
 
@@ -109,9 +101,8 @@ When the method completes, you’ll find `output.html` alongside a folder named 
 
 Open `output.html` in any browser. You should see:
 
-- Clean, semantic HTML elements (`<div>`, `<p>`, `<svg>`).
-- No embedded base64 raster images (thanks to `Skip`).
-- Vector graphics rendered sharply as SVG.
+- Clean, semantic HTML elements (`<div>`, `<p>`).
+- No embedded base64 raster images (thanks to `DontSave`).
 - Text preserved with proper Unicode encoding.
 
 If you inspect the HTML source, you’ll notice Aspose adds minimal inline styles, keeping the markup lightweight—perfect for SEO‑friendly pages.
@@ -131,17 +122,14 @@ Console.WriteLine("HTML snippet:");
 Console.WriteLine(htmlSnippet);
 ```
 
-If the snippet contains `<svg` tags and no `<img src="data:` base64 strings, you’ve successfully **saved PDF as HTML** with raster images skipped.
+If the snippet contains no `<img src="data:` base64 strings, you’ve successfully **saved PDF as HTML** with raster images skipped.
 
 ## Common Variations & How to Tweak the Process
 
 | Scenario | What to Change | Why |
 |----------|----------------|-----|
-| **Include raster images** | `RasterImagesSavingMode = HtmlSaveOptions.RasterImagesSavingModes.EmbedAll` | Generates a single self‑contained HTML file. |
-| **Custom CSS styling** | Set `CssFileName` and optionally `ExternalResourcesSavingMode` | Keeps HTML clean and lets you apply site‑wide styles. |
-| **Password‑protected PDF** | `new Document(inputPath, new LoadOptions { Password = "secret" })` | Allows decryption before conversion. |
-| **Limit pages** | `htmlSaveOptions.PageIndex = 0; htmlSaveOptions.PageCount = 2;` | Converts only the first two pages, useful for previews. |
-| **Change output encoding** | `htmlSaveOptions.Encoding = System.Text.Encoding.UTF8` | Ensures proper character rendering for non‑Latin scripts. |
+| **Include raster images** | `RasterImagesSavingMode = HtmlSaveOptions.RasterImagesSavingModes.AsPngImagesEmbeddedIntoSvg` | Embeds raster images as Base64 strings inside SVG wrappers. |
+| **Password‑protected PDF** | `new Document(inputPath, "secret")` | Allows decryption before conversion. |
 
 ## Full Working Example – One‑File Solution
 
@@ -151,7 +139,6 @@ Below is the complete, copy‑paste‑ready program that incorporates all steps,
 using System;
 using System.IO;
 using Aspose.Pdf;
-using Aspose.Pdf.HtmlSaveOptions;
 
 class Program
 {
@@ -169,14 +156,7 @@ class Program
         var htmlSaveOptions = new HtmlSaveOptions
         {
             // Skip embedding raster images – keeps HTML lean
-            RasterImagesSavingMode = HtmlSaveOptions.RasterImagesSavingModes.Skip,
-
-            // Export vectors as SVG for crisp scaling
-            VectorGraphicsSavingMode = HtmlSaveOptions.VectorGraphicsSavingModes.AsSvg,
-
-            // Optional: external CSS (uncomment if you have a stylesheet)
-            // CssFileName = "styles.css",
-            // ExternalResourcesSavingMode = HtmlSaveOptions.ExternalResourcesSavingModes.SaveExternalResources
+            RasterImagesSavingMode = HtmlSaveOptions.RasterImagesSavingModes.DontSave
         };
 
         // ---------------------------------------------------------
@@ -207,21 +187,18 @@ Run this program (`dotnet run` if you’re using the .NET CLI) and you’ll have
 
 ## Frequently Asked Questions
 
-**Q: Does this work with PDFs that contain forms?**  
-A: Yes. Aspose.PDF will render form fields as static HTML elements. If you need interactive forms, additional scripting is required—outside the scope of a simple **save pdf html** operation.
-
 **Q: What if I need the HTML to be fully self‑contained?**  
-A: Switch `RasterImagesSavingMode` to `EmbedAll` and set `ExternalResourcesSavingMode` to `EmbedAll`. The output will include base64‑encoded images, making the file larger but portable.
+A: Set `RasterImagesSavingMode` to `HtmlSaveOptions.RasterImagesSavingModes.AsPngImagesEmbeddedIntoSvg`. This embeds raster images as Base64 strings inside SVG wrappers, producing a single HTML file that contains all image data.
 
 **Q: Can I convert multiple PDFs in a batch?**  
 A: Absolutely. Wrap the above logic in a `foreach (var file in Directory.GetFiles(folder, "*.pdf"))` loop and adjust the output path accordingly.
 
 **Q: How does this compare to open‑source alternatives like PDF.js?**  
-A: Aspose.PDF gives you server‑side conversion with fine‑grained control (raster vs. vector handling). PDF.js is client‑side rendering only; it doesn’t produce static HTML files.
+A: Aspose.PDF gives you server‑side conversion with fine‑grained control (raster handling). PDF.js is client‑side rendering only; it doesn’t produce static HTML files.
 
 ## Conclusion
 
-We’ve just walked through a complete, production‑ready way to **save PDF as HTML** using Aspose.PDF for .NET. By configuring `RasterImagesSavingMode` and `VectorGraphicsSavingMode` we achieved a lightweight, SVG‑rich HTML output that’s perfect for modern web pages.  
+We’ve just walked through a complete, production‑ready way to **save PDF as HTML** using Aspose.PDF for .NET. By configuring `RasterImagesSavingMode` we achieved a lightweight HTML output that’s perfect for modern web pages.  
 
 Feel free to experiment: embed raster images, add custom CSS, or integrate this snippet into a larger document‑processing pipeline. If you’re interested in further topics, check out our tutorials on **convert pdf to html** with Java, or learn how to **aspose pdf to html** in a cloud‑function environment.
 
