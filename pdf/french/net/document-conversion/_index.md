@@ -88,7 +88,6 @@ Vous apprendrez à définir les paramètres de conversion, à extraire du texte 
 | [Comment définir l'ICC dans la conversion PDF Aspose – Guide complet](./how-to-set-icc-in-aspose-pdf-conversion-complete-guide/) | Apprenez à configurer le profil ICC lors de la conversion PDF avec Aspose.PDF pour .NET grâce à ce guide complet étape par étape. |
 | [Enregistrer le document au format HTML – Guide complet C# pour exporter Word en HTML](./save-document-as-html-complete-c-guide-to-export-word-to-htm/) | Apprenez à enregistrer un document Word au format HTML avec Aspose.PDF pour .NET grâce à ce guide complet étape par étape. |
 | [Comment utiliser Aspose pour convertir un PDF en PDF/X‑1A avec ICC](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) | Apprenez à convertir un PDF en PDF/X‑1A en utilisant un profil ICC avec Aspose.PDF pour .NET. |
-| [Charger un document PDF C# – Convertir en PDF/X‑4 – Guide étape par étape](./load-pdf-document-c-convert-to-pdf-x-4-step-by-step-guide/) | Apprenez à charger un PDF en C# et à le convertir au format PDF/X‑4 avec Aspose.PDF pour .NET, étape par étape. |  
 | [Comment enregistrer un PDF avec Aspose – Guide complet de conversion C#](./how-to-save-pdf-with-aspose-complete-c-conversion-guide/) | Apprenez à enregistrer un PDF avec Aspose en C# grâce à ce guide complet étape par étape. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
