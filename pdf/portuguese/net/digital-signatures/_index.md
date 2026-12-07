@@ -120,7 +120,6 @@ Aprenda passo a passo como assinar PDFs em C# usando Aspose.PDF, cobrindo criaç
 ### [Como assinar PDF usando certificado – Guia completo em C#](./how-to-sign-pdf-using-certificate-complete-c-guide/)
 Aprenda a assinar PDFs com certificados digitais usando Aspose.PDF para .NET em C# passo a passo.
 
-### [Como assinar PDF em C# – Guia completo com Aspose](./how-to-sign-pdf-in-c-complete-guide-with-aspose/)
 Aprenda a assinar PDFs em C# usando Aspose.PDF, passo a passo, com exemplos de código completos.
 
 Aprenda a validar assinaturas de PDF e listar todas as assinaturas presentes usando Aspose.PDF para .NET.
