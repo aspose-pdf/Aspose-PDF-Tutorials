@@ -81,7 +81,6 @@ Sie lernen, wie Sie Konvertierungseinstellungen festlegen, Text und Bilder extra
 | [PDF mit Aspose speichern – Vollständiger C#-Konvertierungsleitfaden](./how-to-save-pdf-with-aspose-complete-c-conversion-guide/) | Erfahren Sie, wie Sie PDFs mit Aspose in C# speichern und konvertieren – Schritt‑für‑Schritt‑Anleitung. |
 | [PDF-Dokument speichern – Ellipse hinzufügen & DOCX in PDF konvertieren](./save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET ein PDF-Dokument speichern, eine Ellipse hinzufügen und ein DOCX in PDF konvertieren. |
 | [DOCX in PDF konvertieren in C# – Vollständige Schritt‑für‑Schritt‑Anleitung](./convert-docx-to-pdf-in-c-complete-step-by-step-guide/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET DOCX-Dateien in PDF konvertieren – vollständige Schritt‑für‑Schritt‑Anleitung in C#. |
-| [Dokument als HTML speichern – Vollständige C#‑Anleitung zum Exportieren von Word nach HTML](./save-document-as-html-complete-c-guide-to-export-word-to-htm/) | Erfahren Sie in dieser Schritt‑für‑Schritt‑Anleitung, wie Sie mit Aspose.PDF für .NET ein Word‑Dokument als HTML speichern. |
 | [PDF zu PDF/X‑1A mit ICC konvertieren](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDF‑Dateien in das PDF/X‑1A‑Format mit ICC‑Profil konvertieren. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}

@@ -82,7 +82,6 @@
 | [Конвертировать DOCX в PDF на C# – Полное пошаговое руководство](./convert-docx-to-pdf-in-c-complete-step-by-step-guide/) | Узнайте, как конвертировать файлы DOCX в PDF с помощью Aspose.PDF для .NET в этом полном пошаговом руководстве на C#. |
 | [Сохранить документ PDF – Как добавить эллипс и конвертировать DOCX в PDF](./save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/) | Узнайте, как добавить эллипс в PDF‑документ и конвертировать DOCX в PDF с помощью Aspose.PDF для .NET. |
 | [Установить ICC профиль при конвертации Word в PDF – Полное руководство на C#](./set-icc-profile-when-converting-word-to-pdf-complete-c-guide/) | Узнайте, как установить ICC профиль при конвертации Word в PDF с помощью Aspose.PDF для .NET в этом пошаговом руководстве. |
-| [Сохранить документ как HTML – Полное руководство на C# по экспорту Word в HTML](./save-document-as-html-complete-c-guide-to-export-word-to-htm/) | Узнайте, как сохранить документ Word в HTML с помощью Aspose.PDF для .NET, используя полное пошаговое руководство на C#. |
 | [Как использовать Aspose для конвертации PDF в PDF/X‑1A с ICC](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) | Узнайте, как конвертировать PDF в PDF/X‑1A с использованием ICC профиля с помощью Aspose.PDF для .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
