@@ -34,7 +34,6 @@ Panduan langkah demi langkah untuk mengekstrak tanda tangan digital dari file PD
 
 
 
-### [Cara Memverifikasi Tanda Tangan PDF di C# – Panduan Lengkap Langkah demi Langkah](./how-to-verify-pdf-signature-in-c-complete-step-by-step-guide/)
 Panduan langkah demi langkah untuk memverifikasi tanda tangan digital pada file PDF menggunakan C# dan Aspose.PDF.
 Panduan langkah demi langkah untuk memvalidasi tanda tangan digital PDF menggunakan C# dan Aspose.PDF, memastikan integritas dokumen.
 ### [Menambahkan Tanda Tangan Digital PDF di C# – Panduan Lengkap](./add-digital-signature-pdf-in-c-complete-guide/)

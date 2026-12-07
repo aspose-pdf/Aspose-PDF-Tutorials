@@ -52,7 +52,6 @@ C# kullanarak PDF dosyalarındaki dijital imzaları nasıl doğrulayacağınız�
 
 C# kullanarak PDF dosyalarındaki dijital imzaları tam olarak doğrulamanın adım adım rehberi.
 
-### [C# ile PDF İmzasını Doğrulama – Tam Adım‑Adım Kılavuz](./how-to-verify-pdf-signature-in-c-complete-step-by-step-guide/)
 C# kullanarak PDF dosyalarındaki dijital imzaları adım adım nasıl doğrulayacağınızı öğrenin.
 
 ### [Aspose.PDF .NET ile PDF İmzalama ve Doğrulamada Ustalaşın](./mastering-aspose-pdf-net-sign-verify-smart-card-certificates/)
