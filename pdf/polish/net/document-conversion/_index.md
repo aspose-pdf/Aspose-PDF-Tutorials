@@ -77,7 +77,6 @@ Dowiesz się, jak określać ustawienia konwersji, wyodrębniać tekst i obrazy,
 
 
 
-| [Ustaw profil ICC podczas konwersji Word do PDF – Kompletny przewodnik C#](./set-icc-profile-when-converting-word-to-pdf-complete-c-guide/) | Dowiedz się, jak ustawić profil ICC przy konwersji dokumentów Word do PDF przy użyciu Aspose.PDF dla .NET w pełnym przewodniku C#. |
 | [Konwertuj docx do pdf w C# – Kompletny przewodnik krok po kroku](./convert-docx-to-pdf-in-c-complete-step-by-step-guide/) | Dowiedz się, jak konwertować pliki DOCX do PDF w C# przy użyciu Aspose.PDF dla .NET w tym kompletnym przewodniku krok po kroku. |  
 | [Dodaj profil ICC i konwertuj PDF do PDF/X‑4 – przewodnik C#](./add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/) | Dowiedz się, jak dodać profil ICC i konwertować PDF do PDF/X‑4 w C# przy użyciu Aspose.PDF. |
 | [Zapisz PDF jako HTML – Zachowaj wektory i wyłącz rasteryzację](./save-pdf-as-html-keep-vectors-disable-rasterization/) | Dowiedz się, jak zapisać PDF jako HTML zachowując wektory i wyłączając rasteryzację przy użyciu Aspose.PDF dla .NET. |

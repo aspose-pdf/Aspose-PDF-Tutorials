@@ -79,7 +79,6 @@
 | [Αποθήκευση εγγράφου PDF – Πώς να προσθέσετε έλλειψη & να μετατρέψετε DOCX σε PDF](./save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/) | Μάθετε πώς να αποθηκεύσετε ένα PDF, να προσθέσετε έλλειψη και να μετατρέψετε DOCX σε PDF χρησιμοποιώντας Aspose.PDF για .NET. |
 | [Πώς να ορίσετε ICC στη μετατροπή Aspose PDF – Πλήρης Οδηγός](./how-to-set-icc-in-aspose-pdf-conversion-complete-guide/) | Μάθετε πώς να ορίσετε το προφίλ χρωμάτων ICC κατά τη μετατροπή PDF με το Aspose.PDF για .NET σε αυτόν τον πλήρη οδηγό. |
 | [Μετατροπή Aspose PDF σε C# – Οδηγός βήμα‑βήμα](./aspose-pdf-conversion-in-c-step-by-step-guide/) | Μάθετε πώς να μετατρέπετε έγγραφα PDF χρησιμοποιώντας Aspose.PDF για .NET σε C# με αυτόν τον αναλυτικό οδηγό βήμα‑βήμα. |  
-| [Ορισμός προφίλ ICC κατά τη μετατροπή Word σε PDF – Πλήρης οδηγός C#](./set-icc-profile-when-converting-word-to-pdf-complete-c-guide/) | Μάθετε πώς να ορίσετε προφίλ ICC κατά τη μετατροπή αρχείων Word σε PDF με το Aspose.PDF για .NET σε αυτόν τον πλήρη οδηγό C#. |
 | [Πώς να χρησιμοποιήσετε το Aspose για μετατροπή PDF σε PDF/X‑1A με ICC](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) | Μάθετε πώς να μετατρέψετε PDF σε PDF/X‑1A με προφίλ ICC χρησιμοποιώντας το Aspose.PDF για .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
