@@ -70,7 +70,6 @@ Hướng dẫn chi tiết cách xác thực chữ ký số PDF bằng C# với A
 
 Hướng dẫn toàn diện để xác thực chữ ký số PDF trong C# bằng Aspose.PDF, bao gồm cài đặt, triển khai và kiểm tra tính toàn vẹn.
 Hướng dẫn chi tiết cách kiểm tra chữ ký số trong tài liệu PDF bằng Aspose.PDF, bao gồm các bước thiết lập và xác thực.
-### [Xác minh chữ ký PDF trong C# – Hướng dẫn chi tiết từng bước](./verify-pdf-signature-in-c-complete-step-by-step-guide/)
 Hướng dẫn chi tiết từng bước để xác minh chữ ký PDF trong C# bằng Aspose.PDF, bao gồm cài đặt và kiểm tra tính toàn vẹn.
 Hướng dẫn chi tiết cách lấy các chữ ký từ tệp PDF bằng C# và Aspose.PDF.
 
