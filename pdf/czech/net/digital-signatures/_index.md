@@ -107,7 +107,6 @@ Naučte se, jak v C# pomocí Aspose.PDF podepsat PDF soubor a vložit do něj ob
 ### [Ověření podpisu PDF a přidání Batesova číslování – Kompletní průvodce v C#](./verify-pdf-signature-and-add-bates-numbering-complete-c-guid/)
 Naučte se, jak ověřit digitální podpis PDF a přidat Batesovo číslování pomocí Aspose.PDF v C#.
 
-### [Jak podepsat PDF v C# – Kompletní průvodce přidáváním digitálních podpisů](./how-to-sign-pdf-in-c-complete-guide-for-adding-digital-signa/)
 
 ### [Jak získat podpisy z dokumentu Word v C#](./how-to-get-signatures-from-a-word-document-in-c/)
 
