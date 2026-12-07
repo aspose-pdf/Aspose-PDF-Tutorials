@@ -39,7 +39,7 @@ In this tutorial we’ll walk through a complete, ready‑to‑run solution that
 - Add additional pages to the same document, letting you build multi‑page PDFs from many images.  
 - Save the final file and verify the output.  
 
-**Prerequisites:** .NET 6+ (or .NET Framework 4.6+), Visual Studio 2022 or any editor you like, and a NuGet reference to `Aspose.Pdf`. No other external services are needed.
+**Prerequisites:** A .NET development environment (Visual Studio 2022 or any editor you like) and a NuGet reference to `Aspose.Pdf`. No other external services are needed.
 
 ![Create PDF from JPG example](image.jpg){: .align-center alt="Create PDF from JPG example showing a cropped image placed on a PDF page"}
 
@@ -55,7 +55,7 @@ dotnet add package Aspose.Pdf
 
 That single line pulls in everything you need: the `Document`, `Rectangle`, and `Page` classes we’ll use later. In my experience, the NuGet route is the cleanest way to stay up‑to‑date without fiddling with DLLs.
 
-> **Pro tip:** If you’re targeting .NET Framework, use the `Aspose.Pdf.NET` package instead; the API surface is identical.
+> **Pro tip:** The same API works on both .NET Framework and .NET Core; just reference the `Aspose.Pdf` NuGet package.
 
 ---
 
