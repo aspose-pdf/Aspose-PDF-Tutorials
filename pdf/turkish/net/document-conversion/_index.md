@@ -34,7 +34,6 @@ Dönüştürme ayarlarını nasıl belirleyeceğinizi, metin ve görüntüleri n
 | [PDF'den DOC'a](./pdf-to-doc/) | Bu kapsamlı kılavuzda Aspose.PDF for .NET kullanarak PDF'yi DOC'ye nasıl dönüştüreceğinizi öğrenin. Adım adım talimatlar ve ipuçları dahildir. |  
 | [PDF'den EPUB'a](./pdf-to-epub/) | Bu adım adım eğitimde Aspose.PDF for .NET kullanarak PDF'yi EPUB'a nasıl dönüştüreceğinizi öğrenin. Geliştiriciler ve içerik oluşturucular için mükemmel. |  
 | [PDF'den HTML'ye](./pdf-to-html/) | Bu adım adım kılavuzla Aspose.PDF for .NET kullanarak PDF'yi HTML'ye nasıl dönüştüreceğinizi öğrenin. Geliştiriciler ve içerik oluşturucular için mükemmel. |  
-| [C#'ta PDF'yi HTML'ye Dönüştür – Basit Adım‑Adım Kılavuz](./convert-pdf-to-html-in-c-simple-step-by-step-guide/) | Bu adım adım kılavuzda Aspose.PDF for .NET kullanarak C# ile PDF'yi HTML'ye nasıl dönüştüreceğinizi öğrenin. |
 | [PDF'yi HTML olarak kaydetme – Aspose.PDF ile Adım Adım C# Rehberi](./save-pdf-as-html-with-aspose-pdf-step-by-step-c-guide/) | Bu adım adım kılavuzda Aspose.PDF for .NET kullanarak PDF dosyalarını HTML'ye nasıl dönüştüreceğinizi öğrenin. |
 | [Aspose.PDF ile PDF'yi resimsiz HTML olarak kaydetme](./how-to-save-pdf-as-html-without-images-using-aspose-pdf/) | Aspose.PDF for .NET kullanarak PDF dosyalarını resim içermeyen HTML dosyalarına nasıl kaydedeceğinizi öğrenin. |
 | [Aspose.PDF ile PDF'den HTML Oluşturma – Adım Adım Kılavuz](./create-html-from-pdf-with-aspose-pdf-step-by-step-guide/) | Bu adım adım kılavuzda Aspose.PDF for .NET kullanarak PDF dosyalarından HTML oluşturmayı öğrenin. |

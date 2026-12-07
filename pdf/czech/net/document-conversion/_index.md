@@ -37,7 +37,6 @@ Naučíte se, jak nastavit převod, extrahovat text a obrázky, zachovat původn
 | [PDF do HTML](./pdf-to-html/) | Naučte se, jak převést PDF do HTML pomocí Aspose.PDF pro .NET s tímto podrobným návodem. Ideální pro vývojáře a tvůrce obsahu. |
 | [PDF do PDFA](./pdf-to-pdfa/) | Naučte se, jak převést soubory PDF do formátu PDF/A pomocí Aspose.PDF pro .NET v tomto podrobném návodu. |
 | [Vytvořit HTML z PDF pomocí Aspose.PDF – krok za krokem](./create-html-from-pdf-with-aspose-pdf-step-by-step-guide/) | Naučte se, jak převést PDF do HTML pomocí Aspose.PDF pro .NET v tomto podrobném krok za krokem návodu. |
-| [Převod PDF do HTML v C# – Jednoduchý krok‑za‑krokem návod](./convert-pdf-to-html-in-c-simple-step-by-step-guide/) | Naučte se, jak převést PDF do HTML pomocí Aspose.PDF pro .NET v C# s jednoduchým krok‑za‑krokem návodem. |
 | [Vytvořit HTML ze Wordu – Kompletní průvodce převodem DOCX do HTML](./create-html-from-word-complete-guide-to-convert-docx-to-html/) | Naučte se, jak převést soubory DOCX do HTML pomocí Aspose.PDF pro .NET v tomto podrobném návodu. |
 | [Převod PDF do HTML v C# – Kompletní průvodce s Aspose](./convert-pdf-to-html-in-c-complete-guide-with-aspose/) | Naučte se, jak převést PDF do HTML v C# pomocí Aspose.PDF pro .NET v tomto kompletním průvodci. |
 | [PDF do PDFA3b](./pdf-to-pdfa3b/) | Naučte se bez námahy převádět soubory PDF do formátu PDF/A-3B pomocí Aspose.PDF pro .NET v tomto podrobném návodu. |

@@ -36,7 +36,6 @@ Você aprenderá a especificar configurações de conversão, extrair texto e im
 | [PDF para EPUB](./pdf-to-epub/) | Aprenda a converter PDF para EPUB usando o Aspose.PDF para .NET neste tutorial passo a passo. Perfeito para desenvolvedores e criadores de conteúdo. |
 | [PDF para HTML](./pdf-to-html/) | Aprenda a converter PDF para HTML usando o Aspose.PDF para .NET com este guia passo a passo. Perfeito para desenvolvedores e criadores de conteúdo. |
 | [Criar HTML a partir de PDF com Aspose.PDF – Guia passo a passo](./create-html-from-pdf-with-aspose-pdf-step-by-step-guide/) | Aprenda a criar HTML a partir de um PDF usando o Aspose.PDF para .NET com este guia passo a passo. |
-| [Converter PDF para HTML em C# – Guia simples passo a passo](./convert-pdf-to-html-in-c-simple-step-by-step-guide/) | Aprenda a converter PDF para HTML em C# usando Aspose.PDF para .NET com este guia simples passo a passo. |
 | [PDF para PDFA](./pdf-to-pdfa/) Aprenda como converter arquivos PDF para o formato PDF/A usando o Aspose.PDF para .NET com este tutorial passo a passo. |
 | [PDF para PDFA3b](./pdf-to-pdfa3b/) | Aprenda a converter arquivos PDF para o formato PDF/A-3B sem esforço com o Aspose.PDF para .NET neste guia passo a passo. |
 | [Criar PDF a partir de JPG em C# – Guia completo com recorte e novas páginas](./create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/) | Aprenda a criar PDFs a partir de imagens JPG usando Aspose.PDF para .NET, incluindo recorte e adição de novas páginas, com este guia passo a passo. |
