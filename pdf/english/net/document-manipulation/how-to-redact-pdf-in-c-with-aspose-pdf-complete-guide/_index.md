@@ -33,7 +33,6 @@ Ever wondered **how to redact PDF** files without breaking a sweat? Perhaps you�
 
 In this tutorial we’ll walk through a concise, end‑to‑end solution that **loads PDF document C#**, reaches the **access first PDF page**, and then **remove image from PDF** using the powerful **use Aspose PDF** library. By the end you’ll have a fully redacted PDF ready for distribution, and you’ll understand why each line of code matters.
 
-> **Pro tip:** Aspose PDF works with .NET Framework 4.6+ and .NET Core 3.1+, so you’re covered whether you’re on Windows, Linux, or macOS.
 
 ---
 
@@ -96,30 +95,31 @@ if (pdfDocument.Pages.Count == 0)
 
 ---
 
-## Step 3: Remove Image from PDF – Redact the Resource
+## Step 3: Remove Image from PDF – Delete the Resource
 
-Aspose PDF lets you delete a resource by name. Most images are named `Im1`, `Im2`, etc., but you can inspect `firstPage.Resources.Images` to confirm.
+Aspose PDF lets you delete an image resource by name. Most images are named `Im1`, `Im2`, etc., but you can inspect `firstPage.Resources.Images` to confirm.
 
 ```csharp
-// Step 3: Redact (remove) a specific image resource by its name, e.g., "Im1"
-firstPage.Resources.RedactResource("Im1");
+// Step 3: Delete a specific image resource by its name, e.g., "Im1"
+firstPage.Resources.Images.Delete("Im1");
 ```
 
 **Why this matters:**  
-`RedactResource` removes the image *and* any references to it on the page, ensuring the visual gap is filled with a blank area rather than a broken link. It’s a clean, PDF‑standard way to erase content.
+This is a straightforward way to erase unwanted visual content.
 
 ### How to Find the Correct Image Name
 
 If you’re not sure whether the image is called `"Im1"`:
 
 ```csharp
+Console.WriteLine("Images on page 1:");
 foreach (var img in firstPage.Resources.Images)
 {
-    Console.WriteLine($"Image name: {img.Key}");
+    Console.WriteLine($"- {img.Name}");
 }
 ```
 
-Run this snippet, check the console output, and replace `"Im1"` with the actual key you see.
+Run this snippet, check the console output, and replace `"Im1"` with the actual name you see.
 
 ---
 
@@ -170,11 +170,11 @@ class Program
         Console.WriteLine("Images on page 1:");
         foreach (var img in firstPage.Resources.Images)
         {
-            Console.WriteLine($"- {img.Key}");
+            Console.WriteLine($"- {img.Name}");
         }
 
-        // Redact the image named "Im1"
-        firstPage.Resources.RedactResource("Im1");
+        // Delete the image named "Im1"
+        firstPage.Resources.Images.Delete("Im1");
 
         // Save the redacted PDF
         pdfDocument.Save("YOUR_DIRECTORY/Redacted.pdf");
@@ -203,24 +203,27 @@ When you open `Redacted.pdf`, the image that used to be `Im1` will be gone, leav
 If the source PDF is password‑protected, pass the password to the `Document` constructor:
 
 ```csharp
-Document pdfDocument = new Document("Sensitive.pdf", new LoadOptions { Password = "mySecret" });
+Document pdfDocument = new Document("Sensitive.pdf", "mySecret");
 ```
 
 ### What if the image appears on multiple pages?
 
-Loop through each page and call `RedactResource` on the same image name (or discover the name per page). Example:
+Loop through each page and delete the image resource by name (or discover the name per page). Example:
 
 ```csharp
 foreach (Page page in pdfDocument.Pages)
 {
-    if (page.Resources.Images.ContainsKey("Im1"))
-        page.Resources.RedactResource("Im1");
+    // Check if the image name exists in the page's image collection
+    if (Array.IndexOf(page.Resources.Images.Names, "Im1") >= 0)
+    {
+        page.Resources.Images.Delete("Im1");
+    }
 }
 ```
 
 ### Can I redact text the same way?
 
-Yes—use `page.Contents.RedactText("confidential")` or employ the `Redactor` class for more advanced patterns. That’s a whole tutorial on its own, but the principle mirrors what we did for images.
+That’s a whole tutorial on its own, but the principle mirrors what we did for images.
 
 ---
 
@@ -230,7 +233,7 @@ We’ve answered **how to redact PDF** files programmatically by:
 
 1. **Loading PDF document C#** with Aspose PDF.  
 2. **Accessing first PDF page** to locate the target resource.  
-3. **Removing image from PDF** via `RedactResource`.  
+3. **Deleting the image resource** via `Images.Delete`.  
 4. **Saving** the cleaned version safely.
 
 This approach is fast, repeatable, and works in batch jobs—perfect for compliance pipelines or automated report generation.  
