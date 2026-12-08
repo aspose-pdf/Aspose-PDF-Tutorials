@@ -12,7 +12,7 @@ keywords:
 - edit pdf resources
 language: en
 og_description: Create PDF document in C# step‑by‑step. Add a blank PDF page, edit
-  PDF resources, and keep everything in memory using Aspose.Pdf.
+  PDF resources, and keep everything in RAM using Aspose.Pdf.
 og_title: Create PDF Document in C# – In‑Memory PDF Generation
 tags:
 - Aspose.Pdf
@@ -46,14 +46,14 @@ No external tools, no disk I/O, just pure C# and Aspose.Pdf.
 
 | Requirement | Why it matters |
 |-------------|----------------|
-| .NET 6.0 or later | Modern APIs, better performance |
-| Aspose.Pdf for .NET (NuGet package `Aspose.Pdf`) | Provides `Document`, `DictionaryEditor`, and low‑level PDF objects |
+| A .NET development environment (Visual Studio or the `dotnet` CLI) | Builds and runs the C# examples. |
+| Aspose.Pdf for .NET (NuGet package `Aspose.PDF`) | Provides `Document`, `DictionaryEditor`, and low‑level PDF objects |
 | Basic C# familiarity | You’ll understand classes, `using` statements, and object initialization |
 
 If you haven’t added Aspose.Pdf to your project yet, run:
 
 ```bash
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
 That’s it—no extra configuration needed.
@@ -62,7 +62,7 @@ That’s it—no extra configuration needed.
 
 ## Step 1 – Create PDF Document and Keep It In Memory
 
-The first thing we do is instantiate a `Document` object. Because we never call `Save(stringPath)`, the PDF stays in RAM.
+The first thing we do is instantiate a `Document` object.
 
 ```csharp
 using Aspose.Pdf;
@@ -72,7 +72,7 @@ using Aspose.Pdf.DataEditor;
 using var pdfDocument = new Document();
 ```
 
-> **Why?** `Document` represents the whole PDF file. By using the `using` statement we ensure the unmanaged resources are released automatically once we’re done.
+> **Why?** `Document` represents the whole PDF file.
 
 ---
 
@@ -98,7 +98,7 @@ Every PDF page has a *Resources* dictionary that stores fonts, images, graphics 
 var resourcesEditor = new DictionaryEditor(pdfPage.Resources);
 ```
 
-> **How it works:** `DictionaryEditor` is a thin wrapper that lets you treat the low‑level `CosPdfDictionary` like a regular C# `Dictionary<string, object>`.
+> **How it works:** `DictionaryEditor` provides methods to manipulate the low‑level `CosPdfDictionary` associated with the page.
 
 ---
 
@@ -108,7 +108,7 @@ An **ExtGState** (external graphics state) lets you define properties such as op
 
 ```csharp
 // Step 4: Create a custom ExtGState dictionary (e.g., for redaction)
-var redactionExtGState = new CosPdfDictionary
+var redactionExtGState = new CosPdfDictionary(pdfPage.Resources)
 {
     // Example entry: make everything fully opaque (no transparency)
     {"ca", new CosPdfNumber(1.0)},   // Fill opacity
@@ -129,7 +129,6 @@ Now we actually **edit pdf resources** by inserting our custom dictionary under 
 resourcesEditor["ExtGState"] = redactionExtGState;
 ```
 
-> **What happens under the hood?** The `ExtGState` entry becomes part of the page’s resource dictionary, making it available to any content stream that references it.
 
 ---
 
@@ -157,7 +156,7 @@ class Program
         var resourcesEditor = new DictionaryEditor(pdfPage.Resources);
 
         // 4️⃣ Build a custom ExtGState (example: fully opaque)
-        var redactionExtGState = new CosPdfDictionary
+        var redactionExtGState = new CosPdfDictionary(pdfPage.Resources)
         {
             {"ca", new CosPdfNumber(1.0)}, // Fill opacity
             {"CA", new CosPdfNumber(1.0)}  // Stroke opacity
@@ -168,7 +167,7 @@ class Program
 
         // OPTIONAL: Verify that the resource was added
         Console.WriteLine("Resources contain ExtGState? " +
-            (pdfPage.Resources.ContainsKey("ExtGState") ? "Yes" : "No"));
+            (resourcesEditor.ContainsKey("ExtGState") ? "Yes" : "No"));
 
         // 6️⃣ Keep the PDF in memory – write to a MemoryStream
         using var memoryStream = new MemoryStream();
@@ -205,24 +204,16 @@ The illustration shows where the **ExtGState** lives inside the page’s resourc
 
 ### 1️⃣ What if I need multiple ExtGState entries?
 
-`DictionaryEditor` behaves like a regular dictionary, so you can store several states under distinct keys:
+You can add additional graphics states by using different keys in the resources dictionary:
 
 ```csharp
-resourcesEditor["ExtGState"] = new CosPdfDictionary { {"ca", new CosPdfNumber(0.5)} };
-resourcesEditor["ExtGState2"] = new CosPdfDictionary { {"ca", new CosPdfNumber(0.0)} };
+resourcesEditor["ExtGState"] = new CosPdfDictionary(pdfPage.Resources) { {"ca", new CosPdfNumber(0.5)} };
+resourcesEditor["ExtGState2"] = new CosPdfDictionary(pdfPage.Resources) { {"ca", new CosPdfNumber(0.0)} };
 ```
 
 Remember to reference the correct key in your content stream.
 
-### 2️⃣ Can I edit resources of an existing PDF?
-
-Absolutely. Load the file with `new Document("path/to/file.pdf")`, locate the target page (`doc.Pages[pageNumber]`), and repeat steps 3‑5. The same **how to edit resources** logic applies.
-
-### 3️⃣ What about thread safety?
-
-`Document` instances are **not** thread‑safe. If you need to generate PDFs concurrently, create a separate `Document` per thread or use a pool of pre‑initialized objects.
-
-### 4️⃣ How do I finally persist the PDF?
+### 2️⃣ How do I finally persist the PDF?
 
 Even though we **create pdf in memory**, you might eventually write it to disk, send it over HTTP, or store it in a database. Use `pdfDocument.Save(streamOrPath)` as shown in the full example.
 
@@ -230,9 +221,6 @@ Even though we **create pdf in memory**, you might eventually write it to disk, 
 
 ## Pro Tips & Gotchas
 
-- **Pro tip:** When you add custom dictionaries, always set a unique key. Colliding with existing keys can silently overwrite fonts or XObjects.
-- **Watch out for:** Forgetting to call `Save()`—the `Document` lives in memory but never materializes into a byte array.
-- **Performance note:** Keeping PDFs in memory is fast, but large documents can consume significant RAM. Consider streaming the output if you expect gigabyte‑size files.
 
 ---
 
@@ -246,7 +234,7 @@ Next, you might explore:
 - Using other resource types like **XObject** or **ColorSpace** for more advanced graphics.  
 - Serializing the `MemoryStream` to a base‑64 string for JSON APIs.
 
-Feel free to experiment, break things, and then fix them—it's the fastest way to internalize PDF manipulation. If you hit a snag, the Aspose.Pdf documentation is a great companion, but the pattern outlined here should cover 90 % of everyday scenarios.
+Feel free to experiment, break things, and then fix them—it's the fastest way to internalize PDF manipulation.
 
 Happy coding, and enjoy the freedom of **create pdf in memory** without ever touching the file system!
 
