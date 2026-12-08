@@ -349,8 +349,6 @@ Ismerje meg, hogyan távolíthatja el a betűtípusokat PDF-fájlokból az Aspos
 ### [PDF rétegek laposítása C#-ban – Exportálási és kinyerési útmutató](./flatten-pdf-layers-in-c-export-extract-guide/)
 Ismerje meg, hogyan laposíthatja a PDF rétegeket C#-ban, és exportálhatja vagy kinyerheti őket az Aspose.PDF for .NET segítségével.
 
-### [PDF laposítása Aspose.PDF használatával – Teljes útmutató](./how-to-flatten-pdf-with-aspose-pdf-complete-guide/)
-Ismerje meg, hogyan laposíthatja a PDF fájlokat az Aspose.PDF segítségével, hogy eltávolítsa a rétegeket és egyszerűsítse a dokumentumot.
 
 ### [Vizualizált PDF-eltérés C#-ban – Teljes útmutató két PDF összehasonlításához](./visual-pdf-diff-in-c-complete-guide-to-compare-two-pdfs/)
 Ismerje meg, hogyan hasonlíthat össze két PDF-et vizuálisan C#-ban az Aspose.PDF segítségével.

@@ -328,8 +328,6 @@ Aprenda a dividir PDFs de várias páginas e criar novos arquivos PDF usando o A
 ### [Guia definitivo para manipulação de PDF com Aspose.PDF .NET: carregue, salve e substitua texto com eficiência](./master-pdf-manipulation-aspose-pdf-net/)
 Aprenda a dominar a manipulação de PDFs usando o Aspose.PDF para .NET. Este guia aborda como carregar, salvar e substituir texto em PDFs, ideal para desenvolvedores que buscam eficiência.
 
-### [Como achatar PDF com Aspose.PDF – Guia completo](./how-to-flatten-pdf-with-aspose-pdf-complete-guide/)
-Aprenda a achatar PDFs, removendo interatividade e reduzindo tamanho, usando Aspose.PDF em um guia passo a passo.
 ### [Como remover fontes incorporadas de PDF – Guia passo a passo em C#](./how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/)
 Aprenda a remover fontes incorporadas de PDFs usando Aspose.PDF para .NET com este guia passo a passo em C#.
 ### [Aplanar Camadas de PDF em C# – Guia de Exportação e Extração](./flatten-pdf-layers-in-c-export-extract-guide/)

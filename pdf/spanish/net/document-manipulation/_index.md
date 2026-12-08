@@ -330,8 +330,6 @@ Aprenda a dividir archivos PDF de varias páginas y a crear nuevos archivos PDF 
 ### [Aplanar capas PDF en C# – Guía de exportación y extracción](./flatten-pdf-layers-in-c-export-extract-guide/)
 Aprenda a aplanar capas de archivos PDF y exportarlas o extraerlas usando Aspose.PDF para .NET con C#.
 
-### [Cómo aplanar PDF con Aspose.PDF – Guía completa](./how-to-flatten-pdf-with-aspose-pdf-complete-guide/)
-Aprenda a aplanar documentos PDF, eliminando capas y preservando contenido, usando Aspose.PDF con esta guía paso a paso.
 
 ### [Diferencia visual de PDF en C# – Guía completa para comparar dos PDFs](./visual-pdf-diff-in-c-complete-guide-to-compare-two-pdfs/)
 Aprenda a comparar visualmente dos archivos PDF en C# usando Aspose.PDF, con ejemplos paso a paso y mejores prácticas.

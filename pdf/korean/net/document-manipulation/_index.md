@@ -324,8 +324,6 @@ Aspose.PDF for .NET을 사용하여 PDF를 완벽하게 다루는 방법을 알�
 ### [C#를 사용하여 PDF 레이어 평탄화 – 내보내기 및 추출 가이드](./flatten-pdf-layers-in-c-export-extract-guide/)
 C#와 Aspose.PDF를 사용해 PDF 레이어를 평탄화하고, 레이어를 내보내거나 추출하는 방법을 단계별로 안내합니다.
 
-### [Aspose.PDF를 사용하여 PDF 평탄화하는 방법 – 완전 가이드](./how-to-flatten-pdf-with-aspose-pdf-complete-guide/)
-C#와 Aspose.PDF를 사용해 PDF 레이어를 평탄화하고 파일 크기를 최적화하는 단계별 가이드.
 
 ### [C#에서 Visual PDF Diff – 두 PDF를 비교하는 완전 가이드](./visual-pdf-diff-in-c-complete-guide-to-compare-two-pdfs/)
 
