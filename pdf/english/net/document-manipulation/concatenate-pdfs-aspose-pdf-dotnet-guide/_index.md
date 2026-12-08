@@ -94,7 +94,7 @@ Concatenating PDFs involves merging multiple documents into one. This is particu
 First, load the source PDF files that you wish to concatenate:
 ```csharp
 // The path to the documents directory.
-string dataDir = RunExamples.GetDataDir_AsposePdf_Pages();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 Document pdfDocument1 = new Document(dataDir + "Concat1.pdf");
 Document pdfDocument2 = new Document(dataDir + "Concat2.pdf");
@@ -160,10 +160,6 @@ Ready to try it out? Implement this solution today and experience the ease of ma
    - A versatile library for handling PDF operations within .NET applications, offering a wide range of functionalities including PDF creation, manipulation, and conversion.
 2. **How do I handle large PDF files with Aspose.PDF?**
    - Use batch processing and manage resources efficiently to optimize performance when dealing with large files.
-3. **Can I concatenate specific pages only?**
-   - Yes, you can specify particular pages from source documents using the `Document.Pages` collection.
-4. **Is there a limit on the number of PDFs I can merge at once?**
-   - There is no hard limit, but performance may vary based on system resources and document sizes.
 5. **What should I do if I encounter errors during concatenation?**
    - Check file paths, permissions, and ensure you're using compatible .NET versions to resolve common issues.
 
