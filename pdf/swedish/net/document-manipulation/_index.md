@@ -358,7 +358,6 @@ Lär dig hur du sparar ändrade PDF-filer med Aspose.PDF i C# med en komplett st
 
 ### [Hur du sparar modifierad PDF och lägger till Bates-numrering i C#](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
 
-### [Hur du sparar modifierad PDF med Aspose.Pdf och lägger till transparens](./how-to-save-modified-pdf-with-aspose-pdf-and-add-transparenc/)
 
 ## Ytterligare resurser
 

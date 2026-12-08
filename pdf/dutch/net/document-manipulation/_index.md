@@ -222,7 +222,6 @@ Leer hoe u PDF-documenten kunt samenvoegen en lege pagina's kunt invoegen met As
 ### [PDF-paginaformaat converteren naar A4 met Aspose.PDF .NET | Handleiding voor documentmanipulatie](./update-pdf-page-dimensions-aspose-net/)
 Leer hoe u PDF-paginaafmetingen kunt bijwerken naar A4 met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding om uw documenten efficiënt te standaardiseren.
 
-### [Hoe een gewijzigde PDF opslaan met Aspose.Pdf en transparantie toevoegen](./how-to-save-modified-pdf-with-aspose-pdf-and-add-transparenc/)
 ### [Hoe een gewijzigde PDF opslaan en Bates-nummering toevoegen in C#](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
 
 ## Aanvullende bronnen

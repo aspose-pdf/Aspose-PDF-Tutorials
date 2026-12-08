@@ -222,7 +222,6 @@ Feel free to experiment with different prefixes, start numbers, or shape geometr
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Add Shape to PDF with Aspose.PDF in C# – Step‑by‑Step Guide](/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [How to save modified PDF with Aspose.Pdf and add transparency](/net/document-manipulation/how-to-save-modified-pdf-with-aspose-pdf-and-add-transparenc/)
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

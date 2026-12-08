@@ -241,7 +241,6 @@ class ChangePdfOpacityDemo
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการดำเนินการทางเลือกในโครงการของคุณ.
 
-- [วิธีบันทึก PDF ที่แก้ไขด้วย Aspose.Pdf และเพิ่มความโปร่งใส](/pdf/english/net/document-manipulation/how-to-save-modified-pdf-with-aspose-pdf-and-add-transparenc/)
 - [วิธีเพิ่มความโปร่งใสให้ PDF ด้วย Aspose.PDF ใน C#](/pdf/english/net/images-graphics/how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 - [วิธีเพิ่มกราฟิกสเตต PDF และควบคุมความโปร่งใสด้วย Aspose.PDF](/pdf/english/net/images-graphics/how-to-add-graphics-state-pdf-and-control-transparency-with/)
 

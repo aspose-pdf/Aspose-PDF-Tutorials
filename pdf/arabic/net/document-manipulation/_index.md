@@ -343,7 +343,6 @@
 ### [حفظ ملف PDF معدل باستخدام Aspose.PDF – دليل كامل C#](./save-modified-pdf-with-aspose-pdf-complete-c-guide/)
 ### [كيفية حفظ ملف PDF معدل وإضافة ترقيم Bates في C#](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
 
-### [كيفية حفظ ملف PDF معدل وإضافة الشفافية](./how-to-save-modified-pdf-with-aspose-pdf-and-add-transparenc/)
 
 ## موارد إضافية
 

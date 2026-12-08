@@ -353,8 +353,6 @@ Aspose.Pdf를 사용하여 손상된 PDF 파일을 복구하고 오류를 해결
 Aspose.PDF를 사용해 수정된 PDF를 저장하고 PDF 리소스를 편집하는 방법을 단계별로 안내합니다.
 
 ### [Aspose.PDF를 사용하여 수정된 PDF 저장 – 완전 C# 가이드](./save-modified-pdf-with-aspose-pdf-complete-c-guide/)
-### [Aspose.Pdf를 사용하여 수정된 PDF를 저장하고 투명도 추가하는 방법](./how-to-save-modified-pdf-with-aspose-pdf-and-add-transparenc/)
-Aspose.PDF를 이용해 수정된 PDF를 저장하고 투명도 효과를 적용하는 방법을 단계별로 안내합니다.
 
 ## 추가 자료
 

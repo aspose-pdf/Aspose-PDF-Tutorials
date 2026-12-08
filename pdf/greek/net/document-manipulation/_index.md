@@ -351,8 +351,6 @@
 ### [Αποθήκευση τροποποιημένου PDF με Aspose.PDF – Πλήρης οδηγός C#](./save-modified-pdf-with-aspose-pdf-complete-c-guide/)
 Μάθετε πώς να αποθηκεύετε τροποποιημένα PDF χρησιμοποιώντας το Aspose.PDF με C#.
 
-### [Πώς να αποθηκεύσετε τροποποιημένο PDF με το Aspose.Pdf και να προσθέσετε διαφάνεια](./how-to-save-modified-pdf-with-aspose-pdf-and-add-transparenc/)
-Μάθετε πώς να αποθηκεύσετε ένα τροποποιημένο PDF και να εφαρμόσετε διαφάνεια χρησιμοποιώντας το Aspose.PDF για .NET.
 
 ### [Πώς να αποθηκεύσετε τροποποιημένο PDF και να προσθέσετε αρίθμηση Bates σε C#](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
 {{< /blocks/products/pf/tutorial-page-section >}}

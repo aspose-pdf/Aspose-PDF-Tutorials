@@ -352,7 +352,6 @@ Aspose.Pdf के साथ PDF को संपादित करने के
 ### [Aspose.PDF के साथ संशोधित PDF सहेजें – पूर्ण C# गाइड](./save-modified-pdf-with-aspose-pdf-complete-c-guide/)
 Aspose.PDF का उपयोग करके C# में संशोधित PDF को सहेजने की पूरी प्रक्रिया सीखें।
 
-### [Aspose.PDF के साथ संशोधित PDF को सहेजें और पारदर्शिता जोड़ें](./how-to-save-modified-pdf-with-aspose-pdf-and-add-transparenc/)
 
 ### [C# में PDF को सहेजें और Bates नंबरिंग जोड़ें](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
 
