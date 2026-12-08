@@ -246,7 +246,6 @@ Känn dig fri att experimentera med olika prefix, startnummer eller formgeometri
 Följande handledningar täcker nära besläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Hur man lägger till form i PDF med Aspose.PDF i C# – steg‑för‑steg‑guide](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Hur man sparar modifierad PDF med Aspose.Pdf och lägger till transparens](/pdf/english/net/document-manipulation/how-to-save-modified-pdf-with-aspose-pdf-and-add-transparenc/)
 - [Skapa PDF‑dokument med Aspose.PDF – lägg till sida, form och spara](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
