@@ -72,7 +72,6 @@
 | [PDF를 2.0으로 변환 – 오류 로깅이 포함된 전체 ASP.NET 가이드](./convert-pdf-to-2-0-full-asp-net-guide-with-error-logging/) | Aspose.PDF for .NET을 사용하여 PDF를 2.0 형식으로 변환하고 오류 로깅을 구현하는 전체 ASP.NET 단계별 가이드입니다. |  
 | [Aspose.Pdf로 PDF 이미지 만들기 – 단계별 가이드](./create-pdf-image-with-aspose-pdf-step-by-step-guide/) | Aspose.PDF를 사용하여 PDF에 이미지를 삽입하고 생성하는 방법을 단계별로 안내합니다. |
 | [Aspose로 PDF 변환하기 – 완전 단계별 가이드](./how-to-convert-pdf-with-aspose-complete-step-by-step-guide/) | Aspose.PDF for .NET을 활용해 PDF를 변환하는 완전한 단계별 가이드를 제공합니다. |
-| [PDF를 HTML로 저장 – 벡터 유지 및 래스터화 비활성화](./save-pdf-as-html-keep-vectors-disable-rasterization/) | Aspose.PDF for .NET을 사용하여 PDF를 HTML로 저장하면서 벡터를 유지하고 래스터화를 비활성화하는 방법을 단계별로 안내합니다. |  
 
 | [ICC 프로파일 추가 및 PDF를 PDF/X‑4로 변환 – C# 가이드](./add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/) | Aspose.PDF for .NET을 사용하여 PDF에 ICC 프로파일을 추가하고 PDF/X‑4 형식으로 변환하는 방법을 단계별 가이드로 알아보세요. |
 | [Aspose를 사용하여 PDF 저장하기 – 완전한 C# 변환 가이드](./how-to-save-pdf-with-aspose-complete-c-conversion-guide/) | Aspose.PDF for .NET을 사용하여 C#에서 PDF 파일을 저장하고 변환하는 전체 단계별 가이드를 제공합니다. |
