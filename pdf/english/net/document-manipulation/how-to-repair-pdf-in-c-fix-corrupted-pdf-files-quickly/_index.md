@@ -41,7 +41,7 @@ In this tutorial we’ll walk through loading a broken PDF, repairing it, and sa
 - Tips for handling edge cases like password‑protected or huge documents  
 - A complete, runnable code sample you can drop into any .NET project  
 
-> **Prerequisites** – You need .NET 6+ (or .NET Framework 4.6+), Visual Studio or VS Code, and a reference to the Aspose.Pdf NuGet package. If you don’t have Aspose.Pdf yet, run `dotnet add package Aspose.Pdf` in your project folder.
+> **Prerequisites** – You need .NET 6+ (or .NET Framework 4.6+), Visual Studio or VS Code, and a reference to the Aspose.Pdf NuGet package. If you don’t have Aspose.Pdf yet, run `dotnet add package Aspose.PDF` in your project folder.
 
 ---
 
@@ -169,9 +169,24 @@ For PDFs larger than 500 MB, consider streaming instead of loading the whole f
 If `Repair()` throws an exception, the corruption might be beyond automatic fixing (e.g., missing end‑of‑file marker). In that scenario, you can **convert corrupted pdf** to images page‑by‑page using `PdfConverter`, then rebuild a new PDF from those images.
 
 ```csharp
+using Aspose.Pdf.Facades;
+using Aspose.Pdf.Devices;
+using System.Drawing.Imaging;
+
+// Assume pdfDocument is a Document instance that could not be repaired
 var converter = new PdfConverter(pdfDocument);
-converter.StartConvert(0);
-Image img = converter.ConvertPageToImage(300);
+converter.StartPage = 1;               // first page to convert
+converter.EndPage = pdfDocument.Pages.Count; // last page
+converter.Resolution = new Resolution(300);
+converter.DoConvert();
+
+int pageIndex = 1;
+while (converter.HasNextImage())
+{
+    string imagePath = $"page{pageIndex}.png";
+    converter.GetNextImage(imagePath, ImageFormat.Png);
+    pageIndex++;
+}
 ```
 
 ### 4. Preserve Original Metadata
