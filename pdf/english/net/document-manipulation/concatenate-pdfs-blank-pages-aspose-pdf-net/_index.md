@@ -35,7 +35,7 @@ With these insights, you’ll be well-equipped to integrate advanced PDF manipul
 
 Before concatenating PDFs with Aspose.PDF, ensure you have the following:
 
-- **Libraries and Dependencies**: Install Aspose.PDF for .NET. This library is compatible with .NET Framework 4.0 or later and .NET Core versions.
+- **Libraries and Dependencies**: Install Aspose.PDF for .NET.
 - **Environment Setup**: Set up your development environment using Visual Studio or any C# supporting IDE.
 - **Knowledge Prerequisites**: Familiarity with C# programming, file handling in .NET, and basic PDF operations will enhance your understanding of the concepts.
 
@@ -90,7 +90,7 @@ The primary goal is to merge multiple PDF files into one while optionally insert
    Define paths for your input PDFs and the output file:
    
    ```csharp
-   string dataDir = RunExamples.GetDataDir_AsposePdfFacades_Pages();
+   string dataDir = "YOUR DOCUMENT DIRECTORY";
    ```
 
 2. **Create FileStreams**
@@ -102,28 +102,18 @@ The primary goal is to merge multiple PDF files into one while optionally insert
    using (FileStream inputStream2 = new FileStream(dataDir + "input2.pdf", FileMode.Open))
    using (FileStream blankStream = new FileStream(dataDir + "blank.pdf", FileMode.Open))
    using (FileStream outputStream = new FileStream(dataDir + "ConcatenateBlankPdfUsingStreams_out.pdf", FileMode.Create))
-   ```
+   {
+       // Initialize PdfFileEditor
+       PdfFileEditor pdfEditor = new PdfFileEditor();
 
-3. **Initialize PdfFileEditor**
-
-   Create an instance of `PdfFileEditor` to handle the concatenation:
-
-   ```csharp
-   PdfFileEditor pdfEditor = new PdfFileEditor();
-   ```
-
-4. **Concatenate with Blank Pages**
-
-   Perform the concatenation, specifying blank pages where needed:
-
-   ```csharp
-   pdfEditor.Concatenate(inputStream1, inputStream2, blankStream, outputStream);
+       // Concatenate with Blank Pages
+       pdfEditor.Concatenate(inputStream1, inputStream2, blankStream, outputStream);
+   }
    ```
 
 ### Explanation of Code
 
 - `PdfFileEditor`: This class provides methods to manipulate PDF files.
-- `FileStream`: Used for reading input PDFs and writing the output file. Proper disposal using `using` ensures resources are freed.
 - **Parameters**:
   - `inputStream1`, `inputStream2`: Streams for source documents.
   - `blankStream`: Stream for blank pages you wish to insert.
@@ -161,13 +151,9 @@ For further exploration, consider diving deeper into other features offered by A
 1. **Can I use Aspose.PDF for free?**
    - Yes, a free trial is available which provides full access temporarily.
 2. **What are the system requirements?**
-   - .NET Framework 4.0 or later and compatible IDEs like Visual Studio.
+   - A .NET development environment (Visual Studio or the `dotnet` CLI).
 3. **How do I handle exceptions during concatenation?**
    - Implement try-catch blocks to manage potential IOExceptions effectively.
-4. **Can blank pages be added between any PDF files?**
-   - Yes, you can insert as many blank pages as needed between your documents.
-5. **Is there a limit on the number of PDFs I can concatenate?**
-   - Aspose.PDF doesn't impose an explicit limit; however, performance might vary with file size and count.
 
 ## Resources
 
