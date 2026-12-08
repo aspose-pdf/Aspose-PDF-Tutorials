@@ -256,7 +256,6 @@ Hãy thử nghiệm và cho chúng tôi biết những biến thể nào hữu �
 Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create Tagged PDFs with Aspose.PDF for .NET&#58; A Complete Guide to Enhancing Accessibility and Document Structure](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
-- [Create PDF Document with Aspose.PDF – Step‑by‑Step Guide](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [Create & Rotate Text in PDFs Using Aspose.PDF .NET&#58; A Comprehensive Guide for Developers](/pdf/english/net/text-operations/create-rotate-text-aspose-pdf-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

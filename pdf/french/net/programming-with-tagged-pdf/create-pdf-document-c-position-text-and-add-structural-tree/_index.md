@@ -257,7 +257,6 @@ N'hésitez pas à expérimenter, et faites‑nous savoir quelles variantes vous 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Créer des PDF balisés avec Aspose.PDF pour .NET : Guide complet pour améliorer l’accessibilité et la structure du document](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
-- [Créer un document PDF avec Aspose.PDF – Guide étape par étape](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [Créer et faire pivoter du texte dans les PDF avec Aspose.PDF .NET : Guide complet pour les développeurs](/pdf/english/net/text-operations/create-rotate-text-aspose-pdf-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

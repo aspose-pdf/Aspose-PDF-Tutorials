@@ -253,7 +253,6 @@ Aspose.Pdf 原生使用點作為單位。如果你偏好使用毫米，可使用
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎延伸。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索不同的實作方式。
 
 - [使用 Aspose.PDF for .NET 建立標記 PDF：提升可存取性與文件結構的完整指南](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
-- [使用 Aspose.PDF 建立 PDF 文件 – 步驟說明指南](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [使用 Aspose.PDF .NET 建立與旋轉文字：開發者完整指南](/pdf/english/net/text-operations/create-rotate-text-aspose-pdf-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
