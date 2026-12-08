@@ -254,7 +254,6 @@ namespace PdfPositioningDemo
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [إنشاء ملفات PDF ذات علامات مع Aspose.PDF لـ .NET: دليل كامل لتعزيز إمكانية الوصول وبنية المستند](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
-- [إنشاء مستند PDF باستخدام Aspose.PDF – دليل خطوة بخطوة](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [إنشاء وتدوير النص في ملفات PDF باستخدام Aspose.PDF .NET: دليل شامل للمطورين](/pdf/english/net/text-operations/create-rotate-text-aspose-pdf-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

@@ -253,7 +253,6 @@ Sperimenta pure e facci sapere quali varianti trovi più utili. Buon coding!
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche illustrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Crea PDF con tag usando Aspose.PDF per .NET: Guida completa per migliorare l'accessibilità e la struttura del documento](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
-- [Crea documento PDF con Aspose.PDF – Guida passo‑passo](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [Crea e ruota testo nei PDF usando Aspose.PDF .NET: Guida completa per sviluppatori](/pdf/english/net/text-operations/create-rotate-text-aspose-pdf-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

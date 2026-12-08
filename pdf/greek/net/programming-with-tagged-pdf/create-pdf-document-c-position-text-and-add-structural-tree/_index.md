@@ -256,7 +256,6 @@ namespace PdfPositioningDemo
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
 - [Δημιουργία Tagged PDFs με Aspose.PDF για .NET: Ένας Πλήρης Οδηγός για τη Βελτίωση της Προσβασιμότητας και της Δομής του Εγγράφου](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
-- [Δημιουργία PDF Εγγράφου με Aspose.PDF – Οδηγός Βήμα‑Βήμα](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [Δημιουργία & Περιστροφή Κειμένου σε PDFs Χρησιμοποιώντας Aspose.PDF .NET: Ένας Εκτενής Οδηγός για Προγραμματιστές](/pdf/english/net/text-operations/create-rotate-text-aspose-pdf-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

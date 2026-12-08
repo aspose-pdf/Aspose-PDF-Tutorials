@@ -279,7 +279,6 @@ Nyugodtan kísérletezz a kóddal, módosítsd a graphics state értékeket, vag
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [PDF dokumentum létrehozása Aspose.PDF‑el – lépésről‑lépésre útmutató](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [Címkézett PDF-ek létrehozása Aspose.PDF for .NET‑tel: Teljes útmutató a hozzáférhetőség és a dokumentumszerkezet javításához](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [Hogyan konvertáljuk a PDF oldal méretét A4-re az Aspose.PDF .NET segítségével | Dokumentummódosítási útmutató](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 

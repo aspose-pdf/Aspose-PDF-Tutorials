@@ -90,7 +90,6 @@ Lär dig hur du skapar ett PDF-dokument, lägger till en tom sida, ritar en rekt
 ### [Skapa PDF-dokument i C# – Lägg till sida till PDF och rita rektangel](./create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/)
 Lär dig hur du i C# skapar ett PDF-dokument, lägger till en sida och ritar en rektangel med Aspose.PDF för .NET.
 
-### [Skapa PDF-dokument med Aspose.PDF – Steg‑för‑steg‑guide](./create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 ### [Skapa PDF-dokument med Aspose.PDF – Fullständig C#‑guide](./create-pdf-document-with-aspose-pdf-full-c-guide/)
 Lär dig steg‑för‑steg hur du skapar PDF‑dokument med Aspose.PDF i C# med fullständiga kodexempel.
 

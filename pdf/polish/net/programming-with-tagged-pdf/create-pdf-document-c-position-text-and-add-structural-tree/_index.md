@@ -257,7 +257,6 @@ Wszystkie kroki są w pełni samodzielne i możesz dostosować fragment kodu do 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Utwórz oznaczone PDF‑y przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik po zwiększaniu dostępności i struktury dokumentu](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
-- [Utwórz dokument PDF przy użyciu Aspose.PDF – przewodnik krok po kroku](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [Utwórz i obróć tekst w PDF‑ach przy użyciu Aspose.PDF .NET: Kompletny przewodnik dla programistów](/pdf/english/net/text-operations/create-rotate-text-aspose-pdf-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

@@ -277,7 +277,6 @@ class Program
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающие освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создание PDF‑документа с Aspose.PDF – пошаговое руководство](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [Создание помеченных PDF с Aspose.PDF для .NET: Полное руководство по улучшению доступности и структуры документа](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [Как изменить размер страницы PDF на A4 с помощью Aspose.PDF .NET | Руководство по манипуляции документами](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 

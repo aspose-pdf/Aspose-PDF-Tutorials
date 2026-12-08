@@ -83,7 +83,6 @@ Aprenda a añadir numeración Bates a documentos PDF generados con Aspose.PDF pa
 ### [Crear documento PDF – Añadir página en blanco, dibujar rectángulo y guardar](./create-pdf-document-add-blank-page-draw-rectangle-save/)
 Aprenda a crear un documento PDF, añadir una página en blanco, dibujar un rectángulo y guardar el archivo usando Aspose.PDF para .NET.
 
-### [Crear documento PDF con Aspose.PDF – Guía paso a paso](./create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 Aprenda a crear documentos PDF paso a paso usando Aspose.PDF para .NET, desde la configuración inicial hasta guardar el archivo.
 
 ### [Crear documento PDF con Aspose.PDF – Guía completa en C#](./create-pdf-document-with-aspose-pdf-full-c-guide/)

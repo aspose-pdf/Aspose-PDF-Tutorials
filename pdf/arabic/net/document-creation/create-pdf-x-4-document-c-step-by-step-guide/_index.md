@@ -279,7 +279,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند PDF باستخدام Aspose.PDF – دليل خطوة بخطوة](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [إنشاء ملفات PDF مُوسومة مع Aspose.PDF for .NET: دليل كامل لتعزيز إمكانية الوصول وبنية المستند](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [كيفية تحويل حجم صفحة PDF إلى A4 باستخدام Aspose.PDF .NET | دليل تعديل المستند](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 

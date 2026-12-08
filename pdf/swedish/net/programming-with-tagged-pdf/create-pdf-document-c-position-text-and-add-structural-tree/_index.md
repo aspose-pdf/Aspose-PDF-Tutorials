@@ -255,7 +255,6 @@ Känn dig fri att experimentera, och låt oss veta vilka varianter du finner mes
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Skapa taggade PDF‑filer med Aspose.PDF för .NET: En komplett guide för att förbättra tillgänglighet och dokumentstruktur](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
-- [Skapa PDF‑dokument med Aspose.PDF – Steg‑för‑steg‑guide](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [Skapa och rotera text i PDF‑filer med Aspose.PDF .NET: En omfattande guide för utvecklare](/pdf/english/net/text-operations/create-rotate-text-aspose-pdf-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

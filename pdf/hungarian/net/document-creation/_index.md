@@ -87,7 +87,6 @@ Tanulja meg, hogyan adjon hozzá új oldalt, rajzoljon téglalapot és mentse a 
 ### [PDF dokumentum létrehozása C# – Bates számozás hozzáadása útmutató](./create-pdf-document-c-add-bates-numbering-guide/)
 Tanulja meg, hogyan adhat hozzá Bates-számozást PDF dokumentumokhoz C#-ban az Aspose.PDF for .NET használatával.
 
-### [PDF dokumentum létrehozása Aspose.Pdf használatával – lépésről lépésre útmutató](./create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 Ismerje meg, hogyan hozhat létre PDF dokumentumot az Aspose.Pdf könyvtárral .NET környezetben, részletes lépésről lépésre útmutatóval.
 
 ### [PDF dokumentum létrehozása C# – Lépésről‑lépésre útmutató üres oldal hozzáadásához és téglalap rajzolásához](./create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/)

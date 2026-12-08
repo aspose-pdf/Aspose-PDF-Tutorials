@@ -256,7 +256,6 @@ Denemeler yapın ve hangi varyasyonların sizin için en faydalı olduğunu bize
 Aşağıdaki öğreticiler, bu rehberde gösterilen teknikleri temel alan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her biri, kendi projelerinizde ek API özelliklerini keşfetmeniz ve alternatif uygulama yaklaşımları denemeniz için adım adım kod örnekleri içerir.
 
 - [Create Tagged PDFs with Aspose.PDF for .NET: A Complete Guide to Enhancing Accessibility and Document Structure](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
-- [Create PDF Document with Aspose.PDF – Step‑by‑Step Guide](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [Create & Rotate Text in PDFs Using Aspose.PDF .NET: A Comprehensive Guide for Developers](/pdf/english/net/text-operations/create-rotate-text-aspose-pdf-net/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
