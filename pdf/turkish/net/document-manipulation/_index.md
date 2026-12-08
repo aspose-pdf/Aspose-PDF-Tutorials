@@ -274,8 +274,6 @@ Aspose.PDF for .NET kullanarak tablolar ve resimlerle dinamik PDF başlıkları 
 ### [.NET için Aspose.PDF ile PDF Birleştirmede Ustalaşma: Kapsamlı Bir Kılavuz](./mastering-pdf-concatenation-aspose-net-guide/)
 Aspose.PDF for .NET kullanarak birden fazla PDF dosyasını sorunsuz bir şekilde birleştirmeyi öğrenin. Bu kılavuz, kurulum, birleştirme ve bozuk dosyaların işlenmesini kapsar.
 
-### [PDF Yönetiminde Ustalaşma: Aspose.PDF .NET ile Verimli Sayfa Yönlendirmesi, Renk ve Boş Sayfa Algılama](./aspose-pdf-net-page-orientation-color-blank-detection/)
-Aspose.PDF for .NET'i kullanarak sayfa yönünü değiştirerek, beyaz rengi algılayarak ve boş sayfaları belirleyerek PDF belgelerini etkili bir şekilde nasıl yöneteceğinizi öğrenin.
 
 ### [PDF Manipülasyonunda Ustalaşma: .NET için Aspose.PDF Kullanımına Yönelik Kapsamlı Bir Kılavuz](./aspose-pdf-net-manipulation-guide/)
 Aspose.PDF for .NET ile PDF'leri nasıl verimli bir şekilde işleyeceğinizi öğrenin. Kurulumdan gelişmiş özelliklere kadar, bu kılavuz belge otomasyonu için ihtiyacınız olan her şeyi kapsar.

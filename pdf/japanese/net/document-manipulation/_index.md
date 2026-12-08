@@ -277,8 +277,6 @@ Aspose.PDF for .NET を使用して、表や画像を使った動的なPDFヘッ
 ### [Aspose.PDF for .NET で PDF 連結をマスターする: 総合ガイド](./mastering-pdf-concatenation-aspose-net-guide/)
 Aspose.PDF for .NET を使用して�数の PDF ファイルをシームレスに連結する方法を学びましょう。このガイドでは、セットアップ、連結、破損したファイルの処理について説明します。
 
-### [PDF 管理をマスターする: Aspose.PDF .NET による効率的なページ方向、色、空白検出](./aspose-pdf-net-page-orientation-color-blank-detection/)
-Aspose.PDF for .NET を使用して、ページの向きを変更したり、白色を検出したり、空白ページを識別したりすることで、PDF ドキュメントを効率的に管理する方法を学習します。
 
 ### [PDF操作をマスターする：Aspose.PDF .NETの包括的なガイド](./aspose-pdf-net-manipulation-guide/)
 Aspose.PDF for .NET を使ってPDFを効率的に操作する方法を学びましょう。セットアップから高度な機能まで、このガイドではドキュメント自動化に必要なすべてを網羅しています。
