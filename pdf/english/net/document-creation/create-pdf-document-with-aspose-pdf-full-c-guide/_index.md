@@ -1,18 +1,15 @@
 ---
 category: general
 date: 2026-03-06
-description: Create pdf document in C# using Aspose.PDF – learn how to add blank pages
-  pdf, textbox, widget, and save pdf quickly.
+description: Create pdf document in C# using Aspose.PDF – learn how to add blank pages pdf, textbox, and save pdf quickly.
 draft: false
 keywords:
 - create pdf document
 - add blank pages pdf
 - how to add textbox
-- how to add widget
 - how to save pdf
 language: en
-og_description: Create pdf document in C# with Aspose.PDF. This guide shows how to
-  add blank pages pdf, textbox, widget, and how to save pdf.
+og_description: Create pdf document in C# with Aspose.PDF. This guide shows how to add blank pages pdf, textbox, and how to save pdf.
 og_title: Create PDF Document with Aspose.PDF – Complete C# Tutorial
 tags:
 - pdf
@@ -31,13 +28,13 @@ url: /net/document-creation/create-pdf-document-with-aspose-pdf-full-c-guide/
 
 Ever needed to **create pdf document** from scratch in a .NET project and wondered where to start? You're not alone; many developers hit the same wall when the first requirement reads “generate a fillable PDF with the same textbox on three pages.” The good news? With Aspose.PDF you can spin up a professional‑looking PDF in just a handful of lines.
 
-In this tutorial we’ll walk through the whole process: from initializing a new PDF, **adding blank pages pdf**, inserting a **textbox**, replicating it with **widget** annotations, and finally **saving the PDF** to disk. By the end you’ll have a ready‑to‑use file named *MultiWidgetField.pdf* and a solid understanding of why each step matters.
+In this tutorial we’ll walk through the whole process: from initializing a new PDF, **adding blank pages pdf**, inserting a **textbox**, replicating it on additional pages, and finally **saving the PDF** to disk. By the end you’ll have a ready‑to‑use file named *MultiWidgetField.pdf* and a solid understanding of why each step matters.
 
 ## What This Guide Covers
 
 - Prerequisites you need before you type a single line of code.  
 - Step‑by‑step creation of a PDF document using Aspose.PDF for .NET.  
-- How to add blank pages, a textbox form field, and additional widget instances.  
+- How to add blank pages, a textbox form field, and additional instances of the same field on other pages.  
 - Tips for handling common pitfalls (e.g., page indexing, field naming collisions).  
 - A complete, copy‑and‑paste‑ready C# program you can run today.
 
@@ -47,7 +44,7 @@ No external documentation links, no “see the API docs” shortcuts—everythin
 
 Before diving in, make sure you have:
 
-1. **.NET 6.0** (or any later version) installed on your machine.  
+1. A .NET development environment (Visual Studio or the `dotnet` CLI).
 2. An active **Aspose.PDF for .NET** license or a temporary evaluation key.  
 3. A development environment like **Visual Studio 2022** or **VS Code** with the C# extension.  
 
@@ -71,7 +68,6 @@ for (int i = 0; i < 3; i++)                     // Loop to add pages
 }
 ```
 
-**Why this matters:** Aspose.PDF treats pages as a zero‑based collection internally, but its public API is 1‑based, so `Pages[1]` is the first page you just added. Adding pages up front gives you a canvas to place form fields later, and it’s far cheaper than inserting pages on the fly after the document has grown.
 
 > **Pro tip:** If you only need a single page, you can skip the loop and call `pdfDocument.Pages.Add()` once. Adding multiple pages in a loop keeps the code scalable.
 
@@ -91,42 +87,27 @@ TextBoxField commentField = new TextBoxField(
 };
 ```
 
-**Why the rectangle coordinates?** Aspose.PDF uses points (1/72 of an inch). The rectangle `(100, 700, 300, 730)` places the textbox roughly halfway down the page, 200 pt wide and 30 pt tall. Adjust these numbers to fit your layout.
+**Why the rectangle coordinates?** Adjust these numbers to fit your layout.
 
 > **Common question:** *Do I need to set the `Value` property?*  
 > No, it’s optional. Leaving it empty shows a blank field; setting a default can guide the user.
 
-## Step 3: Add Widget Annotations for the Same Field on Pages 2 and 3
-
-A **widget** is the visual representation of a form field on a specific page. By default a field appears only on the page where it was created. To reuse the same textbox on other pages, you attach additional `WidgetAnnotation` objects to the field’s `Widgets` collection.
+## Step 3: Place the Same Field on Pages 2 and 3
 
 ```csharp
-// Step 3 – Replicate the textbox on pages 2 and 3 using widgets
-commentField.Widgets.Add(new WidgetAnnotation(
-    pdfDocument.Pages[2],
-    new Rectangle(100, 700, 300, 730)   // Same position on page 2
-));
-
-commentField.Widgets.Add(new WidgetAnnotation(
-    pdfDocument.Pages[3],
-    new Rectangle(100, 700, 300, 730)   // Same position on page 3
-));
+// Step 3 – Add the same field to pages 2 and 3
+pdfDocument.Form.Add(commentField, 2);
+pdfDocument.Form.Add(commentField, 3);
 ```
 
-**Why widgets?** Without them, the user would see the textbox only on page 1, even though the underlying field exists. Widgets let you share a single logical field across multiple pages, ensuring the entered text appears everywhere the field is displayed.
+> **Edge case:** If you need the textbox at different coordinates on each page, create separate `TextBoxField` instances with their own rectangles and distinct `PartialName` values.
 
-> **Edge case:** If you need the textbox at different coordinates on each page, simply change the `Rectangle` values for each widget.
-
-## Step 4: Register the Field with the Document’s Form Collection
-
-Aspose.PDF keeps a central registry of all form fields. Adding the field to the `Form` collection makes it part of the PDF’s interactive form structure.
+## Step 4: Register the Field with the Document’s Form Collection (page 1)
 
 ```csharp
-// Step 4 – Add the field to the document’s form collection
-pdfDocument.Form.Add(commentField, "Comment");
+// Step 4 – Add the field to the document’s form collection (page 1)
+pdfDocument.Form.Add(commentField, 1);
 ```
-
-The second argument (`"Comment"`) is the field’s **fully qualified name**. It must be unique across the document; otherwise Aspose will throw an exception.
 
 ## Step 5: Save the Resulting PDF – How to Save PDF
 
@@ -184,20 +165,15 @@ namespace AsposePdfDemo
             };
 
             // -------------------------------------------------
-            // Step 3: Add widget annotations for pages 2 and 3
+            // Step 3: Place the same field on pages 2 and 3
             // -------------------------------------------------
-            commentField.Widgets.Add(new WidgetAnnotation(
-                pdfDocument.Pages[2],
-                new Rectangle(100, 700, 300, 730)));
-
-            commentField.Widgets.Add(new WidgetAnnotation(
-                pdfDocument.Pages[3],
-                new Rectangle(100, 700, 300, 730)));
+            pdfDocument.Form.Add(commentField, 2);
+            pdfDocument.Form.Add(commentField, 3);
 
             // -------------------------------------------------
-            // Step 4: Register the field with the document's form collection
+            // Step 4: Register the field with the document's form collection (page 1)
             // -------------------------------------------------
-            pdfDocument.Form.Add(commentField, "Comment");
+            pdfDocument.Form.Add(commentField, 1);
 
             // -------------------------------------------------
             // Step 5: Save the PDF (how to save pdf)
@@ -217,17 +193,13 @@ Run the program, navigate to `C:\Temp\`, and open the generated PDF. You’ll se
 
 | Scenario | What to Change | Why |
 |----------|----------------|-----|
-| **Different textbox size on each page** | Adjust the `Rectangle` values for each `WidgetAnnotation`. | Allows you to fit the field into varying layouts. |
-| **Read‑only field** | Set `commentField.ReadOnly = true;`. | Prevents users from editing the content after initial fill. |
+| **Different textbox size on each page** | Create separate `TextBoxField` instances with their own `Rectangle` values. | Allows you to fit the field into varying layouts. |
 | **Multi‑line textbox** | Set `commentField.Multiline = true;` and increase the rectangle height. | Enables longer comments without scrolling. |
 | **Adding a second field** | Create another `TextBoxField` (or any `FormField`) and repeat steps 2‑4 with a new name. | You can collect multiple pieces of information in the same PDF. |
 
 ## Pro Tips & Pitfalls to Avoid
 
-- **Page Indexing:** Remember that `pdfDocument.Pages[1]` is the first page, not `[0]`. Mixing 0‑based and 1‑based indexes leads to “Index out of range” exceptions.
-- **Field Naming Collisions:** Two fields cannot share the same fully qualified name. If you get an error about duplicate names, double‑check the string you pass to `Form.Add`.
 - **License vs. Evaluation:** The evaluation version adds a watermark on each page. Deploy a valid license to remove it in production.
-- **Performance:** Adding hundreds of pages in a loop is fine, but if you need to generate massive PDFs (thousands of pages), consider using
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
