@@ -45,8 +45,8 @@ Working with PDF documents programmatically often means inserting custom content
 
 ## Prerequisites
 
-- .NET 6.0 SDK or later (the code also works with .NET Framework 4.7+)
-- Aspose.PDF for .NET NuGet package (`Install-Package Aspose.Pdf`)
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
+- Aspose.PDF for .NET NuGet package (`Install-Package Aspose.PDF`)
 - An input PDF file named `input.pdf` placed in a known folder
 - Basic familiarity with C# console applications
 
@@ -59,6 +59,7 @@ The first step is to load the existing PDF so you can manipulate its pages.
 ```csharp
 using System;
 using Aspose.Pdf;
+using Aspose.Pdf.Drawing;
 
 class Program
 {
@@ -72,44 +73,30 @@ class Program
 
 ## Access specific PDF page
 
-Pages in Aspose are zero‑based, so the second page is index `1`. Accessing the correct page is essential before you insert anything.
+Pages in Aspose are 1‑based, so the second page has index `2`. Accessing the correct page is essential before you insert anything.
 
 ```csharp
-        // Access the second page (index 1)
-        Page page = document.Pages[1];
-```
-
-**Edge case:** If the PDF has fewer than two pages, `document.Pages[1]` throws an `ArgumentOutOfRangeException`. Guard against this by checking `document.Pages.Count` first.
-
-```csharp
+        // Ensure the PDF has at least two pages
         if (document.Pages.Count < 2)
         {
             Console.WriteLine("The PDF does not contain a second page.");
             return;
         }
+
+        // Access the second page (index 2)
+        Page page = document.Pages[2];
 ```
 
 ## Add paragraph to PDF page
 
-A paragraph is a container that can hold text, images, or graphics. Creating it gives you a flexible place to insert visual elements.
+Creating it gives you a flexible place to insert visual elements.
 
 ```csharp
         // Create a new paragraph that will hold graphics
         var paragraph = new Paragraph();
 ```
 
-**Why use a paragraph:** Aspose treats a paragraph as a layout block. Adding a graphic state to the paragraph ensures that any graphics you draw inherit the same rendering settings.
-
-## How to add graphics pdf – define a graphic state
-
-A graphic state lets you control properties such as line width, opacity, and dash pattern. Here we create a simple state named `GS0`.
-
-```csharp
-        // Define a graphic state (e.g., for transparency or line width)
-        paragraph.GraphicState = new GraphicState { Name = "GS0" };
-```
-
-**Practical tip:** You can reuse the same graphic state across multiple paragraphs to keep styling consistent.
+**Why use a paragraph:** 
 
 ## Insert paragraph PDF page – add the paragraph to the page
 
@@ -120,18 +107,28 @@ Now attach the paragraph to the page’s collection of paragraphs. This step act
         page.Paragraphs.Add(paragraph);
 ```
 
-At this point the page contains an empty paragraph ready for graphics. If you want to draw a shape, you can use the `page.Contents.Add` method or insert an `Image` object into the paragraph.
+At this point the page contains an empty paragraph ready for graphics. If you want to draw a shape, you can use a `Graph` object and add it to the page.
 
 ### Example: drawing a simple rectangle
 
 ```csharp
-        // Create a rectangle graphic using the defined graphic state
+        // Create a graph to hold drawing shapes
+        var graph = new Graph(500, 800); // width and height of the graph canvas
+
+        // Create a rectangle shape
         var rectangle = new Aspose.Pdf.Drawing.Rectangle(100, 500, 200, 600);
-        rectangle.GraphicState = paragraph.GraphicState;
-        page.Contents.Add(rectangle);
+        // Optionally set line width, color, etc.
+        rectangle.GraphInfo.Color = Aspose.Pdf.Color.Black;
+        rectangle.GraphInfo.LineWidth = 1;
+
+        // Add the rectangle to the graph
+        graph.Shapes.Add(rectangle);
+
+        // Add the graph (which contains the rectangle) to the page
+        page.Paragraphs.Add(graph);
 ```
 
-**Why this works:** The rectangle uses the same graphic state (`GS0`) you attached to the paragraph, so any styling you defined (like line width) applies automatically.
+**Why this works:** 
 
 ## Save the modified document
 
@@ -145,7 +142,7 @@ Finally, write the changes back to disk.
 }
 ```
 
-**Verification:** Open `output.pdf` in any PDF viewer. You should see the second page unchanged except for the invisible paragraph container (or the rectangle if you added the example). The file size may increase slightly because of the new objects.
+**Verification:** Open `output.pdf` in any PDF viewer. You should see the second page unchanged except for the rectangle drawn by the example. The file size may increase slightly because of the new objects.
 
 ## Common variations and edge cases
 
@@ -153,9 +150,8 @@ Finally, write the changes back to disk.
 |-----------|----------------|
 | **Adding text instead of graphics** | Use `paragraph.AppendText(new TextFragment("Your text"))` before adding the paragraph to the page. |
 | **Targeting the last page dynamically** | `Page page = document.Pages[document.Pages.Count];` (pages are 1‑based when using the `Count` property). |
-| **Multiple graphics on the same page** | Create additional `Paragraph` objects or reuse the same paragraph with multiple graphic objects. |
-| **Transparency required** | Set `paragraph.GraphicState = new GraphicState { Name = "GS0", FillOpacity = 0.5 }`. |
-| **Large PDFs – memory concerns** | Use `Document.Load` overload with `LoadOptions` to stream pages instead of loading the whole file. |
+| **Multiple graphics on the same page** | Create additional `Graph` objects or add more shapes to the same `Graph`. |
+| **Large PDFs – memory concerns** | Use the `Document` constructor with `LoadOptions` to stream pages instead of loading the whole file into memory. |
 
 ## Recap
 
