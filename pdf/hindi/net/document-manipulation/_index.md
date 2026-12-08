@@ -321,8 +321,6 @@ C# में Aspose.PDF का उपयोग करके PDF लेयर क
 ### [PDF में एम्बेडेड फ़ॉन्ट हटाने का तरीका – चरण‑दर‑चरण C# गाइड](./how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/)
 C# में Aspose.PDF का उपयोग करके PDF से एम्बेडेड फ़ॉन्ट को हटाने की प्रक्रिया सीखें।
 
-### [C# के साथ Aspose PDF का उपयोग करके PDF को रीडैक्ट कैसे करें – पूर्ण गाइड](./how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/)
-C# में Aspose PDF के साथ PDF फ़ाइलों से संवेदनशील जानकारी को हटाने और ब्लैकआउट करने की पूरी प्रक्रिया सीखें।
 
 ### [C# में PDF को रिडैक्ट कैसे करें – टेक्स्ट छुपाएँ और सामग्री हटाएँ](./how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/)
 C# में Aspose.PDF का उपयोग करके PDF से संवेदनशील टेक्स्ट को छुपाने और अनावश्यक सामग्री को हटाने की प्रक्रिया सीखें।

@@ -195,8 +195,6 @@ Aprenda como remover com eficiência todos os marcadores dos seus documentos PDF
 ### [Como remover todo o texto de PDFs usando Aspose.PDF .NET para manipulação de documentos](./remove-text-aspose-pdf-net-tutorial/)
 Aprenda a remover todo o texto de um PDF com eficiência usando o Aspose.PDF .NET. Perfeito para proteger dados confidenciais ou organizar documentos.
 
-### [Como censurar PDF em C# com Aspose PDF – Guia completo](./how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/)
-Aprenda a remover ou ocultar informações confidenciais de PDFs usando Aspose PDF para .NET em C# com este guia passo a passo.
 
 ### [Como remover ações de abertura de PDF usando Aspose.PDF para .NET: um guia completo](./remove-pdf-open-action-aspose-dotnet-guide/)
 Aprenda a eliminar ações de abertura indesejadas de arquivos PDF usando o Aspose.PDF para .NET. Este guia fornece instruções passo a passo e práticas recomendadas.

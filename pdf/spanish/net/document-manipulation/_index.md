@@ -341,8 +341,6 @@ Aprenda a redactar PDFs en C#, ocultando texto y eliminando contenido confidenci
 
 ### [Cómo reparar PDF en C# – Reparar archivos PDF corruptos rápidamente](./how-to-repair-pdf-in-c-fix-corrupted-pdf-files-quickly/)
 Aprenda a reparar archivos PDF dañados rápidamente usando Aspose.PDF para .NET con código C#.
-### [Cómo redactar PDF en C# con Aspose PDF – Guía completa](./how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/)
-Aprenda a redactar información confidencial de archivos PDF usando Aspose PDF para .NET con C#. Guía paso a paso.
 ### [Cómo comparar PDFs con Aspose – guía paso a paso](./how-to-compare-pdfs-with-aspose-step-by-step-guide/)
 Aprenda a comparar archivos PDF paso a paso usando Aspose.PDF para .NET.
 ### [Cómo eliminar fuentes incrustadas en PDF – Guía paso a paso en C#](./how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/)

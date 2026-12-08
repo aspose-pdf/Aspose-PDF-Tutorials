@@ -359,8 +359,6 @@ Naučte se, jak efektivně přidávat PDF soubory pomocí Aspose.PDF pro .NET s 
 ### [Jak přidat prázdnou stránku na konec PDF pomocí Aspose.PDF pro .NET | Podrobný návod](./add-empty-page-end-pdf-aspose-pdf-net/)
 Naučte se, jak bez problémů přidat prázdnou stránku na konec PDF souboru pomocí Aspose.PDF pro .NET. Tento komplexní tutoriál zahrnuje nastavení, implementaci a osvědčené postupy.
 
-### [Jak redigovat PDF v C# pomocí Aspose PDF – Kompletní průvodce](./how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/)
-Naučte se, jak pomocí Aspose PDF v C# provádět redakci PDF, odstraňovat citlivé informace a chránit dokumenty v tomto kompletním průvodci.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

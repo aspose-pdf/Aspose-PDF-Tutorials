@@ -327,8 +327,6 @@ Scopri come nascondere testo sensibile e rimuovere contenuti da PDF utilizzando 
 
 ### [Come riparare PDF in C# – Ripara rapidamente file PDF corrotti](./how-to-repair-pdf-in-c-fix-corrupted-pdf-files-quickly/)
 Scopri come riparare rapidamente file PDF corrotti con Aspose.PDF per .NET in C#.
-### [Come redigere PDF in C# con Aspose PDF – Guida completa](./how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/)
-Scopri come rimuovere o nascondere informazioni sensibili da PDF usando Aspose PDF per .NET con C# in questa guida completa.
 ### [Rimuovere il font da PDF con Aspose – Guida passo passo](./remove-font-from-pdf-with-aspose-step-by-step-guide/)
 Scopri come rimuovere i font da un documento PDF utilizzando Aspose.PDF per .NET con questa guida dettagliata passo passo.
 ### [Come rimuovere i font incorporati nei PDF – Guida passo‑passo C#](./how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/)

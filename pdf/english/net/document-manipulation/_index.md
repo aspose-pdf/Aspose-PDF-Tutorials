@@ -340,8 +340,6 @@ Learn how to redact sensitive information in PDFs using Aspose.PDF for .NET, hid
 
 ### [How to Repair PDF in C# – Fix Corrupted PDF Files Quickly](./how-to-repair-pdf-in-c-fix-corrupted-pdf-files-quickly/)
 Learn how to repair corrupted PDF files quickly using Aspose.PDF for .NET in C#.
-### [How to Redact PDF in C# with Aspose PDF – Complete Guide](./how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/)
-Learn how to permanently remove sensitive content from PDFs using Aspose.PDF for .NET with C# in this comprehensive step-by-step guide.
 ### [Visual PDF Diff in C# – Complete Guide to Compare Two PDFs](./visual-pdf-diff-in-c-complete-guide-to-compare-two-pdfs/)
 Learn how to compare two PDF files visually using Aspose.PDF for .NET in C#, with step-by-step code examples and best practices.
 
