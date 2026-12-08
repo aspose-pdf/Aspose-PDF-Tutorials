@@ -45,7 +45,7 @@ No external tools, no magic—just pure C# code you can copy‑paste into a cons
 
 ## Prerequisites
 
-- .NET 6.0 or later (the code works with .NET Framework 4.6+ as well).  
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - The **Aspose.PDF for .NET** NuGet package (`Install-Package Aspose.PDF`).  
 - A basic understanding of C# syntax (variables, `using` statements, etc.).  
 
@@ -78,26 +78,36 @@ Page page = pdfDocument.Pages.Add();
 
 ## Step 3: Define the Rectangle Bounds
 
-Now we’ll **draw rectangle pdf** by creating a `Rectangle` object. The constructor takes the lower‑left X/Y coordinates followed by width and height. In our example we want a rectangle that fits nicely inside the page, leaving a small margin.
+Now we’ll **draw rectangle pdf** by specifying the rectangle’s dimensions. The rectangle will be 500 × 700 points and positioned at the lower‑left corner of the page.
 
 ```csharp
-// Rectangle coordinates: (0,0) is the lower‑left corner of the page
-// Width = 500, Height = 700 – fits comfortably on an A4 page
-var rectangle = new Rectangle(0, 0, 500, 700);
+// Rectangle dimensions: lower‑left corner (0,0), width 500, height 700
+// These values will be used when creating the drawing shape.
 ```
-
-If you need a different size, just adjust the width/height values. The rectangle’s origin (0,0) aligns with the page’s bottom‑left corner, which is a common source of confusion for newcomers.
 
 ## Step 4: Add the Rectangle Shape to the Page
 
-With the rectangle object ready, we can **add rectangle shape** to the page. The `AddRectangle` method draws the outline using the current graphics state (default is a thin black line).
+Aspose.PDF does not provide an `AddRectangle` method. Instead, you create a `Graph` object, add a `Aspose.Pdf.Drawing.Rectangle` shape to the graph, and then add the graph to the page’s paragraph collection.
 
 ```csharp
-// Add the rectangle shape – this completes the add rectangle to pdf step
-page.AddRectangle(rectangle);
+// Create a graph that will hold the rectangle shape
+var graph = new Graph(500, 700);
+
+// Add a rectangle shape to the graph (positioned at 0,0 with the same size)
+graph.Shapes.Add(new Aspose.Pdf.Drawing.Rectangle(0, 0, 500, 700));
+
+// Add the graph (which contains the rectangle) to the page
+page.Paragraphs.Add(graph);
 ```
 
-You can customise the appearance by modifying the `Graphics` object before calling `AddRectangle`, e.g., setting `LineWidth` or `Color`. For a solid fill you’d use `page.AddAnnotation(new SquareAnnotation(...))`, but that’s beyond the scope of this simple guide.
+You can customise the appearance by modifying the shape’s `GraphInfo`, for example:
+
+```csharp
+// Set line width and stroke color
+graph.Shapes[0].GraphInfo.LineWidth = 2;
+graph.Shapes[0].GraphInfo.Color = Color.Blue;   // outline color
+graph.Shapes[0].GraphInfo.FillColor = Color.LightBlue; // fill color (optional)
+```
 
 ## Step 5: Save the PDF File
 
@@ -131,11 +141,19 @@ namespace PdfRectangleDemo
                 // Step 2: Add a blank page to the document
                 Page page = pdfDocument.Pages.Add();
 
-                // Step 3: Define a rectangle that fits inside the page bounds (0,0 to 500,700)
-                var rectangle = new Rectangle(0, 0, 500, 700);
+                // Step 3: Define rectangle dimensions (500 × 700 points)
+                // No separate Rectangle object is needed for drawing; we use a Graph.
 
-                // Step 4: Add the rectangle shape to the page
-                page.AddRectangle(rectangle);
+                // Step 4: Add the rectangle shape to the page via a Graph
+                var graph = new Graph(500, 700);
+                graph.Shapes.Add(new Aspose.Pdf.Drawing.Rectangle(0, 0, 500, 700));
+
+                // Optional: customize appearance
+                graph.Shapes[0].GraphInfo.LineWidth = 2;
+                graph.Shapes[0].GraphInfo.Color = Color.Blue;
+                graph.Shapes[0].GraphInfo.FillColor = Color.LightBlue;
+
+                page.Paragraphs.Add(graph);
 
                 // Step 5: Save the PDF file
                 string outputPath = @"C:\Temp\shapes.pdf";
@@ -148,16 +166,16 @@ namespace PdfRectangleDemo
 }
 ```
 
-**Expected output:** After running the program, open `C:\Temp\shapes.pdf`. You’ll see a single page with a black‑outlined rectangle positioned at the lower‑left corner, exactly 500 × 700 points in size.
+**Expected output:** After running the program, open `C:\Temp\shapes.pdf`. You’ll see a single page with a blue‑outlined rectangle positioned at the lower‑left corner, exactly 500 × 700 points in size.
 
 ## Common Questions & Edge Cases
 
 | Question | Answer |
 |----------|--------|
 | *Can I change the page size before adding the rectangle?* | Yes. Create a `Page` with custom dimensions: `var page = pdfDocument.Pages.Add(); page.PageInfo.Width = 600; page.PageInfo.Height = 800;` |
-| *What if I need a filled rectangle?* | Use a `Graphics` object: `page.Canvas.Rectangle(rectangle, Color.Blue, Color.LightBlue);` |
+| *What if I need a filled rectangle?* | Set the `FillColor` on the shape’s `GraphInfo` as shown in the example. |
 | *Is Aspose.PDF free?* | It offers a **free trial** with full functionality; a commercial license is required for production use. |
-| *How do I add multiple rectangles?* | Simply repeat steps 3‑4 with different `Rectangle` instances or adjust the coordinates. |
+| *How do I add multiple rectangles?* | Repeat the graph creation or add additional `Aspose.Pdf.Drawing.Rectangle` objects to the same graph’s `Shapes` collection. |
 
 ## Next Steps
 
