@@ -61,7 +61,6 @@ Un tutoriel de code pour Aspose.PDF Net
 ### [Créer un document PDF C# – Ajouter une page, dessiner un rectangle et enregistrer](./create-pdf-document-c-add-page-draw-rectangle-save/)
 Apprenez à créer un PDF en C#, ajouter une page, dessiner un rectangle et enregistrer le fichier avec Aspose.PDF.
 
-### [Créer un document PDF – Ajouter une page au PDF, baliser le titre et positionner les éléments](./create-pdf-document-add-page-to-pdf-tag-heading-and-position/)
 Apprenez à créer un PDF, ajouter une page, appliquer un tag de titre et positionner précisément des éléments avec Aspose.PDF pour .NET.
 ### [Créer un document PDF en C# – Ajouter une page vierge, des balises et un span](./create-pdf-document-in-c-add-blank-page-tags-and-span/)
 Apprenez à créer un PDF en C#, ajouter une page blanche, des balises et un élément span pour enrichir le document.

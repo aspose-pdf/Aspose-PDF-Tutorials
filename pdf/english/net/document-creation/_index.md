@@ -70,7 +70,6 @@ Learn how to create accessible, well‑structured tagged PDFs using Aspose.PDF f
 A code tutorial for Aspose.PDF Net
 ### [Create PDF document C# – add page, draw rectangle & save]({{< relref "create-pdf-document-c-add-page-draw-rectangle-save" >}})
 Learn how to create a PDF, add a page, draw a rectangle, and save the document using Aspose.PDF for .NET in C#.
-### [Create PDF document – add page to PDF, tag heading, and position elements]({{< relref "create-pdf-document-add-page-to-pdf-tag-heading-and-position" >}})
 Learn how to add a page, tag headings, and position elements in a PDF using Aspose.PDF for .NET.
 ### [Create PDF document in C# – step‑by‑Step guide]({{< relref "create-pdf-document-in-c-step-by-step-guide" >}})
 Learn how to create PDF documents in C# using Aspose.PDF for .NET with step‑by‑step instructions and sample code.

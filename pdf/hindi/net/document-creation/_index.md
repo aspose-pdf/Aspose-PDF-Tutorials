@@ -58,7 +58,6 @@ C# कोड से नया PDF पृष्ठ जोड़ें, आयत 
 ### [.NET के लिए Aspose.PDF के साथ PDF निर्माण और हेरफेर में महारत हासिल करें: एक व्यापक गाइड](./master-pdf-creation-aspose-pdf-net/)
 .NET के लिए Aspose.PDF का उपयोग करके जटिल PDF दस्तावेज़ बनाना सीखें। यह गाइड नेस्टेड टेबल बनाना, दोहराए जाने वाले कॉलम जोड़ना, और बहुत कुछ बताता है।
 ### [.NET के लिए Aspose.PDF के साथ मास्टर टैग की गई PDF रचना: एक्सेसिबिलिटी और SEO के लिए एक व्यापक गाइड](./master-tagged-pdf-creation-aspose-pdf-dotnet/)
-### [PDF दस्तावेज़ बनाएं – PDF में पृष्ठ जोड़ें, शीर्षक टैग करें, और तत्वों को स्थित करें](./create-pdf-document-add-page-to-pdf-tag-heading-and-position/)
 PDF दस्तावेज़ बनाना, पृष्ठ जोड़ना, शीर्षक टैग करना और तत्वों को इच्छित स्थान पर रखने के चरण-दर-स्टेप मार्गदर्शन।
 
 ### [Aspose.PDF .NET के साथ PDF बुकलेट निर्माण में महारत हासिल करें](./aspose-pdf-net-create-booklet-page-arrangement/)
