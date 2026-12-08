@@ -38,7 +38,6 @@ Before we begin, ensure that you have the following:
 
 ### Required Libraries and Dependencies:
 - **Aspose.PDF for .NET**: Essential for managing and manipulating PDF files within your .NET applications.
-- **.NET Framework or .NET Core/5+/6+**: Ensure compatibility with your project's framework version.
 
 ### Environment Setup Requirements:
 - A text editor or IDE like Visual Studio for writing and executing code.
@@ -76,7 +75,7 @@ Let’s break down the process into manageable steps:
 First, we'll load the PDF document you wish to manipulate:
 ```csharp
 // The path to the documents directory.
-string dataDir = RunExamples.GetDataDir_AsposePdf_Pages();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 // Open document
 Document pdfDocument = new Document(dataDir + "GetParticularPage.pdf");
@@ -89,7 +88,7 @@ Next, we access the specific page you want to extract:
 // Get particular page
 Page pdfPage = pdfDocument.Pages[2];
 ```
-*Explanation*: Here, `pdfDocument.Pages[2]` accesses the third page of the document (indexing starts at 1). Adjust the index based on your needs.
+Adjust the index based on your needs.
 
 ### 3. Save the Page as a New PDF Document
 Finally, save the extracted page to a new PDF file:
@@ -116,15 +115,6 @@ Extracting specific pages can be particularly useful in several scenarios:
 
 Integrating Aspose.PDF with systems like document management software can streamline workflows and enhance data presentation.
 
-## Performance Considerations
-Optimizing performance when working with PDFs is crucial:
-
-- **Resource Management**: Dispose of `Document` objects once they are no longer needed to free up memory.
-- **Batch Processing**: If extracting multiple pages, batch operations to minimize overhead.
-- **Efficient Disk I/O**: Write extracted files in batches or during off-peak hours.
-
-These best practices will ensure your application runs smoothly without unnecessary resource consumption.
-
 ## Conclusion
 You've now learned how to extract and save specific PDF pages using Aspose.PDF for .NET. This skill is invaluable when managing documents programmatically, offering flexibility and efficiency in handling PDF content.
 
@@ -137,13 +127,11 @@ Ready to take on more advanced PDF manipulations? Consider diving deeper into th
 ## FAQ Section
 
 1. **How do I ensure my extracted pages are high quality?**
-   - Use Aspose.PDF's built-in settings to maintain image and text quality during extraction.
 
 2. **Can I extract multiple pages at once?**
    - Yes, by adjusting the loop logic within your code snippet.
 
 3. **Is there a limit on PDF file size for extraction?**
-   - While no strict limits exist, performance may vary with very large files.
 
 4. **How do I handle encrypted PDFs?**
    - Use Aspose.PDF's decryption methods to access secured pages before extraction.
