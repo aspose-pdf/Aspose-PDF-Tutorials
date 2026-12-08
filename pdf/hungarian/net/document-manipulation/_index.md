@@ -283,8 +283,6 @@ Tanuld meg, hogyan hozhatsz létre dinamikus PDF-fejléceket táblázatokkal és
 ### [PDF-összefűzés elsajátítása az Aspose.PDF for .NET segítségével: Átfogó útmutató](./mastering-pdf-concatenation-aspose-net-guide/)
 Ismerje meg, hogyan fűzhet össze zökkenőmentesen több PDF-fájlt az Aspose.PDF for .NET használatával. Ez az útmutató a beállítást, az összefűzést és a sérült fájlok kezelését ismerteti.
 
-### [PDF-kezelés elsajátítása: Hatékony oldaltájolás, szín- és üres részfelismerés az Aspose.PDF .NET segítségével](./aspose-pdf-net-page-orientation-color-blank-detection/)
-Ismerje meg, hogyan kezelheti hatékonyan a PDF dokumentumokat az oldal tájolásának módosításával, a fehér szín érzékelésével és az üres oldalak azonosításával az Aspose.PDF for .NET segítségével.
 
 ### [PDF-manipuláció elsajátítása: Átfogó útmutató az Aspose.PDF .NET-hez való használatához](./aspose-pdf-net-manipulation-guide/)
 Ismerje meg, hogyan manipulálhatja hatékonyan a PDF-fájlokat az Aspose.PDF for .NET segítségével. A beállítástól a speciális funkciókig ez az útmutató mindent tartalmaz, amire a dokumentumautomatizáláshoz szüksége lehet.

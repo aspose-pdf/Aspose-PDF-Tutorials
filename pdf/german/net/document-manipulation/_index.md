@@ -275,8 +275,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET dynamische PDF-Kopfzeilen mit Tab
 ### [PDF-Verkettung mit Aspose.PDF für .NET meistern: Ein umfassender Leitfaden](./mastering-pdf-concatenation-aspose-net-guide/)
 Erfahren Sie, wie Sie mehrere PDF-Dateien mit Aspose.PDF für .NET nahtlos verketten. Diese Anleitung behandelt die Einrichtung, Verkettung und den Umgang mit beschädigten Dateien.
 
-### [PDF-Verwaltung meistern: Effiziente Seitenausrichtung, Farbe und Leerzeichenerkennung mit Aspose.PDF .NET](./aspose-pdf-net-page-orientation-color-blank-detection/)
-Erfahren Sie, wie Sie PDF-Dokumente effizient verwalten, indem Sie mit Aspose.PDF für .NET die Seitenausrichtung ändern, die weiße Farbe erkennen und leere Seiten identifizieren.
 
 ### [PDF-Manipulation meistern: Ein umfassender Leitfaden zur Verwendung von Aspose.PDF für .NET](./aspose-pdf-net-manipulation-guide/)
 Erfahren Sie, wie Sie PDFs mit Aspose.PDF für .NET effizient bearbeiten. Von der Einrichtung bis zu erweiterten Funktionen deckt dieser Leitfaden alles ab, was Sie für die Dokumentenautomatisierung benötigen.

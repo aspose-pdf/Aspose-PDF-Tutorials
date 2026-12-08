@@ -242,8 +242,6 @@ Naučte se, jak vytvářet dynamické záhlaví PDF s tabulkami a obrázky pomoc
 ### [Zvládnutí zřetězení PDF s Aspose.PDF pro .NET: Komplexní průvodce](./mastering-pdf-concatenation-aspose-net-guide/)
 Naučte se, jak bezproblémově zřetězit více PDF souborů pomocí Aspose.PDF pro .NET. Tato příručka se zabývá nastavením, zřetězením a zpracováním poškozených souborů.
 
-### [Zvládnutí správy PDF: Efektivní orientace stránek, barvy a detekce prázdných stránek s Aspose.PDF .NET](./aspose-pdf-net-page-orientation-color-blank-detection/)
-Naučte se, jak efektivně spravovat PDF dokumenty změnou orientace stránky, detekcí bílé barvy a identifikací prázdných stránek pomocí Aspose.PDF pro .NET.
 
 ### [Zvládnutí manipulace s PDF: Komplexní průvodce používáním Aspose.PDF pro .NET](./aspose-pdf-net-manipulation-guide/)
 Naučte se, jak efektivně manipulovat s PDF soubory pomocí Aspose.PDF pro .NET. Tato příručka pokrývá vše, co potřebujete pro automatizaci dokumentů, od nastavení až po pokročilé funkce.

@@ -272,8 +272,6 @@ Scopri come creare intestazioni PDF dinamiche con tabelle e immagini utilizzando
 ### [Padroneggiare la concatenazione PDF con Aspose.PDF per .NET: una guida completa](./mastering-pdf-concatenation-aspose-net-guide/)
 Scopri come concatenare senza problemi più file PDF utilizzando Aspose.PDF per .NET. Questa guida illustra la configurazione, la concatenazione e la gestione dei file danneggiati.
 
-### [Padroneggiare la gestione dei PDF: orientamento efficiente delle pagine, colore e rilevamento degli spazi vuoti con Aspose.PDF .NET](./aspose-pdf-net-page-orientation-color-blank-detection/)
-Scopri come gestire in modo efficiente i documenti PDF modificando l'orientamento della pagina, rilevando il colore bianco e identificando le pagine vuote utilizzando Aspose.PDF per .NET.
 
 ### [Padroneggiare la manipolazione dei PDF: una guida completa all'utilizzo di Aspose.PDF per .NET](./aspose-pdf-net-manipulation-guide/)
 Scopri come gestire in modo efficiente i PDF con Aspose.PDF per .NET. Dalla configurazione alle funzionalità avanzate, questa guida copre tutto ciò che serve per l'automazione dei documenti.

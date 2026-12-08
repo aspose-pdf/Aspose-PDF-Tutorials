@@ -285,8 +285,6 @@ Apprenez à créer des en-têtes PDF dynamiques avec des tableaux et des images 
 ### [Maîtriser la concaténation PDF avec Aspose.PDF pour .NET : un guide complet](./mastering-pdf-concatenation-aspose-net-guide/)
 Découvrez comment concaténer facilement plusieurs fichiers PDF avec Aspose.PDF pour .NET. Ce guide couvre la configuration, la concaténation et la gestion des fichiers corrompus.
 
-### [Maîtriser la gestion PDF : Orientation efficace des pages, couleur et détection des blancs avec Aspose.PDF .NET](./aspose-pdf-net-page-orientation-color-blank-detection/)
-Découvrez comment gérer efficacement les documents PDF en modifiant l’orientation des pages, en détectant la couleur blanche et en identifiant les pages vierges à l’aide d’Aspose.PDF pour .NET.
 
 ### [Maîtriser la manipulation PDF : Guide complet d'utilisation d'Aspose.PDF pour .NET](./aspose-pdf-net-manipulation-guide/)
 Apprenez à manipuler efficacement vos PDF avec Aspose.PDF pour .NET. De la configuration aux fonctionnalités avancées, ce guide couvre tout ce dont vous avez besoin pour automatiser vos documents.

@@ -285,8 +285,6 @@ Dowiedz się, jak tworzyć dynamiczne nagłówki PDF zawierające tabele i obraz
 ### [Opanowanie łączenia plików PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik](./mastering-pdf-concatenation-aspose-net-guide/)
 Dowiedz się, jak bezproblemowo łączyć wiele plików PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, łączenie i obsługę uszkodzonych plików.
 
-### [Opanowanie zarządzania plikami PDF: Efektywne wykrywanie orientacji stron, kolorów i pustych miejsc za pomocą Aspose.PDF .NET](./aspose-pdf-net-page-orientation-color-blank-detection/)
-Dowiedz się, jak efektywnie zarządzać dokumentami PDF, zmieniając orientację strony, wykrywając biały kolor i identyfikując puste strony za pomocą Aspose.PDF dla platformy .NET.
 
 ### [Opanowanie manipulacji plikami PDF: kompleksowy przewodnik po korzystaniu z Aspose.PDF dla .NET](./aspose-pdf-net-manipulation-guide/)
 Dowiedz się, jak skutecznie manipulować plikami PDF za pomocą Aspose.PDF dla .NET. Od konfiguracji po zaawansowane funkcje, ten przewodnik obejmuje wszystko, czego potrzebujesz do automatyzacji dokumentów.
