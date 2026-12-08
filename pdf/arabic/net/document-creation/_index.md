@@ -111,7 +111,6 @@
 {{< tutorial-card link="./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/" title="كيفية إنشاء ملف PDF ملخص باستخدام Aspose.Pdf.AI و OpenAI" imgSrc="./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/images/thumb.png" >}}
 
 ### [كيفية إنشاء مستند PDF مع صفحة فارغة ومستطيل](./how-to-create-pdf-document-with-a-blank-page-and-rectangle/)
-### [إنشاء مستند PDF بلغة C# باستخدام Aspose.Pdf](./create-pdf-document-in-c-with-aspose-pdf/)
 تعلم كيفية إنشاء مستند PDF باستخدام لغة C# ومكتبة Aspose.Pdf خطوة بخطوة.
 ### [إنشاء فقرة PDF باستخدام Aspose: إضافة رسومات وإدراج صفحة](./create-paragraph-pdf-aspose-add-graphics-and-insert-page/)
 ### [كيفية إنشاء عميل OpenAI وتوليد ملخص PDF في C#](./how-to-create-openai-client-and-generate-pdf-summary-in-c/)

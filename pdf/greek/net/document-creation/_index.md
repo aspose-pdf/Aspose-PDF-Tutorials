@@ -129,7 +129,6 @@
 Μάθετε πώς να δημιουργήσετε έγγραφο PDF/X‑4 με C# και Aspose.PDF ακολουθώντας βήμα‑βήμα οδηγίες.
 ### [Δημιουργία εγγράφου PDF με κενή σελίδα και ορθογώνιο](./how-to-create-pdf-document-with-a-blank-page-and-rectangle/)
 Μάθετε πώς να δημιουργήσετε έγγραφο PDF με κενή σελίδα και ορθογώνιο.
-### [Δημιουργία εγγράφου PDF σε C# με το Aspose.PDF](./create-pdf-document-in-c-with-aspose-pdf/)
 Μάθετε πώς να δημιουργήσετε ένα έγγραφο PDF σε C# χρησιμοποιώντας το Aspose.PDF.
 
 ### [Δημιουργία παραγράφου PDF με Aspose: προσθήκη γραφικών και εισαγωγή σελίδας](./create-paragraph-pdf-aspose-add-graphics-and-insert-page/)
