@@ -70,7 +70,6 @@ Hướng dẫn tạo tệp PDF trong C# bằng cách thêm trang, vẽ hình ch�
 
 ### [Làm chủ việc tạo sách PDF với Aspose.PDF .NET](./aspose-pdf-net-create-booklet-page-arrangement/)
 Hướng dẫn mã cho Aspose.PDF Net
-Tìm hiểu cách tạo tài liệu PDF bằng C#, thêm trang, vẽ hình chữ nhật và lưu lại.
 
 Hướng dẫn cách tạo tài liệu PDF, thêm trang, gắn thẻ tiêu đề và định vị các phần tử trong Aspose.PDF cho .NET.
 
@@ -84,7 +83,6 @@ Tìm hiểu cách thêm trang mới vào PDF và vẽ hình chữ nhật bằng 
 Hướng dẫn chi tiết cách tạo tài liệu PDF bằng Aspose.PDF trong .NET. Bao gồm các bước thiết lập và ví dụ mã thực tế.
 ### [Tạo tài liệu PDF trong C# – Hướng dẫn từng bước](./create-pdf-document-with-aspose-in-c-step-by-step-guide/)
 Hướng dẫn chi tiết cách tạo tài liệu PDF bằng Aspose trong C#, bao gồm các bước thiết lập và ví dụ mã thực tế.
-Hướng dẫn cách tạo PDF, thêm trang trắng và vẽ hình chữ nhật bằng Aspose.PDF cho .NET trong C#.
 ### [Tạo tài liệu PDF C# – Hướng dẫn thêm số Bates](./create-pdf-document-c-add-bates-numbering-guide/)
 Tìm hiểu cách thêm số Bates vào tài liệu PDF bằng Aspose.PDF cho .NET trong C#.
 

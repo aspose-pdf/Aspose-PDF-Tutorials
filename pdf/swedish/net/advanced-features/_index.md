@@ -75,7 +75,6 @@ Lär dig att visuellt jämföra PDF-dokument och skapa diff-filer med Aspose.Pdf
 
 ### [Jämför två PDF-dokument – Komplett C#-guide](./compare-two-pdf-documents-complete-c-guide/)
 Lär dig att jämföra två PDF-dokument i C# och skapa diff-filer med Aspose.PDF för .NET.
-Lär dig hur du lägger till transparens i PDF-dokument med Aspose.Pdf för .NET i en komplett guide.
 
 ### [Skapa sammanfattnings-PDF med Aspose.Pdf.AI – steg‑för‑steg‑guide](./create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
 Lär dig skapa en sammanfattnings‑PDF med Aspose.Pdf.AI i en detaljerad steg‑för‑steg‑guide.

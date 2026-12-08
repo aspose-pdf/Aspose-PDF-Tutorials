@@ -104,14 +104,8 @@ Apprenez à exporter la première page d’un PDF en image PNG à 300 DPI avec
 
 ### [Enregistrer un PDF en PNG et le convertir en PDF/X‑1a avec Aspose PDF](./save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/)
 Apprenez à enregistrer un PDF au format PNG puis à le convertir en PDF/X‑1a à l’aide d’Aspose PDF.
-Apprenez à convertir des fichiers PDF en images PNG de haute qualité en C# avec Aspose.PDF, grâce à un guide détaillé pas à pas.
-Apprenez à convertir des pages PDF en images PNG en C# avec Aspose.PDF .NET, étape par étape, pour un rendu de haute qualité.
-Apprenez à convertir des fichiers PDF en images PNG de haute qualité avec Aspose, en suivant un guide complet pas à pas.
 ### [Convertir docx en png en C# – Guide complet](./convert-docx-to-png-in-c-complete-guide/)
 Apprenez à convertir des fichiers DOCX en images PNG avec C# et Aspose.PDF, étape par étape.
-Apprenez à convertir une page PDF en image PNG de haute qualité avec Aspose.PDF, grâce à un guide complet pas à pas.
-Apprenez à convertir chaque page PDF en images PNG de haute qualité avec Aspose.PDF, étape par étape.
-Apprenez à créer un PDF, y ajouter une forme rectangle, puis le sauvegarder au format HTML avec Aspose.PDF pour .NET.
 
 ### [Convertir un PDF en PPTX avec Aspose.PDF pour .NET : guide étape par étape](./convert-pdf-to-pptx-aspose-dotnet-guide/)
 Apprenez à convertir efficacement des documents PDF en présentations PowerPoint avec Aspose.PDF pour .NET. Ce guide étape par étape couvre la conversion de base, les fonctionnalités avancées comme les diapositives et le suivi de la progression.
@@ -265,7 +259,6 @@ Apprenez à désactiver l'exportation d'images lors de la conversion PDF en HTML
 
 ### [Conversion PDF en TIFF dans .NET avec Aspose.PDF : guide étape par étape](./pdf-to-tiff-conversion-aspose-pdf-net/)
 Apprenez à convertir des documents PDF en images TIFF avec Aspose.PDF pour .NET. Maîtrisez les profondeurs de couleurs personnalisées et les techniques avancées de traitement d'image.
-Apprenez à convertir un PDF en HTML en suivant un guide complet avec Aspose.PDF pour .NET, incluant les meilleures pratiques et le code C#.
 
 Apprenez à convertir un PDF au format PDF/X‑1a, à exporter une page en PNG et à ajouter un tampon de texte avec Aspose.PDF pour .NET.
 

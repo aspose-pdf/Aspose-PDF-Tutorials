@@ -64,7 +64,6 @@ Impara a creare documenti PDF complessi utilizzando Aspose.PDF per .NET. Questa 
 Scopri come creare PDF accessibili e ben strutturati con tag utilizzando Aspose.PDF per .NET. Questa guida illustra come impostare le proprietà del documento, aggiungere link e incorporare immagini.
 ### [Padroneggiare la creazione di opuscoli PDF con Aspose.PDF .NET](./aspose-pdf-net-create-booklet-page-arrangement/)
 Un tutorial sul codice per Aspose.PDF Net
-Impara a creare un PDF in C#, aggiungere una pagina, disegnare un rettangolo e salvare il documento con Aspose.PDF per .NET.
 
 ### [Crea documento PDF con una pagina vuota e un rettangolo](./how-to-create-pdf-document-with-a-blank-page-and-rectangle/)
 Impara a generare un PDF in C# aggiungendo una pagina vuota e disegnando un rettangolo con Aspose.PDF per .NET.
@@ -78,7 +77,6 @@ Scopri come generare un documento PDF in C# con Aspose.PDF passo dopo passo, inc
 Scopri come aggiungere pagine e forme a un PDF e salvarlo usando Aspose.PDF per .NET.
 ### [Crea documento PDF in C# – Guida passo‑passo](./create-pdf-document-with-aspose-in-c-step-by-step-guide/)
 Scopri come generare un documento PDF da zero in C# con Aspose, seguendo istruzioni dettagliate passo‑passo.
-Impara a creare un PDF in C#, aggiungere una pagina vuota e disegnare un rettangolo usando Aspose.PDF per .NET.
 ### [Crea documento PDF in C# – Aggiungi pagina vuota, tag e span](./create-pdf-document-in-c-add-blank-page-tags-and-span/)
 Scopri come creare un documento PDF in C# aggiungendo una pagina vuota, tag e span per migliorare l'accessibilità e la formattazione.
 
@@ -111,7 +109,6 @@ Impara a generare un PDF contenente un'immagine HEIC usando Aspose.PDF per .NET 
 
 ### [Creare documento PDF con Aspose.Pdf – Guida completa passo‑passo](./create-pdf-document-with-aspose-pdf-full-step-by-step-guide/)
 Scopri come generare un documento PDF da zero utilizzando Aspose.Pdf con questa guida completa passo‑passo.
-Scopri come aggiungere numerazione Bates a un documento PDF generato con Aspose.PDF per .NET in C#.
 
 
 ### [Creare documento PDF in C# con Aspose.PDF](./create-pdf-document-in-c-with-aspose-pdf/)

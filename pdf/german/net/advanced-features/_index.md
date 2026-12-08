@@ -66,7 +66,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDFs vergleichen und Unterschiede
 
 ### [PDF-Transparenz in C# bearbeiten – Schritt‑für‑Schritt‑Anleitung](./edit-pdf-transparency-in-c-step-by-step-guide/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET die Transparenz von PDF-Elementen in C# anpassen und visuelle Effekte steuern.
-Erfahren Sie, wie Sie mit Aspose.PDF für .NET OCR auf PDF‑Dokumenten ausführen und Text extrahieren – komplette Anleitung in C#.
 ### [Jede PDF‑Ebene mit Aspose.Pdf speichern – Schritt‑für‑Schritt‑Anleitung](./save-each-pdf-layer-with-aspose-pdf-step-by-step-guide/)
 Erfahren Sie, wie Sie mit Aspose.Pdf jede Ebene eines PDFs einzeln speichern und die Dokumentenverwaltung optimieren.
 ### [So vergleichen Sie zwei PDF-Dokumente – Vollständiger C#‑Leitfaden](./compare-two-pdf-documents-complete-c-guide/)

@@ -60,8 +60,6 @@ Aspose.PDF for .NET을 사용하여 PDF의 첫 페이지를 300 DPI PNG 이미�
 
 ### [Aspose PDF를 사용하여 PDF를 PNG로 저장하고 PDF/X‑1a로 변환](./save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/)
 Aspose PDF를 사용해 PDF를 PNG 이미지로 저장한 뒤 PDF/X‑1a 표준으로 변환하는 방법을 단계별로 안내합니다.
-Aspose.PDF for .NET을 사용하여 PDF 페이지를 고품질 PNG 이미지로 변환하는 단계별 완전 가이드입니다.
-Aspose.PDF for .NET을 사용하여 PDF 페이지를 고품질 PNG 이미지로 변환하는 전체 단계별 가이드
 
 ### [Aspose.PDF for .NET을 사용하여 PDF를 BMP로 변환: 단계별 가이드](./convert-pdf-to-bmp-aspose-pdf-net/)
 이 포괄적인 가이드를 통해 Aspose.PDF for .NET을 사용하여 PDF 페이지를 고품질 BMP 이미지로 변환하는 방법을 알아보세요.
@@ -113,7 +111,6 @@ Aspose.PDF for .NET을 사용하여 C#에서 PDF를 HTML로 내보내는 전체 
 
 ### [Aspose.PDF for .NET을 사용하여 PDF를 PPTX로 변환: 단계별 가이드](./convert-pdf-to-pptx-aspose-dotnet-guide/)
 Aspose.PDF for .NET을 사용하여 PDF 문서를 PowerPoint 프레젠테이션으로 효율적으로 변환하는 방법을 알아보세요. 이 단계별 가이드는 기본 변환, 이미지 슬라이드와 같은 고급 기능, 진행률 추적 등을 다룹니다.
-Aspose.PDF for .NET을 사용하여 C#에서 PDF를 PNG 이미지로 변환하는 방법을 단계별로 안내합니다.
 
 
 ### [Aspose.PDF .NET을 사용하여 PDF를 SVG로 변환: 단계별 가이드](./aspose-pdf-net-pdf-to-svg-conversion/)
