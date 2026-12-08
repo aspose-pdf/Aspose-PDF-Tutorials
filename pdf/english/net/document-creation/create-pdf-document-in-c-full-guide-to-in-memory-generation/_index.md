@@ -104,7 +104,7 @@ var resourcesEditor = new DictionaryEditor(pdfPage.Resources);
 
 ## Step 4 – Create a Custom ExtGState (e.g., for Redaction)
 
-An **ExtGState** (external graphics state) lets you define properties such as opacity, blend mode, or overprint. The page's `ExtGState` resource is a dictionary of *named* graphics states, so we build one graphics state and store it under the name `GS0`; a content stream selects it by that name.
+An **ExtGState** (external graphics state) lets you define properties such as opacity, blend mode, or overprint. Here we create a minimal dictionary that you could later expand for redaction.
 
 ```csharp
 // Step 4: Create a graphics state and an ExtGState dictionary that names it
@@ -206,7 +206,7 @@ The illustration shows where the **ExtGState** lives inside the page’s resourc
 
 ### 1️⃣ What if I need multiple ExtGState entries?
 
-Add each one to the same `ExtGState` dictionary under its own name:
+You can add additional graphics states:
 
 ```csharp
 var halfOpaque = CosPdfDictionary.CreateEmptyDictionary(pdfDocument);
@@ -218,7 +218,7 @@ extGState.Add("GS1", halfOpaque);
 extGState.Add("GS2", invisible);
 ```
 
-Remember to reference the correct name in your content stream.
+Remember to reference the correct key in your content stream.
 
 ### 2️⃣ How do I finally persist the PDF?
 
