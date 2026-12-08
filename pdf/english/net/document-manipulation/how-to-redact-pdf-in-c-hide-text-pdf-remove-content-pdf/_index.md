@@ -34,8 +34,8 @@ The good news? With Aspose.Pdf for .NET you can do all of that in a handful of l
 
 ## Prerequisites & What You’ll Build
 
-- **.NET 6+** (or .NET Framework 4.6+ – the API is the same)
-- **Aspose.Pdf for .NET** NuGet package (`Aspose.Pdf`)
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
+- **Aspose.PDF for .NET** NuGet package (`Aspose.PDF`)
 - A basic understanding of C# syntax (nothing fancy required)
 
 We’ll produce a file called `redacted.pdf` that contains a red rectangle covering the coordinates (100, 100)‑(300, 200). Anything underneath that rectangle will be permanently removed, which is exactly what you need when you’re asked to **hide text pdf** for GDPR or legal reasons.
@@ -55,7 +55,7 @@ First, create a new console app (or integrate into an existing service) and inst
 ```bash
 dotnet new console -n PdfRedactionDemo
 cd PdfRedactionDemo
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
 > **Why?** Installing the package pulls in the `Aspose.Pdf` assembly, which contains `Document`, `RedactionAnnotation`, and all the low‑level PDF objects you’ll need. Without it you can’t **remove content pdf** programmatically.
@@ -68,7 +68,6 @@ We start with a blank PDF – think of it as a fresh sheet of paper you can writ
 using System;
 using Aspose.Pdf;
 using Aspose.Pdf.Annotations;
-using Aspose.Pdf.Redactions;
 
 class Program
 {
@@ -92,8 +91,8 @@ Here we specify the rectangle that will be stripped from the page.
 
 ```csharp
         // Step 3: Define a redaction annotation covering the desired area
-        var redactionRect = new Rectangle(100, 100, 300, 200);
-        var redactionAnnotation = new RedactionAnnotation(redactionRect)
+        var redactionRect = new Aspose.Pdf.Rectangle(100, 100, 300, 200);
+        var redactionAnnotation = new RedactionAnnotation(page, redactionRect)
         {
             // Optional: set the fill color to a solid black for visual feedback
             FillColor = Color.Black,
@@ -101,33 +100,21 @@ Here we specify the rectangle that will be stripped from the page.
             OverlayText = "REDACTED"
         };
 
-        // Attach the annotation to the first page (index 1)
-        pdfDocument.Pages[1].Annotations.Add(redactionAnnotation);
+        // Attach the annotation to the page
+        page.Annotations.Add(redactionAnnotation);
 ```
 
 **Why?** The `RedactionAnnotation` tells Aspose *where* to erase data. The rectangle uses PDF coordinate space (origin at bottom‑left). If you’re used to Windows GDI coordinates, remember the Y‑axis is flipped.
 
-> **Common mistake:** Forgetting to add the annotation to `Pages[1].Annotations`. The annotation will exist, but nothing gets redacted.
-
-### 4. Prepare Resources (e.g., XObjects) – Advanced Use
-
-If you plan to embed images or custom graphics into the redaction area, you can preload them into the annotation’s resources dictionary.
-
-```csharp
-        // Step 4: Access the annotation's resources dictionary (optional)
-        var resources = redactionAnnotation.Resources;
-        // Example: add an XObject later – omitted here for brevity
-```
-
-**Why include this step?** Even when you only need a simple black box, exposing the resources dictionary signals to the engine that you *might* add extra content later. It’s a harmless call that keeps the code flexible for future enhancements.
+> **Common mistake:** Forgetting to add the annotation to `page.Annotations`. The annotation will exist, but nothing gets redacted.
 
 ### 5. Apply the Redaction and Save the PDF
 
-Calling `Redact()` actually erases the content. Then we persist the file.
+Calling `Redact()` on the annotation actually erases the content. Then we persist the file.
 
 ```csharp
         // Step 5: Apply the redaction and save the PDF
-        pdfDocument.Redact();   // This processes all redaction annotations
+        redactionAnnotation.Redact();   // This processes the annotation
         pdfDocument.Save("redacted.pdf");
 
         Console.WriteLine("Redacted PDF saved as redacted.pdf");
@@ -135,7 +122,7 @@ Calling `Redact()` actually erases the content. Then we persist the file.
 }
 ```
 
-**Why call `Redact()`?** Simply adding the annotation doesn’t modify the underlying streams. `Redact()` walks through each annotation, removes the covered objects, and optionally adds overlay text. Skipping this step would leave the original data intact—defeating the purpose of **how to redact pdf**.
+**Why call `Redact()`?** Simply adding the annotation doesn’t modify the underlying streams. Skipping this step would leave the original data intact—defeating the purpose of **how to redact pdf**.
 
 ---
 
@@ -147,9 +134,8 @@ Copy‑paste the entire listing into `Program.cs` and run `dotnet run`. You’ll
 using System;
 using Aspose.Pdf;
 using Aspose.Pdf.Annotations;
-using Aspose.Pdf.Redactions;
 using Aspose.Pdf.Text;   // For TextFragment
-using Aspose.Pdf.Drawing; // For Color
+using Aspose.Pdf.Drawing; // For drawing primitives
 
 class Program
 {
@@ -163,19 +149,16 @@ class Program
         page.Paragraphs.Add(new TextFragment("Sensitive data: 123‑45‑6789"));
 
         // Define a redaction annotation covering the desired area
-        var redactionRect = new Rectangle(100, 100, 300, 200);
-        var redactionAnnotation = new RedactionAnnotation(redactionRect)
+        var redactionRect = new Aspose.Pdf.Rectangle(100, 100, 300, 200);
+        var redactionAnnotation = new RedactionAnnotation(page, redactionRect)
         {
             FillColor = Color.Black,
             OverlayText = "REDACTED"
         };
-        pdfDocument.Pages[1].Annotations.Add(redactionAnnotation);
-
-        // (Optional) Access resources dictionary – useful for XObjects
-        var resources = redactionAnnotation.Resources;
+        page.Annotations.Add(redactionAnnotation);
 
         // Apply redaction and save the PDF
-        pdfDocument.Redact();
+        redactionAnnotation.Redact();
         pdfDocument.Save("redacted.pdf");
 
         Console.WriteLine("Redacted PDF saved as redacted.pdf");
@@ -192,10 +175,8 @@ class Program
 | Question | Answer |
 |----------|--------|
 | **Can I redact multiple pages at once?** | Yes – just loop through `pdfDocument.Pages` and add a `RedactionAnnotation` to each page’s `Annotations` collection. |
-| **What if the redaction area overlaps existing images?** | The redaction engine removes *all* objects intersecting the rectangle, including images, vectors, and text. |
 | **Do I need to call `Redact()` after every new annotation?** | No. Call it once after you’ve added *all* annotations you want to apply. |
 | **How do I keep the original PDF unchanged?** | Load the source file into a `Document`, clone it (`var clone = (Document)source.Clone();`), apply redactions to the clone, then save the clone. |
-| **Is the redaction reversible?** | No. Once `Redact()` runs, the original content is stripped from the PDF stream. Keep a backup if you might need the unredacted version later. |
 
 ---
 
@@ -212,7 +193,7 @@ Each of these builds on the same `Aspose.Pdf` fundamentals you just learned, so 
 
 ## Conclusion
 
-You now have a solid, production‑ready answer to **how to redact pdf** in C#. By creating a `Document`, adding a `RedactionAnnotation`, calling `Redact()`, and saving the file, you can reliably **hide text pdf**, **remove content pdf**, and **redact area in pdf** without third‑party editors.  
+You now have a solid, production‑ready answer to **how to redact pdf** in C#. By creating a `Document`, adding a `RedactionAnnotation`, calling `Redact()` on the annotation, and saving the file, you can reliably **hide text pdf**, **remove content pdf**, and **redact area in pdf** without third‑party editors.  
 
 Give it a try on your own files, experiment with multiple rectangles, and maybe even automate the process for batch redaction pipelines. If you run into any snags, drop a comment below – happy coding!
 
