@@ -69,7 +69,7 @@ To start using Aspose.PDF in your project:
 using Aspose.Pdf;
 
 // Initialize the Document object
-document doc = new Document();
+Document doc = new Document();
 ```
 
 ## Implementation Guide
@@ -80,10 +80,11 @@ We'll break down the features into logical sections for ease of understanding an
 Setting page margins ensures uniformity across your PDF documents. Here's how to define margins using Aspose.PDF for .NET.
 
 ##### Step-by-Step Implementation
-1. **Initialize the Document Object**
+1. **Initialize the Document Object**  
    Begin by creating a new `Document` object which serves as the container for your PDF content.
-2. **Add a Page and Set Margins**
+2. **Add a Page and Set Margins**  
    Add a page to your document and define its margins using `MarginInfo`.
+
 ```csharp
 using Aspose.Pdf;
 
@@ -108,19 +109,19 @@ public class SetPageMargins {
     }
 }
 ```
-**Explanation**: 
-- `MarginInfo` allows you to specify top, bottom, left, and right margins.
-- These values are in points (1 point = 1/72 inch).
+**Explanation**:  
+- `MarginInfo` allows you to specify top, bottom, left, and right margins.  
 
 ### Adding Header Content (H2)
 #### Overview
 Headers provide context at the top of each page. Here's how to add text to a PDF header.
 
 ##### Step-by-Step Implementation
-1. **Initialize Document and Add Page**
+1. **Initialize Document and Add Page**  
    As before, start by creating your document and adding a new page.
-2. **Create Header Content**
+2. **Create Header Content**  
    Use `HeaderFooter` to define what goes into the header.
+
 ```csharp
 using Aspose.Pdf;
 using Aspose.Pdf.Text;
@@ -132,50 +133,44 @@ public class AddHeaderContent {
         Page page = doc.Pages.Add();
         
         // Create HeaderFooter for the header
-        HeaderFooter hfFirst = new HeaderFooter { MarginLeft = 50, MarginRight = 50 };
+        HeaderFooter hfFirst = new HeaderFooter { Margin = new MarginInfo { Left = 50, Right = 50 } };
         page.Header = hfFirst;
         
-        // Add text to the header
-        TextFragment t1 = new TextFragment("Report Title") {
-            TextState = {
-                Font = FontRepository.FindFont("Arial"),
-                FontSize = 16,
-                ForegroundColor = Aspose.Pdf.Color.Black,
-                FontStyle = FontStyles.Bold,
-                HorizontalAlignment = Aspose.Pdf.HorizontalAlignment.Center,
-                LineSpacing = 5f
-            }
-        };
+        // Add first line of header text
+        TextFragment t1 = new TextFragment("Report Title");
+        t1.TextState.Font = FontRepository.FindFont("Arial");
+        t1.TextState.FontSize = 16;
+        t1.TextState.FontStyle = FontStyles.Bold;
+        t1.TextState.ForegroundColor = Aspose.Pdf.Color.Black;
+        t1.TextState.HorizontalAlignment = Aspose.Pdf.HorizontalAlignment.Center;
+        t1.TextState.LineSpacing = 5f;
+        hfFirst.Paragraphs.Add(t1);
         
-hfFirst.Paragraphs.Add(t1);
-        
-        TextFragment t2 = new TextFragment("Report_Name") {
-            TextState = {
-                Font = FontRepository.FindFont("Arial"),
-                ForegroundColor = Aspose.Pdf.Color.Black,
-                HorizontalAlignment = Aspose.Pdf.HorizontalAlignment.Center,
-                LineSpacing = 5f,
-                FontSize = 12
-            }
-        };
-        
-hfFirst.Paragraphs.Add(t2);
+        // Add second line of header text
+        TextFragment t2 = new TextFragment("Report_Name");
+        t2.TextState.Font = FontRepository.FindFont("Arial");
+        t2.TextState.FontSize = 12;
+        t2.TextState.ForegroundColor = Aspose.Pdf.Color.Black;
+        t2.TextState.HorizontalAlignment = Aspose.Pdf.HorizontalAlignment.Center;
+        t2.TextState.LineSpacing = 5f;
+        hfFirst.Paragraphs.Add(t2);
     }
 }
 ```
-**Explanation**: 
-- `HeaderFooter` is used to define header content.
-- Text properties such as font, size, color, and alignment are configured using `TextFragment`.
+**Explanation**:  
+- `HeaderFooter` is used to define header content.  
+- Text properties such as font, size, color, and alignment are configured via the `TextState` of each `TextFragment`.
 
 ### Adding Footer Content with Table (H2)
 #### Overview
 Footers can contain additional information like page numbers or dates. Let's insert a table into the footer.
 
 ##### Step-by-Step Implementation
-1. **Initialize Document and Add Page**
+1. **Initialize Document and Add Page**  
    Start by creating your document object and adding a new page.
-2. **Create Footer Content with Table**
+2. **Create Footer Content with Table**  
    Use `HeaderFooter` for footer setup and add a `Table`.
+
 ```csharp
 using Aspose.Pdf;
 using Aspose.Pdf.Text;
@@ -187,48 +182,48 @@ public class AddFooterContentWithTable {
         Page page = doc.Pages.Add();
         
         // Create HeaderFooter for the footer
-        HeaderFooter hfFoot = new HeaderFooter { MarginLeft = 50, MarginRight = 50 };
+        HeaderFooter hfFoot = new HeaderFooter { Margin = new MarginInfo { Left = 50, Right = 50 } };
         page.Footer = hfFoot;
         
         // Add a table to the footer's paragraphs collection
         Table tab2 = new Table {
             ColumnWidths = "165 172 165" // Set column widths
         };
+        hfFoot.Paragraphs.Add(tab2);
         
-hfFoot.Paragraphs.Add(tab2);
-        
-        // Create and add rows with cells containing text fragments
+        // Create and add a row
         Row row3 = tab2.Rows.Add();
         
+        // Add cells with text fragments
         TextFragment t3 = new TextFragment("Generated on test date");
         TextFragment t4 = new TextFragment("Report Name");
         TextFragment t5 = new TextFragment("Page $p of $P");
-
-        // Configure cell alignments and add text fragments
-        row3.Cells[0].Alignment = Aspose.Pdf.HorizontalAlignment.Left;
-        row3.Cells.Add(t3);
         
-        row3.Cells[1].Alignment = Aspose.Pdf.HorizontalAlignment.Center;
+        row3.Cells.Add(t3);
+        row3.Cells[0].Alignment = Aspose.Pdf.HorizontalAlignment.Left;
+        
         row3.Cells.Add(t4);
-
-        row3.Cells[2].Alignment = Aspose.Pdf.HorizontalAlignment.Right;
+        row3.Cells[1].Alignment = Aspose.Pdf.HorizontalAlignment.Center;
+        
         row3.Cells.Add(t5);
+        row3.Cells[2].Alignment = Aspose.Pdf.HorizontalAlignment.Right;
     }
 }
 ```
-**Explanation**: 
-- A `Table` is added to the footer, allowing structured data display.
-- `$p` and `$P` are placeholders for current page number and total pages.
+**Explanation**:  
+- A `Table` is added to the footer, allowing structured data display.  
+- `$p` and `$P` are placeholders for the current page number and total pages.
 
 ### Adding a Table with Customized Borders (H2)
 #### Overview
 Tables are essential for displaying organized data. Let's customize table borders and padding.
 
 ##### Step-by-Step Implementation
-1. **Initialize Document and Add Page**
+1. **Initialize Document and Add Page**  
    As always, start by creating your document object and adding a new page.
-2. **Create and Customize Table**
+2. **Create and Customize Table**  
    Define column widths, set default cell padding, and customize borders.
+
 ```csharp
 using System.IO;
 using Aspose.Pdf;
@@ -245,17 +240,17 @@ public class AddCustomTable {
         // Create Table and set column widths
         Table table = new Table {
             ColumnWidths = "100 200 100",
-            DefaultCellPadding = new MarginInfo(10, 5, 10, 5)
+            DefaultCellPadding = new MarginInfo { Left = 10, Bottom = 5, Right = 10, Top = 5 }
         };
         
         // Customize border for the table and cells
-        table.Border = new BorderInfo(BorderSide.All, .5f, Aspose.Pdf.Color.Black);
-        table.DefaultCellBorder = new BorderInfo(BorderSide.All, .2f, Aspose.Pdf.Color.Gray);
+        table.Border = new BorderInfo(BorderSide.All, 0.5f, Aspose.Pdf.Color.Black);
+        table.DefaultCellBorder = new BorderInfo(BorderSide.All, 0.2f, Aspose.Pdf.Color.Gray);
         
         // Add rows with data
         Row row1 = table.Rows.Add();
         row1.Cells.Add("Header 1");
-        row1.Cells[0].Background = Color.LightGray;
+        row1.Cells[0].BackgroundColor = Aspose.Pdf.Color.LightGray;
         row1.Cells.Add("Header 2");
         row1.Cells.Add("Header 3");
         
@@ -263,15 +258,15 @@ public class AddCustomTable {
         row2.Cells.Add("Data 1");
         row2.Cells.Add("Data 2");
         row2.Cells.Add("Data 3");
-
+        
         // Add the Table to the Page's Paragraphs collection
         page.Paragraphs.Add(table);
     }
 }
 ```
-**Explanation**: 
-- The `Table` object is used with specified column widths and cell padding.
-- Borders are customized for both the table and individual cells using `BorderInfo`.
+**Explanation**:  
+- The `Table` object is used with specified column widths and cell padding.  
+- Borders are customized for both the table and individual cells using `BorderInfo`.  
 - Rows and data cells are added to display structured information.
 
 ### Conclusion
