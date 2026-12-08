@@ -81,7 +81,7 @@ Deleting pages can reduce file size or remove outdated information. We'll focus 
 1. **Open the Document**
    Specify the path to your PDF document and load it using the `Document` class:
    ```csharp
-   string dataDir = RunExamples.GetDataDir_AsposePdf_Pages();
+   string dataDir = "YOUR DOCUMENT DIRECTORY";
    Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
    ```
 2. **Specify the Page to Delete**
