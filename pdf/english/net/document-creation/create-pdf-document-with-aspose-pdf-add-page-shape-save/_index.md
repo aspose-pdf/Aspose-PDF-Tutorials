@@ -37,10 +37,10 @@ In this tutorial we’ll walk through a complete, ready‑to‑run example that 
 - How to initialize an Aspose.PDF `Document` object.  
 - The exact steps to **add page to pdf** and why you should add pages before any content.  
 - How to define and style an **Aspose PDF rectangle** using `Rectangle` and `GraphInfo`.  
-- The method `CheckGraphicsBoundary` that tells you if a shape fits—perfect for avoiding clipped graphics.  
+- How to verify that a shape fits inside the page boundaries using a manual boundary check.  
 - The simplest way to **save pdf file** while handling potential boundary issues.  
 
-**Prerequisites:** .NET 6+ (or .NET Framework 4.6+), Visual Studio or any C# IDE, and a valid Aspose.PDF license (or the free evaluation). No other third‑party libraries are required.
+**Prerequisites:** A .NET development environment (Visual Studio or the `dotnet` CLI) and a valid Aspose.PDF license (or the free evaluation). No other third‑party libraries are required.
 
 ---
 
@@ -62,11 +62,11 @@ var pdfDocument = new Document();
 
 ## Step 2 – Add a Page to PDF
 
-A PDF without pages is like a book with no pages—pretty useless. Adding a page is a one‑liner, but you should understand the default page size (A4 = 595 × 842 points) because it influences how your shapes will render.
+A PDF without pages is like a book with no pages—pretty useless. Adding a page is a one‑liner, but you should understand the page size because it influences how your shapes will render.
 
 ```csharp
 // Step 2: Add a page to the document
-Page pdfPage = pdfDocument.Pages.Add();   // A4 size by default
+Page pdfPage = pdfDocument.Pages.Add();
 ```
 
 > **Pro tip:** If you need a custom size, use `pdfDocument.Pages.Add(width, height)`—just remember that all coordinates are measured in points (1 pt = 1/72 inch).
@@ -78,48 +78,54 @@ Page pdfPage = pdfDocument.Pages.Add();   // A4 size by default
 Now we create a rectangle larger than the page. This is intentional: we’ll later demonstrate how to detect overflow.
 
 ```csharp
-// Step 3: Define a rectangle larger than the page size (A4 = 595×842)
-var oversizedRect = new Rectangle(0, 0, 800, 1200);
+// Step 3: Define a rectangle larger than the page
+var oversizedRect = new Aspose.Pdf.Rectangle(0, 0, 800, 1200);
 ```
 
-*Why use an oversized shape?* It lets you test `CheckGraphicsBoundary`, a handy method that prevents accidental clipping when you later place graphics programmatically.
+*Why use an oversized shape?* It lets you test the boundary‑checking logic before you commit the document.
 
 ---
 
-## Step 4 – How to Add Shape PDF: Create the Aspose PDF Rectangle Shape
+## Step 4 – Create the Aspose PDF Rectangle Shape
 
 With the dimensions set, we turn the `Rectangle` into a drawable shape and give it a vibrant red color.
 
 ```csharp
-// Step 4: Create a rectangle shape, set its color to red
-var redRectangleShape = new Rectangle(oversizedRect);
-redRectangleShape.GraphInfo = new GraphInfo { Color = Color.Red };
+// Step 4: Create a rectangle shape, set its stroke color to red
+var redRectangleShape = new Aspose.Pdf.Drawing.Rectangle(0, 0, 800, 1200);
+redRectangleShape.GraphInfo = new GraphInfo { Color = Aspose.Pdf.Color.Red };
 ```
 
 The `GraphInfo` property controls visual aspects such as stroke color, line width, and fill. Here we only set the stroke color, but you could also fill the rectangle by adding `FillColor = Color.Yellow` for a highlighted effect.
 
 ---
 
-## Step 5 – Add the Shape to the Page’s Content
+## Step 5 – Add the Shape to the Page via a Graph
 
-Now that the shape is ready, we insert it into the page’s paragraph collection. This is the point where the rectangle becomes part of the PDF layout.
+Now that the shape is ready, we insert it into the page using a `Graph`. This is the point where the rectangle becomes part of the PDF layout.
 
 ```csharp
-// Step 5: Add the shape to the page's content
-pdfPage.Paragraphs.Add(redRectangleShape);
+// Step 5: Add the shape to the page via a Graph
+var graph = new Graph(800, 1200);
+graph.Shapes.Add(redRectangleShape);
+pdfPage.Paragraphs.Add(graph);
 ```
 
-*Behind the scenes:* Aspose.PDF treats every drawable element as a paragraph, which simplifies layering and ordering. Adding the shape early means you can still adjust its position later if needed.
+*Behind the scenes:* Aspose.PDF treats every drawable element as part of a `Graph`, which is then added to the page’s paragraph collection. This approach allows multiple shapes to be grouped and layered correctly.
 
 ---
 
-## Step 6 – Verify Shape Fits: Using CheckGraphicsBoundary
+## Step 6 – Verify Shape Fits: Manual Boundary Check
 
-Before we commit the file, let’s ask Aspose whether the rectangle stays inside the page boundaries. This step answers the common question, *“how to add shape pdf without it spilling over?”*
+Before we commit the file, let’s verify that the rectangle stays inside the page boundaries. We do this by comparing the shape’s coordinates with the page’s rectangle (`pdfPage.Rect`).
 
 ```csharp
 // Step 6: Verify whether the shape fits completely inside the page bounds
-bool fitsWithinPage = pdfPage.CheckGraphicsBoundary(redRectangleShape);
+bool fitsWithinPage =
+    redRectangleShape.Left   >= pdfPage.Rect.LLX &&
+    redRectangleShape.Bottom >= pdfPage.Rect.LLY &&
+    (redRectangleShape.Left + redRectangleShape.Width)  <= pdfPage.Rect.URX &&
+    (redRectangleShape.Bottom + redRectangleShape.Height) <= pdfPage.Rect.URY;
 ```
 
 `fitsWithinPage` will be `false` for our oversized rectangle. You can handle the result however you like—log a warning, resize the shape, or abort the save.
@@ -140,7 +146,7 @@ pdfDocument.Save("YOUR_DIRECTORY/ShapeBoundaryCheck.pdf");
 ```
 
 > **What if the shape exceeds the bounds?**  
-> You could shrink it by scaling the rectangle dimensions, or move it to a new page. The `CheckGraphicsBoundary` method is perfect for loops that auto‑adjust shapes until they fit.
+> You could shrink it by scaling the rectangle dimensions, or move it to a new page.
 
 ---
 
@@ -152,31 +158,36 @@ Copy‑paste the entire block below into a new console project. It compiles as�
 using Aspose.Pdf;
 using Aspose.Pdf.Drawing;
 
-using (var pdfDocument = new Document())
-{
-    // Add a page
-    Page pdfPage = pdfDocument.Pages.Add();
+var pdfDocument = new Document();
 
-    // Oversized rectangle (larger than A4)
-    var oversizedRect = new Rectangle(0, 0, 800, 1200);
+// Add a page
+Page pdfPage = pdfDocument.Pages.Add();
 
-    // Create a red rectangle shape
-    var redRectangleShape = new Rectangle(oversizedRect);
-    redRectangleShape.GraphInfo = new GraphInfo { Color = Color.Red };
+// Oversized rectangle (larger than the page)
+var oversizedRect = new Aspose.Pdf.Rectangle(0, 0, 800, 1200);
 
-    // Add shape to page
-    pdfPage.Paragraphs.Add(redRectangleShape);
+// Create a red rectangle shape
+var redRectangleShape = new Aspose.Pdf.Drawing.Rectangle(0, 0, 800, 1200);
+redRectangleShape.GraphInfo = new GraphInfo { Color = Aspose.Pdf.Color.Red };
 
-    // Check if it fits
-    bool fitsWithinPage = pdfPage.CheckGraphicsBoundary(redRectangleShape);
+// Add shape to page via a Graph
+var graph = new Graph(800, 1200);
+graph.Shapes.Add(redRectangleShape);
+pdfPage.Paragraphs.Add(graph);
 
-    // Write result & save
-    Console.WriteLine(fitsWithinPage
-        ? "Shape fits within page."
-        : "Shape exceeds page boundaries – adjust before saving.");
+// Check if it fits
+bool fitsWithinPage =
+    redRectangleShape.Left   >= pdfPage.Rect.LLX &&
+    redRectangleShape.Bottom >= pdfPage.Rect.LLY &&
+    (redRectangleShape.Left + redRectangleShape.Width)  <= pdfPage.Rect.URX &&
+    (redRectangleShape.Bottom + redRectangleShape.Height) <= pdfPage.Rect.URY;
 
-    pdfDocument.Save("YOUR_DIRECTORY/ShapeBoundaryCheck.pdf");
-}
+// Write result & save
+Console.WriteLine(fitsWithinPage
+    ? "Shape fits within page."
+    : "Shape exceeds page boundaries – adjust before saving.");
+
+pdfDocument.Save("YOUR_DIRECTORY/ShapeBoundaryCheck.pdf");
 ```
 
 **Expected output:**  
@@ -192,11 +203,9 @@ When you open `ShapeBoundaryCheck.pdf`, you’ll see a bright red rectangle that
 
 | Question | Answer |
 |----------|--------|
-| *Can I add multiple shapes?* | Absolutely. Just repeat steps 4‑5 for each shape, or store them in a list and loop. |
+| *Can I add multiple shapes?* | Absolutely. Just repeat steps 4‑5, adding each shape to the same `Graph` or creating separate `Graph` objects, or store them in a list and loop. |
 | *What if I need a different page size?* | Use `pdfDocument.Pages.Add(width, height)` before adding shapes. Remember to recalculate coordinates. |
-| *Is `CheckGraphicsBoundary` expensive?* | It’s a lightweight check; you can call it for each shape without noticeable overhead. |
-| *How do I fill the rectangle?* | Set `redRectangleShape.GraphInfo.FillColor = Color.Yellow;` before adding it to the page. |
-| *Do I need a license for Aspose.PDF?* | The free evaluation works, but it adds a watermark. For production, a license removes the watermark and unlocks full features. |
+| *How do I fill the rectangle?* | Set `redRectangleShape.GraphInfo.FillColor = Aspose.Pdf.Color.Yellow;` before adding it to the page. |
 
 ---
 
