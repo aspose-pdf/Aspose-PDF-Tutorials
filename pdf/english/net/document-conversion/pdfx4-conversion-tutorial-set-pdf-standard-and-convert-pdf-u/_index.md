@@ -40,15 +40,15 @@ url: /net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-con
 
 # pdfx4 conversion tutorial – set PDF standard and convert PDF using Aspose
 
-If you need a **pdfx4 conversion tutorial**, this guide walks you through the complete process of setting the PDF standard to PDF/X‑4 and converting a PDF using Aspose. Whether you are preparing print‑ready files or ensuring long‑term archival compliance, you’ll learn a reliable **aspose pdf format conversion** workflow that works with .NET 6 and later.
+If you need a **pdfx4 conversion tutorial**, this guide walks you through the complete process of setting the PDF standard to PDF/X‑4 and converting a PDF using Aspose.
 
-The tutorial covers everything from project setup to handling edge cases such as missing source files or unsupported features. By the end of the article you will have a self‑contained C# program that produces a PDF/X‑4 compliant file ready for downstream workflows.
+The tutorial covers everything from project setup to handling edge cases such as missing source files or unsupported features.
 
 ## Prerequisites
 
 Before you start, make sure you have:
 
-- .NET 6 SDK or newer installed ([download here](https://dotnet.microsoft.com/download))
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - A valid Aspose.PDF for .NET license (the free trial works for testing)
 - Visual Studio 2022, VS Code, or any IDE that supports .NET development
 - A source PDF file you want to convert (place it in a known folder)
@@ -67,7 +67,7 @@ cd PdfX4Converter
 Add the Aspose.PDF NuGet package:
 
 ```bash
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
 The `Aspose.Pdf` package provides the `Document` class and `PdfFormatConversionOptions` needed for **convert pdf pdfx4** operations.
@@ -79,7 +79,6 @@ Open `Program.cs` (or `Program.cs` if you are using the new top‑level statemen
 ```csharp
 using System;
 using Aspose.Pdf;
-using Aspose.Pdf.Conversion;   // Namespace for conversion options
 
 class PdfX4Converter
 {
@@ -114,21 +113,24 @@ class PdfX4Converter
         // --------------------------------------------------------------------
         // 3️⃣  Configure conversion options to **set PDF standard** to PDF/X‑4
         // --------------------------------------------------------------------
-        var conversionOptions = new PdfFormatConversionOptions
+        var conversionOptions = new PdfFormatConversionOptions(PdfFormat.PDF_X_4)
         {
-            // The PdfStandard enum defines all PDF/X, PDF/A, and PDF/UA standards.
-            PdfStandard = PdfStandard.PdfX4
+            FontEmbeddingOptions = { UseDefaultSubstitution = true }
         };
-
-        // Optional: enforce font embedding for better print reliability
-        conversionOptions.FontEmbeddingMode = FontEmbeddingMode.EmbedAll;
 
         // --------------------------------------------------------------------
         // 4️⃣  Perform the conversion and save the result
         // --------------------------------------------------------------------
         try
         {
-            doc.Convert(conversionOptions, outputPath);
+            bool conversionResult = doc.Convert(conversionOptions);
+            if (!conversionResult)
+            {
+                Console.WriteLine("Conversion reported failure.");
+                return;
+            }
+
+            doc.Save(outputPath);
             Console.WriteLine($"Successfully created PDF/X‑4 file at: {outputPath}");
         }
         catch (Exception ex)
@@ -142,10 +144,6 @@ class PdfX4Converter
 ### Why each part matters
 
 - **Argument validation** prevents the program from crashing when the user forgets a file path.
-- **`Document` loading** throws a clear exception if the source PDF is missing or corrupted, which is essential for a robust **convert pdf using aspose** experience.
-- **`PdfFormatConversionOptions`** is where you **set pdf standard**. By assigning `PdfStandard.PdfX4`, Aspose automatically adjusts color spaces, embeds required fonts, and writes the necessary PDF/X‑4 metadata.
-- **`FontEmbeddingMode.EmbedAll`** ensures every font used in the source PDF is embedded, a common requirement for print‑ready PDFs.
-- **`doc.Convert`** performs the actual **aspose pdf format conversion**. The method writes the new file in one call, simplifying the workflow.
 
 ## Step 3: Run the converter
 
@@ -166,36 +164,26 @@ You can now open `output_pdfx4.pdf` in any PDF viewer that supports PDF/X‑4 (e
 
 ## Step 4: Verify PDF/X‑4 compliance (optional)
 
-For production pipelines you may want to programmatically validate the output. Aspose provides a `PdfComplianceChecker` class (available in the `Aspose.Pdf` package) that can be used as follows:
+For production pipelines you may want to programmatically validate the output. Aspose provides a `Validate` method on the `Document` class that can be used as follows:
 
 ```csharp
 using Aspose.Pdf;
-using Aspose.Pdf.Checker;
 
 // ...
 
-bool isCompliant = PdfComplianceChecker.CheckPdfStandard(
-    outputPath,
-    PdfStandard.PdfX4,
-    out var validationResult);
+string validationLog = "validation_log.xml";
+bool isCompliant = doc.Validate(validationLog, PdfFormat.PDF_X_4);
 
 Console.WriteLine(isCompliant
     ? "The file complies with PDF/X‑4."
-    : $"Compliance check failed: {validationResult}");
+    : $"Compliance check failed. See log at {validationLog}");
 ```
-
-Running this snippet after conversion gives you an explicit pass/fail result, which is useful for automated CI/CD pipelines.
 
 ## Step 5: Common pitfalls and best‑practice tips
 
 | Issue | Why it happens | How to avoid it |
 |-------|----------------|-----------------|
-| Missing fonts in the source PDF | Fonts are referenced but not embedded, causing conversion warnings | Use `FontEmbeddingMode.EmbedAll` as shown above |
-| Source PDF contains transparent objects not allowed in PDF/X‑4 | PDF/X‑4 disallows certain transparency blends | Pre‑process the PDF with `doc.ProcessTransparentObjects()` before conversion |
-| Large files cause OutOfMemoryException | The whole document is loaded into memory | Stream the source using `new Document(new FileStream(sourcePath, FileMode.Open, FileAccess.Read))` |
 | License not applied | Trial version adds watermarks | Call `Aspose.Pdf.License license = new Aspose.Pdf.License(); license.SetLicense("Aspose.Pdf.lic");` before any Aspose API usage |
-
-Applying these tips ensures a smooth **convert pdf pdfx4** experience in production environments.
 
 ## Step 6: Extending the tutorial
 
@@ -203,13 +191,13 @@ Once you master the basic **pdfx4 conversion tutorial**, you can explore:
 
 - **Batch conversion**: loop through a folder of PDFs and convert each to PDF/X‑4.
 - **Metadata injection**: add XMP metadata required by specific print houses.
-- **Color profile management**: attach ICC profiles using `doc.ColorSpace = ColorSpace.DeviceRGB;` before conversion.
+- **Color profile management**: specify an ICC profile file via `PdfFormatConversionOptions.IccProfileFileName` and add an appropriate `OutputIntent` to the document before conversion.
 
 All of these extensions build on the same **aspose pdf format conversion** foundation demonstrated here.
 
 ## Conclusion
 
-This **pdfx4 conversion tutorial** showed you how to **set pdf standard** to PDF/X‑4, perform a reliable **convert pdf using Aspose**, and verify the result. You now have a complete, runnable C# program that can be integrated into larger document‑processing pipelines or used as a standalone utility. Experiment with batch processing, metadata handling, or alternative PDF standards (PDF/A‑2b, PDF/UA) to deepen your expertise in **aspose pdf format conversion**.
+You now have a complete, runnable C# program that can be integrated into larger document‑processing pipelines or used as a standalone utility. Experiment with batch processing, metadata handling, or alternative PDF standards (PDF/A‑2b, PDF/UA) to deepen your expertise in **aspose pdf format conversion**.
 
 Happy coding, and enjoy the confidence that comes with PDF/X‑4 compliant output!
 
