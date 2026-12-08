@@ -47,8 +47,6 @@ Leer rechthoeken toevoegen en pagina's configureren in PDF's met Aspose.PDF .NET
 ### [Rechthoek toevoegen aan PDF met C# – Complete programmeergids](./add-rectangle-to-pdf-with-c-complete-programming-guide/)
 Leer hoe u een rechthoek toevoegt aan een PDF-document met C# en Aspose.PDF .NET in deze volledige programmeergids.
 
-### [Aspose.PDF .NET: PDF-marges instellen en kopteksten/voetteksten aanpassen](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
-Beheers de kunst van het instellen van paginamarges en het aanpassen van kop- en voetteksten in uw PDF's met Aspose.PDF voor .NET. Volg deze gedetailleerde handleiding om de consistentie van uw documentlay-out te verbeteren.
 
 ### [Aspose.PDF voor .NET: tekst en afbeeldingen toevoegen aan PDF's met C# (zelfstudie)](./aspose-pdf-add-text-images-csharp/)
 Leer hoe u met Aspose.PDF voor .NET programmatisch tekstfragmenten en afbeeldingen aan PDF-documenten kunt toevoegen met C#. Deze tutorial behandelt alle noodzakelijke stappen, van installatie tot implementatie.

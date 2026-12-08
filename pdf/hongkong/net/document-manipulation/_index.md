@@ -40,8 +40,6 @@ Aspose.PDF Net 程式碼教學
 
 ### [使用 C# 向 PDF 新增矩形 – 完整程式設計指南](./add-rectangle-to-pdf-with-c-complete-programming-guide/)
 
-### [Aspose.PDF .NET：設定 PDF 頁邊距和自訂頁首/頁尾](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
-掌握使用 Aspose.PDF for .NET 設定 PDF 頁邊距和自訂頁首/頁尾的技巧。請按照此詳細指南來增強文件佈局的一致性。
 
 ### [Aspose.PDF for .NET：使用 C# 在 PDF 中新增文字和圖像（教學）](./aspose-pdf-add-text-images-csharp/)
 了解如何使用 C# 透過 Aspose.PDF for .NET 以程式設計方式將文字片段和影像新增至 PDF 文件。本教程涵蓋了從設定到實施的所有必要步驟。

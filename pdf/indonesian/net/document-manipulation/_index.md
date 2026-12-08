@@ -47,8 +47,6 @@ Kuasai cara menambahkan persegi panjang dan mengonfigurasi halaman dalam PDF men
 ### [Tambahkan Persegi Panjang ke PDF dengan C# – Panduan Pemrograman Lengkap](./add-rectangle-to-pdf-with-c-complete-programming-guide/)
 Pelajari cara menambahkan persegi panjang ke PDF menggunakan C# dengan Aspose.PDF .NET dalam panduan lengkap ini.
 
-### [Aspose.PDF .NET: Mengatur Margin PDF & Menyesuaikan Header/Footer](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
-Kuasai seni pengaturan margin halaman dan kustomisasi header/footer di PDF Anda dengan Aspose.PDF untuk .NET. Ikuti panduan terperinci ini untuk meningkatkan konsistensi tata letak dokumen.
 
 ### [Aspose.PDF untuk .NET: Menambahkan Teks dan Gambar ke PDF menggunakan C# (Tutorial)](./aspose-pdf-add-text-images-csharp/)
 Pelajari cara menambahkan fragmen teks dan gambar ke dokumen PDF secara terprogram dengan Aspose.PDF for .NET menggunakan C#. Tutorial ini mencakup semua langkah yang diperlukan mulai dari penyiapan hingga penerapan.

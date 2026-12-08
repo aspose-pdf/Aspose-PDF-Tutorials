@@ -48,8 +48,6 @@ Aspose.PDF for .NET を使用して、PDF に四角形を追加し、ページ�
 ### [C# で PDF に四角形を追加する – 完全プログラミングガイド](./add-rectangle-to-pdf-with-c-complete-programming-guide/)
 Aspose.PDF for .NET を使用して、C# で PDF に四角形を追加し、ページレイアウトをカスタマイズする方法をステップバイステップで学びます。
 
-### [Aspose.PDF .NET: PDF の余白の設定とヘッダー/フッターのカスタマイズ](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
-Aspose.PDF for .NET を使って、PDF のページ余白の設定やヘッダー/フッターのカスタマイズをマスターしましょう。この詳細なガイドに従って、ドキュメントレイアウトの一貫性を高めましょう。
 
 ### [Aspose.PDF for .NET: C# を使用して PDF にテキストと画像を追加する (チュートリアル)](./aspose-pdf-add-text-images-csharp/)
 Aspose.PDF for .NET と C# を使用して、プログラム的に PDF ドキュメントにテキストや画像を追加する方法を学びます。このチュートリアルでは、セットアップから実装まで必要なすべての手順を網羅しています。

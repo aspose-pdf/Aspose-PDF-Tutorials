@@ -46,8 +46,6 @@ Aspose.PDF for .NET을 사용하여 PDF에 사각형을 추가하고 페이지�
 
 ### [C#를 사용하여 PDF에 사각형 추가 – 완전 프로그래밍 가이드](./add-rectangle-to-pdf-with-c-complete-programming-guide/)
 
-### [Aspose.PDF .NET: PDF 여백 설정 및 머리글/바닥글 사용자 정의](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
-Aspose.PDF for .NET을 사용하여 PDF의 페이지 여백을 설정하고 머리글/바닥글을 사용자 지정하는 방법을 익혀 보세요. 이 자세한 가이드를 따라 문서 레이아웃의 일관성을 향상해 보세요.
 
 ### [.NET용 Aspose.PDF: C#을 사용하여 PDF에 텍스트 및 이미지 추가(튜토리얼)](./aspose-pdf-add-text-images-csharp/)
 C#을 사용하여 Aspose.PDF for .NET을 사용하여 PDF 문서에 텍스트 조각과 이미지를 프로그래밍 방식으로 추가하는 방법을 알아보세요. 이 튜토리얼에서는 설정부터 구현까지 필요한 모든 단계를 다룹니다.

@@ -47,8 +47,6 @@ Aspose.PDF Net 代码教程
 ### [使用 C# 向 PDF 添加矩形 – 完整编程指南](./add-rectangle-to-pdf-with-c-complete-programming-guide/)
 了解如何使用 Aspose.PDF for .NET 在 PDF 文档中通过 C# 添加矩形，并进行自定义设置的完整步骤指南。
 
-### [Aspose.PDF .NET：设置 PDF 页边距和自定义页眉/页脚](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
-使用 Aspose.PDF for .NET 掌握在 PDF 中设置页边距和自定义页眉/页脚的技巧。遵循本详细指南，增强文档布局的一致性。
 
 ### [Aspose.PDF for .NET：使用 C# 向 PDF 添加文本和图像（教程）](./aspose-pdf-add-text-images-csharp/)
 学习如何使用 C# 语言通过 Aspose.PDF for .NET 以编程方式将文本片段和图像添加到 PDF 文档。本教程涵盖从设置到实施的所有必要步骤。

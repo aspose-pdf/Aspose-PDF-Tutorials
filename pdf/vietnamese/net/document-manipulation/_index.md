@@ -48,8 +48,6 @@ Làm chủ việc thêm hình chữ nhật và cấu hình các trang trong PDF 
 ### [Thêm Hình Chữ Nhật vào PDF bằng C# – Hướng Dẫn Lập Trình Toàn Diện](./add-rectangle-to-pdf-with-c-complete-programming-guide/)
 Tìm hiểu cách thêm hình chữ nhật vào tài liệu PDF bằng C# với Aspose.PDF .NET trong hướng dẫn lập trình toàn diện này.
 
-### [Aspose.PDF .NET: Thiết lập lề PDF & Tùy chỉnh tiêu đề/chân trang](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
-Làm chủ nghệ thuật thiết lập lề trang và tùy chỉnh tiêu đề/chân trang trong tệp PDF của bạn với Aspose.PDF cho .NET. Thực hiện theo hướng dẫn chi tiết này để tăng cường tính nhất quán của bố cục tài liệu.
 
 ### [Aspose.PDF cho .NET: Thêm văn bản và hình ảnh vào PDF bằng C# (Hướng dẫn)](./aspose-pdf-add-text-images-csharp/)
 Tìm hiểu cách thêm các đoạn văn bản và hình ảnh vào tài liệu PDF theo chương trình với Aspose.PDF cho .NET sử dụng C#. Hướng dẫn này bao gồm tất cả các bước cần thiết từ thiết lập đến triển khai.

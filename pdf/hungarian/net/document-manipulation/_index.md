@@ -47,8 +47,6 @@ Sajátítsd el a téglalapok hozzáadását és az oldalak konfigurálását PDF
 ### [Add Rectangle to PDF with C# – Complete Programming Guide](./add-rectangle-to-pdf-with-c-complete-programming-guide/)
 Tanulja meg, hogyan adhat hozzá téglalap alakzatot PDF-dokumentumokhoz C#-ban az Aspose.PDF for .NET segítségével, lépésről lépésre.
 
-### [Aspose.PDF .NET: PDF margók beállítása és fejlécek/láblécek testreszabása](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
-Sajátítsd el az oldalmargók beállításának és a fejlécek/láblécek testreszabásának művészetét PDF-fájljaidban az Aspose.PDF for .NET segítségével. Kövesd ezt a részletes útmutatót a dokumentum elrendezésének egységességének javításához.
 
 ### [Aspose.PDF .NET-hez: Szöveg és képek hozzáadása PDF-ekhez C# használatával (Oktatóanyag)](./aspose-pdf-add-text-images-csharp/)
 Tanuld meg, hogyan adhatsz hozzá szövegrészeket és képeket PDF dokumentumokhoz programozott módon az Aspose.PDF for .NET segítségével C# használatával. Ez az oktatóanyag a beállítástól a megvalósításig minden szükséges lépést lefed.

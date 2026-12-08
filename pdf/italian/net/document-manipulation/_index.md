@@ -47,8 +47,6 @@ Impara ad aggiungere rettangoli e a configurare le pagine nei PDF utilizzando As
 ### [Aggiungere rettangolo a PDF con C# – Guida completa di programmazione](./add-rectangle-to-pdf-with-c-complete-programming-guide/)
 Scopri come inserire rettangoli nei PDF usando C# e Aspose.PDF con esempi di codice dettagliati.
 
-### [Aspose.PDF .NET: imposta i margini del PDF e personalizza intestazioni/piè di pagina](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
-Padroneggia l'arte di impostare i margini di pagina e personalizzare intestazioni e piè di pagina nei tuoi PDF con Aspose.PDF per .NET. Segui questa guida dettagliata per migliorare la coerenza del layout dei documenti.
 
 ### [Aspose.PDF per .NET: aggiungere testo e immagini ai PDF utilizzando C# (tutorial)](./aspose-pdf-add-text-images-csharp/)
 Scopri come aggiungere frammenti di testo e immagini ai documenti PDF tramite codice con Aspose.PDF per .NET in C#. Questo tutorial illustra tutti i passaggi necessari, dalla configurazione all'implementazione.

@@ -47,8 +47,6 @@ Aspose.PDF for .NET kullanarak PDF'lere dikdörtgen ekleme ve sayfaları yapıla
 ### [C# ile PDF'ye Dikdörtgen Ekleme – Tam Programlama Kılavuzu](./add-rectangle-to-pdf-with-c-complete-programming-guide/)
 C# ve Aspose.PDF for .NET kullanarak PDF belgelerine dikdörtgen eklemeyi adım adım öğrenin ve özelleştirilmiş düzenler oluşturun.
 
-### [Aspose.PDF .NET: PDF Kenar Boşluklarını Ayarlayın ve Başlıkları/Altbilgileri Özelleştirin](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
-Aspose.PDF for .NET ile PDF'lerinizdeki sayfa kenar boşluklarını ayarlama ve üstbilgileri/altbilgileri özelleştirme sanatında ustalaşın. Belge düzeni tutarlılığını artırmak için bu ayrıntılı kılavuzu izleyin.
 
 ### [.NET için Aspose.PDF: C# kullanarak PDF'lere Metin ve Görüntüler Ekleme (Eğitim)](./aspose-pdf-add-text-images-csharp/)
 Aspose.PDF for .NET ile C# kullanarak PDF belgelerine metin parçaları ve resimlerin programatik olarak nasıl ekleneceğini öğrenin. Bu eğitim, kurulumdan uygulamaya kadar gerekli tüm adımları kapsar.

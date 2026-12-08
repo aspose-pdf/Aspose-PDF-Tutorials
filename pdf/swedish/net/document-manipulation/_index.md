@@ -51,8 +51,6 @@ Bemästra hur man lägger till rektanglar och konfigurerar sidor i PDF-filer med
 ### [Lägg till rektangel i PDF med C# – Komplett programmeringsguide](./add-rectangle-to-pdf-with-c-complete-programming-guide/)
 Lär dig hur du lägger till en rektangel i PDF-dokument med C# och Aspose.PDF i en fullständig steg-för-steg-guide.
 
-### [Aspose.PDF .NET: Ställ in PDF-marginaler och anpassa sidhuvuden/sidfot](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
-Bemästra konsten att ställa in sidmarginaler och anpassa sidhuvuden/sidfot i dina PDF-filer med Aspose.PDF för .NET. Följ den här detaljerade guiden för att förbättra dokumentlayoutens enhetlighet.
 
 ### [Aspose.PDF för .NET: Lägg till text och bilder till PDF-filer med C# (handledning)](./aspose-pdf-add-text-images-csharp/)
 Lär dig hur du lägger till textfragment och bilder i PDF-dokument programmatiskt med Aspose.PDF för .NET med hjälp av C#. Den här handledningen täcker alla nödvändiga steg från installation till implementering.

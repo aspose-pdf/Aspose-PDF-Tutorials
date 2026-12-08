@@ -47,8 +47,6 @@ Zvládněte přidávání obdélníků a konfiguraci stránek v PDF pomocí Aspo
 ### [Přidání obdélníku do PDF pomocí C# – Kompletní programovací průvodce](./add-rectangle-to-pdf-with-c-complete-programming-guide/)
 Naučte se, jak pomocí C# přidat obdélník do PDF dokumentu v tomto kompletním programovacím průvodci.
 
-### [Aspose.PDF .NET: Nastavení okrajů PDF a úprava záhlaví/zápatí](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
-Zvládněte umění nastavování okrajů stránek a úpravy záhlaví/zápatí ve vašich PDF souborech s Aspose.PDF pro .NET. Postupujte podle tohoto podrobného návodu a vylepšete konzistenci rozvržení dokumentu.
 
 ### [Aspose.PDF pro .NET: Přidávání textu a obrázků do PDF pomocí C# (Výukový program)](./aspose-pdf-add-text-images-csharp/)
 Naučte se, jak programově přidávat fragmenty textu a obrázky do PDF dokumentů pomocí Aspose.PDF pro .NET s využitím C#. Tento tutoriál zahrnuje všechny potřebné kroky od nastavení až po implementaci.
