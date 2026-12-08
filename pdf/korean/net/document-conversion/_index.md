@@ -68,7 +68,6 @@
 | [XML을 PDF로](./xml-to-pdf/) | 이 포괄적인 단계별 튜토리얼에서는 Aspose.PDF for .NET을 사용하여 XML을 PDF로 변환하는 방법을 알아봅니다. 코드 예제와 자세한 설명이 수록되어 있습니다. |
 | [XML에서 PDFSet 이미지 경로로](./xml-to-pdfset-image-path/) | Aspose.PDF for .NET을 사용하여 XML을 PDF로 손쉽게 변환하는 방법을 알아보세요. 이 자세한 가이드는 설정부터 완료까지 단계별 과정을 안내합니다. |
 | [XPS에서 PDF로](./xps-to-pdf/) Aspose.PDF for .NET 사용하여 XPS 파일을 PDF로 변환하는 방법을 단계별 튜토리얼을 통해 알아보세요. 개발자와 문서 작성자에게 안성맞춤입니다. |
-| [Aspose.PDF로 PDF를 HTML로 저장 – 단계별 C# 가이드](./save-pdf-as-html-with-aspose-pdf-step-by-step-c-guide/) | Aspose.PDF for .NET을 사용하여 PDF를 HTML 파일로 저장하는 방법을 단계별 C# 예제로 안내합니다. |
 | [PDF를 2.0으로 변환 – 오류 로깅이 포함된 전체 ASP.NET 가이드](./convert-pdf-to-2-0-full-asp-net-guide-with-error-logging/) | Aspose.PDF for .NET을 사용하여 PDF를 2.0 형식으로 변환하고 오류 로깅을 구현하는 전체 ASP.NET 단계별 가이드입니다. |  
 | [Aspose.Pdf로 PDF 이미지 만들기 – 단계별 가이드](./create-pdf-image-with-aspose-pdf-step-by-step-guide/) | Aspose.PDF를 사용하여 PDF에 이미지를 삽입하고 생성하는 방법을 단계별로 안내합니다. |
 | [Aspose로 PDF 변환하기 – 완전 단계별 가이드](./how-to-convert-pdf-with-aspose-complete-step-by-step-guide/) | Aspose.PDF for .NET을 활용해 PDF를 변환하는 완전한 단계별 가이드를 제공합니다. |
