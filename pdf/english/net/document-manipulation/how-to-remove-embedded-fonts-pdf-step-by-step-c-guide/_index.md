@@ -60,14 +60,14 @@ In this tutorial we’ll walk through a practical, end‑to‑end example that n
 
 Before we dive in, make sure you have:
 
-- **.NET 6.0** or later installed (the code also works on .NET Framework 4.7+).  
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - A valid **Aspose.Pdf for .NET** license or a free evaluation copy.  
 - A PDF file (`input.pdf`) that contains embedded fonts—most PDFs generated from Word or design tools fit the bill.  
 
 If you’re missing the library, grab it from NuGet:
 
 ```bash
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
 Now that the groundwork is set, let’s get our hands dirty.
@@ -90,7 +90,7 @@ using (var doc = new Document("YOUR_DIRECTORY/input.pdf"))
 
 ## Step 2: Access the PDF Resource Dictionary of the First Page
 
-Each PDF page has a **Resources** dictionary that lists fonts, images, color spaces, and more. Removing the `Font` entry from this dictionary tells the PDF renderer that the page no longer references any embedded font objects.
+Each PDF page has a **Resources** dictionary that lists fonts, images, color spaces, and more.
 
 ```csharp
     // Step 2: Grab the resource dictionary for the first page (pages are 1‑based)
@@ -111,7 +111,7 @@ Now comes the core of the **how to remove embedded fonts PDF** operation. By inv
 ```
 
 > **What happens under the hood?**  
-> The PDF specification stores each font as an indirect object. The `Font` entry in the page’s Resources points to a collection of those objects. When you erase that entry, the PDF reader can no longer locate the fonts, so it falls back to system fonts or substitutes, dramatically shrinking the file.
+> The PDF specification stores each font as an indirect object. The `Font` entry in the page’s Resources points to a collection of those objects.
 
 > **Edge case:** Some PDFs use fonts indirectly via form XObjects or annotations. If you still see font streams after this step, you may need to also clear resources for those XObjects. The same `DictionaryEditor` approach works—just target the XObject’s Resources dictionary.
 
@@ -125,7 +125,7 @@ Finally, write the cleaned‑up PDF back to disk. You can overwrite the original
 } // The using block disposes the Document instance here
 ```
 
-> **Verification tip:** Open `noFonts.pdf` in a PDF viewer and check the file size. You should see a noticeable reduction—often 30‑70 % depending on how many fonts were embedded. Additionally, most viewers let you inspect the document’s properties to confirm that no fonts are listed under “Fonts”.
+> **Verification tip:** Open `noFonts.pdf` in a PDF viewer and check the file size. Additionally, most viewers let you inspect the document’s properties to confirm that no fonts are listed under “Fonts”.
 
 ## Full Working Example
 
@@ -178,8 +178,6 @@ Embedded fonts removed. Output saved to: YOUR_DIRECTORY/noFonts.pdf
 Open the resulting PDF and you’ll notice:
 
 - The file size is smaller.  
-- The visual appearance remains unchanged (unless the original relied on custom glyphs).  
-- The PDF viewer’s “Fonts” panel lists only standard system fonts.
 
 ## Common Questions & Gotchas
 
@@ -192,15 +190,14 @@ Usually not. PDF viewers will substitute missing glyphs with a default font (oft
 Aspose.Pdf can open password‑protected PDFs, but you must supply the password when constructing the `Document` object:
 
 ```csharp
-var loadOptions = new LoadOptions { Password = "mySecret" };
-using var doc = new Document("protected.pdf", loadOptions);
+using var doc = new Document("protected.pdf", "mySecret");
 ```
 
 After decryption, the same dictionary‑editing steps apply.
 
 ### Can I automate this for a whole folder?
 
-Absolutely. Wrap the core logic in a method and iterate over `Directory.GetFiles`. Remember to handle exceptions—corrupt PDFs will throw `PdfException`, which you can log and skip.
+Absolutely. Wrap the core logic in a method and iterate over `Directory.GetFiles`.
 
 ```csharp
 foreach (var file in Directory.GetFiles(sourceFolder, "*.pdf"))
@@ -212,8 +209,6 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.pdf"))
 
 ## Performance Considerations
 
-- **Memory usage:** Loading a PDF into memory is cheap for files under 50 MB. For massive archives, consider processing pages one at a time as shown in the loop above.
-- **Speed:** Removing a single dictionary entry is O(1). The bottleneck is usually disk I/O, not the `DictionaryEditor` call.
 
 ## Wrap‑Up
 
