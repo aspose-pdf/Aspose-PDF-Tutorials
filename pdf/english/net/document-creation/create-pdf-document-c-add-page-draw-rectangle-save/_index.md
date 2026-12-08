@@ -30,14 +30,14 @@ url: /net/document-creation/create-pdf-document-c-add-page-draw-rectangle-save/
 
 Ever needed to **create PDF document C#** from scratch and wondered where to start? You're not the only one—many developers hit that same wall when they first tackle programmatic PDF generation. The good news? With a few lines of Aspose.Pdf code you can add a page to PDF, draw a rectangle, and **save PDF to file** without breaking a sweat.
 
-In this tutorial we’ll walk through everything you need: initializing the PDF, inserting a new page, drawing a rectangle shape, and finally persisting the file on disk. By the end you’ll have a runnable console app that produces a crisp blue‑bordered rectangle inside a fresh PDF page.
+In this tutorial we’ll walk through everything you need: initializing the PDF, inserting a new page, drawing a rectangle, and finally persisting the file on disk. By the end you’ll have a runnable console app that produces a crisp blue‑bordered rectangle inside a fresh PDF page.
 
 ## What You’ll Need
 
-- **.NET 6 or later** (the sample uses top‑level statements, but any recent .NET version works)
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - **Aspose.Pdf for .NET** NuGet package  
   ```bash
-  dotnet add package Aspose.Pdf
+  dotnet add package Aspose.PDF
   ```
 - A folder where you have write permission – the tutorial will save the file to `YOUR_DIRECTORY/shapes.pdf`.
 
@@ -67,37 +67,39 @@ A PDF without pages is like a book with no pages—pretty useless. Adding a page
 var pdfPage = pdfDocument.Pages.Add();
 ```
 
-> **Tip:** The newly added page automatically adopts the default size (A4). If you need a custom size, you can set `pdfPage.PageInfo.Width` and `Height` before adding any content.
+> **Tip:** If you need a custom size, you can set `pdfPage.PageInfo.Width` and `Height` before adding any content.
 
 ## How to Draw Rectangle
 
-Now for the fun part: drawing a rectangle. Aspose.Pdf uses the `RectangleShape` class, which expects a `Rectangle` (x, y, width, height) defining the bounds. The coordinates start from the bottom‑left corner of the page.
+Now for the fun part: drawing a rectangle.
 
 ```csharp
 // Step 3: Define the rectangle bounds (x, y, width, height)
 // This will be validated – an exception is thrown if the rectangle is out of bounds
-var rectangleBounds = new Rectangle(50, 50, 200, 150);
+var rectangle = new Aspose.Pdf.Drawing.Rectangle(50, 50, 200, 150)
+{
+    // Outline (stroke) color
+    GraphInfo = { Color = Color.Blue }
+    // FillColor = Color.LightGray, // Uncomment to add a fill
+    // LineWidth = 2               // Adjust border thickness if needed
+};
 ```
 
-> **Edge case:** If `x + width` exceeds the page width or `y + height` exceeds the page height, Aspose throws an `ArgumentException`. Always double‑check your dimensions, especially when generating PDFs for different page sizes.
+> **Edge case:** Always double‑check your dimensions, especially when generating PDFs for different page sizes.
 
 ## Add Shape to PDF
 
-With the bounds ready, we create the shape, give it a blue stroke, and drop it onto the page’s paragraph collection.
+With the rectangle ready, we place it inside a `Graph` and add that graph to the page’s paragraph collection.
 
 ```csharp
-// Step 4: Create a rectangle shape with a blue stroke and add it to the page
-var rectangleShape = new RectangleShape(rectangleBounds)
-{
-    StrokeColor = Color.Blue,   // Outline color
-    // FillColor = Color.LightGray, // Uncomment to add a fill
-    // LineWidth = 2                // Adjust border thickness if needed
-};
-pdfPage.Paragraphs.Add(rectangleShape);
+// Step 4: Create a graph that covers the page and add the rectangle shape
+var graph = new Graph(pdfPage.PageInfo.Width, pdfPage.PageInfo.Height);
+graph.Shapes.Add(rectangle);
+pdfPage.Paragraphs.Add(graph);
 ```
 
 > **Why add it to `Paragraphs`?**  
-> In Aspose.Pdf, visual elements like shapes are treated as “paragraphs” because they occupy a rectangular area on the page. This design keeps the layout engine consistent across text and graphics.
+> The `Paragraphs` collection can hold graphical objects such as `Graph`, allowing them to be rendered on the page.
 
 ## Save PDF to File
 
@@ -108,7 +110,7 @@ The final act is persisting the document. Provide a full path, and Aspose handle
 pdfDocument.Save("YOUR_DIRECTORY/shapes.pdf");
 ```
 
-> **Pro tip:** Use `Path.Combine(Environment.CurrentDirectory, "shapes.pdf")` if you want the file next to your executable, or `Directory.CreateDirectory` beforehand to avoid a `DirectoryNotFoundException`.
+> **Pro tip:** Use `Path.Combine(Environment.CurrentDirectory, "shapes.pdf")` if you want the file next to your executable, or ensure the folder exists before saving.
 
 ### Expected Result
 
@@ -132,14 +134,16 @@ var pdfPage = pdfDocument.Pages.Add();                // Add a page
 
 // Define rectangle bounds (x, y, width, height)
 // Aspose validates the rectangle – out‑of‑bounds throws an exception
-var rectangleBounds = new Rectangle(50, 50, 200, 150);
-
-// Create the rectangle shape (blue stroke) and add it to the page
-var rectangleShape = new RectangleShape(rectangleBounds)
+var rectangle = new Aspose.Pdf.Drawing.Rectangle(50, 50, 200, 150)
 {
-    StrokeColor = Color.Blue
+    GraphInfo = { Color = Color.Blue }
+    // GraphInfo = { FillColor = Color.LightGray } // Uncomment for fill
 };
-pdfPage.Paragraphs.Add(rectangleShape);
+
+// Create a graph covering the page and add the rectangle shape
+var graph = new Graph(pdfPage.PageInfo.Width, pdfPage.PageInfo.Height);
+graph.Shapes.Add(rectangle);
+pdfPage.Paragraphs.Add(graph);
 
 // Save the document to disk
 pdfDocument.Save("YOUR_DIRECTORY/shapes.pdf");
@@ -153,23 +157,17 @@ Run the program, open the generated file, and you’ll see the shape exactly whe
 ## Common Questions & Gotchas
 
 - **Q:** *What if I need a filled rectangle?*  
-  **A:** Uncomment the `FillColor` line in the `RectangleShape` initializer. Aspose supports solid colors, gradients, and even image fills.
+  **A:** Uncomment the `FillColor` line in the `GraphInfo` initializer.
 
 - **Q:** *Can I draw multiple shapes on the same page?*  
-  **A:** Absolutely. Just create additional `RectangleShape`, `Ellipse`, or `Polygon` objects and add each to `pdfPage.Paragraphs`.
-
-- **Q:** *Is the coordinate system always bottom‑left?*  
-  **A:** Yes, Aspose follows the PDF specification where the origin (0,0) is at the lower‑left corner. If you prefer a top‑left origin, you’ll need to calculate `y = pageHeight - desiredY`.
-
-- **Q:** *What happens if the target folder doesn’t exist?*  
-  **A:** `pdfDocument.Save` will throw a `DirectoryNotFoundException`. Pre‑create the folder with `Directory.CreateDirectory`.
+  **A:** Absolutely. Just create additional `Aspose.Pdf.Drawing.Rectangle`, `Ellipse`, or `Polygon` objects, add them to the same `Graph.Shapes` collection, and the graph will be added to `pdfPage.Paragraphs`.
 
 ## Next Steps
 
-Now that you know how to **add page to PDF**, **how to draw rectangle**, **add shape to PDF**, and **save PDF to file**, you can expand this foundation:
+Now that you know how to **add page to PDF**, **draw a rectangle**, **add shape to PDF**, and **save PDF to file**, you can expand this foundation:
 
 - Insert text, images, or tables alongside shapes.  
-- Use `Graphics` for free‑form drawing (lines, arcs, custom paths).  
+- Use `Graph` for free‑form drawing (lines, arcs, custom paths).  
 - Explore PDF encryption or digital signatures if security is a concern.  
 
 Each of those topics builds directly on the code we just covered, so feel confident experimenting.
