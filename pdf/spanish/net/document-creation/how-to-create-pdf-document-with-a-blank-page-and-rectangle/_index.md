@@ -242,7 +242,6 @@ A continuación, explora temas relacionados como **agregar texto**, **incrustar 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear documento PDF C# – Agregar página, dibujar rectángulo y guardar](/pdf/english/net/document-creation/create-pdf-document-c-add-page-draw-rectangle-save/)
 - [Crear documento PDF con Aspose.PDF – Guía paso a paso](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [Crear documento PDF con Aspose – Agregar página, cuadro de texto y formulario](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 

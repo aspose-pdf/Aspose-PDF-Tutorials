@@ -40,7 +40,6 @@
 ### [Aspose.PDF for .NET で PDF の作成と操作をマスターする: 総合ガイド](./master-pdf-creation-aspose-pdf-net/)
 ### [Aspose.PDF for .NET でタグ付き PDF 作成をマスター: アクセシビリティと SEO の総合ガイド](./master-tagged-pdf-creation-aspose-pdf-dotnet/)
 ### [Aspose.PDF .NET で PDF ブックレット作成をマスターする](./aspose-pdf-net-create-booklet-page-arrangement/)
-### [C# で PDF ドキュメントを作成 – ページの追加、矩形の描画、保存](./create-pdf-document-c-add-page-draw-rectangle-save/)
 ### [C# で PDF ドキュメントを作成する: ステップバイステップ ガイド](./create-pdf-document-in-c-step-by-step-guide/)
 ### [Aspose.PDF を使用して PDF ドキュメントを作成 – ページ、シェイプの追加と保存](./create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 ### [Aspose を使用して C# で PDF ドキュメントを作成 – ステップバイステップ ガイド](./create-pdf-document-with-aspose-in-c-step-by-step-guide/)

@@ -241,7 +241,6 @@ Ezután fedezd fel a kapcsolódó témákat, mint a **szöveg hozzáadása**, **
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [PDF dokumentum létrehozása C# – Oldal hozzáadása, téglalap rajzolása és mentés](/pdf/english/net/document-creation/create-pdf-document-c-add-page-draw-rectangle-save/)
 - [PDF dokumentum létrehozása Aspose.PDF‑vel – Lépésről‑lépésre útmutató](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [PDF dokumentum létrehozása Aspose‑val – Oldal hozzáadása, szövegdoboz és űrlap](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 
