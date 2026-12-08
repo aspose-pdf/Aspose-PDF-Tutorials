@@ -213,7 +213,6 @@ Je weet nu hoe je **rechthoek aan PDF kunt toevoegen** in C# door een
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [PDF-document maken in C# – Pagina toevoegen aan PDF & Rechthoek](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-in-c-add-page-to-pdf-rectangle/)
-- [PDF-document maken C# – Lege pagina toevoegen & Rechthoek tekenen](/pdf/english/net/document-creation/create-pdf-document-c-add-blank-page-draw-rectangle/)
 - [PDF-document maken C# – Pagina toevoegen, Rechthoek tekenen & Opslaan](/pdf/english/net/document-creation/create-pdf-document-c-add-page-draw-rectangle-save/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

@@ -212,7 +212,6 @@ Agora você sabe como **add rectangle to PDF** em C# carregando um
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [Criar documento PDF em C# – Adicionar página ao PDF e retângulo](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-in-c-add-page-to-pdf-rectangle/)
-- [Criar documento PDF C# – Adicionar página em branco e desenhar retângulo](/pdf/english/net/document-creation/create-pdf-document-c-add-blank-page-draw-rectangle/)
 - [Criar documento PDF C# – Adicionar página, desenhar retângulo e salvar](/pdf/english/net/document-creation/create-pdf-document-c-add-page-draw-rectangle-save/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

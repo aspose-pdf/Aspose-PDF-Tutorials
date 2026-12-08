@@ -76,7 +76,6 @@ Aprenda a criar documentos PDF em C# passo a passo usando Aspose.PDF para .NET.
 Aprenda a criar um documento PDF, adicionar páginas e formas, e salvar o arquivo usando Aspose.PDF para .NET.
 ### [Criar documento PDF em C# – Guia passo a passo](./create-pdf-document-with-aspose-in-c-step-by-step-guide/)
 Aprenda a criar documentos PDF com Aspose usando C# em um guia passo a passo detalhado.
-### [Criar documento PDF C# – Adicionar página em branco e desenhar retângulo](./create-pdf-document-c-add-blank-page-draw-rectangle/)
 Aprenda a criar um documento PDF em C#, inserir uma página em branco e desenhar um retângulo usando Aspose.PDF para .NET.
 ### [Criar documento PDF em C# – adicionar página em branco, tags e span](./create-pdf-document-in-c-add-blank-page-tags-and-span/)
 Aprenda a criar um documento PDF em C#, inserindo uma página em branco, adicionando tags e usando spans para formatação avançada.
