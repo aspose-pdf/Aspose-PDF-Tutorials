@@ -270,8 +270,6 @@ Pelajari cara membuat tajuk PDF dinamis dengan tabel dan gambar menggunakan Aspo
 ### [Menguasai Penggabungan PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap](./mastering-pdf-concatenation-aspose-net-guide/)
 Pelajari cara menggabungkan beberapa file PDF dengan mudah menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup pengaturan, penggabungan, dan penanganan file yang rusak.
 
-### [Menguasai Manajemen PDF: Orientasi Halaman, Warna, & Deteksi Kosong yang Efisien dengan Aspose.PDF .NET](./aspose-pdf-net-page-orientation-color-blank-detection/)
-Pelajari cara mengelola dokumen PDF secara efisien dengan mengubah orientasi halaman, mendeteksi warna putih, dan mengidentifikasi halaman kosong menggunakan Aspose.PDF untuk .NET.
 
 ### [Menguasai Manipulasi PDF: Panduan Lengkap Menggunakan Aspose.PDF untuk .NET](./aspose-pdf-net-manipulation-guide/)
 Pelajari cara memanipulasi PDF secara efisien dengan Aspose.PDF untuk .NET. Dari pengaturan hingga fitur lanjutan, panduan ini mencakup semua yang Anda butuhkan untuk otomatisasi dokumen.

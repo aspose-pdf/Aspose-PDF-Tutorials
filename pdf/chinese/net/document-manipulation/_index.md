@@ -276,8 +276,6 @@ Aspose.PDF Net 代码教程
 ### [掌握使用 Aspose.PDF for .NET 进行 PDF 连接：综合指南](./mastering-pdf-concatenation-aspose-net-guide/)
 学习如何使用 Aspose.PDF for .NET 无缝连接多个 PDF 文件。本指南涵盖设置、连接以及损坏文件的处理。
 
-### [掌握 PDF 管理：使用 Aspose.PDF .NET 实现高效的页面方向、颜色和空白检测](./aspose-pdf-net-page-orientation-color-blank-detection/)
-了解如何使用 Aspose.PDF for .NET 通过更改页面方向、检测白色和识别空白页来有效地管理 PDF 文档。
 
 ### [掌握 PDF 操作：Aspose.PDF .NET 综合指南](./aspose-pdf-net-manipulation-guide/)
 学习如何使用 Aspose.PDF for .NET 高效地操作 PDF。从设置到高级功能，本指南涵盖了文档自动化所需的一切。

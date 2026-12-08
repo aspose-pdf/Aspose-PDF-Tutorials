@@ -278,8 +278,6 @@ Tìm hiểu cách tạo tiêu đề PDF động với bảng và hình ảnh b�
 ### [Làm chủ việc ghép nối PDF với Aspose.PDF cho .NET: Hướng dẫn toàn diện](./mastering-pdf-concatenation-aspose-net-guide/)
 Tìm hiểu cách nối liền mạch nhiều tệp PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, nối và xử lý các tệp bị hỏng.
 
-### [Làm chủ quản lý PDF: Định hướng trang, màu sắc và phát hiện khoảng trống hiệu quả với Aspose.PDF .NET](./aspose-pdf-net-page-orientation-color-blank-detection/)
-Tìm hiểu cách quản lý tài liệu PDF hiệu quả bằng cách thay đổi hướng trang, phát hiện màu trắng và xác định trang trống bằng Aspose.PDF cho .NET.
 
 ### [Làm chủ thao tác PDF: Hướng dẫn toàn diện về cách sử dụng Aspose.PDF cho .NET](./aspose-pdf-net-manipulation-guide/)
 Tìm hiểu cách thao tác hiệu quả các tệp PDF với Aspose.PDF cho .NET. Từ thiết lập đến các tính năng nâng cao, hướng dẫn này bao gồm mọi thứ bạn cần để tự động hóa tài liệu.

@@ -280,8 +280,6 @@ Learn how to create dynamic PDF headers with tables and images using Aspose.PDF 
 ### [Mastering PDF Concatenation with Aspose.PDF for .NET&#58; A Comprehensive Guide](./mastering-pdf-concatenation-aspose-net-guide/)
 Learn how to seamlessly concatenate multiple PDF files using Aspose.PDF for .NET. This guide covers setup, concatenation, and handling corrupted files.
 
-### [Mastering PDF Management&#58; Efficient Page Orientation, Color, & Blank Detection with Aspose.PDF .NET](./aspose-pdf-net-page-orientation-color-blank-detection/)
-Learn how to efficiently manage PDF documents by changing page orientation, detecting white color, and identifying blank pages using Aspose.PDF for .NET.
 
 ### [Mastering PDF Manipulation&#58; A Comprehensive Guide to Using Aspose.PDF for .NET](./aspose-pdf-net-manipulation-guide/)
 Learn how to efficiently manipulate PDFs with Aspose.PDF for .NET. From setup to advanced features, this guide covers all you need for document automation.

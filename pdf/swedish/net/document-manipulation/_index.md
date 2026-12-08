@@ -286,8 +286,6 @@ Lär dig hur du skapar dynamiska PDF-rubriker med tabeller och bilder med Aspose
 ### [Bemästra PDF-sammanfogning med Aspose.PDF för .NET: En omfattande guide](./mastering-pdf-concatenation-aspose-net-guide/)
 Lär dig hur du sömlöst sammanfogar flera PDF-filer med Aspose.PDF för .NET. Den här guiden behandlar installation, sammanfogning och hantering av skadade filer.
 
-### [Bemästra PDF-hantering: Effektiv sidorientering, färg och tomrumsdetektering med Aspose.PDF .NET](./aspose-pdf-net-page-orientation-color-blank-detection/)
-Lär dig hur du effektivt hanterar PDF-dokument genom att ändra sidorientering, upptäcka vit färg och identifiera tomma sidor med Aspose.PDF för .NET.
 
 ### [Mastering PDF Manipulation: En omfattande guide till att använda Aspose.PDF för .NET](./aspose-pdf-net-manipulation-guide/)
 Lär dig hur du effektivt manipulerar PDF-filer med Aspose.PDF för .NET. Från installation till avancerade funktioner täcker den här guiden allt du behöver för dokumentautomation.
