@@ -334,8 +334,6 @@ Aprenda a aplanar capas de archivos PDF y exportarlas o extraerlas usando Aspose
 ### [Diferencia visual de PDF en C# – Guía completa para comparar dos PDFs](./visual-pdf-diff-in-c-complete-guide-to-compare-two-pdfs/)
 Aprenda a comparar visualmente dos archivos PDF en C# usando Aspose.PDF, con ejemplos paso a paso y mejores prácticas.
 
-### [Cómo redactar PDF en C# – Ocultar texto PDF y eliminar contenido PDF](./how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/)
-Aprenda a redactar PDFs en C#, ocultando texto y eliminando contenido confidencial con Aspose.PDF para .NET.
 
 ### [Cómo reparar PDF en C# – Reparar archivos PDF corruptos rápidamente](./how-to-repair-pdf-in-c-fix-corrupted-pdf-files-quickly/)
 Aprenda a reparar archivos PDF dañados rápidamente usando Aspose.PDF para .NET con código C#.

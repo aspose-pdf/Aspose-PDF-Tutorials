@@ -322,8 +322,6 @@ Pelajari cara membagi PDF multi-halaman dan membuat file PDF baru menggunakan As
 ### [Panduan Lengkap untuk Manipulasi PDF dengan Aspose.PDF .NET: Memuat, Menyimpan & Mengganti Teks Secara Efisien](./master-pdf-manipulation-aspose-pdf-net/)
 Pelajari cara menguasai manipulasi PDF menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup pemuatan, penyimpanan, dan penggantian teks dalam PDF, ideal bagi pengembang yang menginginkan efisiensi.
 
-### [Cara Menyensor PDF di C# – Sembunyikan Teks PDF & Hapus Konten PDF](./how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/)
-Pelajari cara menyensor PDF dengan menyembunyikan teks dan menghapus konten secara programatis menggunakan Aspose.PDF untuk .NET.
 ### [Menggabungkan Lapisan PDF di C# – Cara Menggabungkan Lapisan PDF](./merge-pdf-layers-in-c-how-to-combine-pdf-layers/)
 Pelajari cara menggabungkan beberapa lapisan dalam file PDF menggunakan Aspose.PDF untuk .NET dengan C#.
 ### [Simpan PDF yang Diperbarui – Edit Sumber Daya PDF dengan Aspose.Pdf](./save-updated-pdf-edit-pdf-resources-with-aspose-pdf/)

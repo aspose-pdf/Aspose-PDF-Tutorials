@@ -193,8 +193,6 @@ Tìm hiểu cách xóa hiệu quả mọi dấu trang khỏi tài liệu PDF c�
 ### [Cách xóa toàn bộ văn bản khỏi tệp PDF bằng Aspose.PDF .NET để xử lý tài liệu](./remove-text-aspose-pdf-net-tutorial/)
 Tìm hiểu cách xóa hiệu quả toàn bộ văn bản khỏi PDF bằng Aspose.PDF .NET. Hoàn hảo để bảo vệ dữ liệu nhạy cảm hoặc sắp xếp lại tài liệu.
 
-### [Cách xóa nhạy PDF trong C# – Ẩn Văn bản PDF & Xóa Nội dung PDF](./how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/)
-Tìm hiểu cách ẩn văn bản và xóa nội dung nhạy cảm khỏi tài liệu PDF bằng Aspose.PDF cho .NET trong C#.
 
 ### [Cách xóa hành động mở PDF bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ](./remove-pdf-open-action-aspose-dotnet-guide/)
 Tìm hiểu cách loại bỏ các hành động mở không mong muốn khỏi tệp PDF bằng Aspose.PDF cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước và các biện pháp thực hành tốt nhất.

@@ -333,8 +333,6 @@ Aspose.PDF for .NET을 사용하여 PDF에서 내장된 폰트를 제거하는 �
 ### [Aspose를 사용하여 PDF를 비교하는 방법 – 단계별 가이드](./how-to-compare-pdfs-with-aspose-step-by-step-guide/)
 Aspose.PDF for .NET을 사용하여 두 PDF 파일을 비교하고 차이점을 식별하는 방법을 단계별로 안내합니다.
 
-### [Aspose.PDF for .NET을 사용하여 C#에서 PDF를 편집하는 방법 – 텍스트 숨기기 및 콘텐츠 제거](./how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/)
-Aspose.PDF for .NET을 사용하여 C#에서 PDF의 민감한 텍스트를 숨기고 불필요한 콘텐츠를 제거하는 방법을 단계별로 안내합니다.
 
 ### [C#에서 PDF 복구 방법 – 손상된 PDF 파일을 빠르게 수정](./how-to-repair-pdf-in-c-fix-corrupted-pdf-files-quickly/)
 C#과 Aspose.PDF를 사용하여 손상된 PDF 파일을 빠르게 복구하는 방법을 단계별로 안내합니다.

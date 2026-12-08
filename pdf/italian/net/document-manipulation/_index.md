@@ -320,8 +320,6 @@ Scopri come padroneggiare la manipolazione dei PDF utilizzando Aspose.PDF per .N
 ### [Come confrontare PDF con Aspose – guida passo‑passo](./how-to-compare-pdfs-with-aspose-step-by-step-guide/)
 Scopri come confrontare PDF in modo efficiente utilizzando Aspose con questa guida passo‑passo.
 
-### [Come censurare PDF in C# – Nascondere testo PDF e rimuovere contenuto PDF](./how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/)
-Scopri come nascondere testo sensibile e rimuovere contenuti da PDF utilizzando Aspose.PDF per .NET con C#.
 
 ### [Come riparare PDF in C# – Ripara rapidamente file PDF corrotti](./how-to-repair-pdf-in-c-fix-corrupted-pdf-files-quickly/)
 Scopri come riparare rapidamente file PDF corrotti con Aspose.PDF per .NET in C#.

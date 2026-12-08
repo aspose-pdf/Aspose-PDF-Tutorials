@@ -312,7 +312,6 @@ Aspose.PDF Net 程式碼教學
 ### [如何在 C# 中使用 Aspose PDF 進行 PDF 敏感資訊遮蔽 – 完整指南](./how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/)
 了解如何使用 Aspose.PDF for .NET 在 C# 中對 PDF 文件執行敏感資訊遮蔽，保護隱私並符合合規要求。
 
-### [如何在 C# 中編輯 PDF – 隱藏文字 PDF 與移除內容 PDF](./how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/)
 
 ### [如何在 C# 中修復 PDF – 快速修復損壞的 PDF 檔案](./how-to-repair-pdf-in-c-fix-corrupted-pdf-files-quickly/)
 了解如何使用 Aspose.PDF for .NET 在 C# 中快速修復受損的 PDF 檔案，恢復其內容與結構。

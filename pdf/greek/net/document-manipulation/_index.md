@@ -327,8 +327,6 @@
 ### [Αφαίρεση γραμματοσειράς από PDF με το Aspose – Οδηγός βήμα προς βήμα](./remove-font-from-pdf-with-aspose-step-by-step-guide/)
 Μάθετε πώς να αφαιρέσετε γραμματοσειρές από αρχεία PDF χρησιμοποιώντας το Aspose.PDF για .NET με βήμα‑βήμα οδηγίες.
 
-### [Πώς να αφαιρέσετε κείμενο από PDF σε C# – Απόκρυψη κειμένου PDF & Αφαίρεση περιεχομένου PDF](./how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/)
-Μάθετε πώς να αφαιρέσετε κείμενο και περιεχόμενο από PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
 
 ### [Πώς να επισκευάσετε PDF σε C# – Διορθώστε γρήγορα κατεστραμμένα αρχεία PDF](./how-to-repair-pdf-in-c-fix-corrupted-pdf-files-quickly/)
 Μάθετε πώς να επισκευάσετε γρήγορα κατεστραμμένα αρχεία PDF με C# και Aspose.PDF για .NET.

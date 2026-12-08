@@ -335,8 +335,6 @@ Learn how to master PDF manipulation using Aspose.PDF for .NET. This guide cover
 ### [how to compare pdfs with Aspose – step‑by‑step guide](./how-to-compare-pdfs-with-aspose-step-by-step-guide/)
 Learn how to compare PDF files using Aspose.PDF for .NET in a step‑by‑step tutorial.
 
-### [How to Redact PDF in C# – Hide Text PDF & Remove Content PDF](./how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/)
-Learn how to redact sensitive information in PDFs using Aspose.PDF for .NET, hide text and permanently remove content with C#.
 
 ### [How to Repair PDF in C# – Fix Corrupted PDF Files Quickly](./how-to-repair-pdf-in-c-fix-corrupted-pdf-files-quickly/)
 Learn how to repair corrupted PDF files quickly using Aspose.PDF for .NET in C#.

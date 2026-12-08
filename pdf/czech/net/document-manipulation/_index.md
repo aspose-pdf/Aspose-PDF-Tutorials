@@ -283,8 +283,6 @@ Naučte se, jak rozdělit stránky PDF do samostatných souborů pomocí Aspose.
 ### [Rozdělení a vytváření PDF souborů pomocí Aspose.PDF .NET | Průvodce manipulací s dokumenty](./split-create-pdf-aspose-pdf-net/)
 Naučte se, jak rozdělovat vícestránkové PDF soubory a vytvářet nové PDF soubory pomocí Aspose.PDF pro .NET. Postupujte podle tohoto komplexního průvodce s příklady kódu.
 
-### [Jak redigovat PDF v C# – Skrytí textu PDF a odstranění obsahu PDF](./how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/)
-Naučte se, jak v C# pomocí Aspose.PDF skrýt citlivý text a odstranit obsah z PDF dokumentů.
 
 ### [Zploštění vrstev PDF v C# – Průvodce exportem a extrakcí](./flatten-pdf-layers-in-c-export-extract-guide/)
 Naučte se, jak zploštit vrstvy PDF a exportovat nebo extrahovat jejich obsah pomocí Aspose.PDF pro .NET v C#.

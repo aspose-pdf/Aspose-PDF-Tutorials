@@ -325,8 +325,6 @@ Aspose.PDF for .NET を使用して、複数ページのPDFを分割し、新し
 
 ### [Aspose.PDF .NET による PDF 操作の究極ガイド: テキストを効率的に読み込み、保存し、置換する](./master-pdf-manipulation-aspose-pdf-net/)
 
-### [Aspose.PDF for .NET を使用して C# で PDF をレダクト（テキスト非表示・コンテンツ削除）する方法](./how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/)
-Aspose.PDF for .NET を使用して、PDF の機密情報をテキストを非表示にし、不要なコンテンツを削除する方法を学びます。
 
 ### [C# で PDF を修復する方法 – 壊れた PDF ファイルをすばやく修正する](./how-to-repair-pdf-in-c-fix-corrupted-pdf-files-quickly/)
 C# と Aspose.PDF for .NET を使用して、破損した PDF ファイルを迅速に修復する手順を学びます。

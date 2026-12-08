@@ -54,8 +54,6 @@ Tanuld meg, hogyan adhatsz hozzá szövegrészeket és képeket PDF dokumentumok
 ### [PDF szövegcsere automatizálása reguláris kifejezések és az Aspose.PDF for .NET használatával](./automate-pdf-text-replacement-regex-aspose-net/)
 Tanulja meg, hogyan automatizálhatja a szövegcserét PDF dokumentumokban reguláris kifejezések használatával az Aspose.PDF for .NET segítségével. Hatékonyan korszerűsítheti dokumentumkezelési folyamatát.
 
-### [PDF redakció C#-ban – Szöveg elrejtése PDF-ben és tartalom eltávolítása PDF-ből](./how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/)
-Ismerje meg, hogyan takarhat el szöveget és távolíthat el tartalmat PDF-fájlokból C#-ban az Aspose.PDF segítségével.
 
 ### [PDF oldal tájolásának módosítása Aspose.PDF használatával .NET-ben - Teljes útmutató](./change-pdf-page-orientation-aspose-net/)
 Tanuld meg, hogyan módosíthatod a PDF oldalak tájolását az Aspose.PDF for .NET segítségével. Ez a teljes útmutató a dokumentumok betöltését, az oldalakon való navigálást és a méretek módosítását ismerteti világos kódpéldákkal.

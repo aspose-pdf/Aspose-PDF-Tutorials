@@ -329,8 +329,6 @@ Aspose.PDF Net 代码教程
 ### [如何使用 Aspose.PDF 比较 PDF – 分步指南](./how-to-compare-pdfs-with-aspose-step-by-step-guide/)
 了解如何使用 Aspose.PDF for .NET 对 PDF 文档进行比较，检测差异并生成报告的完整步骤。
 
-### [如何在 C# 中编辑 PDF – 隐藏文本并删除内容](./how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/)
-了解如何使用 Aspose.PDF for .NET 在 C# 中隐藏 PDF 文本并删除不需要的内容，实现安全编辑。
 
 ### [如何在 C# 中修复 PDF – 快速修复损坏的 PDF 文件](./how-to-repair-pdf-in-c-fix-corrupted-pdf-files-quickly/)
 了解如何使用 Aspose.PDF for .NET 在 C# 中快速修复损坏的 PDF 文件，步骤简明易懂。

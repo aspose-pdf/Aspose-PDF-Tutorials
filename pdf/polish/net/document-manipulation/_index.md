@@ -199,8 +199,6 @@ Dowiedz się, jak skutecznie usunąć cały tekst z pliku PDF za pomocą Aspose.
 ### [Jak usunąć akcje otwierania plików PDF za pomocą Aspose.PDF dla .NET: kompletny przewodnik](./remove-pdf-open-action-aspose-dotnet-guide/)
 Dowiedz się, jak wyeliminować niechciane otwarte akcje z plików PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik zawiera instrukcje krok po kroku i najlepsze praktyki.
 
-### [Jak redagować PDF w C# – Ukryj tekst PDF i usuń zawartość PDF](./how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/)
-Dowiedz się, jak ukrywać tekst i usuwać zawartość w plikach PDF przy użyciu Aspose.PDF dla .NET w języku C#.
 
 ### [Jak dzielić strony PDF za pomocą Aspose.PDF dla .NET: kompletny przewodnik](./mastering-pdf-page-splitting-aspose-pdf-net/)
 Dowiedz się, jak efektywnie dzielić strony PDF na pojedyncze pliki za pomocą Aspose.PDF dla .NET dzięki temu kompleksowemu przewodnikowi. Popraw swoje umiejętności manipulowania dokumentami już dziś.

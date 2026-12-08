@@ -334,8 +334,6 @@ Apprenez à supprimer les polices intégrées d'un fichier PDF en C# avec Aspose
 ### [Comment comparer des PDF avec Aspose – guide étape par étape](./how-to-compare-pdfs-with-aspose-step-by-step-guide/)
 Apprenez à comparer deux fichiers PDF en .NET avec Aspose.PDF grâce à ce guide détaillé pas à pas.
 
-### [Comment censurer un PDF en C# – Masquer le texte PDF et supprimer le contenu PDF](./how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/)
-Apprenez à masquer du texte et à supprimer du contenu dans un PDF en C# avec Aspose.PDF pour .NET.
 
 ### [Comment réparer un PDF en C# – Réparer rapidement les fichiers PDF corrompus](./how-to-repair-pdf-in-c-fix-corrupted-pdf-files-quickly/)
 Apprenez à réparer rapidement les fichiers PDF corrompus en C# à l'aide d'Aspose.PDF.

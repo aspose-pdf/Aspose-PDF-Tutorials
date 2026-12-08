@@ -351,8 +351,6 @@ Aprenda a comparar PDFs usando Aspose passo a passo, com exemplos de código C# 
 ### [Como remover todo o texto de PDFs usando Aspose.PDF .NET para manipulação de documentos](./remove-text-aspose-pdf-net-tutorial/)
 Aprenda a remover todo o texto de um PDF com eficiência usando o Aspose.PDF .NET. Perfeito para proteger dados confidenciais ou organizar documentos.
 
-### [Como censurar PDF em C# – Ocultar texto e remover conteúdo PDF](./how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/)
-Aprenda a censurar PDFs, ocultando texto e removendo conteúdo usando Aspose.PDF para .NET em C#.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
