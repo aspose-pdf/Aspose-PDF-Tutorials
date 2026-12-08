@@ -30,11 +30,11 @@ url: /net/document-creation/create-pdf-document-c-add-bates-numbering-guide/
 
 Ever wondered how to **create PDF document C#** that already carries a unique identifier on every page? That’s a common pain point when you need to track legal files, court filings, or any batch of PDFs that must be searchable by a number. The good news? With Aspose.PDF you can add Bates numbers in just a few lines of code—no manual editing required.
 
-In this guide we’ll walk through the entire process: loading an existing PDF, configuring **add bates numbering pdf**, applying the numbers, and finally saving the result. By the end you’ll be able to **add document identification numbers** and even **add sequential PDF numbers** automatically, all from C#.
+In this guide we’ll walk through the entire process: loading an existing PDF, configuring **add bates numbering pdf**, applying the numbers, and finally saving the result. By the end you’ll be able to **add document identification numbers** and even **add sequential PDF numbers** to a document automatically, all from C#.
 
 ## Prerequisites
 
-- .NET 6.0 or later (the API works with .NET Framework 4.5+ as well)
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - A licensed copy of **Aspose.PDF for .NET** (the free trial works for testing)
 - An input PDF file you want to number (we’ll call it `input.pdf`)
 - Visual Studio 2022 (or any IDE you prefer)
@@ -60,34 +60,36 @@ var pdfDocument = new Document("YOUR_DIRECTORY/input.pdf");
 
 ## Step 2: Define Bates Numbering Options
 
-Here’s where the **how to add bates** part becomes concrete. You configure a `BatesNumberingOptions` object to tell Aspose what the prefix should be, where to start, and how big the font must appear.
+Here’s where the **how to add bates** part becomes concrete. You configure a `BatesNArtifact` object to tell Aspose what the prefix should be, where to start, and how the numbers should look.
 
 ```csharp
-// Define Bates numbering options (prefix, start number, font size)
-var batesOptions = new BatesNumberingOptions
+using Aspose.Pdf.Text;
+
+// Define Bates numbering options (prefix, start number, digit count, font size)
+var batesArtifact = new BatesNArtifact
 {
-    Prefix = "ABC-",   // You can change this to any string you need
-    Start = 1000,      // Starting number – useful for continuous numbering across batches
-    FontSize = 9       // Small enough to fit in the margin but still readable
+    Prefix = "ABC-",          // You can change this to any string you need
+    StartNumber = 1000,      // Starting number – useful for continuous numbering across batches
+    NumberOfDigits = 6,      // Total digits; ensures numbers are zero‑padded
+    TextState = new TextState { FontSize = 9 } // Small enough to fit in the margin but still readable
 };
 ```
 
-*Why this matters*: The `Prefix` lets you embed a case identifier (e.g., “ABC-”). The `Start` property is essential when you’re **adding sequential PDF numbers** across multiple documents—just keep incrementing it. And `FontSize` ensures the numbers don’t obstruct existing content.
+*Why this matters*: The `Prefix` lets you embed a case identifier (e.g., “ABC-”).
 
 ## Step 3: Apply Bates Numbering to the Entire Document
 
-Now we actually stamp the numbers onto each page. The `BatesNumbering` class does all the heavy lifting.
+Now we actually stamp the numbers onto each page. The `AddBatesNumbering` extension method on `PageCollection` does all the heavy lifting.
 
 ```csharp
 // Apply Bates numbering to the entire document
-var bates = new BatesNumbering();
-bates.AddBatesNumbering(pdfDocument, batesOptions);
+pdfDocument.Pages.AddBatesNumbering(batesArtifact);
 ```
 
-*Why this matters*: Under the hood, Aspose walks through every page, calculates the appropriate number (Prefix + (Start + pageIndex)), and draws it in the bottom‑right corner by default. You can customize the position later, but the default works for most legal‑style documents.
+You can customize the position later, but the default works for most legal‑style documents.
 
 > **Common question:** *What if I only need to number a subset of pages?*  
-> Use the overload `AddBatesNumbering(Document, BatesNumberingOptions, int startPage, int endPage)` to limit the range.
+> Use the overload `AddBatesNumbering(BatesNArtifact, int startPage, int endPage)` to limit the range.
 
 ## Step 4: Save the PDF with Bates Numbers Applied
 
@@ -107,6 +109,7 @@ Putting it all together, here’s a self‑contained program you can paste into 
 ```csharp
 using System;
 using Aspose.Pdf;
+using Aspose.Pdf.Text;
 
 namespace BatesNumberingDemo
 {
@@ -118,17 +121,17 @@ namespace BatesNumberingDemo
             var inputPath = @"YOUR_DIRECTORY/input.pdf";
             var pdfDocument = new Document(inputPath);
 
-            // 2️⃣ Define Bates numbering options (prefix, start number, font size)
-            var batesOptions = new BatesNumberingOptions
+            // 2️⃣ Define Bates numbering options (prefix, start number, digit count, font size)
+            var batesArtifact = new BatesNArtifact
             {
                 Prefix = "ABC-",
-                Start = 1000,
-                FontSize = 9
+                StartNumber = 1000,
+                NumberOfDigits = 6,
+                TextState = new TextState { FontSize = 9 }
             };
 
             // 3️⃣ Apply Bates numbering to the entire document
-            var bates = new BatesNumbering();
-            bates.AddBatesNumbering(pdfDocument, batesOptions);
+            pdfDocument.Pages.AddBatesNumbering(batesArtifact);
 
             // 4️⃣ Save the PDF with Bates numbers applied
             var outputPath = @"YOUR_DIRECTORY/output.pdf";
@@ -149,15 +152,15 @@ namespace BatesNumberingDemo
 If the default corner collides with existing footers, you can shift the placement:
 
 ```csharp
-batesOptions.Position = new Position(10, 10); // X, Y from the bottom‑left
+batesArtifact.Position = new Point(10, 10); // X, Y from the bottom‑left corner
 ```
 
 ### Different Number Formats
 
-Want zero‑padded numbers (e.g., 001000)? Use `NumberFormat`:
+Want zero‑padded numbers (e.g., 001000)? Adjust `NumberOfDigits` accordingly:
 
 ```csharp
-batesOptions.NumberFormat = "D6"; // Pads to 6 digits
+batesArtifact.NumberOfDigits = 6; // Ensures six‑digit numbers with leading zeros
 ```
 
 ### Multiple Files in a Batch
@@ -169,13 +172,14 @@ int globalStart = 5000;
 foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY\Batch", "*.pdf"))
 {
     var doc = new Document(file);
-    var opts = new BatesNumberingOptions
+    var artifact = new BatesNArtifact
     {
         Prefix = "BATCH-",
-        Start = globalStart,
-        FontSize = 9
+        StartNumber = globalStart,
+        NumberOfDigits = 6,
+        TextState = new TextState { FontSize = 9 }
     };
-    new BatesNumbering().AddBatesNumbering(doc, opts);
+    doc.Pages.AddBatesNumbering(artifact);
     doc.Save(Path.ChangeExtension(file, ".bated.pdf"));
     globalStart += doc.Pages.Count; // Increment for the next file
 }
@@ -186,7 +190,7 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY\Batch", "*.pdf"))
 If the source PDF is encrypted, pass the password when creating the `Document`:
 
 ```csharp
-var pdfDocument = new Document("protected.pdf", new LoadOptions { Password = "mySecret" });
+var pdfDocument = new Document("protected.pdf", "mySecret");
 ```
 
 ## Frequently Asked Questions
@@ -194,9 +198,8 @@ var pdfDocument = new Document("protected.pdf", new LoadOptions { Password = "my
 | Question | Answer |
 |----------|--------|
 | **Can I use a different library?** | Yes, libraries like iTextSharp or PdfSharp also support page‑level text insertion, but Aspose.PDF offers the most straightforward API for Bates numbering. |
-| **Does this affect file size?** | Adding a few bytes of text per page is negligible; the output size typically grows by less than 1 KB per page. |
 | **Is the numbering searchable?** | Absolutely. Aspose writes the numbers as text objects, not as images, so they’re indexed by PDF readers. |
-| **What if I need a different font?** | Set `batesOptions.Font` to a `Font` object (e.g., `FontRepository.FindFont("Arial")`). |
+| **What if I need a different font?** | Set `batesArtifact.TextState.Font` to a `Font` object (e.g., `FontRepository.FindFont("Arial")`). |
 
 ## Conclusion
 
