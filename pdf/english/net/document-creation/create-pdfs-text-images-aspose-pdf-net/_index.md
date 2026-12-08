@@ -36,7 +36,6 @@ With these skills, you'll be able to generate professional-quality PDFs tailored
 
 Before implementing Aspose.PDF functionalities in your .NET projects, make sure you have the following:
 
-- **Required Libraries:** Install the Aspose.PDF library for .NET, which supports versions compatible with .NET Framework and .NET Core/5+/6+.
 - **Environment Setup:** Ensure that your development environment is configured to use either .NET CLI or Visual Studio Package Manager.
 - **Knowledge Prerequisites:** Familiarity with C# programming and basic knowledge of PDF document structures will be beneficial.
 
@@ -85,7 +84,7 @@ Creating a simple PDF document by adding text is straightforward. This feature l
 2. **Add a Page**
    Pages are added to the document where you'll place your content.
    ```csharp
-   Page page = doc.getPages().add();
+   Page page = doc.Pages.Add();
    ```
 3. **Create and Configure Text Fragment**
    Here, we create a `TextFragment` that contains our desired text, along with specific styling settings like color and size.
@@ -94,15 +93,15 @@ Creating a simple PDF document by adding text is straightforward. This feature l
    using Aspose.Pdf.Text;
 
    TextFragment t1 = new TextFragment("paragraph 3 segment");
-   t1.getTextState().setForegroundColor(Color.RED);
-   t1.setTextIsInLineParagraph(true);
-   t1.getTextState().setFontSize(12);
+   t1.TextState.ForegroundColor = Color.Red;
+   t1.IsInLineParagraph = true;
+   t1.TextState.FontSize = 12;
    ```
 4. **Add the Text to the Page**
    Finally, add the text fragment to the page's paragraphs collection.
    ```csharp
-   page.getParagraphs().add(t1);
-   doc.save("YOUR_DOCUMENT_DIRECTORY/CreateTextPDF_out.pdf");
+   page.Paragraphs.Add(t1);
+   doc.Save("YOUR_DOCUMENT_DIRECTORY/CreateTextPDF_out.pdf");
    ```
 
 ### Creating a FloatingBox with Text
@@ -114,21 +113,23 @@ Floating boxes provide an advanced way of organizing content within a PDF, allow
 1. **Create the Floating Box**
    Define a `FloatingBox` with specific dimensions.
    ```csharp
-   FloatingBox textFloatingBox = new FloatingBox(117, 21);
+   FloatingBox textFloatingBox = new FloatingBox();
+   textFloatingBox.Width = 117;
+   textFloatingBox.Height = 21;
    ```
 2. **Configure Position and Z-index**
    Customize its positioning on the page.
    ```csharp
-   textFloatingBox.setZIndex(1);
-   textFloatingBox.setLeft(-4);
-   textFloatingBox.setTop(-4);
+   textFloatingBox.ZIndex = 1;
+   textFloatingBox.Left = -4;
+   textFloatingBox.Top = -4;
    ```
 3. **Add Floating Box to Page**
    Place it within the document's structure.
    ```csharp
-   page.getParagraphs().add(textFloatingBox);
-   textFloatingBox.getParagraphs().add(t1); // Add previously created text fragment
-   doc.save("YOUR_DOCUMENT_DIRECTORY/TextFloatingBox_out.pdf");
+   page.Paragraphs.Add(textFloatingBox);
+   textFloatingBox.Paragraphs.Add(t1); // Add previously created text fragment
+   doc.Save("YOUR_DOCUMENT_DIRECTORY/TextFloatingBox_out.pdf");
    ```
 
 ### Adding an Image to a FloatingBox
@@ -143,23 +144,25 @@ Incorporating images within floating boxes allows for flexible design and layout
    using Aspose.Pdf;
 
    Image image = new Image();
-   image.setFile("YOUR_DOCUMENT_DIRECTORY/test_image.png");
+   image.File = "YOUR_DOCUMENT_DIRECTORY/test_image.png";
    ```
 2. **Create and Configure a Floating Box for the Image**
    Similar to text, define a floating box but tailored for an image.
    ```csharp
-   FloatingBox imageFloatingBox = new FloatingBox(117, 21);
-   page.getParagraphs().add(imageFloatingBox);
+   FloatingBox imageFloatingBox = new FloatingBox();
+   imageFloatingBox.Width = 117;
+   imageFloatingBox.Height = 21;
+   page.Paragraphs.Add(imageFloatingBox);
 
-   imageFloatingBox.setLeft(-4);
-   imageFloatingBox.setTop(-4);
-   imageFloatingBox.setZIndex(2);
+   imageFloatingBox.Left = -4;
+   imageFloatingBox.Top = -4;
+   imageFloatingBox.ZIndex = 2;
    ```
 3. **Add the Image to the Floating Box**
    Place your image within the floating box and save it.
    ```csharp
-   imageFloatingBox.getParagraphs().add(image);
-   doc.save("YOUR_DOCUMENT_DIRECTORY/ImageInFloatingBox_out.pdf");
+   imageFloatingBox.Paragraphs.Add(image);
+   doc.Save("YOUR_DOCUMENT_DIRECTORY/ImageInFloatingBox_out.pdf");
    ```
 
 ## Practical Applications
@@ -174,7 +177,6 @@ These applications showcase the versatility of Aspose.PDF in handling real-world
 
 When working with large documents or complex layouts:
 - Optimize resource usage by managing memory efficiently.
-- Utilize caching where applicable to reduce load times.
 - Follow best practices for .NET memory management to ensure smooth operations.
 
 These tips will help maintain performance and efficiency in your applications.
@@ -192,9 +194,12 @@ Try implementing these techniques in your projects today and see the difference 
 ## FAQ Section
 
 1. **How do I add multiple images to a floating box?**
-   - You can add several `Image` objects to the paragraphs collection of a `FloatingBox`.
 2. **Can I customize font styles within text fragments?**
-   - Yes, utilize methods like `setFont()` and `setFontStyle()` on the `TextState` object.
+   - Yes, customize the font by setting the `Font` and `FontSize` on the `TextState` of a `TextFragment`, for example:
+     ```csharp
+     t1.TextState.Font = FontRepository.FindFont("Arial");
+     t1.TextState.FontSize = 14;
+     ```
 3. **What are best practices for Aspose.PDF .NET performance?**
    - Manage resources carefully and consider asynchronous processing where applicable.
 4. **Is it possible to generate PDFs in bulk with Aspose.PDF?**
