@@ -37,7 +37,6 @@ Before diving into adding headers using Aspose.PDF for .NET, ensure you have the
 
 ### Required Libraries and Versions:
 - **Aspose.PDF for .NET**: This library provides extensive features for PDF manipulation.
-- **.NET Framework** or **.NET Core/5+**: Ensure compatibility with your project setup.
 
 ### Environment Setup Requirements:
 - Visual Studio: A development environment to create, build, and run C# applications.
@@ -82,7 +81,7 @@ The core functionality of this guide is to add different headers using text stam
 First, open your source PDF document where you want to apply headers:
 
 ```csharp
-string dataDir = RunExamples.GetDataDir_AsposePdf_StampsWatermarks();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 Aspose.Pdf.Document doc = new Aspose.Pdf.Document(dataDir + "AddingDifferentHeaders.pdf");
 ```
 
