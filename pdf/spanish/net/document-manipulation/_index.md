@@ -44,8 +44,6 @@ Aprenda a añadir saltos de página en documentos PDF con Aspose.PDF para .NET. 
 ### [Agregar rectángulos y configurar páginas PDF con Aspose.PDF .NET: una guía completa](./aspose-pdf-net-add-rectangles-configure-pages/)
 Domine la adición de rectángulos y la configuración de páginas en archivos PDF con Aspose.PDF para .NET. Siga esta guía para aprender técnicas eficaces de manipulación de documentos.
 
-### [Agregar rectángulo a PDF con C# – Guía completa de programación](./add-rectangle-to-pdf-with-c-complete-programming-guide/)
-Aprenda a agregar un rectángulo a archivos PDF con C# y Aspose.PDF .NET mediante esta guía completa de programación.
 
 ### [Aspose.PDF .NET: Configurar márgenes de PDF y personalizar encabezados y pies de página](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
 Domine el arte de configurar márgenes de página y personalizar encabezados y pies de página en sus PDF con Aspose.PDF para .NET. Siga esta guía detallada para mejorar la consistencia del diseño de sus documentos.
