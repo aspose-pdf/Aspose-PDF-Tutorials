@@ -98,7 +98,7 @@ To add a header, we use `TextStamp`. Here's how:
 Start by loading the PDF into which you want to insert headers:
 
 ```csharp
-string dataDir = RunExamples.GetDataDir_AsposePdf_StampsWatermarks();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 Document pdfDocument = new Document(dataDir + "TextinHeader.pdf");
 ```
 
