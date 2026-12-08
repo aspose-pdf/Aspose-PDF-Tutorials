@@ -80,7 +80,6 @@ Aspose.PDF Net için bir kod öğreticisi
 ### [PDF Belgesi Oluşturma – Boş Sayfa Ekle, Dikdörtgen Çiz ve Kaydet](./create-pdf-document-add-blank-page-draw-rectangle-save/)
 Aspose.PDF for .NET kullanarak boş bir sayfa ekleyip, dikdörtgen çizen ve PDF'yi kaydeden örnek kodu öğrenin.
 
-### [PDF Belgesi Oluşturma C# – Sayfa Ekle, Dikdörtgen Çiz ve Kaydet](./create-pdf-document-c-add-page-draw-rectangle-save/)
 C# kullanarak bir PDF belgesi oluşturun, sayfa ekleyin, dikdörtgen çizin ve dosyayı kaydedin.
 
 PDF belgesi oluşturmayı, sayfa eklemeyi, başlık etiketlemeyi ve öğeleri konumlandırmayı öğrenin.

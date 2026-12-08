@@ -62,7 +62,6 @@ Aspose.PDF Net 程式碼教學
 了解如何使用 Aspose.PDF for .NET 建立可存取、結構良好的標記 PDF。本指南涵蓋設定文件屬性、新增連結和嵌入圖像。
 ### [掌握使用 Aspose.PDF .NET 建立 PDF 小冊子](./aspose-pdf-net-create-booklet-page-arrangement/)
 Aspose.PDF Net 程式碼教學
-### [建立 PDF 文件 C# – 新增頁面、繪製矩形並儲存](./create-pdf-document-c-add-page-draw-rectangle-save/)
 了解如何使用 Aspose.PDF for .NET 在 C# 中建立 PDF、加入新頁面、繪製矩形並將檔案儲存。
 
 了解如何在 PDF 文件中新增頁面、為標題添加標記並精確定位各種元素。

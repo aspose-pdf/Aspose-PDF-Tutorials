@@ -68,7 +68,6 @@ Learn to create complex PDF documents using Aspose.PDF for .NET. This guide cove
 Learn how to create accessible, well‑structured tagged PDFs using Aspose.PDF for .NET. This guide covers setting document properties, adding links, and embedding images.
 ### [Mastering PDF Booklet Creation with Aspose.PDF .NET]({{< relref "aspose-pdf-net-create-booklet-page-arrangement" >}})
 A code tutorial for Aspose.PDF Net
-### [Create PDF document C# – add page, draw rectangle & save]({{< relref "create-pdf-document-c-add-page-draw-rectangle-save" >}})
 Learn how to create a PDF, add a page, draw a rectangle, and save the document using Aspose.PDF for .NET in C#.
 Learn how to add a page, tag headings, and position elements in a PDF using Aspose.PDF for .NET.
 ### [Create PDF document in C# – step‑by‑Step guide]({{< relref "create-pdf-document-in-c-step-by-step-guide" >}})

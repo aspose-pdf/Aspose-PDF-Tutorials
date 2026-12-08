@@ -62,7 +62,6 @@ PDF दस्तावेज़ बनाना, पृष्ठ जोड़न
 
 ### [Aspose.PDF .NET के साथ PDF बुकलेट निर्माण में महारत हासिल करें](./aspose-pdf-net-create-booklet-page-arrangement/)
 Aspose.PDF नेट के लिए एक कोड ट्यूटोरियल
-### [C# में PDF दस्तावेज़ बनाएं – पृष्ठ जोड़ें, आयत बनाएं और सहेजें](./create-pdf-document-c-add-page-draw-rectangle-save/)
 C# कोड का उपयोग करके PDF बनाएं, नया पृष्ठ जोड़ें, आयत आकृति बनाएं और फ़ाइल सहेजें।
 
 
