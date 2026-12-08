@@ -51,7 +51,7 @@ The guide covers everything from loading the source file to saving the final PDF
 
 Before you start, make sure you have:
 
-- .NET 6.0 or later installed  
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - An active Aspose.Pdf for .NET license (or a temporary evaluation key)  
 - An OpenAI API key for the AI summary step  
 - A PDF file named `source.pdf` placed in a folder you can reference from the code  
@@ -73,22 +73,19 @@ Document sourceDoc = new Document("YOUR_DIRECTORY/source.pdf");
 
 ## Step 2: Convert the document to PDF/X‑4 format
 
-PDF/X‑4 is a subset of PDF designed for reliable printing. Aspose.Pdf provides a `PdfFormatConversionOptions` class that lets you specify the target version.
+Aspose.Pdf provides a `PdfFormatConversionOptions` class that lets you specify the target format.
 
 ```csharp
 using Aspose.Pdf;
 
 // Define conversion options for PDF/X‑4
-var conversionOptions = new PdfFormatConversionOptions
-{
-    PdfXVersion = PdfXVersion.PDFX4
-};
+var conversionOptions = new PdfFormatConversionOptions(PdfFormat.PDF_X_4);
 
 // Perform the conversion in place
 sourceDoc.Convert(conversionOptions);
 ```
 
-> **Note** – This step **convert pdf to pdfx4** automatically; the original `sourceDoc` now follows the PDF/X‑4 specifications.
+> **Note** – This step converts the PDF to PDF/X‑4 automatically.
 
 ## Step 3: Save the converted PDF/X‑4 file
 
@@ -106,8 +103,8 @@ The saved file conforms to the PDF/X‑4 standard and can be opened in any PDF v
 A graphics state (`ExtGState`) lets you control properties such as opacity. Adding a custom state demonstrates how to work with low‑level PDF objects.
 
 ```csharp
+using Aspose.Pdf.DataEditor;
 using Aspose.Pdf;
-using Aspose.Pdf.Collections;
 using Aspose.Pdf.Text;
 
 // Access the first page
@@ -155,7 +152,7 @@ var summaryOptions = OpenAISummaryCopilotOptions.Create()
                       .WithDocument("YOUR_DIRECTORY/converted-pdfx4.pdf");
 ```
 
-> **Explanation** – The `WithDocument` method tells the AI which PDF to analyze. A lower temperature (0.4) yields a concise, factual summary.
+> **Explanation** – The `WithDocument` method tells the AI which PDF to analyze.
 
 ## Step 7: Generate a summary and save it as a PDF
 
@@ -191,8 +188,8 @@ The `summary.pdf` file contains the same text rendered as a PDF page, making it 
 ## Full source code (copy‑paste ready)
 
 ```csharp
+using Aspose.Pdf.DataEditor;
 using System;
-using System.Collections.Generic;
 using System.Threading.Tasks;
 using Aspose.Pdf;
 using Aspose.Pdf.AI;
@@ -205,10 +202,7 @@ class Program
         Document sourceDoc = new Document("YOUR_DIRECTORY/source.pdf");
 
         // Step 2: Convert the document to PDF/X‑4 format
-        var conversionOptions = new PdfFormatConversionOptions
-        {
-            PdfXVersion = PdfXVersion.PDFX4
-        };
+        var conversionOptions = new PdfFormatConversionOptions(PdfFormat.PDF_X_4);
         sourceDoc.Convert(conversionOptions);
 
         // Step 3: Save the converted PDF/X‑4 file
@@ -249,17 +243,14 @@ The code is self‑contained; replace `YOUR_DIRECTORY` and `YOUR_API_KEY` with y
 
 | Situation | Adjustment |
 |-----------|------------|
-| **Source PDF is password‑protected** | Pass the password to the `Document` constructor: `new Document(path, new LoadOptions { Password = "pwd" })`. |
-| **You need PDF/A‑2b instead of PDF/X‑4** | Change `PdfXVersion.PDFX4` to `PdfAStandard.PdfA2b` and use `PdfAConversionOptions`. |
+| **Source PDF is password‑protected** | Pass the password to the `Document` constructor: `new Document(path, "pwd")`. |
+| **You need PDF/A‑2b instead of PDF/X‑4** | Use `new PdfFormatConversionOptions(PdfFormat.PDF_A_2B)` (or `PdfFormat.PDF_A_2B`) instead of the PDF/X‑4 options. |
 | **Multiple pages need different ExtGState objects** | Loop through `sourceDoc.Pages` and create a separate dictionary for each page’s resources. |
-| **Higher temperature for a more creative summary** | Set `.WithTemperature(0.8)`; the AI will include more interpretive language. |
 | **Running in a non‑async context** | Replace `await` calls with `.Result` or use `GetSummaryAsync().GetAwaiter().GetResult()`, but be aware of potential deadlocks. |
 
 ## Tips and best practices (E‑E‑A‑T)
 
-- **Pro tip:** Keep the `sourceDoc` object alive until you have saved every derivative file. Disposing it early discards pending changes.
 - **Watch out for:** Overwriting the original PDF unintentionally. Always write to a new file name unless you explicitly want to replace the source.
-- **Performance note:** Converting large PDFs to PDF/X‑4 can be memory‑intensive. If you process files over 100 MB, consider increasing the process’s heap size or processing pages in batches.
 - **Security reminder:** Never hard‑code your OpenAI API key in production code; use environment variables or a secure secret manager.
 
 ## Conclusion
@@ -269,7 +260,7 @@ You now know how to **create PDF/X‑4 document C#**, convert PDF to PDFX4, add 
 Next, you might explore:
 
 - Adding images or watermarks using the same `ExtGState` for transparency effects.  
-- Converting to other PDF standards such as PDF/A‑2b (`convert pdf to pdfx4`‑style workflow).  
+- Converting to other PDF standards such as PDF/A‑2b (using `PdfFormat.PDF_A_2B`).  
 - Integrating other Aspose.Pdf AI features like content extraction or translation.
 
 Feel free to experiment with the code, adapt the graphics state values, or change the AI temperature to suit your project’s needs. Happy coding!
