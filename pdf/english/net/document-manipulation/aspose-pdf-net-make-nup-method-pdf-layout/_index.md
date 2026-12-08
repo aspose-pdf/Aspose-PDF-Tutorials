@@ -78,7 +78,7 @@ In this section, we'll break down how to use the `MakeNUp` method effectively.
 
 ### Understanding MakeNUp Functionality
 
-The `MakeNUp` method allows you to transform multiple pages of a PDF into a new layout by specifying rows and columns. This is particularly useful for creating newsletters or reports where space optimization matters.
+The `MakeNUp` method allows you to transform multiple pages of a PDF into a new layout by specifying columns and rows. This is particularly useful for creating newsletters or reports where space optimization matters.
 
 #### Step 1: Create PdfFileEditor Object
 ```csharp
@@ -89,17 +89,17 @@ The `PdfFileEditor` class provides methods to manipulate PDF files, including th
 #### Step 2: Use MakeNUp Method
 Here’s how you apply the `MakeNUp` method:
 ```csharp
-string dataDir = RunExamples.GetDataDir_AsposePdfFacades_Pages();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 pdfEditor.MakeNUp(dataDir + "input.pdf", 
                   "UsingPageSizeHorizontalAndVerticalValues_out.pdf", 
-                  2, // Rows
-                  3); // Columns
+                  2, // Columns
+                  3); // Rows
 ```
 - **Parameters:**
   - `sourceFile`: The path to your source PDF file.
   - `outputFile`: The desired output file path and name.
-  - `numRows`: Number of rows in the N-up layout.
   - `numColumns`: Number of columns in the N-up layout.
+  - `numRows`: Number of rows in the N-up layout.
 
 #### Step 3: Understanding Configuration Options
 - **Page Size Adjustment**: You can modify the page size using additional parameters if needed, although this example uses default settings for simplicity.
@@ -123,10 +123,7 @@ Here are some real-world scenarios where N-up pages can be beneficial:
 - Process pages in chunks if you encounter performance bottlenecks with massive documents.
 
 ### Resource Usage Guidelines
-Ensure efficient resource management by disposing of objects properly and freeing up memory as needed:
-```csharp
-pdfEditor.Dispose();
-```
+Ensure efficient resource management by allowing objects to go out of scope when they are no longer needed.
 
 ## Conclusion
 
@@ -144,7 +141,7 @@ Take this knowledge and start transforming your PDF workflows today!
 2. **How do I handle large PDF files with Aspose.PDF?**
    - Use memory-efficient methods like processing in batches and ensure proper disposal of objects.
 3. **Can MakeNUp adjust the page size automatically?**
-   - Yes, it allows for additional parameters to customize the output page size beyond default settings.
+   - No, the method does not automatically adjust the page size; you can specify a page size using an overload that accepts a PageSize parameter.
 4. **What is a free trial version of Aspose.PDF?**
    - A temporary license can be obtained for evaluation purposes from [Aspose’s download section](https://releases.aspose.com/pdf/net/).
 5. **Where can I find support if I encounter issues?**
