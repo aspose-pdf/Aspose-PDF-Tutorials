@@ -32,10 +32,10 @@ Let's get started!
 ## Prerequisites
 Before diving in, ensure you have the following:
 1. **Required Libraries and Dependencies:**
-   - Aspose.PDF for .NET library (version 22.x or later recommended)
+   - Aspose.PDF for .NET library (the latest version recommended)
 2. **Environment Setup:**
    - A C# development environment such as Visual Studio
-   - .NET Core or .NET Framework installed on your machine
+   - A .NET development environment (Visual Studio or the `dotnet` CLI).
 3. **Knowledge Prerequisites:**
    - Basic understanding of C# and file handling in .NET
    - Experience with NuGet packages for library management
@@ -73,12 +73,12 @@ With these steps, you're ready to modify PDF files.
 Follow this guide to delete specific pages from a PDF using streams:
 
 ### Initializing PdfFileEditor Object
-The `PdfFileEditor` class is central for modifying PDFs. Start by creating an instance:
+Start by creating an instance:
 ```csharp
+using Aspose.Pdf.Facades;
 // Create PdfFileEditor object
-PfPdFileEditor pdfEditor = new PfPdFileEditor();
+PdfFileEditor pdfEditor = new PdfFileEditor();
 ```
-This object handles all page manipulation tasks, including deletion.
 
 ### Creating Streams
 Initialize `FileStream` objects to read and write PDF data:
@@ -100,7 +100,7 @@ Specify which pages to delete using an integer array. Below is how to delete pag
 int[] pagesToDelete = new int[] { 1, 3 };
 
 // Delete specified pages
-cpdfEditor.Delete(inputStream, pagesToDelete, outputStream);
+pdfEditor.Delete(inputStream, pagesToDelete, outputStream);
 ```
 - **Parameters:**
   - `inputStream`: The source PDF stream.
@@ -115,7 +115,6 @@ Always close streams after operations to free resources:
 
 ### Troubleshooting Tips
 - Ensure file paths are correct and accessible.
-- Confirm that page numbers in `pagesToDelete` are valid (i.e., within the PDF's range).
 
 ## Practical Applications
 Here are some real-world scenarios where this functionality can be valuable:
@@ -127,12 +126,10 @@ Integration with existing systems, such as document workflows or cloud storage s
 
 ## Performance Considerations
 Optimizing performance when working with PDFs is crucial:
-- Use streams to handle large files efficiently without loading them entirely into memory.
 - Dispose of streams promptly using `using` statements.
-- Regularly update Aspose.PDF to benefit from performance improvements and bug fixes.
 
 ## Conclusion
-In this tutorial, you've learned how to delete specific pages from a PDF document using streams with Aspose.PDF for .NET. This capability is invaluable for optimizing document workflows and customizing content efficiently.
+In this tutorial, you've learned how to delete specific pages from a PDF document using streams with Aspose.PDF for .NET.
 
 To continue exploring Aspose.PDF features or seek further assistance:
 - Visit the [official documentation](https://reference.aspose.com/pdf/net/)
@@ -144,13 +141,10 @@ To continue exploring Aspose.PDF features or seek further assistance:
 1. **What is Aspose.PDF for .NET?**
    - A powerful library to create, modify, and convert PDF documents within a .NET environment.
 2. **How do I handle errors when deleting pages?**
-   - Ensure file streams are open before operations and validate page numbers.
-3. **Can I delete multiple ranges of pages at once?**
-   - Currently, specify each page number in an array for deletion.
+   - Ensure file paths are correct and accessible.
 4. **Is Aspose.PDF free to use?**
    - A trial version is available; a license is required for full functionality.
 5. **What should I do if the modified PDF size increases unexpectedly?**
-   - Check for any additional embedded elements or metadata that may be included during processing.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)
