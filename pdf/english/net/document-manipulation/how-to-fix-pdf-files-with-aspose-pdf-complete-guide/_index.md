@@ -35,7 +35,7 @@ url: /net/document-manipulation/how-to-fix-pdf-files-with-aspose-pdf-complete-gu
 
 # How to Fix PDF Files with Aspose.Pdf – Complete Guide
 
-How to fix PDF files that refuse to open can be a real headache, especially when the document is mission‑critical. Luckily, with Aspose.Pdf for .NET you can open corrupted PDF, repair corrupted PDF, and get a clean copy without breaking a sweat. In this tutorial we’ll walk through **how to fix PDF** step by step, from loading the broken file to saving a repaired version that any PDF reader will accept.
+How to fix PDF files that refuse to open can be a real headache, especially when the document is mission‑critical. luckily, with Aspose.Pdf for .NET you can open corrupted PDF, repair corrupted PDF, and get a clean copy without breaking a sweat. In this tutorial we’ll walk through **how to fix PDF** step by step, from loading the broken file to saving a repaired version that any PDF reader will accept.
 
 You’ll learn how to:  
 
@@ -51,15 +51,14 @@ Before we dive into the code, make sure you have the following prerequisites:
 
 | Prerequisite | Why it matters |
 |--------------|----------------|
-| **.NET 6.0 or later** | Aspose.Pdf supports .NET Standard 2.0+, so .NET 6 gives you the latest runtime and performance improvements. |
-| **Aspose.Pdf for .NET NuGet package** (`Aspose.Pdf`) | This is the library that provides the `Document.Repair()` API we’ll use. |
+| A .NET development environment (Visual Studio or the `dotnet` CLI) | Builds and runs the C# examples. |
 | **A corrupted PDF** (e.g., `corrupt.pdf`) | The tutorial revolves around fixing a broken file, so have one handy—maybe a file that won’t open in Adobe Reader. |
 | **Visual Studio 2022 or VS Code** | Any IDE will do, but you’ll need a place to write and run C# code. |
 
 If you’re missing the NuGet package, run:
 
 ```bash
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
 Now that we’re all set, let’s get our hands dirty.
@@ -87,7 +86,6 @@ namespace PdfRepairDemo
             try
             {
                 // Step 1: Open the corrupted PDF (yes, even if it's broken).
-                // The Document constructor will attempt to parse the file.
                 using (Document pdfDocument = new Document(inputPath))
                 {
                     Console.WriteLine("✅ Opened the PDF successfully – now repairing...");
@@ -114,41 +112,48 @@ namespace PdfRepairDemo
 
 ### Why This Works
 
-* **Open corrupted PDF** – The `Document` constructor does a best‑effort parse. Even if the file is missing objects, Aspose will still create an in‑memory representation.
-* **Repair corrupted PDF** – `pdfDocument.Repair()` walks the internal object graph, rebuilds the cross‑reference table, and removes dangling references. Think of it as a digital “glue” that re‑sticks the torn pages together.
-* **Save a clean copy** – Once repaired, `Save()` writes a fresh PDF with a correct structure, effectively **fixing broken PDF** files.
 
-## Repair Corrupted PDF with Advanced Options
+## Repair Corrupted PDF with Optional Optimization
 
-Sometimes a simple `Repair()` isn’t enough, especially when the PDF contains encrypted streams or custom extensions. Aspose.Pdf lets you fine‑tune the repair process:
+If you want to clean up the document further—e.g., remove objects that are no longer referenced—you can run an optimization step after the repair:
 
 ```csharp
-// Create a PDF load options object.
-PdfLoadOptions loadOptions = new PdfLoadOptions
-{
-    // If the file is password‑protected, provide the password here.
-    // Password = "mySecret", // Uncomment if needed.
+using System;
+using Aspose.Pdf;
+using Aspose.Pdf.Optimization;
 
-    // Enable incremental loading for large files.
-    IncrementalUpdate = true
-};
-
-using (Document doc = new Document(inputPath, loadOptions))
+namespace PdfRepairWithOptimization
 {
-    // Turn on strict validation – this can expose hidden issues.
-    doc.RepairOptions = new RepairOptions
+    class Program
     {
-        EnableStrictMode = true,
-        RemoveUnusedObjects = true
-    };
+        static void Main(string[] args)
+        {
+            string inputPath = @"C:\Temp\corrupt.pdf";
+            string outputPath = @"C:\Temp\repaired.pdf";
 
-    doc.Repair();
-    doc.Save(outputPath);
+            // Load the document (no special load options are required for repair).
+            using (Document doc = new Document(inputPath))
+            {
+                // Repair the PDF.
+                doc.Repair();
+
+                // Optional: remove unused objects.
+                var opt = new OptimizationOptions
+                {
+                    RemoveUnusedObjects = true
+                };
+                doc.OptimizeResources(opt);
+
+                // Save the repaired and optimized PDF.
+                doc.Save(outputPath);
+            }
+
+            Console.WriteLine($"Repaired and optimized PDF saved to: {outputPath}");
+        }
+    }
 }
 ```
 
-* **Open and repair PDF** – By passing `PdfLoadOptions` you control how the file is read, which can be crucial for very large or partially encrypted PDFs.
-* **Fix broken PDF** – The `RepairOptions` give you granular control, allowing you to strip unused objects that often cause corruption.
 
 ## Verifying the Fix – Did We Really Repair the PDF?
 
@@ -161,7 +166,6 @@ bool IsPdfValid(string path)
     {
         using (Document doc = new Document(path))
         {
-            // If we can enumerate pages without exception, the file is likely OK.
             int pageCount = doc.Pages.Count;
             Console.WriteLine($"✅ PDF is valid – contains {pageCount} page(s).");
             return true;
@@ -184,17 +188,13 @@ If the validator prints a page count, you’ve successfully **fixed broken PDF**
 
 | Situation | What to Watch Out For | Recommended Fix |
 |-----------|----------------------|-----------------|
-| **Password‑protected PDFs** | `Document` constructor throws `InvalidPasswordException`. | Supply the password via `PdfLoadOptions.Password`. |
-| **Very large PDFs (>500 MB)** | High memory usage can cause `OutOfMemoryException`. | Use `IncrementalUpdate = true` and consider streaming pages instead of loading whole doc. |
-| **Corruption in embedded fonts** | Text may appear garbled even after repair. | Extract pages, rebuild font resources, or rasterize the page to an image. |
-| **Non‑standard PDF versions** | Some older PDF‑1.0 files lack required objects. | Enable `EnableStrictMode` in `RepairOptions` to force reconstruction. |
+| **Password‑protected PDFs** | `Document` constructor throws `InvalidPasswordException`. | Use the overload `new Document(string filename, string password)` to supply the password. |
 
 Being aware of these scenarios saves you from chasing phantom bugs later on.
 
 ## Pro Tips for Reliable PDF Repair
 
 * **Always keep a backup** – Never overwrite the original file until you’ve verified the repaired version works.
-* **Log the repair process** – Aspose.Pdf emits detailed logs when you enable `License.SetLicense` with a logger; useful for debugging tough corruption.
 * **Batch processing** – Wrap the repair logic in a `foreach` loop to fix dozens of PDFs automatically. Just remember to handle each file’s exceptions individually.
 * **Test on multiple readers** – After repair, open the PDF in Adobe Reader, Chrome, and Edge. Different viewers may interpret the structure slightly differently.
 
@@ -205,6 +205,7 @@ Below is the complete program that incorporates all the best practices we’ve d
 ```csharp
 using System;
 using Aspose.Pdf;
+using Aspose.Pdf.Optimization;
 
 namespace PdfRepairFullDemo
 {
@@ -215,27 +216,22 @@ namespace PdfRepairFullDemo
             string inputPath = @"C:\Temp\corrupt.pdf";
             string outputPath = @"C:\Temp\repaired.pdf";
 
-            // Load options – adjust if the PDF is password‑protected.
-            PdfLoadOptions loadOptions = new PdfLoadOptions
-            {
-                IncrementalUpdate = true
-                // Password = "myPassword" // Uncomment if needed.
-            };
-
             try
             {
-                using (Document doc = new Document(inputPath, loadOptions))
+                using (Document doc = new Document(inputPath))
                 {
                     Console.WriteLine("🔎 Opening and repairing PDF...");
 
-                    // Fine‑tune repair behavior.
-                    doc.RepairOptions = new RepairOptions
+                    // Repair the PDF.
+                    doc.Repair();
+
+                    // Optional optimization to remove unused objects.
+                    var opt = new OptimizationOptions
                     {
-                        EnableStrictMode = true,
                         RemoveUnusedObjects = true
                     };
+                    doc.OptimizeResources(opt);
 
-                    doc.Repair();
                     doc.Save(outputPath);
 
                     Console.WriteLine($"🚀 Repair complete! Repaired file saved to: {outputPath}");
@@ -272,8 +268,7 @@ namespace PdfRepairFullDemo
 
 ## What Should You Learn Next?
 
-
-The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
+The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Repair PDF Files – Complete C# Guide with Aspose.Pdf](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
 - [How to Merge PDF Files Using Aspose.PDF for .NET&#58; Stream Concatenation and Logical Structure Preservation](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
