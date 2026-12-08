@@ -48,7 +48,7 @@ You’ll also see how to **load PDF document C#** code, detect compromised digit
 
 | Requirement | Reason |
 |-------------|--------|
-| .NET 6.0 or later | Provides the runtime for C# projects |
+| A .NET development environment (Visual Studio or the `dotnet` CLI) | Builds and runs the C# examples. |
 | Visual Studio 2022 (or any C# IDE) | Enables easy editing and debugging |
 | Aspose.PDF for .NET (NuGet package `Aspose.Pdf`) | Supplies the PDF manipulation API |
 | An input PDF file (`input.pdf`) | Serves as the source document |
@@ -56,7 +56,7 @@ You’ll also see how to **load PDF document C#** code, detect compromised digit
 Make sure the Aspose.PDF package is installed:
 
 ```bash
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
 ## Step 1: Load PDF document C# – initializing the source file
@@ -84,10 +84,11 @@ if (pdfDocument.Pages.Count == 0)
 Legal documents often carry digital signatures. Before you modify the file, it’s good practice to check whether any signatures have been tampered with.
 
 ```csharp
-// Detect any compromised digital signatures
-var compromisedSignatures = pdfDocument.DigitalSignatures.DetectCompromisedSignatures();
+using Aspose.Pdf.Signatures;
 
-if (compromisedSignatures.Count > 0)
+// Detect any compromised digital signatures
+var detector = new SignaturesCompromiseDetector(pdfDocument);
+if (detector.Check(out var compromiseResult) && compromiseResult.HasCompromisedSignatures)
 {
     Console.WriteLine("Warning: Compromised signatures detected.");
     // You may choose to abort or log details here
@@ -98,39 +99,50 @@ if (compromisedSignatures.Count > 0)
 
 ## Step 3: Add Bates numbering PDF – configuring prefix and start number
 
-Bates numbering is essential for legal case management. Aspose.PDF provides a simple API to set a prefix and a starting number.
+Bates numbering is essential for legal case management. Aspose.PDF provides the `AddBatesNumbering` extension method to place sequential numbers on each page.
 
 ```csharp
+using Aspose.Pdf;
+using Aspose.Pdf.Drawing; // For Point
+using Aspose.Pdf; // BatesNArtifact is in this namespace
+
 // Configure Bates numbering (starting number and prefix)
-pdfDocument.BatesNumbering.Start = 1000;          // Start at 1000
-pdfDocument.BatesNumbering.Prefix = "CASE-";     // Prefix for each number
-pdfDocument.BatesNumbering.Suffix = "";          // Optional suffix
-pdfDocument.BatesNumbering.FontSize = 12;        // Readable font size
-pdfDocument.BatesNumbering.Color = Color.Black; // Standard black text
-pdfDocument.BatesNumbering.Position = new Position(50, 20); // Bottom‑left corner
+var batesArtifact = new BatesNArtifact
+{
+    StartNumber = 1000,          // Start at 1000
+    Prefix = "CASE-",            // Prefix for each number
+    Suffix = "",                 // Optional suffix
+    Position = new Point(50, 20) // Bottom‑left corner
+};
+batesArtifact.TextState.FontSize = 12;
+batesArtifact.TextState.ForegroundColor = Color.Black;
+
+// Apply Bates numbering to all pages
+pdfDocument.Pages.AddBatesNumbering(batesArtifact);
 ```
 
-**Why this matters:** The `BatesNumbering` object automatically places sequential numbers on each page. Adjusting the `Position` lets you control where the number appears, ensuring it doesn’t overlap existing content.
+**Why this matters:** The Bates numbering artifact added via `AddBatesNumbering` automatically places sequential numbers on each page. Adjusting the `Position` lets you control where the number appears, ensuring it doesn’t overlap existing content.
 
 ## Step 4: Add custom shape PDF – creating and positioning a graphic element
 
-Legal teams sometimes need to stamp a logo or draw a box around a paragraph. Aspose.PDF lets you define a shape through a `Path` object and attach it to a page.
+Legal teams sometimes need to stamp a logo or draw a box around a paragraph. Aspose.PDF lets you define a shape through a `Graph` object and attach it to a page.
 
 ```csharp
-// Create a custom shape (a simple rectangle in this example)
-var shapePath = new Path();
-shapePath.PathData = "M 100 200 L 300 200 L 300 400 L 100 400 Z"; // Rectangle path
-shapePath.Stroke = new Stroke(Color.Blue, 2); // Blue border, 2pt thickness
-shapePath.Fill = new Fill(Color.LightGray);   // Light gray fill
+using Aspose.Pdf.Drawing; // For Graph, Rectangle, etc.
 
-// Verify that the shape stays within page bounds
-shapePath.VerifyBounds(); // Throws if the shape exceeds page size
+// Create a custom shape (a simple rectangle in this example)
+var graph = new Graph(500, 800); // Width and height of the drawing canvas
+var rect = new Aspose.Pdf.Drawing.Rectangle(100, 200, 200, 200); // left, bottom, width, height
+rect.GraphInfo.Color = Color.Blue;          // Blue border
+rect.GraphInfo.LineWidth = 2;               // 2pt thickness
+rect.GraphInfo.FillColor = Color.LightGray; // Light gray fill
+graph.Shapes.Add(rect);
 
 // Add the shape to the first page
-pdfDocument.Pages[1].Add(shapePath);
+pdfDocument.Pages[1].Paragraphs.Add(graph);
 ```
 
-**Why this matters:** Defining a shape via the `Path` syntax gives you vector‑level control, which scales cleanly for any output device. The `VerifyBounds` call prevents runtime errors caused by shapes that spill off the page.
+**Why this matters:** Defining a shape via the `Graph` API gives you vector‑level control, which scales cleanly for any output device. Adding the `Graph` to the page’s `Paragraphs` collection embeds the graphic in the document.
 
 ## Step 5: Save modified PDF – finalizing the output file
 
@@ -154,7 +166,8 @@ Below is the full program that incorporates every step discussed. Copy the code 
 using System;
 using Aspose.Pdf;
 using Aspose.Pdf.Facades;
-using Aspose.Pdf.Drawing; // For Path, Stroke, Fill, etc.
+using Aspose.Pdf.Signatures;
+using Aspose.Pdf.Drawing; // For Graph, Rectangle, Point, etc.
 
 namespace PdfProcessingDemo
 {
@@ -166,27 +179,33 @@ namespace PdfProcessingDemo
             var pdfDocument = new Document("YOUR_DIRECTORY/input.pdf");
 
             // Step 2: Detect compromised digital signatures
-            var compromisedSignatures = pdfDocument.DigitalSignatures.DetectCompromisedSignatures();
-            if (compromisedSignatures.Count > 0)
+            var detector = new SignaturesCompromiseDetector(pdfDocument);
+            if (detector.Check(out var compromiseResult) && compromiseResult.HasCompromisedSignatures)
             {
                 Console.WriteLine("Warning: Compromised signatures detected.");
                 // Handle according to business rules
             }
 
             // Step 3: Configure Bates numbering (add bates numbers pdf)
-            pdfDocument.BatesNumbering.Start = 1000;
-            pdfDocument.BatesNumbering.Prefix = "CASE-";
-            pdfDocument.BatesNumbering.FontSize = 12;
-            pdfDocument.BatesNumbering.Color = Color.Black;
-            pdfDocument.BatesNumbering.Position = new Position(50, 20);
+            var batesArtifact = new BatesNArtifact
+            {
+                StartNumber = 1000,
+                Prefix = "CASE-",
+                Suffix = "",
+                Position = new Point(50, 20)
+            };
+            batesArtifact.TextState.FontSize = 12;
+            batesArtifact.TextState.ForegroundColor = Color.Black;
+            pdfDocument.Pages.AddBatesNumbering(batesArtifact);
 
             // Step 4: Create a custom shape (add custom shape pdf)
-            var shapePath = new Path();
-            shapePath.PathData = "M 100 200 L 300 200 L 300 400 L 100 400 Z";
-            shapePath.Stroke = new Stroke(Color.Blue, 2);
-            shapePath.Fill = new Fill(Color.LightGray);
-            shapePath.VerifyBounds(); // Ensure shape fits the page
-            pdfDocument.Pages[1].Add(shapePath);
+            var graph = new Graph(500, 800);
+            var rect = new Aspose.Pdf.Drawing.Rectangle(100, 200, 200, 200);
+            rect.GraphInfo.Color = Color.Blue;
+            rect.GraphInfo.LineWidth = 2;
+            rect.GraphInfo.FillColor = Color.LightGray;
+            graph.Shapes.Add(rect);
+            pdfDocument.Pages[1].Paragraphs.Add(graph);
 
             // Step 5: Save the modified PDF (save modified pdf)
             pdfDocument.Save("YOUR_DIRECTORY/output.pdf");
@@ -212,7 +231,7 @@ From here you can explore further enhancements:
 
 * **Add bates numbers pdf** with custom date stamps or case IDs.
 * Insert multiple shapes or images to create watermarks.
-* Re‑sign the PDF after modifications using `DigitalSignatureFacade`.
+* Re‑sign the PDF after modifications using `PdfFileSignature`.
 * Export the document to other formats (DOCX, TIFF) using Aspose’s conversion APIs.
 
 Feel free to experiment with different prefixes, start numbers, or shape geometries to match your organization’s workflow. Happy coding!
