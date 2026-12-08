@@ -32,30 +32,27 @@ In this tutorial we’ll walk through a complete, ready‑to‑run example that 
 
 ## What You’ll Need
 
-- **Aspose.Pdf for .NET** (any recent version; the API used here works with 23.x and later).  
+- **Aspose.Pdf for .NET** (any recent version; the API used here works with the latest version).  
 - A .NET development environment (Visual Studio, Rider, or the dotnet CLI).  
 - Basic familiarity with C#—nothing exotic, just the usual `using` statements and `Main` method.
-
-No extra NuGet packages beyond Aspose.Pdf are required, and the code runs on .NET 6+ as well as .NET Framework 4.7.2.
 
 ---
 
 ## Create PDF Document – Initialize and Add a Page
 
-The first thing you have to do is instantiate the `PdfDocument` object. Think of it as the empty canvas where everything lives. Right after that we add a page, because a PDF without pages is essentially useless.
+The first thing you have to do is instantiate the `Document` object. Think of it as the empty canvas where everything lives. Right after that we add a page, because a PDF without pages is essentially useless.
 
 ```csharp
 using Aspose.Pdf;
 using Aspose.Pdf.Drawing;
 using System;
-using System.Drawing;   // Needed for Color
 
 // Step 1: Create a new PDF document and add a page
-PdfDocument pdfDocument = new PdfDocument();
+Document pdfDocument = new Document();
 Page pdfPage = pdfDocument.Pages.Add();
 ```
 
-*Why this matters:* `PdfDocument` represents the whole file, while `Page` is where you place text, images, or vector shapes. Adding a page early gives you a `PageInfo` object that tells you the exact width and height—information we’ll reuse when drawing graphics.
+*Why this matters:* `Document` represents the whole file, while `Page` is where you place text, images, or vector shapes. Adding a page early gives you a `PageInfo` object that tells you the exact width and height—information we’ll reuse when drawing graphics.
 
 ---
 
@@ -64,19 +61,19 @@ Page pdfPage = pdfDocument.Pages.Add();
 Now comes the fun part: inserting graphics. In our case we’ll draw an ellipse that deliberately exceeds the page bounds, just to demonstrate how to validate and correct it. This section answers the “**how to add graphics pdf**” question head‑on.
 
 ```csharp
-// Step 2: Define a rectangle that intentionally exceeds the page size
-Rectangle shapeBounds = new Rectangle(
+// Step 2: Create a Graph that matches the page size
+var graph = new Graph(pdfPage.PageInfo.Width, pdfPage.PageInfo.Height);
+
+// Step 3: Define an ellipse that intentionally exceeds the page size
+Ellipse ellipseShape = new Ellipse(
     0, 0,
     pdfPage.PageInfo.Width + 50,   // 50 units too wide
     pdfPage.PageInfo.Height + 50); // 50 units too tall
 
-// Step 3: Create an ellipse shape with visual styling
-Ellipse ellipseShape = new Ellipse(shapeBounds)
-{
-    FillColor = Color.LightBlue,
-    StrokeColor = Color.DarkBlue,
-    LineWidth = 2
-};
+// Apply visual styling via GraphInfo
+ellipseShape.GraphInfo.FillColor = Color.LightBlue;   // interior color
+ellipseShape.GraphInfo.Color = Color.DarkBlue;        // outline (stroke) color
+ellipseShape.GraphInfo.LineWidth = 2f;                // outline thickness
 ```
 
 *Why we start oversized:* By overshooting the dimensions we can showcase the boundary‑checking method that Aspose provides. It’s a neat safety net if you ever calculate coordinates dynamically (for example, when placing a chart that might overflow).
@@ -85,32 +82,39 @@ Ellipse ellipseShape = new Ellipse(shapeBounds)
 
 ## Verify Shape Boundaries – Ensuring Content Fits
 
-Before stamping the ellipse onto the page we ask Aspose to confirm that the shape stays inside the printable area. If it doesn’t, we shrink it to fit. This defensive coding pattern prevents malformed PDFs that some viewers refuse to open.
+Before stamping the ellipse onto the page we ask Aspose to confirm that the shape stays inside the printable area. If it doesn’t, we shrink it to fit.
 
 ```csharp
 // Step 4: Verify the shape fits within the page boundaries and adjust if necessary
-if (!pdfPage.CheckShapeBoundary(ellipseShape))
+if (!ellipseShape.CheckBounds(graph.Width, graph.Height))
 {
     Console.WriteLine("Shape exceeds page boundaries – adjusting automatically.");
-    shapeBounds = new Rectangle(0, 0, pdfPage.PageInfo.Width, pdfPage.PageInfo.Height);
-    ellipseShape.Rectangle = shapeBounds;
+    // Resize to exactly fit the page
+    ellipseShape = new Ellipse(
+        0, 0,
+        pdfPage.PageInfo.Width,
+        pdfPage.PageInfo.Height);
+    ellipseShape.GraphInfo.FillColor = Color.LightBlue;
+    ellipseShape.GraphInfo.Color = Color.DarkBlue;
+    ellipseShape.GraphInfo.LineWidth = 2f;
 }
 ```
 
-*What `CheckShapeBoundary` does:* It returns `true` when the shape’s rectangle is fully contained within the page’s media box. If `false`, we simply reset the rectangle to the exact page size, guaranteeing that the ellipse will be fully visible.
+*What the check does:* `CheckBounds` returns `true` when the shape’s dimensions are fully contained within the specified width and height. If `false`, we recreate the ellipse with the page’s exact size.
 
 ---
 
 ## Add the Ellipse to the Page Content
 
-With a verified shape in hand we can finally place it onto the page. Adding the ellipse to the `Paragraphs` collection makes it part of the page’s content stream.
+With a verified shape in hand we can finally place it onto the page. Adding the shape to a `Graph` and then adding that graph to the page’s `Paragraphs` collection makes it part of the page’s content stream.
 
 ```csharp
-// Step 5: Add the ellipse to the page content
-pdfPage.Paragraphs.Add(ellipseShape);
+// Step 5: Add the ellipse to the graph and then the graph to the page
+graph.Shapes.Add(ellipseShape);
+pdfPage.Paragraphs.Add(graph);
 ```
 
-*Tip:* You can add multiple graphics by repeating the creation and boundary‑check steps. Aspose also supports `Rectangle`, `Polygon`, and even custom `Path` objects if you need more complex drawings.
+*Tip:* You can add multiple graphics by repeating the creation and boundary‑check steps and adding each shape to the same `Graph` instance.
 
 ---
 
@@ -125,7 +129,7 @@ pdfDocument.Save(outputPath);
 Console.WriteLine($"PDF saved to {outputPath}");
 ```
 
-*Result you’ll see:* Opening `ShapeCheck.pdf` shows a light‑blue ellipse with a dark‑blue outline, perfectly contained within the page. If you kept the oversized rectangle, the console would have printed the adjustment message, and the ellipse would have been resized automatically.
+*Result you’ll see:* Opening `ShapeCheck.pdf` shows a light‑blue ellipse with a dark‑blue outline, perfectly contained within the page. If you kept the oversized dimensions, the console would have printed the adjustment message, and the ellipse would have been resized automatically.
 
 ---
 
@@ -137,7 +141,6 @@ Below is the complete program you can copy‑paste into a console project. It co
 using Aspose.Pdf;
 using Aspose.Pdf.Drawing;
 using System;
-using System.Drawing;
 
 namespace AsposePdfDemo
 {
@@ -146,33 +149,39 @@ namespace AsposePdfDemo
         static void Main(string[] args)
         {
             // 1️⃣ Create a new PDF document and add a page
-            PdfDocument pdfDocument = new PdfDocument();
+            Document pdfDocument = new Document();
             Page pdfPage = pdfDocument.Pages.Add();
 
-            // 2️⃣ Define a rectangle that intentionally exceeds the page size
-            Rectangle shapeBounds = new Rectangle(
+            // 2️⃣ Create a Graph that matches the page size
+            var graph = new Graph(pdfPage.PageInfo.Width, pdfPage.PageInfo.Height);
+
+            // 3️⃣ Define an ellipse that intentionally exceeds the page size
+            Ellipse ellipseShape = new Ellipse(
                 0, 0,
                 pdfPage.PageInfo.Width + 50,
                 pdfPage.PageInfo.Height + 50);
 
-            // 3️⃣ Create an ellipse shape with visual styling
-            Ellipse ellipseShape = new Ellipse(shapeBounds)
-            {
-                FillColor = Color.LightBlue,
-                StrokeColor = Color.DarkBlue,
-                LineWidth = 2
-            };
+            // Apply visual styling via GraphInfo
+            ellipseShape.GraphInfo.FillColor = Color.LightBlue;
+            ellipseShape.GraphInfo.Color = Color.DarkBlue;
+            ellipseShape.GraphInfo.LineWidth = 2f;
 
             // 4️⃣ Verify the shape fits within the page boundaries and adjust if necessary
-            if (!pdfPage.CheckShapeBoundary(ellipseShape))
+            if (!ellipseShape.CheckBounds(graph.Width, graph.Height))
             {
                 Console.WriteLine("Shape exceeds page boundaries – adjusting automatically.");
-                shapeBounds = new Rectangle(0, 0, pdfPage.PageInfo.Width, pdfPage.PageInfo.Height);
-                ellipseShape.Rectangle = shapeBounds;
+                ellipseShape = new Ellipse(
+                    0, 0,
+                    pdfPage.PageInfo.Width,
+                    pdfPage.PageInfo.Height);
+                ellipseShape.GraphInfo.FillColor = Color.LightBlue;
+                ellipseShape.GraphInfo.Color = Color.DarkBlue;
+                ellipseShape.GraphInfo.LineWidth = 2f;
             }
 
-            // 5️⃣ Add the ellipse to the page content
-            pdfPage.Paragraphs.Add(ellipseShape);
+            // 5️⃣ Add the ellipse to the graph and then the graph to the page
+            graph.Shapes.Add(ellipseShape);
+            pdfPage.Paragraphs.Add(graph);
 
             // 6️⃣ Save the resulting PDF to a file
             string outputPath = @"C:\Temp\ShapeCheck.pdf";
@@ -198,11 +207,9 @@ And the resulting PDF contains a single, neatly bounded ellipse.
 
 | Question | Answer |
 |----------|--------|
-| *What if I need a different shape?* | Replace `Ellipse` with `Rectangle`, `Polygon`, or `Path`. All share the same `CheckShapeBoundary` method. |
-| *Can I set a custom page size?* | Yes—modify `pdfPage.PageInfo.Width` and `Height` **before** adding graphics. |
-| *Is the boundary check mandatory?* | Not strictly, but skipping it can produce PDFs that some readers reject, especially on mobile devices. |
-| *How do I add text alongside graphics?* | Use `TextFragment` or `TextBuilder` and add it to `pdfPage.Paragraphs` just like the ellipse. |
-| *Does this work on .NET Core?* | Absolutely. Aspose.Pdf is cross‑platform; just target .NET 6 or later. |
+| *What if I need a different shape?* | Replace `Ellipse` with `Rectangle`, `Path`, or any other `Aspose.Pdf.Drawing` shape. All share the same `CheckBounds` method. |
+| *Can I set a custom page size?* | Yes—modify `pdfPage.PageInfo.Width` and `Height` **before** adding graphics, or create a new `Page` with `SetPageSize`. |
+| *How do I add text alongside graphics?* | Use `TextFragment` or `TextBuilder` and add it to `pdfPage.Paragraphs` just like the graph. |
 
 ---
 
