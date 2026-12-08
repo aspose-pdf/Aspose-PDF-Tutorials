@@ -107,13 +107,13 @@ var resourcesEditor = new DictionaryEditor(pdfPage.Resources);
 An **ExtGState** (external graphics state) lets you define properties such as opacity, blend mode, or overprint. Here we create a minimal dictionary that you could later expand for redaction.
 
 ```csharp
-// Step 4: Create a custom ExtGState dictionary (e.g., for redaction)
-var redactionExtGState = new CosPdfDictionary(pdfPage.Resources)
-{
-    // Example entry: make everything fully opaque (no transparency)
-    {"ca", new CosPdfNumber(1.0)},   // Fill opacity
-    {"CA", new CosPdfNumber(1.0)}    // Stroke opacity
-};
+// Step 4: Create a graphics state and an ExtGState dictionary that names it
+var opaqueState = CosPdfDictionary.CreateEmptyDictionary(pdfDocument);
+opaqueState.Add("ca", new CosPdfNumber(1.0)); // Fill opacity
+opaqueState.Add("CA", new CosPdfNumber(1.0)); // Stroke opacity
+
+var extGState = CosPdfDictionary.CreateEmptyDictionary(pdfDocument);
+extGState.Add("GS0", opaqueState);
 ```
 
 > **Why add an ExtGState?** It gives you fine‑grained control over how graphics are rendered. For redaction you might set a blend mode that forces a solid fill, or you could lower opacity for watermarking.
@@ -126,7 +126,7 @@ Now we actually **edit pdf resources** by inserting our custom dictionary under 
 
 ```csharp
 // Step 5: Add the custom ExtGState to the page resources
-resourcesEditor["ExtGState"] = redactionExtGState;
+resourcesEditor["ExtGState"] = extGState;
 ```
 
 
@@ -155,15 +155,17 @@ class Program
         // 3️⃣ Obtain an editor for the page's resource dictionary
         var resourcesEditor = new DictionaryEditor(pdfPage.Resources);
 
-        // 4️⃣ Build a custom ExtGState (example: fully opaque)
-        var redactionExtGState = new CosPdfDictionary(pdfPage.Resources)
-        {
-            {"ca", new CosPdfNumber(1.0)}, // Fill opacity
-            {"CA", new CosPdfNumber(1.0)}  // Stroke opacity
-        };
+        // 4️⃣ Build a graphics state (example: fully opaque) and an ExtGState
+        //    dictionary that holds it under a name
+        var opaqueState = CosPdfDictionary.CreateEmptyDictionary(pdfDocument);
+        opaqueState.Add("ca", new CosPdfNumber(1.0)); // Fill opacity
+        opaqueState.Add("CA", new CosPdfNumber(1.0)); // Stroke opacity
+
+        var extGState = CosPdfDictionary.CreateEmptyDictionary(pdfDocument);
+        extGState.Add("GS0", opaqueState);
 
         // 5️⃣ Insert the ExtGState into the resources
-        resourcesEditor["ExtGState"] = redactionExtGState;
+        resourcesEditor["ExtGState"] = extGState;
 
         // OPTIONAL: Verify that the resource was added
         Console.WriteLine("Resources contain ExtGState? " +
@@ -204,11 +206,16 @@ The illustration shows where the **ExtGState** lives inside the page’s resourc
 
 ### 1️⃣ What if I need multiple ExtGState entries?
 
-You can add additional graphics states by using different keys in the resources dictionary:
+You can add additional graphics states:
 
 ```csharp
-resourcesEditor["ExtGState"] = new CosPdfDictionary(pdfPage.Resources) { {"ca", new CosPdfNumber(0.5)} };
-resourcesEditor["ExtGState2"] = new CosPdfDictionary(pdfPage.Resources) { {"ca", new CosPdfNumber(0.0)} };
+var halfOpaque = CosPdfDictionary.CreateEmptyDictionary(pdfDocument);
+halfOpaque.Add("ca", new CosPdfNumber(0.5));
+var invisible = CosPdfDictionary.CreateEmptyDictionary(pdfDocument);
+invisible.Add("ca", new CosPdfNumber(0.0));
+
+extGState.Add("GS1", halfOpaque);
+extGState.Add("GS2", invisible);
 ```
 
 Remember to reference the correct key in your content stream.
