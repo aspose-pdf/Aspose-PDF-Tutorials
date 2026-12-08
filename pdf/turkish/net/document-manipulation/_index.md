@@ -342,8 +342,6 @@ C# kullanarak PDF katmanlarını düzleştirip dışa aktararak ve çıkararak b
 ### [C#'ta Görsel PDF Farkı – İki PDF'yi Karşılaştırma İçin Tam Kılavuz](./visual-pdf-diff-in-c-complete-guide-to-compare-two-pdfs/)
 C# ve Aspose.PDF kullanarak iki PDF dosyasını görsel olarak karşılaştırmayı ve farkları vurgulamayı öğrenin.
 
-### [Aspose.PDF ile PDF Düzleştirme – Tam Kılavuz](./how-to-flatten-pdf-with-aspose-pdf-complete-guide/)
-Aspose.PDF kullanarak PDF dosyalarını düzleştirmenin adım adım tam rehberini öğrenin.
 ### [Aspose.Pdf ile PDF Dosyalarını Düzeltme – Tam Kılavuz](./how-to-fix-pdf-files-with-aspose-pdf-complete-guide/)
 Aspose.Pdf kullanarak bozuk PDF dosyalarını onarma, hataları düzeltme ve dosya bütünlüğünü sağlama adımlarını öğrenin.
 ### [Güncellenmiş PDF'yi Kaydedin – Aspose.Pdf ile PDF Kaynaklarını Düzenleyin](./save-updated-pdf-edit-pdf-resources-with-aspose-pdf/)

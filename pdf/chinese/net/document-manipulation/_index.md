@@ -325,7 +325,6 @@ Aspose.PDF Net 代码教程
 ### [使用 Aspose.PDF 从 PDF 中删除字体 – 分步指南](./remove-font-from-pdf-with-aspose-step-by-step-guide/)
 了解如何使用 Aspose.PDF for .NET 从 PDF 文档中删除嵌入的字体，以减小文件大小并优化文档。
 
-### [如何使用 Aspose.PDF 扁平化 PDF – 完整指南](./how-to-flatten-pdf-with-aspose-pdf-complete-guide/)
 
 ### [如何使用 Aspose.PDF 比较 PDF – 分步指南](./how-to-compare-pdfs-with-aspose-step-by-step-guide/)
 了解如何使用 Aspose.PDF for .NET 对 PDF 文档进行比较，检测差异并生成报告的完整步骤。

@@ -354,8 +354,6 @@ Pelajari cara menghapus font tersemat dari file PDF menggunakan Aspose.PDF untuk
 ### [Ratakan Lapisan PDF di C# – Panduan Ekspor & Ekstrak](./flatten-pdf-layers-in-c-export-extract-guide/)
 Pelajari cara meratakan lapisan PDF, mengekspor dan mengekstrak konten menggunakan Aspose.PDF untuk .NET dengan C#.
 
-### [Cara Meratakan PDF dengan Aspose.PDF – Panduan Lengkap](./how-to-flatten-pdf-with-aspose-pdf-complete-guide/)
-Pelajari cara meratakan lapisan PDF menjadi satu lapisan statis menggunakan Aspose.PDF dalam panduan langkah demi langkah lengkap.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
