@@ -66,7 +66,6 @@ You’ll also learn why each step matters, how to handle common pitfalls, and wh
 - Convert the source PDF to a **PDF/X‑1** document.
 - Save the result to disk.
 
-> **Prerequisite** – You must have a licensed copy of **Aspose.PDF for .NET** (version 23.4 or later) and a .NET development environment such as Visual Studio 2022.
 
 ## Step 1: Load the source PDF document
 
@@ -84,18 +83,13 @@ using (var doc = new Aspose.Pdf.Document(dataDir + "input.pdf"))
 
 ## Step 2: Create conversion options for PDF/X‑1
 
-Aspose.PDF requires a `PdfFormatConversionOptions` instance to specify the target format and any additional compliance data.
-
 ```csharp
     // Step 2: Create conversion options for PDF/X‑1
-    var conversionOptions = new Aspose.Pdf.PdfFormatConversionOptions();
+    var conversionOptions = new Aspose.Pdf.PdfFormatConversionOptions(Aspose.Pdf.PdfFormat.PDF_X_1A);
 ```
 
-**Why this matters:** The options object tells the library that you don’t just want a plain PDF copy—you need a **PDF/X‑1**‑compliant output, which imposes strict color‑management rules.
 
 ## Step 3: Attach the external ICC profile (FOGRA39)
-
-PDF/X‑1 mandates an embedded ICC profile that defines the color space. Here we point the conversion options to a local `.icc` file.
 
 ```csharp
     // Step 3: Specify the external ICC profile (FOGRA39)
@@ -110,22 +104,26 @@ An `OutputIntent` wraps the ICC profile and makes it part of the PDF’s metadat
 
 ```csharp
     // Step 4: Create an OutputIntent using the ICC profile and add it to the options
-    var outputIntent = new Aspose.Pdf.OutputIntent(conversionOptions.IccProfileFileName);
-    conversionOptions.OutputIntents.Add(outputIntent);
+    var outputIntent = new Aspose.Pdf.OutputIntent("FOGRA39")
+    {
+        OutputCondition = "Coated FOGRA39",
+        RegistryName = "http://www.color.org",
+        Info = "Coated FOGRA39"
+    };
+    conversionOptions.OutputIntent = outputIntent;
 ```
 
-**Why this matters:** PDF/X‑1 requires at least one OutputIntent. Adding it explicitly ensures the conversion engine embeds the profile correctly, avoiding validation errors.
 
 ## Step 5: Convert the document to PDF/X‑1 format
 
-Now we trigger the actual conversion. The `Convert` method receives the options object and the target enumeration value.
+Now we trigger the actual conversion. The `Convert` method receives the options object, which already contains the target format.
 
 ```csharp
     // Step 5: Convert the document to PDF/X‑1 format
-    doc.Convert(conversionOptions, Aspose.Pdf.PdfFormat.PdfX_1);
+    doc.Convert(conversionOptions);
 ```
 
-**Why this matters:** The `PdfX_1` enum tells Aspose to apply all PDF/X‑1 constraints (e.g., no transparent objects, embedded fonts, correct color spaces). If you need PDF/X‑4, you would use `PdfX_4` instead.
+**Why this matters:** If you need PDF/X‑4, you would use `PdfFormat.PDF_X_4` instead.
 
 ## Step 6: Save the converted PDF/X‑1 file
 
@@ -153,27 +151,30 @@ Finally, write the compliant file back to disk.
 
 | Situation | Solution |
 |-----------|----------|
-| **Source PDF contains transparent objects** | Transparent objects are not allowed in PDF/X‑1. Before conversion, flatten the PDF by rasterizing pages or removing transparency via `doc.FlattenPages();`. |
-| **Missing font embedding** | Ensure `doc.FontEmbeddingMode = Aspose.Pdf.FontEmbeddingMode.Always;` before conversion. |
 | **Large ICC profile file** | Use a compressed profile (e.g., `.icc` < 1 MB) to keep the final PDF size reasonable. |
 | **Conversion throws `ArgumentException`** | Verify that the ICC file path is absolute and that the file is accessible by the running process. |
 
 ## Pro tip: Re‑using conversion options for batch processing
 
-If you need to convert many PDFs to PDF/X‑1, instantiate `PdfFormatConversionOptions` once, configure the ICC profile, and reuse it inside a loop. This reduces object‑creation overhead and guarantees consistent color management across all files.
+If you need to convert many PDFs to PDF/X‑1, instantiate `PdfFormatConversionOptions` once, configure the ICC profile, and reuse it inside a loop.
 
 ```csharp
-var options = new Aspose.Pdf.PdfFormatConversionOptions
+var options = new Aspose.Pdf.PdfFormatConversionOptions(Aspose.Pdf.PdfFormat.PDF_X_1A)
 {
     IccProfileFileName = dataDir + "FOGRA39.icc"
 };
-options.OutputIntents.Add(new Aspose.Pdf.OutputIntent(options.IccProfileFileName));
+options.OutputIntent = new Aspose.Pdf.OutputIntent("FOGRA39")
+{
+    OutputCondition = "Coated FOGRA39",
+    RegistryName = "http://www.color.org",
+    Info = "Coated FOGRA39"
+};
 
 foreach (string file in Directory.GetFiles(dataDir, "*.pdf"))
 {
     using (var doc = new Aspose.Pdf.Document(file))
     {
-        doc.Convert(options, Aspose.Pdf.PdfFormat.PdfX_1);
+        doc.Convert(options);
         string outPath = Path.Combine(dataDir, Path.GetFileNameWithoutExtension(file) + "_pdfx1.pdf");
         doc.Save(outPath);
     }
