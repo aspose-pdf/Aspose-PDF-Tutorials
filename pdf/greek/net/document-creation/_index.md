@@ -102,7 +102,6 @@
 ### [Δημιουργία εγγράφου PDF με Aspose σε C# – Οδηγός βήμα προς βήμα](./create-pdf-document-with-aspose-in-c-step-by-step-guide/)
 Μάθετε πώς να δημιουργήσετε έγγραφο PDF σε C# χρησιμοποιώντας το Aspose με αναλυτικές οδηγίες βήμα‑βήμα.
 
-### [Δημιουργία εγγράφου PDF C# – Προσθήκη κενής σελίδας & Σχεδίαση ορθογωνίου](./create-pdf-document-c-add-blank-page-draw-rectangle/)
 Μάθετε πώς να δημιουργήσετε PDF σε C#, προσθέτοντας κενή σελίδα και σχεδιάζοντας ορθογώνιο.
 
 ### [Δημιουργία εγγράφου PDF σε C# – Προσθήκη κενής σελίδας, ετικετών και Span](./create-pdf-document-in-c-add-blank-page-tags-and-span/)
