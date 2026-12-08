@@ -43,13 +43,13 @@ url: /net/document-creation/how-to-create-summary-pdf-with-aspose-pdf-ai-and-ope
 
 If you need to **create summary PDF** files automatically, Aspose.Pdf.AI makes it straightforward. This tutorial walks you through setting the OpenAI API key, configuring summarization, and generating a PDF summary in C#. By the end you’ll know **how to summarize PDF** documents, **how to create summary** files, and how to **set OpenAI API key** securely.
 
-You’ll also see how to **generate PDF summary** documents that can be saved, emailed, or attached to reports. No external services beyond OpenAI are required, and the code works with .NET 6 or later.
+You’ll also see how to **generate PDF summary** documents that can be saved, emailed, or attached to reports.
 
 ## Prerequisites
 
 Before you start, make sure you have:
 
-* .NET 6 SDK or newer installed  
+* A .NET development environment (Visual Studio or the `dotnet` CLI).
 * An Aspose.Pdf.AI NuGet package (`Aspose.Pdf.AI`) added to your project  
 * A valid OpenAI API key (you can obtain one from the OpenAI portal)  
 * Basic familiarity with async/await in C#  
@@ -74,7 +74,6 @@ using System.IO;
 using System.Threading.Tasks;
 using Aspose.Pdf;
 using Aspose.Pdf.AI;
-using Aspose.Pdf.AI.OpenAI;
 ```
 
 These namespaces give you access to the PDF document model, the AI copilot factory, and the OpenAI client.
@@ -102,9 +101,9 @@ string dataFolder = Path.Combine(Directory.GetCurrentDirectory(), "Data");
 Directory.CreateDirectory(dataFolder);
 
 // Step 2: Create an OpenAI client (replace YOUR_API_KEY with your actual key)
-await using var openAiClient = OpenAIClient
+using var openAiClient = OpenAIClient
     .CreateWithApiKey(apiKey)   // mandatory
-    .BuildAsync();               // async build for better scalability
+    .Build();                    // synchronous build
 
 // Step 3: Configure summary options – choose model, temperature and the source PDF
 var summaryOptions = OpenAISummaryCopilotOptions
@@ -113,7 +112,7 @@ var summaryOptions = OpenAISummaryCopilotOptions
     .WithDocument(Path.Combine(dataFolder, "input.pdf"));
 ```
 
-> **Why this matters:** The `WithDocument` call streams the PDF to OpenAI, so you don’t have to extract text manually. The model selection lets you switch to newer models (e.g., `Gpt4Turbo`) with a single line change.
+The model selection lets you switch to newer models (e.g., `Gpt4Turbo`) with a single line change.
 
 ## How to create summary document
 
@@ -143,13 +142,9 @@ Aspose.Pdf.Document summaryPdf = await summaryCopilot.GetSummaryDocumentAsync();
 Aspose.Pdf.Document summaryPdfWithInfo = await summaryCopilot.GetSummaryDocumentAsync(new PageInfo());
 ```
 
-### What `PageInfo` does
-
-`PageInfo` tells the copilot to prepend each summary paragraph with the original page number, which is useful for legal or research documents where traceability matters.
-
 ## Generate PDF summary and save to disk
 
-Finally, persist the generated PDF(s) to your file system. The `SaveSummaryAsync` helper writes the document you built earlier, but you can also call `summaryPdf.Save` directly if you need custom settings.
+Finally, persist the generated PDF(s) to your file system.
 
 ```csharp
 // Step 7: Save the generated summary PDF to disk
@@ -162,7 +157,7 @@ If you also want the version with page numbers:
 
 ```csharp
 string outputWithInfo = Path.Combine(dataFolder, "Summary_with_pages.pdf");
-await summaryPdfWithInfo.Save(outputWithInfo);
+summaryPdfWithInfo.Save(outputWithInfo);
 Console.WriteLine($"Summary PDF with page info saved to: {outputWithInfo}");
 ```
 
@@ -171,8 +166,6 @@ Console.WriteLine($"Summary PDF with page info saved to: {outputWithInfo}");
 When summarizing very large PDFs (hundreds of pages), consider:
 
 * Splitting the document into smaller chunks (`WithDocument` supports `PdfDocument` objects)  
-* Adjusting the temperature or model to reduce token usage  
-* Using pagination (`PageInfo`) to keep the summary concise  
 
 ## Full runnable example
 
@@ -184,7 +177,6 @@ using System.IO;
 using System.Threading.Tasks;
 using Aspose.Pdf;
 using Aspose.Pdf.AI;
-using Aspose.Pdf.AI.OpenAI;
 
 class Program
 {
@@ -202,9 +194,9 @@ class Program
         // -------------------------------------------------
         // 2️⃣ Build the OpenAI client
         // -------------------------------------------------
-        await using var openAiClient = OpenAIClient
+        using var openAiClient = OpenAIClient
             .CreateWithApiKey(apiKey)
-            .BuildAsync();
+            .Build();
 
         // -------------------------------------------------
         // 3️⃣ Configure summarization options
@@ -241,7 +233,7 @@ class Program
         Console.WriteLine($"Summary PDF saved to: {outPath}");
 
         string outPathInfo = Path.Combine(dataFolder, "Summary_with_pages.pdf");
-        await summaryPdfWithInfo.Save(outPathInfo);
+        summaryPdfWithInfo.Save(outPathInfo);
         Console.WriteLine($"Summary PDF with page numbers saved to: {outPathInfo}");
     }
 }
@@ -254,11 +246,10 @@ class Program
 [Your concise summary of the input PDF appears here]
 
 Summary PDF saved to: C:\Path\To\Data\Summary_out.pdf
-Summary PDF with page numbers saved to: C:\Path\To\Data\
-
+Summary PDF with page numbers saved to: C:\Path\To\Data\Summary_with_pages.pdf
+```
 
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
