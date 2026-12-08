@@ -63,7 +63,6 @@ Tutorial kode untuk Aspose.PDF Net
 ### [Buat Dokumen PDF C# – Tambah Halaman, Gambar Persegi Panjang & Simpan](./create-pdf-document-c-add-page-draw-rectangle-save/)
 Pelajari cara membuat dokumen PDF di C#, menambahkan halaman, menggambar persegi panjang, dan menyimpannya dengan Aspose.PDF.
 
-### [Buat Dokumen PDF – Tambahkan Halaman ke PDF, Tag Heading, dan Posisi Elemen](./create-pdf-document-add-page-to-pdf-tag-heading-and-position/)
 Pelajari cara menambahkan halaman, menandai heading, dan menempatkan elemen dalam dokumen PDF menggunakan Aspose.PDF untuk .NET.
 
 ### [Buat Dokumen PDF di C# – Panduan Langkah demi Langkah](./create-pdf-document-in-c-step-by-step-guide/)

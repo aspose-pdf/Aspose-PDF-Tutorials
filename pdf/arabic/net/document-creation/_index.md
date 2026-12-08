@@ -62,7 +62,6 @@
 ### [إنشاء مستند PDF C# – إضافة صفحة، رسم مستطيل وحفظه](./create-pdf-document-c-add-page-draw-rectangle-save/)
 تعلم كيفية إضافة صفحة إلى مستند PDF، ورسم مستطيل، وحفظ الملف باستخدام Aspose.PDF لـ .NET في C#.
 
-### [إنشاء مستند PDF – إضافة صفحة إلى PDF، وضع علامة على العنوان، وتحديد موضع العناصر](./create-pdf-document-add-page-to-pdf-tag-heading-and-position/)
 تعلم كيفية إنشاء مستند PDF وإضافة صفحة، وضع علامة على العناوين، وتحديد موضع العناصر باستخدام Aspose.PDF لـ .NET.
 
 ### [إنشاء مستند PDF في C# – دليل خطوة بخطوة](./create-pdf-document-in-c-step-by-step-guide/)

@@ -69,7 +69,6 @@ En kodhandledning för Aspose.PDF Net
 ### [Skapa PDF-dokument C# – Lägg till sida, rita rektangel och spara](./create-pdf-document-c-add-page-draw-rectangle-save/)
 Lär dig hur du skapar ett PDF-dokument i C#, lägger till en sida, ritar en rektangel och sparar filen med Aspose.PDF.
 
-### [Skapa PDF-dokument – Lägg till sida i PDF, tagga rubrik och placera element](./create-pdf-document-add-page-to-pdf-tag-heading-and-position/)
 Lär dig hur du skapar ett PDF-dokument, lägger till en sida, taggar rubriker och placerar element med Aspose.PDF för .NET.
 
 ### [Skapa PDF-dokument i C# – Steg‑för‑steg‑guide](./create-pdf-document-in-c-step-by-step-guide/)
