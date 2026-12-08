@@ -35,7 +35,7 @@ In this tutorial we’ll walk through every step, explain **why** each call matt
 
 ## Prerequisites
 
-- .NET 6.0 or later (any recent runtime works)
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - Aspose.PDF for .NET NuGet package (`Install-Package Aspose.PDF`)
 - A basic understanding of C# syntax (no advanced tricks required)
 
@@ -67,58 +67,46 @@ Page page = pdfDocument.Pages.Add();
 
 ## Step 3 – Define the Rectangle Shape
 
-Now we specify the rectangle’s coordinates. Aspose uses a coordinate system where the origin (0,0) sits at the bottom‑left of the page.
+Now we specify the rectangle’s coordinates.
 
 ```csharp
-// Step 3: Define a rectangle shape (left, bottom, right, top)
-Rectangle rectangle = new Rectangle(50, 50, 550, 800);
+using Aspose.Pdf.Drawing;
+
+// Step 3: Define a rectangle shape (left, bottom, width, height)
+var rectShape = new Aspose.Pdf.Drawing.Rectangle(50, 50, 500, 750);
+rectShape.GraphInfo.Color = Aspose.Pdf.Color.Blue;               // outline color
+// rectShape.GraphInfo.FillColor = Aspose.Pdf.Color.LightGray;   // optional fill
 ```
 
 > **What the numbers mean:**  
 > - **Left** = 50 points from the left edge  
 > - **Bottom** = 50 points from the bottom edge  
-> - **Right** = 550 points from the left edge (so width ≈ 500)  
-> - **Top** = 800 points from the bottom edge (height ≈ 750)
+> - **Width** = 500 points  
+> - **Height** = 750 points  
 
 If you picture this on a standard A4‑size page, the rectangle will sit comfortably in the middle, leaving a nice margin all around.
 
 ![Diagram showing a rectangle inside a PDF page](image-placeholder.png){: .align-center alt="create pdf document rectangle example"}
 
-## Step 4 – Verify Rectangle Fits the Page
+## Step 4 – Draw Rectangle on the Page
 
-Before we draw, it’s wise to confirm the shape stays inside the page boundaries. This prevents runtime exceptions and keeps your layout tidy.
-
-```csharp
-// Step 4: Verify the rectangle fits inside the page boundaries
-if (page.IsInside(rectangle))
-{
-    // Continue only if the rectangle is fully inside the page
-}
-else
-{
-    throw new InvalidOperationException("Rectangle exceeds page bounds.");
-}
-```
-
-> **Edge case:** If you later switch to a custom page size, this check automatically adapts, saving you from mysterious clipping bugs.
-
-## Step 5 – Draw Rectangle in PDF
-
-With the validation out of the way, we can **draw rectangle PDF** using a blue outline. Aspose lets you pass a `Color` directly, making the call concise.
+To render the shape, we place it inside a `Graph` object and add that graph to the page’s paragraph collection.
 
 ```csharp
-// Step 5: Draw the rectangle on the page using a blue outline
-page.AddRectangle(rectangle, Color.Blue);
+// Step 4: Draw the rectangle on the page
+var graph = new Graph(page.PageInfo.Width, page.PageInfo.Height);
+graph.Shapes.Add(rectShape);
+page.Paragraphs.Add(graph);
 ```
 
-> **Why a blue outline?** It’s just a clear visual cue for this example. You can replace `Color.Blue` with any `Color` you like, or even fill the shape using `page.AddRectangle(rectangle, Color.Blue, Color.LightGray)`.
+> **Why a blue outline?** It’s just a clear visual cue for this example.
 
-## Step 6 – Save PDF File
+## Step 5 – Save PDF File
 
 The final act is to persist the document to disk. This is where the **save PDF file** operation happens.
 
 ```csharp
-// Step 6: Save the PDF to a file
+// Step 5: Save the PDF to a file
 pdfDocument.Save(@"C:\Temp\shape.pdf");
 ```
 
@@ -131,32 +119,29 @@ Putting it all together, here’s the complete, runnable program:
 ```csharp
 using System;
 using Aspose.Pdf;
-using Aspose.Pdf.Graphics; // Needed for Color
+using Aspose.Pdf.Drawing;
 
 class Program
 {
     static void Main()
     {
         // 1️⃣ Create PDF document
-        using var pdfDocument = new Document();
+        var pdfDocument = new Document();
 
         // 2️⃣ Add a blank page
         Page page = pdfDocument.Pages.Add();
 
-        // 3️⃣ Define rectangle (left, bottom, right, top)
-        Rectangle rectangle = new Rectangle(50, 50, 550, 800);
+        // 3️⃣ Define rectangle shape (left, bottom, width, height)
+        var rectShape = new Aspose.Pdf.Drawing.Rectangle(50, 50, 500, 750);
+        rectShape.GraphInfo.Color = Aspose.Pdf.Color.Blue;               // outline
+        // rectShape.GraphInfo.FillColor = Aspose.Pdf.Color.LightGray; // optional fill
 
-        // 4️⃣ Verify it fits inside the page
-        if (!page.IsInside(rectangle))
-        {
-            Console.WriteLine("Rectangle does not fit the page.");
-            return;
-        }
+        // 4️⃣ Draw rectangle on the page
+        var graph = new Graph(page.PageInfo.Width, page.PageInfo.Height);
+        graph.Shapes.Add(rectShape);
+        page.Paragraphs.Add(graph);
 
-        // 5️⃣ Draw rectangle with a blue outline
-        page.AddRectangle(rectangle, Color.Blue);
-
-        // 6️⃣ Save PDF file
+        // 5️⃣ Save PDF file
         pdfDocument.Save(@"C:\Temp\shape.pdf");
 
         Console.WriteLine("PDF created successfully at C:\\Temp\\shape.pdf");
@@ -169,25 +154,23 @@ class Program
 ## Common Questions & Variations
 
 ### What if I need to **add rectangle PDF** with a fill color?
-Replace the `AddRectangle` call with the overload that accepts a fill color:
+Uncomment the `FillColor` assignment in the rectangle definition:
 
 ```csharp
-page.AddRectangle(rectangle, Color.Blue, Color.LightYellow);
+rectShape.GraphInfo.FillColor = Aspose.Pdf.Color.LightGray;
 ```
 
 ### Can I **add blank page** multiple times?
 Absolutely. Call `pdfDocument.Pages.Add()` as many times as you need. Each call returns a new `Page` instance you can manipulate individually.
 
 ### How do I change the page size before drawing?
-Set the `PageSize` property when you create the page:
+Set the `PageInfo` properties after creating the page:
 
 ```csharp
 Page page = pdfDocument.Pages.Add();
 page.PageInfo.Width = 595;   // A4 width in points
 page.PageInfo.Height = 842;  // A4 height in points
 ```
-
-Remember to re‑run the boundary check (`IsInside`) after changing dimensions.
 
 ### Is there a way to **save PDF file** to a memory stream for web responses?
 Yes—swap the file path for a `MemoryStream`:
@@ -200,11 +183,11 @@ byte[] pdfBytes = ms.ToArray(); // send this over HTTP
 
 ## Conclusion
 
-We’ve just shown you how to **create PDF document**, **add blank page**, **draw rectangle PDF**, **add rectangle PDF**, and finally **save PDF file** using Aspose.PDF for .NET. The steps are deliberately minimal so you can copy‑paste, run, and see results instantly.
+We’ve just shown you how to **create PDF document**, **add blank page**, **draw rectangle PDF**, and **save PDF file** using Aspose.PDF for .NET. The steps are deliberately minimal so you can copy‑paste, run, and see results instantly.
 
-From here you might explore adding text, images, or even tables to the same page—each follows the same pattern of “create → add → verify → draw → save.” Experiment with different colors, line widths, or page orientations to make the PDF truly yours.
+From here you might explore adding text, images, or even tables to the same page—each follows the same pattern of “create → add → draw → save.” Experiment with different colors, line widths, or page orientations to make the PDF truly yours.
 
-If you run into any hiccups, double‑check that the Aspose.PDF NuGet package matches your target framework, and ensure the output folder exists before calling `Save`. Happy PDF‑building!
+Happy PDF‑building!
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
