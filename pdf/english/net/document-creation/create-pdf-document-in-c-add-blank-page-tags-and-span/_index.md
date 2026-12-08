@@ -2,7 +2,7 @@
 category: general
 date: 2026-02-23
 description: 'Create PDF document in C# quickly: add a blank page, tag content, and
-  create a span. Learn how to save PDF file with Aspose.Pdf.'
+  create a span. Learn how to save PDF file with Aspose.PDF.'
 draft: false
 keywords:
 - create pdf document
@@ -11,7 +11,7 @@ keywords:
 - how to add tags
 - how to create span
 language: en
-og_description: Create PDF document in C# with Aspose.Pdf. This guide shows how to
+og_description: Create PDF document in C# with Aspose.PDF. This guide shows how to
   add blank page, add tags, and create span before saving the PDF file.
 og_title: Create PDF Document in C# – Step‑by‑Step Guide
 tags:
@@ -28,20 +28,19 @@ url: /net/document-creation/create-pdf-document-in-c-add-blank-page-tags-and-spa
 
 # Create PDF Document in C# – Add Blank Page, Tags, and Span
 
-Ever needed to **create pdf document** in C# but weren’t sure where to start? You’re not the only one—many developers hit the same wall when they first try to generate PDFs programmatically. The good news is that with Aspose.Pdf you can spin up a PDF in a few lines, **add blank page**, sprinkle in some tags, and even **how to create span** elements for fine‑grained accessibility.
+Ever needed to **create pdf document** in C# but weren’t sure where to start? You’re not the only one—many developers hit the same wall when they first try to generate PDFs programmatically. The good news is that with Aspose.PDF you can spin up a PDF in a few lines, **add blank page**, sprinkle in some tags, and even **how to create span** elements for fine‑grained accessibility.
 
 In this tutorial we’ll walk through the entire workflow: from initializing the document, to **add blank page**, to **how to add tags**, and finally **save pdf file** on disk. By the end you’ll have a fully‑tagged PDF you can open in any reader and verify that the structure is correct. No external references required—everything you need is right here.
 
 ## What You’ll Need
 
-- **Aspose.Pdf for .NET** (the latest NuGet package works fine).  
 - A .NET development environment (Visual Studio, Rider, or the `dotnet` CLI).  
 - Basic C# knowledge—nothing fancy, just the ability to create a console app.
 
 If you already have those, great—let’s dive in. If not, grab the NuGet package with:
 
 ```bash
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
 That’s all the setup. Ready? Let’s get started.
@@ -75,7 +74,7 @@ namespace PdfDemo
                 // The rest of the steps will be nested here.
 ```
 
-*Explanation*: The `using` block ensures the document is disposed properly, which also flushes any pending writes before we **save pdf file** later. By calling `new Document()` we’ve officially **create pdf document** in memory.
+By calling `new Document()` we’ve officially **create pdf document** in memory.
 
 ## Step 2 – **Add Blank Page** to Your PDF
 
@@ -86,11 +85,9 @@ namespace PdfDemo
 
 Why do we need a page? A PDF without pages is like a book without pages—utterly useless. Adding a page gives us a surface to attach content, tags, and spans. This line also demonstrates **add blank page** in the most concise form possible.
 
-> **Pro tip:** If you need a specific size, use `pdfDocument.Pages.Add(PageSize.A4)` instead of the parameter‑less overload.
-
 ## Step 3 – **How to Add Tags** and **How to Create Span**
 
-Tagged PDFs are essential for accessibility (screen readers, PDF/UA compliance). Aspose.Pdf makes it straightforward.
+Tagged PDFs are essential for accessibility (screen readers, PDF/UA compliance). Aspose.PDF makes it straightforward.
 
 ```csharp
                 // Step 3a: Access the TaggedContent root.
@@ -99,18 +96,13 @@ Tagged PDFs are essential for accessibility (screen readers, PDF/UA compliance).
                 // Step 3b: Create a span element – this shows how to create span.
                 var spanElement = pdfDocument.TaggedContent.CreateSpanElement();
 
-                // Step 3c: Position the span at (100, 200) points.
-                spanElement.Position = new Position(100, 200);
-
-                // Step 3d: Append the span to the root of the tagged content tree.
+                // Step 3c: Append the span to the root of the tagged content tree.
                 taggedRoot.AppendChild(spanElement);
 ```
 
 **What’s happening?**  
 - `RootElement` is the top‑level container for all tags.  
-- `CreateSpanElement()` gives us a lightweight inline element—perfect for marking a piece of text or a graphic.  
-- Setting `Position` defines where the span lives on the page (X = 100, Y = 200 points).  
-- Finally, `AppendChild` actually inserts the span into the document’s logical structure, satisfying **how to add tags**.
+- `AppendChild` actually inserts the span into the document’s logical structure, satisfying **how to add tags**.
 
 If you need more complex structures (like tables or figures), you can replace the span with `CreateTableElement()` or `CreateFigureElement()`—the same pattern applies.
 
@@ -158,9 +150,6 @@ namespace PdfDemo
                 // Create a span element – this shows how to create span for accessibility
                 var spanElement = pdfDocument.TaggedContent.CreateSpanElement();
 
-                // Position the span at coordinates (100, 200)
-                spanElement.Position = new Position(100, 200);
-
                 // Append the span to the root – this is the core of how to add tags
                 taggedRoot.AppendChild(spanElement);
 
@@ -178,19 +167,14 @@ namespace PdfDemo
 ### Expected Result
 
 - A file named `output.pdf` appears in `C:\Temp`.  
-- Opening it in Adobe Reader shows a single blank page.  
-- If you inspect the **Tags** panel (View → Show/Hide → Navigation Panes → Tags), you’ll see a `<Span>` element positioned at the coordinates we set.  
-- No visible text appears because a span without content is invisible, but the tag structure is present—perfect for accessibility testing.
+- Opening it in Adobe Reader shows a single blank page.
 
 ## Common Questions & Edge Cases
 
 | Question | Answer |
 |----------|--------|
-| **What if I need to add visible text inside the span?** | Create a `TextFragment` and assign it to `spanElement.Text` or wrap the span around a `Paragraph`. |
 | **Can I add multiple spans?** | Absolutely—just repeat the **how to create span** block with different positions or content. |
-| **Does this work on .NET 6+?** | Yes. Aspose.Pdf supports .NET Standard 2.0+, so the same code runs on .NET 6, .NET 7, and .NET 8. |
-| **What about PDF/A or PDF/UA compliance?** | After you’ve added all tags, call `pdfDocument.ConvertToPdfA()` or `pdfDocument.ConvertToPdfU()` for stricter standards. |
-| **How to handle large documents?** | Use `pdfDocument.Pages.Add()` inside a loop and consider `pdfDocument.Save` with incremental updates to avoid high memory consumption. |
+| **What about PDF/A or PDF/UA compliance?** | After you’ve added all tags, convert the document to the required standard, e.g.:<br><br>`var options = new PdfFormatConversionOptions(PdfFormat.PDF_A_1B);`<br>`pdfDocument.Convert(options);`<br><br>or for PDF/UA:<br><br>`var options = new PdfFormatConversionOptions(PdfFormat.PDF_UA_1);`<br>`pdfDocument.Convert(options);`<br><br>Then save the document as usual. |
 
 ## Next Steps
 
