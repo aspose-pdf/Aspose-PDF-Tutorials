@@ -79,7 +79,6 @@ Você aprenderá a especificar configurações de conversão, extrair texto e im
 
 | [Adicionar perfil ICC e converter PDF para PDF/X‑4 – Guia C#](./add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/) | Aprenda a adicionar um perfil ICC e converter PDF para PDF/X‑4 usando Aspose.PDF para .NET em C# com este guia passo a passo. |  
 | [Como salvar PDF com Aspose – Guia completo de conversão em C#](./how-to-save-pdf-with-aspose-complete-c-conversion-guide/) | Aprenda a salvar PDFs usando Aspose.PDF para .NET com este guia passo a passo completo em C#. |  
-| [Salvar PDF como HTML – Manter Vetores e Desativar Rasterização](./save-pdf-as-html-keep-vectors-disable-rasterization/) | Aprenda a salvar PDFs como HTML preservando vetores e desativando a rasterização usando Aspose.PDF para .NET. |
 | [Adicionar numeração Bates ao DOCX e converter para PDF – Guia completo em C#](./add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/) | Aprenda a adicionar numeração Bates a arquivos DOCX e convertê-los para PDF usando Aspose.PDF para .NET com este guia passo a passo. |
 | [Salvar Documento PDF – Como Adicionar Elipse e Converter DOCX para PDF](./save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/) | Aprenda a salvar um documento PDF, adicionar uma elipse e converter arquivos DOCX para PDF usando Aspose.PDF para .NET. |
 | [Converter docx para PDF em C# – Guia completo passo a passo](./convert-docx-to-pdf-in-c-complete-step-by-step-guide/) | Aprenda a converter docx para PDF usando o Aspose.PDF para .NET em C# com este guia passo a passo completo. |

@@ -74,7 +74,6 @@ Vous apprendrez à définir les paramètres de conversion, à extraire du texte 
 | [Comment convertir un PDF avec Aspose – Guide complet étape par étape](./how-to-convert-pdf-with-aspose-complete-step-by-step-guide/) | Apprenez à convertir un PDF avec Aspose grâce à ce guide complet étape par étape. |
 
 | [Ajouter une numérotation Bates à DOCX et convertir en PDF – Guide complet C#](./add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/) | Apprenez à ajouter une numérotation Bates à un fichier DOCX puis le convertir en PDF avec Aspose.PDF pour .NET en C#. |
-| [Enregistrer le PDF en HTML – Conserver les vecteurs et désactiver la rasterisation](./save-pdf-as-html-keep-vectors-disable-rasterization/) | Apprenez à enregistrer un PDF au format HTML tout en conservant les vecteurs et en désactivant la rasterisation avec Aspose.PDF pour .NET. |  
 | [Convertir docx en pdf en C# – Guide complet étape par étape](./convert-docx-to-pdf-in-c-complete-step-by-step-guide/) | Apprenez à convertir un fichier DOCX en PDF en C# avec Aspose.PDF pour .NET grâce à ce guide complet étape par étape. |
 | [Conversion Aspose PDF en C# – Guide étape par étape](./aspose-pdf-conversion-in-c-step-by-step-guide/) | Apprenez à convertir des PDF en C# avec Aspose.PDF grâce à ce guide complet étape par étape. |
 | [Enregistrer le document PDF – Comment ajouter une ellipse et convertir DOCX en PDF](./save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/) | Apprenez à enregistrer un PDF, ajouter une ellipse et convertir un fichier DOCX en PDF avec Aspose.PDF pour .NET. |

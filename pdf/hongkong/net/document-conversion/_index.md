@@ -76,7 +76,6 @@
 | [將 docx 轉換為 pdf（C#）– 完整分步指南](./convert-docx-to-pdf-in-c-complete-step-by-step-guide/) |在本完整分步指南中了解如何使用 Aspose.PDF for .NET 將 DOCX 轉換為 PDF（C#）。適合需要精確控制轉換流程的開發者。 |  
 | [新增 ICC 配置檔並將 PDF 轉換為 PDF/X‑4 – C# 指南](./add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/) |透過本逐步指南了解如何使用 Aspose.PDF for .NET 新增 ICC 配置檔並將 PDF 轉換為 PDF/X‑4。 |  
 | [Aspose PDF 轉換（C#）- 逐步指南](./aspose-pdf-conversion-in-c-step-by-step-guide/) |透過本逐步指南了解如何使用 Aspose.PDF for .NET 在 C# 中執行 PDF 轉換。 |  
-| [將 PDF 另存為 HTML – 保留向量並停用點陣化](./save-pdf-as-html-keep-vectors-disable-rasterization/) |透過本逐步指南了解如何使用 Aspose.PDF for .NET 將 PDF 另存為 HTML，保留向量圖形並停用點陣化。 |  
 | [如何使用 Aspose 儲存 PDF – 完整 C# 轉換指南](./how-to-save-pdf-with-aspose-complete-c-conversion-guide/) |透過本完整指南了解如何使用 Aspose.PDF for .NET 以 C# 將檔案儲存為 PDF，涵蓋步驟與最佳實踐。 |  
 | [將 Bates 編號新增至 DOCX 並轉換為 PDF – 完整 C# 指南](./add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/) |透過本逐步指南了解如何使用 Aspose.PDF for .NET 為 DOCX 添加 Bates 編號並轉換為 PDF。 |  
 | [儲存文件 PDF – 如何新增橢圓形並將 DOCX 轉換為 PDF](./save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/) |透過本逐步指南了解如何在 PDF 中新增橢圓形，並將 DOCX 檔案轉換為 PDF。 |  
