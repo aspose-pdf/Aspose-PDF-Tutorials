@@ -219,7 +219,6 @@ Az alábbi egy önálló program, amely tartalmazza a fent leírt minden lépés
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan mentse el a módosított PDF-et Aspose.Pdf segítségével és adjon hozzá átlátszóságot](/pdf/english/net/document-manipulation/how-to-save-modified-pdf-with-aspose-pdf-and-add-transparenc/)
 - [Hogyan adjon hozzá átlátszóságot PDF-hez Aspose.PDF használatával C#-ban](/pdf/english/net/images-graphics/how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 - [Hogyan adjon hozzá grafikai állapotot PDF-hez és szabályozza az átlátszóságot Aspose.PDF segítségével](/pdf/english/net/images-graphics/how-to-add-graphics-state-pdf-and-control-transparency-with/)
 

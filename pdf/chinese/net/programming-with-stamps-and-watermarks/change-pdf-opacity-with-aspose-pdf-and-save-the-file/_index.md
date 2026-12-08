@@ -214,7 +214,6 @@ pdfDoc.Save(@"YOUR_DIRECTORY\output.pdf");
 
 以下教程涵盖与本指南紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式。
 
-- [How to save modified PDF with Aspose.Pdf and add transparency](/pdf/english/net/document-manipulation/how-to-save-modified-pdf-with-aspose-pdf-and-add-transparenc/)
 - [How to add transparency to PDF using Aspose.PDF in C#](/pdf/english/net/images-graphics/how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 - [How to add graphics state pdf and control transparency with Aspose.PDF](/pdf/english/net/images-graphics/how-to-add-graphics-state-pdf-and-control-transparency-with/)
 

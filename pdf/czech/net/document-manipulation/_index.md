@@ -321,8 +321,6 @@ Naučte se, jak porovnat PDF dokumenty pomocí Aspose v podrobném krok za kroke
 ### [Jak opravit PDF v C# – rychle opravit poškozené PDF soubory](./how-to-repair-pdf-in-c-fix-corrupted-pdf-files-quickly/)
 Naučte se, jak rychle opravit poškozené PDF soubory v C# pomocí Aspose.PDF .NET.
 
-### [Jak uložit upravený PDF pomocí Aspose.Pdf a přidat průhlednost](./how-to-save-modified-pdf-with-aspose-pdf-and-add-transparenc/)
-Naučte se, jak uložit upravený PDF soubor a aplikovat průhlednost pomocí Aspose.PDF pro .NET.
 
 ## Další zdroje
 ### [Jak odstranit stránky z PDF pomocí Aspose.PDF .NET: Komplexní průvodce](./delete-pdf-pages-aspose-net/)

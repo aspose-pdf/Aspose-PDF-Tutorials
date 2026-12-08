@@ -246,7 +246,6 @@ Od tego momentu możesz badać dalsze ulepszenia:
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak dodać kształt do PDF przy użyciu Aspose.PDF w C# – przewodnik krok po kroku](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Jak zapisać zmodyfikowany PDF z Aspose.Pdf i dodać przezroczystość](/pdf/english/net/document-manipulation/how-to-save-modified-pdf-with-aspose-pdf-and-add-transparenc/)
 - [Utwórz dokument PDF przy użyciu Aspose.PDF – dodaj stronę, kształt i zapisz](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

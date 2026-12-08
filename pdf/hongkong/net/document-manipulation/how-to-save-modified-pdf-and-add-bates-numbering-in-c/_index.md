@@ -243,7 +243,6 @@ namespace PdfProcessingDemo
 以下教學與本指南緊密相關，能進一步深化您對 API 功能的掌握，並提供替代實作方式的完整範例說明。
 
 - [如何在 C# 中使用 Aspose.PDF 為 PDF 加入圖形 – 步驟說明](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [如何使用 Aspose.Pdf 儲存已修改的 PDF 並加入透明度](/pdf/english/net/document-manipulation/how-to-save-modified-pdf-with-aspose-pdf-and-add-transparenc/)
 - [使用 Aspose.PDF 建立 PDF 文件 – 新增頁面、圖形與儲存](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

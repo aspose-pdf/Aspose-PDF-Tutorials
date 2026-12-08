@@ -217,7 +217,6 @@ pdfDoc.Save(@"YOUR_DIRECTORY\output.pdf");
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 동작 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [Aspose.Pdf로 수정된 PDF 저장 및 투명도 추가 방법](/pdf/english/net/document-manipulation/how-to-save-modified-pdf-with-aspose-pdf-and-add-transparenc/)
 - [C#에서 Aspose.PDF를 사용해 PDF에 투명도 추가하는 방법](/pdf/english/net/images-graphics/how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 - [Aspose.PDF로 그래픽 상태 PDF 추가 및 투명도 제어 방법](/pdf/english/net/images-graphics/how-to-add-graphics-state-pdf-and-control-transparency-with/)
 
