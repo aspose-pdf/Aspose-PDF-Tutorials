@@ -96,7 +96,6 @@
 ### [إنشاء مستند PDF في C# – إضافة صفحة إلى PDF ورسم مستطيل](./create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/)
 تعلم كيفية إنشاء مستند PDF وإضافة صفحة ورسم مستطيل باستخدام Aspose.PDF في C#.
 
-### [إنشاء مستند PDF في C# – دليل كامل للإنشاء في الذاكرة](./create-pdf-document-in-c-full-guide-to-in-memory-generation/)
 
 ### [إنشاء صورة PDF من HEIC – دليل كامل بلغة C#](./create-pdf-image-from-heic-complete-c-guide/)
 تعلم كيفية تحويل ملفات HEIC إلى صور PDF باستخدام Aspose.PDF في C# خطوة بخطوة.

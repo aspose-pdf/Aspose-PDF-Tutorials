@@ -93,8 +93,6 @@ Aspose.PDF के साथ C# में PDF दस्तावेज़ बन�
 ### [C# में PDF दस्तावेज़ बनाएं – PDF में पृष्ठ जोड़ें और आयत बनाएं](./create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/)
 C# और Aspose.PDF का उपयोग करके PDF में नया पृष्ठ जोड़ना और आयत आकृति बनाना सीखें।
 
-### [C# में PDF दस्तावेज़ बनाएं – इन‑मेरी जनरेशन के लिए पूर्ण गाइड](./create-pdf-document-in-c-full-guide-to-in-memory-generation/)
-C# में मेमोरी में PDF बनाना, कोड उदाहरण और चरण‑दर‑स्टेप निर्देश।
 
 ### [C# में PDF दस्तावेज़ बनाना – खाली पृष्ठ जोड़ें और आयत बनाते हुए चरण‑दर‑स्टेप मार्गदर्शिका](./create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/)
 C# कोड के साथ एक खाली पृष्ठ जोड़ें और आयत बनाकर PDF दस्तावेज़ बनाने की प्रक्रिया सीखें।

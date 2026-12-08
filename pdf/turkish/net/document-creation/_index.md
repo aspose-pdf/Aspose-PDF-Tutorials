@@ -109,8 +109,6 @@ Aspose.PDF for .NET ile C# kullanarak boş sayfa ekip dikdörtgen çizen PDF olu
 ### [C#'ta PDF Belgesi Oluşturma – PDF'e Sayfa Ekle ve Dikdörtgen Çiz](./create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/)
 C# kullanarak Aspose.PDF ile PDF belgesine sayfa ekip dikdörtgen çizmeyi öğrenin.
 
-### [C#'ta PDF Belgesi Oluşturma – Bellek İçinde Tam Kılavuz](./create-pdf-document-in-c-full-guide-to-in-memory-generation/)
-C# ve Aspose.PDF ile bellek içinde PDF belgeleri oluşturmayı adım adım öğrenin.
 
 ### [Aspose.PDF ile PDF Belgesi Oluşturma – Tam C# Kılavuzu](./create-pdf-document-with-aspose-pdf-full-c-guide/)
 Aspose.PDF for .NET kullanarak C# ile tam kapsamlı PDF belgesi oluşturma adımlarını öğrenin.

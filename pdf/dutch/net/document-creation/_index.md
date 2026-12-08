@@ -98,8 +98,6 @@ Leer stap voor stap hoe u een PDF-document maakt met Aspose.PDF in C#, inclusief
 ### [PDF-document maken in C# – Pagina toevoegen aan PDF & Rechthoek tekenen](./create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/)
 Leer hoe u een pagina toevoegt en een rechthoek tekent in een PDF met Aspose.PDF voor .NET in C#.
 
-### [PDF-document maken in C# – Volledige gids voor in‑memory generatie](./create-pdf-document-in-c-full-guide-to-in-memory-generation/)
-Leer hoe u een PDF-document volledig in het geheugen genereert met C# en Aspose.PDF, zonder tijdelijke bestanden.
 
 ### [PDF-document maken C# – een stapsgewijze handleiding om een lege pagina toe te voegen en een rechthoek te tekenen](./create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/)
 Leer hoe u met Aspose.PDF voor .NET een lege pagina toevoegt en een rechthoek tekent in een PDF-document met C#.

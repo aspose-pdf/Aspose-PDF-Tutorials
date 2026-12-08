@@ -91,8 +91,6 @@ Learn how to add a new page and draw a rectangle in a PDF using Aspose.PDF for .
 Learn how to create a PDF document from scratch using Aspose.PDF for .NET with a detailed step‑by‑step guide.
 ### [Create PDF document with Aspose.PDF – full C# guide]({{< relref "create-pdf-document-with-aspose-pdf-full-c-guide" >}})
 Learn how to create PDF documents using Aspose.PDF for .NET with a comprehensive C# guide covering all essential features.
-### [Create PDF document in C# – full guide to in‑Memory generation]({{< relref "create-pdf-document-in-c-full-guide-to-in-memory-generation" >}})
-Learn how to generate PDF documents entirely in memory using C# and Aspose.PDF for .NET, without writing temporary files.
 ### [Create PDF document C# – step‑By‑Step guide to add a blank page and draw a rectangle]({{< relref "create-pdf-document-c-step-by-step-guide-to-add-a-blank-page" >}})
 Learn how to add a blank page and draw a rectangle in a PDF using Aspose.PDF for .NET with C# step‑by‑step.
 ### [Create PDF image from HEIC – complete C# guide]({{< relref "create-pdf-image-from-heic-complete-c-guide" >}})

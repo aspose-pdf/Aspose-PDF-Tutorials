@@ -93,8 +93,6 @@ Dowiedz się, jak krok po kroku utworzyć dokument PDF w Aspose.PDF, dodając el
 ### [Utwórz dokument PDF przy użyciu Aspose.PDF – Pełny przewodnik C#](./create-pdf-document-with-aspose-pdf-full-c-guide/)
 Kompletny przewodnik C# pokazujący, jak tworzyć dokumenty PDF, dodawać elementy i zapisywać je przy użyciu Aspose.PDF.
 
-### [Utwórz dokument PDF w C# – Pełny przewodnik po generowaniu w pamięci](./create-pdf-document-in-c-full-guide-to-in-memory-generation/)
-Dowiedz się, jak w Aspose.PDF dla .NET wygenerować dokument PDF w pamięci przy użyciu C#.
 
 ### [Utwórz dokument PDF w C# – przewodnik krok po kroku, jak dodać pustą stronę i narysować prostokąt](./create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/)
 Krok po kroku pokażemy, jak dodać pustą stronę i narysować prostokąt w dokumencie PDF przy użyciu Aspose.PDF w C#.
