@@ -319,8 +319,6 @@ Aspose.PDF नेट के लिए एक कोड ट्यूटोरि�
 ### [C# में PDF लेयर को फ्लैटन करें – निर्यात एवं निष्कर्षण गाइड](./flatten-pdf-layers-in-c-export-extract-guide/)
 C# में Aspose.PDF का उपयोग करके PDF लेयर को फ्लैटन करने, निर्यात करने और निकालने की प्रक्रिया सीखें।
 
-### [C# का उपयोग करके PDF में आयत जोड़ें – पूर्ण प्रोग्रामिंग गाइड](./add-rectangle-to-pdf-with-c-complete-programming-guide/)
-C# कोड के साथ Aspose.PDF का उपयोग करके PDF में आयत जोड़ने की विस्तृत चरण-दर-चरण गाइड।
 
 ### [PDF में एम्बेडेड फ़ॉन्ट हटाने का तरीका – चरण‑दर‑चरण C# गाइड](./how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/)
 C# में Aspose.PDF का उपयोग करके PDF से एम्बेडेड फ़ॉन्ट को हटाने की प्रक्रिया सीखें।
