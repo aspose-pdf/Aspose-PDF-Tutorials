@@ -276,7 +276,6 @@ Feel free to experiment with the code, adapt the graphics state values, or chang
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.PDF로 PDF 문서 만들기 – 단계별 가이드](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [Aspose.PDF for .NET로 태그가 있는 PDF 만들기: 접근성 및 문서 구조 향상을 위한 완전 가이드](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [Aspose.PDF .NET을 사용하여 PDF 페이지 크기를 A4로 변환하는 방법 | 문서 조작 가이드](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 

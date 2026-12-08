@@ -280,7 +280,6 @@ N'hésitez pas à expérimenter avec le code, à adapter les valeurs de l'état 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer un document PDF avec Aspose.PDF – Guide étape par étape](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [Créer des PDF balisés avec Aspose.PDF pour .NET : guide complet pour améliorer l'accessibilité et la structure du document](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [Comment convertir la taille d’une page PDF en A4 avec Aspose.PDF .NET | Guide de manipulation de documents](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 

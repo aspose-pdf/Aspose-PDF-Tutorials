@@ -241,7 +241,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создание PDF‑документа с Aspose.PDF – Пошаговое руководство](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [Создание PDF‑документа с Aspose – Добавить страницу, текстовое поле и форму](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

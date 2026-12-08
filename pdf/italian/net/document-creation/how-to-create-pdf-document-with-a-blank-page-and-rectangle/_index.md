@@ -240,7 +240,6 @@ Successivamente, esplora argomenti correlati come **aggiungere testo**, **incorp
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea documento PDF con Aspose.PDF – Guida passo‑passo](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [Crea documento PDF con Aspose – Aggiungi pagina, casella di testo e modulo](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

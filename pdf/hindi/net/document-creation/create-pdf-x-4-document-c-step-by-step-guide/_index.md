@@ -277,7 +277,6 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [Aspose.PDF के साथ PDF दस्तावेज़ बनाएं – चरण‑दर‑चरण गाइड](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [Aspose.PDF for .NET के साथ टैग्ड PDFs बनाएं: एक्सेसिबिलिटी और दस्तावेज़ संरचना को बढ़ाने के लिए पूर्ण गाइड](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [Aspose.PDF .NET का उपयोग करके PDF पेज साइज को A4 में बदलना | दस्तावेज़ हेरफेर गाइड](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 

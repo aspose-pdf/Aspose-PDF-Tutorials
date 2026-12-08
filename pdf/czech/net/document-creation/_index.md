@@ -94,8 +94,6 @@ Naučte se, jak přidat Batesovo číslování do PDF dokumentů v C# pomocí As
 ### [Vytvořte PDF dokument – přidejte prázdnou stránku, nakreslete obdélník a uložte](./create-pdf-document-add-blank-page-draw-rectangle-save/)
 Naučte se, jak pomocí Aspose.PDF pro .NET přidat prázdnou stránku, nakreslit obdélník a uložit PDF dokument.
 
-### [Vytvořte PDF dokument pomocí Aspose.PDF – krok za krokem průvodce](./create-pdf-document-with-aspose-pdf-step-by-step-guide/)
-Naučte se, jak pomocí Aspose.PDF vytvořit PDF dokument od začátku pomocí podrobných kroků a ukázek kódu.
 
 ### [Vytvořte PDF dokument pomocí Aspose.PDF – Kompletní průvodce C#](./create-pdf-document-with-aspose-pdf-full-c-guide/)
 Naučte se, jak kompletně vytvořit PDF dokument v C# pomocí Aspose.PDF s podrobnými ukázkami kódu.

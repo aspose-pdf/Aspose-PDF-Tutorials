@@ -278,7 +278,6 @@ class Program
 
 以下教學與本指南所示技術緊密相關，能協助您進一步精通 API 功能並探索替代實作方式：
 
-- [使用 Aspose.PDF 建立 PDF 文件 – 步驟指南](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-step-by-step-guide/)
 - [使用 Aspose.PDF for .NET 建立標記化 PDF：提升可存取性與文件結構的完整指南](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [如何使用 Aspose.PDF .NET 將 PDF 頁面尺寸轉換為 A4 | 文件操作指南](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 
