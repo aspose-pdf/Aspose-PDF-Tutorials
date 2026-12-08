@@ -38,7 +38,6 @@ Panduan langkah demi langkah untuk memverifikasi tanda tangan digital pada file 
 Panduan langkah demi langkah untuk memvalidasi tanda tangan digital PDF menggunakan C# dan Aspose.PDF, memastikan integritas dokumen.
 ### [Menambahkan Tanda Tangan Digital PDF di C# – Panduan Lengkap](./add-digital-signature-pdf-in-c-complete-guide/)
 Panduan langkah demi langkah untuk menambahkan tanda tangan digital ke PDF menggunakan C# dan Aspose.PDF.
-Panduan langkah demi langkah untuk memvalidasi tanda tangan PDF menggunakan C# dan Aspose.PDF.
 
 Panduan langkah demi langkah untuk menandatangani PDF menggunakan C# dan Aspose.PDF, termasuk menambahkan tanda tangan digital secara aman.
 Panduan lengkap langkah demi langkah untuk menandatangani PDF menggunakan C# dan Aspose.PDF.
@@ -60,7 +59,6 @@ Pelajari cara mengekstrak tanda tangan dari PDF menggunakan Aspose.Pdf dengan pa
 
 ### [Cara Mengubah Bahasa Tanda Tangan PDF dengan Aspose.PDF untuk .NET](./change-pdf-signature-language-aspose-net/)
 Pelajari cara menyesuaikan teks tanda tangan digital dalam PDF menggunakan Aspose.PDF untuk .NET. Sempurna untuk persiapan dan pelokalan dokumen multibahasa.
-Pelajari cara membuat, menandatangani, dan memverifikasi tanda tangan PDF dengan aman menggunakan Aspose.PDF untuk .NET. Tingkatkan alur kerja dokumen Anda dengan panduan lengkap ini.
 ### [Cara Mengekstrak Informasi Tanda Tangan PDF Menggunakan Aspose.PDF .NET: Panduan Langkah demi Langkah](./extract-pdf-signature-info-aspose-pdf-net/)
 Pelajari cara mengekstrak informasi tanda tangan digital dari PDF menggunakan Aspose.PDF untuk .NET. Panduan langkah demi langkah ini mencakup instalasi, implementasi, dan aplikasi praktis.
 ### [Cara Menerapkan Tanda Tangan Digital di .NET dengan Aspose.PDF: Panduan Lengkap](./implement-pdf-signatures-dotnet-aspose-pdf-guide/)
@@ -69,20 +67,16 @@ Pelajari cara menerapkan tanda tangan digital yang aman pada PDF menggunakan Asp
 Pelajari cara menghapus tanda tangan digital dari PDF secara efisien menggunakan Aspose.PDF .NET. Panduan lengkap ini mencakup penghapusan tanda tangan tunggal dan ganda, dengan petunjuk langkah demi langkah.
 ### [Cara Memverifikasi Tanda Tangan PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap](./verify-pdf-signatures-aspose-pdf-net/)
 Pelajari cara memverifikasi tanda tangan digital dalam file PDF menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis.
-Panduan langkah demi langkah untuk memverifikasi tanda tangan PDF menggunakan Aspose.PDF.
 ### [Verifikasi Tanda Tangan PDF di C# – Panduan Lengkap untuk Memvalidasi Tanda Tangan Digital PDF](./verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 Panduan langkah demi langkah untuk memverifikasi tanda tangan digital pada file PDF menggunakan C# dan Aspose.PDF.
 ### [Kuasai Penandatanganan & Verifikasi PDF dengan Aspose.PDF .NET](./mastering-aspose-pdf-net-sign-verify-smart-card-certificates/)
 Tutorial kode untuk Aspose.PDF Net
 ### [Menguasai Aspose.PDF .NET: Cara Memverifikasi Tanda Tangan Digital dalam File PDF](./aspose-pdf-net-verify-digital-signature/)
 Pelajari cara memverifikasi tanda tangan digital dalam file PDF menggunakan Aspose.PDF untuk .NET. Pastikan integritas dan keaslian dokumen dengan panduan langkah demi langkah kami.
-Pelajari cara mengekstrak nama tanda tangan dari file PDF menggunakan C# dengan Aspose.PDF dalam panduan lengkap ini.
 
 Panduan lengkap untuk memverifikasi tanda tangan PDF menggunakan C# dengan Aspose.PDF, mencakup instalasi, kode contoh, dan verifikasi keamanan.
 ### [Verifikasi Tanda Tangan PDF dan Tambahkan Penomoran Bates – Panduan Lengkap C#](./verify-pdf-signature-and-add-bates-numbering-complete-c-guid/)
 Panduan langkah demi langkah untuk memverifikasi tanda tangan PDF dan menambahkan penomoran Bates menggunakan C# dan Aspose.PDF.
-Panduan lengkap langkah demi langkah untuk memverifikasi tanda tangan digital PDF menggunakan Aspose.PDF.
-Panduan langkah demi langkah untuk memeriksa tanda tangan digital dalam PDF menggunakan Aspose.PDF.
 
 Pelajari cara memuat dokumen PDF, mengonversinya ke format PDF/X‑4, dan menampilkan daftar tanda tangan menggunakan C# dan Aspose.PDF.
 Pelajari cara memvalidasi tanda tangan PDF dan mengonversi PDF ke HTML menggunakan Aspose.

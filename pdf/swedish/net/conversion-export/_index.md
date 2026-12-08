@@ -90,13 +90,8 @@ Lär dig hur du konverterar PDF‑dokument till högkvalitativa PNG‑bilder med
 Lär dig hur du sparar PDF som PNG och sedan konverterar till PDF/X‑1a med Aspose PDF i .NET.
 ### [Konvertera PDF till PNG med Aspose.PDF .NET: En omfattande guide](./convert-pdf-to-png-aspose-net/)
 Lär dig hur du konverterar PDF‑dokument till högkvalitativa PNG‑bilder med Aspose.PDF för .NET. Följ den här steg‑för‑steg‑guiden för att automatisera konverteringsprocessen effektivt.
-Lär dig hur du renderar PDF‑filer till PNG‑bilder i C# med en komplett steg‑för‑steg‑guide.
-Lär dig hur du exporterar den första sidan i en PDF till PNG med 300 DPI med Aspose.PDF för .NET.
-Lär dig hur du konverterar PDF-filer till PNG-bilder med Aspose i en komplett steg-för-steg-guide.
 ### [Konvertera docx till png i C# – Komplett guide](./convert-docx-to-png-in-c-complete-guide/)
 Lär dig hur du konverterar DOCX-filer till PNG-bilder i C# med Aspose.PDF för .NET i en komplett steg‑för‑steg‑guide.
-Lär dig hur du konverterar en PDF-sida till PNG-bilder med Aspose.PDF för .NET i en komplett steg‑för‑steg‑guide.
-Lär dig steg-för-steg hur du renderar PDF-sidor till PNG-bilder med Aspose.PDF för .NET i en komplett guide.
 
 ### [Konvertera PDF till PPTX med Aspose.PDF för .NET: Steg‑för‑steg‑guide](./convert-pdf-to-pptx-aspose-dotnet-guide/)
 Lär dig hur du effektivt konverterar PDF‑dokument till PowerPoint‑presentationer med Aspose.PDF för .NET. Den här steg‑för‑steg‑guiden täcker grundläggande konvertering, avancerade funktioner som bildbilder och förloppsspårning.
@@ -255,8 +250,6 @@ Lär dig hur du sparar PDF som HTML med Aspose i en komplett C#‑guide.
 
 ### [Spara PDF som HTML med C# – Komplett steg‑för‑steg‑guide](./save-pdf-as-html-with-c-complete-step-by-step-guide/)
 Lär dig hur du sparar PDF som HTML med C# i en komplett steg‑för‑steg‑guide.
-Lär dig hur du konverterar PDF-filer till HTML med C# och Aspose.PDF i en komplett steg‑för‑steg‑guide.
-Lär dig hur du utesluter bildexport när du konverterar PDF till HTML med Aspose.PDF i C#.
 
 Lär dig hur du konverterar PDF till HTML i C# med en komplett programmeringsguide.
 

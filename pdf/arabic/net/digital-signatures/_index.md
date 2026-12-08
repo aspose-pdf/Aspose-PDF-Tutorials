@@ -50,7 +50,6 @@
 
 ### [كيفية استخراج التوقيعات من ملف PDF باستخدام C# – دليل خطوة بخطوة](./how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
 تعلم استخراج التوقيعات الرقمية من ملفات PDF باستخدام C# خطوة بخطوة مع Aspose.PDF.
-تعرّف على كيفية التحقق من توقيع PDF باستخدام C# والتحقق من صحة التوقيع الرقمي باستخدام Aspose.PDF لـ .NET.
 
 تعلم خطوة بخطوة كيفية استخراج معلومات الموقّع من ملفات PDF باستخدام Aspose.PDF في C#.
 ### [كيفية قراءة التوقيعات في PDF باستخدام C# – دليل خطوة بخطوة](./how-to-read-signatures-in-pdf-with-c-step-by-step-guide/)
@@ -62,7 +61,6 @@
 
 ### [تحقق من توقيع PDF وإضافة ترقيم Bates – دليل C# كامل](./verify-pdf-signature-and-add-bates-numbering-complete-c-guid/)
 دليل شامل يوضح كيفية التحقق من توقيع PDF وإضافة ترقيم Bates باستخدام C# و Aspose.PDF.
-دليل خطوة بخطوة لتوقيع ملفات PDF باستخدام C# وإضافة توقيعات رقمية آمنة.
 
 ### [كيفية توقيع ملف PDF باستخدام شهادة – دليل كامل بلغة C#](./how-to-sign-pdf-using-certificate-complete-c-guide/)
 دليل شامل يوضح كيفية توقيع ملفات PDF باستخدام شهادة رقمية في C# مع أمثلة عملية.

@@ -119,7 +119,6 @@ Ismerje meg, hogyan konvertálhat PDF fájlokat PNG képekké az Aspose segíts�
 
 ### [DOCX konvertálása PNG-re C#-ban – Teljes útmutató](./convert-docx-to-png-in-c-complete-guide/)
 Ismerje meg, hogyan konvertálhat DOCX dokumentumokat PNG képekké C# és Aspose.PDF for .NET segítségével.
-Ismerje meg, hogyan konvertálhat PDF dokumentumokat HTML-be, és hogyan távolíthatja el a képeket az Aspose.PDF for .NET segítségével.
 
 
 Ismerje meg, hogyan hozhat létre PDF-et, adhat hozzá téglalap alakzatot, majd mentheti HTML formátumban az Aspose.PDF .NET segítségével.

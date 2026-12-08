@@ -75,7 +75,6 @@ Naučte se, jak převádět PDF soubory do HTML pomocí Aspose.PDF pro .NET se z
 Výukový program pro kódování Aspose.PDF Net
 ### [Převod PDF do HTML s vlastními URL adresami obrázků pomocí Aspose.PDF .NET: Komplexní průvodce](./convert-pdf-html-custom-image-urls-aspose-pdf-net/)
 Naučte se, jak převádět dokumenty PDF do formátu HTML pomocí nástroje Aspose.PDF pro .NET, včetně úpravy URL adres obrázků a implementace přizpůsobené strategie úspory zdrojů.
-Naučte se, jak uložit PDF jako HTML pomocí Aspose.PDF v C# s podrobnými ukázkami kódu a tipy pro zachování formátování.
 
 ### [Převod PDF do PNG pomocí Aspose.PDF .NET: Vylepšení nápovědy k písmu pro ostré vykreslování textu](./convert-pdf-png-aspose-net-font-hinting/)
 Naučte se, jak převádět PDF dokumenty do vysoce kvalitních obrázků PNG pomocí Aspose.PDF .NET a jak zajistit ostré vykreslování textu pomocí hintingu fontů.
@@ -200,10 +199,8 @@ Naučte se, jak převést PDF do HTML pomocí Aspose.Pdf v C# s podrobnými uká
 
 ### [Konverze PDF do TIFF v .NET pomocí Aspose.PDF: Podrobný návod](./pdf-to-tiff-conversion-aspose-pdf-net/)
 Naučte se, jak převádět dokumenty PDF do obrázků TIFF pomocí Aspose.PDF pro .NET. Osvojte si vlastní barevné hloubky a pokročilé techniky zpracování obrazu.
-Naučte se, jak pomocí Aspose.PDF v .NET uložit PDF soubory s různými možnostmi nastavení a optimalizace.
 ### [Uložení PDF jako PNG a konverze na PDF/X‑1a pomocí Aspose PDF](./save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/)
 Naučte se uložit PDF jako PNG a následně převést do formátu PDF/X‑1a pomocí Aspose.PDF v .NET.
-Naučte se, jak pomocí Aspose.PDF v C# převést PDF soubor na HTML s kompletním krok za krokem návodem.
 
 ### [Uložení PDF jako HTML v C# – Kompletní průvodce krok za krokem](./save-pdf-as-html-with-c-complete-step-by-step-guide/)
 Naučte se, jak pomocí C# a Aspose.PDF převést PDF soubor na HTML s podrobným krok za krokem návodem.

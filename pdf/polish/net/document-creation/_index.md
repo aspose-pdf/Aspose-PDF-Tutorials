@@ -60,7 +60,6 @@ Naucz się tworzyć złożone dokumenty PDF za pomocą Aspose.PDF dla .NET. Ten 
 Dowiedz się, jak tworzyć dostępne, dobrze ustrukturyzowane, oznaczone pliki PDF przy użyciu Aspose.PDF dla .NET. Ten przewodnik obejmuje ustawianie właściwości dokumentu, dodawanie łączy i osadzanie obrazów.
 ### [Opanowanie tworzenia broszur PDF za pomocą Aspose.PDF .NET](./aspose-pdf-net-create-booklet-page-arrangement/)
 Samouczek dotyczący kodu dla Aspose.PDF Net
-Dowiedz się, jak programowo tworzyć dokument PDF w C#, dodawać strony, rysować prostokąty i zapisywać plik.
 
 Dowiedz się, jak tworzyć dokument PDF, dodawać strony, oznaczać nagłówki i pozycjonować elementy przy użyciu Aspose.PDF dla .NET.
 
@@ -74,7 +73,6 @@ Dowiedz się, jak w Aspose.PDF dla .NET dodać nową stronę i narysować prosto
 Dowiedz się, jak w Aspose.PDF dodać nową stronę, rysować kształty i zapisać dokument PDF w aplikacji .NET.
 ### [Tworzenie dokumentu PDF przy użyciu Aspose w C# – przewodnik krok po kroku](./create-pdf-document-with-aspose-in-c-step-by-step-guide/)
 Dowiedz się, jak krok po kroku utworzyć dokument PDF w C# przy użyciu Aspose, dodając strony i zapisując plik.
-Dowiedz się, jak w C# utworzyć dokument PDF, dodać pustą stronę i narysować prostokąt przy użyciu Aspose.PDF.
 ### [Utwórz dokument PDF w C# – Dodaj pustą stronę, tagi i zakres](./create-pdf-document-in-c-add-blank-page-tags-and-span/)
 Dowiedz się, jak w C# dodać pustą stronę, tagi i element span do dokumentu PDF przy użyciu Aspose.PDF.
 

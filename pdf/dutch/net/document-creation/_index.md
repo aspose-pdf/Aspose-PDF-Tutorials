@@ -68,7 +68,6 @@ Leer complexe PDF-documenten maken met Aspose.PDF voor .NET. Deze handleiding be
 Leer hoe u toegankelijke, goed gestructureerde, getagde PDF's maakt met Aspose.PDF voor .NET. Deze handleiding behandelt het instellen van documenteigenschappen, het toevoegen van links en het insluiten van afbeeldingen.
 ### [PDF-boekjes maken onder de knie krijgen met Aspose.PDF .NET](./aspose-pdf-net-create-booklet-page-arrangement/)
 Een codetutorial voor Aspose.PDF Net
-Leer hoe u met Aspose.PDF voor .NET een PDF-document maakt in C#, een pagina toevoegt, een rechthoek tekent en het bestand opslaat.
 ### [PDF-document maken in C# – lege pagina, tags en span toevoegen](./create-pdf-document-in-c-add-blank-page-tags-and-span/)
 Leer hoe u een PDF-document in C# maakt en lege pagina's, tags en spans toevoegt voor geavanceerde opmaak.
 
@@ -82,7 +81,6 @@ Leer hoe u een PDF-document maakt, een pagina toevoegt, kopteksten tagt en eleme
 
 ### [PDF-document maken met Aspose.PDF – Pagina toevoegen, vorm toevoegen & opslaan](./create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 Leer hoe u met Aspose.PDF een PDF maakt, een pagina en vorm toevoegt en het document opslaat.
-Leer hoe u met Aspose.PDF voor .NET een PDF maakt, een lege pagina toevoegt en een rechthoek tekent in C#.
 ### [PDF-document maken in C# – Gids voor het toevoegen van Bates-nummers](./create-pdf-document-c-add-bates-numbering-guide/)
 Leer hoe u met Aspose.PDF voor .NET en C# Bates-nummers toevoegt aan PDF-documenten.
 

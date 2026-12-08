@@ -54,9 +54,6 @@ Aspose.PDF for .NET を使用して、PDF ページを高品質の PNG 画像に
 
 ### [Aspose PDF を使用して PDF を PNG として保存し、PDF/X‑1a に変換する](./save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/)
 Aspose.PDF for .NET を使用して PDF を PNG 画像として保存し、PDF/X‑1a 標準に変換する方法を学びます。
-Aspose.PDF for .NET を使用して、PDF の最初のページを 300 DPI の PNG 画像としてエクスポートする方法を学びます。
-C# と Aspose.PDF for .NET を使用して、PDF を高品質な PNG 画像に変換する手順を詳しく解説します。
-Aspose.PDF for .NET を使用して、PDF ページを PNG 画像としてレンダリングする完全ガイドです。コード例とベストプラクティスを紹介します。
 
 ### [Aspose.PDF for .NET を使用して PDF を BMP に変換する: ステップバイステップガイド](./convert-pdf-to-bmp-aspose-pdf-net/)
 この包括的なガイドでは、Aspose.PDF for .NET を使用して PDF ページを高品質の BMP 画像に変換する方法を学習します。
@@ -92,7 +89,6 @@ Aspose.PDF for .NET と C# を使用して、PDF を HTML に変換し保存す�
 
 ### [Aspose.PDF を使用して PDF をカスタムディメンションで HTML に変換する](./convert-pdf-html-custom-dimensions-asposepdf-net/)
 Aspose.PDF Net のコードチュートリアル
-Aspose.PDF for .NET を使用して PDF を作成し、長方形シェイプを追加した後、HTML に保存する方法を学びます。
 
 ### [Aspose.PDF を使用して C# で HTML を PDF に変換する: 完全ガイド](./convert-html-pdf-aspose-pdf-net-csharp/)
 Aspose.PDF for .NET および C# を使用して、HTML コンテンツをプロフェッショナルな PDF に変換する方法を学びます。このガイドでは、認証された HTTP リクエスト、変換プロセス、資格情報の設定について説明します。

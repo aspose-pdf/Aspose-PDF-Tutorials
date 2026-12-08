@@ -69,7 +69,6 @@ Naučte se vytvářet složité PDF dokumenty pomocí Aspose.PDF pro .NET. Tato 
 Naučte se, jak vytvářet přístupné, dobře strukturované tagované soubory PDF pomocí Aspose.PDF pro .NET. Tato příručka se zabývá nastavením vlastností dokumentu, přidáváním odkazů a vkládáním obrázků.
 ### [Zvládnutí tvorby brožur ve formátu PDF s Aspose.PDF .NET](./aspose-pdf-net-create-booklet-page-arrangement/)
 Výukový program pro kódování Aspose.PDF Net
-Naučte se, jak v C# vytvořit PDF dokument, přidat novou stránku, nakreslit obdélník a soubor uložit pomocí Aspose.PDF.
 
 Naučte se, jak vytvořit PDF dokument, přidat novou stránku, označit nadpis tagem a umístit prvky na stránku.
 

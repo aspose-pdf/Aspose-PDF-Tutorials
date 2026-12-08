@@ -318,8 +318,6 @@ Learn how to convert PDF documents to HTML using Aspose.PDF for .NET with a comp
 Learn how to convert DOCX files to PNG images using Aspose.PDF for .NET in C#. Step‑by‑step guide with code examples.
 ### [Save PDF without images – Convert PDF to HTML with Aspose](./save-pdf-without-images-convert-pdf-to-html-with-aspose/)
 Learn how to convert PDF to HTML while omitting images using Aspose.PDF for .NET, preserving layout and reducing file size.
-Learn how to render PDF pages as PNG images using Aspose.PDF for .NET with a complete step-by-step guide.
-Learn how to save a PDF as HTML and then convert it to PDF/X‑4 format using Aspose.PDF for .NET in C#.
 
 ## Additional Resources
 

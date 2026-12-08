@@ -94,12 +94,6 @@
 
 ### [บันทึก PDF เป็น PNG และแปลงเป็น PDF/X‑1a ด้วย Aspose PDF](./save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/)
 เรียนรู้วิธีบันทึกไฟล์ PDF เป็นภาพ PNG แล้วแปลงเป็น PDF/X‑1a ด้วย Aspose PDF ใน .NET
-เรียนรู้วิธีแปลงไฟล์ PDF เป็นรูปภาพ PNG อย่างละเอียดด้วย C# และ Aspose.PDF .NET ในขั้นตอนที่ชัดเจน
-เรียนรู้วิธีเรนเดอร์ไฟล์ PDF เป็นภาพ PNG ด้วย C# อย่างละเอียดโดยใช้ Aspose.PDF .NET
-เรียนรู้วิธีส่งออกหน้าหนึ่งแรกของไฟล์ PDF เป็นภาพ PNG ความละเอียด 300 DPI ด้วย Aspose.PDF สำหรับ .NET
-เรียนรู้วิธีแปลง PDF เป็นภาพ PNG คุณภาพสูงโดยใช้ Aspose อย่างละเอียดในคู่มือฉบับสมบูรณ์นี้
-เรียนรู้วิธีแปลงหน้า PDF เป็น PNG อย่างละเอียดด้วย Aspose.PDF สำหรับ .NET
-เรียนรู้วิธีแปลงหน้า PDF เป็นภาพ PNG ด้วย Aspose.PDF อย่างละเอียด พร้อมตัวอย่างโค้ดและเคล็ดลับการปรับแต่ง
 
 ### [แปลง PDF เป็น PPTX ด้วย Aspose.PDF สำหรับ .NET: คำแนะนำทีละขั้นตอน](./convert-pdf-to-pptx-aspose-dotnet-guide/)
 เรียนรู้วิธีการแปลงเอกสาร PDF เป็นงานนำเสนอ PowerPoint อย่างมีประสิทธิภาพโดยใช้ Aspose.PDF สำหรับ .NET คำแนะนำทีละขั้นตอนนี้ครอบคลุมถึงการแปลงพื้นฐาน คุณสมบัติขั้นสูง เช่น สไลด์รูปภาพ และการติดตามความคืบหน้า
@@ -238,7 +232,6 @@
 
 ### [การแปลง PDFเป็น HTMLโดยใช้ Aspose.PDF .NET: คู่มือที่ครอบคลุม](./aspose-pdf-net-pdf-to-html-conversion/)
 เรียนรู้การแปลง PDFเป็น HTMLโดยใช้ Aspose.PDF สำหรับ .NET เพิ่มการเข้าถึงและการมีส่วนร่วมของเอกสารด้วยตัวเลือกที่ปรับแต่งได้
-เรียนรู้วิธีบันทึกไฟล์ PDF เป็น HTML อย่างละเอียดด้วย Aspose.Pdf ใน C# พร้อมตัวอย่างโค้ดและเคล็ดลับการปรับแต่ง
 
 
 ### [การแปลง PDFเป็น HTMLด้วย Aspose.PDF สำหรับ .NET](./pdf-to-html-conversion-aspose-dot-net/)
@@ -290,7 +283,6 @@
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 ### [แปลงหน้า PDF เป็นรูปภาพด้วย Aspose.PDF ใน .NET](./convert-pdf-pages-to-images-aspose-dotnet/)
 บทช่วยสอนเกี่ยวกับโค้ดสำหรับ Aspose.PDF Net
-เรียนรู้วิธีบันทึกไฟล์ PDF เป็น HTML อย่างครบถ้วนด้วย Aspose.PDF สำหรับ .NET และ C#
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

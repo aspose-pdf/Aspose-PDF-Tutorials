@@ -63,7 +63,6 @@ Tanulj meg összetett PDF dokumentumokat létrehozni az Aspose.PDF for .NET seg�
 Ismerje meg, hogyan hozhat létre akadálymentes, jól strukturált, címkézett PDF-eket az Aspose.PDF for .NET használatával. Ez az útmutató a dokumentum tulajdonságainak beállítását, hivatkozások hozzáadását és képek beágyazását ismerteti.
 ### [PDF füzetkészítés elsajátítása az Aspose.PDF .NET segítségével](./aspose-pdf-net-create-booklet-page-arrangement/)
 Kód oktatóanyag az Aspose.PDF Nethez
-Tanulja meg, hogyan hozhat létre PDF dokumentumot C#-ban, adjon hozzá oldalt, rajzoljon téglalapot, majd mentse el.
 
 ### [PDF dokumentum létrehozása C#‑ban – Lépésről‑lépésre útmutató](./create-pdf-document-in-c-step-by-step-guide/)
 Tanulja meg, hogyan hozhat létre PDF dokumentumot C#‑ban részletes, lépésről‑lépésre útmutatóval.

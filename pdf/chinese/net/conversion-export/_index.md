@@ -93,9 +93,6 @@ Aspose-PDF Net 代码教程
 
 ### [使用 Aspose PDF 将 PDF 保存为 PNG 并转换为 PDF/X‑1a](./save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/)
 了解如何使用 Aspose PDF 将 PDF 保存为 PNG 图像，然后转换为符合 PDF/X‑1a 标准的 PDF 文件。
-学习如何使用 Aspose.PDF for .NET 在 C# 中将 PDF 文件高效转换为 PNG 图像，包含完整代码示例和最佳实践。
-学习如何使用 Aspose 将 PDF 文件高效渲染为高质量 PNG 图像的完整步骤和代码示例。
-了解如何使用 Aspose.PDF for .NET 将 PDF 页面高效转换为 PNG 图像，保持清晰度并支持自定义设置。
 
 ### [使用 Aspose.PDF for .NET 将 PDF 转换为 PPTX：分步指南](./convert-pdf-to-pptx-aspose-dotnet-guide/)
 了解如何使用 Aspose.PDF for .NET 将 PDF 文档高效转换为 PowerPoint 演示文稿。本分步指南涵盖基本转换、图像幻灯片等高级功能以及进度跟踪。
@@ -265,8 +262,6 @@ Aspose-PDF Net 代码教程
 
 ### [保存不含图像的 PDF – 使用 Aspose 将 PDF 转换为 HTML](./save-pdf-without-images-convert-pdf-to-html-with-aspose/)
 了解如何使用 Aspose 将 PDF 转换为 HTML，同时去除图像以减小文件体积。
-学习如何使用 Aspose.PDF for .NET 将 PDF 转换为 HTML，并在转换过程中删除图像，以减小文件大小。
-学习如何使用 Aspose.PDF 将 PDF 文档转换并保存为 HTML，提供完整代码示例和关键技巧。
 
 了解如何使用 Aspose.PDF 将 PDF 保存为 HTML 并转换为 PDF/X‑4 格式。
 
