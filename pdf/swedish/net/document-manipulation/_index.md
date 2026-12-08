@@ -338,8 +338,6 @@ Lär dig hur du reparerar skadade PDF-filer i C# med Aspose.PDF för .NET snabbt
 ### [Hur man maskerar PDF i C# med Aspose PDF – Komplett guide](./how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/)
 Lär dig hur du maskerar känslig information i PDF-filer med Aspose PDF för .NET och C# i denna kompletta steg-för-steg-guide.
 
-### [Hur man plattar ut PDF med Aspose.PDF – Komplett guide](./how-to-flatten-pdf-with-aspose-pdf-complete-guide/)
-Lär dig hur du plattar ut PDF-filer för att göra dem oföränderliga med Aspose.PDF i .NET.
 
 ### [Platta till PDF-lager i C# – Export- och extraheringsguide](./flatten-pdf-layers-in-c-export-extract-guide/)
 Lär dig hur du plattar till PDF-lager och exporterar eller extraherar dem med Aspose.PDF för .NET i C#.

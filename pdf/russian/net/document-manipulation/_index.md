@@ -318,8 +318,6 @@
 
 ### [Полное руководство по работе с PDF-файлами с помощью Aspose.PDF .NET: эффективная загрузка, сохранение и замена текста](./master-pdf-manipulation-aspose-pdf-net/)
 
-### [Как уплощать PDF с помощью Aspose.PDF – Полное руководство](./how-to-flatten-pdf-with-aspose-pdf-complete-guide/)
-Узнайте, как преобразовать интерактивные элементы PDF в статический документ, используя Aspose.PDF для .NET.
 
 ### [Как сравнить PDF-файлы с Aspose – пошаговое руководство](./how-to-compare-pdfs-with-aspose-step-by-step-guide/)
 Узнайте, как сравнивать PDF-документы с помощью Aspose.PDF для .NET, следуя пошаговым инструкциям.

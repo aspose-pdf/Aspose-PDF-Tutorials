@@ -345,8 +345,6 @@ Découvrez comment supprimer les polices d’un PDF à l’aide d’Aspose.PDF p
 ### [Aplatir les calques PDF en C# – Guide d'exportation et d'extraction](./flatten-pdf-layers-in-c-export-extract-guide/)
 Apprenez à aplatir les couches d'un PDF, puis à l'exporter et extraire son contenu avec Aspose.PDF pour .NET en C#.
 
-### [Comment aplatir un PDF avec Aspose.PDF – Guide complet](./how-to-flatten-pdf-with-aspose-pdf-complete-guide/)
-Apprenez à aplatir les couches d'un PDF pour simplifier le fichier et améliorer la compatibilité, grâce à Aspose.PDF, avec un guide complet pas à pas.
 
 ### [Différence visuelle de PDF en C# – Guide complet pour comparer deux PDF](./visual-pdf-diff-in-c-complete-guide-to-compare-two-pdfs/)
 

@@ -328,8 +328,6 @@ Aspose.PDF Net 程式碼教學
 
 ### [在 C# 中平鋪 PDF 圖層 – 匯出與提取指南](./flatten-pdf-layers-in-c-export-extract-guide/)
 
-### [如何使用 Aspose.PDF for .NET 平鋪 PDF – 完整指南](./how-to-flatten-pdf-with-aspose-pdf-complete-guide/)
-了解如何使用 Aspose.PDF for .NET 將 PDF 文件平鋪，移除圖層並產生單一內容層的完整步驟。
 
 ### [C# 中的視覺化 PDF 差異比較 – 完整指南：比較兩個 PDF](./visual-pdf-diff-in-c-complete-guide-to-compare-two-pdfs/)
 

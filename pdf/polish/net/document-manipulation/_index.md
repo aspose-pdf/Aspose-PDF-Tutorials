@@ -336,8 +336,6 @@ Dowiedz się, jak łączyć warstwy w plikach PDF przy użyciu Aspose.PDF dla .N
 ### [Jak naprawić pliki PDF za pomocą Aspose.Pdf – Kompletny przewodnik](./how-to-fix-pdf-files-with-aspose-pdf-complete-guide/)
 Dowiedz się, jak naprawić uszkodzone pliki PDF przy użyciu Aspose.Pdf w .NET, krok po kroku, z przykładami kodu.
 
-### [Jak spłaszczyć PDF za pomocą Aspose.PDF – Kompletny przewodnik](./how-to-flatten-pdf-with-aspose-pdf-complete-guide/)
-Dowiedz się, jak spłaszczyć plik PDF, usuwając warstwy i zachowując wygląd, korzystając z Aspose.PDF w pełnym przewodniku.
 
 ### [Wizualne porównanie PDF w C# – Kompletny przewodnik porównania dwóch plików PDF](./visual-pdf-diff-in-c-complete-guide-to-compare-two-pdfs/)
 Dowiedz się, jak wizualnie porównać dwa pliki PDF w C# przy użyciu Aspose.PDF, krok po kroku.
