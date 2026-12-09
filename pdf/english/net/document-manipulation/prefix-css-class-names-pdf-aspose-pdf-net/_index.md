@@ -39,7 +39,7 @@ Let's begin by reviewing the prerequisites before diving into the implementation
 Before starting, ensure you have:
 
 ### Required Libraries and Dependencies:
-- **Aspose.PDF for .NET** (version 21.1 or later)
+- **Aspose.PDF for .NET** (the latest version)
 
 ### Environment Setup Requirements:
 - A development environment with .NET Framework or .NET Core installed
@@ -102,7 +102,7 @@ namespace Aspose.Pdf.Examples.CSharp.AsposePDF.DocumentConversion.PDFToHTMLForma
         {
             try
             {
-                string dataDir = RunExamples.GetDataDir_AsposePdf_DocumentConversion_PDFToHTMLFormat();
+                string dataDir = "YOUR DOCUMENT DIRECTORY";
                 
                 Document pdfDocument = new Document(dataDir + "input.pdf");
                 string outHtmlFile = dataDir + "PrefixCSSClassNames_out.html";
@@ -124,7 +124,6 @@ namespace Aspose.Pdf.Examples.CSharp.AsposePDF.DocumentConversion.PDFToHTMLForma
 ```
 
 #### Key Steps Explained
-- **CssClassNamesPrefix**: This parameter allows you to set a custom prefix for CSS class names. By setting it to `".gDV__ .stl_"`, all CSS classes in the converted HTML will start with this prefix, helping avoid naming conflicts.
 
 ### Troubleshooting Tips
 - Ensure your input PDF path is correct.
@@ -142,9 +141,8 @@ Here are some real-world use cases where prefixing CSS class names can be benefi
 ## Performance Considerations
 
 When working with large PDF files, consider the following tips to optimize performance:
-- **Batch Processing**: Convert multiple PDFs in batches rather than individually to reduce overhead.
-- **Resource Management**: Dispose of `Document` objects after use to free up memory.
-- **Efficient Coding Practices**: Use asynchronous methods where applicable to improve responsiveness.
+
+- **Processing Multiple PDFs**: You can convert several PDFs by iterating over them in a loop, handling each document individually.
 
 ## Conclusion
 
@@ -165,7 +163,7 @@ Ready to try it out? Dive into your projects and see how this solution enhances 
 3. **How do I handle exceptions during PDF-to-HTML conversion?**
    - Use try-catch blocks to capture and log exceptions for troubleshooting.
 4. **Is it possible to convert multiple PDFs at once using Aspose.PDF?**
-   - Absolutely! Batch processing can be implemented by iterating through a collection of documents.
+   - You can implement batch conversion by iterating over a collection of PDFs and converting each one.
 5. **What are the system requirements for running Aspose.PDF?**
    - Ensure you have .NET Framework or .NET Core installed, and sufficient memory for handling large files.
 
