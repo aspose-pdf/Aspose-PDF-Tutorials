@@ -74,7 +74,7 @@ Let's walk through implementing the functionality of updating link text color in
 First, load your PDF file. This step initializes the `Document` object which acts as an entry point for further manipulations:
 
 ```csharp
-string dataDir = RunExamples.GetDataDir_AsposePdf_LinksActions();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 Document doc = new Document(dataDir + "UpdateLinks.pdf");
 ```
 
