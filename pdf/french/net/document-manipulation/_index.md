@@ -347,8 +347,6 @@ Apprenez à aplatir les couches d'un PDF, puis à l'exporter et extraire son con
 
 ### [Différence visuelle de PDF en C# – Guide complet pour comparer deux PDF](./visual-pdf-diff-in-c-complete-guide-to-compare-two-pdfs/)
 
-### [Enregistrer le PDF mis à jour – Modifier les ressources PDF avec Aspose.PDF](./save-updated-pdf-edit-pdf-resources-with-aspose-pdf/)
-Apprenez à enregistrer un PDF modifié après avoir édité ses ressources avec Aspose.PDF pour .NET.
 
 ## Ressources supplémentaires
 

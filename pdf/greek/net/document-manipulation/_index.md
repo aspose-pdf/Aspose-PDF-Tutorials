@@ -343,8 +343,6 @@
 ### [Πώς να διορθώσετε αρχεία PDF με το Aspose.Pdf – Πλήρης οδηγός](./how-to-fix-pdf-files-with-aspose-pdf-complete-guide/)
 Μάθετε πώς να επιδιορθώσετε κατεστραμμένα αρχεία PDF χρησιμοποιώντας το Aspose.Pdf με βήμα-βήμα οδηγίες.
 
-### [Αποθήκευση ενημερωμένου PDF – Επεξεργασία πόρων PDF με το Aspose.Pdf](./save-updated-pdf-edit-pdf-resources-with-aspose-pdf/)
-Μάθετε πώς να αποθηκεύετε το ενημερωμένο PDF μετά την επεξεργασία πόρων PDF χρησιμοποιώντας το Aspose.PDF για .NET.
 
 ### [Αποθήκευση τροποποιημένου PDF με Aspose.PDF – Πλήρης οδηγός C#](./save-modified-pdf-with-aspose-pdf-complete-c-guide/)
 Μάθετε πώς να αποθηκεύετε τροποποιημένα PDF χρησιμοποιώντας το Aspose.PDF με C#.

@@ -266,7 +266,6 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 
 - [Edit PDF Resource Dictionary with Aspose.PDF – C# Guide](/pdf/english/net/programming-with-operators/edit-pdf-resource-dictionary-with-aspose-pdf-c-guide/)
 - [Add graphics state pdf with Aspose.Pdf – step‑by‑step guide](/pdf/english/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Save Updated PDF – Edit PDF Resources with Aspose.Pdf](/pdf/english/net/document-manipulation/save-updated-pdf-edit-pdf-resources-with-aspose-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

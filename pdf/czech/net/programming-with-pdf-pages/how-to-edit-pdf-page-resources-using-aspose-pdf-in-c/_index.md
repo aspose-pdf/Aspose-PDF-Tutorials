@@ -264,7 +264,6 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Upravit slovník zdrojů PDF pomocí Aspose.PDF – C# průvodce](/pdf/english/net/programming-with-operators/edit-pdf-resource-dictionary-with-aspose-pdf-c-guide/)
 - [Přidat grafický stav pdf pomocí Aspose.Pdf – krok za krokem průvodce](/pdf/english/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Uložit aktualizovaný PDF – Upravit zdroje PDF pomocí Aspose.Pdf](/pdf/english/net/document-manipulation/save-updated-pdf-edit-pdf-resources-with-aspose-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

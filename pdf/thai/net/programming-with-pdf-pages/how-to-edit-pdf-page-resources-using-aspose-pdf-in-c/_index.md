@@ -263,7 +263,6 @@ Run the program:
 
 - [แก้ไขพจนานุกรมทรัพยากร PDF ด้วย Aspose.PDF – คู่มือ C#](/pdf/english/net/programming-with-operators/edit-pdf-resource-dictionary-with-aspose-pdf-c-guide/)
 - [เพิ่มกราฟิกสเตต PDF ด้วย Aspose.Pdf – คู่มือขั้นตอนต่อขั้นตอน](/pdf/english/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-step-by-step-guide/)
-- [บันทึก PDF ที่อัปเดต – แก้ไขทรัพยากร PDF ด้วย Aspose.Pdf](/pdf/english/net/document-manipulation/save-updated-pdf-edit-pdf-resources-with-aspose-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

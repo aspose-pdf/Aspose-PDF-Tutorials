@@ -331,7 +331,6 @@ Ismerje meg, hogyan távolíthatja el vagy takarhatja el a PDF dokumentumok érz
 
 ### [PDF-fájlok javítása Aspose.PDF segítségével – Teljes útmutató](./how-to-fix-pdf-files-with-aspose-pdf-complete-guide/)
 
-### [Frissített PDF mentése – PDF erőforrások szerkesztése az Aspose.PDF segítségével](./save-updated-pdf-edit-pdf-resources-with-aspose-pdf/)
 
 
 ### [Módosított PDF mentése és Bates-számozás hozzáadása C#-ban](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)

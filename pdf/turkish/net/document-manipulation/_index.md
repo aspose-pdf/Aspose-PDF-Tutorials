@@ -344,8 +344,6 @@ C# ve Aspose.PDF kullanarak iki PDF dosyasını görsel olarak karşılaştırma
 
 ### [Aspose.Pdf ile PDF Dosyalarını Düzeltme – Tam Kılavuz](./how-to-fix-pdf-files-with-aspose-pdf-complete-guide/)
 Aspose.Pdf kullanarak bozuk PDF dosyalarını onarma, hataları düzeltme ve dosya bütünlüğünü sağlama adımlarını öğrenin.
-### [Güncellenmiş PDF'yi Kaydedin – Aspose.Pdf ile PDF Kaynaklarını Düzenleyin](./save-updated-pdf-edit-pdf-resources-with-aspose-pdf/)
-Aspose.Pdf kullanarak PDF kaynaklarını düzenledikten sonra güncellenmiş PDF dosyasını nasıl kaydedeceğinizi öğrenin.
 
 
 ### [C# ile Değiştirilmiş PDF'yi Kaydetme ve Bates Numaralandırması Ekleme](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)

@@ -220,8 +220,6 @@ Dowiedz się, jak programowo aktualizować łącza w plikach PDF za pomocą Aspo
 ### [Jak zaktualizować kolor tekstu łącza PDF za pomocą Aspose.PDF .NET: kompletny przewodnik](./update-pdf-link-text-color-aspose-net/)
 Dowiedz się, jak łatwo zmienić kolor tekstu linków w plikach PDF za pomocą Aspose.PDF dla .NET. Ten kompleksowy przewodnik obejmuje wskazówki dotyczące instalacji, implementacji i optymalizacji.
 
-### [Jak zapisać zmodyfikowany PDF – Edytuj zasoby PDF przy użyciu Aspose.PDF](./save-updated-pdf-edit-pdf-resources-with-aspose-pdf/)
-Dowiedz się, jak zapisać zmodyfikowany plik PDF i zastosować przezroczystość przy użyciu Aspose.PDF.
 
 ### [Jak zapisać zmodyfikowany PDF i dodać numerację Bates w C#](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
 Dowiedz się, jak zapisać zmodyfikowany plik PDF i dodać numerację Bates przy użyciu Aspose.PDF w C#.
@@ -305,8 +303,6 @@ Opanuj manipulację PDF za pomocą Aspose.PDF dla .NET. Dowiedz się, jak ładow
 ### [Zastąp pierwsze wystąpienie tekstu w pliku PDF za pomocą Aspose.PDF dla .NET — kompleksowy przewodnik](./replace-first-text-occurrence-aspose-pdf-net/)
 Dowiedz się, jak zastąpić pierwsze wystąpienie tekstu w pliku PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, przykłady kodu i praktyczne zastosowania.
 
-### [Zapisz zaktualizowany PDF – Edytuj zasoby PDF przy użyciu Aspose.PDF](./save-updated-pdf-edit-pdf-resources-with-aspose-pdf/)
-Dowiedz się, jak zapisać zmodyfikowany plik PDF i zastosować przezroczystość przy użyciu Aspose.PDF.
 
 ### [Zmiana rozmiaru zawartości pliku PDF za pomocą Aspose.PDF dla .NET](./resize-pdf-contents-aspose-pdf-dotnet/)
 Samouczek dotyczący kodu dla Aspose.PDF Net

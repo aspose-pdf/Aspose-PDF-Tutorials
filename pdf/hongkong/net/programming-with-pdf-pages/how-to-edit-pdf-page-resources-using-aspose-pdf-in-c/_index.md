@@ -262,7 +262,6 @@ namespace PdfResourceEditor
 
 - [使用 Aspose.PDF 編輯 PDF 資源字典 – C# 指南](/pdf/english/net/programming-with-operators/edit-pdf-resource-dictionary-with-aspose-pdf-c-guide/)
 - [使用 Aspose.Pdf 新增圖形狀態 PDF – 步驟說明指南](/pdf/english/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-step-by-step-guide/)
-- [儲存更新的 PDF – 使用 Aspose.Pdf 編輯 PDF 資源](/pdf/english/net/document-manipulation/save-updated-pdf-edit-pdf-resources-with-aspose-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
