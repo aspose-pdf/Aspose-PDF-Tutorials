@@ -39,7 +39,7 @@ Let's begin by reviewing the prerequisites before diving into the implementation
 Before starting, ensure you have:
 
 ### Required Libraries and Dependencies:
-- **Aspose.PDF for .NET** (version 21.1 or later)
+- **Aspose.PDF for .NET** (the latest version)
 
 ### Environment Setup Requirements:
 - A development environment with .NET Framework or .NET Core installed
@@ -102,7 +102,7 @@ namespace Aspose.Pdf.Examples.CSharp.AsposePDF.DocumentConversion.PDFToHTMLForma
         {
             try
             {
-                string dataDir = RunExamples.GetDataDir_AsposePdf_DocumentConversion_PDFToHTMLFormat();
+                string dataDir = "YOUR DOCUMENT DIRECTORY";
                 
                 Document pdfDocument = new Document(dataDir + "input.pdf");
                 string outHtmlFile = dataDir + "PrefixCSSClassNames_out.html";
