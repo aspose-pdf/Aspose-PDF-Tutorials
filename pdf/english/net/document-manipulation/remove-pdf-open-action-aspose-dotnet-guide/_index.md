@@ -29,7 +29,7 @@ In this guide, we'll walk you through using Aspose.PDF for .NET to efficiently r
 - The importance of removing open actions in PDFs.
 - Setting up your .NET environment for working with Aspose.PDF.
 - Step-by-step instructions to remove the open action from a PDF file using C#.
-- Real-world applications and performance considerations when using Aspose.PDF.
+- Real-world applications and considerations when using Aspose.PDF.
 
 Before we dive into implementation, let's cover some prerequisites.
 
@@ -37,7 +37,6 @@ Before we dive into implementation, let's cover some prerequisites.
 
 ### Required Libraries, Versions, and Dependencies
 To begin, ensure you have the following:
-- .NET environment (version 4.6 or later recommended).
 - Aspose.PDF for .NET library (latest version).
 
 ### Environment Setup Requirements
@@ -90,15 +89,14 @@ Removing open actions from a PDF ensures that when opened, it performs no predef
 
    ```csharp
    // Load the PDF document
-   string dataDir = RunExamples.GetDataDir_AsposePdf_LinksActions();
+   string dataDir = "YOUR DOCUMENT DIRECTORY";
    Document document = new Document(dataDir + "RemoveOpenAction.pdf");
    ```
 
-2. **Set Open Action to Null**
-   To remove any open action, set the `OpenAction` property of the document to null.
+2. **Remove the Open Action**
+   Set the document's `OpenAction` property to `null` to clear any predefined open action.
 
    ```csharp
-   // Remove the open action
    document.OpenAction = null;
    ```
 
@@ -109,7 +107,7 @@ Removing open actions from a PDF ensures that when opened, it performs no predef
    string outputDir = dataDir + "RemoveOpenAction_out.pdf";
    document.Save(outputDir);
    
-   Console.WriteLine("\nOpen action removed successfully.\nFile saved at " + outputDir); 
+   Console.WriteLine("\nOpen action removed.\nFile saved at " + outputDir); 
    ```
 
 #### Key Configuration Options and Troubleshooting
@@ -131,16 +129,11 @@ Using Aspose.PDF's ability to manipulate open actions can be incredibly useful i
 ## Performance Considerations
 When using Aspose.PDF, consider these tips for optimal performance:
 
-- **Resource Usage Guidelines:** Manage memory efficiently by disposing of `Document` objects when no longer needed.
-  
-- **Best Practices for .NET Memory Management:**
-  Use `using` statements to ensure resources are released promptly.
+- **Resource Usage Guidelines:** Manage memory efficiently.
 
 ```csharp
-using (var document = new Document("input.pdf"))
-{
-    // Perform operations on the document
-}
+var document = new Document("input.pdf");
+// Perform operations on the document
 ```
 
 ## Conclusion
@@ -151,12 +144,6 @@ Next steps include exploring other features of Aspose.PDF, such as adding digita
 ## FAQ Section
 **Q: How can I remove additional actions in a PDF?**
 A: Similar methods apply; check the specific action properties and set them to null as needed.
-
-**Q: What if my PDF is password protected?**
-A: Use `Document.Decrypt()` before modifying document properties, providing the correct password.
-
-**Q: Can Aspose.PDF handle large PDF files efficiently?**
-A: Yes, but ensure sufficient system resources are available for optimal performance.
 
 **Q: How do I troubleshoot file path issues?**
 A: Verify paths and use absolute paths if necessary to avoid ambiguity.
