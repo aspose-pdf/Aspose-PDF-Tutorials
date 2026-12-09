@@ -328,7 +328,6 @@ Pelajari cara menyensor PDF dengan menyembunyikan teks dan menghapus konten seca
 Pelajari cara menggabungkan beberapa lapisan dalam file PDF menggunakan Aspose.PDF untuk .NET dengan C#.
 ### [Simpan PDF yang Diperbarui – Edit Sumber Daya PDF dengan Aspose.Pdf](./save-updated-pdf-edit-pdf-resources-with-aspose-pdf/)
 Pelajari cara menyimpan PDF yang telah diperbarui setelah mengedit sumber daya PDF menggunakan Aspose.Pdf.
-### [Simpan PDF yang Dimodifikasi dengan Aspose.PDF – Panduan Lengkap C#](./save-modified-pdf-with-aspose-pdf-complete-c-guide/)
 
 ### [Cara menyimpan PDF yang dimodifikasi dan menambahkan penomoran Bates dalam C#](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
 Pelajari cara menyimpan PDF yang telah diubah dan menambahkan penomoran Bates secara otomatis menggunakan Aspose.PDF untuk .NET dengan C#.

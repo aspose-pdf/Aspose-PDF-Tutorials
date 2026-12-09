@@ -298,7 +298,6 @@ class Program
 
 Следующие учебники охватывают тесно связанные темы, развивая техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Сохранить изменённый PDF с Aspose.PDF – Полное руководство C#](/pdf/english/net/document-manipulation/save-modified-pdf-with-aspose-pdf-complete-c-guide/)
 - [Добавить прозрачность в PDF с Aspose.PDF – Полное руководство C#](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [Изменить непрозрачность PDF с Aspose.PDF – Полное руководство C#](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 

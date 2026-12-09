@@ -297,7 +297,6 @@ Ovládnutím těchto technik můžete vytvářet sofistikované pipeline pro man
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Uložit upravený PDF s Aspose.PDF – Kompletní C# průvodce](/pdf/english/net/document-manipulation/save-modified-pdf-with-aspose-pdf-complete-c-guide/)
 - [Přidat průhlednost do PDF s Aspose.PDF – Kompletní C# průvodce](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [Změna opacity PDF s Aspose.PDF – Kompletní C# průvodce](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 

@@ -295,7 +295,6 @@ class Program
 
 以下教學涵蓋與本指南技術密切相關的主題，並以完整可執行的程式碼範例與步驟說明，協助您掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [Save Modified PDF with Aspose.PDF – Complete C# Guide](/pdf/english/net/document-manipulation/save-modified-pdf-with-aspose-pdf-complete-c-guide/)
 - [Add transparency to PDF with Aspose.PDF – Complete C# Guide](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [Change PDF Opacity with Aspose.PDF – Complete C# Guide](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 

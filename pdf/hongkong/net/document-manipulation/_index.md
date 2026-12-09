@@ -339,7 +339,6 @@ Aspose.PDF Net 程式碼教學
 
 ### [儲存已更新的 PDF – 使用 Aspose.Pdf 編輯 PDF 資源](./save-updated-pdf-edit-pdf-resources-with-aspose-pdf/)
 
-### [使用 Aspose.PDF 保存已修改的 PDF – 完整 C# 教學](./save-modified-pdf-with-aspose-pdf-complete-c-guide/)
 
 
 ### [如何在 C# 中保存已修改的 PDF 並新增 Bates 編號](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
