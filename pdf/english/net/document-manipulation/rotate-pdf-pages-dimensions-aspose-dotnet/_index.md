@@ -21,13 +21,12 @@ keywords:
 # Rotate PDF Pages & Retrieve Dimensions Using Aspose.PDF for .NET
 
 ### Introduction
-In today's digital environment, efficient PDF manipulation is essential for businesses aiming to maintain document integrity while adjusting layouts. Whether you're a developer automating report generation or a business professional managing documentation workflows, mastering PDF transformations can be crucial. This tutorial will guide you through using Aspose.PDF for .NET to rotate PDF pages and retrieve their dimensions effectively.
+In today's digital environment, efficient PDF manipulation is essential for businesses aiming to maintain document integrity while adjusting layouts. Whether you're a developer automating report generation or a business professional managing documentation workflows, mastering PDF transformations can be crucial.
 
 **What You'll Learn:**
 - How to use Aspose.PDF for .NET to manipulate PDF documents.
 - Steps to add, modify, and extract page dimensions in PDFs.
 - Techniques to rotate PDF pages by 90 degrees using C#.
-- Best practices for optimizing PDF operations with Aspose.PDF.
 
 Let's explore the prerequisites before implementing these features.
 
@@ -39,7 +38,6 @@ Before you start, ensure your environment is set up correctly:
 
 - **Environment Setup Requirements:**
   - Visual Studio or any compatible IDE
-  - .NET Framework or .NET Core/5+/6+ installed
 
 - **Knowledge Prerequisites:**
   - Basic understanding of C# and .NET programming concepts
@@ -86,7 +84,7 @@ Let's start by opening an existing PDF document, adding a blank page if necessar
 1. **Open Document**
 
    ```csharp
-   string dataDir = RunExamples.GetDataDir_AsposePdf_Pages();
+   string dataDir = "YOUR DOCUMENT DIRECTORY";
    Document pdfDocument = new Document(dataDir + "UpdateDimensions.pdf");
    ```
 
@@ -128,20 +126,15 @@ Rotate the PDF page by 90 degrees and check how dimensions change due to rotatio
 ### Performance Considerations
 When working with PDFs, consider the following to optimize performance:
 
-- Use memory-efficient methods when dealing with large documents.
-- Dispose of resources appropriately after processing.
-- Leverage Aspose.PDF's built-in functions for optimized manipulation.
 
 ### Conclusion
-In this tutorial, you've learned how to leverage Aspose.PDF for .NET to rotate PDF pages and retrieve dimensions efficiently. By understanding these core functionalities, you can enhance your document management processes significantly.
+By understanding these core functionalities, you can enhance your document management processes significantly.
 
 **Next Steps:**
 - Explore further features like merging documents or adding watermarks.
 - Experiment with different rotation angles and page manipulations.
 
 ### FAQ Section
-1. **What is the best way to manage large PDF files in .NET?**
-   - Use Aspose.PDF's optimized methods for handling large files efficiently.
 
 2. **Can I rotate a specific set of pages within a document?**
    - Yes, iterate over the desired page collection and apply rotations as needed.
@@ -149,8 +142,6 @@ In this tutorial, you've learned how to leverage Aspose.PDF for .NET to rotate P
 3. **How do I handle licensing issues with Aspose.PDF?**
    - Start with a free trial, then obtain a temporary or full license based on your needs.
 
-4. **What are common issues when manipulating PDFs in .NET?**
-   - Memory leaks can occur; ensure you dispose of resources properly after operations.
 
 5. **How do I integrate Aspose.PDF into existing systems?**
    - Use the NuGet package and follow integration guidelines specific to your system architecture.
