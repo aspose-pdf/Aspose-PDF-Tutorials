@@ -34,7 +34,7 @@ Let's start by looking at the prerequisites you'll need before beginning.
 ## Prerequisites
 Before we begin, ensure you have the following:
 
-- **Required Libraries**: You will need Aspose.PDF for .NET library (version 22.x or later).
+- **Required Libraries**: You will need Aspose.PDF for .NET library (the latest version).
 - **Environment Setup**: A development environment with .NET Framework (4.5 or higher) or .NET Core/.NET 5+ installed.
 - **Knowledge Prerequisites**: Basic understanding of C# programming and familiarity with PDF document structures.
 
@@ -72,7 +72,7 @@ In this section, we'll break down the process of updating links within a PDF doc
 ### Load Your PDF Document
 Start by loading the PDF file you want to modify. Ensure that your file path is correctly set:
 ```csharp
-string dataDir = RunExamples.GetDataDir_AsposePdf_LinksActions();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 Document doc = new Document(dataDir + "UpdateLinks.pdf");
 ```
 
@@ -106,7 +106,6 @@ Updating links in PDFs can be incredibly useful in various scenarios, such as:
 
 ## Performance Considerations
 When working with large PDFs, consider these performance tips:
-- **Optimize Resource Usage**: Only load necessary pages into memory when updating links.
 - **Batch Processing**: If updating multiple documents, process them in batches to manage system resources efficiently.
 - **Memory Management**: Dispose of objects properly to free up memory after operations.
 
@@ -120,16 +119,13 @@ For further exploration, consider experimenting with other features offered by A
    - Iterate through all annotations on each page using loops to access and modify multiple links efficiently.
 
 2. **Can I update external hyperlinks as well?**
-   - Yes, Aspose.PDF supports updating both internal and external hyperlinks within your documents.
+   - You can modify link annotations that point to external URLs by setting a `WebHyperlink` action.
 
 3. **How do I troubleshoot link updates that don't work?**
    - Ensure the document structure is correctly accessed and the page numbers are accurate in your code logic.
 
 4. **What if my PDF contains nested annotations?**
    - Carefully navigate through annotation layers using Aspose.PDF's methods to reach the desired link object.
-
-5. **Can I use this library with ASP.NET applications?**
-   - Absolutely! Aspose.PDF for .NET is compatible with various .NET environments, including ASP.NET projects.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)
