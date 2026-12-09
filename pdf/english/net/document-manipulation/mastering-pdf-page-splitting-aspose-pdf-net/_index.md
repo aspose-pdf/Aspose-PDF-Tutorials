@@ -93,7 +93,7 @@ PdfFileEditor pdfEditor = new PdfFileEditor();
 #### Step 2: Splitting Pages Using Paths
 Use the `SplitToPages` method to split the document. This method returns an array of `MemoryStream`, each representing a single page.
 ```csharp
-string dataDir = RunExamples.GetDataDir_AsposePdfFacades_Pages();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 MemoryStream[] outBuffer = pdfEditor.SplitToPages(dataDir + "input.pdf");
 ```
 
