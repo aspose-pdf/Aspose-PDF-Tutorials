@@ -37,7 +37,6 @@ In the digital age, seamless document manipulation is vital, and Aspose.PDF for 
 Before implementing this solution, ensure you have the following:
 
 - **Required Libraries**: Install Aspose.PDF for .NET. This library provides the necessary PdfFileEditor class and functionalities to manipulate PDF files.
-- **Environment Setup**: Ensure your development environment supports .NET Core or .NET Framework.
 - **Knowledge Prerequisites**: Familiarity with C# programming and basic understanding of file I/O operations in .NET will be beneficial.
 
 ## Setting Up Aspose.PDF for .NET
@@ -95,14 +94,14 @@ using (FileStream inputStream = new FileStream(dataDir + "/MultiplePages.pdf", F
 
 #### Step 2: Split the PDF
 
-Use the `Split` method of PdfFileEditor to split from a specified page:
+Use the `SplitToEnd` method of PdfFileEditor to split from a specified page onward:
 
 ```csharp
-// Split pages starting from page 3
-pdfEditor.Split(inputStream, outputStream, new int[] { 3 });
+// Split pages starting from page 3 to the end of the document
+pdfEditor.SplitToEnd(inputStream, 3, outputStream);
 ```
 
-**Explanation**: The `Split` function takes an input stream (the original PDF), an output stream where the resulting file is saved, and an array specifying the starting page number.
+**Explanation**: The `SplitToEnd` function takes an input stream (the original PDF), a starting page number, and an output stream where the resulting file is saved. It extracts all pages from the specified start page to the end of the document.
 
 ### Feature: Create PdfFileEditor Object
 
@@ -142,7 +141,7 @@ By following this guide, you've learned how to split PDF files from a specific p
    - Ensure all streams are properly managed and use try-catch blocks around critical operations.
 
 2. **Can I split a PDF into multiple files starting from different pages?**
-   - Yes, by using PdfFileEditor’s `SplitToPages` method with specific page ranges.
+   - No. The `SplitToPages` method creates a separate file for each page of the source PDF. To extract a specific page range, use methods such as `SplitToEnd` or `Extract`.
 
 3. **What is the maximum number of pages I can handle in one operation?**
    - Aspose.PDF for .NET efficiently manages large documents; however, monitor memory usage for extremely large files.
