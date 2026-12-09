@@ -131,7 +131,7 @@ pdfDocument.Form.Add(radio);
 Once configured, save your document with all its elements intact.
 ```csharp
 // Define file path and save the document
-string dataDir = RunExamples.GetDataDir_AsposePdf_Forms();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 dataDir += "RadioButton_out.pdf";
 pdfDocument.Save(dataDir);
 ```
@@ -173,9 +173,6 @@ Ready to take the next step? Try implementing this in a real project and see how
 
 **Q2: Can I style my radio buttons in the PDF?**
 - Yes, customize appearance using properties such as borders and colors.
-
-**Q3: Is Aspose.PDF compatible with other .NET frameworks?**
-- It supports various versions; check compatibility notes for specifics.
 
 **Q4: What if I encounter errors while saving a document?**
 - Ensure file paths are correct and the directory exists.
