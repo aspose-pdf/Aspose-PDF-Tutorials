@@ -91,7 +91,7 @@ This feature allows merging two or more PDF files by creating an instance of the
 **Step 1: Set Up File Paths**
 Define paths for your input and output PDF files to ensure all file operations are correctly directed:
 ```csharp
-string dataDir = RunExamples.GetDataDir_AsposePdfFacades_Pages();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
 
 **Step 2: Create PdfFileEditor Instance**
@@ -139,17 +139,11 @@ To further explore what Aspose.PDF offers, consider diving into their comprehens
 - Explore additional methods provided by the `PdfFileEditor` class for more complex operations.
 
 ## FAQ Section
-**1. Can I append password-protected PDF files?**
-Yes, but you'll need to provide passwords when opening those documents before appending them.
-
 **2. How do I handle large batches of PDFs efficiently?**
 Consider implementing asynchronous processing or using batch file handling techniques to manage resources effectively.
 
 **3. What are the limitations of the free trial version?**
 The free trial allows full access to all features for 30 days, after which you'll need a license for continued use.
-
-**4. Is it possible to append PDFs from different sources like URLs or streams?**
-Yes, Aspose.PDF supports appending files from various sources including file paths, byte arrays, and streams.
 
 **5. What if I encounter an exception during the append process?**
 Check the error message details for clues on what went wrong—common issues include incorrect file paths or insufficient permissions.
