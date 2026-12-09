@@ -39,7 +39,6 @@ To follow this tutorial effectively, make sure you have the following:
 - **Required Libraries**: Aspose.PDF for .NET library (latest version)
 - **Environment Setup**:
   - Visual Studio or any preferred IDE
-  - .NET Framework or .NET Core installed on your machine
 - **Knowledge Prerequisites**:
   - Basic understanding of C# programming
   - Familiarity with handling files and directories in C#
@@ -104,7 +103,7 @@ This object allows you to perform various editing tasks on PDF files, including 
 Set up the paths for your input and output files:
 
 ```csharp
-string dataDir = RunExamples.GetDataDir_AsposePdfFacades_Pages();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 string inputFile1 = dataDir + "input.pdf";
 string inputFile2 = dataDir + "input2.pdf";
 string blankPagePath = dataDir + "blank.pdf";
