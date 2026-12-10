@@ -36,7 +36,7 @@ By the end of this tutorial, you’ll have practical skills in handling document
 Before diving into the conversion process, ensure you have the following prerequisites covered:
 
 1. **Required Libraries:**
-   - Aspose.PDF for .NET library (version 21.x or later recommended)
+   - Aspose.PDF for .NET library (the latest version recommended)
 2. **Environment Setup:**
    - Visual Studio 2019 or later
 3. **Knowledge Prerequisites:**
@@ -90,10 +90,10 @@ Begin by loading your SVG file using the `SvgLoadOptions` class. This class help
 using Aspose.Pdf;
 
 // The path to the documents directory.
-string dataDir = RunExamples.GetDataDir_AsposePdf_DocumentConversion();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 // Instantiate LoadOption object using SVG load option
-Aspose.Pdf.LoadOptions loadopt = new Aspose.Pdf.SvgLoadOptions();
+Aspose.Pdf.SvgLoadOptions loadopt = new Aspose.Pdf.SvgLoadOptions();
 ```
 
 ### Step 3: Create a Document Object
@@ -134,8 +134,6 @@ doc.Save(dataDir + "SVGToPDF_out.pdf");
 
 To optimize your use of Aspose.PDF, consider the following tips:
 
-- **Resource Management:** Dispose of `Document` objects when they are no longer needed to free up memory.
-- **Batch Processing:** If converting multiple files, implement batch processing techniques to streamline operations and reduce overhead.
 
 ## Conclusion
 
@@ -145,20 +143,14 @@ Next, try experimenting with different SVG files or explore additional features 
 
 ## FAQ Section
 
-**Q: Can I use this method to convert multiple SVGs at once?**
-A: Yes, implement a loop to handle batch processing for efficiency.
-
-**Q: How can I customize the output PDF appearance?**
+**Q: How can I customize the output PDF appearance?**  
 A: Use additional methods provided by Aspose.PDF to modify page settings and styles before saving.
 
-**Q: What if my SVG file has complex animations or scripts?**
-A: Ensure your SVG is static, as Aspose.PDF converts only vector graphics without animation.
-
-**Q: Is there a way to test this feature without purchasing a license?**
+**Q: Is there a way to test this feature without purchasing a license?**  
 A: Yes, start with a free trial of Aspose.PDF and apply for a temporary license if needed.
 
-**Q: How do I handle errors during conversion?**
-A: Implement try-catch blocks around your code to catch exceptions like `IOException` or `LoadException`.
+**Q: How do I handle errors during conversion?**  
+A: Implement try-catch blocks around your code to catch exceptions like `IOException` or other relevant exceptions.
 
 ## Resources
 
