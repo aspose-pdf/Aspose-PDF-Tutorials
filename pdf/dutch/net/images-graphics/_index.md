@@ -196,8 +196,6 @@ Leer hoe u de doorzichtigheid van afbeeldingen of vormen in een PDF kunt aanpass
 ### [Hoe de doorzichtigheid in een PDF in te stellen en de mengmodus te wijzigen met Aspose.Pdf: een stapsgewijze handleiding](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpassen met Aspose.Pdf.
 
-### [Hoe de transparantie van een PDF te wijzigen met Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
-Leer hoe u de transparantie van een PDF-document kunt aanpassen met Aspose.PDF voor .NET in C#.
 
 ### [Hoe een rechthoek toevoegen aan PDF met Aspose.PDF in C# – Stapsgewijze handleiding](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
 Leer hoe u met Aspose.PDF voor .NET een rechthoek aan een PDF toevoegt met C#, inclusief codevoorbeelden en praktische tips.
@@ -319,8 +317,6 @@ Leer hoe u de doorzichtigheid van afbeeldingen of vormen in een PDF kunt aanpass
 ### [Hoe de doorzichtigheid in een PDF in te stellen en de mengmodus te wijzigen met Aspose.Pdf: een stapsgewijze handleiding](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpassen met Aspose.Pdf.
 
-### [Hoe de transparantie van een PDF te wijzigen met Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
-Leer hoe u de transparantie van een PDF-document kunt aanpassen met Aspose.PDF voor .NET in C#.
 
 ### [Hoe een rechthoek toevoegen aan PDF met Aspose.PDF in C# – Stapsgewijze handleiding](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
 Leer hoe u met Aspose.PDF voor .NET een rechthoek aan een PDF toevoegt met C#, inclusief codevoorbeelden en praktische tips.
@@ -442,8 +438,6 @@ Leer hoe u de doorzichtigheid van afbeeldingen of vormen in een PDF kunt aanpass
 ### [Hoe de doorzichtigheid in een PDF in te stellen en de mengmodus te wijzigen met Aspose.Pdf: een stapsgewijze handleiding](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpassen met Aspose.Pdf.
 
-### [Hoe de transparantie van een PDF te wijzigen met Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
-Leer hoe u de transparantie van een PDF-document kunt aanpassen met Aspose.PDF voor .NET in C#.
 
 ### [Hoe een rechthoek toevoegen aan PDF met Aspose.PDF in C# – Stapsgewijze handleiding](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
 Leer hoe u met Aspose.PDF voor .NET een rechthoek aan een PDF toevoegt met C#, inclusief codevoorbeelden en praktische tips.
@@ -565,8 +559,6 @@ Leer hoe u de doorzichtigheid van afbeeldingen of vormen in een PDF kunt aanpass
 ### [Hoe de doorzichtigheid in een PDF in te stellen en de mengmodus te wijzigen met Aspose.Pdf: een stapsgewijze handleiding](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpassen met Aspose.Pdf.
 
-### [Hoe de transparantie van een PDF te wijzigen met Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
-Leer hoe u de transparantie van een PDF-document kunt aanpassen met Aspose.PDF voor .NET in C#.
 
 ### [Hoe een rechthoek toevoegen aan PDF met Aspose.PDF in C# – Stapsgewijze handleiding](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
 Leer hoe u met Aspose.PDF voor .NET een rechthoek aan een PDF toevoegt met C#, inclusief codevoorbeelden en praktische tips.
@@ -688,8 +680,6 @@ Leer hoe u de doorzichtigheid van afbeeldingen of vormen in een PDF kunt aanpass
 ### [Hoe de doorzichtigheid in een PDF in te stellen en de mengmodus te wijzigen met Aspose.Pdf: een stapsgewijze handleiding](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpassen met Aspose.Pdf.
 
-### [Hoe de transparantie van een PDF te wijzigen met Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
-Leer hoe u de transparantie van een PDF-document kunt aanpassen met Aspose.PDF voor .NET in C#.
 
 ### [Hoe een rechthoek toevoegen aan PDF met Aspose.PDF in C# – Stapsgewijze handleiding](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
 Leer hoe u met Aspose.PDF voor .NET een rechthoek aan een PDF toevoegt met C#, inclusief codevoorbeelden en praktische tips.
@@ -811,8 +801,6 @@ Leer hoe u de doorzichtigheid van afbeeldingen of vormen in een PDF kunt aanpass
 ### [Hoe de doorzichtigheid in een PDF in te stellen en de mengmodus te wijzigen met Aspose.Pdf: een stapsgewijze handleiding](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpassen met Aspose.Pdf.
 
-### [Hoe de transparantie van een PDF te wijzigen met Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
-Leer hoe u de transparantie van een PDF-document kunt aanpassen met Aspose.PDF voor .NET in C#.
 
 ### [Hoe een rechthoek toevoegen aan PDF met Aspose.PDF in C# – Stapsgewijze handleiding](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
 Leer hoe u met Aspose.PDF voor .NET een rechthoek aan een PDF toevoegt met C#, inclusief codevoorbeelden en praktische tips.

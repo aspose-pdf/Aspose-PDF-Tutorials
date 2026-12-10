@@ -17,7 +17,6 @@
 
 ## Доступные обучающие материалы
 
-### [How to change PDF transparency with Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 
 
 ### [Добавление штампов изображений в PDF-файлы с помощью Aspose.PDF для .NET: пошаговое руководство](./add-image-stamp-to-pdf-aspose-dotnet/)

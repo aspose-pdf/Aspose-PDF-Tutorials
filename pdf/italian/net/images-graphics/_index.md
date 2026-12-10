@@ -237,7 +237,6 @@ Scopri come gestire lo stato grafico nei PDF usando Aspose.PDF per .NET con C#.
 ### [Come impostare l'opacità in un PDF e cambiare la modalità di fusione con Aspose.Pdf](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 Scopri come impostare l'opacità di elementi PDF e modificare la modalità di fusione usando Aspose.Pdf in C#.
 
-### [Come modificare la trasparenza PDF con Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 
 ## Risorse aggiuntive
 

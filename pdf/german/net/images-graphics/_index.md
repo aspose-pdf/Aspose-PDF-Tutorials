@@ -19,7 +19,6 @@ Entdecken Sie, wie Sie PDF-Dokumente mit visuellen Elementen aufwerten – mit u
 
 ### [How to add transparency to PDF in C# with Aspose.PDF](./how-to-add-transparency-to-pdf-in-c-with-aspose-pdf/)
 
-### [Wie man die Transparenz von PDFs mit Aspose.PDF in C# ändert](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 
 ### [Benutzerdefinierten ExtGState-PDF mit Aspose.PDF hinzufügen – Schritt‑für‑Schritt‑Anleitung](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET benutzerdefinierte ExtGState-Objekte zu PDFs hinzufügen.
