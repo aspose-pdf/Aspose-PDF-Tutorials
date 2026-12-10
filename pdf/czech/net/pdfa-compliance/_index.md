@@ -34,8 +34,6 @@ Naučte se, jak převádět standardní PDF dokumenty do robustního formátu PD
 ### [Aspose.PDF: uložení jako PDF/X‑4 – krok‑za‑krokem průvodce](./aspose-pdf-save-as-pdfx4-step-by-step-guide/)
 Naučte se, jak pomocí Aspose.PDF v .NET uložit dokument jako PDF/X‑4 pomocí podrobného návodu krok za krokem.
 
-### [Převod PDF na PDF/X-1A – Jak vytvořit dokument PDF/X-1A](./convert-pdf-to-pdf-x-1a-how-to-create-pdf-x-1a-document/)
-Naučte se, jak převést PDF soubory do formátu PDF/X-1A a vytvořit dokument, který splňuje požadavky standardu.
 
 ### [Jak ověřit PDF/A-1a pomocí Aspose.PDF pro .NET: Komplexní průvodce](./validate-pdf-a-1a-aspose-pdf-dotnet/)
 Naučte se, jak ověřit shodu s PDF/A-1a pomocí Aspose.PDF pro .NET. Tato příručka nabízí podrobné pokyny, příklady kódu a tipy pro integraci.

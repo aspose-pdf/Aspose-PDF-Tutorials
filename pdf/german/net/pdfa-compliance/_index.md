@@ -38,8 +38,6 @@ Erfahren Sie, wie Sie Standard-PDF-Dokumente mit Aspose.PDF für .NET in das rob
 ### [Aspose.PDF speichern als PDF/X‑4: Schritt‑für‑Schritt‑Anleitung](./aspose-pdf-save-as-pdfx4-step-by-step-guide/)
 Erfahren Sie, wie Sie mit Aspose.PDF in .NET PDFs als PDF/X‑4 speichern.
 
-### [PDF in PDF/X-1A konvertieren – So erstellen Sie ein PDF/X-1A-Dokument](./convert-pdf-to-pdf-x-1a-how-to-create-pdf-x-1a-document/)
-Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDFs in das PDF/X-1A-Format konvertieren und ein konformes PDF/X-1A-Dokument erstellen.
 
 ### [So validieren Sie PDF/A-1a mit Aspose.PDF für .NET: Ein umfassender Leitfaden](./validate-pdf-a-1a-aspose-pdf-dotnet/)
 Erfahren Sie, wie Sie die PDF/A-1a-Konformität mit Aspose.PDF für .NET validieren. Diese Anleitung bietet Schritt-für-Schritt-Anleitungen, Codebeispiele und Integrationstipps.

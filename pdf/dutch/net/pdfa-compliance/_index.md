@@ -40,8 +40,6 @@ Leer hoe u standaard PDF-documenten kunt converteren naar het robuuste PDF/X-4-f
 ### [Aspose.PDF opslaan als PDF/X‑4: stapsgewijze handleiding](./aspose-pdf-save-as-pdfx4-step-by-step-guide/)
 Leer hoe u met Aspose.PDF een PDF opslaat als PDF/X‑4 met een duidelijke stap‑voor‑stap handleiding.
 
-### [PDF naar PDF/X-1A converteren met Aspose.PDF voor .NET: stapsgewijze handleiding](./convert-pdf-to-pdf-x-1a-how-to-create-pdf-x-1a-document/)
-Leer hoe u een PDF-bestand kunt omzetten naar het archiefformaat PDF/X-1A met Aspose.PDF voor .NET. Volg de stapsgewijze instructies voor correcte creatie.
 
 ### [PDF/A-1a valideren met Aspose.PDF voor .NET: een uitgebreide handleiding](./validate-pdf-a-1a-aspose-pdf-dotnet/)
 Leer hoe u PDF/A-1a-compliance kunt valideren met Aspose.PDF voor .NET. Deze handleiding biedt stapsgewijze instructies, codevoorbeelden en integratietips.
