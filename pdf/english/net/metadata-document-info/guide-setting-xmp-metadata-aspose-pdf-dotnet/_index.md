@@ -37,7 +37,7 @@ To follow along with this tutorial, make sure you have:
 1. **Required Libraries**: Install Aspose.PDF for .NET, which is essential for PDF manipulations.
 2. **Environment Setup**:
    - A compatible IDE like Visual Studio
-   - .NET Framework or .NET Core installed on your machine
+   - A .NET development environment (Visual Studio or the `dotnet` CLI).
 3. **Knowledge Prerequisites**: Basic familiarity with C# and programming concepts will be helpful.
 
 ## Setting Up Aspose.PDF for .NET
@@ -79,7 +79,7 @@ This section covers adding basic metadata properties like creation dates, nickna
 Open your target PDF document using Aspose.PDF:
 ```csharp
 // Define the path to the documents directory
-string dataDir = RunExamples.GetDataDir_AsposePdf_WorkingDocuments();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 // Open the document
 Document pdfDocument = new Document(dataDir + "SetXMPMetadata.pdf");
@@ -98,20 +98,18 @@ pdfDocument.Metadata["xmp:CustomProperty"] = "Custom Value";
 dataDir = dataDir + "SetXMPMetadata_out.pdf";
 pdfDocument.Save(dataDir);
 ```
-- **Parameters**: `DateTime.Now` assigns the current date and time. Keys like `"xmp:CreateDate"` specify the metadata field to modify.
 
 #### 3. Registering Custom Namespace
 
 For unique metadata fields, register a custom namespace:
 ```csharp
 // Register a namespace URI for custom metadata properties
-document.Metadata.RegisterNamespaceUri("xmp", "http://ns.adobe.com/xap/1.0/");
+pdfDocument.Metadata.RegisterNamespaceUri("xmp", "http://ns.adobe.com/xap/1.0/");
 pdfDocument.Metadata["xmp:ModifyDate"] = DateTime.Now;
 
 dataDir = dataDir + "SetPrefixMetadata_out.pdf";
 pdfDocument.Save(dataDir);
 ```
-- **Explanation**: Registering a namespace allows defining custom metadata fields beyond standard XMP properties.
 
 ### Practical Applications
 
@@ -121,13 +119,6 @@ Setting XMP metadata can enhance various real-world applications:
 3. **Custom Branding**: Add proprietary fields to PDFs for branding or organization-specific tracking.
 
 Integration with other systems like databases or content management solutions is feasible by extracting or inserting metadata programmatically.
-
-## Performance Considerations
-
-When using Aspose.PDF, consider these performance tips:
-- Manage memory efficiently by disposing of `Document` objects when no longer needed.
-- Optimize file I/O operations to prevent bottlenecks in large-scale applications.
-- Follow best practices for .NET memory management to ensure smooth application performance.
 
 ## Conclusion
 
@@ -153,8 +144,6 @@ Explore the extensive documentation or experiment with other features like text 
 4. **What are some common errors when setting XMP metadata?**
    - Common issues include incorrect namespace registration or attempting to access non-existent metadata properties.
 
-5. **Is there support for batch processing multiple PDFs?**
-   - Aspose.PDF supports iterating over directories of PDF files and applying operations in a loop, enabling batch processing.
 
 ## Resources
 
