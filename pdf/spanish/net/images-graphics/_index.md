@@ -78,8 +78,6 @@ Un tutorial de código para Aspose.PDF Net
 ### [Crear archivos PDF con bordes resaltados con Aspose.PDF .NET: una guía completa para desarrolladores](./create-pdf-borders-highlight-aspose-pdf-net/)
 Aprenda a crear documentos PDF visualmente atractivos extrayendo y resaltando párrafos con Aspose.PDF .NET. Mejore la legibilidad de sus documentos con bordes personalizados.
 
-### [Añadir estado gráfico a PDF con Aspose.Pdf – guía paso a paso](./add-graphics-state-pdf-with-aspose-pdf-step-by-step-guide/)
-Aprenda a manipular el estado gráfico de un PDF usando Aspose.Pdf en C#, con ejemplos paso a paso.
 
 ### [Cómo crear archivos PDF etiquetados con imágenes en .NET usando Aspose.PDF](./create-tagged-pdf-image-dotnet/)
 Aprenda a crear archivos PDF accesibles, etiquetados e incrustados con imágenes usando Aspose.PDF para .NET. Mejore la accesibilidad y la presentación de los documentos para todos los usuarios.

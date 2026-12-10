@@ -122,8 +122,6 @@ Ismerje meg, hogyan lehet oldalméreteket kinyerni és képeket renderelni PDF-e
 ### [PDF képek optimalizálása az Aspose.PDF for .NET használatával](./optimize-pdf-images-aspose-dotnet/)
 Ismerje meg, hogyan méretezheti át, tömörítheti és állíthatja be hatékonyan a PDF-fájlok képminőségét az Aspose.PDF for .NET segítségével. Javítsa a dokumentumok teljesítményét és a felhasználói élményt.
 
-### [Grafikai állapot hozzáadása PDF-hez Aspose.Pdf használatával – lépésről lépésre útmutató](./add-graphics-state-pdf-with-aspose-pdf-step-by-step-guide/)
-Tanulja meg, hogyan kezelheti a grafikai állapotot PDF-dokumentumokban az Aspose.Pdf segítségével.
 
 ### [Grafikai állapot hozzáadása PDF-hez Aspose.Pdf C#-ban](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 Tanuld meg, hogyan állíthatsz be grafikai állapotot PDF-dokumentumokban az Aspose.PDF for .NET segítségével C#-ban.
