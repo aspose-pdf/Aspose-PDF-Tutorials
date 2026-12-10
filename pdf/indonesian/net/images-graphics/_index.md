@@ -155,25 +155,15 @@ Pelajari cara mengubah tingkat transparansi elemen dalam PDF menggunakan Aspose.
 ### [Cara mengubah transparansi PDF dengan Aspose.PDF di C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 Pelajari cara mengubah tingkat transparansi elemen PDF menggunakan Aspose.PDF untuk .NET dengan contoh kode C#.
 
-### [Cara Mengatur Transparansi dalam PDF menggunakan Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 
-### [Cara Mengatur Transparansi dalam PDF menggunakan Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 
-### [Cara Mengatur Transparansi dalam PDF menggunakan Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 
-### [Cara Mengatur Transparansi dalam PDF menggunakan Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 
-### [Cara Mengatur Transparansi dalam PDF menggunakan Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 
-### [Cara Mengatur Transparansi dalam PDF menggunakan Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 
-### [Cara Mengatur Transparansi dalam PDF menggunakan Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 
-### [Cara Mengatur Transparansi dalam PDF menggunakan Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 
-### [Cara Mengatur Transparansi dalam PDF menggunakan Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 
-### [Cara Mengatur Transparansi dalam PDF menggunakan Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 
 ### [Cara Mengatur Opasitas dalam PDF dan Mengubah Mode Campuran dengan Aspose.Pdf](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 Pelajari cara mengatur opasitas elemen PDF dan mengubah mode campuran menggunakan Aspose.Pdf dalam C#.

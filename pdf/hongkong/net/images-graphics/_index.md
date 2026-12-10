@@ -223,8 +223,6 @@ Aspose.PDF Net 程式碼教學
 ### [如何在 C# 中使用 Aspose.PDF 為 PDF 新增圖形狀態](./how-to-create-pdf-graphics-state-in-c-with-aspose-pdf/)
 了解如何在 C# 中使用 Aspose.Pdf 建立 PDF 圖形狀態，以控制渲染效果。
 
-### [如何使用 Aspose.Pdf 在 PDF 中設定透明度](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
-了解如何使用 Aspose.Pdf 在 PDF 中設定透明度，以提升文件的視覺效果。
 
 ### [如何在 PDF 中設定不透明度以及更改混合模式：使用 Aspose.Pdf 的逐步指南](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 了解如何使用 Aspose.Pdf 在 PDF 中設定不透明度並調整混合模式，以實現更豐富的視覺效果。

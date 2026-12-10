@@ -73,8 +73,6 @@
 ### [Как добавить прозрачность в PDF-файлы с помощью Aspose.PDF для .NET](./how-to-add-transparency-to-pdf-files-using-aspose-pdf-for-ne/)
 Учебник по коду для Aspose.PDF Net
 
-### [Как установить прозрачность в PDF с помощью Aspose.PDF](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
-Узнайте, как применять прозрачность к элементам PDF‑документов с помощью Aspose.PDF в C#.
 
 ### [Как установить непрозрачность в PDF и изменить режим наложения с Aspose.Pdf](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 

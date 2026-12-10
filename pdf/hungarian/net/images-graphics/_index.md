@@ -80,8 +80,6 @@ Ismerje meg, hogyan állíthatja be az átlátszóságot és módosíthatja a ke
 ### [PDF átlátszóság beállítása C#-ban az Aspose.PDF segítségével – teljes útmutató](./set-pdf-opacity-in-c-with-aspose-pdf-complete-guide/)
 Tanulja meg, hogyan állíthatja be a PDF átlátszóságát C#-ban az Aspose.PDF segítségével, lépésről lépésre útmutatóval.
 
-### [Átlátszóság beállítása PDF-ben az Aspose.Pdf segítségével](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
-Tanulja meg, hogyan állíthat be átlátszóságot PDF dokumentumokban az Aspose.Pdf segítségével C#-ban.
 
 ### [Átlátszóság hozzáadása PDF-hez C#-ban az Aspose.PDF segítségével](./how-to-add-transparency-to-pdf-in-c-with-aspose-pdf/)
 Tanulja meg, hogyan adhat hozzá átlátszóságot PDF-fájlokhoz C#-ban az Aspose.PDF segítségével.

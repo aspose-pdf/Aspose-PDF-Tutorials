@@ -22,7 +22,6 @@ Kapsamlı Aspose.PDF .NET eğitimlerimizi kullanarak PDF belgelerini görsel ö�
 
 ### [How to add transparency to PDF using Aspose.PDF in C#](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 
-### [Aspose.Pdf kullanarak PDF'de şeffaflık ayarlama](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 
 ### [Aspose.PDF ile PDF şeffaflığını C#'ta nasıl değiştirirsiniz](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 
