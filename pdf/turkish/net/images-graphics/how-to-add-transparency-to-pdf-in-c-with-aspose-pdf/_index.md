@@ -246,7 +246,6 @@ Bu varyasyonları deneyerek PDF çıktısını projenizin görsel gereksinimleri
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [Aspose.PDF ile grafik durumu PDF ekleme ve şeffaflığı kontrol etme](/pdf/english/net/images-graphics/how-to-add-graphics-state-pdf-and-control-transparency-with/)
-- [PDF'de opaklık ayarlama ve Aspose.Pdf ile karışım modunu değiştirme](/pdf/hongkong/net/images-graphics/how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 - [Aspose.PDF ile PDF'ye şeffaflık ekleme ve PDF üzerinde bir dikdörtgen çizme](/pdf/english/net/images-graphics/how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

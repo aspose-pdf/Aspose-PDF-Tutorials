@@ -244,7 +244,6 @@ Eksperymentuj z tymi wariantami, aby dostosować wyjście PDF do wizualnych wyma
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, pomagając opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak dodać stan graficzny pdf i kontrolować przezroczystość przy użyciu Aspose.PDF](/pdf/english/net/images-graphics/how-to-add-graphics-state-pdf-and-control-transparency-with/)
-- [Jak ustawić przezroczystość w PDF i jak zmienić tryb mieszania przy użyciu Aspose.Pdf](/pdf/hongkong/net/images-graphics/how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 - [Jak dodać przezroczystość do PDF i narysować prostokąt w PDF przy użyciu Aspose.PDF](/pdf/english/net/images-graphics/how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

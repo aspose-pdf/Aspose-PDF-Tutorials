@@ -245,7 +245,6 @@ class AddTransparencyDemo
 以下教程涵盖与本指南紧密相关的主题，构建在所示技术之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
 - [如何使用 Aspose.PDF 添加图形状态 PDF 并控制透明度](/pdf/english/net/images-graphics/how-to-add-graphics-state-pdf-and-control-transparency-with/)
-- [如何在 PDF 中设置不透明度以及如何使用 Aspose.Pdf 更改混合模式](/pdf/hongkong/net/images-graphics/how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 - [如何使用 Aspose.PDF 为 PDF 添加透明度并在 PDF 上绘制矩形](/pdf/english/net/images-graphics/how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

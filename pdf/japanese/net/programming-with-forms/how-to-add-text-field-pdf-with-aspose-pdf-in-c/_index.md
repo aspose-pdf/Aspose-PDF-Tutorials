@@ -225,7 +225,6 @@ Console.WriteLine($"Modified PDF saved to {outputPath}");
 
 - [テキストボックス PDF の追加 – PDF フォームフィールドの作成と編集済み PDF ドキュメントの保存](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 - [Aspose で PDF ドキュメントを作成 – テキストボックスフィールドの追加](/pdf/english/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
-- [Aspose.Pdf for .NET を使用して PDF の不透明度を設定しブレンドモードを変更する](/pdf/english/net/images-graphics/how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

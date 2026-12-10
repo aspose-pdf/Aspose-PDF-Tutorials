@@ -225,7 +225,6 @@ C# में Aspose.PDF का उपयोग करके PDF दस्ता�
 
 ### [C# के साथ Aspose.Pdf का उपयोग करके PDF ग्राफ़िक्स स्टेट बनाना](./how-to-create-pdf-graphics-state-in-c-with-aspose-pdf/)
 
-### [PDF में अपारदर्शिता सेट करें और ब्लेंड मोड बदलें: Aspose.Pdf के साथ कैसे करें](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 
 ## अतिरिक्त संसाधन
 

@@ -236,7 +236,6 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Wie man ein Textfeld-PDF hinzufügt – PDF-Formularfeld erstellen & bearbeitetes PDF-Dokument speichern](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 - [PDF-Dokument mit Aspose erstellen – Textfeld hinzufügen](/pdf/english/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
-- [PDF‑Opazität setzen und Blend‑Modus ändern mit Aspose.Pdf für .NET](/pdf/english/net/images-graphics/how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

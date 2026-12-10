@@ -234,7 +234,6 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe een tekstvak PDF toe te voegen – PDF‑formulierveld maken & bewerkt PDF‑document opslaan](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 - [PDF‑document maken met Aspose – Tekstvak‑veld toevoegen](/pdf/english/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
-- [PDF‑doorzichtigheid instellen en blend‑modus wijzigen met Aspose.Pdf voor .NET](/pdf/english/net/images-graphics/how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

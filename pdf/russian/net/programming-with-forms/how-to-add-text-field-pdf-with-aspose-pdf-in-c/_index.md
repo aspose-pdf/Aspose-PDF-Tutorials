@@ -233,7 +233,6 @@ Console.WriteLine($"Modified PDF saved to {outputPath}");
 
 - [Как добавить текстовое поле PDF — создать поле формы PDF и сохранить отредактированный документ PDF](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 - [Создать PDF‑документ с Aspose — добавить поле текстового блока](/pdf/english/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
-- [Установить непрозрачность PDF и изменить режим наложения с помощью Aspose.Pdf для .NET](/pdf/english/net/images-graphics/how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
