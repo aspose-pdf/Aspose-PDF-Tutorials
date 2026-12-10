@@ -344,8 +344,6 @@ C# में Aspose.PDF का उपयोग करके PDF फ़ाइल�
 
 ### [Aspose.Pdf के साथ PDF फ़ाइलों को ठीक करने का तरीका – पूर्ण गाइड](./how-to-fix-pdf-files-with-aspose-pdf-complete-guide/)
 Aspose.Pdf का उपयोग करके PDF फ़ाइलों की त्रुटियों को पहचानें और ठीक करें, इस व्यापक गाइड में चरण-दर-चरण समाधान देखें।
-### [अपडेटेड PDF सहेजें – Aspose.Pdf के साथ PDF संसाधनों को संपादित करें](./save-updated-pdf-edit-pdf-resources-with-aspose-pdf/)
-Aspose.Pdf के साथ PDF को संपादित करने के बाद अपडेटेड फ़ाइल को सुरक्षित रूप से सहेजने की प्रक्रिया सीखें।
 
 
 
