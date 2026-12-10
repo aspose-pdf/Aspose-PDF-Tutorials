@@ -50,8 +50,6 @@ Aspose.PDF for .NET kullanarak PDF belgelerinde dikdörtgenler oluşturmayı ve 
 Aspose.PDF for .NET ile C# kullanarak PDF belgelerine dikdörtgen çizerek görsel öğeler eklemeyi öğrenin.
 ### [Aspose.PDF ile PDF'ye Dikdörtgen Ekleme – Tam Programlama Kılavuzu](./add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/)
 Aspose.PDF for .NET kullanarak PDF belgelerine dikdörtgen şekilleri eklemeyi ve özelleştirmeyi adım adım öğrenin.
-### [C# ile PDF'ye Dikdörtgen Ekleme: Adım Adım Kılavuz](./add-rectangle-to-pdf-with-c-step-by-step-guide/)
-C# ile Aspose.PDF for .NET kullanarak PDF belgesine dikdörtgen eklemeyi adım adım öğrenin.
 
 ### [C# ile Aspose.PDF kullanarak PDF'ye Dikdörtgen Ekleme: Adım Adım Kılavuz](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
 Aspose.PDF for .NET ile C# kullanarak PDF belgelerine dikdörtgen eklemeyi öğrenin.

@@ -41,8 +41,6 @@ Leer hoe u met C# een rechthoek in een PDF-document tekent met Aspose.PDF, inclu
 Leer hoe u met C# een rechthoek aan een PDF toevoegt met behulp van Aspose.PDF, inclusief codevoorbeelden en stapsgewijze instructies.
 ### [Rechthoek toevoegen aan PDF met Aspose.PDF – Complete programmeergids](./add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/)
 Leer hoe u met Aspose.PDF een rechthoek aan een PDF toevoegt met volledige codevoorbeelden en stapsgewijze instructies.
-### [Rechthoek toevoegen aan PDF met C# – stapsgewijze handleiding](./add-rectangle-to-pdf-with-c-step-by-step-guide/)
-Leer hoe u met Aspose.PDF voor .NET een rechthoek aan een PDF toevoegt met C# in deze stapsgewijze handleiding.
 
 ### [Hoe een rechthoek aan PDF toe te voegen in C# met Aspose.Pdf](./how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/)
 Leer hoe u met Aspose.Pdf in C# een rechthoek aan een PDF-document toevoegt, inclusief codevoorbeelden en stap‑voor‑stap uitleg.

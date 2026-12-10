@@ -49,8 +49,6 @@ Aprenda a inserir retângulos em documentos PDF usando Aspose.PDF para .NET com 
 
 ### [Como desenhar retângulo em PDF com C# – Guia passo a passo](./how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/)
 Aprenda a desenhar retângulos em documentos PDF usando Aspose.PDF para .NET com C#. Siga este guia passo a passo.
-### [Adicionar retângulo a PDF com C# – guia passo a passo](./add-rectangle-to-pdf-with-c-step-by-step-guide/)
-Aprenda a adicionar um retângulo a um documento PDF usando C# e Aspose.PDF para .NET. Guia completo com exemplos de código.
 
 
 ### [Como adicionar retângulo a PDF em C# com Aspose.Pdf](./how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/)
@@ -257,9 +255,7 @@ Aprenda a criar e aplicar um ExtGState personalizado em PDFs usando Aspose.PDF p
 
 ### [How to add rectangle to PDF with Aspose-PDF – Complete Programming Guide](./add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/)
 
-### [How to add rectangle to PDF with C# – step by step guide](./add-rectangle-to-pdf-with-c-step-by-step-guide/)
 
-### [How to add rectangle to PDF with C# – step by step guide](./add-rectangle-to-pdf-with-c-step-by-step-guide/)
 
 ### [How to add rectangle to PDF in C# with Aspose.Pdf](./how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/)
 

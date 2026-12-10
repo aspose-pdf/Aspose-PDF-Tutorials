@@ -55,8 +55,6 @@ C# में Aspose.PDF का उपयोग करके PDF में आय
 
 ### [C# के साथ PDF में आयत कैसे बनाएं – चरण‑दर‑चरण मार्गदर्शिका](./how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/)
 C# का उपयोग करके Aspose.PDF के साथ PDF में आयत बनाना और अनुकूलित करना सीखें।
-### [.NET के लिए Aspose.PDF का उपयोग करके C# के साथ PDF में आयत जोड़ें: एक चरण‑दर‑स्टेप मार्गदर्शिका](./add-rectangle-to-pdf-with-c-step-by-step-guide/)
-C# कोड का उपयोग करके PDF दस्तावेज़ में आयत बनाना और भरना सीखें। यह गाइड चरण‑बद्ध निर्देश प्रदान करता है।
 
 ### [C# में Aspose.PDF के साथ PDF में आयत कैसे जोड़ें](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
 

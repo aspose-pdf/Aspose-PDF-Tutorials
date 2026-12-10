@@ -43,8 +43,6 @@ Dowiedz się, jak tworzyć i wypełniać prostokąty w dokumentach PDF za pomoc�
 Dowiedz się, jak dodać prostokąt do pliku PDF przy użyciu C# i Aspose.PDF, krok po kroku, z przykładami kodu.
 ### [Dodaj prostokąt do PDF za pomocą Aspose.PDF – Kompletny przewodnik programistyczny](./add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/)
 Dowiedz się, jak dodać prostokąt do pliku PDF przy użyciu Aspose.PDF w .NET. Kompletny przewodnik programistyczny.
-### [Dodaj prostokąt do pliku PDF w C# – przewodnik krok po kroku](./add-rectangle-to-pdf-with-c-step-by-step-guide/)
-Dowiedz się, jak wstawiać prostokąty do dokumentów PDF przy użyciu Aspose.PDF dla .NET i języka C# w kilku prostych krokach.
 
 ### [Jak dodać prostokąt do PDF w C# przy użyciu Aspose.Pdf](./how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/)
 
