@@ -233,8 +233,6 @@ Scopri come caricare, accedere e manipolare in modo efficiente le annotazioni PD
 ### [Padroneggia la manipolazione dei campi PDF con Aspose.PDF per .NET: una guida completa per sviluppatori](./aspose-pdf-net-mastering-field-manipulation-guide/)
 Impara ad automatizzare la lettura, l'aggiunta, la modifica e l'eliminazione dei campi nei PDF utilizzando Aspose.PDF per .NET. Perfetto per gli sviluppatori che desiderano semplificare i flussi di lavoro dei documenti.
 
-### [Padroneggia la manipolazione dei moduli PDF utilizzando Aspose.PDF per .NET](./master-aspose-pdf-dotnet-form-manipulation/)
-Scopri come gestire e manipolare in modo efficiente i moduli PDF utilizzando Aspose.PDF per .NET. Migliora i flussi di lavoro dei tuoi documenti con campi dinamici, pulsanti di invio e altro ancora.
 
 ### [Padroneggia la manipolazione dei moduli PDF in .NET con testo arabo usando Aspose.PDF](./aspose-pdf-net-arabic-text-manipulation/)
 Scopri come caricare e modificare in modo efficiente moduli PDF contenenti testo arabo utilizzando Aspose.PDF per .NET. Semplifica la gestione dei tuoi documenti multilingue senza sforzo.
