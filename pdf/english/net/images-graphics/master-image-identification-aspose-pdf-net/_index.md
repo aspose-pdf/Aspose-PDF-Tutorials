@@ -78,7 +78,7 @@ Let's break down the implementation into manageable steps:
 
 #### Step 1: Load the PDF File
 ```csharp
-string dataDir = RunExamples.GetDataDir_AsposePdf_Images();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 Document document = new Document(dataDir + "ExtractImages.pdf");
 ```
 Load a sample PDF file named "ExtractImages.pdf" from your directory. Adjust the path as needed.
@@ -88,7 +88,7 @@ Load a sample PDF file named "ExtractImages.pdf" from your directory. Adjust the
 foreach (Page page in document.Pages)
 {
     ImagePlacementAbsorber abs = new ImagePlacementAbsorber();
-    page.Accept(abs);
+    abs.Visit(page);
 
     Console.WriteLine("Total Images = {0} over page number {1}", abs.ImagePlacements.Count, page.Number);
     
@@ -125,7 +125,7 @@ foreach (ImagePlacement ia in abs.ImagePlacements)
     image_counter += 1;
 }
 ```
-`GetColorType()` helps identify whether an image is grayscale or RGB. Log the type for each image.
+Log the type for each image.
 
 ## Practical Applications
 
@@ -137,9 +137,7 @@ By identifying image types within a PDF, developers can:
 ## Performance Considerations
 
 To ensure optimal performance when using Aspose.PDF:
-- **Efficient Memory Management**: Dispose of PDF objects promptly to free resources.
 - **Batch Processing**: Process multiple pages or documents in batches to minimize overhead.
-- **Use Latest Library Versions**: Keep libraries updated for the best performance enhancements.
 
 ## Conclusion
 
@@ -149,16 +147,8 @@ This tutorial guided you through efficiently identifying image types within a PD
 
 ## FAQ Section
 
-1. **How do I handle large PDF files efficiently?**
-   - Optimize memory usage by processing documents in chunks and disposing of objects when no longer needed.
-2. **Can Aspose.PDF be used for both .NET Framework and .NET Core applications?**
-   - Yes, Aspose.PDF supports both platforms, providing flexibility across different environments.
-3. **What are the common image types identified by Aspose.PDF?**
-   - Grayscale and RGB are commonly handled, but other color spaces can be checked with additional configurations.
-4. **How do I troubleshoot issues when extracting images?**
+3. **How do I troubleshoot issues when extracting images?**
    - Ensure your PDF file is not corrupted and that all necessary permissions to read the file are in place.
-5. **Is there a way to process images after identification?**
-   - Yes, identified images can be manipulated using Aspose.PDF's image processing capabilities or integrated with other image-handling libraries.
 
 ## Resources
 - [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net/)
