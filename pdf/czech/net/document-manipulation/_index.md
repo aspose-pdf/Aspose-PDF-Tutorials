@@ -291,8 +291,6 @@ Naučte se, jak zploštit vrstvy PDF a exportovat nebo extrahovat jejich obsah p
 
 Naučte se, jak zploštit PDF soubory pomocí Aspose.PDF v tomto kompletním průvodci.
 
-### [Uložení upraveného PDF pomocí Aspose.PDF – Kompletní průvodce C#](./save-modified-pdf-with-aspose-pdf-complete-c-guide/)
-Naučte se, jak pomocí Aspose.PDF pro .NET uložit změněný PDF soubor v C# s podrobnými ukázkami kódu a tipy pro efektivní práci.
 
 ### [Jak uložit upravený PDF a přidat Batesovo číslování v C#](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
 Naučte se, jak pomocí Aspose.PDF pro .NET uložit změněný PDF soubor a přidat Batesovo číslování pomocí C#.
