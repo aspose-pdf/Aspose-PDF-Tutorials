@@ -230,8 +230,6 @@ Scopri come personalizzare i font nei campi dei moduli PDF utilizzando Aspose.PD
 ### [Padroneggia le annotazioni PDF con Aspose.PDF .NET: una guida completa](./aspose-pdf-net-mastering-annotations/)
 Scopri come caricare, accedere e manipolare in modo efficiente le annotazioni PDF utilizzando Aspose.PDF per .NET. Ideale per gli sviluppatori che lavorano su sistemi di gestione documentale.
 
-### [Padroneggia la manipolazione dei campi PDF con Aspose.PDF per .NET: una guida completa per sviluppatori](./aspose-pdf-net-mastering-field-manipulation-guide/)
-Impara ad automatizzare la lettura, l'aggiunta, la modifica e l'eliminazione dei campi nei PDF utilizzando Aspose.PDF per .NET. Perfetto per gli sviluppatori che desiderano semplificare i flussi di lavoro dei documenti.
 
 ### [Padroneggia la manipolazione dei moduli PDF utilizzando Aspose.PDF per .NET](./master-aspose-pdf-dotnet-form-manipulation/)
 Scopri come gestire e manipolare in modo efficiente i moduli PDF utilizzando Aspose.PDF per .NET. Migliora i flussi di lavoro dei tuoi documenti con campi dinamici, pulsanti di invio e altro ancora.

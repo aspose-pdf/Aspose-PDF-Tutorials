@@ -230,8 +230,6 @@ Tìm hiểu cách tùy chỉnh phông chữ trong các trường biểu mẫu PD
 ### [Làm chủ chú thích PDF với Aspose.PDF .NET: Hướng dẫn toàn diện](./aspose-pdf-net-mastering-annotations/)
 Tìm hiểu cách tải, truy cập và thao tác hiệu quả các chú thích PDF bằng Aspose.PDF cho .NET. Lý tưởng cho các nhà phát triển làm việc trên hệ thống quản lý tài liệu.
 
-### [Làm chủ thao tác trường PDF với Aspose.PDF cho .NET: Hướng dẫn toàn diện dành cho nhà phát triển](./aspose-pdf-net-mastering-field-manipulation-guide/)
-Học cách tự động đọc, thêm, sửa đổi và xóa các trường trong PDF bằng Aspose.PDF cho .NET. Hoàn hảo cho các nhà phát triển muốn hợp lý hóa quy trình làm việc của tài liệu.
 
 ### [Làm chủ việc xử lý biểu mẫu PDF bằng Aspose.PDF cho .NET](./master-aspose-pdf-dotnet-form-manipulation/)
 Tìm hiểu cách quản lý và thao tác hiệu quả các biểu mẫu PDF bằng Aspose.PDF cho .NET. Nâng cao quy trình làm việc tài liệu của bạn với các trường động, nút gửi và nhiều hơn nữa.

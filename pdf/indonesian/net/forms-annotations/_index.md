@@ -230,8 +230,6 @@ Pelajari cara menyesuaikan font di bidang formulir PDF menggunakan Aspose.PDF un
 ### [Kuasai Anotasi PDF dengan Aspose.PDF .NET: Panduan Lengkap](./aspose-pdf-net-mastering-annotations/)
 Pelajari cara memuat, mengakses, dan memanipulasi anotasi PDF secara efisien menggunakan Aspose.PDF for .NET. Ideal untuk pengembang yang bekerja pada sistem manajemen dokumen.
 
-### [Kuasai Manipulasi Bidang PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap untuk Pengembang](./aspose-pdf-net-mastering-field-manipulation-guide/)
-Pelajari cara mengotomatiskan pembacaan, penambahan, modifikasi, dan penghapusan kolom dalam PDF menggunakan Aspose.PDF for .NET. Sempurna bagi pengembang yang ingin menyederhanakan alur kerja dokumen.
 
 ### [Kuasai Manipulasi Formulir PDF dengan Aspose.PDF untuk .NET](./master-aspose-pdf-dotnet-form-manipulation/)
 Pelajari cara mengelola dan memanipulasi formulir PDF secara efisien menggunakan Aspose.PDF untuk .NET. Tingkatkan alur kerja dokumen Anda dengan kolom dinamis, tombol kirim, dan banyak lagi.

@@ -230,8 +230,6 @@ Lär dig hur du anpassar teckensnitt i PDF-formulärfält med Aspose.PDF för .N
 ### [Bemästra PDF-annoteringar med Aspose.PDF .NET: En omfattande guide](./aspose-pdf-net-mastering-annotations/)
 Lär dig hur du effektivt laddar, öppnar och manipulerar PDF-anteckningar med Aspose.PDF för .NET. Perfekt för utvecklare som arbetar med dokumenthanteringssystem.
 
-### [Bemästra PDF-fältmanipulation med Aspose.PDF för .NET: En omfattande guide för utvecklare](./aspose-pdf-net-mastering-field-manipulation-guide/)
-Lär dig automatisera läsning, tillägg, ändring och borttagning av fält i PDF-filer med Aspose.PDF för .NET. Perfekt för utvecklare som vill effektivisera dokumentarbetsflöden.
 
 ### [Behärska PDF-formulärmanipulation med Aspose.PDF för .NET](./master-aspose-pdf-dotnet-form-manipulation/)
 Lär dig hur du effektivt hanterar och manipulerar PDF-formulär med Aspose.PDF för .NET. Förbättra dina dokumentarbetsflöden med dynamiska fält, skicka-knappar och mer.

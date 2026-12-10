@@ -230,8 +230,6 @@ Aspose.PDF Net 程式碼教學
 ### [使用 Aspose.PDF .NET 掌握 PDF 註解：綜合指南](./aspose-pdf-net-mastering-annotations/)
 了解如何使用 Aspose.PDF for .NET 有效率地載入、存取和操作 PDF 註解。非常適合從事文件管理系統的開發人員。
 
-### [使用 Aspose.PDF for .NET 掌握 PDF 欄位操作：開發人員綜合指南](./aspose-pdf-net-mastering-field-manipulation-guide/)
-學習使用 Aspose.PDF for .NET 自動讀取、新增、修改和刪除 PDF 中的欄位。非常適合希望簡化文件工作流程的開發人員。
 
 ### [使用 Aspose.PDF for .NET 掌握 PDF 表單操作](./master-aspose-pdf-dotnet-form-manipulation/)
 了解如何使用 Aspose.PDF for .NET 有效地管理和操作 PDF 表單。使用動態欄位、提交按鈕等增強您的文件工作流程。

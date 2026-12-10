@@ -230,8 +230,6 @@ Aspose.PDF for .NET을 사용하여 PDF 문서에 각주를 추가, 사용자 �
 ### [Aspose.PDF .NET을 사용한 PDF 주석 마스터하기: 포괄적인 가이드](./aspose-pdf-net-mastering-annotations/)
 Aspose.PDF for .NET을 사용하여 PDF 주석을 효율적으로 로드, 액세스 및 조작하는 방법을 알아보세요. 문서 관리 시스템 개발에 적합한 도구입니다.
 
-### [Aspose.PDF for .NET을 사용한 PDF 필드 조작 마스터하기: 개발자를 위한 종합 가이드](./aspose-pdf-net-mastering-field-manipulation-guide/)
-Aspose.PDF for .NET을 사용하여 PDF의 필드 읽기, 추가, 수정 및 삭제를 자동화하는 방법을 알아보세요. 문서 워크플로를 간소화하려는 개발자에게 적합합니다.
 
 ### [Aspose.PDF for .NET을 사용한 PDF 양식 조작 마스터하기](./master-aspose-pdf-dotnet-form-manipulation/)
 Aspose.PDF for .NET을 사용하여 PDF 양식을 효율적으로 관리하고 조작하는 방법을 알아보세요. 동적 필드, 제출 버튼 등을 사용하여 문서 워크플로를 개선하세요.

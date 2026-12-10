@@ -230,8 +230,6 @@ Tanulja meg, hogyan szabhatja testre a betűtípusokat a PDF űrlapmezőkben az 
 ### [PDF-jegyzetek készítésének mesteri lépései az Aspose.PDF .NET segítségével: Átfogó útmutató](./aspose-pdf-net-mastering-annotations/)
 Tanulja meg, hogyan tölthet be hatékonyan, férhet hozzá és kezelhet PDF-jegyzeteket az Aspose.PDF for .NET segítségével. Ideális dokumentumkezelő rendszerekkel dolgozó fejlesztők számára.
 
-### [PDF mezőmanipuláció mesterfokon az Aspose.PDF for .NET segítségével: Átfogó útmutató fejlesztőknek](./aspose-pdf-net-mastering-field-manipulation-guide/)
-Tanulja meg, hogyan automatizálhatja a PDF-ek mezőinek olvasását, hozzáadását, módosítását és törlését az Aspose.PDF for .NET segítségével. Tökéletes megoldás azoknak a fejlesztőknek, akik egyszerűsíteni szeretnék a dokumentumokkal kapcsolatos munkafolyamatokat.
 
 ### [PDF űrlapkezelés mesterfokon az Aspose.PDF for .NET használatával](./master-aspose-pdf-dotnet-form-manipulation/)
 Ismerje meg, hogyan kezelheti és manipulálhatja hatékonyan a PDF űrlapokat az Aspose.PDF for .NET segítségével. Javítsa dokumentum-munkafolyamatait dinamikus mezőkkel, beküldés gombokkal és egyebekkel.

@@ -230,8 +230,6 @@ Leer hoe u lettertypen in PDF-formuliervelden kunt aanpassen met Aspose.PDF voor
 ### [PDF-annotaties maken met Aspose.PDF .NET: een uitgebreide handleiding](./aspose-pdf-net-mastering-annotations/)
 Leer hoe u PDF-annotaties efficiënt kunt laden, openen en bewerken met Aspose.PDF voor .NET. Ideaal voor ontwikkelaars die werken met documentbeheersystemen.
 
-### [Beheers PDF-veldmanipulatie met Aspose.PDF voor .NET: een uitgebreide handleiding voor ontwikkelaars](./aspose-pdf-net-mastering-field-manipulation-guide/)
-Leer hoe u velden in PDF's automatisch kunt lezen, toevoegen, wijzigen en verwijderen met Aspose.PDF voor .NET. Ideaal voor ontwikkelaars die hun documentworkflows willen stroomlijnen.
 
 ### [Beheers PDF-formuliermanipulatie met Aspose.PDF voor .NET](./master-aspose-pdf-dotnet-form-manipulation/)
 Leer hoe u PDF-formulieren efficiënt kunt beheren en bewerken met Aspose.PDF voor .NET. Verbeter uw documentworkflows met dynamische velden, verzendknoppen en meer.

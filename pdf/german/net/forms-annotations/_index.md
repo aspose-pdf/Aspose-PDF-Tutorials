@@ -230,8 +230,6 @@ Erfahren Sie in dieser ausführlichen Anleitung, wie Sie Schriftarten in PDF-For
 ### [PDF-Anmerkungen mit Aspose.PDF .NET meistern: Ein umfassender Leitfaden](./aspose-pdf-net-mastering-annotations/)
 Erfahren Sie, wie Sie PDF-Anmerkungen mit Aspose.PDF für .NET effizient laden, abrufen und bearbeiten. Ideal für Entwickler, die an Dokumentenmanagementsystemen arbeiten.
 
-### [Meistern Sie die PDF-Feldmanipulation mit Aspose.PDF für .NET: Ein umfassender Leitfaden für Entwickler](./aspose-pdf-net-mastering-field-manipulation-guide/)
-Erfahren Sie, wie Sie das Lesen, Hinzufügen, Ändern und Löschen von Feldern in PDFs mit Aspose.PDF für .NET automatisieren. Perfekt für Entwickler, die Dokumenten-Workflows optimieren möchten.
 
 ### [Meistern Sie die PDF-Formularmanipulation mit Aspose.PDF für .NET](./master-aspose-pdf-net-form-manipulation/)
 Erfahren Sie, wie Sie PDF-Formulare mit Aspose.PDF für .NET effizient verwalten und bearbeiten. Optimieren Sie Ihre Dokumenten-Workflows mit dynamischen Feldern, Senden-Buttons und mehr.

@@ -230,8 +230,6 @@ Bu ayrıntılı kılavuzla Aspose.PDF for .NET'i kullanarak PDF form alanlarınd
 ### [Aspose.PDF .NET ile PDF Açıklamalarında Ustalaşın: Kapsamlı Bir Kılavuz](./aspose-pdf-net-mastering-annotations/)
 Aspose.PDF for .NET kullanarak PDF açıklamalarını nasıl verimli bir şekilde yükleyeceğinizi, erişeceğinizi ve düzenleyeceğinizi öğrenin. Belge yönetim sistemleri üzerinde çalışan geliştiriciler için idealdir.
 
-### [.NET için Aspose.PDF ile PDF Alan Manipülasyonunda Ustalaşın: Geliştiricinin Kapsamlı Rehberi](./aspose-pdf-net-mastering-field-manipulation-guide/)
-Aspose.PDF for .NET kullanarak PDF'lerdeki alanları okumayı, eklemeyi, değiştirmeyi ve silmeyi otomatikleştirmeyi öğrenin. Belge iş akışlarını kolaylaştırmak isteyen geliştiriciler için mükemmeldir.
 
 ### [.NET için Aspose.PDF'yi Kullanarak PDF Form Manipülasyonunda Ustalaşın](./master-aspose-pdf-dotnet-form-manipulation/)
 Aspose.PDF for .NET kullanarak PDF formlarını nasıl etkili bir şekilde yöneteceğinizi ve düzenleyeceğinizi öğrenin. Dinamik alanlar, gönder düğmeleri ve daha fazlasıyla belge iş akışlarınızı geliştirin.

@@ -230,8 +230,6 @@ Aprenda a personalizar fuentes en campos de formulario PDF usando Aspose.PDF par
 ### [Domine las anotaciones en PDF con Aspose.PDF .NET: una guía completa](./aspose-pdf-net-mastering-annotations/)
 Aprenda a cargar, acceder y manipular anotaciones PDF de forma eficiente con Aspose.PDF para .NET. Ideal para desarrolladores que trabajan con sistemas de gestión documental.
 
-### [Domine la manipulación de campos PDF con Aspose.PDF para .NET: una guía completa para desarrolladores](./aspose-pdf-net-mastering-field-manipulation-guide/)
-Aprenda a automatizar la lectura, adición, modificación y eliminación de campos en archivos PDF con Aspose.PDF para .NET. Ideal para desarrolladores que buscan optimizar sus flujos de trabajo con documentos.
 
 ### [Domine la manipulación de formularios PDF con Aspose.PDF para .NET](./master-aspose-pdf-dotnet-form-manipulation/)
 Aprenda a gestionar y manipular formularios PDF de forma eficiente con Aspose.PDF para .NET. Mejore sus flujos de trabajo con campos dinámicos, botones de envío y mucho más.

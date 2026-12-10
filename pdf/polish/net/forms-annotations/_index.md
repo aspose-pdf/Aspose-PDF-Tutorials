@@ -233,8 +233,6 @@ Dowiedz się, jak dostosować czcionki w polach formularzy PDF za pomocą Aspose
 ### [Opanuj adnotacje PDF za pomocą Aspose.PDF .NET: kompleksowy przewodnik](./aspose-pdf-net-mastering-annotations/)
 Dowiedz się, jak skutecznie ładować, uzyskiwać dostęp i manipulować adnotacjami PDF przy użyciu Aspose.PDF dla .NET. Idealne dla programistów pracujących nad systemami zarządzania dokumentami.
 
-### [Opanuj manipulację polami PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik dla programistów](./aspose-pdf-net-mastering-field-manipulation-guide/)
-Naucz się automatyzować odczytywanie, dodawanie, modyfikowanie i usuwanie pól w plikach PDF za pomocą Aspose.PDF dla .NET. Idealne dla programistów, którzy chcą usprawnić przepływy pracy nad dokumentami.
 
 ### [Opanuj manipulację formularzem PDF za pomocą Aspose.PDF dla .NET](./master-aspose-pdf-dotnet-form-manipulation/)
 Dowiedz się, jak skutecznie zarządzać formularzami PDF i manipulować nimi za pomocą Aspose.PDF dla .NET. Ulepsz przepływy pracy nad dokumentami za pomocą pól dynamicznych, przycisków przesyłania i nie tylko.
