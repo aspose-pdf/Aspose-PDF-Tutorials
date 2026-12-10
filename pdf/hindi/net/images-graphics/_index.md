@@ -17,7 +17,6 @@
 
 ## उपलब्ध ट्यूटोरियल
 
-### [How to add transparency to PDF in C# with Aspose.PDF](./how-to-add-transparency-to-pdf-in-c-with-aspose-pdf/)
 
 ### [C# में Aspose.PDF के साथ PDF पारदर्शिता कैसे बदलें](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 

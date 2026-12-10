@@ -209,8 +209,6 @@
 ### [Как добавить прозрачность в PDF с помощью Aspose.PDF в C# – пошаговое руководство](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 Узнайте, как применять прозрачность к элементам PDF с помощью Aspose.PDF в C#, следуя пошаговым инструкциям.
 
-### [Как добавить прозрачность в PDF в C# с Aspose.PDF](./how-to-add-transparency-to-pdf-in-c-with-aspose-pdf/)
-Узнайте, как добавить прозрачность в PDF‑документы с помощью Aspose.PDF в C#.
 
 ### [Как добавить прозрачность в PDF и нарисовать прямоугольник в PDF с помощью Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 Узнайте, как добавить прозрачность в PDF и нарисовать прямоугольник с помощью Aspose.PDF.
@@ -280,8 +278,6 @@
 ### [Как добавить прозрачность в PDF с помощью Aspose.PDF в C# – пошаговое руководство](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 Узнайте, как применять прозрачность к элементам PDF с помощью Aspose.PDF в C#, следуя пошаговым инструкциям.
 
-### [Как добавить прозрачность в PDF в C# с Aspose.PDF](./how-to-add-transparency-to-pdf-in-c-with-aspose-pdf/)
-Узнайте, как добавить прозрачность в PDF‑документы с помощью Aspose.PDF в C#.
 
 ### [Как добавить прозрачность в PDF и нарисовать прямоугольник в PDF с помощью Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 Узнайте, как добавить прозрачность в PDF и нарисовать прямоугольник с помощью Aspose.PDF.

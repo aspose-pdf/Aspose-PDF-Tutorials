@@ -26,7 +26,6 @@ Kapsamlı Aspose.PDF .NET eğitimlerimizi kullanarak PDF belgelerini görsel ö�
 
 ### [Aspose.PDF ile PDF şeffaflığını C#'ta nasıl değiştirirsiniz](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 
-### [C# ile Aspose.PDF kullanarak PDF'ye şeffaflık ekleme](./how-to-add-transparency-to-pdf-in-c-with-aspose-pdf/)
 
 ### [.NET için Aspose.PDF'yi Kullanarak PDF'lere Resim Damgaları Ekleme: Adım Adım Kılavuz](./add-image-stamp-to-pdf-aspose-dotnet/)
 Aspose.PDF for .NET kullanarak logolar gibi resim damgalarını bir PDF'in her sayfasına sorunsuz bir şekilde nasıl ekleyeceğinizi öğrenin. Belgelerinizi profesyonel markalama ile geliştirin.

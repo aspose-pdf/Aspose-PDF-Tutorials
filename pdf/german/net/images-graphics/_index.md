@@ -17,7 +17,6 @@ Entdecken Sie, wie Sie PDF-Dokumente mit visuellen Elementen aufwerten – mit u
 
 ## Verfügbare Tutorials
 
-### [How to add transparency to PDF in C# with Aspose.PDF](./how-to-add-transparency-to-pdf-in-c-with-aspose-pdf/)
 
 ### [Wie man die Transparenz von PDFs mit Aspose.PDF in C# ändert](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 

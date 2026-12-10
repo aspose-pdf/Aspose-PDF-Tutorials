@@ -17,7 +17,6 @@
 
 ## 사용 가능한 튜토리얼
 
-### [How to add transparency to PDF in C# with Aspose.PDF](./how-to-add-transparency-to-pdf-in-c-with-aspose-pdf/)
 
 ### [C#에서 Aspose.PDF를 사용하여 PDF 투명도 변경하는 방법](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 

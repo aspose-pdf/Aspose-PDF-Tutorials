@@ -17,7 +17,6 @@ Odkryj, jak wzbogacić dokumenty PDF o elementy wizualne, korzystając z naszych
 
 ## Dostępne samouczki
 
-### [How to add transparency to PDF in C# with Aspose.PDF](./how-to-add-transparency-to-pdf-in-c-with-aspose-pdf/)
 
 ### [Jak zmienić przezroczystość PDF przy użyciu Aspose.PDF w C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 
