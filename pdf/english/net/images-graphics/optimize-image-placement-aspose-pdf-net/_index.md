@@ -22,7 +22,7 @@ keywords:
 
 ## Introduction
 
-Are you struggling to manage image placements effectively within your PDF documents using .NET? Discover the power of Aspose.PDF for .NET, a robust library designed to streamline and optimize how images are handled in your PDF files. This guide will walk you through implementing precise image placement optimizations with Aspose.PDF for .NET, empowering you to enhance document quality and efficiency.
+Are you struggling to manage image placements effectively within your PDF documents using .NET? This guide will walk you through implementing precise image placement optimizations with Aspose.PDF for .NET, empowering you to enhance document quality and efficiency.
 
 ### What You'll Learn:
 - Setting up and installing Aspose.PDF for .NET
@@ -36,7 +36,6 @@ Transitioning smoothly into prerequisites, let's ensure you have everything need
 
 Before we start, make sure you're equipped with the following:
 
-- **Libraries and Versions**: Aspose.PDF for .NET library. Ensure your project is compatible with .NET Framework or .NET Core as applicable.
 - **Environment Setup Requirements**: A development environment like Visual Studio to run C# code.
 - **Knowledge Prerequisites**: Basic understanding of C#, PDF manipulation, and familiarity with image processing.
 
@@ -62,7 +61,6 @@ To fully utilize Aspose.PDF, you'll need a license. Start with a free trial to e
 
 - **Free Trial**: Download from [Aspose's Free Trials](https://releases.aspose.com/pdf/net/).
 - **Temporary License**: Obtain a temporary license for extended evaluation via [Aspose’s Licensing Page](https://purchase.aspose.com/temporary-license/).
-- **Purchase**: Consider purchasing if you find the library indispensable. Visit [Aspose Purchase](https://purchase.aspose.com/buy) for more details.
 
 #### Basic Initialization and Setup
 
@@ -89,7 +87,7 @@ This section focuses on extracting images from a PDF page and analyzing their pr
 
 ```csharp
 // Define your data directory.
-string dataDir = RunExamples.GetDataDir_AsposePdf_Images();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 // Load the source document.
 Document doc = new Aspose.Pdf.Document(dataDir + "ImagePlacement.pdf");
@@ -172,8 +170,6 @@ Explore further by integrating Aspose.PDF functionalities into larger projects o
 2. **How do I install Aspose.PDF for .NET using Visual Studio?**
    - Use NuGet Package Manager to search and install "Aspose.PDF."
 
-3. **Can I use this library with .NET Core projects?**
-   - Yes, Aspose.PDF supports both .NET Framework and .NET Core.
 
 4. **What are the licensing options for Aspose.PDF?**
    - Options include a free trial, temporary license, or purchasing a full license.
