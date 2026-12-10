@@ -34,7 +34,7 @@ Ready to streamline your PDF manipulation tasks? Let's begin by setting up the n
 ## Prerequisites
 
 To follow this guide, ensure you have:
-- **Aspose.PDF for .NET** library (version 21.6 or later)
+- **Aspose.PDF for .NET** library (the latest version)
 - A .NET development environment (Visual Studio recommended)
 - Basic knowledge of C# programming and PDF document structure
 
@@ -115,10 +115,10 @@ pdfDocument.Save(dataDir);
 To remove all images from a specific page:
 
 ```csharp
-// Loop through each image in the page's resources and delete them.
-foreach (var img in pdfDocument.Pages[1].Resources.Images)
+var images = pdfDocument.Pages[1].Resources.Images;
+for (int i = images.Count; i >= 1; i--)
 {
-    pdfDocument.Pages[1].Resources.Images.Delete(img.Index);
+    images.Delete(i);
 }
 ```
 
@@ -134,7 +134,6 @@ Deleting images from PDFs can be useful in scenarios such as:
 When working with large PDF files, consider these tips:
 - Optimize memory usage by disposing of objects no longer needed.
 - Process PDFs on a 64-bit system if dealing with extensive data to leverage more memory.
-- Utilize Aspose.PDF's efficient resource management features for optimal performance.
 
 ## Conclusion
 
@@ -147,8 +146,6 @@ Next steps include exploring more advanced document editing capabilities and int
 **1. How do I delete all images from a PDF using Aspose.PDF for .NET?**
    - Use a loop through the `Resources.Images` collection on each page, calling the `Delete` method.
 
-**2. What are some common issues when deleting images with Aspose.PDF for .NET?**
-   - Ensure you have the correct page and image index; otherwise, exceptions might occur.
 
 **3. Can I use Aspose.PDF to edit other elements in a PDF document?**
    - Yes! It supports text extraction, addition of watermarks, and more.
