@@ -39,7 +39,7 @@ To follow along, you'll need:
 
 ### Required Libraries and Versions
 - Aspose.PDF for .NET: Latest version available on NuGet
-- .NET Framework 4.6.1 or later, or .NET Core 2.0 or later
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 
 ### Environment Setup Requirements
 Ensure your development environment is ready to handle PDF manipulation tasks using .NET. You’ll need access to a system where you can install packages and run code examples provided.
@@ -71,7 +71,7 @@ You can start with a free trial to explore Aspose.PDF’s features. For continue
 To get started, create an instance of `PdfContentEditor` which will be used to manipulate your PDF files:
 ```csharp
 using Aspose.Pdf.Facades;
-PfContentEditor contentEditor = new PdfContentEditor();
+PdfContentEditor contentEditor = new PdfContentEditor();
 ```
 
 ## Implementation Guide
@@ -105,11 +105,11 @@ After modifying the document, save it to a specified output directory.
 contentEditor.Save("YOUR_OUTPUT_DIRECTORY/DeleteAllImages_out.pdf"); // Specify output directory
 ```
 
-### Bind and Unbind a PDF Document
+### Bind and Close a PDF Document
 Understanding how to properly open and close your documents is crucial for efficient resource management.
 
 #### Overview
-Binding refers to opening a PDF file for processing, while unbinding ensures the document is closed after operations are completed.
+Binding refers to opening a PDF file for processing, while closing ensures the document is released after operations are completed.
 
 **1. Initialize PdfContentEditor:**
 Create an object for handling the PDF content.
@@ -125,11 +125,11 @@ Open your document by binding it with a specified path.
 contentEditor.BindPdf("YOUR_DOCUMENT_DIRECTORY/YourDocument.pdf"); // Specify input PDF path
 ```
 
-**3. Unbind (close) the PDF document:**
-After completing operations, unbind to release resources.
+**3. Close the PDF document:**
+After completing operations, close to release resources.
 ```csharp
 // Close the PDF document after processing
-contentEditor.UnbindPdf();
+contentEditor.Close();
 ```
 
 ## Practical Applications
@@ -142,7 +142,6 @@ Aspose.PDF can be integrated with other systems to automate document processing 
 
 ## Performance Considerations
 To ensure optimal performance when using Aspose.PDF:
-- **Optimize Memory Usage**: Always unbind your PDF files after processing to free up resources.
 - **Handle Large Files Efficiently**: Process documents in chunks if applicable and consider asynchronous operations for large-scale tasks.
 - **Use Latest Version**: Ensure you're working with the latest library version for improved features and bug fixes.
 
@@ -157,20 +156,17 @@ Feel free to dive deeper into the [Aspose.PDF documentation](https://reference.a
 
 ## FAQ Section
 
-**1. Can I remove only specific images from a PDF using Aspose.PDF?**
-Yes, you can use methods like `DeleteImage(int imageIndex)` to target specific images by their index within the document.
+**1. Can I remove only specific images from a PDF using Aspose.PDF?**  
+Yes, you can use `DeleteImage(int pageNumber, int[] indexes)` to target specific images on a given page, or `DeleteImage()` to remove all images from the document.
 
-**2. Is it possible to batch process multiple PDFs with this library?**
+**2. Is it possible to batch process multiple PDFs with this library?**  
 Certainly! Iterate over a collection of file paths and apply the deletion method in a loop for batch processing.
 
-**3. How does Aspose.PDF handle large documents?**
+**3. How does Aspose.PDF handle large documents?**  
 For large files, consider breaking them into smaller sections or use asynchronous operations if available.
 
-**4. What are some common issues faced when deleting images from PDFs?**
+**4. What are some common issues faced when deleting images from PDFs?**  
 Common challenges include file locking errors and ensuring all resources are properly released after editing.
-
-**5. Can I integrate Aspose.PDF with cloud services?**
-Yes, Aspose.PDF offers cloud-based APIs that allow integration with various cloud platforms for document processing tasks.
 
 ## Resources
 - **Documentation**: [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net/)
