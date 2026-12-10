@@ -34,8 +34,8 @@ Ready to enhance your PDFs with custom footers? Let’s get started!
 ## Prerequisites
 
 Before you begin, make sure you have the following:
-- **Required Libraries**: Aspose.PDF for .NET library version 21.10 or later.
-- **Environment Setup**: A development environment running .NET Core (version 3.1 or later) or .NET Framework (version 4.6.1 or later).
+- **Required Libraries**: Aspose.PDF for .NET library the latest version.
+- **Environment Setup**: A .NET development environment (Visual Studio or the `dotnet` CLI).
 - **Knowledge Prerequisites**: Basic understanding of C# and familiarity with file handling in a .NET application.
 
 ## Setting Up Aspose.PDF for .NET
@@ -85,7 +85,7 @@ The `PdfFileStamp` class provides methods to add stamps, including image footers
 Bind your target PDF document to the `PdfFileStamp` object:
 ```csharp
 // Define path to the documents directory
-string dataDir = RunExamples.GetDataDir_AsposePdfFacades_StampsWatermarks();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 // Bind PDF document
 fileStamp.BindPdf(dataDir + "AddImage-Footer.pdf");
@@ -135,9 +135,6 @@ fileStamp.Close();
 
 ## Performance Considerations
 
-- **Optimize Image Size**: Using smaller image files reduces memory usage, speeding up processing times.
-- **Batch Processing**: Process multiple documents in batches to manage resource allocation effectively.
-- **Garbage Collection**: Utilize .NET's garbage collection to free unused resources post-processing by calling `GC.Collect()`.
 
 ## Conclusion
 
@@ -154,16 +151,7 @@ Ready to start enhancing your PDFs? Give it a try today!
 1. **What is Aspose.PDF for .NET?**
    Aspose.PDF for .NET is a library that allows developers to create, manipulate, and convert PDF documents programmatically in C#.
 
-2. **Can I use this solution with other image formats?**
-   Yes, Aspose.PDF supports various image formats including JPEG, PNG, BMP, and GIF.
-
-3. **How do I handle large PDF files?**
-   Process the document in chunks or utilize memory-efficient methods to manage large files without overwhelming system resources.
-
-4. **Is it possible to add footers only to specific pages?**
-   Yes, you can specify particular page numbers when adding the footer using additional parameters.
-
-5. **Where can I find more documentation on Aspose.PDF for .NET?**
+3. **Where can I find more documentation on Aspose.PDF for .NET?**
    Visit [Aspose Documentation](https://reference.aspose.com/pdf/net/) for comprehensive guides and API references.
 
 ## Resources
