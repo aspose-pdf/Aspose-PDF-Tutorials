@@ -123,7 +123,7 @@ pdfPage.Annotations.Add(ia);
 #### Saving Your Document
 Finally, save your document to a specified directory:
 ```csharp
-string dataDir = RunExamples.GetDataDir_AsposePdf_Annotations();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 dataDir += "AddInkAnnotation_out.pdf";
 doc.Save(dataDir);
 
