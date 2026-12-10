@@ -77,8 +77,6 @@ Apprenez à dessiner un rectangle dans un PDF en C# avec Aspose.PDF .NET grâce 
 Apprenez à insérer et personnaliser des formes vectorielles dans vos documents PDF en C# avec Aspose.PDF grâce à ce guide détaillé.
 ### [Comment ajouter de la transparence à un PDF et dessiner un rectangle sur un PDF avec Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 Apprenez à ajouter de la transparence et à dessiner un rectangle dans un PDF avec Aspose.PDF.
-### [Définir l'opacité d'un PDF en C# avec Aspose.PDF – guide complet](./set-pdf-opacity-in-c-with-aspose-pdf-complete-guide/)
-Apprenez à ajuster l'opacité des pages PDF en C# avec Aspose.PDF grâce à ce guide complet pas à pas.
 ### [Comment ajouter de la transparence aux fichiers PDF à l'aide d'Aspose.PDF pour .NET](./how-to-add-transparency-to-pdf-files-using-aspose-pdf-for-ne/)
 Apprenez à appliquer la transparence aux éléments PDF avec Aspose.PDF pour .NET grâce à ce guide étape par étape.
 

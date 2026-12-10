@@ -71,8 +71,6 @@ Leer hoe u transparantie-effecten op PDF‑pagina's toepast met Aspose.PDF voor 
 Leer hoe u met Aspose.PDF voor .NET vormen toevoegt aan PDF‑documenten met C#, inclusief codevoorbeelden en tips voor positionering.
 ### [Hoe grafische status toe te voegen aan PDF en transparantie te regelen met Aspose.PDF: een stapsgewijze handleiding](./how-to-add-graphics-state-pdf-and-control-transparency-with/)
 Leer hoe u de graphics state van een PDF kunt manipuleren en transparantie-instellingen kunt beheren met Aspose.PDF voor .NET.
-### [PDF-opaciteit instellen in C# met Aspose.PDF – volledige handleiding](./set-pdf-opacity-in-c-with-aspose-pdf-complete-guide/)
-Leer hoe u de doorzichtigheid van PDF-pagina's of elementen kunt aanpassen met Aspose.PDF voor .NET in C#.
 ### [Transparantie toevoegen aan PDF-bestanden met Aspose.PDF voor .NET](./how-to-add-transparency-to-pdf-files-using-aspose-pdf-for-ne/)
 Een codetutorial voor Aspose.PDF Net
 
