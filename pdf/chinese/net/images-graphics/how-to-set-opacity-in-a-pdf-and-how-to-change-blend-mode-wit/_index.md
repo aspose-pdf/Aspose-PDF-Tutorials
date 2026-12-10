@@ -268,7 +268,6 @@ PDF updated successfully – opacity set and blend mode changed.
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方案，每篇资源均提供完整可运行的代码示例和逐步说明。
 
 - [如何使用 Aspose.PDF 更改 PDF 不透明度 – 完整指南](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-change-opacity-in-pdf-with-aspose-pdf-complete-guide/)
-- [如何在 .NET 中使用 Aspose.Pdf 更改 PDF 不透明度](/pdf/english/net/images-graphics/how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
 - [如何在 C# 中使用 Aspose.Pdf 更改 PDF 透明度](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-using-aspose-pdf-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

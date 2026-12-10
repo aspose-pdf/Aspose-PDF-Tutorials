@@ -86,7 +86,6 @@ Aspose.PDF का उपयोग करके PDF में पारदर्�
 ### [Aspose.Pdf का उपयोग करके PDF में पारदर्शिता कैसे सेट करें](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 Aspose.Pdf का उपयोग करके PDF में पारदर्शिता सेट करने की चरण‑दर‑गाइड।
 
-### [.NET के लिए Aspose.PDF का उपयोग करके PDF में अपारदर्शिता बदलें: एक चरण‑दर‑स्तर मार्गदर्शिका](./how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
 
 ### [.NET के लिए Aspose.PDF के साथ कुशल PDF छवि पहचान](./master-image-identification-aspose-pdf-net/)
 .NET के लिए Aspose.PDF का उपयोग करके PDF में ग्रेस्केल और RGB छवियों की पहचान करना सीखें। यह ट्यूटोरियल इंस्टॉलेशन, इमेज एक्सट्रैक्शन और प्रदर्शन युक्तियों को कवर करता है।

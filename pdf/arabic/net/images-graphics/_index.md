@@ -175,8 +175,6 @@
 تعرّف على كيفية استبدال الصور بكفاءة في مستندات PDF باستخدام Aspose.PDF .NET. حسّن تحديثات مستنداتك باستخدام هذا الدليل الشامل للمطورين.
 ### [كيفية تعيين حجم الصورة في ملف PDF باستخدام Aspose.PDF لـ .NET](./set-image-size-pdf-aspose-dotnet/)
 تعرف على كيفية ضبط أحجام الصور في ملفات PDF باستخدام Aspose.PDF .NET، وهو مثالي لإنشاء المستندات والعروض التقديمية الاحترافية.
-### [كيفية تغيير الشفافية في ملف PDF باستخدام Aspose.Pdf لـ .NET](./how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
-تعرّف على كيفية تعديل شفافية العناصر في ملفات PDF باستخدام Aspose.Pdf .NET خطوة بخطوة.
 ### [إضافة حالة الرسومات إلى ملف PDF باستخدام Aspose.PDF في C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 
 ### [كيفية إنشاء حالة رسومات PDF في C# باستخدام Aspose.Pdf](./how-to-create-pdf-graphics-state-in-c-with-aspose-pdf/)

@@ -66,8 +66,6 @@ Tanuld meg, hogyan adhatsz hozzá alakzatot PDF dokumentumokhoz Aspose.PDF for .
 ### [Átlátszóság hozzáadása PDF fájlokhoz az Aspose.PDF for .NET segítségével](./how-to-add-transparency-to-pdf-files-using-aspose-pdf-for-ne/)
 Tanuld meg, hogyan adhat hozzá átlátszóságot PDF fájlokhoz az Aspose.PDF for .NET segítségével.
 
-### [Átlátszóság módosítása PDF-ben az Aspose.Pdf for .NET használatával](./how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
-Tanulja meg, hogyan állíthatod be a PDF elemek átlátszóságát az Aspose.Pdf for .NET segítségével C#-ban.
 
 ### [Hogyan módosítsuk a PDF átlátszóságát az Aspose.PDF segítségével C#-ban](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 Tanulja meg, hogyan állíthatja be a PDF átlátszóságát C#-ban az Aspose.PDF segítségével.

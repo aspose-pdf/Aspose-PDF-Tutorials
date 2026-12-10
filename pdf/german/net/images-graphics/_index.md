@@ -151,8 +151,6 @@ Erfahren Sie, wie Sie Ihre PDF‑Dokumente verbessern, indem Sie mit Aspose.PDF 
 
 ### [Rechteck zu PDF mit C# hinzufügen – Vollständiger Aspose PDF Leitfaden](./add-rectangle-to-pdf-with-c-full-aspose-pdf-guide/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET in C# ein Rechteck zu einem PDF hinzufügen und anpassen.
-### [Wie Sie die Deckkraft in einem PDF mit Aspose.Pdf für .NET ändern](./how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
-Erfahren Sie, wie Sie mit Aspose.Pdf für .NET die Deckkraft von Elementen in PDFs anpassen.
 
 ### [Wie man die Deckkraft in einem PDF festlegt und den Mischmodus mit Aspose.Pdf ändert](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 

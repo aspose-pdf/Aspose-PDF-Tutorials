@@ -274,7 +274,6 @@ Boldog kódolást, és élvezd, hogy PDF-jeid vizuálisan dinamikusabbak lesznek
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Hogyan változtassuk meg az átlátszóságot PDF-ben az Aspose.PDF‑el – Teljes útmutató](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-change-opacity-in-pdf-with-aspose-pdf-complete-guide/)
-- [Hogyan változtassuk meg az átlátszóságot PDF-ben az Aspose.Pdf for .NET‑el](/pdf/english/net/images-graphics/how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
 - [Hogyan változtassuk meg a PDF átlátszóságát Aspose.Pdf használatával C#‑ban](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-using-aspose-pdf-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

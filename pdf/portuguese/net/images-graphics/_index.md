@@ -82,14 +82,10 @@ Aprenda a aplicar efeitos de transparência em PDFs com Aspose.PDF para .NET, me
 
 ### [Como adicionar transparência a PDFs e desenhar um retângulo em PDF usando Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 Aprenda a aplicar transparência e desenhar retângulos em documentos PDF usando Aspose.PDF para .NET.
-### [Como mudar a opacidade em um PDF usando Aspose.PDF para .NET](./how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
-Aprenda a alterar a opacidade de elementos em PDFs com Aspose.PDF para .NET. Guia passo a passo para aplicar transparência a imagens e objetos.
 
 ### [Como adicionar forma a PDF usando Aspose.PDF em C# – Guia passo a passo](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Aprenda a inserir formas geométricas em documentos PDF com Aspose.PDF para .NET usando C# passo a passo.
 
-### [Como mudar a opacidade em um PDF usando Aspose.PDF para .NET](./how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
-Aprenda a alterar a opacidade de elementos em PDFs com Aspose.PDF para .NET. Guia passo a passo para aplicar transparência a imagens e objetos.
 
 ### [Como alterar a transparência de PDF com Aspose.PDF em C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 
@@ -169,8 +165,6 @@ Aprenda a validar arquivos PDF e inserir retângulos usando Aspose.PDF para .NET
 Aprenda a adicionar retângulos a documentos PDF usando C# e Aspose.PDF com este guia completo passo a passo.
 ### [Como adicionar transparência a PDFs e desenhar um retângulo em PDF usando Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 Aprenda a aplicar transparência e desenhar retângulos em documentos PDF usando Aspose.PDF para .NET.
-### [Como mudar a opacidade em um PDF usando Aspose.PDF para .NET](./how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
-Aprenda a alterar a opacidade de elementos em PDFs com Aspose.PDF para .NET. Guia passo a passo para aplicar transparência a imagens e objetos.
 
 ### [Como adicionar retângulo a PDF com Aspose.PDF em C#](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
 
@@ -243,7 +237,6 @@ Aprenda a criar e aplicar um ExtGState personalizado em PDFs usando Aspose.PDF p
 
 ### [How to add transparency to PDF and draw a rectangle on PDF using Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 
-### [How to change opacity in a PDF with Aspose.PDF for .NET](./how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
 
 ### [How to add shape to PDF with Aspose.Pdf in C# – step by step guide](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 
@@ -253,7 +246,6 @@ Aprenda a criar e aplicar um ExtGState personalizado em PDFs usando Aspose.PDF p
 
 ### [How to add transparency to PDF and draw a rectangle on PDF using Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 
-### [How to change opacity in a PDF with Aspose.PDF for .NET](./how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
 
 ### [How to add rectangle to PDF with Aspose-PDF – Complete Programming Guide](./add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/)
 
