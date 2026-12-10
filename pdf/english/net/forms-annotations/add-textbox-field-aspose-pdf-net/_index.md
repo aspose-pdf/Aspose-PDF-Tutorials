@@ -76,7 +76,7 @@ TextBox fields allow users to input data directly, facilitating form submissions
 Load an existing PDF file using Aspose.PDF:
 ```csharp
 // The path to the documents directory.
-string dataDir = RunExamples.GetDataDir_AsposePdf_Forms();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 // Open document
 Document pdfDocument = new Document(dataDir + "TextField.pdf");
