@@ -51,8 +51,6 @@ Lär dig hur du lägger till en rektangel i en PDF med C# i en steg‑för‑ste
 ### [Hur man lägger till en rektangel i PDF med C# – En steg‑för‑steg‑guide](./how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/)
 Lär dig hur du lägger till en rektangel i PDF-dokument med C# och Aspose.Pdf i denna detaljerade guide.
 
-### [Hur du lägger till en rektangel i PDF med Aspose.PDF i C#](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
-Lär dig steg för steg hur du lägger till en rektangel i PDF-dokument med Aspose.PDF för .NET och C#.
 
 ### [Skapa anpassade PDF-stämplar med Aspose.PDF i .NET](./create-custom-pdf-stamps-aspose-pdf-net/)
 En kodhandledning för Aspose.PDF Net

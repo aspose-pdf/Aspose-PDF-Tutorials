@@ -41,8 +41,6 @@ Pelajari cara menambahkan persegi panjang ke dokumen PDF menggunakan Aspose.PDF 
 ### [Menambahkan Persegi Panjang ke PDF dengan C# – Panduan Lengkap Aspose PDF](./add-rectangle-to-pdf-with-c-full-aspose-pdf-guide/)
 Pelajari cara menambahkan bentuk persegi panjang ke dokumen PDF menggunakan Aspose.PDF untuk .NET dengan C# dalam panduan lengkap ini.
 
-### [Cara Menambahkan Persegi Panjang ke PDF dengan Aspose.PDF di C#](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
-Pelajari cara menambahkan persegi panjang ke dokumen PDF menggunakan Aspose.PDF untuk .NET dengan C# dalam panduan langkah demi langkah.
 
 ### [Cara Menambahkan Persegi Panjang ke PDF dalam C# dengan Aspose.Pdf](./how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/)
 Pelajari cara menambahkan bentuk persegi panjang ke dokumen PDF menggunakan Aspose.PDF untuk .NET dengan C# dalam panduan singkat ini.

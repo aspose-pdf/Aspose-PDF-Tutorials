@@ -172,7 +172,6 @@ Aprenda a aplicar transparência e desenhar retângulos em documentos PDF usando
 ### [Como mudar a opacidade em um PDF usando Aspose.PDF para .NET](./how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
 Aprenda a alterar a opacidade de elementos em PDFs com Aspose.PDF para .NET. Guia passo a passo para aplicar transparência a imagens e objetos.
 
-### [Como adicionar retângulo a PDF com Aspose.PDF em C#](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
 
 ### [Como excluir imagens de arquivos PDF usando Aspose.PDF para .NET - Guia completo](./delete-images-aspose-pdf-net/)
 

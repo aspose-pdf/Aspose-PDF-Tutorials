@@ -90,8 +90,6 @@ Aprenda a aplicar transparencia y dibujar rectángulos en documentos PDF usando 
 ### [Cómo establecer la opacidad de PDF en C# con Aspose.PDF – guía completa](./set-pdf-opacity-in-c-with-aspose-pdf-complete-guide/)
 Aprenda a ajustar la opacidad de elementos en archivos PDF usando Aspose.PDF para .NET con C#.
 
-### [Cómo añadir un rectángulo a un PDF con Aspose.PDF en C#](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
-Aprenda a añadir un rectángulo a un PDF usando Aspose.PDF para .NET con C#. Siga una guía paso a paso.
 ### [Cómo añadir un rectángulo a un PDF en C# con Aspose.Pdf](./how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/)
 Aprenda a dibujar un rectángulo en archivos PDF usando C# y Aspose.PDF paso a paso.
 

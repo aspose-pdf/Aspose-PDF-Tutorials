@@ -76,8 +76,6 @@ Leer hoe u de doorzichtigheid van PDF-pagina's of elementen kunt aanpassen met A
 ### [Transparantie toevoegen aan PDF-bestanden met Aspose.PDF voor .NET](./how-to-add-transparency-to-pdf-files-using-aspose-pdf-for-ne/)
 Een codetutorial voor Aspose.PDF Net
 
-### [Hoe een rechthoek toevoegen aan PDF met Aspose.PDF in C# – Stapsgewijze handleiding](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
-Leer hoe u met Aspose.PDF voor .NET een rechthoek aan een PDF toevoegt met C#, inclusief codevoorbeelden en praktische tips.
 
 ### [Efficiënte PDF-afbeeldingsidentificatie met Aspose.PDF voor .NET](./master-image-identification-aspose-pdf-net/)
 Leer hoe u grijswaarden- en RGB-afbeeldingen in PDF's kunt identificeren met Aspose.PDF voor .NET. Deze tutorial behandelt installatie, beeldextractie en prestatietips.
@@ -199,8 +197,6 @@ Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpass
 ### [Hoe de transparantie van een PDF te wijzigen met Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 Leer hoe u de transparantie van een PDF-document kunt aanpassen met Aspose.PDF voor .NET in C#.
 
-### [Hoe een rechthoek toevoegen aan PDF met Aspose.PDF in C# – Stapsgewijze handleiding](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
-Leer hoe u met Aspose.PDF voor .NET een rechthoek aan een PDF toevoegt met C#, inclusief codevoorbeelden en praktische tips.
 
 ### [Efficiënte PDF-afbeeldingsidentificatie met Aspose.PDF voor .NET](./master-image-identification-aspose-pdf-net/)
 Leer hoe u grijswaarden- en RGB-afbeeldingen in PDF's kunt identificeren met Aspose.PDF voor .NET. Deze tutorial behandelt installatie, beeldextractie en prestatietips.
@@ -322,8 +318,6 @@ Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpass
 ### [Hoe de transparantie van een PDF te wijzigen met Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 Leer hoe u de transparantie van een PDF-document kunt aanpassen met Aspose.PDF voor .NET in C#.
 
-### [Hoe een rechthoek toevoegen aan PDF met Aspose.PDF in C# – Stapsgewijze handleiding](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
-Leer hoe u met Aspose.PDF voor .NET een rechthoek aan een PDF toevoegt met C#, inclusief codevoorbeelden en praktische tips.
 
 ### [Efficiënte PDF-afbeeldingsidentificatie met Aspose.PDF voor .NET](./master-image-identification-aspose-pdf-net/)
 Leer hoe u grijswaarden- en RGB-afbeeldingen in PDF's kunt identificeren met Aspose.PDF voor .NET. Deze tutorial behandelt installatie, beeldextractie en prestatietips.
@@ -445,8 +439,6 @@ Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpass
 ### [Hoe de transparantie van een PDF te wijzigen met Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 Leer hoe u de transparantie van een PDF-document kunt aanpassen met Aspose.PDF voor .NET in C#.
 
-### [Hoe een rechthoek toevoegen aan PDF met Aspose.PDF in C# – Stapsgewijze handleiding](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
-Leer hoe u met Aspose.PDF voor .NET een rechthoek aan een PDF toevoegt met C#, inclusief codevoorbeelden en praktische tips.
 
 ### [Efficiënte PDF-afbeeldingsidentificatie met Aspose.PDF voor .NET](./master-image-identification-aspose-pdf-net/)
 Leer hoe u grijswaarden- en RGB-afbeeldingen in PDF's kunt identificeren met Aspose.PDF voor .NET. Deze tutorial behandelt installatie, beeldextractie en prestatietips.
@@ -568,8 +560,6 @@ Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpass
 ### [Hoe de transparantie van een PDF te wijzigen met Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 Leer hoe u de transparantie van een PDF-document kunt aanpassen met Aspose.PDF voor .NET in C#.
 
-### [Hoe een rechthoek toevoegen aan PDF met Aspose.PDF in C# – Stapsgewijze handleiding](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
-Leer hoe u met Aspose.PDF voor .NET een rechthoek aan een PDF toevoegt met C#, inclusief codevoorbeelden en praktische tips.
 
 ### [Efficiënte PDF-afbeeldingsidentificatie met Aspose.PDF voor .NET](./master-image-identification-aspose-pdf-net/)
 Leer hoe u grijswaarden- en RGB-afbeeldingen in PDF's kunt identificeren met Aspose.PDF voor .NET. Deze tutorial behandelt installatie, beeldextractie en prestatietips.
@@ -691,8 +681,6 @@ Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpass
 ### [Hoe de transparantie van een PDF te wijzigen met Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 Leer hoe u de transparantie van een PDF-document kunt aanpassen met Aspose.PDF voor .NET in C#.
 
-### [Hoe een rechthoek toevoegen aan PDF met Aspose.PDF in C# – Stapsgewijze handleiding](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
-Leer hoe u met Aspose.PDF voor .NET een rechthoek aan een PDF toevoegt met C#, inclusief codevoorbeelden en praktische tips.
 
 ### [Efficiënte PDF-afbeeldingsidentificatie met Aspose.PDF voor .NET](./master-image-identification-aspose-pdf-net/)
 Leer hoe u grijswaarden- en RGB-afbeeldingen in PDF's kunt identificeren met Aspose.PDF voor .NET. Deze tutorial behandelt installatie, beeldextractie en prestatietips.
@@ -814,8 +802,6 @@ Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpass
 ### [Hoe de transparantie van een PDF te wijzigen met Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 Leer hoe u de transparantie van een PDF-document kunt aanpassen met Aspose.PDF voor .NET in C#.
 
-### [Hoe een rechthoek toevoegen aan PDF met Aspose.PDF in C# – Stapsgewijze handleiding](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
-Leer hoe u met Aspose.PDF voor .NET een rechthoek aan een PDF toevoegt met C#, inclusief codevoorbeelden en praktische tips.
 
 ### [Efficiënte PDF-afbeeldingsidentificatie met Aspose.PDF voor .NET](./master-image-identification-aspose-pdf-net/)
 Leer hoe u grijswaarden- en RGB-afbeeldingen in PDF's kunt identificeren met Aspose.PDF voor .NET. Deze tutorial behandelt installatie, beeldextractie en prestatietips.
