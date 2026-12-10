@@ -36,7 +36,7 @@ Before diving into implementation details, ensure you have the necessary prerequ
 To get started, you need:
 
 ### Required Libraries and Dependencies
-- **Aspose.PDF for .NET library version 22.12 or later**
+- **Aspose.PDF for .NET library the latest version**
   
 ### Environment Setup Requirements
 - A C# development environment (e.g., Visual Studio)
@@ -96,7 +96,7 @@ Incorporate visual elements, such as logos or illustrations, into your PDF docum
 **1. Set Up Your File Paths**
 Ensure you have the paths to both your source PDF and the image:
 ```csharp
-string dataDir = RunExamples.GetDataDir_AsposePdfFacades_Images();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
 
 **2. Initialize PdfFileMend Object**
@@ -105,7 +105,6 @@ Create an instance of `PdfFileMend` to start modifying the PDF file.
 PdfFileMend mender = new PdfFileMend();
 mender.BindPdf(dataDir + "AddImage.pdf");
 ```
-The `BindPdf` method opens your target PDF for editing.
 
 **3. Add the Image**
 Use `AddImage` to specify where you want the image placed within the document:
@@ -122,7 +121,6 @@ mender.Save(dataDir + "AddImage_out.pdf");
 ```
 
 **5. Close PdfFileMend Object**
-Always close resources to free up system memory:
 ```csharp
 mender.Close();
 ```
@@ -143,7 +141,6 @@ You could also integrate this functionality with other systems like CRM or marke
 
 When working with large PDF files or numerous images, consider the following:
 - Optimize image sizes before embedding them.
-- Monitor memory usage and clear resources promptly after operations.
 - Use batch processing techniques for efficiency when handling multiple documents.
 
 Following these guidelines will help maintain optimal performance of your applications.
@@ -160,14 +157,10 @@ Ready to start implementing this solution? Dive into the [Aspose.PDF documentati
 
 1. **Can I add images to multiple pages simultaneously?**
    - Yes, iterate over each page and call `AddImage` as needed.
-2. **What image formats are supported by Aspose.PDF?**
-   - It supports a variety of formats including JPEG, PNG, BMP, etc.
 3. **How do I handle errors during the process?**
    - Implement try-catch blocks to manage exceptions effectively.
 4. **Is there a limit on image size or document length?**
    - Performance may vary based on system resources; always optimize images for best results.
-5. **Can Aspose.PDF be used in web applications?**
-   - Absolutely, it’s compatible with ASP.NET and can be integrated into web projects.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)
