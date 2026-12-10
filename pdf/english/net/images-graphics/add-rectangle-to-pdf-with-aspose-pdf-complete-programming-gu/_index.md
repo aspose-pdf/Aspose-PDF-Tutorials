@@ -27,15 +27,12 @@ schemas:
   - name: Why validate a signature?
     text: Digital signatures guarantee that a PDF hasn’t been altered after signing.
       In regulated industries—think finance or healthcare—checking that a signature
-      is still intact is non‑negotiable. Aspose.PDF gives you a single method to do
-      this, saving you from writing custom hash checks.
+      is still intact is non‑negotiable.
   - name: Code Walkthrough
     text: '```csharp using System; using Aspose.Pdf; using Aspose.Pdf.Facades;'
   - name: Edge Cases & Tips
-    text: '- **Multiple signatures:** Call `IsSignatureCompromised` for each name
-      you care about, or enumerate `signature.GetSignaturesNames()`. - **Missing signature:**
-      If the name isn’t found, Aspose throws a `SignatureNotFoundException`. Wrap
-      the call in a try/catch if you’re unsure. - **Performance:** Vali'
+    text: '- **Multiple signatures:** Enumerate `signature.GetSignatureNames()` and
+      verify each one.'
   - name: What does “add rectangle to PDF” really mean?
     text: Think of a rectangle as the simplest vector shape—perfect for highlighting
       sections, creating borders, or laying the groundwork for more complex graphics.
@@ -45,9 +42,11 @@ schemas:
     text: '```csharp using System; using System.Drawing; // For Color using Aspose.Pdf;'
   - name: Common Variations
     text: '| Goal | Code Change | |------|-------------| | **Fill the rectangle with
-      blue** | `page.AddRectangle(rect, Color.Black, Color.LightBlue);` | | **Create
-      a rounded rectangle** | Use `page.AddRoundedRectangle(rect, 10, 10, Color.Black);`
-      | | **Place the shape on an existing page** | Load a PDF with `n'
+      blue** | `rectShape.GraphInfo.FillColor = Aspose.Pdf.Color.LightBlue;` | | **Create a
+      rounded rectangle** | `var rounded = new Aspose.Pdf.Drawing.Rectangle(100,100,200,100)
+      { RoundedCornerRadius = 10, GraphInfo = new GraphInfo { Color = Aspose.Pdf.Color.Black } };` |
+      | **Place the shape on an existing page** | Load a PDF with `new Document("existing.pdf")`
+      and add the graph as shown in the main example. |'
   - name: Pro Tip
     text: If you plan to generate many pages with identical headers/footers, draw
       the rectangle once on a template page and clone it using `page = (Page)templatePage.DeepClone();`.
@@ -73,14 +72,14 @@ In this tutorial we’ll walk through two real‑world scenarios: (1) checking w
 
 ## Prerequisites
 
-- .NET 6+ (or .NET Framework 4.7 or higher) – Aspose.PDF supports both.
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - A valid Aspose.PDF for .NET license (or a temporary evaluation key).
 - Basic familiarity with C# and Visual Studio (or your favorite IDE).
 
-No additional NuGet packages are required beyond `Aspose.Pdf`. If you haven’t installed it yet, run:
+No additional NuGet packages are required beyond `Aspose.PDF`. If you haven’t installed it yet, run:
 
 ```bash
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
 Now let’s dive in.
@@ -89,12 +88,13 @@ Now let’s dive in.
 
 ### Why validate a signature?
 
-Digital signatures guarantee that a PDF hasn’t been altered after signing. In regulated industries—think finance or healthcare—checking that a signature is still intact is non‑negotiable. Aspose.PDF gives you a single method to do this, saving you from writing custom hash checks.
+Digital signatures guarantee that a PDF hasn’t been altered after signing. In regulated industries—think finance or healthcare—checking that a signature is still intact is non‑negotiable.
 
 ### Code Walkthrough
 
 ```csharp
 using System;
+using System.Linq;
 using Aspose.Pdf;
 using Aspose.Pdf.Facades;
 
@@ -102,37 +102,33 @@ class SignatureValidator
 {
     static void Main()
     {
-        // 1️⃣ Load the signed PDF from disk
-        using (var doc = new Document("YOUR_DIRECTORY/signed.pdf"))
+        // Load the signed PDF from disk
+        var doc = new Document("YOUR_DIRECTORY/signed.pdf");
+
+        // Work with signatures on the document
+        var pdfSignature = new PdfFileSignature(doc);
+
+        // Enumerate all signature names and verify each one
+        var signatures = pdfSignature.GetSignatureNames();
+        foreach (var sigName in signatures)
         {
-            // 2️⃣ Create a PdfFileSignature object that works on the loaded document
-            var signature = new PdfFileSignature(doc);
-
-            // 3️⃣ Ask Aspose if the signature named "Signature1" has been altered
-            bool isCompromised = signature.IsSignatureCompromised("Signature1");
-
-            // 4️⃣ Output the result – true means the signature *has* been tampered with
-            Console.WriteLine($"Signature compromised: {isCompromised}");
+            bool isValid = pdfSignature.VerifySignature(sigName);
+            Console.WriteLine($"{sigName.Name} integrity valid: {isValid}");
         }
-
-        // Keep the console window open when debugging
-        Console.ReadKey();
     }
 }
 ```
 
 **Explanation of each line**
 
-- **`using (var doc = new Document(...))`** – Opens the PDF in a disposable context so resources are released automatically.
-- **`PdfFileSignature`** – A façade that exposes signature‑related operations; you don’t need to dig into low‑level cryptography.
-- **`IsSignatureCompromised`** – Returns `true` if the digital signature’s hash no longer matches the document contents.
-- **`Console.WriteLine`** – Gives you immediate feedback; in a real service you’d probably log or return this boolean.
+- **`new Document(...)`** – Opens the PDF for reading.
+- **`PdfFileSignature`** – Provides access to signature‑related operations.
+- **`GetSignatureNames()`** – Returns all signatures present in the document.
+- **`VerifySignature(sigName)`** – Checks the cryptographic integrity of a specific signature.
 
 ### Edge Cases & Tips
 
-- **Multiple signatures:** Call `IsSignatureCompromised` for each name you care about, or enumerate `signature.GetSignaturesNames()`.
-- **Missing signature:** If the name isn’t found, Aspose throws a `SignatureNotFoundException`. Wrap the call in a try/catch if you’re unsure.
-- **Performance:** Validation is fast for typical PDFs (<5 MB). For huge archives, consider streaming the document instead of loading it entirely.
+- **Multiple signatures:** Enumerate `signature.GetSignatureNames()` and verify each one.
 
 ## Step 2: Add Rectangle to PDF – Draw Shape in PDF
 
@@ -144,37 +140,39 @@ Think of a rectangle as the simplest vector shape—perfect for highlighting sec
 
 ```csharp
 using System;
-using System.Drawing;               // For Color
+using System.Drawing;
 using Aspose.Pdf;
+using Aspose.Pdf.Drawing;
 
 class RectangleDrawer
 {
     static void Main()
     {
-        // 1️⃣ Start with a brand‑new PDF document
-        using (var doc = new Document())
+        // Start with a brand‑new PDF document
+        var doc = new Document();
+
+        // Add a fresh page to the document
+        var page = doc.Pages.Add();
+
+        // Define the rectangle shape (left, bottom, width, height)
+        var rectShape = new Aspose.Pdf.Drawing.Rectangle(100, 100, 200, 100);
+        rectShape.GraphInfo = new GraphInfo
         {
-            // 2️⃣ Add a fresh page to the document
-            var page = doc.Pages.Add();
+            Color = Aspose.Pdf.Color.Black,      // Border color
+            LineWidth = 1f            // Border thickness
+        };
 
-            // 3️⃣ Define the rectangle's coordinates (left, bottom, right, top)
-            //    Here we place it 100 points from the left and bottom edges.
-            var rect = new Rectangle(100, 100, 300, 200);
+        // Create a graph to hold the shape and add it to the page
+        var graph = new Graph((float)page.PageInfo.Width, (float)page.PageInfo.Height);
+        graph.Shapes.Add(rectShape);
+        page.Paragraphs.Add(graph);
 
-            // 4️⃣ Draw the rectangle – black border, no fill
-            page.AddRectangle(rect, Color.Black);
+        // Verify the rectangle is fully inside the page bounds
+        bool inside = rectShape.CheckBounds(page.PageInfo.Width, page.PageInfo.Height);
+        Console.WriteLine($"Rectangle inside page bounds: {inside}");
 
-            // 5️⃣ Verify the rectangle is fully inside the page bounds.
-            //    This method is available starting with Aspose.PDF 25.3.
-            bool inside = page.CheckShapeWithinBounds(rect);
-            Console.WriteLine($"Rectangle inside page bounds: {inside}");
-
-            // 6️⃣ Save the result so you can open it in any PDF viewer
-            doc.Save("YOUR_DIRECTORY/shape.pdf");
-        }
-
-        // Pause when running from a console
-        Console.ReadKey();
+        // Save the result so you can open it in any PDF viewer
+        doc.Save("YOUR_DIRECTORY/shape.pdf");
     }
 }
 ```
@@ -183,23 +181,21 @@ class RectangleDrawer
 
 - **Creating a `Document`** gives you a clean canvas—no hidden metadata, no extra pages.
 - **`Pages.Add()`** appends a new page; you could also specify size (`new Page(doc, PageSize.A4)`).
-- **`Rectangle`** uses points (1/72 inch). Adjust the numbers to suit your layout.
-- **`AddRectangle`** draws only the outline; you could pass a `Color` for the fill as a third argument if you need a solid block.
-- **`CheckShapeWithinBounds`** is a handy safety net. It prevents the common mistake of drawing outside the printable area—a frequent cause of “cut‑off” PDFs.
+- **`GraphInfo`** styles the rectangle’s border (color, line width). Add a `FillColor` to create a solid rectangle.
+- **`Graph`** acts as a container for drawing shapes; it is added to the page’s paragraph collection.
 - **Saving** finalizes the file. The output can be opened in Adobe Acrobat, Foxit, or any modern reader.
 
 ### Common Variations
 
 | Goal | Code Change |
 |------|-------------|
-| **Fill the rectangle with blue** | `page.AddRectangle(rect, Color.Black, Color.LightBlue);` |
-| **Create a rounded rectangle** | Use `page.AddRoundedRectangle(rect, 10, 10, Color.Black);` |
-| **Place the shape on an existing page** | Load a PDF with `new Document("existing.pdf")` and reference `doc.Pages[2]`. |
-| **Add multiple shapes** | Loop over a collection of `Rectangle` objects and call `AddRectangle` each time. |
+| **Fill the rectangle with blue** | `rectShape.GraphInfo.FillColor = Aspose.Pdf.Color.LightBlue;` |
+| **Create a rounded rectangle** | `var rounded = new Aspose.Pdf.Drawing.Rectangle(100,100,200,100) { RoundedCornerRadius = 10, GraphInfo = new GraphInfo { Color = Aspose.Pdf.Color.Black } };` |
+| **Place the shape on an existing page** | Load a PDF with `new Document("existing.pdf")` and add the graph as shown in the main example. |
 
 ### Pro Tip
 
-If you plan to generate many pages with identical headers/footers, draw the rectangle once on a template page and clone it using `page = (Page)templatePage.DeepClone();`. This saves CPU cycles and keeps your code tidy.
+If you plan to generate many pages with identical headers/footers, draw the rectangle once on a template page and clone it using `page = (Page)templatePage.DeepClone();`.
 
 ## Step 3: Putting It All Together – A Real‑World Workflow
 
