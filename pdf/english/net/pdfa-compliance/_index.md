@@ -20,7 +20,7 @@ Learn to create archival-quality PDF documents with our comprehensive Aspose.PDF
 using Aspose.Pdf;
 
 Document pdfDoc = new Document("input.pdf");
-pdfDoc.Convert(new PdfAConversionOptions(PdfAConformance.PdfA1b));
+bool conversionResult = pdfDoc.Convert(new PdfFormatConversionOptions(PdfFormat.PDF_A_1B));
 pdfDoc.Save("output_pdfa1b.pdf");
 ```
 
