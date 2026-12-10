@@ -158,8 +158,6 @@ Tìm hiểu cách áp dụng độ trong suốt cho các đối tượng trong P
 
 ### [Cách thêm độ trong suốt vào PDF bằng Aspose.PDF trong C#](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 
-### [Cách thêm độ trong suốt vào PDF và vẽ hình chữ nhật trên PDF bằng Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Hướng dẫn cách áp dụng độ trong suốt và vẽ hình chữ nhật trong PDF bằng Aspose.PDF.
 
 ### [Cách thêm độ trong suốt vào PDF bằng C# với Aspose.PDF](./how-to-add-transparency-to-pdf-in-c-with-aspose-pdf/)
 Hướng dẫn chi tiết cách áp dụng độ trong suốt cho các đối tượng trong PDF bằng C# và Aspose.PDF.

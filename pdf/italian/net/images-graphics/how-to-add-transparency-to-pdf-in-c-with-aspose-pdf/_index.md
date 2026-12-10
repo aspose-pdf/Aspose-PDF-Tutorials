@@ -247,7 +247,6 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 
 - [Come aggiungere lo stato grafico PDF e controllare la trasparenza con Aspose.PDF](/pdf/english/net/images-graphics/how-to-add-graphics-state-pdf-and-control-transparency-with/)
 - [Come impostare l'opacità in un PDF e come cambiare la modalità di fusione con Aspose.Pdf](/pdf/hongkong/net/images-graphics/how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
-- [Come aggiungere trasparenza a PDF e disegnare un rettangolo su PDF con Aspose.PDF](/pdf/english/net/images-graphics/how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

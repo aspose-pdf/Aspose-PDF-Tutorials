@@ -59,8 +59,6 @@ Výukový program pro kódování Aspose.PDF Net
 Naučte se, jak pomocí Aspose.PDF v C# přidat různé tvary do PDF dokumentů v tomto podrobném návodu.
 ### [Přidání ExtGState do PDF pomocí Aspose.PDF – Kompletní průvodce](./add-extgstate-to-pdf-with-aspose-pdf-complete-guide/)
 Naučte se, jak přidat ExtGState do PDF dokumentů pomocí Aspose.PDF pro .NET v tomto podrobném průvodci.
-### [Jak přidat průhlednost do PDF a nakreslit obdélník v PDF pomocí Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Naučte se, jak nastavit průhlednost a kreslit obdélníky v PDF dokumentech pomocí Aspose.PDF pro .NET.
 ### [Nastavení průhlednosti PDF v C# pomocí Aspose.PDF – kompletní průvodce](./set-pdf-opacity-in-c-with-aspose-pdf-complete-guide/)
 Naučte se, jak nastavit průhlednost PDF dokumentů v C# pomocí Aspose.PDF, včetně praktických ukázek kódu.
 ### [Jak nastavit neprůhlednost v PDF a jak změnit režim prolnutí pomocí Aspose.Pdf](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
