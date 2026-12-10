@@ -211,8 +211,6 @@ Aprenda a extrair gráficos vetoriais de PDFs usando o GraphicsAbsorber do Aspos
 ### [Como remover gráficos de PDFs usando Aspose.PDF .NET: um guia completo](./remove-graphics-aspose-pdf-net/)
 Aprenda a remover gráficos de PDFs com eficiência usando o Aspose.PDF .NET. Siga este guia passo a passo para organizar seus documentos e otimizar o tamanho dos arquivos.
 
-### [Compressão de Imagem sem Perdas em Documentos Word – Guia Completo](./lossless-image-compression-in-word-docs-complete-guide/)
-Aprenda a comprimir imagens em documentos Word sem perda de qualidade usando Aspose.Words para .NET.
 
 ### [Como substituir imagens em PDFs usando Aspose.PDF .NET: um guia para desenvolvedores](./replace-images-pdf-aspose-net-guide/)
 

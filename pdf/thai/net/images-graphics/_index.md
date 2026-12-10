@@ -208,8 +208,6 @@
 
 ### [วิธีการตรวจสอบ PDF และเพิ่มสี่เหลี่ยม – คู่มือฉบับสมบูรณ์](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
 เรียนรู้วิธีตรวจสอบความถูกต้องของไฟล์ PDF และเพิ่มสี่เหลี่ยมลงในเอกสารด้วย Aspose.PDF สำหรับ .NET อย่างละเอียด
-### [การบีบอัดรูปภาพแบบไม่มีการสูญเสียในเอกสาร Word – คู่มือฉบับสมบูรณ์](./lossless-image-compression-in-word-docs-complete-guide/)
-เรียนรู้วิธีบีบอัดรูปภาพในไฟล์ Word โดยไม่สูญเสียคุณภาพด้วย Aspose.Words สำหรับ .NET อย่างละเอียด
 ### [บทแนะนำการซ้อนภาพบน PDF – เพิ่มมาสก์และเปิดใช้งานการเลือกถาดอัตโนมัติ](./image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/)
 เรียนรู้วิธีการซ้อนภาพบน PDF เพิ่มมาสก์และเปิดใช้งานการเลือกถาดอัตโนมัติด้วย Aspose.PDF สำหรับ .NET
 ### [เพิ่ม ExtGState ไปยัง PDF ด้วย Aspose.PDF สำหรับ .NET – คู่มือฉบับสมบูรณ์](./add-extgstate-to-pdf-with-aspose-pdf-complete-guide/)

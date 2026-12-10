@@ -213,8 +213,6 @@ Découvrez comment restituer des scripts LaTeX complexes dans des documents PDF 
 ### [Comment ajouter l'état graphique PDF et contrôler la transparence avec Aspose.PDF](./how-to-add-graphics-state-pdf-and-control-transparency-with/)
 Apprenez à gérer l'état graphique PDF pour contrôler la transparence des éléments dans vos documents avec Aspose.PDF pour .NET.
 
-### [Compression d'images sans perte dans les documents Word – Guide complet](./lossless-image-compression-in-word-docs-complete-guide/)
-Apprenez à compresser des images dans les fichiers Word sans perte de qualité en utilisant Aspose.Words pour .NET.
 ### [Tutoriel de superposition d'image PDF – ajouter un masque et activer la sélection automatique du plateau](./image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/)
 Apprenez à superposer des images sur un PDF, ajouter un masque et activer la sélection automatique du plateau avec Aspose.PDF pour .NET.
 ### [Ajouter ExtGState à un PDF avec Aspose.PDF – guide complet](./add-extgstate-to-pdf-with-aspose-pdf-complete-guide/)

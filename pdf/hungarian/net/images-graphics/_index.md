@@ -133,8 +133,6 @@ Ismerje meg, hogyan hozhat létre PDF grafikai állapotot C#-ban az Aspose.Pdf s
 
 ### [Hogyan adjunk hozzá téglalapot PDF-hez az Aspose.PDF használatával C#-ban](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
 
-### [Veszteségmentes képtömörítés Word dokumentumokban – Teljes útmutató](./lossless-image-compression-in-word-docs-complete-guide/)
-Ismerje meg, hogyan tömörítheti veszteségmentesen a képeket Word dokumentumokban az Aspose.Words for .NET segítségével.
 
 ### [Képátfedés PDF oktatóanyag – maszk hozzáadása és automatikus tálca kiválasztás engedélyezése](./image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/)
 Ismerje meg, hogyan helyezhet fel maszkot a PDF-re, és engedélyezheti az automatikus tálcaválasztást az Aspose.PDF for .NET segítségével.
