@@ -137,8 +137,6 @@ Leer hoe u toegankelijke, getagde PDF's met ingesloten afbeeldingen maakt met As
 ### [Transparante rechthoeken maken in PDF's met Aspose.PDF voor .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Leer hoe u uw PDF-documenten kunt verbeteren door rechthoeken met alfatransparantie te maken met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding.
 
-### [Hoe PDF te valideren en een rechthoek toe te voegen – een volledige handleiding](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
-Leer hoe u een PDF valideert en een rechthoek toevoegt met Aspose.PDF voor .NET, inclusief codevoorbeelden en best practices.
 ### [Hoe transparantie aan PDF toe te voegen en een rechthoek te tekenen met Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 Leer hoe u transparantie instelt en een rechthoek tekent in een PDF met Aspose.PDF voor .NET.
 
@@ -260,8 +258,6 @@ Leer hoe u toegankelijke, getagde PDF's met ingesloten afbeeldingen maakt met As
 ### [Transparante rechthoeken maken in PDF's met Aspose.PDF voor .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Leer hoe u uw PDF-documenten kunt verbeteren door rechthoeken met alfatransparantie te maken met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding.
 
-### [Hoe PDF te valideren en een rechthoek toe te voegen – een volledige handleiding](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
-Leer hoe u een PDF valideert en een rechthoek toevoegt met Aspose.PDF voor .NET, inclusief codevoorbeelden en best practices.
 ### [Hoe transparantie aan PDF toe te voegen en een rechthoek te tekenen met Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 Leer hoe u transparantie instelt en een rechthoek tekent in een PDF met Aspose.PDF voor .NET.
 
@@ -383,8 +379,6 @@ Leer hoe u toegankelijke, getagde PDF's met ingesloten afbeeldingen maakt met As
 ### [Transparante rechthoeken maken in PDF's met Aspose.PDF voor .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Leer hoe u uw PDF-documenten kunt verbeteren door rechthoeken met alfatransparantie te maken met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding.
 
-### [Hoe PDF te valideren en een rechthoek toe te voegen – een volledige handleiding](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
-Leer hoe u een PDF valideert en een rechthoek toevoegt met Aspose.PDF voor .NET, inclusief codevoorbeelden en best practices.
 ### [Hoe transparantie aan PDF toe te voegen en een rechthoek te tekenen met Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 Leer hoe u transparantie instelt en een rechthoek tekent in een PDF met Aspose.PDF voor .NET.
 
@@ -506,8 +500,6 @@ Leer hoe u toegankelijke, getagde PDF's met ingesloten afbeeldingen maakt met As
 ### [Transparante rechthoeken maken in PDF's met Aspose.PDF voor .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Leer hoe u uw PDF-documenten kunt verbeteren door rechthoeken met alfatransparantie te maken met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding.
 
-### [Hoe PDF te valideren en een rechthoek toe te voegen – een volledige handleiding](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
-Leer hoe u een PDF valideert en een rechthoek toevoegt met Aspose.PDF voor .NET, inclusief codevoorbeelden en best practices.
 ### [Hoe transparantie aan PDF toe te voegen en een rechthoek te tekenen met Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 Leer hoe u transparantie instelt en een rechthoek tekent in een PDF met Aspose.PDF voor .NET.
 
@@ -629,8 +621,6 @@ Leer hoe u toegankelijke, getagde PDF's met ingesloten afbeeldingen maakt met As
 ### [Transparante rechthoeken maken in PDF's met Aspose.PDF voor .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Leer hoe u uw PDF-documenten kunt verbeteren door rechthoeken met alfatransparantie te maken met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding.
 
-### [Hoe PDF te valideren en een rechthoek toe te voegen – een volledige handleiding](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
-Leer hoe u een PDF valideert en een rechthoek toevoegt met Aspose.PDF voor .NET, inclusief codevoorbeelden en best practices.
 ### [Hoe transparantie aan PDF toe te voegen en een rechthoek te tekenen met Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 Leer hoe u transparantie instelt en een rechthoek tekent in een PDF met Aspose.PDF voor .NET.
 
@@ -752,8 +742,6 @@ Leer hoe u toegankelijke, getagde PDF's met ingesloten afbeeldingen maakt met As
 ### [Transparante rechthoeken maken in PDF's met Aspose.PDF voor .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Leer hoe u uw PDF-documenten kunt verbeteren door rechthoeken met alfatransparantie te maken met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding.
 
-### [Hoe PDF te valideren en een rechthoek toe te voegen – een volledige handleiding](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
-Leer hoe u een PDF valideert en een rechthoek toevoegt met Aspose.PDF voor .NET, inclusief codevoorbeelden en best practices.
 ### [Hoe transparantie aan PDF toe te voegen en een rechthoek te tekenen met Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 Leer hoe u transparantie instelt en een rechthoek tekent in een PDF met Aspose.PDF voor .NET.
 
@@ -875,8 +863,6 @@ Leer hoe u toegankelijke, getagde PDF's met ingesloten afbeeldingen maakt met As
 ### [Transparante rechthoeken maken in PDF's met Aspose.PDF voor .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Leer hoe u uw PDF-documenten kunt verbeteren door rechthoeken met alfatransparantie te maken met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding.
 
-### [Hoe PDF te valideren en een rechthoek toe te voegen – een volledige handleiding](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
-Leer hoe u een PDF valideert en een rechthoek toevoegt met Aspose.PDF voor .NET, inclusief codevoorbeelden en best practices.
 ### [Hoe transparantie aan PDF toe te voegen en een rechthoek te tekenen met Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 Leer hoe u transparantie instelt en een rechthoek tekent in een PDF met Aspose.PDF voor .NET.
 

@@ -129,7 +129,6 @@ Tanuld meg, hogyan állíthatsz be grafikai állapotot PDF-dokumentumokban az As
 ### [PDF grafikai állapot létrehozása C#-ban az Aspose.Pdf használatával](./how-to-create-pdf-graphics-state-in-c-with-aspose-pdf/)
 Ismerje meg, hogyan hozhat létre PDF grafikai állapotot C#-ban az Aspose.Pdf segítségével, lépésről lépésre útmutatóval.
 
-### [PDF validálása és téglalap hozzáadása – Teljes útmutató](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
 
 ### [Hogyan adjunk hozzá téglalapot PDF-hez az Aspose.PDF használatával C#-ban](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
 
