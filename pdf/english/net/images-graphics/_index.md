@@ -141,8 +141,6 @@ Learn how to add image footers to your PDF documents using Aspose.PDF .NET with 
 ### [How to Add an Image Stamp to PDF Headers Using Aspose.PDF for .NET]({{< relref "add-image-stamp-pdf-header-aspose-pdf" >}})
 Learn how to add image stamps to your PDF headers with Aspose.PDF for .NET, enhancing branding and professionalism.
 
-### [How to Add an Image Stamp to PDF Pages Using Aspose.PDF for .NET]({{< relref "add-image-stamp-pdf-pages-aspose-dotnet" >}})
-Learn how to add image stamps to specific pages in your PDFs using Aspose.PDF for .NET. Enhance branding, watermarking, or personalize documents efficiently.
 
 ### [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET&#58; A Comprehensive Guide]({{< relref "add-image-stamp-pdf-aspose-dotnet" >}})
 ### [How to Add Shape to PDF with Aspose.PDF in C# – Step‑By‑Step Guide]({{< relref "how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu" >}})
@@ -254,8 +252,6 @@ Learn how to add image headers to your PDF documents using Aspose.PDF for .NET w
 Learn how to add image stamps, such as logos or watermarks, to your PDFs using Aspose.PDF for .NET. This guide covers setup, implementation, and practical applications.
 ### [How to Add an Image Stamp to PDF Headers Using Aspose.PDF for .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Learn how to add image stamps to your PDF headers with Aspose.PDF for .NET, enhancing branding and professionalism.
-### [How to Add an Image Stamp to PDF Pages Using Aspose.PDF for .NET](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Learn how to add image stamps to specific pages in your PDFs using Aspose.PDF for .NET. Enhance branding, watermarking, or personalize documents efficiently.
 ### [How to Add Images to PDFs Using Aspose.PDF for .NET&#58; A Step‑By‑Step Guide](./add-images-to-pdfs-aspose-pdf-net/)
 Learn how to seamlessly add images to your PDFs using Aspose.PDF for .NET. This guide covers adding images to existing PDFs and creating new ones from DICOM files.
 ### [How to Add Images to PDFs Using Aspose.PDF for .NET&#58; A Complete Guide](./add-images-to-pdfs-using-aspose-pdf-net/)

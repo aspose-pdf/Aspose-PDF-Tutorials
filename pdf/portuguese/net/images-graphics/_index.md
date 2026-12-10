@@ -143,8 +143,6 @@ Aprenda como adicionar cabeçalhos de imagem aos seus documentos PDF usando o As
 ### [Como adicionar um carimbo de imagem aos cabeçalhos de PDF usando Aspose.PDF para .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Aprenda a adicionar carimbos de imagem aos cabeçalhos de PDF com o Aspose.PDF para .NET, aprimorando a marca e o profissionalismo.
 
-### [Como adicionar um carimbo de imagem a páginas PDF usando Aspose.PDF para .NET](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Aprenda a adicionar carimbos de imagem a páginas específicas dos seus PDFs usando o Aspose.PDF para .NET. Aprimore a identidade visual, a aplicação de marcas d'água ou personalize documentos com eficiência.
 
 ### [Como adicionar um carimbo de imagem a um PDF usando Aspose.PDF para .NET: um guia completo](./add-image-stamp-pdf-aspose-dotnet/)
 Aprenda a adicionar carimbos de imagem, como logotipos ou marcas d'água, aos seus PDFs usando o Aspose.PDF para .NET. Este guia aborda configuração, implementação e aplicações práticas.

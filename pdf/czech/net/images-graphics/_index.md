@@ -111,8 +111,6 @@ Naučte se, jak přidat záhlaví obrázků do PDF dokumentů pomocí Aspose.PDF
 ### [Jak přidat obrazové razítko do záhlaví PDF pomocí Aspose.PDF pro .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Naučte se, jak přidávat obrázková razítka do záhlaví PDF pomocí Aspose.PDF pro .NET, a jak tak vylepšit značku a profesionalitu.
 
-### [Jak přidat obrazové razítko na stránky PDF pomocí Aspose.PDF pro .NET](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Naučte se, jak přidávat obrazová razítka na konkrétní stránky v PDF souborech pomocí Aspose.PDF pro .NET. Efektivně vylepšete branding, vodoznaky nebo personalizujte dokumenty.
 
 ### [Jak přidat obrazové razítko do PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce](./add-image-stamp-pdf-aspose-dotnet/)
 Naučte se, jak do PDF souborů přidávat obrazová razítka, jako jsou loga nebo vodoznaky, pomocí Aspose.PDF pro .NET. Tato příručka se zabývá nastavením, implementací a praktickými aplikacemi.

@@ -111,8 +111,6 @@ Bu kapsamlı adım adım kılavuzla Aspose.PDF for .NET'i kullanarak PDF belgele
 ### [Aspose.PDF for .NET Kullanarak PDF Başlıklarına Resim Damgası Nasıl Eklenir](./add-image-stamp-pdf-header-aspose-pdf/)
 Aspose.PDF for .NET ile PDF başlıklarınıza resim damgaları eklemeyi öğrenin, markanızı ve profesyonelliğinizi geliştirin.
 
-### [Aspose.PDF for .NET Kullanarak PDF Sayfalarına Resim Damgası Nasıl Eklenir](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Aspose.PDF for .NET kullanarak PDF'lerinizdeki belirli sayfalara resim damgaları eklemeyi öğrenin. Markalamayı, filigranlamayı geliştirin veya belgeleri etkili bir şekilde kişiselleştirin.
 
 ### [Aspose.PDF for .NET Kullanarak PDF'ye Resim Damgası Nasıl Eklenir: Kapsamlı Bir Kılavuz](./add-image-stamp-pdf-aspose-dotnet/)
 Aspose.PDF for .NET kullanarak PDF'lerinize logolar veya filigranlar gibi resim damgaları eklemeyi öğrenin. Bu kılavuz kurulum, uygulama ve pratik uygulamaları kapsar.

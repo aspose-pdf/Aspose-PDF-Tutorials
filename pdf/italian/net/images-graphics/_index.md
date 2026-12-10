@@ -139,8 +139,6 @@ Scopri come gestire lo stato grafico e impostare la trasparenza nei PDF usando A
 ### [Come aggiungere un timbro immagine alle intestazioni PDF utilizzando Aspose.PDF per .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Scopri come aggiungere timbri immagine alle intestazioni dei tuoi PDF con Aspose.PDF per .NET, migliorando il branding e la professionalità.
 
-### [Come aggiungere un timbro immagine alle pagine PDF utilizzando Aspose.PDF per .NET](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Scopri come aggiungere timbri immagine a pagine specifiche dei tuoi PDF utilizzando Aspose.PDF per .NET. Migliora il branding, applica filigrane o personalizza i documenti in modo efficiente.
 
 ### [Come aggiungere un timbro immagine a un PDF utilizzando Aspose.PDF per .NET: una guida completa](./add-image-stamp-pdf-aspose-dotnet/)
 Scopri come aggiungere timbri immagine, come loghi o filigrane, ai tuoi PDF utilizzando Aspose.PDF per .NET. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche.
