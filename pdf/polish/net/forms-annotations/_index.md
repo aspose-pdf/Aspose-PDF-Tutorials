@@ -37,8 +37,6 @@ Samouczek dotyczący kodu dla Aspose.PDF Net
 ### [Dodawanie pól tekstowych do formularzy PDF przy użyciu Aspose.PDF dla .NET: kompleksowy przewodnik](./add-textfields-pdf-aspose-dotnet-guide/)
 Dowiedz się, jak dynamicznie dodawać pola tekstowe do istniejących formularzy PDF za pomocą Aspose.PDF dla platformy .NET. Dzięki temu zarządzanie dokumentami stanie się łatwiejsze i dokładniejsze.
 
-### [Dodaj podpowiedź do pola PDF za pomocą Aspose.PDF dla .NET: przewodnik krok po kroku](./add-tooltip-to-pdf-field-aspose-pdf-net/)
-Dowiedz się, jak dodawać podpowiedzi do pól PDF za pomocą Aspose.PDF dla .NET. Ulepsz swoje formularze dzięki temu przewodnikowi krok po kroku.
 
 ### [Zautomatyzuj wypełnianie formularzy PDF danymi XML za pomocą Aspose.PDF dla .NET](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Dowiedz się, jak zautomatyzować wypełnianie formularzy PDF za pomocą danych Aspose.PDF i XML. Skorzystaj z tego przewodnika, aby uzyskać skuteczną implementację, wskazówki dotyczące wydajności i praktyczne zastosowania.

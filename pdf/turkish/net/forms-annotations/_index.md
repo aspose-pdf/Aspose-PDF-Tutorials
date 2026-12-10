@@ -37,8 +37,6 @@ Aspose.PDF Net için bir kod öğreticisi
 ### [.NET için Aspose.PDF Kullanarak PDF Formlarına TextField Ekleme: Kapsamlı Bir Kılavuz](./add-textfields-pdf-aspose-dotnet-guide/)
 Aspose.PDF for .NET'i kullanarak mevcut PDF formlarına dinamik olarak metin alanlarının nasıl ekleneceğini öğrenin, belge yönetiminizi kolay ve hassas bir şekilde geliştirin.
 
-### [.NET için Aspose.PDF ile PDF Alanına İpucu Ekleme: Adım Adım Kılavuz](./add-tooltip-to-pdf-field-aspose-pdf-net/)
-Aspose.PDF for .NET kullanarak PDF alanlarına araç ipuçlarının nasıl ekleneceğini öğrenin. Bu adım adım kılavuzla formlarınızı geliştirin.
 
 ### [Aspose.PDF for .NET Kullanarak XML Verileriyle PDF Form Doldurmayı Otomatikleştirin](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Aspose.PDF ve XML verilerini kullanarak PDF formlarını doldurmayı otomatikleştirmeyi öğrenin. Verimli uygulama, performans ipuçları ve gerçek dünya uygulamaları için bu kılavuzu izleyin.

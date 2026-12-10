@@ -37,8 +37,6 @@ Un tutorial sul codice per Aspose.PDF Net
 ### [Aggiungere campi di testo ai moduli PDF utilizzando Aspose.PDF per .NET: una guida completa](./add-textfields-pdf-aspose-dotnet-guide/)
 Scopri come aggiungere dinamicamente campi di testo ai moduli PDF esistenti utilizzando Aspose.PDF per .NET, migliorando la gestione dei documenti con facilità e precisione.
 
-### [Aggiungere un suggerimento al campo PDF con Aspose.PDF per .NET: guida passo passo](./add-tooltip-to-pdf-field-aspose-pdf-net/)
-Scopri come aggiungere descrizioni comandi ai campi PDF utilizzando Aspose.PDF per .NET. Migliora i tuoi moduli con questa guida passo passo.
 
 ### [Automatizza la compilazione di moduli PDF con dati XML utilizzando Aspose.PDF per .NET](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Scopri come automatizzare la compilazione di moduli PDF utilizzando Aspose.PDF e dati XML. Segui questa guida per un'implementazione efficiente, suggerimenti sulle prestazioni e applicazioni pratiche.

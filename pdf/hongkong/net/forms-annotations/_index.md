@@ -37,8 +37,6 @@ Aspose.PDF Net 程式碼教學
 ### [使用 Aspose.PDF for .NET 將文字欄位新增至 PDF 表單：綜合指南](./add-textfields-pdf-aspose-dotnet-guide/)
 了解如何使用 Aspose.PDF for .NET 動態地將文字欄位新增至現有 PDF 表單，輕鬆、精確地增強文件管理。
 
-### [使用 Aspose.PDF for .NET 為 PDF 欄位新增工具提示：逐步指南](./add-tooltip-to-pdf-field-aspose-pdf-net/)
-了解如何使用 Aspose.PDF for .NET 為 PDF 欄位新增工具提示。請按照本逐步指南增強您的表格。
 
 ### [使用 Aspose.PDF for .NET 自動填入 XML 數據](./import-xml-data-pdf-forms-aspose-pdf-net/)
 了解如何使用 Aspose.PDF 和 XML 資料自動填入 PDF 表單。遵循本指南可獲得高效實施、效能提示和實際應用。
