@@ -35,8 +35,8 @@ In this tutorial we’ll walk through everything you need to **add rectangle to 
 
 ## Prerequisites
 
-- .NET 6.0 or later (the code works with .NET Core and .NET Framework as well)
-- Aspose.Pdf for .NET NuGet package (`Install-Package Aspose.Pdf`)
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
+- Aspose.Pdf for .NET NuGet package (`Install-Package Aspose.PDF`)
 - A basic C# development environment (Visual Studio, VS Code, Rider, etc.)
 
 No other libraries are needed; everything else is handled by Aspose.Pdf itself.
@@ -84,31 +84,36 @@ Now comes the core of **how to draw rectangle**—defining its position and dime
 
 ```csharp
 // Step 3: Define a rectangle shape (x, y, width, height)
-// Coordinates are measured from the lower‑left corner of the page.
-var rectangleShape = new Rectangle(100, 500, 300, 200)
+var rectangleShape = new Aspose.Pdf.Drawing.Rectangle(100, 500, 300, 200)
 {
-    // Optional: set line color and fill color
-    BorderColor = Color.Black,
-    BorderWidth = 2,
-    FillColor = Color.LightGray
+    // Optional: set line color, line width, and fill color via GraphInfo
+    GraphInfo = new GraphInfo
+    {
+        Color = Color.Black,          // border (outline) color
+        LineWidth = 2,                // border thickness
+        FillColor = Color.LightGray   // interior fill color
+    }
 };
 ```
 
 **Why we set these properties:**  
-- `BorderColor` and `BorderWidth` control the outline, making the rectangle visible.  
-- `FillColor` gives it a subtle background, useful when you want to highlight a region.  
-- The constructor `(x, y, width, height)` lets you **draw rectangle in PDF** precisely where you need it.
+- `GraphInfo.Color` sets the outline (border) color.  
+- `GraphInfo.LineWidth` defines the outline thickness.  
+- `GraphInfo.FillColor` fills the interior, useful when you want to highlight a region.  
+
+The constructor `(x, y, width, height)` lets you **draw rectangle in PDF** precisely where you need it.
 
 ## Step 4: Add the Rectangle to the Page
 
-With the shape ready, we now **add shape to PDF** by attaching it to the page’s `Annotations` collection. Aspose.Pdf validates the bounds automatically, so you don’t have to worry about overflow.
+With the shape ready, we now **add shape to PDF** by attaching it to a `Graph` and then adding the `Graph` to the page’s `Paragraphs` collection.
 
 ```csharp
-// Step 4: Add the rectangle shape to the page
-page.Annotations.Add(rectangleShape);
+// Step 4: Add the rectangle shape to the page via a Graph
+var graph = new Graph(page.PageInfo.Width, page.PageInfo.Height);
+graph.Shapes.Add(rectangleShape);
+page.Paragraphs.Add(graph);
 ```
 
-**What happens under the hood:** The `Annotations` collection treats the rectangle as a vector graphic. When the PDF is rendered, the library translates our coordinates into the PDF content stream.
 
 ## Step 5: Save the Document
 
@@ -131,7 +136,6 @@ Putting all the pieces together, here’s the complete, ready‑to‑run program
 using System;
 using Aspose.Pdf;
 using Aspose.Pdf.Drawing;
-using Aspose.Pdf.Color;
 
 namespace PdfRectangleDemo
 {
@@ -146,15 +150,20 @@ namespace PdfRectangleDemo
             Page page = pdfDoc.Pages.Add();
 
             // Define a rectangle shape (x, y, width, height)
-            var rectangleShape = new Rectangle(100, 500, 300, 200)
+            var rectangleShape = new Aspose.Pdf.Drawing.Rectangle(100, 500, 300, 200)
             {
-                BorderColor = Color.Black,
-                BorderWidth = 2,
-                FillColor = Color.LightGray
+                GraphInfo = new GraphInfo
+                {
+                    Color = Color.Black,
+                    LineWidth = 2,
+                    FillColor = Color.LightGray
+                }
             };
 
-            // Add the rectangle to the page
-            page.Annotations.Add(rectangleShape);
+            // Add the rectangle to the page via a Graph
+            var graph = new Graph(page.PageInfo.Width, page.PageInfo.Height);
+            graph.Shapes.Add(rectangleShape);
+            page.Paragraphs.Add(graph);
 
             // Save the document
             string outputPath = "RectangleDemo.pdf";
@@ -165,30 +174,32 @@ namespace PdfRectangleDemo
 }
 ```
 
-**Expected output:** A file named `RectangleDemo.pdf` containing a single page with a centered light‑gray rectangle outlined in black. You can open it with Adobe Reader, Chrome, or any PDF viewer.
+You can open it with Adobe Reader, Chrome, or any PDF viewer.
 
 ## Common Variations & Edge Cases
 
 ### 1. Drawing Multiple Rectangles
 
-If you need to **add rectangle to PDF** more than once, simply create additional `Rectangle` objects and add each to `page.Annotations`. Looping over a collection of coordinates makes this trivial.
+If you need to **add rectangle to PDF** more than once, simply create additional `Rectangle` objects and add each to `graph.Shapes`. Looping over a collection of coordinates makes this trivial.
 
 ```csharp
 foreach (var rectInfo in rectangles)
 {
-    var rect = new Rectangle(rectInfo.X, rectInfo.Y, rectInfo.Width, rectInfo.Height)
+    var rect = new Aspose.Pdf.Drawing.Rectangle(rectInfo.X, rectInfo.Y, rectInfo.Width, rectInfo.Height)
     {
-        BorderColor = Color.Blue,
-        BorderWidth = 1,
-        FillColor = Color.Transparent
+        GraphInfo = new GraphInfo
+        {
+            Color = Color.Blue,
+            LineWidth = 1
+        }
     };
-    page.Annotations.Add(rect);
+    graph.Shapes.Add(rect);
 }
 ```
 
 ### 2. Using Different Units
 
-Aspose.Pdf works in points (1 pt = 1/72 inch). If you prefer millimeters, convert them first:
+If you prefer millimeters, convert them first:
 
 ```csharp
 double mmToPt = 72.0 / 25.4;
@@ -198,17 +209,14 @@ float y = (float)(150 * mmToPt);
 
 ### 3. Adding a Rectangle as a Form Field
 
-When you need an interactive rectangle (e.g., a clickable area), use a `LinkAnnotation` instead of a plain `Rectangle`. The code is similar but adds a URL or JavaScript action.
+The code is similar but adds a URL or JavaScript action.
 
 ### 4. Compatibility Concerns
 
-Aspose.Pdf version 23.9 (released early 2026) fully supports the APIs shown above. Older versions may require `page.AddAnnotation(rectangleShape)` instead of `page.Annotations.Add`. Always check the release notes if you encounter compile errors.
+If you run into compile errors, verify that you are referencing the correct namespaces and that your NuGet package is up to date.
 
 ## Pro Tips & Pitfalls
 
-- **Pro tip:** Set `FillColor = Color.Transparent` if you only need an outline. This reduces file size slightly.
-- **Watch out for:** Using coordinates that exceed the page dimensions. Aspose.Pdf will silently clip the shape, which can be confusing when debugging.
-- **Performance note:** Adding thousands of rectangles is fine, but if you’re generating large reports consider batching shapes into a single `Graphics` object to reduce overhead.
 
 ## Visual Reference
 
@@ -218,7 +226,7 @@ Below is a quick screenshot of the generated PDF (the rectangle is highlighted i
 
 ## Conclusion
 
-We’ve covered **how to draw rectangle** in a PDF using Aspose.Pdf for C#. By creating a `Document`, adding a `Page`, defining a `Rectangle` shape, and finally **adding shape to PDF**, you can generate vector‑based graphics with just a handful of lines. Whether you need to **add rectangle to pdf** for highlighting, layout debugging, or UI overlays, the approach scales nicely.
+We’ve covered **how to draw rectangle** in a PDF using Aspose.Pdf for C#. By creating a `Document`, adding a `Page`, defining a `Rectangle` shape, and finally **adding shape to PDF** via a `Graph`, you can generate vector‑based graphics with just a handful of lines. Whether you need to **add rectangle to pdf** for highlighting, layout debugging, or UI overlays, the approach scales nicely.
 
 Next, you might explore **draw shape on pdf** beyond rectangles—think circles, polylines, or even custom SVG paths. Or dive into text rendering, image insertion, and PDF form manipulation to build full‑featured reports. The Aspose.Pdf library offers a rich API, and with the fundamentals covered here you’re ready to experiment.
 
