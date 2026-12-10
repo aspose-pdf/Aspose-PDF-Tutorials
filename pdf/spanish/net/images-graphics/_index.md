@@ -65,8 +65,6 @@ Aprenda a aplicar efectos de transparencia a contenido PDF usando Aspose.PDF par
 ### [Identificación eficiente de imágenes PDF con Aspose.PDF para .NET](./master-image-identification-aspose-pdf-net/)
 Aprenda a identificar imágenes en escala de grises y RGB en archivos PDF con Aspose.PDF para .NET. Este tutorial abarca la instalación, la extracción de imágenes y consejos de rendimiento.
 
-### [Cómo usar GraphicsAbsorber – Extraer gráficos vectoriales de PDF con Aspose.Pdf](./how-to-use-graphicsabsorber-extract-vector-graphics-from-pdf/)
-Aprenda a extraer gráficos vectoriales de archivos PDF usando GraphicsAbsorber de Aspose.Pdf. Guía paso a paso con ejemplos en C#.
 
 ### [Convierta secuencias de imágenes a archivos PDF de forma eficiente con Aspose.PDF para .NET](./convert-image-stream-to-pdf-aspose-dotnet/)
 Aprenda a convertir secuencias de imágenes en documentos PDF de calidad profesional con Aspose.PDF para .NET. Siga esta guía paso a paso para optimizar sus flujos de trabajo con documentos.

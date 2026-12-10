@@ -223,8 +223,6 @@ Scopri come comprimere le immagini nei file Word mantenendo la qualità original
 ### [Overlay immagine PDF – aggiungi maschera e abilita la selezione automatica del vassoio](./image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/)
 Scopri come sovrapporre immagini a PDF, aggiungere maschere e attivare la selezione automatica del vassoio con Aspose.PDF per .NET.
 
-### [Come utilizzare GraphicsAbsorber – Estrarre grafica vettoriale da PDF con Aspose.Pdf](./how-to-use-graphicsabsorber-extract-vector-graphics-from-pdf/)
-Scopri come estrarre grafica vettoriale da PDF usando GraphicsAbsorber di Aspose.Pdf con esempi di codice C#.
 ### [Aggiungere ExtGState a PDF con Aspose.Pdf – Guida completa](./add-extgstate-to-pdf-with-aspose-pdf-complete-guide/)
 Scopri come utilizzare ExtGState per gestire trasparenza ed effetti grafici nei PDF con Aspose.Pdf in C#.
 ### [Aggiungere ExtGState personalizzato a PDF con Aspose.PDF – guida passo passo](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)

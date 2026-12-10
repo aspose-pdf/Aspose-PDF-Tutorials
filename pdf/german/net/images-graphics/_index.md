@@ -88,8 +88,6 @@ Erfahren Sie, wie Sie mit Aspose.Pdf für .NET Transparenz in PDF‑Dokumenten h
 ### [Effiziente PDF-Bildidentifizierung mit Aspose.PDF für .NET](./master-image-identification-aspose-pdf-net/)
 Erfahren Sie, wie Sie Graustufen- und RGB-Bilder in PDFs mit Aspose.PDF für .NET identifizieren. Dieses Tutorial behandelt Installation, Bildextraktion und Performance-Tipps.
 
-### [So verwenden Sie GraphicsAbsorber – Vektorgrafiken aus PDF mit Aspose.Pdf extrahieren](./how-to-use-graphicsabsorber-extract-vector-graphics-from-pdf/)
-Erfahren Sie, wie Sie mit Aspose.Pdf den GraphicsAbsorber einsetzen, um Vektorgrafiken aus PDF-Dateien zu extrahieren.
 
 ### [PDF-Grafikstatus in C# mit Aspose.Pdf erstellen – Schritt‑für‑Schritt‑Anleitung](./how-to-create-pdf-graphics-state-in-c-with-aspose-pdf/)
 Erfahren Sie, wie Sie mit Aspose.Pdf für .NET in C# einen PDF-Grafikstatus erstellen und anwenden.

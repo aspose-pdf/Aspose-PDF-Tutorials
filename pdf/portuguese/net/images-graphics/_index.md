@@ -201,8 +201,6 @@ Um tutorial de código para Aspose.PDF Net
 
 ### [Como extrair imagens de páginas específicas de um PDF usando Aspose.PDF para .NET](./extract-images-pdfs-specific-pages-aspose-dotnet/)
 
-### [Como usar o GraphicsAbsorber – Extrair gráficos vetoriais de PDF com Aspose.Pdf](./how-to-use-graphicsabsorber-extract-vector-graphics-from-pdf/)
-Aprenda a extrair gráficos vetoriais de PDFs usando o GraphicsAbsorber do Aspose.Pdf em C#.
 
 ### [Como extrair informações de páginas de PDF e renderizar imagens com Aspose.PDF para .NET (Guia 2023)](./extract-pdf-info-render-images-aspose-dotnet/)
 

@@ -213,8 +213,6 @@ Aspose.Words for .NET を使用して、Word 文書内の画像を品質を損�
 ### [画像オーバーレイ PDF チュートリアル – マスクを追加し自動トレイ選択を有効にする](./image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/)
 画像オーバーレイにマスクを適用し、自動トレイ選択機能を実装する方法を学びます。
 
-### [GraphicsAbsorber の使用方法 – Aspose.Pdf で PDF からベクター グラフィックを抽出する](./how-to-use-graphicsabsorber-extract-vector-graphics-from-pdf/)
-Aspose.Pdf の GraphicsAbsorber を使用して、PDF からベクター グラフィックを抽出する手順を学びます。
 ### [Aspose.Pdf を使用して PDF に ExtGState を追加する: 完全ガイド](./add-extgstate-to-pdf-with-aspose-pdf-complete-guide/)
 Aspose.Pdf の ExtGState 機能を活用し、PDF の透明度やブレンドモードなど高度な描画設定を追加する方法をステップバイステップで解説します。
 ### [Aspose.PDF を使用してカスタム ExtGState PDF を追加する: ステップバイステップ ガイド](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)

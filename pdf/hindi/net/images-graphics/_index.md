@@ -37,8 +37,6 @@
 
 ### [.NET के लिए Aspose.PDF का उपयोग करके छवियों को PDF में बदलें: चरण-दर-स्तर मार्गदर्शिका](./convert-images-pdf-aspose-net-guide/)
 जानें कि C# में .NET के लिए Aspose.PDF के साथ छवियों को एकल PDF में कैसे परिवर्तित किया जाए। यह मार्गदर्शिका चरण-दर-स्तर निर्देश, सुझाव और सर्वोत्तम अभ्यास प्रदान करती है।
-### [GraphicsAbsorber का उपयोग कैसे करें – Aspose.Pdf के साथ PDF से वेक्टर ग्राफ़िक्स निकालें](./how-to-use-graphicsabsorber-extract-vector-graphics-from-pdf/)
-Aspose.Pdf के GraphicsAbsorber का उपयोग करके PDF से वेक्टर ग्राफ़िक्स को आसानी से निकालें और पुन: उपयोग करें।
 
 
 ### [.NET के लिए Aspose.PDF का उपयोग करके SVG को PDF में बदलें: एक चरण-दर-स्तर मार्गदर्शिका](./svg-to-pdf-aspose-pdf-net-tutorial/)
