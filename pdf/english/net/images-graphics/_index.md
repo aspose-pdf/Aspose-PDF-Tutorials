@@ -64,12 +64,8 @@ Learn how to create and fill rectangles in PDF documents using Aspose-PDF for .N
 ### [How to Draw Rectangle in PDF with C# – Step‑by‑Step Guide]({{< relref "how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide" >}})
 Learn how to draw a rectangle in a PDF using Aspose.PDF for .NET with C#. Follow this step‑by‑step guide.
 
-### [Add Rectangle to PDF with C# – Full Aspose PDF Guide]({{< relref "add-rectangle-to-pdf-with-c-full-aspose-pdf-guide" >}})
-Learn how to add rectangles to PDF documents using Aspose.PDF for .NET with C# in this comprehensive guide.
 
 ### [Add Rectangle to PDF with Aspose.PDF – Complete Programming Guide]({{< relref "add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu" >}})
-### [Add Rectangle to PDF with C# – Full Aspose PDF Guide](./add-rectangle-to-pdf-with-c-full-aspose-pdf-guide/)
-Learn how to add rectangles to PDF documents using Aspose.PDF for .NET with C# in this comprehensive guide.
 
 ### [Add Rectangle to PDF with Aspose.PDF – Complete Programming Guide](./add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/)
 Learn how to add rectangles to PDF documents using Aspose.PDF for .NET with a complete programming guide and practical C# examples.

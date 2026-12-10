@@ -37,8 +37,6 @@ Naučte se, jak vytvářet a vyplňovat obdélníky v PDF dokumentech pomocí As
 
 ### [Jak nakreslit obdélník v PDF pomocí C# – krok za krokem](./how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/)
 Naučte se, jak pomocí Aspose.PDF pro .NET v C# kreslit obdélníky v PDF dokumentech v tomto podrobném průvodci.
-### [Jak přidat obdélník do PDF v C# – Kompletní průvodce Aspose PDF](./add-rectangle-to-pdf-with-c-full-aspose-pdf-guide/)
-Naučte se, jak pomocí Aspose.PDF pro .NET v C# přidat obdélník do PDF dokumentu.
 ### [Jak přidat obdélník do PDF pomocí Aspose.PDF – Kompletní programovací průvodce](./add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/)
 Naučte se, jak pomocí Aspose.PDF v .NET přidat obdélník do PDF souboru s podrobným kódem C#.
 ### [Jak přidat obdélník do PDF pomocí Aspose.PDF v C#](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)

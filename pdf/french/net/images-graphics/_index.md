@@ -38,8 +38,6 @@ Apprenez à convertir facilement des fichiers SVG en PDF de haute qualité avec 
 ### [Créer et remplir des rectangles dans des fichiers PDF avec Aspose.PDF pour .NET : guide étape par étape](./create-fill-rectangle-aspose-pdf-net/)
 Apprenez à créer et remplir des rectangles dans des documents PDF avec Aspose.PDF pour .NET. Ce guide étape par étape couvre toutes les étapes, de la configuration à l'implémentation en C#.
 
-### [Ajouter un rectangle à un PDF avec C# – Guide complet Aspose PDF](./add-rectangle-to-pdf-with-c-full-aspose-pdf-guide/)
-Apprenez à ajouter un rectangle à un PDF en C# avec Aspose.PDF grâce à ce guide complet pas à pas.
 
 ### [Ajouter un rectangle à un PDF avec Aspose.PDF – Guide complet de programmation](./add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/)
 Apprenez à ajouter un rectangle à un PDF avec Aspose.PDF grâce à un guide complet de programmation en C#.
