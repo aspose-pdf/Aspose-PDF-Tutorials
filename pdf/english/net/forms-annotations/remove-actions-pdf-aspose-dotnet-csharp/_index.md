@@ -37,7 +37,7 @@ Let's dive into the prerequisites before we start coding!
 Before you begin, ensure you have the following requirements and setups in place:
 
 ### Required Libraries and Versions:
-- **Aspose.PDF for .NET**: Version 22.x or later. Make sure to use the latest version available.
+- **Aspose.PDF for .NET**: The latest version. Make sure to use the latest version available.
   
 ### Environment Setup Requirements:
 - A development environment with .NET Core or .NET Framework installed.
@@ -103,7 +103,7 @@ Create an instance of `PdfContentEditor` to manipulate the PDF:
 
 ```csharp
 // Specify the path to your document directory
-string dataDir = RunExamples.GetDataDir_AsposePdfFacades_LinksActions();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 // Initialize PdfContentEditor
 PdfContentEditor contentEditor = new PdfContentEditor();
@@ -150,7 +150,7 @@ When working with PDF manipulation in .NET using Aspose.PDF, consider the follow
 
 - **Optimize Resource Usage**: Load only necessary documents into memory to minimize resource usage.
 - **Best Practices for Memory Management**:
-  - Dispose of `PdfContentEditor` objects after use by implementing the `IDisposable` interface.
+  - Dispose of `PdfContentEditor` objects after use by calling its `Dispose` method.
   - Monitor and manage your application’s memory footprint, especially when processing large numbers of PDFs.
 
 ## Conclusion
