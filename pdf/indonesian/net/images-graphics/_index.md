@@ -64,8 +64,6 @@ Pelajari cara menambahkan efek transparansi pada elemen PDF menggunakan Aspose.P
 ### [Cara Menambahkan Transparansi ke PDF Menggunakan Aspose.PDF di C#](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 Pelajari cara menambahkan transparansi ke PDF menggunakan Aspose.PDF di C# dengan contoh kode praktis.
 
-### [Menambahkan ExtGState ke PDF dengan Aspose.Pdf – Panduan Lengkap](./add-extgstate-to-pdf-with-aspose-pdf-complete-guide/)
-Pelajari cara menambahkan ExtGState untuk mengatur transparansi, blending, dan efek lainnya pada PDF menggunakan Aspose.Pdf dalam panduan lengkap ini.
 
 ### [Cara Menambahkan Graphics State PDF dan Mengontrol Transparansi dengan Aspose.PDF](./how-to-add-graphics-state-pdf-and-control-transparency-with/)
 Pelajari cara menambahkan state grafik dan mengatur transparansi pada PDF menggunakan Aspose.PDF untuk .NET.
