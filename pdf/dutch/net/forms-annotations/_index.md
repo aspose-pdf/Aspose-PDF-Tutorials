@@ -37,8 +37,6 @@ Een codetutorial voor Aspose.PDF Net
 ### [Tekstvelden toevoegen aan PDF-formulieren met Aspose.PDF voor .NET: een uitgebreide handleiding](./add-textfields-pdf-aspose-dotnet-guide/)
 Leer hoe u dynamisch tekstvelden kunt toevoegen aan bestaande PDF-formulieren met Aspose.PDF voor .NET, waarmee u uw documentbeheer eenvoudig en nauwkeurig kunt verbeteren.
 
-### [Tooltips toevoegen aan PDF-veld met Aspose.PDF voor .NET: stapsgewijze handleiding](./add-tooltip-to-pdf-field-aspose-pdf-net/)
-Leer hoe u tooltips toevoegt aan PDF-velden met Aspose.PDF voor .NET. Verbeter uw formulieren met deze stapsgewijze handleiding.
 
 ### [Automatiseer het invullen van PDF-formulieren met XML-gegevens met Aspose.PDF voor .NET](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Leer hoe u het invullen van PDF-formulieren kunt automatiseren met Aspose.PDF- en XML-gegevens. Volg deze handleiding voor efficiënte implementatie, prestatietips en praktische toepassingen.

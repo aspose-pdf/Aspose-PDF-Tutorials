@@ -37,8 +37,6 @@ Un tutoriel de code pour Aspose.PDF Net
 ### [Ajouter des champs de texte aux formulaires PDF avec Aspose.PDF pour .NET : guide complet](./add-textfields-pdf-aspose-dotnet-guide/)
 Découvrez comment ajouter dynamiquement des champs de texte aux formulaires PDF existants à l'aide d'Aspose.PDF pour .NET, améliorant ainsi la gestion de vos documents avec facilité et précision.
 
-### [Ajouter une info-bulle à un champ PDF avec Aspose.PDF pour .NET : guide étape par étape](./add-tooltip-to-pdf-field-aspose-pdf-net/)
-Apprenez à ajouter des infobulles aux champs PDF avec Aspose.PDF pour .NET. Améliorez vos formulaires grâce à ce guide étape par étape.
 
 ### [Automatisez le remplissage des formulaires PDF avec des données XML à l'aide d'Aspose.PDF pour .NET](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Apprenez à automatiser le remplissage de formulaires PDF avec Aspose.PDF et les données XML. Suivez ce guide pour une mise en œuvre efficace, des conseils de performance et des applications concrètes.

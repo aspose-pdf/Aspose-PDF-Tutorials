@@ -37,8 +37,6 @@ En kodhandledning för Aspose.PDF Net
 ### [Lägg till textfält i PDF-formulär med Aspose.PDF för .NET: En omfattande guide](./add-textfields-pdf-aspose-dotnet-guide/)
 Lär dig hur du dynamiskt lägger till textfält i befintliga PDF-formulär med Aspose.PDF för .NET, vilket förbättrar din dokumenthantering med enkelhet och precision.
 
-### [Lägg till verktygstips till PDF-fält med Aspose.PDF för .NET: Steg-för-steg-guide](./add-tooltip-to-pdf-field-aspose-pdf-net/)
-Lär dig hur du lägger till verktygstips i PDF-fält med Aspose.PDF för .NET. Förbättra dina formulär med den här steg-för-steg-guiden.
 
 ### [Automatisera ifyllning av PDF-formulär med XML-data med Aspose.PDF för .NET](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Lär dig hur du automatiserar ifyllning av PDF-formulär med Aspose.PDF och XML-data. Följ den här guiden för effektiv implementering, prestandatips och verkliga tillämpningar.

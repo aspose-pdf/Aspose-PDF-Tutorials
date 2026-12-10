@@ -37,11 +37,7 @@ Um tutorial de código para Aspose.PDF Net
 ### [Adicionar campos de texto a formulários PDF usando Aspose.PDF para .NET: um guia completo](./add-textfields-pdf-aspose-dotnet-guide/)
 Aprenda como adicionar dinamicamente campos de texto a formulários PDF existentes usando o Aspose.PDF para .NET, aprimorando seu gerenciamento de documentos com facilidade e precisão.
 
-### [Adicionar dica de ferramenta ao campo PDF com Aspose.PDF para .NET: guia passo a passo](./add-tooltip-to-pdf-field-aspose-pdf-net/)
-Aprenda a adicionar dicas de ferramentas a campos de PDF usando o Aspose.PDF para .NET. Aprimore seus formulários com este guia passo a passo.
 
-### [Adicionar dica de ferramenta ao campo PDF com Aspose.PDF para .NET: guia passo a passo](./add-tooltip-to-pdf-field-aspose-pdf-net/)
-Aprenda a adicionar dicas de ferramentas a campos de PDF usando o Aspose.PDF para .NET. Aprimore seus formulários com este guia passo a passo.
 
 ### [Automatize o preenchimento de formulários PDF com dados XML usando Aspose.PDF para .NET](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Aprenda a automatizar o preenchimento de formulários PDF usando Aspose.PDF e dados XML. Siga este guia para obter uma implementação eficiente, dicas de desempenho e aplicações práticas.
