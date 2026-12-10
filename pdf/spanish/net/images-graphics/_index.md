@@ -57,8 +57,6 @@ Aprenda a manipular el estado de gráficos y controlar la transparencia en archi
 ### [Agregar ExtGState personalizado a PDF con Aspose.PDF – guía paso a paso](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Aprenda a crear y aplicar un ExtGState personalizado en documentos PDF usando Aspose.PDF para .NET.
 
-### [Cómo añadir transparencia a archivos PDF con Aspose.PDF para .NET: guía paso a paso](./how-to-add-transparency-to-pdf-files-using-aspose-pdf-for-ne/)
-Aprenda a aplicar efectos de transparencia a contenido PDF usando Aspose.PDF para .NET, con ejemplos de código paso a paso.
 
 ### [Añadir estado gráfico a PDF con Aspose.PDF en C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 
