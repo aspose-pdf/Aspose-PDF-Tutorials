@@ -85,7 +85,6 @@
 
 ### [كيفية استخدام GraphicsAbsorber – استخراج الرسومات المتجهة من PDF باستخدام Aspose.PDF لـ .NET](./how-to-use-graphicsabsorber-extract-vector-graphics-from-pdf/)
 ### [إضافة ExtGState إلى PDF باستخدام Aspose.PDF – دليل شامل](./add-extgstate-to-pdf-with-aspose-pdf-complete-guide/)
-### [إضافة حالة الرسومات إلى PDF باستخدام Aspose.PDF لـ .NET – دليل خطوة بخطوة](./add-graphics-state-pdf-with-aspose-pdf-step-by-step-guide/)
 ### [ارسم أشكالًا شفافة في ملفات PDF باستخدام Aspose.PDF .NET](./draw-transparent-shapes-aspose-pdf-net/)
 برنامج تعليمي لبرمجة Aspose.PDF Net
 
