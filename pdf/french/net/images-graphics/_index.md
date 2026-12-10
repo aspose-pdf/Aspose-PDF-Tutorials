@@ -62,8 +62,6 @@ Un tutoriel de code pour Aspose.PDF Net
 Apprenez à appliquer la transparence aux éléments PDF en C# avec Aspose PDF grâce à ce guide détaillé.
 ### [Comment ajouter de la transparence à un PDF avec Aspose.PDF en C#](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 Apprenez à appliquer la transparence aux éléments PDF en C# avec Aspose.PDF grâce à ce guide détaillé.
-### [Comment définir la transparence dans un PDF avec Aspose PDF en C# : guide étape par étape](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-Apprenez à appliquer la transparence aux éléments d'un PDF en C# avec Aspose.PDF grâce à ce guide complet.
 ### [Ajouter l'état graphique PDF avec Aspose.PDF en C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 Apprenez à manipuler l'état graphique d'un PDF en C# avec Aspose.PDF grâce à ce guide détaillé.
 

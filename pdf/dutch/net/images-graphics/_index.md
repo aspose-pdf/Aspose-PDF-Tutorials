@@ -61,8 +61,6 @@ Leer hoe u transparantie-effecten op PDF‑pagina's toepast met Aspose PDF voor 
 
 ### [Transparantie toevoegen aan PDF met Aspose.PDF in C# – Stapsgewijze handleiding](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 Leer hoe u transparantie-effecten op PDF‑pagina's toepast met Aspose.PDF voor .NET in C#.
-### [Transparantie instellen in PDF met Aspose.Pdf C# – Stapsgewijze handleiding](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-Leer hoe u transparantie-effecten in een PDF instelt met Aspose.Pdf voor .NET in C#.
 
 ### [Hoe transparantie toevoegen aan PDF in C# met Aspose.PDF – Stapsgewijze handleiding](./how-to-add-transparency-to-pdf-in-c-with-aspose-pdf/)
 Leer hoe u transparantie-effecten op PDF‑pagina's toepast met Aspose.PDF voor .NET in C#.

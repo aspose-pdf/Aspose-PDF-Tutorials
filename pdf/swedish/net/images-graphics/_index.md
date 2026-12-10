@@ -140,8 +140,6 @@ Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET
 ### [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Lär dig hur du använder anpassade ExtGState‑inställningar för att kontrollera grafik‑ och transparenseffekter i PDF‑dokument med Aspose.PDF för .NET.
 
-### [Hur du ställer in transparens i en PDF med Aspose.Pdf C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-Lär dig hur du ställer in genomskinlighet för element i en PDF med Aspose.Pdf för .NET i C#.
 
 ### [Hur du ställer in transparens i en PDF med Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 Lär dig hur du ställer in transparens för element i en PDF med Aspose.Pdf för .NET.
@@ -149,8 +147,6 @@ Lär dig hur du ställer in transparens för element i en PDF med Aspose.Pdf fö
 ### [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Lär dig hur du använder anpassade ExtGState‑inställningar för att kontrollera grafik‑ och transparenseffekter i PDF‑dokument med Aspose.PDF för .NET.
 
-### [Hur du ställer in transparens i en PDF med Aspose.Pdf C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-Lär dig hur du ställer in genomskinlighet för element i en PDF med Aspose.Pdf för .NET i C#.
 
 ### [Lägg till grafikstatus i PDF med Aspose.PDF i C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 En guide för att hantera grafikstatus i PDF med Aspose.PDF i C#.
@@ -225,8 +221,6 @@ Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET
 ### [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Lär dig hur du använder anpassade ExtGState‑inställningar för att kontrollera grafik‑ och transparenseffekter i PDF‑dokument med Aspose.PDF för .NET.
 
-### [Hur du ställer in transparens i en PDF med Aspose.Pdf C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-Lär dig hur du ställer in genomskinlighet för element i en PDF med Aspose.Pdf för .NET i C#.
 
 ### [Hur du ställer in transparens i en PDF med Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 Lär dig hur du ställer in transparens för element i en PDF med Aspose.Pdf för .NET.
@@ -234,8 +228,6 @@ Lär dig hur du ställer in transparens för element i en PDF med Aspose.Pdf fö
 ### [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Lär dig hur du använder anpassade ExtGState‑inställningar för att kontrollera grafik‑ och transparenseffekter i PDF‑dokument med Aspose.PDF för .NET.
 
-### [Hur du ställer in transparens i en PDF med Aspose.Pdf C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-Lär dig hur du ställer in genomskinlighet för element i en PDF med Aspose.Pdf för .NET i C#.
 
 ### [Lägg till grafikstatus i PDF med Aspose.PDF i C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 En guide för att hantera grafikstatus i PDF med Aspose.PDF i C#.
@@ -310,8 +302,6 @@ Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET
 ### [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Lär dig hur du använder anpassade ExtGState‑inställningar för att kontrollera grafik‑ och transparenseffekter i PDF‑dokument med Aspose.PDF för .NET.
 
-### [Hur du ställer in transparens i en PDF med Aspose.Pdf C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-Lär dig hur du ställer in genomskinlighet för element i en PDF med Aspose.Pdf för .NET i C#.
 
 ### [Hur du ställer in transparens i en PDF med Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 Lär dig hur du ställer in transparens för element i en PDF med Aspose.Pdf för .NET.
@@ -319,8 +309,6 @@ Lär dig hur du ställer in transparens för element i en PDF med Aspose.Pdf fö
 ### [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Lär dig hur du använder anpassade ExtGState‑inställningar för att kontrollera grafik‑ och transparenseffekter i PDF‑dokument med Aspose.PDF för .NET.
 
-### [Hur du ställer in transparens i en PDF med Aspose.Pdf C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-Lär dig hur du ställer in genomskinlighet för element i en PDF med Aspose.Pdf för .NET i C#.
 
 ### [Lägg till grafikstatus i PDF med Aspose.PDF i C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 En guide för att hantera grafikstatus i PDF med Aspose.PDF i C#.
@@ -462,8 +450,6 @@ Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET
 ### [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Lär dig hur du använder anpassade ExtGState‑inställningar för att kontrollera grafik‑ och transparenseffekter i PDF‑dokument med Aspose.PDF för .NET.
 
-### [Hur du ställer in transparens i en PDF med Aspose.Pdf C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-Lär dig hur du ställer in genomskinlighet för element i en PDF med Aspose.Pdf för .NET i C#.
 
 ### [Hur du ställer in transparens i en PDF med Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 Lär dig hur du ställer in transparens för element i en PDF med Aspose.Pdf för .NET.
@@ -471,8 +457,6 @@ Lär dig hur du ställer in transparens för element i en PDF med Aspose.Pdf fö
 ### [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Lär dig hur du använder anpassade ExtGState‑inställningar för att kontrollera grafik‑ och transparenseffekter i PDF‑dokument med Aspose.PDF för .NET.
 
-### [Hur du ställer in transparens i en PDF med Aspose.Pdf C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-Lär dig hur du ställer in genomskinlighet för element i en PDF med Aspose.Pdf för .NET i C#.
 
 ### [Lägg till grafikstatus i PDF med Aspose.PDF i C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 En guide för att hantera grafikstatus i PDF med Aspose.PDF i C#.

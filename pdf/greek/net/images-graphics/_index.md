@@ -68,7 +68,6 @@
 ### [Πώς να προσθέσετε διαφάνεια σε PDF και να σχεδιάσετε ορθογώνιο σε PDF με το Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 Μάθετε πώς να εφαρμόσετε διαφάνεια και να σχεδιάσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
 
-### [Πώς να ορίσετε διαφάνεια σε PDF με το Aspose PDF σε C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
 
 Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
 

@@ -72,8 +72,6 @@ Aspose.PDF for .NET kullanarak C# ile PDF belgelerinin opaklığını nasıl aya
 ### [Aspose.PDF .NET Kullanarak PDF'ye Şeffaf Şekiller Çizin](./draw-transparent-shapes-aspose-pdf-net/)
 Aspose.PDF Net için bir kod öğreticisi
 
-### [Aspose.PDF for .NET ile PDF'de Şeffaflık Ayarlama: Adım Adım Kılavuz](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-Aspose.PDF for .NET kullanarak PDF belgelerinde şeffaflık efektlerini nasıl ekleyeceğinizi ve ayarlayacağınızı öğrenin.
 ### [Aspose.PDF for .NET kullanarak PDF dosyalarına şeffaflık ekleme](./how-to-add-transparency-to-pdf-files-using-aspose-pdf-for-ne/)
 Aspose.PDF for .NET ile PDF dosyalarına şeffaf öğeler ekleyerek belge görünümünü geliştirin.
 
