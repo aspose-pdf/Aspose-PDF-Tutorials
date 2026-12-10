@@ -20,7 +20,7 @@ keywords:
 
 # Mastering Line Annotations with Aspose.PDF .NET: A Comprehensive C# Guide
 
-Struggling to extract and manage line annotation properties from PDFs using C#? Dive into this comprehensive guide on leveraging the power of Aspose.PDF for .NET. This tutorial will walk you through efficiently reading line annotations, harnessing their properties such as scale ratio, unit label, conversion factor, and fraction separator. Explore how to set up your environment, implement features, explore practical applications, and optimize performance.
+Struggling to extract and manage line annotation properties from PDFs using C#? Dive into this comprehensive guide on leveraging the power of Aspose.PDF for .NET. This tutorial will walk you through efficiently reading line annotations, harnessing their properties such as scale ratio. Explore how to set up your environment, implement features, explore practical applications, and optimize performance.
 
 ## What You'll Learn
 - How to set up Aspose.PDF for .NET in your development environment
@@ -34,7 +34,6 @@ Let's prepare yourself for a smooth implementation by going through the prerequi
 ### Prerequisites
 Before we start, ensure you have the following in place:
 
-- **Aspose.PDF for .NET**: This library is crucial for handling PDF files. Ensure you have at least version 22.x installed.
 - **Development Environment**: Visual Studio (2019 or later) with .NET Core SDK installed.
 - **Basic C# Knowledge**: Familiarity with C# syntax and concepts will be helpful.
 
@@ -78,7 +77,7 @@ In this section, we will extract properties from line annotations in a PDF docum
 Begin by loading your PDF file into an `Aspose.Pdf.Document` object. Ensure you have the path to your PDF ready.
 
 ```csharp
-string dataDir = RunExamples.GetDataDir_AsposePdf_Miscellaneous();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 Document doc = new Document(dataDir + "ReadMeasure.pdf");
 ```
 
@@ -91,26 +90,11 @@ var lineAnnotation = (LineAnnotation)doc.Pages[1].Annotations[1];
 ```
 
 **3. Extract Properties**
-Use the following code snippets to read various properties of the line annotation.
+Use the following code snippet to read the scale ratio property of the line annotation.
 
 - **Scale Ratio**
   ```csharp
   Console.WriteLine(lineAnnotation.Measure.ScaleRatio);
-  ```
-
-- **Unit Label**
-  ```csharp
-  Console.WriteLine(lineAnnotation.Measure.AreaFormat[1].UnitLabel);
-  ```
-
-- **Conversion Factor**
-  ```csharp
-  Console.WriteLine(lineAnnotation.Measure.AreaFormat[1].ConvresionFactor);
-  ```
-
-- **Fraction Separator**
-  ```csharp
-  Console.WriteLine(lineAnnotation.Measure.AreaFormat[1].FractionSeparator);
   ```
 
 #### Key Configuration Options
