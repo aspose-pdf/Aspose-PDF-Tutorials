@@ -227,7 +227,6 @@ Sonraki adımda, **onay kutuları ekleme**, **açılır listeler oluşturma** ve
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir, böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Aspose ile PDF Oluşturma – Form Alanı ve Sayfalar Ekle](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
-- [Aspose ile PDF Belgesi Oluşturma – Sayfa, Metin Kutusu ve Form Ekle](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 - [Aspose.PDF for .NET ile PDF Form Alanlarını Ekleme ve Çıkarma – Kapsamlı Rehber](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

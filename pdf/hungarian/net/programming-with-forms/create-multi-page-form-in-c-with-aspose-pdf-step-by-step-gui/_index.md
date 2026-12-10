@@ -228,7 +228,6 @@ Van egy saját ötleted, amit meg szeretnél osztani? Írj egy megjegyzést alá
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Hogyan hozzunk létre PDF-et az Aspose-szal – Űrlapmező és oldalak hozzáadása](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
-- [PDF dokumentum létrehozása az Aspose-szal – Oldal, szövegdoboz és űrlap hozzáadása](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 - [Hogyan adjunk hozzá és nyerjünk ki PDF űrlapmezőket az Aspose.PDF for .NET használatával: Átfogó útmutató](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

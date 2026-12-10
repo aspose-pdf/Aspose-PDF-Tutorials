@@ -219,7 +219,6 @@ Console.WriteLine($"PDF saved to {outputPath}");
 
 - [วิธีสร้าง PDF ด้วย Aspose – เพิ่มฟิลด์ฟอร์มและหน้า](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [วิธีเพิ่ม Text Box PDF – สร้างฟิลด์ฟอร์ม PDF และบันทึกเอกสาร PDF ที่แก้ไข](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
-- [สร้างเอกสาร PDF ด้วย Aspose – เพิ่มหน้า, Text Box, และฟอร์ม](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -222,7 +222,6 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 
 - [Come creare PDF con Aspose – Aggiungere campo modulo e pagine](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [Come aggiungere Text Box PDF – Creare campo modulo PDF e salvare documento PDF modificato](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
-- [Creare documento PDF con Aspose – Aggiungere pagina, Text Box e modulo](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

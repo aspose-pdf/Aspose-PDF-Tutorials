@@ -216,7 +216,6 @@ Console.WriteLine($"PDF saved to {outputPath}");
 
 - [Aspose로 PDF 만들기 – 폼 필드 및 페이지 추가](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [텍스트 박스 PDF 추가 – PDF 폼 필드 만들기 및 편집된 PDF 문서 저장](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
-- [Aspose로 PDF 문서 만들기 – 페이지, 텍스트 박스 및 폼 추가](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

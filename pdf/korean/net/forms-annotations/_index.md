@@ -278,8 +278,6 @@ Aspose.PDF for .NET을 사용하여 PDF 필드의 문자 수 제한을 설정하
 ### [.NET용 Aspose.PDF를 사용하여 PDF 주석 업데이트: 포괄적인 가이드](./update-pdf-annotations-aspose-pdf-dotnet/)
 Aspose.PDF for .NET을 사용하여 PDF 주석을 프로그래밍 방식으로 업데이트하는 방법을 알아보세요. 이 가이드는 설정, 구현 및 성능 향상 팁을 다룹니다.
 
-### [Aspose.PDF .NET으로 PDF 문서 만들기 – 페이지, 텍스트 박스 및 양식 추가](./create-pdf-document-with-aspose-add-page-text-box-and-form/)
-Aspose.PDF for .NET을 사용하여 새 페이지를 추가하고 텍스트 박스와 양식 필드를 삽입하는 방법을 단계별로 안내합니다.
 
 ## 추가 자료
 

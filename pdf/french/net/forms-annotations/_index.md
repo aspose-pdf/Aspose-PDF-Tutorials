@@ -65,8 +65,6 @@ Apprenez à créer des PDF dynamiques avec des tableaux et des boutons radio ave
 ### [Créer un champ ComboBox PDF avec Aspose.PDF pour .NET : Guide du développeur](./create-pdf-combobox-aspose-pdf-net/)
 Apprenez à créer des documents PDF interactifs avec des champs ComboBox grâce à Aspose.PDF pour .NET. Ce guide couvre la configuration, la mise en œuvre et le dépannage.
 
-### [Créer un document PDF avec Aspose – Ajouter une page, une zone de texte et un formulaire](./create-pdf-document-with-aspose-add-page-text-box-and-form/)
-Apprenez à créer un document PDF, ajouter une page, une zone de texte et un formulaire avec Aspose.PDF pour .NET.
 
 ### [Création de PDF interactifs avec Aspose.PDF .NET : implémentation d'actions de survol pour un engagement accru](./interactive-pdfs-aspose-pdf-net-hover-actions/)
 Apprenez à créer des PDF interactifs avec Aspose.PDF pour .NET en ajoutant des actions de survol. Améliorez l'engagement et la compréhension des utilisateurs dans des documents tels que des rapports, des formulaires et des manuels.

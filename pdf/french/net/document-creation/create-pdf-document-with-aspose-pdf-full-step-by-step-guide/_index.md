@@ -225,7 +225,6 @@ N’hésitez pas à expérimenter — remplacer le rectangle par des cercles, ch
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un document PDF avec Aspose – Ajouter une page, une zone de texte et un formulaire](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 - [Comment ajouter et personnaliser les numéros de page dans les PDF avec Aspose.PDF pour .NET | Guide de manipulation de documents](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Comment convertir la taille de page PDF en A4 avec Aspose.PDF .NET | Guide de manipulation de documents](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 

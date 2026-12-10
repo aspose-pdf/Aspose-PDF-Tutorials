@@ -278,8 +278,6 @@ Tìm hiểu cách thiết lập và truy xuất giới hạn ký tự trong các
 ### [Cập nhật chú thích PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện](./update-pdf-annotations-aspose-pdf-dotnet/)
 Tìm hiểu cách cập nhật chú thích PDF theo chương trình bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm các mẹo thiết lập, triển khai và hiệu suất.
 
-### [Tạo tài liệu PDF với Aspose – Thêm trang, hộp văn bản và biểu mẫu](./create-pdf-document-with-aspose-add-page-text-box-and-form/)
-Hướng dẫn tạo tài liệu PDF, thêm trang, hộp văn bản và biểu mẫu bằng Aspose.PDF cho .NET.
 
 ## Tài nguyên bổ sung
 

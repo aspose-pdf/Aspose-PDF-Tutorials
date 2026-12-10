@@ -176,7 +176,6 @@ Span 準備好後，我們將它接到標籤內容樹的根節點。此步驟實
 
 ## 相關教學
 
-- [使用 Aspose 建立 PDF 文件 – 新增頁面、文字方塊與表單](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 - [使用 Aspose.PDF 建立 PDF 文件 – 新增頁面、圖形與儲存](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [使用 Aspose.PDF for .NET 建立標籤 PDF：提升無障礙與文件結構的完整指南](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
 

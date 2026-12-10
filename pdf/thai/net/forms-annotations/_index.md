@@ -278,8 +278,6 @@
 ### [อัปเดตคำอธิบายประกอบ PDF ด้วย Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์](./update-pdf-annotations-aspose-pdf-dotnet/)
 เรียนรู้วิธีอัปเดตคำอธิบายประกอบ PDF ด้วยโปรแกรมโดยใช้ Aspose.PDF สำหรับ .NET คู่มือนี้ครอบคลุมถึงเคล็ดลับการตั้งค่า การใช้งาน และประสิทธิภาพการทำงาน
 
-### [สร้าง PDF Document with Aspose – Add Page, Text Box, and Form](./create-pdf-document-with-aspose-add-page-text-box-and-form/)
-เรียนรู้วิธีสร้างเอกสาร PDF, เพิ่มหน้า, กล่องข้อความและแบบฟอร์มโดยใช้ Aspose.PDF สำหรับ .NET
 
 ## แหล่งข้อมูลเพิ่มเติม
 

@@ -269,7 +269,6 @@ Boldog kódolást, és nyugodtan kísérletezzen különböző téglalapokkal, b
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsék az API további funkcióinak elsajátítását és alternatív megvalósítási módok felfedezését saját projektjeiben.
 
-- [PDF dokumentum létrehozása Aspose‑szal – oldal, szövegdoboz és űrlap hozzáadása](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 - [Hogyan hozzunk létre PDF‑et Aspose‑szal – űrlapmező és oldalak hozzáadása](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [Hogyan adjunk szövegbélyegzőt PDF‑hez Aspose.PDF .NET használatával: átfogó útmutató](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 
