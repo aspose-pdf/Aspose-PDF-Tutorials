@@ -108,8 +108,6 @@ Dowiedz się, jak dodawać nagłówki obrazów do dokumentów PDF za pomocą Asp
 ### [Jak dodać stempel obrazkowy do nagłówków PDF za pomocą Aspose.PDF dla .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Dowiedz się, jak dodawać stemple graficzne do nagłówków plików PDF za pomocą Aspose.PDF dla platformy .NET, zwiększając w ten sposób rozpoznawalność marki i profesjonalizm.
 
-### [Jak dodać stempel obrazkowy do stron PDF za pomocą Aspose.PDF dla .NET](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Dowiedz się, jak dodawać stemple graficzne do określonych stron w plikach PDF za pomocą Aspose.PDF dla .NET. Ulepsz branding, znaki wodne lub personalizuj dokumenty w wydajny sposób.
 
 ### [Jak dodać stempel graficzny do pliku PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik](./add-image-stamp-pdf-aspose-dotnet/)
 Dowiedz się, jak dodawać stemple graficzne, takie jak logo lub znaki wodne, do plików PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania.

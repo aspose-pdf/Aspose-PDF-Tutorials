@@ -124,8 +124,6 @@ Pelajari cara menambahkan header gambar ke dokumen PDF Anda menggunakan Aspose.P
 ### [Cara Menambahkan Cap Gambar ke Header PDF Menggunakan Aspose.PDF untuk .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Pelajari cara menambahkan stempel gambar ke tajuk PDF Anda dengan Aspose.PDF untuk .NET, meningkatkan pencitraan merek dan profesionalisme.
 
-### [Cara Menambahkan Cap Gambar ke Halaman PDF Menggunakan Aspose.PDF untuk .NET](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Pelajari cara menambahkan stempel gambar ke halaman tertentu dalam PDF Anda menggunakan Aspose.PDF untuk .NET. Tingkatkan pencitraan merek, pemberian tanda air, atau personalisasikan dokumen secara efisien.
 
 ### [Cara Menambahkan Cap Gambar ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap](./add-image-stamp-pdf-aspose-dotnet/)
 Pelajari cara menambahkan stempel gambar, seperti logo atau tanda air, ke PDF Anda menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis.

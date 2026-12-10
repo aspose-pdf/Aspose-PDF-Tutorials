@@ -133,8 +133,6 @@ Erfahren Sie in dieser umfassenden Schritt‑für‑Schritt‑Anleitung, wie Sie
 ### [So fügen Sie mit Aspose.PDF für .NET einen Bildstempel zu PDF‑Kopfzeilen hinzufügen](./add-image-stamp-pdf-header-aspose-pdf/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET Bildstempel zu Ihren PDF‑Kopfzeilen hinzufügen und so Ihr Branding und Ihre Professionalität verbessern.
 
-### [So fügen Sie PDF‑Seiten mit Aspose.PDF für .NET einen Bildstempel hinzu](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Erfahren Sie, wie Sie mit Aspose.PDF für .NET Bildstempel zu bestimmten Seiten Ihrer PDF‑Dateien hinzufügen. Verbessern Sie Ihr Branding, fügen Sie Wasserzeichen hinzu oder personalisieren Sie Dokumente effizient.
 
 ### [So fügen Sie mit Aspose.PDF für .NET einem PDF einen Bildstempel hinzufügen: Eine umfassende Anleitung](./add-image-stamp-pdf-aspose-dotnet/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET Bildstempel wie Logos oder Wasserzeichen zu Ihren PDFs hinzufügen. Diese Anleitung behandelt Einrichtung, Implementierung und praktische Anwendungen.

@@ -125,8 +125,6 @@ Tìm hiểu cách thêm tiêu đề hình ảnh vào tài liệu PDF của bạn
 ### [Cách thêm tem hình ảnh vào tiêu đề PDF bằng Aspose.PDF cho .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Tìm hiểu cách thêm tem hình ảnh vào tiêu đề PDF của bạn bằng Aspose.PDF cho .NET, nâng cao thương hiệu và tính chuyên nghiệp.
 
-### [Cách thêm tem hình ảnh vào trang PDF bằng Aspose.PDF cho .NET](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Tìm hiểu cách thêm tem hình ảnh vào các trang cụ thể trong tệp PDF của bạn bằng Aspose.PDF cho .NET. Tăng cường thương hiệu, hình mờ hoặc cá nhân hóa tài liệu một cách hiệu quả.
 
 ### [Cách thêm tem hình ảnh vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện](./add-image-stamp-pdf-aspose-dotnet/)
 Tìm hiểu cách thêm tem hình ảnh, chẳng hạn như logo hoặc hình mờ, vào PDF của bạn bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế.

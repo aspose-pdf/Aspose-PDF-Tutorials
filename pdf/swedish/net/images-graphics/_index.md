@@ -112,8 +112,6 @@ Lär dig hur du lägger till bildrubriker i dina PDF-dokument med Aspose.PDF fö
 ### [Hur du lägger till en bildstämpel i PDF-rubriker med Aspose.PDF för .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Lär dig hur du lägger till bildstämplar i dina PDF-rubriker med Aspose.PDF för .NET, vilket förbättrar varumärkesbyggande och professionalism.
 
-### [Hur du lägger till en bildstämpel på PDF-sidor med Aspose.PDF för .NET](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Lär dig hur du lägger till bildstämplar på specifika sidor i dina PDF-filer med Aspose.PDF för .NET. Förbättra varumärkesbyggande, vattenstämpla eller personifiera dokument effektivt.
 
 ### [Så här lägger du till en bildstämpel i en PDF med Aspose.PDF för .NET: En omfattande guide](./add-image-stamp-pdf-aspose-dotnet/)
 Lär dig hur du lägger till bildstämplar, till exempel logotyper, på dina PDF-filer med Aspose.PDF för .NET. Den här guiden behandlar installation, implementering och praktiska tillämpningar.
@@ -202,8 +200,6 @@ Lär dig hur du lägger till bildrubriker i dina PDF-dokument med Aspose.PDF fö
 ### [Hur du lägger till en bildstämpel i PDF-rubriker med Aspose.PDF för .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Lär dig hur du lägger till bildstämplar i dina PDF-rubriker med Aspose.PDF för .NET, vilket förbättrar varumärkesbyggande och professionalism.
 
-### [Hur du lägger till en bildstämpel på PDF-sidor med Aspose.PDF för .NET](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Lär dig hur du lägger till bildstämplar på specifika sidor i dina PDF-filer med Aspose.PDF för .NET. Förbättra varumärkesbyggande, vattenstämpla eller personifiera dokument effektivt.
 
 ### [Så här lägger du till en bildstämpel i en PDF med Aspose.PDF för .NET: En omfattande guide](./add-image-stamp-pdf-aspose-dotnet/)
 Lär dig hur du lägger till bildstämplar, till exempel logotyper, på dina PDF-filer med Aspose.PDF för .NET. Den här guiden behandlar installation, implementering och praktiska tillämpningar.
@@ -289,8 +285,6 @@ Lär dig hur du lägger till bildrubriker i dina PDF-dokument med Aspose.PDF fö
 ### [Hur du lägger till en bildstämpel i PDF-rubriker med Aspose.PDF för .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Lär dig hur du lägger till bildstämplar i dina PDF-rubriker med Aspose.PDF för .NET, vilket förbättrar varumärkesbyggande och professionalism.
 
-### [Hur du lägger till en bildstämpel på PDF-sidor med Aspose.PDF för .NET](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Lär dig hur du lägger till bildstämplar på specifika sidor i dina PDF-filer med Aspose.PDF för .NET. Förbättra varumärkesbyggande, vattenstämpla eller personifiera dokument effektivt.
 
 ### [Så här lägger du till en bildstämpel i en PDF med Aspose.PDF för .NET: En omfattande guide](./add-image-stamp-pdf-aspose-dotnet/)
 Lär dig hur du lägger till bildstämplar, till exempel logotyper, på dina PDF-filer med Aspose.PDF för .NET. Den här guiden behandlar installation, implementering och praktiska tillämpningar.
@@ -376,8 +370,6 @@ Lär dig hur du lägger till bildrubriker i dina PDF-dokument med Aspose.PDF fö
 ### [Hur du lägger till en bildstämpel i PDF-rubriker med Aspose.PDF för .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Lär dig hur du lägger till bildstämplar i dina PDF-rubriker med Aspose.PDF för .NET, vilket förbättrar varumärkesbyggande och professionalism.
 
-### [Hur du lägger till en bildstämpel på PDF-sidor med Aspose.PDF för .NET](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Lär dig hur du lägger till bildstämplar på specifika sidor i dina PDF-filer med Aspose.PDF för .NET. Förbättra varumärkesbyggande, vattenstämpla eller personifiera dokument effektivt.
 
 ### [Så här lägger du till en bildstämpel i en PDF med Aspose.PDF för .NET: En omfattande guide](./add-image-stamp-pdf-aspose-dotnet/)
 Lär dig hur du lägger till bildstämplar, till exempel logotyper, på dina PDF-filer med Aspose.PDF för .NET. Den här guiden behandlar installation, implementering och praktiska tillämpningar.
@@ -442,8 +434,6 @@ Lär dig hur du lägger till bildrubriker i dina PDF-dokument med Aspose.PDF fö
 ### [Hur du lägger till en bildstämpel i PDF-rubriker med Aspose.PDF för .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Lär dig hur du lägger till bildstämplar i dina PDF-rubriker med Aspose.PDF för .NET, vilket förbättrar varumärkesbyggande och professionalism.
 
-### [Hur du lägger till en bildstämpel på PDF-sidor med Aspose.PDF för .NET](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Lär dig hur du lägger till bildstämplar på specifika sidor i dina PDF-filer med Aspose.PDF för .NET. Förbättra varumärkesbyggande, vattenstämpla eller personifiera dokument effektivt.
 
 ### [Så här lägger du till en bildstämpel i en PDF med Aspose.PDF för .NET: En omfattande guide](./add-image-stamp-pdf-aspose-dotnet/)
 Lär dig hur du lägger till bildstämplar, till exempel logotyper, på dina PDF-filer med Aspose.PDF för .NET. Den här guiden behandlar installation, implementering och praktiska tillämpningar.

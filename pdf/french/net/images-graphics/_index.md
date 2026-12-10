@@ -127,8 +127,6 @@ Découvrez comment ajouter des en-têtes d'image à vos documents PDF à l'aide 
 ### [Comment ajouter un tampon d'image aux en-têtes PDF avec Aspose.PDF pour .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Découvrez comment ajouter des tampons d'image à vos en-têtes PDF avec Aspose.PDF pour .NET, améliorant ainsi l'image de marque et le professionnalisme.
 
-### [Comment ajouter un tampon d'image aux pages PDF avec Aspose.PDF pour .NET](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Découvrez comment ajouter des tampons d'image à des pages spécifiques de vos PDF avec Aspose.PDF pour .NET. Améliorez votre image de marque, ajoutez des filigranes ou personnalisez vos documents efficacement.
 
 ### [Comment ajouter un tampon d'image à un PDF avec Aspose.PDF pour .NET : guide complet](./add-image-stamp-pdf-aspose-dotnet/)
 Découvrez comment ajouter des tampons d'image, tels que des logos ou des filigranes, à vos PDF avec Aspose.PDF pour .NET. Ce guide couvre la configuration, la mise en œuvre et les applications pratiques.
