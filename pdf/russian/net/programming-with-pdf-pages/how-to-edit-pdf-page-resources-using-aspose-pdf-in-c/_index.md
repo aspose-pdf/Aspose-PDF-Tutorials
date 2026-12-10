@@ -265,7 +265,6 @@ namespace PdfResourceEditor
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Редактировать словарь ресурсов PDF с Aspose.PDF – руководство C#](/pdf/english/net/programming-with-operators/edit-pdf-resource-dictionary-with-aspose-pdf-c-guide/)
-- [Добавить графическое состояние в PDF с Aspose.Pdf – пошаговое руководство](/pdf/english/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-step-by-step-guide/)
 - [Сохранить обновлённый PDF – редактировать ресурсы PDF с Aspose.Pdf](/pdf/english/net/document-manipulation/save-updated-pdf-edit-pdf-resources-with-aspose-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

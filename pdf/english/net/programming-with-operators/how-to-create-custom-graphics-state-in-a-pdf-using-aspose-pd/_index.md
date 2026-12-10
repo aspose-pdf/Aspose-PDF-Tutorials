@@ -207,7 +207,6 @@ Feel free to adapt the code for multi‑page documents, different opacity values
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to add graphics state PDF and control transparency with Aspose.PDF](/net/images-graphics/how-to-add-graphics-state-pdf-and-control-transparency-with/)
-- [Add graphics state PDF with Aspose.Pdf – step‑by‑step guide](/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-step-by-step-guide/)
 - [How to create empty graphics state in a PDF with C#](/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

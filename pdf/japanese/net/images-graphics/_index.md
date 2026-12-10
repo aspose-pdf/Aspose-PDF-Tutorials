@@ -29,8 +29,6 @@ Aspose.PDF for .NET を使用して、ロゴなどの画像スタンプを PDF �
 ### [Aspose.PDF for .NET を使用して PDF に画像を追加する: ステップバイステップガイド](./adding-images-aspose-pdf-net-guide/)
 この詳細なガイドでは、Aspose.PDF for .NET を使用してPDFドキュメントに画像を追加する方法を学びます。XImageコレクションと行列変換をマスターすることで、レポートやパンフレットのクオリティを高めましょう。
 
-### [Aspose.PDF を使用してグラフィックスステートを PDF に追加する: ステップバイステップ ガイド](./add-graphics-state-pdf-with-aspose-pdf-step-by-step-guide/)
-Aspose.PDF for .NET を使って PDF にグラフィックスステートを追加し、描画設定を制御する方法を学びます。
 
 ### [Aspose.PDF for .NET でグラデーション シェーディング付きのテキストを追加する: ステップバイステップ ガイド](./add-text-gradient-shading-aspose-pdf-net/)
 Aspose.PDF for .NET を使用して、PDF にグラデーション付きのテキストを追加する方法を学びましょう。このガイドに従って、ドキュメントの美しさと読みやすさを向上させましょう。

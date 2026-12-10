@@ -51,8 +51,6 @@ Dowiedz się, jak wstawiać prostokąty do dokumentów PDF przy użyciu Aspose.P
 ### [Utwórz niestandardowe stemple PDF za pomocą Aspose.PDF w .NET](./create-custom-pdf-stamps-aspose-pdf-net/)
 Samouczek dotyczący kodu dla Aspose.PDF Net
 
-### [Dodaj stan graficzny PDF za pomocą Aspose.Pdf – przewodnik krok po kroku](./add-graphics-state-pdf-with-aspose-pdf-step-by-step-guide/)
-Dowiedz się, jak zarządzać stanem graficznym w dokumentach PDF przy użyciu Aspose.Pdf w .NET, krok po kroku.
 
 ### [Tworzenie plików PDF z wyróżnieniami obramowania przy użyciu Aspose.PDF .NET: kompleksowy przewodnik dla programistów](./create-pdf-borders-highlight-aspose-pdf-net/)
 Dowiedz się, jak tworzyć atrakcyjne wizualnie dokumenty PDF, wyodrębniając i wyróżniając akapity za pomocą Aspose.PDF .NET. Popraw czytelność dokumentu dzięki niestandardowym obramowaniom.
