@@ -34,7 +34,7 @@ Let's dive in!
 
 ### Prerequisites
 Before you begin, ensure that you have the following:
-- **.NET Framework or .NET Core** installed on your machine (version 4.6.1 or later is recommended).
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - Basic knowledge of C# programming and familiarity with Visual Studio.
 - An environment set up for .NET development.
 
@@ -165,7 +165,7 @@ public void AddImageAndTable()
         FixHeight = 20
     };
     
-text.FootNote.Paragraphs.Add(image);
+    text.FootNote.Paragraphs.Add(image);
     
     TextFragment footNoteText = new TextFragment("footnote text") {
         TextState = { FontSize = 20 },
@@ -178,7 +178,7 @@ text.FootNote.Paragraphs.Add(image);
     Aspose.Pdf.Table table = new Aspose.Pdf.Table();
     table.Rows.Add().Cells.Add().Paragraphs.Add(new TextFragment("Row 1 Cell 1"));
     
-text.FootNote.Paragraphs.Add(table);
+    text.FootNote.Paragraphs.Add(table);
     
     page.Paragraphs.Add(text);
 
@@ -225,14 +225,6 @@ Consider exploring further features like adding hyperlinks or encrypting PDFs wi
 ### FAQ Section
 1. **Can I use Aspose.PDF for .NET in a commercial project?**
    - Yes, after purchasing a license, you can use it commercially.
-2. **How do I add multiple footnotes on the same page?**
-   - Add multiple `TextFragment` objects with different footnotes to the same `Page.Paragraphs` collection.
-3. **Can I customize footnote numbering and styles across the entire document?**
-   - Yes, you can set global footnote settings using the `Document.FootNoteOptions` property.
-4. **What is the difference between footnotes and endnotes in Aspose.PDF for .NET?**
-   - Footnotes appear at the bottom of the page where they are referenced, while endnotes collect all references at the end of the document.
-5. **Are there limitations on the size or content of footnotes in Aspose.PDF for .NET?**
-   - Footnotes should be concise; large amounts of text may affect layout and performance.
 
 ### Additional Resources
 - [Aspose.PDF Documentation](https://docs.aspose.com/pdf/net/)
