@@ -264,7 +264,6 @@ namespace PdfResourceEditor
 
 - [Aspose.PDF के साथ PDF रिसोर्स डिक्शनरी को एडिट करें – C# गाइड](/pdf/english/net/programming-with-operators/edit-pdf-resource-dictionary-with-aspose-pdf-c-guide/)
 - [Aspose.Pdf के साथ ग्राफ़िक्स स्टेट PDF जोड़ें – चरण‑दर‑चरण गाइड](/pdf/english/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-step-by-step-guide/)
-- [अपडेटेड PDF सेव करें – Aspose.Pdf के साथ PDF रिसोर्सेज को एडिट करें](/pdf/english/net/document-manipulation/save-updated-pdf-edit-pdf-resources-with-aspose-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

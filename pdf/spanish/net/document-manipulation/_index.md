@@ -347,8 +347,6 @@ Aprenda a eliminar fuentes incrustadas de archivos PDF usando Aspose.PDF para .N
 ### [Cómo reparar archivos PDF con Aspose.PDF – Guía completa](./how-to-fix-pdf-files-with-aspose-pdf-complete-guide/)
 Aprenda a reparar archivos PDF dañados o corruptos usando Aspose.PDF con esta guía paso a paso.
 
-### [Guardar PDF actualizado – Editar recursos PDF con Aspose.PDF](./save-updated-pdf-edit-pdf-resources-with-aspose-pdf/)
-Aprenda a guardar un PDF actualizado después de editar sus recursos usando Aspose.PDF para .NET.
 
 
 ### [Cómo guardar un PDF modificado y agregar numeración Bates en C#](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)

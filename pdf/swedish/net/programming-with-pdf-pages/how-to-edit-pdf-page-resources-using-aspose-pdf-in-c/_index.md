@@ -262,7 +262,6 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Redigera PDF‑resursordlista med Aspose.PDF – C#‑guide](/pdf/english/net/programming-with-operators/edit-pdf-resource-dictionary-with-aspose-pdf-c-guide/)
 - [Lägg till grafik‑tillstånd pdf med Aspose.Pdf – steg‑för‑steg‑guide](/pdf/english/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Spara uppdaterad PDF – redigera PDF‑resurser med Aspose.Pdf](/pdf/english/net/document-manipulation/save-updated-pdf-edit-pdf-resources-with-aspose-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

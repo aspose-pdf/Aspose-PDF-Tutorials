@@ -260,7 +260,6 @@ Run the program:
 
 - [使用 Aspose.PDF 编辑 PDF 资源字典 – C# 指南](/pdf/english/net/programming-with-operators/edit-pdf-resource-dictionary-with-aspose-pdf-c-guide/)
 - [使用 Aspose.Pdf 添加图形状态 PDF – 步骤指南](/pdf/english/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-step-by-step-guide/)
-- [保存更新的 PDF – 使用 Aspose.Pdf 编辑 PDF 资源](/pdf/english/net/document-manipulation/save-updated-pdf-edit-pdf-resources-with-aspose-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

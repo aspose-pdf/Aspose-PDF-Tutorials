@@ -261,7 +261,6 @@ namespace PdfResourceEditor
 
 - [Aspose.PDF を使用した PDF リソース辞書の編集 – C# ガイド](/pdf/english/net/programming-with-operators/edit-pdf-resource-dictionary-with-aspose-pdf-c-guide/)
 - [Aspose.PDF でグラフィックスステートを追加 – ステップバイステップ ガイド](/pdf/english/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-step-by-step-guide/)
-- [更新された PDF の保存 – Aspose.PDF で PDF リソースを編集](/pdf/english/net/document-manipulation/save-updated-pdf-edit-pdf-resources-with-aspose-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -263,7 +263,6 @@ namespace PdfResourceEditor
 
 - [Aspose.PDF를 사용한 PDF 리소스 사전 편집 – C# 가이드](/pdf/english/net/programming-with-operators/edit-pdf-resource-dictionary-with-aspose-pdf-c-guide/)
 - [Aspose.Pdf로 그래픽 상태 추가 – 단계별 가이드](/pdf/english/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-step-by-step-guide/)
-- [업데이트된 PDF 저장 – Aspose.Pdf로 PDF 리소스 편집](/pdf/english/net/document-manipulation/save-updated-pdf-edit-pdf-resources-with-aspose-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
