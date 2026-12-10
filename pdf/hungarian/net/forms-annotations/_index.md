@@ -37,8 +37,6 @@ Kód oktatóanyag az Aspose.PDF Nethez
 ### [Szövegmezők hozzáadása PDF űrlapokhoz az Aspose.PDF for .NET használatával: Átfogó útmutató](./add-textfields-pdf-aspose-dotnet-guide/)
 Ismerje meg, hogyan adhat hozzá dinamikusan szövegmezőket meglévő PDF űrlapokhoz az Aspose.PDF for .NET segítségével, így könnyedén és precízen javíthatja dokumentumkezelését.
 
-### [Eszközleírás hozzáadása PDF mezőhöz az Aspose.PDF for .NET segítségével: Lépésről lépésre útmutató](./add-tooltip-to-pdf-field-aspose-pdf-net/)
-Ismerje meg, hogyan adhat hozzá eszköztippeket PDF mezőkhöz az Aspose.PDF for .NET használatával. Tegye teljessé űrlapjait ezzel a lépésről lépésre bemutató útmutatóval.
 
 ### [PDF űrlapok kitöltésének automatizálása XML adatokkal az Aspose.PDF for .NET használatával](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Ismerje meg, hogyan automatizálhatja a PDF űrlapok kitöltését Aspose.PDF és XML adatok használatával. Kövesse ezt az útmutatót a hatékony megvalósításhoz, a teljesítményre vonatkozó tippekhez és a valós alkalmazásokhoz.

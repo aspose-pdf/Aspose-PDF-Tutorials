@@ -37,8 +37,6 @@ Hướng dẫn mã cho Aspose.PDF Net
 ### [Thêm TextFields vào biểu mẫu PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện](./add-textfields-pdf-aspose-dotnet-guide/)
 Tìm hiểu cách thêm trường văn bản động vào biểu mẫu PDF hiện có bằng Aspose.PDF cho .NET, giúp bạn quản lý tài liệu dễ dàng và chính xác hơn.
 
-### [Thêm Tooltip vào Trường PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước](./add-tooltip-to-pdf-field-aspose-pdf-net/)
-Tìm hiểu cách thêm chú giải công cụ vào các trường PDF bằng Aspose.PDF cho .NET. Cải thiện biểu mẫu của bạn bằng hướng dẫn từng bước này.
 
 ### [Tự động điền biểu mẫu PDF bằng dữ liệu XML bằng Aspose.PDF cho .NET](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Tìm hiểu cách tự động điền biểu mẫu PDF bằng Aspose.PDF và dữ liệu XML. Thực hiện theo hướng dẫn này để triển khai hiệu quả, mẹo về hiệu suất và ứng dụng thực tế.

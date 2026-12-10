@@ -37,8 +37,6 @@ Tutorial kode untuk Aspose.PDF Net
 ### [Menambahkan TextFields ke Formulir PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap](./add-textfields-pdf-aspose-dotnet-guide/)
 Pelajari cara menambahkan bidang teks secara dinamis ke formulir PDF yang ada menggunakan Aspose.PDF untuk .NET, meningkatkan manajemen dokumen Anda dengan mudah dan tepat.
 
-### [Tambahkan Tooltip ke Bidang PDF dengan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah](./add-tooltip-to-pdf-field-aspose-pdf-net/)
-Pelajari cara menambahkan tooltips ke kolom PDF menggunakan Aspose.PDF for .NET. Sempurnakan formulir Anda dengan panduan langkah demi langkah ini.
 
 ### [Mengotomatiskan Pengisian Formulir PDF dengan Data XML Menggunakan Aspose.PDF untuk .NET](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Pelajari cara mengotomatiskan pengisian formulir PDF menggunakan Aspose.PDF dan data XML. Ikuti panduan ini untuk penerapan yang efisien, kiat performa, dan aplikasi di dunia nyata.

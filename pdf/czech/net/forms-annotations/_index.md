@@ -37,8 +37,6 @@ Výukový program pro kódování Aspose.PDF Net
 ### [Přidání textových polí do PDF formulářů pomocí Aspose.PDF pro .NET: Komplexní průvodce](./add-textfields-pdf-aspose-dotnet-guide/)
 Naučte se, jak dynamicky přidávat textová pole do existujících PDF formulářů pomocí Aspose.PDF pro .NET a jak snadno a přesně vylepšit správu dokumentů.
 
-### [Přidání popisku do pole PDF pomocí Aspose.PDF pro .NET: Podrobný návod](./add-tooltip-to-pdf-field-aspose-pdf-net/)
-Naučte se, jak přidávat popisky k polím PDF pomocí Aspose.PDF pro .NET. Vylepšete své formuláře pomocí tohoto podrobného návodu.
 
 ### [Automatizujte vyplňování PDF formulářů pomocí XML dat pomocí Aspose.PDF pro .NET](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Naučte se, jak automatizovat vyplňování PDF formulářů pomocí Aspose.PDF a XML dat. Řiďte se touto příručkou pro efektivní implementaci, tipy pro zvýšení výkonu a aplikace v reálném světě.

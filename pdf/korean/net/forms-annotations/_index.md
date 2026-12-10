@@ -37,8 +37,6 @@ Aspose.PDF Net에 대한 코드 튜토리얼
 ### [.NET용 Aspose.PDF를 사용하여 PDF 양식에 텍스트 필드 추가: 포괄적인 가이드](./add-textfields-pdf-aspose-dotnet-guide/)
 Aspose.PDF for .NET을 사용하여 기존 PDF 양식에 동적으로 텍스트 필드를 추가하는 방법을 알아보고, 쉽고 정확하게 문서 관리를 향상시켜 보세요.
 
-### [Aspose.PDF for .NET을 사용하여 PDF 필드에 도구 설명 추가: 단계별 가이드](./add-tooltip-to-pdf-field-aspose-pdf-net/)
-Aspose.PDF for .NET을 사용하여 PDF 필드에 도구 설명을 추가하는 방법을 알아보세요. 이 단계별 가이드를 통해 양식을 더욱 풍부하게 만들어 보세요.
 
 ### [Aspose.PDF for .NET을 사용하여 XML 데이터로 PDF 양식 채우기 자동화](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Aspose.PDF와 XML 데이터를 사용하여 PDF 양식을 자동으로 작성하는 방법을 알아보세요. 효율적인 구현, 성능 향상 팁, 그리고 실제 적용 사례를 보려면 이 가이드를 참조하세요.

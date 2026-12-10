@@ -38,8 +38,6 @@ A code tutorial for Aspose.PDF Net
 ### [Add TextFields to PDF Forms Using Aspose.PDF for .NET&#58; A Comprehensive Guide](./add-textfields-pdf-aspose-dotnet-guide/)
 Learn how to dynamically add text fields to existing PDF forms using Aspose.PDF for .NET, enhancing your document management with ease and precision.
 
-### [Add Tooltip to PDF Field with Aspose.PDF for .NET&#58; Step-by-Step Guide](./add-tooltip-to-pdf-field-aspose-pdf-net/)
-Learn how to add tooltips to PDF fields using Aspose.PDF for .NET. Enhance your forms with this step-by-step guide.
 
 ### [Automate PDF Form Filling with XML Data Using Aspose.PDF for .NET](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Learn how to automate filling PDF forms using Aspose.PDF and XML data. Follow this guide for efficient implementation, performance tips, and real-world applications.
