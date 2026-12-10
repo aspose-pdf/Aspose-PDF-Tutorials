@@ -38,7 +38,7 @@ Before we begin, ensure that your development environment is ready for implement
 
 ### Required Libraries and Dependencies
 - **Aspose.PDF for .NET**: This powerful library will be used to interact with PDF forms.
-- **.NET Framework or .NET Core/5+**: Ensure you have the appropriate version installed that supports Aspose.PDF.
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 
 ### Environment Setup Requirements
 - A C# development environment, such as Visual Studio.
@@ -83,7 +83,7 @@ In this section, we’ll walk through the steps to determine required fields in 
 Firstly, load your source PDF file. This will be the document you want to check for required fields.
 ```csharp
 // The path to the documents directory.
-string dataDir = RunExamples.GetDataDir_AsposePdf_Forms();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 // Load source PDF file
 Document pdf = new Document(dataDir + "DetermineRequiredField.pdf");
@@ -133,7 +133,6 @@ When working with Aspose.PDF for .NET, consider the following tips:
 - Use asynchronous methods where possible to improve application responsiveness.
 
 ### Best Practices
-- Always dispose of `Document` and other disposable objects properly.
 - Handle exceptions gracefully to avoid application crashes.
 
 ## Conclusion
@@ -146,13 +145,9 @@ For further exploration, consider diving into other features of Aspose.PDF for .
 
 1. **What is the purpose of checking required fields in PDFs?**
    - Ensures all necessary information is provided before form submission.
-2. **Can I use Aspose.PDF with any .NET version?**
-   - Yes, it supports multiple versions including .NET Framework and .NET Core/5+.
-3. **How do I handle errors when loading a PDF document?**
+2. **How do I handle errors when loading a PDF document?**
    - Use try-catch blocks to gracefully manage exceptions during file operations.
-4. **Is there a limit on the number of fields that can be checked?**
-   - No, you can check as many fields as present in your PDF form.
-5. **Where can I find more examples of using Aspose.PDF for .NET?**
+3. **Where can I find more examples of using Aspose.PDF for .NET?**
    - Explore the [official documentation](https://reference.aspose.com/pdf/net/) for comprehensive guides and examples.
 
 ## Resources
