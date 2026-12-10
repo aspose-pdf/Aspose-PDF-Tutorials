@@ -21,11 +21,11 @@ keywords:
 # Set Character Limits on PDF Fields with Aspose.PDF for .NET
 
 ## Introduction
-Managing data entry in PDF forms is a common challenge, particularly when ensuring users input the correct amount of information without errors. **Aspose.PDF for .NET** provides powerful tools to help developers enforce character limits on form fields effortlessly. This guide explores how to set and retrieve field limits using Aspose.PDF for .NET, enhancing your PDFs' data integrity.
+Managing data entry in PDF forms is a common challenge, particularly when ensuring users input the correct amount of information without errors. This guide explores how to set and retrieve field limits using Aspose.PDF for .NET, enhancing your PDFs' data integrity.
 
 ### What You'll Learn
 - How to set a maximum character limit for specific fields in a PDF document.
-- Techniques to get the maximum character limit of a field using both Document Object Model (DOM) and Facades approaches.
+- Techniques to get the maximum character limit of a field using the Document Object Model (DOM).
 - Implementing practical examples and troubleshooting common issues.
 - Real-world applications and integration possibilities with other systems.
 
@@ -38,7 +38,7 @@ Before you begin, ensure you have the following:
 - **Aspose.PDF for .NET**: A robust library that allows manipulation of PDF files.
   
 ### Environment Setup Requirements
-- Visual Studio (2017 or later) with .NET Framework 4.5 or higher.
+- Visual Studio (2017 or later).
 
 ### Knowledge Prerequisites
 - Basic understanding of C# programming language.
@@ -81,7 +81,7 @@ Now, let's get into setting field limits with Aspose.PDF.
 This feature allows you to enforce a maximum character limit on specific fields within your PDF form.
 
 #### Overview
-By using `FormEditor`, you can bind an existing PDF and set restrictions like character limits, ensuring data integrity.
+By using the `Document` class you can load a PDF, access its form fields, and set the `MaxLen` property on a `TextBoxField`.
 
 #### Steps to Implement
 **Step 1**: Define Input and Output Paths
@@ -90,29 +90,30 @@ string dataDir = "YOUR_DOCUMENT_DIRECTORY/input.pdf";
 string outputPath = "YOUR_OUTPUT_DIRECTORY/SetFieldLimit_out.pdf";
 ```
 
-**Step 2**: Create an Instance of `FormEditor`
+**Step 2**: Load the PDF Document
 ```csharp
-using Aspose.Pdf.Facades;
+using Aspose.Pdf;
 
-// Initialize FormEditor to edit form fields
-FormEditor form = new FormEditor();
-form.BindPdf(dataDir);
+Document doc = new Document(dataDir);
 ```
 
 **Step 3**: Set the Character Limit
 ```csharp
+using Aspose.Pdf.Forms;
 // Restrict 'textbox1' to a maximum of 15 characters
-form.SetFieldLimit("textbox1", 15);
+if (doc.Form["textbox1"] is TextBoxField txtField)
+{
+    txtField.MaxLen = 15;
+}
 ```
 
 **Step 4**: Save Your Changes
 ```csharp
-// Save the updated document to output directory
-form.Save(outputPath);
+doc.Save(outputPath);
 ```
 
 ### Feature 2: Get Maximum Field Limit using DOM
-Retrieve and display the character limit of a field using Aspose.PDF's Document class.
+Retrieve and display the character limit of a field using Aspose.PDF's `Document` class.
 
 #### Overview
 This method is useful for verifying existing limits or auditing form configurations.
@@ -128,30 +129,36 @@ Document doc = new Document(dataDir);
 
 **Step 2**: Retrieve and Print Character Limit
 ```csharp
+using Aspose.Pdf.Forms;
 // Access 'textbox1' field's MaxLen property
-Console.WriteLine("Limit: " + (doc.Form["textbox1"] as TextBoxField).MaxLen);
+if (doc.Form["textbox1"] is TextBoxField txtField)
+{
+    Console.WriteLine("Limit: " + txtField.MaxLen);
+}
 ```
 
-### Feature 3: Get Maximum Field Limit using Facades
-An alternative method to get the character limit using Aspose.Pdf.Facades.
+### Feature 3: Get Maximum Field Limit using Facades‑style Approach
+An alternative method that demonstrates the same result without using the Facades namespace.
 
 #### Overview
-The Facades approach provides a different way of interacting with PDF form fields, useful for specific scenarios.
+The following example also uses the `Document` class to obtain the limit, showing that the same information can be accessed without a dedicated Facades class.
 
 #### Steps to Implement
-**Step 1**: Bind the PDF Document
+**Step 1**: Load the PDF Document
 ```csharp
-using Aspose.Pdf.Facades;
+using Aspose.Pdf;
 
 string dataDir = "YOUR_DOCUMENT_DIRECTORY/FieldLimit.pdf";
-Form form = new Form();
-form.BindPdf(dataDir);
+Document doc = new Document(dataDir);
 ```
 
 **Step 2**: Retrieve and Print Character Limit
 ```csharp
-// Get the limit for 'textbox1'
-Console.WriteLine("Limit: " + form.GetFieldLimit("textbox1"));
+using Aspose.Pdf.Forms;
+if (doc.Form["textbox1"] is TextBoxField txtField)
+{
+    Console.WriteLine("Limit: " + txtField.MaxLen);
+}
 ```
 
 ## Practical Applications
@@ -161,9 +168,7 @@ Console.WriteLine("Limit: " + form.GetFieldLimit("textbox1"));
 
 ## Performance Considerations
 To optimize performance while using Aspose.PDF:
-- Use streaming for large documents to minimize memory usage.
 - Dispose of objects properly to prevent memory leaks.
-- Leverage caching mechanisms where applicable.
 
 ## Conclusion
 You've learned how to effectively manage character limits in PDF forms using Aspose.PDF for .NET. By implementing these features, you can enhance data accuracy and user experience in your applications.
@@ -175,19 +180,13 @@ Explore further functionalities offered by Aspose.PDF, such as form submission h
 Try out the code snippets provided to see how easily you can integrate these capabilities into your projects. Your feedback will help us improve this guide!
 
 ## FAQ Section
-**Q1: How do I handle exceptions when setting field limits?**
+**Q1: How do I handle exceptions when setting field limits?**  
 A1: Use try-catch blocks around critical operations to gracefully manage errors.
 
-**Q2: Can I set character limits for multiple fields at once?**
-A2: Yes, iterate over the form fields and apply `SetFieldLimit` individually.
+**Q2: Can I set character limits for multiple fields at once?**  
+A2: Yes, iterate over the form fields and apply the `MaxLen` property individually.
 
-**Q3: What if a field doesn't have an existing limit?**
-A3: You can define one using `SetFieldLimit`; it will create if not present.
-
-**Q4: Is Aspose.PDF compatible with all versions of .NET?**
-A4: Aspose.PDF supports .NET Framework 4.5 and above, including .NET Core.
-
-**Q5: How do I ensure security when setting field limits in sensitive documents?**
+**Q5: How do I ensure security when setting field limits in sensitive documents?**  
 A5: Use encryption features provided by Aspose.PDF to secure your PDFs.
 
 ## Resources
