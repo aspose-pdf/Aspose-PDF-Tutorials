@@ -234,8 +234,6 @@ Dowiedz się, jak skutecznie ładować, uzyskiwać dostęp i manipulować adnota
 ### [Opanuj manipulację polami PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik dla programistów](./aspose-pdf-net-mastering-field-manipulation-guide/)
 Naucz się automatyzować odczytywanie, dodawanie, modyfikowanie i usuwanie pól w plikach PDF za pomocą Aspose.PDF dla .NET. Idealne dla programistów, którzy chcą usprawnić przepływy pracy nad dokumentami.
 
-### [Opanuj manipulację formularzem PDF za pomocą Aspose.PDF dla .NET](./master-aspose-pdf-dotnet-form-manipulation/)
-Dowiedz się, jak skutecznie zarządzać formularzami PDF i manipulować nimi za pomocą Aspose.PDF dla .NET. Ulepsz przepływy pracy nad dokumentami za pomocą pól dynamicznych, przycisków przesyłania i nie tylko.
 
 ### [Opanuj manipulację formularzem PDF w .NET z tekstem arabskim przy użyciu Aspose.PDF](./aspose-pdf-net-arabic-text-manipulation/)
 Dowiedz się, jak efektywnie ładować i modyfikować formularze PDF zawierające tekst arabski przy użyciu Aspose.PDF dla platformy .NET. Usprawnij obsługę dokumentów wielojęzycznych bez wysiłku.

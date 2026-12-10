@@ -233,8 +233,6 @@ Lär dig hur du effektivt laddar, öppnar och manipulerar PDF-anteckningar med A
 ### [Bemästra PDF-fältmanipulation med Aspose.PDF för .NET: En omfattande guide för utvecklare](./aspose-pdf-net-mastering-field-manipulation-guide/)
 Lär dig automatisera läsning, tillägg, ändring och borttagning av fält i PDF-filer med Aspose.PDF för .NET. Perfekt för utvecklare som vill effektivisera dokumentarbetsflöden.
 
-### [Behärska PDF-formulärmanipulation med Aspose.PDF för .NET](./master-aspose-pdf-dotnet-form-manipulation/)
-Lär dig hur du effektivt hanterar och manipulerar PDF-formulär med Aspose.PDF för .NET. Förbättra dina dokumentarbetsflöden med dynamiska fält, skicka-knappar och mer.
 
 ### [Bemästra PDF-formulärmanipulation i .NET med arabisk text med hjälp av Aspose.PDF](./aspose-pdf-net-arabic-text-manipulation/)
 Lär dig hur du effektivt laddar och modifierar PDF-formulär som innehåller arabisk text med Aspose.PDF för .NET. Effektivisera din flerspråkiga dokumenthantering utan ansträngning.

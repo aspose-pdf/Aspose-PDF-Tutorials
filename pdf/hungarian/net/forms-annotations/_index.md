@@ -233,8 +233,6 @@ Tanulja meg, hogyan tölthet be hatékonyan, férhet hozzá és kezelhet PDF-jeg
 ### [PDF mezőmanipuláció mesterfokon az Aspose.PDF for .NET segítségével: Átfogó útmutató fejlesztőknek](./aspose-pdf-net-mastering-field-manipulation-guide/)
 Tanulja meg, hogyan automatizálhatja a PDF-ek mezőinek olvasását, hozzáadását, módosítását és törlését az Aspose.PDF for .NET segítségével. Tökéletes megoldás azoknak a fejlesztőknek, akik egyszerűsíteni szeretnék a dokumentumokkal kapcsolatos munkafolyamatokat.
 
-### [PDF űrlapkezelés mesterfokon az Aspose.PDF for .NET használatával](./master-aspose-pdf-dotnet-form-manipulation/)
-Ismerje meg, hogyan kezelheti és manipulálhatja hatékonyan a PDF űrlapokat az Aspose.PDF for .NET segítségével. Javítsa dokumentum-munkafolyamatait dinamikus mezőkkel, beküldés gombokkal és egyebekkel.
 
 ### [PDF űrlapkezelés mesterszinten .NET-ben arab szöveggel az Aspose.PDF használatával](./aspose-pdf-net-arabic-text-manipulation/)
 Tanulja meg, hogyan tölthet be és módosíthat hatékonyan arab szöveget tartalmazó PDF űrlapokat az Aspose.PDF for .NET segítségével. Egyszerűsítse többnyelvű dokumentumainak kezelését erőfeszítés nélkül.

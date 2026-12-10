@@ -233,8 +233,6 @@ Aspose.PDF Net 代码教程
 ### [使用 Aspose.PDF for .NET 掌握 PDF 字段操作：开发人员综合指南](./aspose-pdf-net-mastering-field-manipulation-guide/)
 学习如何使用 Aspose.PDF for .NET 自动读取、添加、修改和删除 PDF 中的字段。非常适合希望简化文档工作流程的开发人员。
 
-### [使用 Aspose.PDF for .NET 掌握 PDF 表单操作](./master-aspose-pdf-dotnet-form-manipulation/)
-了解如何使用 Aspose.PDF for .NET 高效管理和操作 PDF 表单。使用动态字段、提交按钮等功能增强您的文档工作流程。
 
 ### [使用 Aspose.PDF 掌握 .NET 中阿拉伯语文本的 PDF 表单操作](./aspose-pdf-net-arabic-text-manipulation/)
 了解如何使用 Aspose.PDF for .NET 高效加载和修改包含阿拉伯语文本的 PDF 表单。轻松简化您的多语言文档处理。

@@ -234,8 +234,6 @@ Learn how to efficiently load, access, and manipulate PDF annotations using Aspo
 ### [Master PDF Field Manipulation with Aspose.PDF for .NET&#58; A Developer’s Comprehensive Guide](./aspose-pdf-net-mastering-field-manipulation-guide/)
 Learn to automate reading, adding, modifying, and deleting fields in PDFs using Aspose.PDF for .NET. Perfect for developers looking to streamline document workflows.
 
-### [Master PDF Form Manipulation with Aspose.PDF for .NET](./master-aspose-pdf-dotnet-form-manipulation/)
-Learn how to efficiently manage and manipulate PDF forms using Aspose.PDF for .NET. Enhance your document workflows with dynamic fields, submit buttons, and more.
 
 ### [Master PDF Form Manipulation in .NET with Arabic Text Using Aspose.PDF](./aspose-pdf-net-arabic-text-manipulation/)
 Learn how to efficiently load and modify PDF forms containing Arabic text using Aspose.PDF for .NET. Streamline your multilingual document handling effortlessly.

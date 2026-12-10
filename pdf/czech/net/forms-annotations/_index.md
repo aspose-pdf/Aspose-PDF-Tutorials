@@ -233,8 +233,6 @@ Naučte se, jak efektivně načítat, přistupovat a manipulovat s anotacemi PDF
 ### [Manipulace s hlavními PDF poli pomocí Aspose.PDF pro .NET: Komplexní průvodce pro vývojáře](./aspose-pdf-net-mastering-field-manipulation-guide/)
 Naučte se automatizovat čtení, přidávání, úpravy a mazání polí v PDF pomocí Aspose.PDF pro .NET. Ideální pro vývojáře, kteří chtějí zefektivnit pracovní postupy s dokumenty.
 
-### [Manipulace s hlavním PDF formulářem pomocí Aspose.PDF pro .NET](./master-aspose-pdf-dotnet-form-manipulation/)
-Naučte se, jak efektivně spravovat a manipulovat s PDF formuláři pomocí Aspose.PDF pro .NET. Vylepšete své pracovní postupy s dokumenty pomocí dynamických polí, tlačítek pro odeslání a dalších prvků.
 
 ### [Manipulace s hlavním PDF formuláři v .NET s arabským textem pomocí Aspose.PDF](./aspose-pdf-net-arabic-text-manipulation/)
 Naučte se, jak efektivně načítat a upravovat PDF formuláře obsahující arabský text pomocí Aspose.PDF pro .NET. Zjednodušte si práci s vícejazyčnými dokumenty bez námahy.

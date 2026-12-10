@@ -234,8 +234,6 @@ Apprenez à charger, consulter et manipuler efficacement les annotations PDF ave
 ### [Maîtriser la manipulation des champs PDF avec Aspose.PDF pour .NET : Guide complet du développeur](./aspose-pdf-net-mastering-field-manipulation-guide/)
 Apprenez à automatiser la lecture, l'ajout, la modification et la suppression de champs dans vos PDF avec Aspose.PDF pour .NET. Idéal pour les développeurs souhaitant optimiser leurs flux de travail documentaires.
 
-### [Maîtriser la manipulation des formulaires PDF avec Aspose.PDF pour .NET](./master-aspose-pdf-dotnet-form-manipulation/)
-Apprenez à gérer et manipuler efficacement les formulaires PDF avec Aspose.PDF pour .NET. Améliorez vos flux de travail documentaires avec des champs dynamiques, des boutons d'envoi et bien plus encore.
 
 ### [Maîtriser la manipulation des formulaires PDF dans .NET avec du texte arabe grâce à Aspose.PDF](./aspose-pdf-net-arabic-text-manipulation/)
 Apprenez à charger et modifier efficacement des formulaires PDF contenant du texte arabe avec Aspose.PDF pour .NET. Simplifiez la gestion de vos documents multilingues en toute simplicité.

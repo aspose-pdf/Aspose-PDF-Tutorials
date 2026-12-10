@@ -233,8 +233,6 @@ Tìm hiểu cách tải, truy cập và thao tác hiệu quả các chú thích 
 ### [Làm chủ thao tác trường PDF với Aspose.PDF cho .NET: Hướng dẫn toàn diện dành cho nhà phát triển](./aspose-pdf-net-mastering-field-manipulation-guide/)
 Học cách tự động đọc, thêm, sửa đổi và xóa các trường trong PDF bằng Aspose.PDF cho .NET. Hoàn hảo cho các nhà phát triển muốn hợp lý hóa quy trình làm việc của tài liệu.
 
-### [Làm chủ việc xử lý biểu mẫu PDF bằng Aspose.PDF cho .NET](./master-aspose-pdf-dotnet-form-manipulation/)
-Tìm hiểu cách quản lý và thao tác hiệu quả các biểu mẫu PDF bằng Aspose.PDF cho .NET. Nâng cao quy trình làm việc tài liệu của bạn với các trường động, nút gửi và nhiều hơn nữa.
 
 ### [Làm chủ việc xử lý biểu mẫu PDF trong .NET với văn bản tiếng Ả Rập bằng Aspose.PDF](./aspose-pdf-net-arabic-text-manipulation/)
 Tìm hiểu cách tải và sửa đổi hiệu quả các biểu mẫu PDF có chứa văn bản tiếng Ả Rập bằng Aspose.PDF cho .NET. Đơn giản hóa việc xử lý tài liệu đa ngôn ngữ của bạn một cách dễ dàng.
