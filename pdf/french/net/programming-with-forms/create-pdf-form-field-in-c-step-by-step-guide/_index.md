@@ -269,7 +269,6 @@ Bon codage, et n’hésitez pas à expérimenter avec différents rectangles, po
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un document PDF avec Aspose – Ajouter une page, une zone de texte et un formulaire](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 - [Comment créer un PDF avec Aspose – Ajouter un champ de formulaire et des pages](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [Comment ajouter un tampon texte à un PDF avec Aspose.PDF .NET : Guide complet](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 

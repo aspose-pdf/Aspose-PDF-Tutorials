@@ -181,7 +181,6 @@ Chúc lập trình vui vẻ!
 
 ## Các Tutorial Liên quan
 
-- [Tạo Tài liệu PDF với Aspose – Thêm Trang, Hộp Văn bản và Form](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 - [Tạo Tài liệu PDF với Aspose.PDF – Thêm Trang, Hình dạng & Lưu](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Tạo PDF Đánh dấu với Aspose.PDF cho .NET&#58; Hướng dẫn đầy đủ để Nâng cao Khả năng Truy cập và Cấu trúc Tài liệu](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
 

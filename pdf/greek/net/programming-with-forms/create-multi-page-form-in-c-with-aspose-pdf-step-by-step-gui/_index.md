@@ -227,7 +227,6 @@ When you open `output.pdf` in Adobe Acrobat Reader:
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Πώς να Δημιουργήσετε PDF με Aspose – Προσθήκη Πεδίου Φόρμας και Σελίδων](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
-- [Δημιουργία Εγγράφου PDF με Aspose – Προσθήκη Σελίδας, Πλαισίου Κειμένου και Φόρμας](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 - [Πώς να Προσθέσετε και να Εξάγετε Πεδία Φόρμας PDF Χρησιμοποιώντας Aspose.PDF για .NET: Ένας Πλήρης Οδηγός](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

@@ -224,7 +224,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создание PDF-документа с Aspose – Добавление страницы, текстового поля и формы](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 - [Как добавить и настроить номера страниц в PDF с помощью Aspose.PDF for .NET \| Руководство по работе с документами](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Как конвертировать размер страницы PDF в A4 с помощью Aspose.PDF .NET \| Руководство по работе с документами](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 

@@ -229,7 +229,6 @@ Ada trik yang ingin Anda bagikan? Tinggalkan komentar di bawah, dan selamat codi
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara Membuat PDF dengan Aspose – Tambahkan Form Field dan Halaman](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
-- [Buat Dokumen PDF dengan Aspose – Tambahkan Halaman, Text Box, dan Form](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 - [Cara Menambahkan dan Mengekstrak Form Field PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

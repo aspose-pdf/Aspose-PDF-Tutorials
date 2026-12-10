@@ -182,7 +182,6 @@ Siéntete libre de ajustar las coordenadas, cambiar fuentes o expandir la jerarq
 
 ## Tutoriales relacionados
 
-- [Crear documento PDF con Aspose – Añadir página, cuadro de texto y formulario](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 - [Crear documento PDF con Aspose.PDF – Añadir página, forma y guardar](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Crear PDFs etiquetados con Aspose.PDF para .NET: Guía completa para mejorar la accesibilidad y la estructura del documento](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
 

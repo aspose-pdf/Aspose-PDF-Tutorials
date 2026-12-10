@@ -277,8 +277,6 @@ Naučte se, jak nastavit a načíst limity znaků v polích PDF pomocí Aspose.P
 
 ### [Aktualizace anotací PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce](./update-pdf-annotations-aspose-pdf-dotnet/)
 
-### [Vytvoření PDF dokumentu pomocí Aspose – Přidání stránky, textového pole a formuláře](./create-pdf-document-with-aspose-add-page-text-box-and-form/)
-Naučte se, jak pomocí Aspose.PDF vytvořit PDF, přidat novou stránku, textové pole a formulářové prvky v C#.
 
 ## Další zdroje
 

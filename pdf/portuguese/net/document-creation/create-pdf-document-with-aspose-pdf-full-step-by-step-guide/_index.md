@@ -222,7 +222,6 @@ Sinta-se à vontade para experimentar — troque o retângulo por círculos, alt
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar Documento PDF com Aspose – Adicionar Página, Caixa de Texto e Formulário](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 - [Como Adicionar e Personalizar Números de Página em PDFs Usando Aspose.PDF para .NET | Guia de Manipulação de Documentos](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Como Converter o Tamanho da Página PDF para A4 Usando Aspose.PDF .NET | Guia de Manipulação de Documentos](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 

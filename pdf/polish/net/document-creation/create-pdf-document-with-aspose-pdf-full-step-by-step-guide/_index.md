@@ -225,7 +225,6 @@ Właśnie przeszliśmy przez zwięzły, a jednocześnie kompletny przepływ prac
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz dokument PDF przy użyciu Aspose – Dodaj stronę, pole tekstowe i formularz](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 - [Jak dodać i dostosować numery stron w PDF przy użyciu Aspose.PDF dla .NET \| Przewodnik po manipulacji dokumentami](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Jak przekonwertować rozmiar strony PDF na A4 przy użyciu Aspose.PDF .NET \| Przewodnik po manipulacji dokumentami](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 

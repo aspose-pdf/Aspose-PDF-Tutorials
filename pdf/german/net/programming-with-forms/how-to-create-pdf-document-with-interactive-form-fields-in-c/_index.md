@@ -221,7 +221,6 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in dieser An
 
 - [Wie man PDF mit Aspose erstellt – Formularfeld und Seiten hinzufügen](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [Wie man Textfeld zu PDF hinzufügt – PDF‑Formularfeld erstellen & bearbeitetes PDF‑Dokument speichern](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
-- [PDF‑Dokument mit Aspose erstellen – Seite, Textfeld und Formular hinzufügen](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

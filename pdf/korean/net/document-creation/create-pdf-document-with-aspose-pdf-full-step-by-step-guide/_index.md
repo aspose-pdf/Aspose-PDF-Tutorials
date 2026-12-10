@@ -222,7 +222,6 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose로 PDF 문서 만들기 – 페이지 추가, 텍스트 박스 및 폼](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 - [Aspose.PDF for .NET를 사용해 PDF에 페이지 번호 추가 및 사용자 지정 방법 | 문서 조작 가이드](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Aspose.PDF .NET를 사용해 PDF 페이지 크기를 A4로 변환하는 방법 | 문서 조작 가이드](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 

@@ -278,8 +278,6 @@
 ### [تحديث تعليقات PDF باستخدام Aspose.PDF .NET: دليل شامل](./update-pdf-annotations-aspose-pdf-dotnet/)
 تعرّف على كيفية تحديث تعليقات PDF برمجيًا باستخدام Aspose.PDF .NET. يغطي هذا الدليل نصائح حول الإعداد والتنفيذ والأداء.
 
-### [إنشاء مستند PDF باستخدام Aspose – إضافة صفحة، مربع نص، ونموذج](./create-pdf-document-with-aspose-add-page-text-box-and-form/)
-تعلم كيفية إنشاء مستند PDF وإضافة صفحة ومربع نص ونموذج باستخدام Aspose.PDF لـ .NET
 
 ## موارد إضافية
 

@@ -278,8 +278,6 @@ Lär dig hur du ställer in och hämtar teckengränser i PDF-fält med Aspose.PD
 ### [Uppdatera PDF-annoteringar med Aspose.PDF för .NET: En omfattande guide](./update-pdf-annotations-aspose-pdf-dotnet/)
 Lär dig hur du programmerar uppdaterar PDF-anteckningar med Aspose.PDF för .NET. Den här guiden behandlar tips om installation, implementering och prestanda.
 
-### [Skapa PDF-dokument med Aspose – Lägg till sida, textruta och formulär](./create-pdf-document-with-aspose-add-page-text-box-and-form/)
-Lär dig hur du skapar ett PDF-dokument, lägger till en sida, en textruta och ett formulär med Aspose.
 
 ## Ytterligare resurser
 
