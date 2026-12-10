@@ -34,8 +34,7 @@ Let's start by looking at the prerequisites you'll need before beginning.
 ## Prerequisites
 Before we begin, ensure you have the following:
 
-- **Required Libraries**: You will need Aspose.PDF for .NET library (version 22.x or later).
-- **Environment Setup**: A development environment with .NET Framework (4.5 or higher) or .NET Core/.NET 5+ installed.
+- **Required Libraries**: You will need Aspose.PDF for .NET library (the latest version).
 - **Knowledge Prerequisites**: Basic understanding of C# programming and familiarity with PDF document structures.
 
 ## Setting Up Aspose.PDF for .NET
@@ -72,7 +71,7 @@ In this section, we'll break down the process of updating links within a PDF doc
 ### Load Your PDF Document
 Start by loading the PDF file you want to modify. Ensure that your file path is correctly set:
 ```csharp
-string dataDir = RunExamples.GetDataDir_AsposePdf_LinksActions();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 Document doc = new Document(dataDir + "UpdateLinks.pdf");
 ```
 
@@ -83,18 +82,17 @@ LinkAnnotation linkAnnot = (LinkAnnotation)doc.Pages[1].Annotations[1];
 ```
 
 ### Modifying the Link Destination
-Once you have the link annotation, update its destination using the `GoToAction` object. This step involves specifying the target page and zoom factor for the new link destination:
+Replace the existing action with a `GoToAction` that points to page 1 at coordinates (0, 0) with default zoom:
 ```csharp
-GoToAction goToAction = (GoToAction)linkAnnot.Action;
-goToAction.Destination = new Aspose.Pdf.Annotations.XYZExplicitDestination(1, 1, 2, 2);
+linkAnnot.Action = new GoToAction(doc.Pages[1], ExplicitDestinationType.XYZ, 0, 0, 1);
 ```
 
 ### Save Your Changes
 After updating the links, save your document to preserve the changes:
 ```csharp
-dataDir = dataDir + "PDFLINK_Modified_UpdateLinks_out.pdf";
-doc.Save(dataDir);
-Console.WriteLine("\nLinks updated successfully.\nFile saved at " + dataDir);
+string outputPath = dataDir + "PDFLINK_Modified_UpdateLinks_out.pdf";
+doc.Save(outputPath);
+Console.WriteLine("\nLinks updated successfully.\nFile saved at " + outputPath);
 ```
 
 ## Practical Applications
@@ -119,17 +117,8 @@ For further exploration, consider experimenting with other features offered by A
 1. **What is the best way to handle multiple links in a single document?**
    - Iterate through all annotations on each page using loops to access and modify multiple links efficiently.
 
-2. **Can I update external hyperlinks as well?**
-   - Yes, Aspose.PDF supports updating both internal and external hyperlinks within your documents.
-
 3. **How do I troubleshoot link updates that don't work?**
    - Ensure the document structure is correctly accessed and the page numbers are accurate in your code logic.
-
-4. **What if my PDF contains nested annotations?**
-   - Carefully navigate through annotation layers using Aspose.PDF's methods to reach the desired link object.
-
-5. **Can I use this library with ASP.NET applications?**
-   - Absolutely! Aspose.PDF for .NET is compatible with various .NET environments, including ASP.NET projects.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)
