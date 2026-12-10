@@ -233,8 +233,6 @@ Pelajari cara memuat, mengakses, dan memanipulasi anotasi PDF secara efisien men
 ### [Kuasai Manipulasi Bidang PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap untuk Pengembang](./aspose-pdf-net-mastering-field-manipulation-guide/)
 Pelajari cara mengotomatiskan pembacaan, penambahan, modifikasi, dan penghapusan kolom dalam PDF menggunakan Aspose.PDF for .NET. Sempurna bagi pengembang yang ingin menyederhanakan alur kerja dokumen.
 
-### [Kuasai Manipulasi Formulir PDF dengan Aspose.PDF untuk .NET](./master-aspose-pdf-dotnet-form-manipulation/)
-Pelajari cara mengelola dan memanipulasi formulir PDF secara efisien menggunakan Aspose.PDF untuk .NET. Tingkatkan alur kerja dokumen Anda dengan kolom dinamis, tombol kirim, dan banyak lagi.
 
 ### [Kuasai Manipulasi Formulir PDF dalam .NET dengan Teks Arab Menggunakan Aspose.PDF](./aspose-pdf-net-arabic-text-manipulation/)
 Pelajari cara memuat dan memodifikasi formulir PDF yang berisi teks Arab secara efisien menggunakan Aspose.PDF untuk .NET. Sederhanakan penanganan dokumen multibahasa Anda dengan mudah.

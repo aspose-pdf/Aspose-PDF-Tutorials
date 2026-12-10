@@ -233,8 +233,6 @@ Leer hoe u PDF-annotaties efficiënt kunt laden, openen en bewerken met Aspose.P
 ### [Beheers PDF-veldmanipulatie met Aspose.PDF voor .NET: een uitgebreide handleiding voor ontwikkelaars](./aspose-pdf-net-mastering-field-manipulation-guide/)
 Leer hoe u velden in PDF's automatisch kunt lezen, toevoegen, wijzigen en verwijderen met Aspose.PDF voor .NET. Ideaal voor ontwikkelaars die hun documentworkflows willen stroomlijnen.
 
-### [Beheers PDF-formuliermanipulatie met Aspose.PDF voor .NET](./master-aspose-pdf-dotnet-form-manipulation/)
-Leer hoe u PDF-formulieren efficiënt kunt beheren en bewerken met Aspose.PDF voor .NET. Verbeter uw documentworkflows met dynamische velden, verzendknoppen en meer.
 
 ### [Beheers PDF-formuliermanipulatie in .NET met Arabische tekst met behulp van Aspose.PDF](./aspose-pdf-net-arabic-text-manipulation/)
 Leer hoe u PDF-formulieren met Arabische tekst efficiënt kunt laden en wijzigen met Aspose.PDF voor .NET. Stroomlijn moeiteloos de verwerking van uw meertalige documenten.
