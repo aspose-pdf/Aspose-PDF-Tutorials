@@ -1,6 +1,6 @@
 ---
 title: "Hello World PDF Creation with Aspose.PDF for .NET"
-description: "A code tutorial for Aspose.PDF Net"
+description: "Step-by-step guide: Hello World PDF Creation with Aspose.PDF for .NET."
 date: "2025-04-11"
 weight: 1
 url: "/net/getting-started/hello-world-pdf-creation-aspose-dotnet-csharp/"
@@ -128,7 +128,7 @@ Finally, save your document. Choose an appropriate location for your output file
 
 ```csharp
 // Define the data directory and path to save the PDF.
-string dataDir = RunExamples.GetDataDir_AsposePdf_QuickStart();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 // Save the document to the specified path.
 document.Save(dataDir + "HelloWorld_out.pdf");
@@ -155,7 +155,6 @@ To ensure optimal performance while using Aspose.PDF:
 
 - Minimize the number of operations on large documents by batching changes where possible.
 - Manage memory effectively by disposing of objects that are no longer needed using `Dispose()` method or a `using` statement.
-- For high-volume applications, consider utilizing Aspose.PDF's multithreading capabilities to handle document processing in parallel.
 
 ## Conclusion
 
