@@ -222,8 +222,6 @@ Apprenez à appliquer des états graphiques avancés (ExtGState) aux PDF avec As
 
 ### [Ajouter l'état graphique PDF avec Aspose.PDF – guide complet](./add-graphics-state-pdf-with-aspose-pdf-complete-guide/)
 Apprenez à manipuler l'état graphique d'un PDF avec Aspose.PDF pour .NET grâce à ce guide détaillé étape par étape.
-### [Comment créer l'état graphique PDF en C# avec Aspose.Pdf](./how-to-create-pdf-graphics-state-in-c-with-aspose-pdf/)
-Apprenez à créer et gérer l'état graphique d'un PDF en C# avec Aspose.Pdf grâce à ce guide détaillé.
 ### [Ajouter un ExtGState personnalisé à un PDF avec Aspose.PDF – guide étape par étape](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 
 ### [Définir l'arrière-plan des images dans les fichiers PDF avec Aspose.PDF pour .NET : guide complet](./aspose-pdf-net-set-image-backgrounds/)

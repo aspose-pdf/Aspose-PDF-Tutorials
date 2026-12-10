@@ -91,8 +91,6 @@ Erfahren Sie, wie Sie Graustufen- und RGB-Bilder in PDFs mit Aspose.PDF für .NE
 ### [So verwenden Sie GraphicsAbsorber – Vektorgrafiken aus PDF mit Aspose.Pdf extrahieren](./how-to-use-graphicsabsorber-extract-vector-graphics-from-pdf/)
 Erfahren Sie, wie Sie mit Aspose.Pdf den GraphicsAbsorber einsetzen, um Vektorgrafiken aus PDF-Dateien zu extrahieren.
 
-### [PDF-Grafikstatus in C# mit Aspose.Pdf erstellen – Schritt‑für‑Schritt‑Anleitung](./how-to-create-pdf-graphics-state-in-c-with-aspose-pdf/)
-Erfahren Sie, wie Sie mit Aspose.Pdf für .NET in C# einen PDF-Grafikstatus erstellen und anwenden.
 
 ### [Konvertieren Sie Bildströme effizient in PDFs mit Aspose.PDF für .NET](./convert-image-stream-to-pdf-aspose-dotnet/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET Bildstreams in professionelle PDF-Dokumente konvertieren. Folgen Sie dieser Schritt‑für‑Schritt‑Anleitung, um Ihre Dokumenten-Workflows zu verbessern.

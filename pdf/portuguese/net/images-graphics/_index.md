@@ -29,8 +29,6 @@ Aprenda a adicionar imagens a documentos PDF usando o Aspose.PDF para .NET com e
 ### [Adicionar estado gráfico ao PDF usando Aspose.PDF em C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 Aprenda a manipular o estado gráfico de PDFs usando Aspose.PDF em C#.
 
-### [Como criar estado gráfico de PDF em C# com Aspose.Pdf](./how-to-create-pdf-graphics-state-in-c-with-aspose-pdf/)
-Aprenda a criar e configurar o estado gráfico em PDFs usando Aspose.PDF com C#.
 
 ### [Adicionar texto com sombreamento de gradiente no Aspose.PDF para .NET: um guia passo a passo](./add-text-gradient-shading-aspose-pdf-net/)
 Aprenda a adicionar texto com sombreamento gradiente a PDFs usando o Aspose.PDF para .NET. Siga este guia para aprimorar a estética e a legibilidade do documento.

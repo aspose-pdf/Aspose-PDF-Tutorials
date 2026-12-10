@@ -179,8 +179,6 @@
 تعرّف على كيفية تعديل شفافية العناصر في ملفات PDF باستخدام Aspose.Pdf .NET خطوة بخطوة.
 ### [إضافة حالة الرسومات إلى ملف PDF باستخدام Aspose.PDF في C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 
-### [كيفية إنشاء حالة رسومات PDF في C# باستخدام Aspose.Pdf](./how-to-create-pdf-graphics-state-in-c-with-aspose-pdf/)
-تعرّف على كيفية إنشاء حالة رسومات PDF باستخدام Aspose.Pdf في C# خطوة بخطوة.
 
 ## موارد إضافية
 

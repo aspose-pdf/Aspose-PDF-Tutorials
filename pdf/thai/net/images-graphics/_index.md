@@ -49,8 +49,6 @@
 เรียนรู้วิธีการเพิ่มสี่เหลี่ยมลงในไฟล์ PDF ด้วย C# อย่างละเอียดตามขั้นตอน
 
 
-### [วิธีสร้างสถานะกราฟิก PDF ด้วย C# และ Aspose.Pdf](./how-to-create-pdf-graphics-state-in-c-with-aspose-pdf/)
-เรียนรู้วิธีสร้างสถานะกราฟิกในไฟล์ PDF ด้วย C# และ Aspose.Pdf
 
 ### [วิธีเพิ่มสี่เหลี่ยมลงใน PDF ด้วย Aspose.PDF – คู่มือการเขียนโปรแกรมแบบครบถ้วน](./add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/)
 เรียนรู้วิธีเพิ่มสี่เหลี่ยมลงใน PDF ด้วย Aspose.PDF สำหรับ .NET ผ่านคู่มือการเขียนโปรแกรมแบบครบถ้วน

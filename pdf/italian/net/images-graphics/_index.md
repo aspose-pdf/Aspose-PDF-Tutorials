@@ -92,7 +92,6 @@ Scopri come applicare effetti di trasparenza ai PDF con Aspose.PDF per .NET, mig
 ### [Come modificare l'opacità in un PDF con Aspose.PDF per .NET](./how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
 Scopri come impostare l'opacità di immagini, forme o testo nei PDF usando Aspose.PDF per .NET con esempi di codice C#.
 
-### [Come creare lo stato grafico PDF in C# con Aspose.Pdf](./how-to-create-pdf-graphics-state-in-c-with-aspose-pdf/)
 
 ### [Identificazione efficiente delle immagini PDF con Aspose.PDF per .NET](./master-image-identification-aspose-pdf-net/)
 Scopri come identificare immagini in scala di grigi e RGB nei PDF utilizzando Aspose.PDF per .NET. Questo tutorial include suggerimenti su installazione, estrazione delle immagini e prestazioni.

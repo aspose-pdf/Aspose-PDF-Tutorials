@@ -37,7 +37,6 @@ pdfDocument.Save("output.pdf");
 ### [How to add transparency to PDF in C# with Aspose.PDF](./how-to-add-transparency-to-pdf-in-c-with-aspose-pdf/)
 
 ### [Add image stamps to PDFs using Aspose.PDF for .NET&#58; a step‑Step guide]({{< relref "add-image-stamp-to-pdf-aspose-dotnet" >}})
-### [How to create PDF graphics state in C# with Aspose.Pdf](./how-to-create-pdf-graphics-state-in-c-with-aspose-pdf/)
 ### [Add image stamps to PDFs using Aspose.PDF for .NET: a step‑By‑Step guide]({{< relref "add-image-stamp-to-pdf-aspose-dotnet" >}})
 Learn how to seamlessly add image stamps, such as logos, to every page of a PDF using Aspose.PDF for .NET. Enhance your documents with professional branding.
 
