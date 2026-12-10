@@ -121,8 +121,6 @@ Leer hoe u afbeeldingsheaders toevoegt aan uw PDF-documenten met Aspose.PDF voor
 ### [Een afbeeldingstempel toevoegen aan PDF-headers met Aspose.PDF voor .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Leer hoe u met Aspose.PDF voor .NET afbeeldingsstempels aan uw PDF-headers kunt toevoegen. Zo versterkt u uw merkidentiteit en professionaliteit.
 
-### [Een afbeeldingstempel toevoegen aan PDF-pagina's met Aspose.PDF voor .NET](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Leer hoe u afbeeldingenstempels toevoegt aan specifieke pagina's in uw PDF's met Aspose.PDF voor .NET. Verbeter uw branding, watermerken en personaliseer documenten efficiënt.
 
 ### [Een afbeeldingstempel toevoegen aan een PDF met Aspose.PDF voor .NET: een uitgebreide handleiding](./add-image-stamp-pdf-aspose-dotnet/)
 Leer hoe u beeldstempels, zoals logo's of watermerken, aan uw PDF's toevoegt met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen.
@@ -246,8 +244,6 @@ Leer hoe u afbeeldingsheaders toevoegt aan uw PDF-documenten met Aspose.PDF voor
 ### [Een afbeeldingstempel toevoegen aan PDF-headers met Aspose.PDF voor .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Leer hoe u met Aspose.PDF voor .NET afbeeldingsstempels aan uw PDF-headers kunt toevoegen. Zo versterkt u uw merkidentiteit en professionaliteit.
 
-### [Een afbeeldingstempel toevoegen aan PDF-pagina's met Aspose.PDF voor .NET](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Leer hoe u afbeeldingenstempels toevoegt aan specifieke pagina's in uw PDF's met Aspose.PDF voor .NET. Verbeter uw branding, watermerken en personaliseer documenten efficiënt.
 
 ### [Een afbeeldingstempel toevoegen aan een PDF met Aspose.PDF voor .NET: een uitgebreide handleiding](./add-image-stamp-pdf-aspose-dotnet/)
 Leer hoe u beeldstempels, zoals logo's of watermerken, aan uw PDF's toevoegt met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen.
@@ -371,8 +367,6 @@ Leer hoe u afbeeldingsheaders toevoegt aan uw PDF-documenten met Aspose.PDF voor
 ### [Een afbeeldingstempel toevoegen aan PDF-headers met Aspose.PDF voor .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Leer hoe u met Aspose.PDF voor .NET afbeeldingsstempels aan uw PDF-headers kunt toevoegen. Zo versterkt u uw merkidentiteit en professionaliteit.
 
-### [Een afbeeldingstempel toevoegen aan PDF-pagina's met Aspose.PDF voor .NET](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Leer hoe u afbeeldingenstempels toevoegt aan specifieke pagina's in uw PDF's met Aspose.PDF voor .NET. Verbeter uw branding, watermerken en personaliseer documenten efficiënt.
 
 ### [Een afbeeldingstempel toevoegen aan een PDF met Aspose.PDF voor .NET: een uitgebreide handleiding](./add-image-stamp-pdf-aspose-dotnet/)
 Leer hoe u beeldstempels, zoals logo's of watermerken, aan uw PDF's toevoegt met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen.
@@ -496,8 +490,6 @@ Leer hoe u afbeeldingsheaders toevoegt aan uw PDF-documenten met Aspose.PDF voor
 ### [Een afbeeldingstempel toevoegen aan PDF-headers met Aspose.PDF voor .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Leer hoe u met Aspose.PDF voor .NET afbeeldingsstempels aan uw PDF-headers kunt toevoegen. Zo versterkt u uw merkidentiteit en professionaliteit.
 
-### [Een afbeeldingstempel toevoegen aan PDF-pagina's met Aspose.PDF voor .NET](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Leer hoe u afbeeldingenstempels toevoegt aan specifieke pagina's in uw PDF's met Aspose.PDF voor .NET. Verbeter uw branding, watermerken en personaliseer documenten efficiënt.
 
 ### [Een afbeeldingstempel toevoegen aan een PDF met Aspose.PDF voor .NET: een uitgebreide handleiding](./add-image-stamp-pdf-aspose-dotnet/)
 Leer hoe u beeldstempels, zoals logo's of watermerken, aan uw PDF's toevoegt met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen.
@@ -621,8 +613,6 @@ Leer hoe u afbeeldingsheaders toevoegt aan uw PDF-documenten met Aspose.PDF voor
 ### [Een afbeeldingstempel toevoegen aan PDF-headers met Aspose.PDF voor .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Leer hoe u met Aspose.PDF voor .NET afbeeldingsstempels aan uw PDF-headers kunt toevoegen. Zo versterkt u uw merkidentiteit en professionaliteit.
 
-### [Een afbeeldingstempel toevoegen aan PDF-pagina's met Aspose.PDF voor .NET](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Leer hoe u afbeeldingenstempels toevoegt aan specifieke pagina's in uw PDF's met Aspose.PDF voor .NET. Verbeter uw branding, watermerken en personaliseer documenten efficiënt.
 
 ### [Een afbeeldingstempel toevoegen aan een PDF met Aspose.PDF voor .NET: een uitgebreide handleiding](./add-image-stamp-pdf-aspose-dotnet/)
 Leer hoe u beeldstempels, zoals logo's of watermerken, aan uw PDF's toevoegt met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen.
@@ -746,8 +736,6 @@ Leer hoe u afbeeldingsheaders toevoegt aan uw PDF-documenten met Aspose.PDF voor
 ### [Een afbeeldingstempel toevoegen aan PDF-headers met Aspose.PDF voor .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Leer hoe u met Aspose.PDF voor .NET afbeeldingsstempels aan uw PDF-headers kunt toevoegen. Zo versterkt u uw merkidentiteit en professionaliteit.
 
-### [Een afbeeldingstempel toevoegen aan PDF-pagina's met Aspose.PDF voor .NET](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Leer hoe u afbeeldingenstempels toevoegt aan specifieke pagina's in uw PDF's met Aspose.PDF voor .NET. Verbeter uw branding, watermerken en personaliseer documenten efficiënt.
 
 ### [Een afbeeldingstempel toevoegen aan een PDF met Aspose.PDF voor .NET: een uitgebreide handleiding](./add-image-stamp-pdf-aspose-dotnet/)
 Leer hoe u beeldstempels, zoals logo's of watermerken, aan uw PDF's toevoegt met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen.
@@ -871,8 +859,6 @@ Leer hoe u afbeeldingsheaders toevoegt aan uw PDF-documenten met Aspose.PDF voor
 ### [Een afbeeldingstempel toevoegen aan PDF-headers met Aspose.PDF voor .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Leer hoe u met Aspose.PDF voor .NET afbeeldingsstempels aan uw PDF-headers kunt toevoegen. Zo versterkt u uw merkidentiteit en professionaliteit.
 
-### [Een afbeeldingstempel toevoegen aan PDF-pagina's met Aspose.PDF voor .NET](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Leer hoe u afbeeldingenstempels toevoegt aan specifieke pagina's in uw PDF's met Aspose.PDF voor .NET. Verbeter uw branding, watermerken en personaliseer documenten efficiënt.
 
 ### [Een afbeeldingstempel toevoegen aan een PDF met Aspose.PDF voor .NET: een uitgebreide handleiding](./add-image-stamp-pdf-aspose-dotnet/)
 Leer hoe u beeldstempels, zoals logo's of watermerken, aan uw PDF's toevoegt met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen.

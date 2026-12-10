@@ -129,8 +129,6 @@ Aprenda a agregar encabezados de imagen a sus documentos PDF usando Aspose.PDF p
 Aprenda a añadir sellos de imagen, como logotipos o marcas de agua, a sus archivos PDF con Aspose.PDF para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas.
 ### [Cómo añadir un sello de imagen a los encabezados de PDF con Aspose.PDF para .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Aprenda a agregar sellos de imagen a los encabezados de sus PDF con Aspose.PDF para .NET, mejorando la marca y el profesionalismo.
-### [Cómo añadir un sello de imagen a páginas PDF con Aspose.PDF para .NET](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Aprenda a añadir sellos de imagen a páginas específicas de sus archivos PDF con Aspose.PDF para .NET. Mejore la imagen de marca, las marcas de agua o personalice documentos de forma eficiente.
 ### [Cómo añadir imágenes a archivos PDF con Aspose.PDF para .NET: guía paso a paso](./add-images-to-pdfs-aspose-pdf-net/)
 Aprenda a añadir imágenes a sus archivos PDF sin problemas con Aspose.PDF para .NET. Esta guía explica cómo añadir imágenes a archivos PDF existentes y crear nuevos a partir de archivos DICOM.
 ### [Cómo añadir imágenes a archivos PDF con Aspose.PDF para .NET: una guía completa](./add-images-to-pdfs-using-aspose-pdf-net/)

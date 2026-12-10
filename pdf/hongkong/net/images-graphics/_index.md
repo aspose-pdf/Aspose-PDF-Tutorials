@@ -126,8 +126,6 @@ Aspose.PDF Net 程式碼教學
 ### [如何使用 Aspose.PDF for .NET 在 PDF 頁眉中新增影像印章](./add-image-stamp-pdf-header-aspose-pdf/)
 了解如何使用 Aspose.PDF for .NET 將影像印章新增至 PDF 標題中，以增強品牌形象和專業性。
 
-### [如何使用 Aspose.PDF for .NET 為 PDF 頁面新增影像印章](./add-image-stamp-pdf-pages-aspose-dotnet/)
-了解如何使用 Aspose.PDF for .NET 將影像圖章新增至 PDF 中的特定頁面。增強品牌、浮水印或有效地個人化文件。
 
 ### [如何使用 Aspose.PDF for .NET 為 PDF 新增圖像圖章：綜合指南](./add-image-stamp-pdf-aspose-dotnet/)
 了解如何使用 Aspose.PDF for .NET 為您的 PDF 新增圖像印章（例如標誌或浮水印）。本指南涵蓋設定、實施和實際應用。

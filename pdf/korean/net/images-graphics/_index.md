@@ -122,8 +122,6 @@ Aspose.PDF for .NET을 사용하여 PDF에 이미지를 원활하게 추가하�
 ### [Aspose.PDF for .NET을 사용하여 PDF 헤더에 이미지 스탬프를 추가하는 방법](./add-image-stamp-pdf-header-aspose-pdf/)
 Aspose.PDF for .NET을 사용하여 PDF 헤더에 이미지 스탬프를 추가하는 방법을 알아보고, 브랜드 인지도와 전문성을 강화하세요.
 
-### [Aspose.PDF for .NET을 사용하여 PDF 페이지에 이미지 스탬프를 추가하는 방법](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Aspose.PDF for .NET을 사용하여 PDF의 특정 페이지에 이미지 스탬프를 추가하는 방법을 알아보세요. 브랜딩, 워터마킹을 강화하고 문서를 효율적으로 개인화하세요.
 
 ### [Aspose.PDF for .NET을 사용하여 PDF에 이미지 스탬프를 추가하는 방법: 포괄적인 가이드](./add-image-stamp-pdf-aspose-dotnet/)
 Aspose.PDF for .NET을 사용하여 PDF에 로고나 워터마크와 같은 이미지 스탬프를 추가하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 방법을 다룹니다.

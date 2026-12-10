@@ -127,8 +127,6 @@ Aspose.PDF for .NET を使用して、PDF にシームレスに画像を追加�
 ### [Aspose.PDF .NET を使用して PDF ヘッダーに画像スタンプを追加する方法](./add-image-stamp-pdf-header-aspose-pdf/)
 Aspose.PDF for .NET を使用して PDF ヘッダーに画像スタンプを追加し、ブランディングとプロフェッショナリズムを強化する方法を学習します。
 
-### [Aspose.PDF .NET を使用して PDF ページに画像スタンプを追加する方法](./add-image-stamp-pdf-pages-aspose-dotnet/)
-Aspose.PDF for .NET を使用して、PDF の特定のページに画像スタンプを追加する方法を学びます。ブランディング、透かし、ドキュメントのパーソナライズを効率的に強化できます。
 
 ### [Aspose.PDF .NET を使用して PDF に画像スタンプを追加する方法: 包括的なガイド](./add-image-stamp-pdf-aspose-dotnet/)
 Aspose.PDF for .NET を使用して、ロゴや透かしなどの画像スタンプを PDF に追加する方法を学習します。このガイドでは、セットアップ、実装、そして実践的な応用例を解説します。
