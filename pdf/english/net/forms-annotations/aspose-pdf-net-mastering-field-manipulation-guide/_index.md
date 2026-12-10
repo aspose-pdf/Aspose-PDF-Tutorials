@@ -36,7 +36,6 @@ Let’s begin by covering the prerequisites needed before implementation.
 
 Before starting, ensure you have:
 - **Aspose.PDF for .NET**: The latest version includes essential features and bug fixes.
-- **Development Environment**: A project set up in Visual Studio or a compatible IDE targeting .NET Framework or .NET Core/5+.
 - **Basic Knowledge**: Familiarity with C# programming, object-oriented concepts, and basic file I/O operations.
 
 ## Setting Up Aspose.PDF for .NET
@@ -79,14 +78,14 @@ license.SetLicense("path_to_your_license.lic");
 Reading field values is crucial for data extraction and validation.
 
 #### Steps to Implement
-**1. Bind the PDF Document**
+**1. Bind the PDF Document**  
 Create an instance of `Form` and bind it with your input PDF file:
 ```csharp
 Aspose.Pdf.Facades.Form pdfForm = new Aspose.Pdf.Facades.Form();
 pdfForm.BindPdf("YOUR_DOCUMENT_DIRECTORY/input.pdf");
 ```
 
-**2. Retrieve Field Value**
+**2. Retrieve Field Value**  
 Extract the value of a specific field using `GetField`:
 ```csharp
 var fieldValue = pdfForm.GetField("textfield");
@@ -97,18 +96,18 @@ Console.WriteLine($"The textfield value is: {fieldValue}");
 #### Overview
 Adding or modifying fields dynamically updates PDF forms based on user input or automation.
 
-**1. Open and Bind PDF**
+**1. Open and Bind PDF**  
 Start by binding your document:
 ```csharp
 Aspose.Pdf.Facades.Form pdfForm = new Aspose.Pdf.Facades.Form();
 pdfForm.BindPdf("YOUR_DOCUMENT_DIRECTORY/input.pdf");
 ```
 
-**2. Add/Modify Fields**
-Use `SetField` to add a field or modify an existing one:
+**2. Modify Fields**  
+Use `FillField` to modify an existing field:
 ```csharp
 // Modify an existing field
-pdfForm.SetField("textfield", "New Value");
+pdfForm.FillField("textfield", "New Value");
 
 // Save changes to a new file
 pdfForm.Save("YOUR_OUTPUT_DIRECTORY/modified_output.pdf");
@@ -118,21 +117,21 @@ pdfForm.Save("YOUR_OUTPUT_DIRECTORY/modified_output.pdf");
 #### Overview
 Removing fields streamlines documents by eliminating unnecessary form elements.
 
-**1. Open and Bind PDF**
-Start by opening the document:
+**1. Open and Bind PDF**  
+Create a `FormEditor` instance and bind it with the document:
 ```csharp
-Aspose.Pdf.Facades.Form pdfForm = new Aspose.Pdf.Facades.Form();
-pdfForm.BindPdf("YOUR_DOCUMENT_DIRECTORY/input.pdf");
+Aspose.Pdf.Facades.FormEditor formEditor = new Aspose.Pdf.Facades.FormEditor();
+formEditor.BindPdf("YOUR_DOCUMENT_DIRECTORY/input.pdf");
 ```
 
-**2. Delete Field**
-Use `DeleteField` to remove unwanted fields:
+**2. Delete Field**  
+Use `RemoveField` to remove the unwanted field:
 ```csharp
 // Remove the field named "textfield"
-pdfForm.DeleteField("textfield");
+formEditor.RemoveField("textfield");
 
 // Save the updated document
-pdfForm.Save("YOUR_OUTPUT_DIRECTORY/output_without_fields.pdf");
+formEditor.Save("YOUR_OUTPUT_DIRECTORY/output_without_fields.pdf");
 ```
 
 ## Practical Applications
@@ -145,8 +144,6 @@ Integration possibilities include connecting with CRM systems for automated lead
 
 ## Performance Considerations
 When working with large PDFs, consider the following:
-- **Memory Management**: Ensure proper disposal of objects using `Dispose()` to free memory.
-- **Optimize Resource Usage**: Process documents in chunks if they are particularly large, reducing memory footprint.
 - **Batch Processing**: Handle multiple documents simultaneously where applicable.
 
 ## Conclusion
@@ -157,15 +154,13 @@ Next steps include exploring advanced features of Aspose.PDF like digital signat
 **Call-to-Action**: Implement the above solutions in your projects and see how they transform your PDF processing capabilities. 
 
 ## FAQ Section
-1. **How do I handle errors when reading fields?**
+1. **How do I handle errors when reading fields?**  
    - Ensure field names match exactly with those defined in your PDF. Use try-catch blocks for exception handling.
-2. **Can I modify multiple fields at once?**
-   - Yes, call `SetField` multiple times before saving to update several fields simultaneously.
-3. **What if a field does not exist when trying to delete it?**
-   - Handle this gracefully using conditional checks or try-catch blocks to manage exceptions.
-4. **How do I ensure compatibility with different PDF versions?**
-   - Aspose.PDF supports various PDF standards, but always test with your specific document types for compatibility.
-5. **Where can I find more advanced features of Aspose.PDF?**
+2. **Can I modify multiple fields at once?**  
+   - Yes, call `FillField` multiple times before saving to update several fields simultaneously.
+3. **What if a field does not exist when trying to delete it?**  
+   - Use `RemoveField` inside a try-catch block or check the field list (`pdfForm.FieldNames`) before attempting removal to handle the situation gracefully.
+5. **Where can I find more advanced features of Aspose.PDF?**  
    - Explore the [Aspose Documentation](https://reference.aspose.com/pdf/net/) for detailed guides and API references.
 
 ## Resources
