@@ -295,7 +295,6 @@ Al dominar estas técnicas, puedes crear pipelines sofisticados de manipulación
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Guardar PDF modificado con Aspose.PDF – Guía completa en C#](/pdf/english/net/document-manipulation/save-modified-pdf-with-aspose-pdf-complete-c-guide/)
 - [Agregar transparencia a PDF con Aspose.PDF – Guía completa en C#](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [Cambiar la opacidad de PDF con Aspose.PDF – Guía completa en C#](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 

@@ -72,8 +72,6 @@ Tanulja meg, hogyan oszthatja fel PDF-fájlokat .NET-ben az Aspose.PDF használa
 ### [PDF mezők másolása Aspose.PDF használatával C#-ban: Átfogó útmutató](./copy-pdf-fields-aspose-pdf-csharp/)
 Tanuld meg, hogyan másolhatsz hatékonyan mezőket PDF-eken belül az Aspose.PDF segítségével C#-ban. Ez az útmutató a beállítást, a kód megvalósítását és a gyakorlati alkalmazásokat ismerteti.
 
-### [Módosított PDF mentése az Aspose.PDF segítségével – Teljes C# útmutató](./save-modified-pdf-with-aspose-pdf-complete-c-guide/)
-Ismerje meg, hogyan mentheted el a módosított PDF fájlokat az Aspose.PDF for .NET használatával C#-ban, lépésről lépésre útmutatóval.
 
 ### [N-Up PDF fájlok hatékony létrehozása az Aspose.PDF for .NET használatával: lépésről lépésre útmutató](./create-n-up-pdfs-aspose-pdf-net-guide/)
 Ismerje meg, hogyan egyesíthet több PDF-fájlt egyetlen fájlba az Aspose.PDF for .NET N-Up funkciójával. Kövesse ezt az átfogó útmutatót a dokumentumfeldolgozás egyszerűsítéséhez.

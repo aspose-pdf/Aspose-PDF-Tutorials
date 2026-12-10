@@ -351,8 +351,6 @@ Lär dig steg-för-steg hur du reparerar skadade PDF-filer med Aspose.PDF för .
 ### [Spara uppdaterad PDF – Redigera PDF-resurser med Aspose.Pdf](./save-updated-pdf-edit-pdf-resources-with-aspose-pdf/)
 Lär dig hur du sparar ändrade PDF-filer efter redigering av resurser med Aspose.Pdf för .NET.
 
-### [Spara modifierad PDF med Aspose.PDF – Komplett C#-guide](./save-modified-pdf-with-aspose-pdf-complete-c-guide/)
-Lär dig hur du sparar ändrade PDF-filer med Aspose.PDF i C# med en komplett steg-för-steg-guide.
 
 ### [Hur du sparar modifierad PDF och lägger till Bates-numrering i C#](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
 

@@ -102,8 +102,6 @@ Découvrez comment extraire efficacement des pages spécifiques de PDF dans vos 
 ### [Extraire des pages spécifiques d'un PDF avec Aspose.PDF pour .NET](./extract-pdf-pages-aspose-dotnet/)
 Un tutoriel de code pour Aspose.PDF Net
 
-### [Enregistrer un PDF modifié avec Aspose.PDF – Guide complet C#](./save-modified-pdf-with-aspose-pdf-complete-c-guide/)
-Apprenez à enregistrer un PDF modifié en utilisant Aspose.PDF pour .NET avec un guide complet en C#.
 
 ### [Comment enregistrer un PDF modifié et ajouter une numérotation Bates en C#](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
 Apprenez à enregistrer un PDF modifié et à y ajouter une numérotation Bates en C# avec Aspose.PDF pour .NET.

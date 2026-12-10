@@ -298,7 +298,6 @@ Durch das Beherrschen dieser Techniken können Sie anspruchsvolle PDF‑Manipula
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungs‑Ansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Modifiziertes PDF speichern mit Aspose.PDF – Vollständige C#‑Anleitung](/pdf/english/net/document-manipulation/save-modified-pdf-with-aspose-pdf-complete-c-guide/)
 - [Transparenz zu PDF hinzufügen mit Aspose.PDF – Vollständige C#‑Anleitung](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [PDF‑Opazität ändern mit Aspose.PDF – Vollständige C#‑Anleitung](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 
