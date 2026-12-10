@@ -227,7 +227,6 @@ class Program
 निम्नलिखित ट्यूटोरियल्स करीबी संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का अन्वेषण कर सकें।
 
 - [Aspose के साथ PDF कैसे बनाएं – फ़ॉर्म फ़ील्ड और पेज जोड़ें](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
-- [Aspose के साथ PDF दस्तावेज़ बनाएं – पेज, टेक्स्ट बॉक्स और फ़ॉर्म जोड़ें](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 - [Aspose.PDF for .NET का उपयोग करके PDF फ़ॉर्म फ़ील्ड कैसे जोड़ें और निकालें: एक व्यापक गाइड](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

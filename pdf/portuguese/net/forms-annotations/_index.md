@@ -279,8 +279,6 @@ Aprenda a definir e recuperar limites de caracteres em campos PDF com o Aspose.P
 ### [Atualizar anotações em PDF com Aspose.PDF para .NET: um guia completo](./update-pdf-annotations-aspose-pdf-dotnet/)
 Aprenda a atualizar programaticamente anotações em PDF usando o Aspose.PDF para .NET. Este guia aborda dicas de configuração, implementação e desempenho.
 
-### [Criar documento PDF com Aspose – adicionar página, caixa de texto e formulário](./create-pdf-document-with-aspose-add-page-text-box-and-form/)
-Aprenda a criar um documento PDF, adicionar uma página, inserir uma caixa de texto e criar um formulário usando Aspose.PDF para .NET.
 
 ## Recursos adicionais
 

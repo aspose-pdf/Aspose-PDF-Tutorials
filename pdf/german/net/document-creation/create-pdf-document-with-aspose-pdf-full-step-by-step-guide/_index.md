@@ -224,7 +224,6 @@ Fühlen Sie sich frei zu experimentieren – ersetzen Sie das Rechteck durch Kre
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [PDF-Dokument mit Aspose erstellen – Seite, Textfeld und Formular hinzufügen](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 - [Wie man Seitenzahlen in PDFs mit Aspose.PDF für .NET hinzufügt und anpasst | Leitfaden zur Dokumentenmanipulation](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Wie man PDF‑Seitengröße mit Aspose.PDF .NET auf A4 konvertiert | Leitfaden zur Dokumentenmanipulation](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 

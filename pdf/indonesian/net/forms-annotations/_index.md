@@ -278,7 +278,6 @@ Pelajari cara mengatur dan mengambil batasan karakter di kolom PDF dengan Aspose
 ### [Memperbarui Anotasi PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap](./update-pdf-annotations-aspose-pdf-dotnet/)
 Pelajari cara memperbarui anotasi PDF secara terprogram menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup kiat penyiapan, penerapan, dan performa.
 
-### [Buat Dokumen PDF dengan Aspose – Tambahkan Halaman, Kotak Teks, dan Formulir](./create-pdf-document-with-aspose-add-page-text-box-and-form/)
 
 ## Sumber Daya Tambahan
 

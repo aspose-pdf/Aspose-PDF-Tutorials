@@ -223,7 +223,6 @@ Voel je vrij om te experimenteren—verwissel de rechthoek voor cirkels, wijzig 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [PDF-document maken met Aspose – Pagina toevoegen, tekstvak en formulier](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 - [Hoe paginanummers toe te voegen en aan te passen in PDF's met Aspose.PDF voor .NET \| Document Manipulatie‑gids](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Hoe PDF-paginagrootte naar A4 te converteren met Aspose.PDF .NET \| Document Manipulatie‑gids](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 

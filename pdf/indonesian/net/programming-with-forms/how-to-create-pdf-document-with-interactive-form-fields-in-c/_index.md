@@ -223,7 +223,6 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Cara Membuat PDF dengan Aspose – Tambahkan Bidang Formulir dan Halaman](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [Cara Menambahkan Text Box ke PDF – Buat Bidang Formulir PDF & Simpan Dokumen PDF yang Diedit](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
-- [Buat Dokumen PDF dengan Aspose – Tambahkan Halaman, Text Box, dan Formulir](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

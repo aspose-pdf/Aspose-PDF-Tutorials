@@ -278,8 +278,6 @@ Aspose.PDF for .NET を使用して、PDF フィールドの文字数制限を�
 ### [Aspose.PDF for .NET で PDF 注釈を更新する: 包括的なガイド](./update-pdf-annotations-aspose-pdf-dotnet/)
 Aspose.PDF for .NET を使用して、プログラムでPDF注釈を更新する方法を学びます。このガイドでは、セットアップ、実装、パフォーマンスに関するヒントを紹介します。
 
-### [Aspose で PDF ドキュメントを作成 – ページ、テキストボックス、フォームの追加](./create-pdf-document-with-aspose-add-page-text-box-and-form/)
-Aspose.PDF for .NET を使用して、PDF に新しいページを追加し、テキストボックスとフォームフィールドを配置する方法をステップバイステップで解説します。
 
 ## 追加リソース
 

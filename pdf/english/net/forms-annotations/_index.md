@@ -279,8 +279,6 @@ Learn how to set and retrieve character limits in PDF fields with Aspose.PDF for
 ### [Update PDF Annotations with Aspose.PDF for .NET&#58; A Comprehensive Guide](./update-pdf-annotations-aspose-pdf-dotnet/)
 Learn how to programmatically update PDF annotations using Aspose.PDF for .NET. This guide covers setup, implementation, and performance tips.
 
-### [Create PDF Document with Aspose – Add Page, Text Box, and Form](./create-pdf-document-with-aspose-add-page-text-box-and-form/)
-Learn how to create a PDF, add a new page, insert a text box, and include a form using Aspose.PDF for .NET.
 
 ## Additional Resources
 

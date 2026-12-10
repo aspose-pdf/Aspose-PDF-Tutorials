@@ -217,7 +217,6 @@ Console.WriteLine($"PDF saved to {outputPath}");
 
 - [كيفية إنشاء PDF باستخدام Aspose – إضافة حقل نموذج والصفحات](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [كيفية إضافة Text Box إلى PDF – إنشاء حقل نموذج PDF وحفظ مستند PDF المعدل](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
-- [إنشاء مستند PDF باستخدام Aspose – إضافة صفحة، Text Box، ونموذج](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

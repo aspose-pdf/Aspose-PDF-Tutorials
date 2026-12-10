@@ -179,7 +179,6 @@ Lycka till med kodningen!
 
 ## Relaterade handledningar
 
-- [Skapa PDF-dokument med Aspose – Lägg till sida, textruta och formulär](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 - [Skapa PDF-dokument med Aspose.PDF – Lägg till sida, form & spara](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Skapa taggade PDF:er med Aspose.PDF för .NET&#58; En komplett guide för att förbättra tillgänglighet och dokumentstruktur](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
 

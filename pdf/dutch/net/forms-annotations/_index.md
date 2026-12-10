@@ -278,8 +278,6 @@ Leer hoe u tekenlimieten in PDF-velden kunt instellen en ophalen met Aspose.PDF 
 ### [PDF-annotaties bijwerken met Aspose.PDF voor .NET: een uitgebreide handleiding](./update-pdf-annotations-aspose-pdf-dotnet/)
 Leer hoe u PDF-annotaties programmatisch kunt bijwerken met Aspose.PDF voor .NET. Deze handleiding bevat tips voor installatie, implementatie en prestaties.
 
-### [PDF-document maken met Aspose – Pagina, tekstvak en formulier toevoegen](./create-pdf-document-with-aspose-add-page-text-box-and-form/)
-Leer hoe u met Aspose een PDF-document maakt, een pagina, een tekstvak en een formulier toevoegt.
 
 ## Aanvullende bronnen
 

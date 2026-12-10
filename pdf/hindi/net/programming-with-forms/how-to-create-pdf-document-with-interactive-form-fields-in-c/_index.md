@@ -223,7 +223,6 @@ Console.WriteLine($"PDF saved to {outputPath}");
 
 - [Aspose के साथ PDF बनाना – फ़ॉर्म फ़ील्ड और पृष्ठ जोड़ें](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [PDF में टेक्स्ट बॉक्स जोड़ें – PDF फ़ॉर्म फ़ील्ड बनाएं और संपादित PDF सहेजें](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
-- [Aspose के साथ PDF दस्तावेज़ बनाएं – पृष्ठ, टेक्स्ट बॉक्स, और फ़ॉर्म जोड़ें](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

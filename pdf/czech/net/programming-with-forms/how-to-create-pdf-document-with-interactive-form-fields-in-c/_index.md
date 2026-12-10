@@ -219,7 +219,6 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak vytvořit PDF s Aspose – Přidat formulářové pole a stránky](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [Jak přidat Text Box do PDF – Vytvořit PDF formulářové pole a uložit upravený PDF dokument](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
-- [Vytvořit PDF dokument s Aspose – Přidat stránku, Text Box a formulář](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

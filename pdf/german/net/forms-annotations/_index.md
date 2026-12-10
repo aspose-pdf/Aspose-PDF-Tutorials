@@ -278,8 +278,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET Zeichenbegrenzungen in PDF-Felder
 ### [PDF-Anmerkungen mit Aspose.PDF für .NET aktualisieren: Ein umfassender Leitfaden](./update-pdf-annotations-aspose-pdf-dotnet/)
 Erfahren Sie, wie Sie PDF-Anmerkungen mit Aspose.PDF für .NET programmgesteuert aktualisieren. Diese Anleitung enthält Tipps zur Einrichtung, Implementierung und Leistung.
 
-### [PDF-Dokument mit Aspose erstellen – Seite, Textfeld und Formular hinzufügen](./create-pdf-document-with-aspose-add-page-text-box-and-form/)
-Erfahren Sie, wie Sie mit Aspose ein PDF-Dokument erstellen, eine Seite, ein Textfeld und ein Formular hinzufügen.
 
 ## Weitere Ressourcen
 

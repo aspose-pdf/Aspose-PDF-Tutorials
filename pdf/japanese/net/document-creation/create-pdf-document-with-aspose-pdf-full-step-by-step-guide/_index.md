@@ -222,7 +222,6 @@ Aspose.Pdf を使った **PDF ドキュメントを作成** の一連の流れ�
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能や別実装アプローチを習得するのに役立ちます。
 
-- [Aspose で PDF ドキュメントを作成 – ページ、テキストボックス、フォームの追加](/pdf/english/net/forms-annotations/create-pdf-document-with-aspose-add-page-text-box-and-form/)
 - [Aspose.PDF for .NET を使用した PDF のページ番号の追加とカスタマイズ | ドキュメント操作ガイド](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [PDF ページサイズを A4 に変換する方法 – Aspose.PDF .NET | ドキュメント操作ガイド](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 
