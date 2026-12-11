@@ -86,8 +86,6 @@ Aprenda a eliminar imágenes de archivos PDF con Aspose.PDF para .NET. Esta guí
 
 ### [Cómo eliminar imágenes de un PDF con Aspose.PDF para .NET: una guía completa](./delete-images-from-pdf-aspose-dotnet/)
 Aprenda a eliminar eficientemente todas las imágenes de un PDF con Aspose.PDF para .NET, mejorando la privacidad de los archivos y reduciendo su tamaño. Siga una guía paso a paso.
-### [Compresión sin pérdida de imágenes en documentos Word – Guía completa](./lossless-image-compression-in-word-docs-complete-guide/)
-Aprenda a comprimir imágenes en documentos Word sin perder calidad usando Aspose.Words para .NET.
 ### [Tutorial de superposición de imágenes en PDF – agregar máscara y habilitar selección automática de bandeja](./image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/)
 Aprenda a superponer imágenes en PDFs, agregar una máscara y habilitar la selección automática de bandeja con Aspose.PDF para .NET.
 ### [Dibujar formas transparentes en archivos PDF con Aspose.PDF .NET](./draw-transparent-shapes-aspose-pdf-net/)

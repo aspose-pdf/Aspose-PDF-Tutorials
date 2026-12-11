@@ -198,8 +198,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET komplexe LaTeX‑Skripte in PDF�
 ### [Bildhintergründe in PDFs mit Aspose.PDF für .NET festlegen: Eine umfassende Anleitung](./aspose-pdf-net-set-image-backgrounds/)
 Erfahren Sie, wie Sie Ihre PDF‑Dokumente mit Aspose.PDF für .NET durch die Einrichtung von Bildhintergründen optimieren. Diese Anleitung enthält Tipps zur Einrichtung, Implementierung und Optimierung.
 
-### [Verlustfreie Bildkompression in Word‑Dokumenten – Komplettanleitung](./lossless-image-compression-in-word-docs-complete-guide/)
-Erfahren Sie, wie Sie mit Aspose.PDF für .NET verlustfreie Bildkompression in Word‑Dokumenten durchführen.
 ### [Bildüberlagerungs‑PDF‑Tutorial – Maske hinzufügen und automatische Tablettauswahl aktivieren](./image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET Masken überlagern und die automatische Tablettauswahl in PDFs aktivieren.
 ### [Wie Sie den Grafikstatus zu PDFs hinzufügen und Transparenz mit Aspose.PDF steuern: Eine Schritt‑für‑Schritt‑Anleitung](./how-to-add-graphics-state-pdf-and-control-transparency-with/)

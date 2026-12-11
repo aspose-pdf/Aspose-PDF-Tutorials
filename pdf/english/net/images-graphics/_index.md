@@ -203,8 +203,6 @@ Learn how to efficiently replace images in PDF documents using Aspose.PDF for .N
 Learn how to adjust image sizes in PDFs with Aspose.PDF for .NET, perfect for creating professional documents and presentations.
 
 
-### [Lossless image compression in word docs – complete guide]({{< relref "lossless-image-compression-in-word-docs-complete-guide" >}})
-Learn how to compress images in Word documents without quality loss using Aspose.Words for .NET.
 
 ### [Mastering Image Placement in PDFs Using Aspose.PDF for .NET]({{< relref "optimize-image-placement-aspose-pdf-net" >}})
 Learn to optimize image placements in PDF documents with Aspose.PDF for .NET. Enhance document quality and efficiency with practical guides.
