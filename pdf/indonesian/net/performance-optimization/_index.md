@@ -71,8 +71,6 @@ Pelajari cara mengurangi ukuran file PDF secara cepat menggunakan Aspose.PDF di 
 
 ### [Cara Mengompres PDF dengan Aspose.PDF di C# – Panduan Lengkap Langkah demi Langkah](./how-to-compress-pdf-with-aspose-pdf-in-c-complete-step-by-st/)
 
-### [Kompresi Gambar Aspose PDF di C# – Kurangi Ukuran PDF dengan Cepat](./aspose-pdf-image-compression-in-c-reduce-pdf-size-quickly/)
-Pelajari cara mengompresi gambar dalam PDF menggunakan Aspose.PDF di C# untuk mengurangi ukuran file secara signifikan dan meningkatkan kecepatan pemrosesan.
 
 ### [Cara Mengoptimalkan PDF – Panduan Lengkap dengan Aspose.Pdf](./how-to-optimize-pdf-complete-guide-with-aspose-pdf/)
 Pelajari cara mengoptimalkan PDF secara menyeluruh dengan Aspose.Pdf melalui panduan lengkap ini.

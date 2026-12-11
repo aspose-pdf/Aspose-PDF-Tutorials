@@ -84,8 +84,6 @@ Learn quick techniques to reduce PDF file size in C# using Aspose.PDF, covering 
 ### [how to compress pdf with aspose.pdf in c# – complete step‑by‑step guide](./how-to-compress-pdf-with-aspose-pdf-in-c-complete-step-by-st/)
 Learn how to compress PDFs using Aspose.PDF in C# with a detailed step‑by‑step guide covering settings, options, and best practices.
 
-### [Aspose PDF Image Compression in C# – Reduce PDF Size Quickly](./aspose-pdf-image-compression-in-c-reduce-pdf-size-quickly/)
-Learn how to compress images in PDFs using Aspose.PDF for .NET, reducing file size quickly with simple C# code examples.
 
 ### [How to optimize PDF using Aspose.Pdf in C#](./how-to-optimize-pdf-using-aspose-pdf-in-c/)
 Learn how to optimize PDF files using Aspose.PDF in C# with step-by-step guidance.

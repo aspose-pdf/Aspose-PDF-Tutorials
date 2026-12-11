@@ -57,7 +57,6 @@ C# में Aspose.PDF का उपयोग करके PDF फ़ाइल 
 
 ### [C# में Aspose.Pdf के साथ PDF को संपीड़ित करने का तरीका – पूर्ण चरण-दर-चरण गाइड](./how-to-compress-pdf-with-aspose-pdf-in-c-complete-step-by-st/)
 
-### [Aspose PDF इमेज संपीड़न C# में – PDF आकार जल्दी घटाएँ](./aspose-pdf-image-compression-in-c-reduce-pdf-size-quickly/)
 ### [PDF को अनुकूलित करने का तरीका – Aspose.Pdf के साथ पूर्ण गाइड](./how-to-optimize-pdf-complete-guide-with-aspose-pdf/)
 Aspose.Pdf का उपयोग करके PDF फ़ाइलों को अनुकूलित करने के सभी चरणों को सीखें, जिससे आकार घटे और प्रदर्शन सुधरे।
 
