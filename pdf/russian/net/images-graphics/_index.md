@@ -64,8 +64,6 @@
 ### [Установка непрозрачности PDF в C# с Aspose.PDF – полное руководство](./set-pdf-opacity-in-c-with-aspose-pdf-complete-guide/)
 Подробное руководство по настройке прозрачности PDF в C# с использованием Aspose.PDF.
 
-### [Как установить прозрачность в PDF с помощью Aspose.PDF](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
-Узнайте, как применять прозрачность к элементам PDF‑документов с помощью Aspose.PDF в C#.
 
 
 ### [Эффективная идентификация изображений PDF с помощью Aspose.PDF для .NET](./master-image-identification-aspose-pdf-net/)

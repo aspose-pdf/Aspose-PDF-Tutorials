@@ -66,8 +66,6 @@ Scopri come applicare effetti di trasparenza ai PDF con Aspose.PDF per .NET usan
 Scopri come impostare la trasparenza nei PDF utilizzando Aspose.PDF per .NET con esempi di codice C#.
 
 
-### [Come impostare la trasparenza in un PDF utilizzando Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
-Scopri come impostare la trasparenza nei PDF con Aspose.Pdf in C#, con esempi di codice passo passo.
 
 ### [Come aggiungere una forma a PDF con Aspose.PDF in C# – Guida passo passo](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Scopri come inserire forme personalizzate nei PDF usando Aspose.PDF per .NET con esempi di codice C# passo passo.

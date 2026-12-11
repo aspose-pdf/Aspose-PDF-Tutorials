@@ -76,8 +76,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET in C# Formen zu PDFs hinzufügen 
 ### [PDF-Deckkraft in C# mit Aspose.PDF festlegen – vollständige Anleitung](./set-pdf-opacity-in-c-with-aspose-pdf-complete-guide/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET die Deckkraft von PDF-Elementen in C# einstellen.
 
-### [Transparenz in einem PDF mit Aspose.Pdf festlegen – Schritt‑für‑Schritt‑Anleitung](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
-Erfahren Sie, wie Sie mit Aspose.Pdf für .NET Transparenz in PDF‑Dokumenten hinzufügen und anpassen.
 
 ### [Effiziente PDF-Bildidentifizierung mit Aspose.PDF für .NET](./master-image-identification-aspose-pdf-net/)
 Erfahren Sie, wie Sie Graustufen- und RGB-Bilder in PDFs mit Aspose.PDF für .NET identifizieren. Dieses Tutorial behandelt Installation, Bildextraktion und Performance-Tipps.

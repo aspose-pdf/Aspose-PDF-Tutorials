@@ -192,8 +192,6 @@ Naučte se, jak pomocí Aspose.PDF vytvořit a použít vlastní ExtGState pro n
 ### [Jak nastavit průhlednost v PDF pomocí Aspose.PDF pro .NET v C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
 Naučte se, jak nastavit průhlednost objektů v PDF dokumentech pomocí Aspose.PDF pro .NET v C#.
 
-### [Jak nastavit průhlednost v PDF pomocí Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
-Naučte se, jak nastavit průhlednost v PDF dokumentu pomocí Aspose.Pdf.
 
 
 ## Další zdroje

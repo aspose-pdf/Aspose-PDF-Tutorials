@@ -864,7 +864,6 @@ Leer hoe u met Aspose.PDF aangepaste ExtGState‑instellingen toevoegt aan PDF's
 Leer hoe u de graphics state van een PDF kunt beheren met Aspose.PDF in C#.
 
 
-### [Hoe transparantie instellen in een PDF met Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 ## Aanvullende bronnen
 
 - [Aspose.PDF voor Netdocumentatie](https://docs.aspose.com/pdf/net/)

@@ -69,8 +69,6 @@ Hướng dẫn chi tiết cách thiết lập độ trong suốt cho tài liệu
 ### [Cách thay đổi độ trong suốt trong PDF bằng Aspose.PDF cho .NET](./how-to-change-opacity-in-a-pdf-withaspose-pdf-for-net/)
 Tìm hiểu cách thay đổi độ trong suốt của các phần tử trong tài liệu PDF bằng Aspose.PDF cho .NET.
 
-### [Cách thiết lập độ trong suốt trong PDF bằng Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
-Hướng dẫn cách thiết lập độ trong suốt cho các phần tử trong PDF bằng Aspose.Pdf.
 
 
 

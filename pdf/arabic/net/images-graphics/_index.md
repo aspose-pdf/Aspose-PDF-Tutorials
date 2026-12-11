@@ -50,7 +50,6 @@
 ### [إضافة ExtGState مخصص إلى PDF باستخدام Aspose.PDF – دليل خطوة بخطوة](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 ### [كيفية إضافة مستطيل إلى PDF باستخدام C# مع Aspose.Pdf – دليل خطوة بخطوة](./how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/)
 
-### [كيفية تعيين الشفافية في ملف PDF باستخدام Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 
 ### [التعرف على صور PDF بكفاءة باستخدام Aspose.PDF لـ .NET](./master-image-identification-aspose-pdf-net/)
 تعرّف على كيفية تحديد صور تدرجات الرمادي وألوان RGB في ملفات PDF باستخدام Aspose.PDF لـ .NET. يغطي هذا البرنامج التعليمي التثبيت، واستخراج الصور، ونصائح الأداء.
