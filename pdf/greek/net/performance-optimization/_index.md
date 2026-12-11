@@ -65,7 +65,6 @@
 
 
 
-### [Πώς να βελτιστοποιήσετε PDF χρησιμοποιώντας το Aspose.Pdf σε C#](./how-to-optimize-pdf-using-aspose-pdf-in-c/)
 
 ## Πρόσθετοι Πόροι
 

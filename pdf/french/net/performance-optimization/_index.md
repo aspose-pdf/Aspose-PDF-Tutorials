@@ -66,8 +66,6 @@ Apprenez à réduire rapidement la taille d'un PDF en C# avec Aspose.PDF grâce 
 Apprenez à compresser efficacement vos fichiers PDF en C# avec Aspose.Pdf grâce à ce guide détaillé pas à pas.
 
 
-### [Comment optimiser un PDF avec Aspose.Pdf en C#](./how-to-optimize-pdf-using-aspose-pdf-in-c/)
-Apprenez à optimiser vos fichiers PDF en C# avec Aspose.Pdf grâce à ce guide étape par étape.
 
 ## Ressources supplémentaires
 
