@@ -50,8 +50,7 @@ No external services, no heavy configuration—just a few lines of clean C#.
 
 | Requirement | Why it matters |
 |-------------|----------------|
-| **Aspose.PDF for .NET** (v23.12 or newer) | Provides the `Document`, `Forms`, and `Rectangle` classes used below. |
-| **.NET 6+** (or .NET Framework 4.6+) | The library targets .NET Standard, so any modern runtime works. |
+| **Aspose.PDF for .NET** (the latest version) | Provides the `Document`, `Forms`, and `Rectangle` classes used below. |
 | **Visual Studio 2022** (or your favorite editor) | Makes it easy to run and debug the sample. |
 | **Write permission** to the output folder | Needed for `pdfDocument.Save(...)`. |
 
@@ -81,7 +80,7 @@ class Program
         // Step 1: Create a new PDF document (blank canvas)
         using (var pdfDocument = new Document())
         {
-            // Step 2: Add a TextBox field (first widget) to page 1
+            // Step 2: Create a TextBox field (first widget) on page 1
             var textBoxField = new TextBoxField(
                 pdfDocument.Pages[1],
                 new Rectangle(100, 600, 300, 620));
@@ -89,13 +88,12 @@ class Program
             // Step 3: Give the field a logical name – this is how we reference it later
             textBoxField.PartialName = "MultiWidget";
 
-            // Step 4: Add a second widget for the same field on page 2
-            var secondWidget = textBoxField.AddWidgetAnnotation(
-                pdfDocument.Pages[2],
-                new Rectangle(100, 500, 300, 520));
+            // Step 4: Register the field on page 1
+            pdfDocument.Form.Add(textBoxField, 1);
 
-            // Step 5: Register the field (with both widgets) in the document's form collection
-            pdfDocument.Form.Add(textBoxField, "MultiWidget");
+            // Step 5: Add a second widget for the same field on page 2
+            textBoxField.Rect = new Rectangle(100, 500, 300, 520);
+            pdfDocument.Form.Add(textBoxField, 2);
 
             // Optional: Set a default value so you can see something when you open the PDF
             textBoxField.Value = "Enter your text here";
@@ -131,8 +129,6 @@ var textBoxField = new TextBoxField(
     new Rectangle(100, 600, 300, 620));
 ```
 
-- **`pdfDocument.Pages[1]`** – Aspose automatically creates page 1 if it doesn’t exist, so we can reference it directly.  
-- **`Rectangle`** – Defines the widget’s location (lower‑left X/Y) and size (upper‑right X/Y). The coordinates are in points (1 inch = 72 points).  
 - **Why a TextBox?** – It’s the most common form element for free‑form user input, perfect for names, comments, or IDs.
 
 ### 3. Name the Field (`add field to collection`)
@@ -143,25 +139,24 @@ textBoxField.PartialName = "MultiWidget";
 
 The *partial name* is the logical identifier you’ll use later when you want to read or set the field’s value programmatically. Choosing a clear, unique name avoids collisions when you have many fields in the same document.
 
-### 4. Add a Second Widget (`how to add widget`)
+### 4. Register the Field on Page 1
 
 ```csharp
-var secondWidget = textBoxField.AddWidgetAnnotation(
-    pdfDocument.Pages[2],
-    new Rectangle(100, 500, 300, 520));
-```
-
-A **widget** is the visual representation of a field on a specific page. By calling `AddWidgetAnnotation` we tell Aspose, “Hey, I want the same underlying data to appear on page 2 as well.” The rectangle can differ, letting you place the second box wherever you need it.
-
-> **Pro tip:** If you need the widget on more than two pages, just repeat the `AddWidgetAnnotation` call with the appropriate page index.
-
-### 5. Register the Field in the Form Collection (`add field to collection`)
-
-```csharp
-pdfDocument.Form.Add(textBoxField, "MultiWidget");
+pdfDocument.Form.Add(textBoxField, 1);
 ```
 
 The `Form` collection is the PDF’s master list of all interactive elements. Adding the field here makes it part of the document’s AcroForm dictionary, which is what PDF readers look for when rendering form fields.
+
+### 5. Add a Second Widget (`how to add widget`)
+
+```csharp
+textBoxField.Rect = new Rectangle(100, 500, 300, 520);
+pdfDocument.Form.Add(textBoxField, 2);
+```
+
+A **widget** is the visual representation of a field on a specific page. By changing the field’s `Rect` and calling `Form.Add` for page 2 we tell Aspose to create another widget that shares the same underlying data. The rectangle can differ, letting you place the second box wherever you need it.
+
+> **Pro tip:** If you need the widget on more than two pages, repeat the `Rect` assignment and `Form.Add` call with the appropriate page index.
 
 ### 6. (Optional) Set a Default Value
 
@@ -185,12 +180,11 @@ Aspose.PDF supports many output formats (PDF/A, PDF/E, stream, byte array). Here
 
 | Question | Answer |
 |----------|--------|
-| **Do I need to create pages manually before adding widgets?** | No. Accessing `pdfDocument.Pages[1]` or `[2]` automatically creates the pages if they don’t exist. |
 | **What if I want the field to be read‑only?** | Set `textBoxField.ReadOnly = true;` before saving. |
 | **How can I change the appearance (font, border, color)?** | Use `textBoxField.DefaultAppearance` or create a custom `Appearance` object and assign it to the widget. |
-| **Can I add more than two widgets?** | Absolutely. Call `AddWidgetAnnotation` for each additional page. |
-| **Is this approach compatible with PDF/A compliance?** | Yes, but you may need to set the document’s compliance level (`pdfDocument.Convert(new PdfFormat.PdfA_1b))` before adding widgets. |
+| **Can I add more than two widgets?** | Absolutely. Change `Rect` and call `pdfDocument.Form.Add(textBoxField, pageNumber)` for each additional page. |
 | **What if I need to populate the field after the PDF is generated?** | Load the PDF later with `new Document("multiWidget.pdf")`, locate the field via `pdfDocument.Form["MultiWidget"]`, set `Value`, then `Save`. |
+| **Merging PDFs:** | To merge PDFs that already contain form fields, iterate through the source document’s pages and add them to the target document: <br><br>`var source = new Document("source.pdf");`<br>`foreach (Page srcPage in source.Pages) { pdfDocument.Pages.Add(srcPage); }` |
 
 ---
 
@@ -216,10 +210,8 @@ All of those steps together give you a robust pattern for multi‑page forms. Yo
 
 ## Next Steps & Related Topics
 
-- **Styling Form Fields:** Dive into `FieldAppearance` to customize fonts, colors, and border styles.  
 - **Flattening Forms:** When you need a non‑editable version, call `pdfDocument.Form.Flatten();`.  
-- **Merging PDFs:** Use `Document.AppendDocument` to combine multiple PDFs that already contain form fields.  
-- **Digital Signatures:** Explore Aspose.PDF’s `DigitalSignatureField` to add certified signatures.  
+- **Merging PDFs:** Use `pdfDocument.Pages.Add(page)` to copy pages from another document, as shown in the FAQ above.  
 
 Each of these builds on the fundamentals we covered, so feel free to experiment. The more you play, the more confident you’ll become in automating PDF workflows.
 
@@ -227,7 +219,7 @@ Each of these builds on the fundamentals we covered, so feel free to experiment.
 
 ## Final Thoughts
 
-You now have a solid, end‑to‑end example of **how to create PDF** files with Aspose, how to **add field to collection**, how to **add widget**, and how to **save PDF
+You now have a solid, end‑to‑end example of **how to create PDF** files with Aspose, how to **add field to collection**, how to **add widget**, and how to **save PDF**. Happy coding!
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
