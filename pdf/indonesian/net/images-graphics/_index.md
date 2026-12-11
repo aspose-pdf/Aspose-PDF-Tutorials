@@ -140,8 +140,6 @@ Pelajari cara menyempurnakan dokumen PDF Anda dengan membuat persegi panjang den
 
 
 
-### [Cara mengubah transparansi PDF dengan Aspose.PDF di C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
-Pelajari cara mengubah tingkat transparansi elemen PDF menggunakan Aspose.PDF untuk .NET dengan contoh kode C#.
 
 ### [Cara Mengatur Transparansi dalam PDF menggunakan Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 

@@ -19,7 +19,6 @@ Aspose.PDF .NETの包括的なチュートリアルで、PDFドキュメント�
 
 
 
-### [Aspose.PDF を使用して C# で PDF の透明度を変更する方法](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 
 
 ### [Aspose.PDF for .NET を使用して PDF に画像スタンプを追加する: ステップバイステップ ガイド](./add-image-stamp-to-pdf-aspose-dotnet/)

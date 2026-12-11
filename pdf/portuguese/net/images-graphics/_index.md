@@ -81,7 +81,6 @@ Aprenda a definir a transparência de objetos em PDFs usando Aspose.Pdf.
 Aprenda a inserir formas geométricas em documentos PDF com Aspose.PDF para .NET usando C# passo a passo.
 
 
-### [Como alterar a transparência de PDF com Aspose.PDF em C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 
 ### [Como adicionar forma a PDF usando Aspose.PDF em C# – Guia passo a passo](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Aprenda a inserir formas geométricas em documentos PDF com Aspose.PDF para .NET usando C# passo a passo.

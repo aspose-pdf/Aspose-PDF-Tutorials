@@ -77,8 +77,6 @@ Hướng dẫn cách thiết lập độ trong suốt cho các phần tử trong
 ### [Cách thiết lập độ trong suốt trong PDF và thay đổi chế độ hòa trộn với Aspose.Pdf](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 Tìm hiểu cách thiết lập độ trong suốt và thay đổi chế độ hòa trộn cho các đối tượng trong PDF bằng Aspose.Pdf.
 
-### [Cách thay đổi độ trong suốt PDF với Aspose.PDF trong C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
-Hướng dẫn chi tiết cách thay đổi độ trong suốt cho PDF bằng Aspose.PDF trong C#.
 
 ### [Nhận dạng hình ảnh PDF hiệu quả với Aspose.PDF cho .NET](./master-image-identification-aspose-pdf-net/)
 Tìm hiểu cách xác định hình ảnh thang độ xám và RGB trong PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm các mẹo cài đặt, trích xuất hình ảnh và hiệu suất.

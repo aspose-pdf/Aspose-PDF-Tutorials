@@ -63,8 +63,6 @@ Kód oktatóanyag az Aspose.PDF Nethez
 Tanuld meg, hogyan adhatsz hozzá alakzatot PDF dokumentumokhoz Aspose.PDF for .NET segítségével C#-ban.
 
 
-### [Hogyan módosítsuk a PDF átlátszóságát az Aspose.PDF segítségével C#-ban](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
-Tanulja meg, hogyan állíthatja be a PDF átlátszóságát C#-ban az Aspose.PDF segítségével.
 
 ### [Átlátszóság beállítása PDF-ben és keverési mód módosítása az Aspose.Pdf segítségével](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 Ismerje meg, hogyan állíthatja be az átlátszóságot és módosíthatja a keverési módot PDF-fájlokban az Aspose.Pdf .NET könyvtárral C#-ban.

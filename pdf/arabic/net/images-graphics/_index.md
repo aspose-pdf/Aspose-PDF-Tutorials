@@ -17,7 +17,6 @@
 
 ## البرامج التعليمية المتاحة
 
-### [How to change PDF transparency with Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 
 
 

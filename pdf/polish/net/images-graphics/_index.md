@@ -18,7 +18,6 @@ Odkryj, jak wzbogacić dokumenty PDF o elementy wizualne, korzystając z naszych
 ## Dostępne samouczki
 
 
-### [Jak zmienić przezroczystość PDF przy użyciu Aspose.PDF w C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 
 ### [Dodawanie stempli graficznych do plików PDF za pomocą Aspose.PDF dla .NET: przewodnik krok po kroku](./add-image-stamp-to-pdf-aspose-dotnet/)
 Dowiedz się, jak bezproblemowo dodawać stemple graficzne, takie jak logo, do każdej strony pliku PDF za pomocą Aspose.PDF dla .NET. Ulepsz swoje dokumenty dzięki profesjonalnemu brandingowi.

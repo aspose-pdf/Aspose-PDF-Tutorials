@@ -308,7 +308,6 @@ Learn how to adjust image sizes in PDFs with Aspose.PDF for .NET, perfect for cr
 ### [Convert SVG to PDF Using Aspose.PDF for .NET&#58; A Step‑By‑Step Guide](./svg-to-pdf-aspose-pdf-net-tutorial/)
 Learn how to convert SVG files into high-quality PDFs seamlessly using Aspose.PDF for .NET. Follow this comprehensive tutorial with code examples and performance tips.
 
-### [How to change PDF transparency with Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 
 ## Additional Resources
 
