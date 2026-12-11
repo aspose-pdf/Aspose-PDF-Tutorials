@@ -64,7 +64,6 @@ C# を使用して PDF を最適化し、不要なページを削除してサイ
 Aspose.Pdf を使って PDF を高速に圧縮する手順をステップバイステップで解説します。
 ### [C# で PDF を最適化する方法 – ファイルサイズをすばやく縮小](./how-to-optimize-pdf-in-c-reduce-file-size-quickly/)
 C# と Aspose.PDF を使用して、PDF のファイルサイズを素早く縮小する手順とベストプラクティスを解説します。
-### [C# で Aspose.PDF を使用して PDF を圧縮する方法 – 完全ステップバイステップガイド](./how-to-compress-pdf-with-aspose-pdf-in-c-complete-step-by-st/)
 
 ### [PDF を最適化する方法 – Aspose.Pdf 完全ガイド](./how-to-optimize-pdf-complete-guide-with-aspose-pdf/)
 Aspose.Pdf を活用して PDF を最適化する手順とベストプラクティスを包括的に解説します。
