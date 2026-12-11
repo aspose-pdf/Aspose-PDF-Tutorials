@@ -50,7 +50,6 @@ By the end of this guide you’ll be able to take any PDF file on disk and produ
 
 | Item | Reason |
 |------|--------|
-| .NET 6+ (or .NET Framework 4.6+) | Aspose.Pdf targets modern runtimes; .NET 6 gives you the latest performance improvements. |
 | Aspose.Pdf for .NET NuGet package | The library that actually renders PDF pages to images. Install it with `dotnet add package Aspose.PDF`. |
 | A PDF file you want to convert | Anything from a simple one‑page flyer to a multi‑page report works. |
 | Visual Studio 2022 (or any IDE) | Not required, but it makes debugging easier. |
@@ -83,20 +82,18 @@ When a PDF contains embedded or subset fonts, rendering can look blurry if the e
 
 ```csharp
 // Create a PNG device with high‑quality rendering options
-PngDevice pngDevice = new PngDevice
+var pngDevice = new PngDevice(new Resolution(300))
 {
     RenderingOptions = new RenderingOptions
     {
-        // Analyzes fonts for sharper text output
-        AnalyzeFonts = true,
-        // Optional: set DPI for higher‑resolution images (default is 96)
-        Resolution = new Resolution(300)
+        AnalyzeFonts = true
+        // Optional: set DPI for higher‑resolution images (default is 150)
     }
 };
 ```
 
 *Why this matters:*  
-Without `AnalyzeFonts`, you might get fuzzy or missing characters when the PDF uses custom fonts. The `Resolution` setting is also a common ask—developers often need 150 dpi for thumbnails or 300 dpi for print‑ready images.
+The `Resolution` set in the constructor defines the DPI of the output image; the default is 150 dpi.
 
 ---
 
@@ -156,13 +153,11 @@ namespace PdfToPngDemo
             // -------------------------------------------------
             // 2️⃣ Create a PNG device and enable font analysis
             // -------------------------------------------------
-            var pngDevice = new PngDevice
+            var pngDevice = new PngDevice(new Resolution(300))
             {
                 RenderingOptions = new RenderingOptions
                 {
-                    AnalyzeFonts = true,
-                    // 300 DPI gives a nice balance of quality and file size
-                    Resolution = new Resolution(300)
+                    AnalyzeFonts = true
                 }
             };
 
@@ -198,17 +193,13 @@ Running the program creates `page1.png`, `page2.png`, … in `C:\MyFiles`. Open 
 
 | Situation | How to handle it |
 |-----------|-----------------|
-| **Only a thumbnail is needed** – you want a tiny image (e.g., 150 px wide). | Set `Resolution = new Resolution(72)` and then resize with `System.Drawing`. |
 | **PDF contains encrypted pages** – the file is password‑protected. | Pass the password to the `Document` constructor: `new Document(inputPdf, "myPassword")`. |
-| **Batch conversion of many PDFs** – you have a folder full of files. | Wrap the code in a `foreach (var file in Directory.GetFiles(folder, "*.pdf"))` loop and reuse a single `PngDevice` instance. |
-| **Memory constraints** – you’re on a low‑memory server. | Use `pngDevice.Process` with a `MemoryStream` and write the stream to disk immediately, freeing the buffer after each page. |
-| **Need transparent background** – the PDF has no background colour. | Set `pngDevice.BackgroundColor = Color.Transparent;` before calling `Process`. |
+| **Need transparent background** – the PDF has no background colour. | Set `pngDevice.TransparentBackground = true;` before calling `Process`. |
 
 ---
 
 ## Pro Tips for Production‑Ready Rendering
 
-1. **Cache the `PngDevice`** – creating it once per application reduces overhead.  
 2. **Dispose objects** – wrap `Document` and streams in `using` blocks to free native resources.  
 3. **Log DPI and page size** – useful when troubleshooting mismatched dimensions.  
 4. **Validate output size** – after rendering, check `FileInfo.Length` to ensure the image isn’t empty (a sign of a corrupted PDF).  
