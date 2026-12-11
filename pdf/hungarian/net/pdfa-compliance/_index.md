@@ -42,8 +42,6 @@ Ismerje meg, hogyan konvertálhatja a szabványos PDF dokumentumokat robusztus P
 ### [Aspose.PDF mentése PDF/X‑4 formátumba: lépésről‑lépésre útmutató](./aspose-pdf-save-as-pdfx4-step-by-step-guide/)
 Részletes útmutató az Aspose.PDF használatával PDF/X‑4 formátumba mentéshez.
 
-### [PDF konvertálása PDF/X-1A formátumba – PDF/X-1A dokumentum létrehozása](./convert-pdf-to-pdf-x-1a-how-to-create-pdf-x-1a-document/)
-Ismerje meg, hogyan konvertálhat PDF-fájlokat PDF/X-1A szabványú dokumentummá az Aspose.PDF for .NET segítségével.
 
 ### [PDF/A-1a validálása az Aspose.PDF for .NET segítségével: Átfogó útmutató](./validate-pdf-a-1a-aspose-pdf-dotnet/)
 Ismerje meg, hogyan validálhatja a PDF/A-1a megfelelőséget az Aspose.PDF for .NET használatával. Ez az útmutató lépésről lépésre bemutatja az útmutatást, kódpéldákat és integrációs tippeket.
