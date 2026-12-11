@@ -46,8 +46,6 @@ Learn how to convert standard PDF documents into the robust PDF/X-4 format using
 ### [Aspose.PDF save as PDF/X‑4: step‑by‑step guide](/net/pdfa-compliance/aspose-pdf-save-as-pdfx4-step-by-step-guide/)
 Step‑by‑step guide to save PDFs as PDF/X‑4 using Aspose.PDF for .NET.
 
-### [How to Create PDF/A in C# – Convert PDF to PDF/A Easily](/net/pdfa-compliance/how-to-create-pdf-a-in-c-convert-pdf-to-pdf-a-easily/)
-Step‑by‑step guide to convert PDFs to PDF/A format using Aspose.PDF for .NET in C#, ensuring compliance and archival quality.
 
 
 ### [How to Validate PDF/A‑1a with Aspose.PDF for .NET: A Comprehensive Guide]({{< relref "validate-pdf-a-1a-aspose-pdf-dotnet" >}})
