@@ -36,20 +36,20 @@ We’ll walk through a complete, runnable example that uses the Aspose.Pdf libra
 ## What You’ll Learn  
 
 * How to load an existing PDF with Aspose.Pdf.  
-* Which optimization options give you lossless JPEG compression.  
+* Which optimization options let you compress images.  
 * The exact steps to **save optimized PDF** to a new location.  
 * Tips for verifying that the image quality remains intact after compression.  
 
 ### Prerequisites  
 
-* .NET 6.0 or later (the API works with .NET Framework 4.6+ as well).  
+* A .NET development environment (Visual Studio or the `dotnet` CLI).
 * A valid Aspose.Pdf for .NET license or a free evaluation key.  
 * An input PDF that contains raster images (the technique shines on scanned docs or image‑heavy reports).  
 
 If you’re missing any of those, grab the NuGet package now:
 
 ```bash
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
 > **Pro tip:** The free trial adds a small watermark; a licensed version removes it completely.
@@ -73,15 +73,20 @@ class Program
         // Replace YOUR_DIRECTORY with the actual folder path on your machine.
         using (var pdfDocument = new Document(@"YOUR_DIRECTORY\input.pdf"))
         {
-            // 👉 Step 2: Create optimization options and choose lossless JPEG compression for images
-            var optimizationOptions = new PdfOptimizationOptions
-            {
-                // Lossless JPEG keeps visual fidelity while still shrinking the file.
-                ImageCompression = ImageCompressionMode.JpegLossless
-            };
+            // 👉 Step 2: Create optimization options and enable image compression
+            var optimizationOptions = new OptimizationOptions();
+
+            // Enable image compression
+            optimizationOptions.ImageCompressionOptions.CompressImages = true;
+            // Set desired image quality.
+            optimizationOptions.ImageCompressionOptions.ImageQuality = 75;
+            // Optional: choose JPEG encoding
+            optimizationOptions.ImageCompressionOptions.Encoding = ImageEncoding.Jpeg;
+            // Optional: remove unused objects
+            optimizationOptions.RemoveUnusedObjects = true;
 
             // 👉 Step 3: Apply the optimization settings to the document
-            pdfDocument.Optimize(optimizationOptions);
+            pdfDocument.OptimizeResources(optimizationOptions);
 
             // 👉 Step 4: Save the optimized PDF to a new file
             pdfDocument.Save(@"YOUR_DIRECTORY\optimized.pdf");
@@ -92,34 +97,29 @@ class Program
 }
 ```
 
-### Why lossless JPEG?  
+### Why enable image compression?  
 
-* **Quality retention** – Unlike aggressive lossy modes, the lossless variant preserves every pixel, so your scanned invoices still look crisp.  
-* **Size reduction** – Even without throwing away data, JPEG’s entropy coding typically cuts image streams by 30‑50 %. That’s the sweet spot when you need to **reduce PDF file size** without sacrificing readability.
 
 ---
 
-## Reduce PDF File Size by Compressing Images  
+## Reduce PDF File Size by Adjusting Image Settings  
 
-If you’re curious whether other compression modes might give you a bigger win, Aspose.Pdf supports several alternatives:
+If you need a stronger size reduction, you can tweak the image compression options further:
 
-| Mode | Typical Size Reduction | Visual Impact |
-|------|------------------------|---------------|
-| **JpegLossy** | 50‑70 % | Noticeable artifacts on low‑resolution images |
-| **Flate** | 20‑40 % | No loss, but less effective on photographs |
-| **CCITT** | Up to 80 % (black‑and‑white only) | Only for monochrome scans |
-
-You can swap `ImageCompressionMode.JpegLossless` with any of the above, but remember the trade‑off: **how to reduce pdf size** further often means accepting some quality loss.
+* **Resize high‑resolution images** – Enable resizing and set a maximum resolution:
 
 ```csharp
-optimizationOptions.ImageCompression = ImageCompressionMode.JpegLossy; // for aggressive reduction
+optimizationOptions.ImageCompressionOptions.ResizeImages = true;
+optimizationOptions.ImageCompressionOptions.MaxResolution = 150; // downsample to 150 DPI
 ```
+
+These adjustments let you balance file size against image clarity based on your project’s needs.
 
 ---
 
 ## Save Optimized PDF to Disk  
 
-The `PdfDocument.Save` method overwrites or creates a new file. If you want to keep the original untouched (a best practice when **saving optimized PDF**), always write to a different path—as shown in the example.  
+The `Document.Save` method overwrites or creates a new file. If you want to keep the original untouched (a best practice when **saving optimized PDF**), always write to a different path—as shown in the example.  
 
 > **Note:** The `using` statement ensures the document is disposed properly, releasing file handles instantly. Forgetting this can lock the source file and lead to mysterious “file in use” errors.
 
@@ -140,13 +140,9 @@ Get-Item "YOUR_DIRECTORY\*.pdf" | Select-Object Name, Length
 
 If the reduction isn’t what you expected, consider these **edge cases**:
 
-1. **Vector graphics** – They aren’t affected by image compression. Use `Optimize` with `RemoveUnusedObjects = true` to trim hidden elements.  
-2. **Already compressed images** – JPEGs that are already at maximum compression won’t shrink much. Converting them to PNG and then applying lossless JPEG may help.  
-3. **High‑resolution scans** – Downsampling the DPI before compression can give dramatic savings. Aspose lets you set `Resolution` in `PdfOptimizationOptions`.
-
-```csharp
-optimizationOptions.ImageResolution = 150; // downsample to 150 DPI
-```
+1. **Vector graphics** – They aren’t affected by image compression. Use `RemoveUnusedObjects = true`.  
+2. **Already compressed images** – JPEGs that are already at maximum compression won’t shrink much. Converting them to PNG and then applying compression may help.  
+3. **High‑resolution scans** – Downsampling the DPI before compression can give dramatic savings. See the `ResizeImages` and `MaxResolution` settings above.
 
 ---
 
@@ -171,18 +167,26 @@ class OptimizePdfImagesDemo
         using (var doc = new Document(inputPath))
         {
             // Set up optimization options
-            var opts = new PdfOptimizationOptions
+            var opts = new OptimizationOptions
             {
-                ImageCompression   = ImageCompressionMode.JpegLossless,
-                // Uncomment to try a more aggressive mode:
-                // ImageCompression = ImageCompressionMode.JpegLossy,
-                // Uncomment to downsample images (helps with huge scans):
-                // ImageResolution = 150,
-                RemoveUnusedObjects = true   // cleans up hidden streams
+                // Enable image compression
+                ImageCompressionOptions = { /* read‑only, set properties below */ }
             };
 
+            // Configure image compression
+            opts.ImageCompressionOptions.CompressImages = true;
+            opts.ImageCompressionOptions.ImageQuality = 75; // adjust as needed
+            opts.ImageCompressionOptions.Encoding = ImageEncoding.Jpeg;
+
+            // Optional: downsample large images
+            // opts.ImageCompressionOptions.ResizeImages = true;
+            // opts.ImageCompressionOptions.MaxResolution = 150;
+
+            // Clean up unused objects
+            opts.RemoveUnusedObjects = true;
+
             // Apply options
-            doc.Optimize(opts);
+            doc.OptimizeResources(opts);
 
             // Save the new file
             doc.Save(outputPath);
@@ -199,7 +203,7 @@ Run the app, open both PDFs side‑by‑side, and you’ll see the same page lay
 
 ## 🎉 Conclusion  
 
-You now know how to **optimize PDF images** using Aspose.Pdf, which directly helps you **reduce PDF file size**, **save optimized PDF**, and answer the classic “**how to compress PDF images**” query. The core idea is simple: choose the right `ImageCompressionMode`, optionally downsample, and let Aspose handle the heavy lifting.
+You now know how to **optimize PDF images** using Aspose.Pdf, which directly helps you **reduce PDF file size**, **save optimized PDF**, and answer the classic “**how to compress PDF images**” query. The core idea is simple: enable image compression via `OptimizationOptions.ImageCompressionOptions`, optionally adjust quality or downsample, and let Aspose handle the heavy lifting.
 
 Ready for the next step? Try combining this approach with:
 
