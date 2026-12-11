@@ -81,7 +81,7 @@ This line initializes a new instance of `OptimizationOptions`, which we will con
 Now, let’s set up the optimization options. We want to remove duplicate streams, unused objects, and unused streams, and we also want to compress images.
 
 ```csharp
-optimizationOptions.LinkDuplcateStreams = true;
+optimizationOptions.LinkDuplicateStreams = true;
 optimizationOptions.RemoveUnusedObjects = true;
 optimizationOptions.RemoveUnusedStreams = true;
 optimizationOptions.ImageCompressionOptions.CompressImages = true;
@@ -92,7 +92,6 @@ optimizationOptions.ImageCompressionOptions.ImageQuality = 10;
 - RemoveUnusedObjects: This removes any objects in the PDF that are not being used.
 - RemoveUnusedStreams: This eliminates streams that are not referenced.
 - CompressImages: This compresses images within the PDF.
-- ImageQuality: This sets the quality of the images after compression. A lower value means higher compression but lower quality.
 
 ## Step 5: Optimize the PDF Resources
 
