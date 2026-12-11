@@ -62,7 +62,6 @@
 | [Как восстановить PDF‑файлы – пошаговое руководство с использованием Aspose.Pdf](./how-to-repair-pdf-files-step-by-step-guide-using-aspose-pdf/) | Узнайте, как восстанавливать поврежденные PDF‑файлы с помощью Aspose.Pdf в этом пошаговом руководстве. |
 | [Открыть PDF-файл C# – Как за несколько минут восстановить повреждённый PDF](./open-pdf-file-c-how-to-repair-a-corrupted-pdf-in-minutes/) | Узнайте, как быстро восстановить повреждённый PDF-файл с помощью Aspose.PDF для .NET на C#. |  
 | [Создать пользовательский плагин Aspose – Полное руководство по автоматизации обработки PDF](./create-custom-aspose-plugin-complete-guide-to-automate-pdf-p/) | Полное руководство по созданию пользовательского плагина Aspose для автоматизации обработки PDF. |  
-| [Добавить пустую страницу в документ Word с C# – Полное пошаговое руководство](./add-blank-page-in-word-document-with-c-complete-guide/) | Узнайте, как добавить пустую страницу в документ Word с помощью C# и Aspose.Words в полном пошаговом руководстве. |
 | [Как создать пустой PDF-словарь с Aspose.PDF на C#](./how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/) | Узнайте, как создать пустой словарь PDF с помощью Aspose.PDF для .NET на C#. |
 | [Как создать пустой словарь PDF и редактировать ресурсы PDF с помощью Aspose.PDF в C#](./how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/) | Узнайте, как создать пустой словарь PDF и изменить ресурсы PDF с помощью Aspose.PDF в C#. |
 
