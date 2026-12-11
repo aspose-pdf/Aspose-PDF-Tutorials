@@ -231,7 +231,6 @@ Console.WriteLine($"Modified PDF saved to {outputPath}");
 
 - [Πώς να προσθέσετε πλαίσιο κειμένου PDF – Δημιουργία πεδίου φόρμας PDF & Αποθήκευση επεξεργασμένου εγγράφου PDF](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 - [Δημιουργία εγγράφου PDF με Aspose – Προσθήκη πεδίου πλαισίου κειμένου](/pdf/english/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
-- [Ορισμός διαφάνειας PDF και αλλαγή λειτουργίας ανάμειξης χρησιμοποιώντας Aspose.Pdf για .NET](/pdf/english/net/images-graphics/how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

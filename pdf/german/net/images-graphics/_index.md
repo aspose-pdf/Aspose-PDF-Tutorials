@@ -142,7 +142,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET barrierefreie PDF‑Dateien mit e
 Erfahren Sie, wie Sie Ihre PDF‑Dokumente verbessern, indem Sie mit Aspose.PDF für .NET Rechtecke mit Alpha‑Transparenz erstellen. Folgen Sie dieser Schritt‑für‑Schritt‑Anleitung.
 
 
-### [Wie man die Deckkraft in einem PDF festlegt und den Mischmodus mit Aspose.Pdf ändert](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 
 ### [So fügen Sie mit Aspose.PDF für .NET ein Rechteck zu PDF in C# hinzu](./how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET in C# ein Rechteck zu einem PDF hinzufügen.

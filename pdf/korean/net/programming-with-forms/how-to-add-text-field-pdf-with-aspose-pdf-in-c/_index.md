@@ -228,7 +228,6 @@ Console.WriteLine($"Modified PDF saved to {outputPath}");
 
 - [텍스트 박스 PDF 추가 – PDF 양식 필드 생성 및 편집된 PDF 문서 저장](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 - [Aspose로 PDF 문서 생성 – 텍스트 박스 필드 추가](/pdf/english/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
-- [Aspose.Pdf for .NET을 사용해 PDF 불투명도 설정 및 블렌드 모드 변경](/pdf/english/net/images-graphics/how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

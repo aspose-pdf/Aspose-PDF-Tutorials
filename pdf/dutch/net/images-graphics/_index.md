@@ -181,8 +181,6 @@ Leer hoe u afbeeldingen in PDF-documenten efficiënt kunt vervangen met Aspose.P
 Leer hoe u de afbeeldingsgroottes in PDF's kunt aanpassen met Aspose.PDF voor .NET, ideaal voor het maken van professionele documenten en presentaties.
 
 
-### [Hoe de doorzichtigheid in een PDF in te stellen en de mengmodus te wijzigen met Aspose.Pdf: een stapsgewijze handleiding](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
-Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpassen met Aspose.Pdf.
 
 
 
@@ -296,8 +294,6 @@ Leer hoe u afbeeldingen in PDF-documenten efficiënt kunt vervangen met Aspose.P
 Leer hoe u de afbeeldingsgroottes in PDF's kunt aanpassen met Aspose.PDF voor .NET, ideaal voor het maken van professionele documenten en presentaties.
 
 
-### [Hoe de doorzichtigheid in een PDF in te stellen en de mengmodus te wijzigen met Aspose.Pdf: een stapsgewijze handleiding](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
-Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpassen met Aspose.Pdf.
 
 
 
@@ -411,8 +407,6 @@ Leer hoe u afbeeldingen in PDF-documenten efficiënt kunt vervangen met Aspose.P
 Leer hoe u de afbeeldingsgroottes in PDF's kunt aanpassen met Aspose.PDF voor .NET, ideaal voor het maken van professionele documenten en presentaties.
 
 
-### [Hoe de doorzichtigheid in een PDF in te stellen en de mengmodus te wijzigen met Aspose.Pdf: een stapsgewijze handleiding](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
-Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpassen met Aspose.Pdf.
 
 
 
@@ -526,8 +520,6 @@ Leer hoe u afbeeldingen in PDF-documenten efficiënt kunt vervangen met Aspose.P
 Leer hoe u de afbeeldingsgroottes in PDF's kunt aanpassen met Aspose.PDF voor .NET, ideaal voor het maken van professionele documenten en presentaties.
 
 
-### [Hoe de doorzichtigheid in een PDF in te stellen en de mengmodus te wijzigen met Aspose.Pdf: een stapsgewijze handleiding](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
-Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpassen met Aspose.Pdf.
 
 
 
@@ -641,8 +633,6 @@ Leer hoe u afbeeldingen in PDF-documenten efficiënt kunt vervangen met Aspose.P
 Leer hoe u de afbeeldingsgroottes in PDF's kunt aanpassen met Aspose.PDF voor .NET, ideaal voor het maken van professionele documenten en presentaties.
 
 
-### [Hoe de doorzichtigheid in een PDF in te stellen en de mengmodus te wijzigen met Aspose.Pdf: een stapsgewijze handleiding](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
-Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpassen met Aspose.Pdf.
 
 
 
@@ -756,8 +746,6 @@ Leer hoe u afbeeldingen in PDF-documenten efficiënt kunt vervangen met Aspose.P
 Leer hoe u de afbeeldingsgroottes in PDF's kunt aanpassen met Aspose.PDF voor .NET, ideaal voor het maken van professionele documenten en presentaties.
 
 
-### [Hoe de doorzichtigheid in een PDF in te stellen en de mengmodus te wijzigen met Aspose.Pdf: een stapsgewijze handleiding](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
-Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpassen met Aspose.Pdf.
 
 
 

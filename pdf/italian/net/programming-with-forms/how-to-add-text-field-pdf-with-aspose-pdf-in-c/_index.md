@@ -236,7 +236,6 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Come aggiungere una casella di testo PDF – Creare un campo modulo PDF e salvare il documento PDF modificato](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 - [Creare documento PDF con Aspose – Aggiungere campo casella di testo](/pdf/english/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
-- [Impostare l'opacità PDF e cambiare il blend mode usando Aspose.Pdf per .NET](/pdf/english/net/images-graphics/how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

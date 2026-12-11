@@ -232,7 +232,6 @@ Console.WriteLine($"Modified PDF saved to {outputPath}");
 
 - [PDF में टेक्स्ट बॉक्स कैसे जोड़ें – PDF फ़ॉर्म फ़ील्ड बनाएं और संपादित PDF दस्तावेज़ सहेजें](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 - [Aspose के साथ PDF दस्तावेज़ बनाएं – टेक्स्ट बॉक्स फ़ील्ड जोड़ें](/pdf/english/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
-- [Aspose.Pdf for .NET का उपयोग करके PDF की अपारदर्शिता सेट करें और ब्लेंड मोड बदलें](/pdf/english/net/images-graphics/how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

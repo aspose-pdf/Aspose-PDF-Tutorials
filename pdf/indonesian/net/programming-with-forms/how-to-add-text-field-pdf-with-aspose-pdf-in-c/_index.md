@@ -224,7 +224,6 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Cara Menambahkan Kotak Teks PDF – Membuat Bidang Form PDF & Menyimpan Dokumen PDF yang Diedit](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 - [Buat Dokumen PDF dengan Aspose – Tambahkan Bidang Kotak Teks](/pdf/english/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
-- [Atur Opasitas PDF dan Ubah Mode Campuran menggunakan Aspose.Pdf untuk .NET](/pdf/english/net/images-graphics/how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

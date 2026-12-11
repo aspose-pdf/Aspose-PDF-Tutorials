@@ -226,7 +226,6 @@ Console.WriteLine($"Modified PDF saved to {outputPath}");
 
 - [如何新增文字方塊 PDF – 建立 PDF 表單欄位並儲存編輯後的 PDF 文件](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 - [使用 Aspose 建立 PDF 文件 – 新增文字方塊欄位](/pdf/english/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
-- [使用 Aspose.Pdf for .NET 設定 PDF 不透明度與變更混合模式](/pdf/english/net/images-graphics/how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

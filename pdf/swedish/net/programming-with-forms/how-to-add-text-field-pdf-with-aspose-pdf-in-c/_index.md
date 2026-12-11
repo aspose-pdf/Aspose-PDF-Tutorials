@@ -228,7 +228,6 @@ Följande handledningar täcker närbesläktade ämnen som bygger på de teknike
 
 - [Hur man lägger till textruta PDF – Skapa PDF-formulärfält & spara redigerat PDF-dokument](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 - [Skapa PDF-dokument med Aspose – Lägg till textruta-fält](/pdf/english/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
-- [Ställ in PDF-opacitet och ändra blandningsläge med Aspose.Pdf för .NET](/pdf/english/net/images-graphics/how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
