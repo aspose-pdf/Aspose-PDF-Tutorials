@@ -99,8 +99,6 @@ Aprenda a superponer imágenes en PDFs, agregar una máscara y habilitar la sele
 ### [Dibujar formas transparentes en archivos PDF con Aspose.PDF .NET](./draw-transparent-shapes-aspose-pdf-net/)
 Un tutorial de código para Aspose.PDF Net
 
-### [Cómo cambiar la transparencia de PDF con Aspose.PDF en C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
-Aprenda a modificar la transparencia de elementos en un PDF usando Aspose.PDF para .NET con C# paso a paso.
 
 ### [Cómo establecer la opacidad en un PDF y cambiar el modo de fusión con Aspose.Pdf](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 Aprenda a establecer la opacidad y a cambiar el modo de fusión en documentos PDF usando Aspose.Pdf para .NET.

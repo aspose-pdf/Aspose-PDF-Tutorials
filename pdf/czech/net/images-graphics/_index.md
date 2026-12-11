@@ -197,8 +197,6 @@ Naučte se, jak nastavit průhlednost objektů v PDF dokumentech pomocí Aspose.
 ### [Jak nastavit průhlednost v PDF pomocí Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 Naučte se, jak nastavit průhlednost v PDF dokumentu pomocí Aspose.Pdf.
 
-### [Jak změnit průhlednost PDF pomocí Aspose.PDF v C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
-Naučte se, jak změnit průhlednost PDF dokumentů pomocí Aspose.PDF v C#.
 
 ## Další zdroje
 

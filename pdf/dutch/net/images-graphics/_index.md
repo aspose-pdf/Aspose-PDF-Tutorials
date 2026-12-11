@@ -184,8 +184,6 @@ Leer hoe u de afbeeldingsgroottes in PDF's kunt aanpassen met Aspose.PDF voor .N
 ### [Hoe de doorzichtigheid in een PDF in te stellen en de mengmodus te wijzigen met Aspose.Pdf: een stapsgewijze handleiding](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpassen met Aspose.Pdf.
 
-### [Hoe de transparantie van een PDF te wijzigen met Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
-Leer hoe u de transparantie van een PDF-document kunt aanpassen met Aspose.PDF voor .NET in C#.
 
 
 ### [Efficiënte PDF-afbeeldingsidentificatie met Aspose.PDF voor .NET](./master-image-identification-aspose-pdf-net/)
@@ -301,8 +299,6 @@ Leer hoe u de afbeeldingsgroottes in PDF's kunt aanpassen met Aspose.PDF voor .N
 ### [Hoe de doorzichtigheid in een PDF in te stellen en de mengmodus te wijzigen met Aspose.Pdf: een stapsgewijze handleiding](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpassen met Aspose.Pdf.
 
-### [Hoe de transparantie van een PDF te wijzigen met Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
-Leer hoe u de transparantie van een PDF-document kunt aanpassen met Aspose.PDF voor .NET in C#.
 
 
 ### [Efficiënte PDF-afbeeldingsidentificatie met Aspose.PDF voor .NET](./master-image-identification-aspose-pdf-net/)
@@ -418,8 +414,6 @@ Leer hoe u de afbeeldingsgroottes in PDF's kunt aanpassen met Aspose.PDF voor .N
 ### [Hoe de doorzichtigheid in een PDF in te stellen en de mengmodus te wijzigen met Aspose.Pdf: een stapsgewijze handleiding](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpassen met Aspose.Pdf.
 
-### [Hoe de transparantie van een PDF te wijzigen met Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
-Leer hoe u de transparantie van een PDF-document kunt aanpassen met Aspose.PDF voor .NET in C#.
 
 
 ### [Efficiënte PDF-afbeeldingsidentificatie met Aspose.PDF voor .NET](./master-image-identification-aspose-pdf-net/)
@@ -535,8 +529,6 @@ Leer hoe u de afbeeldingsgroottes in PDF's kunt aanpassen met Aspose.PDF voor .N
 ### [Hoe de doorzichtigheid in een PDF in te stellen en de mengmodus te wijzigen met Aspose.Pdf: een stapsgewijze handleiding](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpassen met Aspose.Pdf.
 
-### [Hoe de transparantie van een PDF te wijzigen met Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
-Leer hoe u de transparantie van een PDF-document kunt aanpassen met Aspose.PDF voor .NET in C#.
 
 
 ### [Efficiënte PDF-afbeeldingsidentificatie met Aspose.PDF voor .NET](./master-image-identification-aspose-pdf-net/)
@@ -652,8 +644,6 @@ Leer hoe u de afbeeldingsgroottes in PDF's kunt aanpassen met Aspose.PDF voor .N
 ### [Hoe de doorzichtigheid in een PDF in te stellen en de mengmodus te wijzigen met Aspose.Pdf: een stapsgewijze handleiding](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpassen met Aspose.Pdf.
 
-### [Hoe de transparantie van een PDF te wijzigen met Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
-Leer hoe u de transparantie van een PDF-document kunt aanpassen met Aspose.PDF voor .NET in C#.
 
 
 ### [Efficiënte PDF-afbeeldingsidentificatie met Aspose.PDF voor .NET](./master-image-identification-aspose-pdf-net/)
@@ -769,8 +759,6 @@ Leer hoe u de afbeeldingsgroottes in PDF's kunt aanpassen met Aspose.PDF voor .N
 ### [Hoe de doorzichtigheid in een PDF in te stellen en de mengmodus te wijzigen met Aspose.Pdf: een stapsgewijze handleiding](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 Leer hoe u de doorzichtigheid en mengmodus van elementen in een PDF kunt aanpassen met Aspose.Pdf.
 
-### [Hoe de transparantie van een PDF te wijzigen met Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
-Leer hoe u de transparantie van een PDF-document kunt aanpassen met Aspose.PDF voor .NET in C#.
 
 
 ### [Efficiënte PDF-afbeeldingsidentificatie met Aspose.PDF voor .NET](./master-image-identification-aspose-pdf-net/)
