@@ -64,8 +64,6 @@ Hướng dẫn nhanh cách nén tệp PDF bằng Aspose.PDF cho .NET, giảm kí
 Hướng dẫn nhanh cách giảm kích thước tệp PDF trong C# bằng Aspose.PDF, nâng cao hiệu suất và tiết kiệm không gian lưu trữ.
 
 
-### [Cách tối ưu hóa PDF bằng Aspose.Pdf trong C#](./how-to-optimize-pdf-using-aspose-pdf-in-c/)
-Hướng dẫn từng bước tối ưu hóa PDF bằng Aspose.PDF trong C#, giảm kích thước và cải thiện hiệu suất.
 
 ## Tài nguyên bổ sung
 
