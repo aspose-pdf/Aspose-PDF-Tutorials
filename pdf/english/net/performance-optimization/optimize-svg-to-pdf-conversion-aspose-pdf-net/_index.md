@@ -39,7 +39,7 @@ Before jumping into implementation, ensure you have everything set up:
 - **Visual Studio or .NET CLI**: For compiling and running your C# applications.
 
 ### Environment Setup Requirements
-- .NET Framework (4.7.2+) or .NET Core/5+ installed on your machine.
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 
 ### Knowledge Prerequisites
 - Basic understanding of C# programming.
@@ -98,7 +98,7 @@ loadopt.AdjustPageSize = true; // Automatically adjust page size to fit SVG cont
 
 ```csharp
 // Specify the path to your SVG file
-string dataDir = RunExamples.GetDataDir_AsposePdf_DocumentConversion();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 // Load the SVG document with specified options
 var svgDoc = new Document(dataDir + "GetSVGDimensions.svg", loadopt);
@@ -116,7 +116,6 @@ svgDoc.Pages[1].PageInfo.Margin.Bottom = 0;
 svgDoc.Pages[1].PageInfo.Margin.Right = 0;
 ```
 
-- **Why**: Zero margins ensure the SVG content fills the entire page.
 
 **Step 4: Save the PDF**
 
@@ -162,8 +161,6 @@ Ready to try it out? Implement this solution in your next project and see the be
    - Yes, you can set specific margin values as needed for your PDF output.
 3. **How do I troubleshoot scaling issues with SVG content?**
    - Double-check `AdjustPageSize` settings and ensure no conflicting styles within the SVG itself.
-4. **Is Aspose.PDF suitable for batch processing of documents?**
-   - Absolutely, it's optimized for handling multiple files efficiently.
 5. **Where can I find more resources on using Aspose.PDF for .NET?**
    - Visit the [Aspose documentation](https://reference.aspose.com/pdf/net/) for comprehensive guides and API references.
 
