@@ -285,7 +285,6 @@ textBoxField.SetFlag(Field.Flag.e_readonly, true);
 
 以下教學涵蓋與本指南緊密相關的主題，建立於此處示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 Aspose 建立 PDF – 新增表單欄位與頁面](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [使用 Java 在 PDF 文件中新增表單欄位](/pdf/english/java/pdf-form-fields/add-form-field-in-pdf-document-using-java/)
 - [使用 Java 在 PDF 文件中新增表單欄位（德語）](/pdf/german/java/pdf-form-fields/add-form-field-in-pdf-document-using-java/)
 

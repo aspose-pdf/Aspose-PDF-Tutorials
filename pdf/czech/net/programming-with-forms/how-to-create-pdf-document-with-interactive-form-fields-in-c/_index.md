@@ -217,7 +217,6 @@ Prozkoumejte oficiální dokumentaci Aspose.Pdf pro úplný seznam typů formul�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit PDF s Aspose – Přidat formulářové pole a stránky](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [Jak přidat Text Box do PDF – Vytvořit PDF formulářové pole a uložit upravený PDF dokument](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

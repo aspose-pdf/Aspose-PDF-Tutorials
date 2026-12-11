@@ -265,7 +265,6 @@ Console.WriteLine($"Submitted comment: {commentValue}");
 
 以下教學與本篇內容緊密相關，能進一步深化您對 API 的運用，並提供其他實作方式的範例說明。
 
-- [How to Create PDF with Aspose – Add Form Field and Pages](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [How to Add a Text Stamp to PDF Using Aspose.PDF .NET: Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

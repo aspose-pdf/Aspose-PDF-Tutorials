@@ -285,7 +285,6 @@ Jika Anda mengalami kendala, tinggalkan komentar di bawah atau periksa dokumenta
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode kerja lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membuat PDF dengan Aspose – Tambahkan Form Field dan Halaman](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [Tambahkan Form Field dalam Dokumen PDF menggunakan Java](/pdf/english/java/pdf-form-fields/add-form-field-in-pdf-document-using-java/)
 - [Tambahkan Form Field dalam Dokumen Pdf menggunakan Java](/pdf/german/java/pdf-form-fields/add-form-field-in-pdf-document-using-java/)
 

@@ -289,7 +289,6 @@ Se encontrar algum obstáculo, deixe um comentário abaixo ou consulte a documen
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Criar PDF com Aspose – Adicionar Campo de Formulário e Páginas](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [Adicionar Campo de Formulário em Documento PDF usando Java](/pdf/english/java/pdf-form-fields/add-form-field-in-pdf-document-using-java/)
 - [Adicionar Campo de Formulário em Documento PDF usando Java](/pdf/german/java/pdf-form-fields/add-form-field-in-pdf-document-using-java/)
 

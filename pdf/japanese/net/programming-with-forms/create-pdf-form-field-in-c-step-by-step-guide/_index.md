@@ -263,7 +263,6 @@ Happy coding, and feel free to experiment with different rectangles, fonts, and 
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [AsposeでPDFを作成する方法 – フォームフィールドとページの追加](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [Aspose.PDF .NETでテキストスタンプをPDFに追加する方法 – 包括的ガイド](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

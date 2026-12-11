@@ -221,7 +221,6 @@ Jelajahi dokumentasi resmi Aspose.Pdf untuk daftar lengkap tipe bidang formulir 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membuat PDF dengan Aspose – Tambahkan Bidang Formulir dan Halaman](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [Cara Menambahkan Text Box ke PDF – Buat Bidang Formulir PDF & Simpan Dokumen PDF yang Diedit](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

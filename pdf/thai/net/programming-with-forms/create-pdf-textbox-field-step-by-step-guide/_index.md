@@ -285,7 +285,6 @@ textBoxField.SetFlag(Field.Flag.e_readonly, true);
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ  
 
-- [วิธีสร้าง PDF ด้วย Aspose – เพิ่มฟิลด์ฟอร์มและหน้า](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)  
 - [เพิ่มฟิลด์ฟอร์มในเอกสาร PDF ด้วย Java](/pdf/english/java/pdf-form-fields/add-form-field-in-pdf-document-using-java/)  
 - [เพิ่มฟิลด์ฟอร์มในเอกสาร PDF ด้วย Java](/pdf/german/java/pdf-form-fields/add-form-field-in-pdf-document-using-java/)  
 

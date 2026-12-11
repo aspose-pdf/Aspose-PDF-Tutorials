@@ -288,7 +288,6 @@ Bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da kütüphaneni
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose ile PDF Oluşturma – Form Alanı ve Sayfalar Ekleme](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [Java ile PDF Belgesine Form Alanı Ekleme](/pdf/english/java/pdf-form-fields/add-form-field-in-pdf-document-using-java/)
 - [Java ile PDF Belgesine Form Alanı Ekleme (Almanca)](/pdf/german/java/pdf-form-fields/add-form-field-in-pdf-document-using-java/)
 

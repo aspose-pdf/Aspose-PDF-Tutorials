@@ -226,7 +226,6 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 
 - [Tạo tài liệu PDF với Aspose.PDF – Thêm trang, hình dạng & Lưu](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)  
 - [Tạo hình chữ nhật đầy Aspose Pdf Net](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)  
-- [Cách tạo PDF với Aspose – Thêm trường biểu mẫu và trang](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

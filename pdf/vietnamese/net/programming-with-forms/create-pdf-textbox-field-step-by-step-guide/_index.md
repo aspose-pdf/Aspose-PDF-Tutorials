@@ -288,7 +288,6 @@ Nếu gặp khó khăn, để lại bình luận bên dưới hoặc tham khảo
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tạo PDF với Aspose – Thêm Trường Biểu Mẫu và Trang](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [Thêm Trường Biểu Mẫu trong Tài Liệu PDF bằng Java](/pdf/english/java/pdf-form-fields/add-form-field-in-pdf-document-using-java/)
 - [Thêm Trường Biểu Mẫu trong Tài Liệu PDF bằng Java](/pdf/german/java/pdf-form-fields/add-form-field-in-pdf-document-using-java/)
 

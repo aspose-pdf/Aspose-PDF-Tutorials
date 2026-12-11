@@ -288,7 +288,6 @@ Pokud narazíte na problém, zanechte komentář níže nebo si prohlédněte of
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit PDF s Aspose – Přidat formulářové pole a stránky](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [Přidat formulářové pole do PDF dokumentu pomocí Javy](/pdf/english/java/pdf-form-fields/add-form-field-in-pdf-document-using-java/)
 - [Přidat formulářové pole do PDF dokumentu pomocí Javy](/pdf/german/java/pdf-form-fields/add-form-field-in-pdf-document-using-java/)
 

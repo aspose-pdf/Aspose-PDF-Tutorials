@@ -289,7 +289,6 @@ Jeśli napotkasz problem, zostaw komentarz poniżej lub sprawdź oficjalną doku
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć PDF za pomocą Aspose – Dodaj pole formularza i strony](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [Dodaj pole formularza w dokumencie PDF przy użyciu Java](/pdf/english/java/pdf-form-fields/add-form-field-in-pdf-document-using-java/)
 - [Dodaj pole formularza w dokumencie PDF przy użyciu Java](/pdf/german/java/pdf-form-fields/add-form-field-in-pdf-document-using-java/)
 

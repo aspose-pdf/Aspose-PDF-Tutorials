@@ -288,7 +288,6 @@ textBoxField.SetFlag(Field.Flag.e_readonly, true);
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как создать PDF с Aspose – добавить поле формы и страницы](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [Добавить поле формы в PDF документ с помощью Java](/pdf/english/java/pdf-form-fields/add-form-field-in-pdf-document-using-java/)
 - [Добавить поле формы в PDF документ с помощью Java](/pdf/german/java/pdf-form-fields/add-form-field-in-pdf-document-using-java/)
 
