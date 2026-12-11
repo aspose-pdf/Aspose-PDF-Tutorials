@@ -33,7 +33,7 @@ Let's explore setting up and implementing these functionalities.
 ## Prerequisites
 Before we begin, ensure you have the following:
 
-- **Aspose.PDF for .NET** library: This guide assumes version 22.9 or later.
+- **Aspose.PDF for .NET** library: This guide assumes the latest version.
 - A development environment with either Visual Studio or another compatible IDE
 - Basic understanding of C# and .NET framework concepts
 
@@ -41,7 +41,7 @@ Before we begin, ensure you have the following:
 Ensure your project is configured to work with Aspose.PDF by following the installation steps below.
 
 ## Setting Up Aspose.PDF for .NET
-Aspose.PDF for .NET simplifies document processing tasks, including managing print jobs. Here's how you can get started:
+Here's how you can get started:
 
 ### Installation Options:
 **Using .NET CLI:**
@@ -136,21 +136,23 @@ PdfViewer viewer = new PdfViewer();
 viewer.BindPdf(dataDir + "/input.pdf");
 viewer.PrinterJobName = GetCurrentUserCredentials();  // Example function to get username
 ```
-**2. Implement Impersonation Logic:**
+**2. Print Without Built‑in Impersonation Support:**
+Aspose.PDF does not provide a built‑in impersonation class. To run the print job under a different Windows user, you must handle impersonation using standard .NET mechanisms (e.g., `WindowsIdentity.Impersonate`) outside of Aspose.PDF. After establishing the desired user context, invoke the print operation as usual:
+
 ```csharp
-using (new Impersonator("OwnerUserName", "SomeDomain", "OwnerUserNamePassword"))
-{
-    PrinterSettings ps = new PrinterSettings();
-    ps.PrinterName = "Microsoft XPS Document Writer";
-    viewer.PrintDocumentWithSettings(ps);
-}
+// Example: assuming you have already impersonated the target user
+Aspose.Pdf.Printing.PrinterSettings ps = new Aspose.Pdf.Printing.PrinterSettings();
+ps.PrinterName = "Microsoft XPS Document Writer";
+
+viewer.PrintDocumentWithSettings(ps);
 ```
-The `Impersonator` class is used to execute the print job under a different user context. Replace `"OwnerUserName"`, `"SomeDomain"`, and `"OwnerUserNamePassword"` with appropriate credentials.
+
+Ensure that any impersonation logic is correctly disposed after printing.
 
 ## Practical Applications
 1. **Enterprise Document Management Systems:** Implement these features to ensure that print jobs are tracked, and permissions are managed securely.
 2. **Automated Report Generation:** Automate printing tasks while monitoring their status to maintain workflow efficiency.
-3. **Secure Printing Environments:** Use impersonation for secure access control in multi-user environments.
+3. **Secure Printing Environments:** Use external impersonation techniques for secure access control in multi-user environments.
 
 ## Performance Considerations
 - **Optimize Resource Usage:** Ensure efficient memory management by disposing of `PdfViewer` instances post-use.
@@ -167,8 +169,6 @@ Take these steps further by exploring additional features in the Aspose.PDF libr
    - It’s a comprehensive library for managing and manipulating PDF files within .NET applications.
 2. **How do I handle print job exceptions?**
    - Use the `PrintStatus` property of `PdfViewer` to check and manage any errors during printing.
-3. **Can I use Aspose.PDF with different programming languages?**
-   - Yes, it supports multiple platforms including Java, C++, and Python.
 4. **What are the benefits of using impersonation in printing?**
    - Impersonation allows tasks to run under specific user permissions, enhancing security.
 5. **How can I optimize performance when working with Aspose.PDF?**
