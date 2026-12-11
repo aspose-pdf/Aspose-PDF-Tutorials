@@ -60,8 +60,6 @@ Learn how to efficiently print specific pages of a PDF using Aspose.PDF for .NET
 ### [Set Custom Zoom Factor in PDFs Using Aspose.PDF for .NET – A Complete Guide]({{< relref "./aspose-pdf-net-set-zoom-factor-pdfs" >}})
 Learn how to set a custom zoom factor in PDF documents using Aspose.PDF for .NET. This guide covers installation, implementation steps, and practical applications.
 
-### [Render PDF in C# – Complete Guide to PNG, HTML & Stamping]({{< relref "./how-to-render-pdf-in-c-complete-guide-to-png-html-stamping" >}})
-Learn to render PDFs to PNG and HTML, and apply stamping using Aspose.PDF for .NET in C# with step‑by‑step examples.
 
 ### [Render PDF as PNG in C# – Step‑By‑Step Guide]({{< relref "./how-to-render-pdf-as-png-in-c-step-by-step-guide" >}})
 Learn how to convert PDF pages to PNG images using Aspose.PDF for .NET with C# code examples and step‑by‑step instructions.

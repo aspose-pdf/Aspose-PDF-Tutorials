@@ -52,8 +52,6 @@
 
 ### [كيفية تحويل PDF إلى PNG في C# – دليل خطوة بخطوة](./how-to-render-pdf-as-png-in-c-step-by-step-guide/)
 
-### [كيفية عرض PDF في C# – دليل شامل إلى PNG وHTML والختم](./how-to-render-pdf-in-c-complete-guide-to-png-html-stamping/)
-تعلم كيفية تحويل ملفات PDF إلى صور PNG أو HTML وإضافة الختم باستخدام Aspose.PDF لـ .NET في C# خطوة بخطوة.
 ### [تحويل PDF للطباعة باستخدام Aspose.PDF – دليل خطوة بخطوة](./convert-pdf-for-printing-with-aspose-pdf-step-by-step-guide/)
 
 ### [تحويل PDF إلى PDF/X‑1A وإضافة ملف تعريف ICC مخصص في C#](./convert-pdf-to-pdf-x-1a-and-add-a-custom-icc-profile-in-c/)
