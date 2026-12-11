@@ -37,8 +37,6 @@
 
 ### [Πώς να σχεδιάσετε ορθογώνιο σε PDF με C# – Οδηγός βήμα προς βήμα](./how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/)
 ### [Προσθήκη ορθογωνίου σε PDF με το Aspose.PDF – Πλήρης Οδηγός Προγραμματισμού](./add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/)
-### [Προσθήκη ορθογωνίου σε PDF με C# – οδηγός βήμα προς βήμα](./add-rectangle-to-pdf-with-c-step-by-step-guide/)
-Μάθετε πώς να προσθέτετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας C# και Aspose.PDF για .NET με αυτόν τον οδηγό βήμα‑βήμα.
 
 ### [Πώς να προσθέσετε ορθογώνιο σε PDF με C# – Οδηγός Aspose.Pdf](./how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/)
 Μάθετε πώς να σχεδιάσετε και να προσθέσετε ορθογώνια σε έγγραφα PDF χρησιμοποιώντας το Aspose.Pdf με C#.

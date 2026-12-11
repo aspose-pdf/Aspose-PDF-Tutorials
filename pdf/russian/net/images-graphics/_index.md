@@ -44,8 +44,6 @@
 
 ### [Добавление прямоугольника в PDF с помощью Aspose.PDF – Полное руководство по программированию](./add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/)
 Узнайте, как добавить прямоугольник в PDF‑документ с помощью Aspose.PDF, используя полный пример кода на C#.
-### [Добавление прямоугольника в PDF с помощью C# – пошаговое руководство](./add-rectangle-to-pdf-with-c-step-by-step-guide/)
-Узнайте, как добавить прямоугольник в PDF‑файл с помощью C# и Aspose.PDF для .NET, следуя пошаговым инструкциям.
 
 ### [Как добавить прямоугольник в PDF с помощью C# и Aspose.Pdf](./how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/)
 Узнайте, как добавить прямоугольник в PDF‑документ, используя Aspose.Pdf и C#.
