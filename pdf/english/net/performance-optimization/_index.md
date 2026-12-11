@@ -16,11 +16,11 @@ url: "/net/performance-optimization/"
 Learn how to build high-performance PDF processing applications with our Aspose.PDF optimization tutorials for .NET. These practical guides demonstrate techniques for efficient memory management, execution time improvements, and strategies for handling large PDF documents effectively. Each tutorial includes detailed C# code examples and best practices for optimizing critical performance aspects, ensuring your applications remain responsive and reliable even when working with substantial PDF documents.
 
 ```csharp
-// Example: Load a PDF and enable memory optimization
+// Example: Load a PDF and optimize it
 using Aspose.Pdf;
 
 var pdf = new Document("input.pdf");
-pdf.OptimizeMemoryUsage = true;
+pdf.Optimize();
 pdf.Save("optimized.pdf");
 ```
 
@@ -50,7 +50,7 @@ Learn comprehensive steps to optimize PDF files using Aspose.PDF, covering size 
 Learn how to reduce PDF file size and enhance performance by linking duplicate streams with Aspose.PDF for .NET. Follow our easy guide to optimize your documents.
 
 ### [Optimize pDFs using Aspose.PDF .NET&#58; reusable content for enhanced performance](./optimize-pdfs-aspose-pdf-net-reusable-content/)
-Learn how to optimize PDF files with reusable content using Aspose.PDF for .NET. Reduce file size, improve performance, and streamline document management.
+Learn how to optimize PDF files with reusable content using Aspose.PDF .NET. Reduce file size, improve performance, and streamline document management.
 
 ### [Optimize pDFs for web performance using Aspose.PDF .NET&#58; a step-by-Step guide](./optimize-pdfs-aspose-pdf-net-guide/)
 Learn how to optimize PDF documents using Aspose.PDF .NET for improved web performance and faster load times. Enhance user engagement with streamlined PDF files.
@@ -77,11 +77,11 @@ Learn a quick C# method to compress PDFs using Aspose.PDF, improving file size a
 
 ### [Save optimized PDF in C# – reduce size & clean pages](./save-optimized-pdf-in-c-reduce-size-clean-pages/)
 Learn how to save optimized PDFs in C#, reducing file size and removing unnecessary pages for better performance.
-### [how to compress pdf with Aspose.Pdf – quick guide](./how-to-compress-pdf-with-aspose-pdf-quick-guide/)
+### [how to compress pdf with aspose.pdf – quick guide](./how-to-compress-pdf-with-aspose-pdf-quick-guide/)
 Learn a fast method to compress PDF files using Aspose.PDF for .NET, reducing size while preserving quality in just a few steps.
 ### [How to Optimize PDF in C# – Reduce File Size Quickly](./how-to-optimize-pdf-in-c-reduce-file-size-quickly/)
 Learn quick techniques to reduce PDF file size in C# using Aspose.PDF, covering compression, image downsampling, and removing unused objects.
-### [how to compress pdf with Aspose.Pdf in C# – Complete Step‑by‑Step Guide](./how-to-compress-pdf-with-aspose-pdf-in-c-complete-step-by-st/)
+### [how to compress pdf with aspose.pdf in c# – complete step‑by‑step guide](./how-to-compress-pdf-with-aspose-pdf-in-c-complete-step-by-st/)
 Learn how to compress PDFs using Aspose.PDF in C# with a detailed step‑by‑step guide covering settings, options, and best practices.
 
 ### [Aspose PDF Image Compression in C# – Reduce PDF Size Quickly](./aspose-pdf-image-compression-in-c-reduce-pdf-size-quickly/)
