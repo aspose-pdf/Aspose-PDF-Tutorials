@@ -129,7 +129,6 @@ Ismerje meg, hogyan hozhat létre PDF grafikai állapotot C#-ban az Aspose.Pdf s
 
 ### [PDF validálása és téglalap hozzáadása – Teljes útmutató](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
 
-### [Hogyan adjunk hozzá téglalapot PDF-hez az Aspose.PDF használatával C#-ban](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
 
 ### [Veszteségmentes képtömörítés Word dokumentumokban – Teljes útmutató](./lossless-image-compression-in-word-docs-complete-guide/)
 Ismerje meg, hogyan tömörítheti veszteségmentesen a képeket Word dokumentumokban az Aspose.Words for .NET segítségével.

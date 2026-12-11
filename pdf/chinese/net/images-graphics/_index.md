@@ -54,8 +54,6 @@ Aspose.PDF Net 代码教程
 ### [如何使用 Aspose.PDF for .NET 在 C# 中向 PDF 添加矩形](./how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/)
 学习使用 Aspose.PDF for .NET 在 C# 中向 PDF 文档添加矩形的步骤。
 
-### [如何使用 Aspose.PDF for .NET 在 C# 中向 PDF 添加矩形：分步指南](./how-to-add-rectangle-to-pdf-with-aspose-pdf-in-c/)
-了解如何使用 Aspose.PDF for .NET 在 C# 中向 PDF 添加矩形。
 
 ### [使用 .NET 中的 Aspose.PDF 创建自定义 PDF 图章](./create-custom-pdf-stamps-aspose-pdf-net/)
 Aspose.PDF Net 代码教程
