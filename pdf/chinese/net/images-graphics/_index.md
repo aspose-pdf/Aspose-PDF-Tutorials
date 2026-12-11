@@ -35,8 +35,6 @@
 ### [使用 Aspose.PDF for .NET 将 SVG 转换为 PDF：分步指南](./svg-to-pdf-aspose-pdf-net-tutorial/)
 学习如何使用 Aspose.PDF for .NET 将 SVG 文件无缝转换为高质量的 PDF。本教程包含代码示例和性能技巧，内容全面。
 
-### [使用 Aspose.PDF for .NET 的 GraphicsAbsorber 提取 PDF 矢量图形](./how-to-use-graphicsabsorber-extract-vector-graphics-from-pdf/)
-了解如何使用 GraphicsAbsorber 从 PDF 中提取矢量图形，实现高效的图形处理和再利用。
 
 ### [使用 Aspose.PDF for .NET 在 PDF 中创建和填充矩形：分步指南](./create-fill-rectangle-aspose-pdf-net/)
 学习如何使用 Aspose.PDF for .NET 在 PDF 文档中创建和填充矩形。本分步指南涵盖了从设置到使用 C# 实现的所有内容。
