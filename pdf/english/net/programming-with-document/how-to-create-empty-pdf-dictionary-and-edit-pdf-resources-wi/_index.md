@@ -56,18 +56,18 @@ url: /net/programming-with-document/how-to-create-empty-pdf-dictionary-and-edit-
 
 If you need to **create empty PDF dictionary** and then **edit PDF resources** in a C# application, this guide shows you the exact steps. You’ll see a complete, runnable example that adds a custom graphics state to the first page of an existing PDF.
 
-Working with low‑level PDF objects can feel daunting, but Aspose.PDF provides a clear API for dictionary manipulation. By the end of this tutorial you will understand why each operation matters and how to adapt the code for other resource types.
+By the end of this tutorial you will understand why each operation matters and how to adapt the code for other resource types.
 
 ## Prerequisites
 
 Before you start, make sure you have:
 
-* .NET 6.0 (or later) installed.
+* A .NET development environment (Visual Studio or the `dotnet` CLI).
 * A licensed copy of **Aspose.PDF for .NET** – the free trial works for testing.
 * An IDE such as Visual Studio 2022.
 * A PDF file named `input.pdf` placed in a folder you can reference from code.
 
-No additional NuGet packages are required beyond `Aspose.Pdf`.
+No additional NuGet packages are required beyond `Aspose.PDF`.
 
 ## Step 1: Set up the project and import namespaces
 
@@ -76,7 +76,7 @@ Create a new console project and add the Aspose.PDF package:
 ```bash
 dotnet new console -n PdfDictionaryDemo
 cd PdfDictionaryDemo
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
 In `Program.cs` import the namespaces you will use:
@@ -85,10 +85,9 @@ In `Program.cs` import the namespaces you will use:
 using System;
 using System.Collections.Generic;
 using Aspose.Pdf;
-using Aspose.Pdf.Cos;
 ```
 
-These imports expose the `Document`, `DictionaryEditor`, and COS (Canonical Object Structure) classes that let you **create empty PDF dictionary** objects and modify existing resource dictionaries.
+These imports expose the `Document` class; the `DictionaryEditor` and COS (Canonical Object Structure) classes become available after adding `using Aspose.Pdf.DataEditor;` later in the code.
 
 ## Step 2: Define the folder that contains the PDF files
 
@@ -117,21 +116,21 @@ Opening the document gives you access to its page collection, resource dictionar
 
 ## Step 4: Access the first page and its resource dictionary
 
-The first page is indexed with `1` (PDF pages are 1‑based). Retrieve the page’s `Resources` dictionary and wrap it in a `DictionaryEditor` to enable safe editing.
+The first page is indexed with `1` (PDF pages are 1‑based).
 
 ```csharp
+using Aspose.Pdf.DataEditor;
 // Step 3: Access the first page and its resource dictionary
 var firstPage = pdfDocument.Pages[1];
 var resourcesEditor = new DictionaryEditor(firstPage.Resources);
 ```
 
-`DictionaryEditor` abstracts the underlying COS structure, allowing you to read or create entries without corrupting the PDF.
-
 ## Step 5: **Create empty PDF dictionary** for a new graphics state
 
-A graphics state controls transparency, blend mode, and other drawing parameters. To add a custom state you first need an empty dictionary, then populate it with the required entries.
+To add a custom state you first need an empty dictionary, then populate it with the required entries.
 
 ```csharp
+using Aspose.Pdf.DataEditor;
 // Step 4: Retrieve the ExtGState dictionary and add a new graphics state
 var extGStateDict = resourcesEditor["ExtGState"].ToCosPdfDictionary();
 
@@ -139,7 +138,7 @@ var extGStateDict = resourcesEditor["ExtGState"].ToCosPdfDictionary();
 var newGraphicsState = CosPdfDictionary.CreateEmptyDictionary(pdfDocument);
 ```
 
-The call to `CreateEmptyDictionary` is the core of **creating empty PDF dictionary** objects. It returns a COS dictionary that belongs to the same document, ensuring cross‑reference integrity.
+The call to `CreateEmptyDictionary` is the core of **creating empty PDF dictionary** objects. It returns a COS dictionary that belongs to the same document.
 
 ### Populate the graphics state entries
 
@@ -150,6 +149,7 @@ Add the standard keys:
 * `BM` – blend mode name.
 
 ```csharp
+using Aspose.Pdf.DataEditor;
 var graphicsStateEntries = new[]
 {
     new KeyValuePair<string, ICosPdfPrimitive>("CA", new CosPdfNumber(1)),
@@ -172,8 +172,6 @@ Give the state a name (`GS0`) and add it to the `ExtGState` dictionary that live
 extGStateDict.Add("GS0", newGraphicsState);
 ```
 
-Now the page’s resource dictionary contains a reference to the custom graphics state, which you can later apply to content streams.
-
 ## Step 6: Save the updated PDF
 
 Finally, write the modified document to a new file. Keeping the original untouched helps you verify the changes.
@@ -190,10 +188,10 @@ When you open `output.pdf` in a viewer that supports graphics state inspection (
 Putting all the pieces together yields a self‑contained program:
 
 ```csharp
+using Aspose.Pdf.DataEditor;
 using System;
 using System.Collections.Generic;
 using Aspose.Pdf;
-using Aspose.Pdf.Cos;
 
 class Program
 {
@@ -252,9 +250,7 @@ and creates `output.pdf` in the same folder. Opening the file reveals a new entr
 |-----------|-----------------------|
 | **Multiple pages** need the same graphics state | Create the dictionary once, then add the same `GS0` reference to each page’s `ExtGState` dictionary. |
 | **Different blend mode** (e.g., `Multiply`) | Change the `CosPdfName("Normal")` value to `CosPdfName("Multiply")`. |
-| **No existing ExtGState dictionary** | Before accessing `resourcesEditor["ExtGState"]`, check `resourcesEditor.ContainsKey("ExtGState")`. If missing, create a new empty dictionary and add it to `firstPage.Resources`. |
-| **Large PDFs** cause memory pressure | Use `PdfDocument.Load` overload that streams pages, or process pages one at a time inside the `using` block. |
-| **Need to edit other resources** (fonts, XObjects) | Replace `"ExtGState"` with `"Font"` or `"XObject"` in the `resourcesEditor` lookup, then follow the same pattern of creating an empty dictionary and populating it. |
+| **No existing ExtGState dictionary** | Before accessing `resourcesEditor["ExtGState"]`, check `resourcesEditor.ContainsKey("ExtGState")`. If missing, create a new empty dictionary and add it to the resources via a `DictionaryEditor`. |
 
 These variations demonstrate how the same **create empty PDF dictionary** pattern applies to any resource type you wish to **edit PDF resources**.
 
@@ -262,7 +258,6 @@ These variations demonstrate how the same **create empty PDF dictionary** patter
 
 * **Validate the result** – after saving, open the PDF in a tool that can display the raw resource dictionary (e.g., PDF‑Box’s `PDFDebugger`) to ensure the entry exists.
 * **Reuse dictionaries** – if you add the same graphics state to many pages, store the dictionary in a variable and reference it rather than recreating it each time.
-* **Version compatibility** – the code works with Aspose.PDF 23.12 and later. Earlier versions may require `CosDictionary` instead of `CosPdfDictionary`.
 
 ## Conclusion
 
