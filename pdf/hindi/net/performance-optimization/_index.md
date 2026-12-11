@@ -54,7 +54,6 @@ C# में Aspose.PDF का उपयोग करके PDF फ़ाइल 
 
 
 
-### [.NET में PDF को अनुकूलित कैसे करें – .NET में PDF को चरण-दर-चरण संपीड़ित करें](./how-to-optimize-pdf-in-net-compress-pdf-in-net-step-by-step/)
 ### [C# में Aspose.Pdf का उपयोग करके PDF को अनुकूलित कैसे करें](./how-to-optimize-pdf-using-aspose-pdf-in-c/)
 
 ## अतिरिक्त संसाधन

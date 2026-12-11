@@ -63,8 +63,6 @@ Aspose.Pdf を使って PDF を高速に圧縮する手順をステップバイ�
 ### [C# で PDF を最適化する方法 – ファイルサイズをすばやく縮小](./how-to-optimize-pdf-in-c-reduce-file-size-quickly/)
 C# と Aspose.PDF を使用して、PDF のファイルサイズを素早く縮小する手順とベストプラクティスを解説します。
 
-### [PDF を .NET で最適化する方法 – .NET で PDF を段階的に圧縮](./how-to-optimize-pdf-in-net-compress-pdf-in-net-step-by-step/)
-PDF を .NET で効率的に圧縮し、サイズとパフォーマンスを向上させる手順を解説します。
 
 ### [Aspose.Pdf を使用した C# で PDF を最適化する方法](./how-to-optimize-pdf-using-aspose-pdf-in-c/)
 Aspose.Pdf を使って C# で PDF を効率的に最適化し、サイズ削減とパフォーマンス向上を実現する手順を解説します。
