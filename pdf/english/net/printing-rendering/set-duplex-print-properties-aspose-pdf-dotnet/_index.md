@@ -98,7 +98,7 @@ doc.Save(outputFilePath, SaveFormat.Pdf);
 For existing documents, modifying viewer preferences can be crucial for consistent print behavior across different platforms.
 
 #### Overview
-This section modifies an existing PDF's duplex settings using Aspose.PDF's PdfContentEditor.
+This section modifies an existing PDF's duplex settings using Aspose.PDF's `PdfContentEditor`.
 
 #### Step-by-Step Implementation
 **1. Setup and Bind Document**
@@ -109,35 +109,37 @@ string inputFile = "YOUR_DOCUMENT_DIRECTORY/input.pdf";
 string documentPath = "YOUR_OUTPUT_DIRECTORY/SetPrintDlgPropertiesUsingPdfContentEditor_out.pdf";
 
 // Create an instance of PdfContentEditor
-using (PdfContentEditor editor = new PdfContentEditor())
-{
-    // Bind the PDF for editing
-    editor.BindPdf(inputFile);
+PdfContentEditor editor = new PdfContentEditor();
+
+// Bind the PDF for editing
+editor.BindPdf(inputFile);
 ```
 - **Explanation:** `PdfContentEditor` allows modifications to existing PDFs. The document is bound for editing by specifying its path.
 
 **2. Modify Viewer Preferences**
 ```csharp
-    // Retrieve and check current preferences
-    ViewerPreferences prefs = editor.GetViewerPreference();
-    
-    if ((prefs & ViewerPreference.DuplexFlipShortEdge) > 0)
-    {
-        // Current preference includes short edge flipping
-    }
+// Retrieve and check current preferences
+int prefs = editor.GetViewerPreference();
 
-    // Set new viewer preference for short edge flipping
-    editor.ChangeViewerPreference(ViewerPreference.DuplexFlipShortEdge);
+if ((prefs & ViewerPreference.DuplexFlipShortEdge) > 0)
+{
+    // Current preference includes short edge flipping
+}
+
+// Set new viewer preference for short edge flipping
+editor.ChangeViewerPreference(ViewerPreference.DuplexFlipShortEdge);
 ```
-- **Explanation:** This checks the current settings and updates them to flip along the paper's shorter side, enhancing versatility in print layouts.
+- **Explanation:** `GetViewerPreference` returns an integer representing the current flags. The code checks whether the short‑edge duplex flag is set and then updates the preference to flip along the shorter edge.
 
 **3. Save Changes**
 ```csharp
-    // Save the modified document
-    editor.Save(documentPath);
-}
+// Save the modified document
+editor.Save(documentPath);
+
+// Close the editor
+editor.Close();
 ```
-- **Explanation:** The `Save` method persists changes back to your storage location.
+- **Explanation:** The `Save` method persists changes back to your storage location, and `Close` releases any resources held by the editor.
 
 ## Practical Applications (H2)
 Here are some scenarios where setting duplex properties can be particularly useful:
