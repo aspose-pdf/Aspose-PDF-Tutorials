@@ -165,8 +165,6 @@ Aspose.PDF for .NET을 사용하여 PDF의 크기를 효율적으로 조정하�
 Aspose.PDF .NET을 사용하여 PDF에서 그래픽을 효율적으로 제거하는 방법을 알아보세요. 이 단계별 가이드를 따라 문서를 정리하고 파일 크기를 최적화하세요.
 
 
-### [GraphicsAbsorber 사용 방법 – Aspose.PDF로 PDF에서 벡터 그래픽 추출](./how-to-use-graphicsabsorber-extract-vector-graphics-from-pdf/)
-Aspose.PDF for .NET의 GraphicsAbsorber를 사용해 PDF에서 벡터 그래픽을 추출하고 활용하는 방법을 단계별로 안내합니다.
 
 
 ### [Aspose.Pdf를 사용하여 그래픽 상태 PDF 추가 – 완전 가이드](./add-graphics-state-pdf-with-aspose-pdf-complete-guide/)

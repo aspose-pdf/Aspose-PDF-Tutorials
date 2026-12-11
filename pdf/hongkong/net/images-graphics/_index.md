@@ -198,8 +198,6 @@ Aspose.PDF Net 程式碼教學
 了解如何使用 Aspose.PDF for .NET 驗證 PDF 文件的完整性並在其中新增矩形，以提升文件的安全性與視覺效果。
 ### [Word 文件中的無損影像壓縮 – 完整指南](./lossless-image-compression-in-word-docs-complete-guide/)
 了解如何使用 Aspose.Words for .NET 在 Word 文件中進行無損影像壓縮，保持品質同時減少檔案大小。
-### [如何使用 GraphicsAbsorber – 使用 Aspose.PDF 從 PDF 提取向量圖形](./how-to-use-graphicsabsorber-extract-vector-graphics-from-pdf/)
-了解如何利用 Aspose.PDF 的 GraphicsAbsorber 從 PDF 文件中擷取向量圖形，並將其保存或進一步處理。
 
 ### [使用 Aspose.PDF 在 C# 中新增圖形狀態 PDF：逐步指南](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 了解如何在 C# 中使用 Aspose.PDF 設定圖形狀態，以控制 PDF 的渲染效果。
