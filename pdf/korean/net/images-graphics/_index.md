@@ -178,8 +178,6 @@ Aspose.PDF for .NET의 GraphicsAbsorber를 사용해 PDF에서 벡터 그래픽�
 ### [Aspose.Pdf를 사용하여 그래픽 상태 PDF 추가 – 완전 가이드](./add-graphics-state-pdf-with-aspose-pdf-complete-guide/)
 Aspose.Pdf를 활용해 PDF에 그래픽 상태를 적용하고 관리하는 방법을 단계별로 안내합니다.
 
-### [C#와 Aspose.Pdf를 사용하여 PDF 그래픽 상태 만들기](./how-to-create-pdf-graphics-state-in-c-with-aspose-pdf/)
-Aspose.Pdf를 활용해 PDF 그래픽 상태를 생성하고 관리하는 방법을 단계별로 안내합니다.
 
 ### [C#에서 Aspose.Pdf를 사용하여 그래픽 상태 PDF 추가](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 C#에서 Aspose.Pdf를 사용하여 그래픽 상태를 PDF에 추가하는 방법을 단계별로 안내합니다.

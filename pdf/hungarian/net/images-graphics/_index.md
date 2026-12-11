@@ -115,8 +115,6 @@ Ismerje meg, hogyan méretezheti át, tömörítheti és állíthatja be hatéko
 ### [Grafikai állapot hozzáadása PDF-hez Aspose.Pdf C#-ban](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 Tanuld meg, hogyan állíthatsz be grafikai állapotot PDF-dokumentumokban az Aspose.PDF for .NET segítségével C#-ban.
 
-### [PDF grafikai állapot létrehozása C#-ban az Aspose.Pdf használatával](./how-to-create-pdf-graphics-state-in-c-with-aspose-pdf/)
-Ismerje meg, hogyan hozhat létre PDF grafikai állapotot C#-ban az Aspose.Pdf segítségével, lépésről lépésre útmutatóval.
 
 ### [PDF validálása és téglalap hozzáadása – Teljes útmutató](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
 

@@ -875,8 +875,6 @@ Leer hoe u met Aspose.PDF aangepaste ExtGState‑instellingen toevoegt aan PDF's
 ### [Grafische status toevoegen aan PDF met Aspose.PDF in C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 Leer hoe u de graphics state van een PDF kunt beheren met Aspose.PDF in C#.
 
-### [Hoe een PDF graphics state te maken in C# met Aspose.Pdf: een stapsgewijze handleiding](./how-to-create-pdf-graphics-state-in-c-with-aspose-pdf/)
-Leer hoe u met Aspose.Pdf in C# een graphics state voor PDF's maakt, inclusief transparantie‑ en mengmodi‑instellingen.
 
 ### [Hoe transparantie instellen in een PDF met Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 ## Aanvullende bronnen

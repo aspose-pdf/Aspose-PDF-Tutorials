@@ -188,7 +188,6 @@ C# ve Aspose.PDF kullanarak PDF belgelerine şekil eklemeyi, konumlandırmayı v
 Word belgelerindeki görüntüleri kalite kaybı olmadan sıkıştırmayı ve dosya boyutunu azaltmayı öğrenin.
 ### [PDF Üzerine Görüntü Yerleştirme Öğreticisi – Maske Ekleme ve Otomatik Tepsi Seçimini Etkinleştirme](./image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/)
 Aspose.PDF for .NET kullanarak PDF'lere görüntü bindirme, maske ekleme ve otomatik tepsi seçimini nasıl etkinleştireceğinizi öğrenin.
-### [C# ile Aspose.Pdf kullanarak PDF grafik durumunu oluşturma: Adım Adım Kılavuz](./how-to-create-pdf-graphics-state-in-c-with-aspose-pdf/)
 
 ### [.NET için Aspose.PDF ile Grafik Durumunu PDF'ye Ekleyin ve Şeffaflığı Kontrol Edin](./how-to-add-graphics-state-pdf-and-control-transparency-with/)
 

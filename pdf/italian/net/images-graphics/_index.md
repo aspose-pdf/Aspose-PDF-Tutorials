@@ -75,7 +75,6 @@ Scopri come inserire forme personalizzate nei PDF usando Aspose.PDF per .NET con
 ### [Come aggiungere una forma a PDF con Aspose.PDF in C# – Guida passo passo](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Scopri come inserire forme personalizzate nei PDF usando Aspose.PDF per .NET con esempi di codice C# passo passo.
 
-### [Come creare lo stato grafico PDF in C# con Aspose.Pdf](./how-to-create-pdf-graphics-state-in-c-with-aspose-pdf/)
 
 ### [Identificazione efficiente delle immagini PDF con Aspose.PDF per .NET](./master-image-identification-aspose-pdf-net/)
 Scopri come identificare immagini in scala di grigi e RGB nei PDF utilizzando Aspose.PDF per .NET. Questo tutorial include suggerimenti su installazione, estrazione delle immagini e prestazioni.
