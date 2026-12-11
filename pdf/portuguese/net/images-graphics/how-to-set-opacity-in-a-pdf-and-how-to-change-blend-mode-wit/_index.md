@@ -270,7 +270,6 @@ Boa codificação e aproveite para tornar seus PDFs mais dinâmicos visualmente!
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
 - [How to Change Opacity in PDF with Aspose.PDF – Complete Guide](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-change-opacity-in-pdf-with-aspose-pdf-complete-guide/)
-- [How to change opacity in a PDF with Aspose.Pdf for .NET](/pdf/english/net/images-graphics/how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
 - [How to change PDF transparency using Aspose.Pdf in C#](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-using-aspose-pdf-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

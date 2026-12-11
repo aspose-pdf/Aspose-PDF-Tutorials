@@ -272,7 +272,6 @@ A continuación, podría explorar:
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
 - [Cómo cambiar la opacidad en PDF con Aspose.PDF – Guía completa](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-change-opacity-in-pdf-with-aspose-pdf-complete-guide/)
-- [Cómo cambiar la opacidad en un PDF con Aspose.Pdf para .NET](/pdf/english/net/images-graphics/how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
 - [Cómo cambiar la transparencia de PDF usando Aspose.Pdf en C#](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-using-aspose-pdf-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

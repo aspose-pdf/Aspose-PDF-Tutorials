@@ -135,8 +135,6 @@ Découvrez comment améliorer vos documents PDF en créant des rectangles avec t
 
 ### [Comment valider un PDF et ajouter un rectangle – guide complet](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
 Apprenez à valider la conformité d'un PDF et à dessiner un rectangle à l'aide d'Aspose.PDF pour .NET, avec du code C# étape par étape.
-### [Comment changer l'opacité dans un PDF avec Aspose.Pdf pour .NET](./how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
-Apprenez à ajuster la transparence des éléments dans un PDF en utilisant Aspose.PDF pour .NET.
 ### [Comment changer la transparence d'un PDF avec Aspose.PDF en C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 Apprenez à modifier la transparence d'un PDF en C# avec Aspose.PDF grâce à ce guide étape par étape.
 

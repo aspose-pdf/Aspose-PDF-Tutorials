@@ -142,8 +142,6 @@ Aspose.PDF Net 代码教程
 ### [如何使用 Aspose.PDF for .NET 在 PDF 中创建透明矩形](./create-transparent-rectangles-aspose-pdf-dotnet/)
 了解如何使用 Aspose.PDF for .NET 创建具有 Alpha 透明度的矩形来增强 PDF 文档。请遵循本分步指南。
 
-### [使用 Aspose.PDF for .NET 更改 PDF 不透明度](./how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
-了解如何在 PDF 中调整元素的不透明度，以实现所需的视觉效果。
 
 ### [如何使用 Aspose.PDF for .NET 从 PDF 文件中删除图像 - 完整指南](./delete-images-aspose-pdf-net/)
 了解如何使用 Aspose.PDF for .NET 高效地从 PDF 文件中删除图像。本指南涵盖设置、代码示例和最佳实践。

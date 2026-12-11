@@ -274,7 +274,6 @@ Viel Spaß beim Coden und beim Gestalten Ihrer PDFs mit mehr visueller Dynamik!
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man die Deckkraft in PDF mit Aspose.PDF ändert – Komplett‑Leitfaden](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-change-opacity-in-pdf-with-aspose-pdf-complete-guide/)
-- [Wie man die Deckkraft in einem PDF mit Aspose.Pdf für .NET ändert](/pdf/english/net/images-graphics/how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
 - [Wie man die PDF‑Transparenz mit Aspose.Pdf in C# ändert](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-using-aspose-pdf-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

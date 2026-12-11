@@ -274,7 +274,6 @@ Kodlamaktan keyif alın ve PDF'lerinizi daha görsel olarak dinamik hâle getiri
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [Aspose.PDF ile PDF'de Opaklığı Değiştirme – Tam Kılavuz](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-change-opacity-in-pdf-with-aspose-pdf-complete-guide/)
-- [Aspose.Pdf for .NET ile PDF'de Opaklığı Değiştirme](/pdf/english/net/images-graphics/how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
 - [C# ile Aspose.Pdf Kullanarak PDF Şeffaflığını Değiştirme](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-using-aspose-pdf-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
