@@ -77,8 +77,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET Transparenz in PDF-Dokumenten hin
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET in C# Formen zu PDFs hinzufügen und anpassen.
 ### [PDF-Deckkraft in C# mit Aspose.PDF festlegen – vollständige Anleitung](./set-pdf-opacity-in-c-with-aspose-pdf-complete-guide/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET die Deckkraft von PDF-Elementen in C# einstellen.
-### [Transparenz zu PDF-Dateien mit Aspose.PDF für .NET hinzufügen](./how-to-add-transparency-to-pdf-files-using-aspose-pdf-for-ne/)
-Erfahren Sie, wie Sie mit Aspose.PDF für .NET Transparenz zu PDF-Dokumenten hinzufügen und visuelle Effekte erzeugen.
 
 ### [Transparenz in einem PDF mit Aspose.Pdf festlegen – Schritt‑für‑Schritt‑Anleitung](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 Erfahren Sie, wie Sie mit Aspose.Pdf für .NET Transparenz in PDF‑Dokumenten hinzufügen und anpassen.

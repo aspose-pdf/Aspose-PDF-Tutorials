@@ -126,8 +126,6 @@ Dowiedz się, jak ulepszyć swoje dokumenty PDF, tworząc prostokąty z przezroc
 Dowiedz się, jak narysować prostokąt w pliku PDF przy użyciu C# i Aspose.PDF .NET, krok po kroku, z przykładami kodu.
 ### [Jak dodać stan graficzny PDF i kontrolować przezroczystość przy użyciu Aspose.PDF](./how-to-add-graphics-state-pdf-and-control-transparency-with/)
 Dowiedz się, jak zarządzać stanem graficznym i przezroczystością w dokumentach PDF przy użyciu Aspose.PDF dla .NET.
-### [Jak dodać przezroczystość do plików PDF za pomocą Aspose.PDF dla .NET](./how-to-add-transparency-to-pdf-files-using-aspose-pdf-for-ne/)
-Dowiedz się, jak zastosować przezroczystość elementów w dokumentach PDF przy użyciu Aspose.PDF dla .NET.
 
 
 ### [Jak usunąć obrazy z plików PDF za pomocą Aspose.PDF dla .NET - kompletny przewodnik](./delete-images-aspose-pdf-net/)

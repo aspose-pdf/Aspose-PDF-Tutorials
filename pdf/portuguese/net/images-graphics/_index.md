@@ -75,8 +75,6 @@ Aprenda a definir a transparência de objetos em PDFs usando Aspose.Pdf para .NE
 ### [Como definir transparência em um PDF usando Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 Aprenda a definir a transparência de objetos em PDFs usando Aspose.Pdf.
 
-### [Como adicionar transparência a PDFs usando Aspose.PDF para .NET](./how-to-add-transparency-to-pdf-files-using-aspose-pdf-for-ne/)
-Aprenda a aplicar efeitos de transparência em PDFs com Aspose.PDF para .NET, melhorando a aparência e a sobreposição de elementos.
 
 ### [Como mudar a opacidade em um PDF usando Aspose.PDF para .NET](./how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
 Aprenda a alterar a opacidade de elementos em PDFs com Aspose.PDF para .NET. Guia passo a passo para aplicar transparência a imagens e objetos.
@@ -92,8 +90,6 @@ Aprenda a alterar a opacidade de elementos em PDFs com Aspose.PDF para .NET. Gui
 ### [Como adicionar forma a PDF usando Aspose.PDF em C# – Guia passo a passo](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Aprenda a inserir formas geométricas em documentos PDF com Aspose.PDF para .NET usando C# passo a passo.
 
-### [Como adicionar transparência a PDFs usando Aspose.PDF para .NET](./how-to-add-transparency-to-pdf-files-using-aspose-pdf-for-ne/)
-Aprenda a aplicar efeitos de transparência em PDFs com Aspose.PDF para .NET, melhorando a aparência e a sobreposição de elementos.
 
 ### [Identificação eficiente de imagens em PDF com Aspose.PDF para .NET](./master-image-identification-aspose-pdf-net/)
 Aprenda a identificar imagens em tons de cinza e RGB em PDFs usando o Aspose.PDF para .NET. Este tutorial aborda instalação, extração de imagens e dicas de desempenho.
@@ -236,7 +232,6 @@ Aprenda a criar e aplicar um ExtGState personalizado em PDFs usando Aspose.PDF p
 ### [How to add shape to PDF with Aspose.Pdf in C# – step by step guide](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 
 
-### [How to add transparency to PDF files using Aspose-Pdf for .NET](./how-to-add-transparency-to-pdf-files-using-aspose-pdf-for-ne/)
 
 
 ### [How to change opacity in a PDF with Aspose.PDF for .NET](./how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
