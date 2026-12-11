@@ -51,7 +51,7 @@ url: /net/printing-rendering/convert-pdf-to-pdf-x-1a-and-add-a-custom-icc-profil
 
 # Convert PDF to PDF/X‑1A and add a custom ICC profile in C#
 
-If you need to **convert PDF to PDF/X‑1A**, this guide shows you how to embed a custom ICC profile at the same time. Printing houses often require PDF/X‑1A compliance because it guarantees that all colors are defined by an ICC profile, eliminating surprises on the press. You’ll learn the exact code to **add ICC profile** and **set custom ICC profile** using Aspose.PDF for .NET, plus tips to avoid common pitfalls.
+If you need to **convert PDF to PDF/X‑1A**, this guide shows you how to embed a custom ICC profile at the same time. You’ll learn the exact code to **add ICC profile** and **set custom ICC profile** using Aspose.PDF for .NET, plus tips to avoid common pitfalls.
 
 The tutorial covers everything from installing the library to validating the output PDF. No external documentation is needed—just copy the final program, adjust the file paths, and run it.
 
@@ -59,7 +59,7 @@ The tutorial covers everything from installing the library to validating the out
 
 Before you start, make sure you have:
 
-* .NET 6.0 or later (the code also works with .NET Framework 4.7+)
+* A .NET development environment (Visual Studio or the `dotnet` CLI).
 * Visual Studio 2022 (or any C# IDE)
 * An Aspose.PDF for .NET license or a temporary evaluation key
 * The source PDF you want to convert
@@ -68,12 +68,12 @@ Before you start, make sure you have:
 You can install Aspose.PDF via NuGet:
 
 ```bash
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
 ## Step 1: Install Aspose.PDF for .NET
 
-The NuGet package provides the `Aspose.Pdf` namespace and the `PdfFormatConversionOptions` class that we’ll use to **convert PDF to PDF/X‑1A**. After the command finishes, the package appears in your project’s references.
+After the command finishes, the package appears in your project’s references.
 
 > **Pro tip:** If you are using a trial license, call `License license = new License(); license.SetLicense("Aspose.Pdf.lic");` at the start of `Main` to avoid evaluation watermarks.
 
@@ -97,25 +97,19 @@ class PdfX1AConverter
         Document pdfDocument = new Document(sourcePdfPath);
 ```
 
-The `Document` object represents the entire PDF, including its pages, fonts, and resources. Keeping the document in memory ensures the conversion runs quickly.
+The `Document` object represents the entire PDF, including its pages, fonts, and resources.
 
 ## Step 3: Configure conversion options to convert PDF to PDF/X‑1A and add ICC profile
 
 This step does three things:
 
-1. **Set PDF/X‑1A conformance** – required for print‑ready files.
-2. **Attach the custom ICC profile** – guarantees color fidelity.
 3. **Choose how to reference the profile** – either by file name or via an `OutputIntent`.
 
 ```csharp
         // -----------------------------------------------------------------
         // 3.1 Create conversion options and request PDF/X‑1A conformance
         // -----------------------------------------------------------------
-        PdfFormatConversionOptions conversionOptions = new PdfFormatConversionOptions
-        {
-            // Enforce PDF/X‑1A:2001 compliance
-            PdfXConformance = PdfXConformance.PdfX1A2001
-        };
+        PdfFormatConversionOptions conversionOptions = new PdfFormatConversionOptions(PdfFormat.PDF_X_1A_2001);
 
         // -----------------------------------------------------------------
         // 3.2 Path to the ICC profile you want to embed
@@ -130,11 +124,13 @@ This step does three things:
         // -----------------------------------------------------------------
         // 3.4 Option B – set the profile via an OutputIntent (more control)
         // -----------------------------------------------------------------
-        OutputIntent outputIntent = new OutputIntent
+        OutputIntent outputIntent = new OutputIntent("FOGRA39")
         {
-            DestinationOutputProfile = new FileStreamSource(iccProfilePath)
+            OutputCondition = "Coated FOGRA39",
+            RegistryName = "http://www.color.org",
+            Info = "Coated FOGRA39"
         };
-        conversionOptions.OutputIntents = new[] { outputIntent };
+        conversionOptions.OutputIntent = outputIntent;
 
         // You can use either Option A or Option B. Both effectively
         // **set custom ICC profile** for the PDF/X‑1A output.
@@ -159,14 +155,15 @@ Now run the conversion and write the PDF/X‑1A file to disk.
         // -----------------------------------------------------------------
         // 4.2 Convert and save
         // -----------------------------------------------------------------
-        pdfDocument.Convert(conversionOptions, outputPdfPath);
+        pdfDocument.Convert(conversionOptions);
+        pdfDocument.Save(outputPdfPath);
 
         Console.WriteLine($"PDF/X‑1A file saved to: {outputPdfPath}");
     }
 }
 ```
 
-When `Convert` finishes, `output_pdfx1.pdf` complies with the PDF/X‑1A:2001 standard and contains the embedded ICC profile. You can verify compliance with tools such as **veraPDF** or **Adobe Acrobat Preflight**.
+You can verify compliance with tools such as **veraPDF** or **Adobe Acrobat Preflight**.
 
 > **Pro tip:** Run `veraPDF` from the command line after conversion:  
 > `verapdf --format text output_pdfx1.pdf` – it will list any conformance violations.
@@ -177,12 +174,11 @@ When `Convert` finishes, `output_pdfx1.pdf` complies with the PDF/X‑1A:2001 st
 |-------|----------------|-----------------|
 | **Missing ICC file** | `FileNotFoundException` when the path is wrong | Use `Path.Combine` and check `File.Exists` before assigning |
 | **Wrong color space** | The source PDF uses CMYK but the ICC profile is RGB | Choose an ICC profile that matches the source color space, or convert colors before embedding |
-| **PDF version mismatch** | PDF/X‑1A requires PDF 1.3; newer PDFs may contain unsupported features | Aspose.PDF automatically downgrades, but you can set `PdfVersion` in `PdfFormatConversionOptions` if needed |
 | **License not applied** | Evaluation watermarks appear in the output | Load your license file at the start of `Main` |
 
 ### Edge case: Converting a PDF that already contains an ICC profile
 
-If the source PDF already has an output intent, Aspose.PDF replaces it with the one you provide. This is usually desired for print production, but if you need to preserve the original intent, read the existing `Document.OutputIntents` collection first and merge as needed.
+This is usually desired for print production, but if you need to preserve the original intent, read the existing `Document.OutputIntents` collection first and merge as needed.
 
 ## Full, runnable example
 
@@ -192,7 +188,6 @@ Below is the complete program you can paste into a new console project. Replace 
 using System;
 using System.IO;
 using Aspose.Pdf;
-using Aspose.Pdf.Sources;
 
 class PdfX1AConverter
 {
@@ -206,7 +201,26 @@ class PdfX1AConverter
         string sourcePdfPath = Path.Combine("YOUR_DIRECTORY", "input.pdf");
         Document pdfDocument = new Document(sourcePdfPath);
 
-        // 2. Prepare conversion options for PDF/X‑
+        // 2. Prepare conversion options for PDF/X‑1A
+        PdfFormatConversionOptions conversionOptions = new PdfFormatConversionOptions(PdfFormat.PDF_X_1A_2001);
+        string iccProfilePath = Path.Combine("YOUR_DIRECTORY", "FOGRA39.icc");
+        conversionOptions.IccProfileFileName = iccProfilePath;
+
+        // Optional: use an OutputIntent for more control
+        OutputIntent outputIntent = new OutputIntent("FOGRA39")
+        {
+            OutputCondition = "Coated FOGRA39",
+            RegistryName = "http://www.color.org",
+            Info = "Coated FOGRA39"
+        };
+        conversionOptions.OutputIntent = outputIntent;
+
+        // 3. Convert and save
+        pdfDocument.Convert(conversionOptions);
+        string outputPdfPath = Path.Combine("YOUR_DIRECTORY", "output_pdfx1.pdf");
+        pdfDocument.Save(outputPdfPath);
+
+        Console.WriteLine($"PDF/X‑1A file saved to: {outputPdfPath}");
     }
 }
 ```
