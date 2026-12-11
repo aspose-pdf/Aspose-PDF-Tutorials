@@ -235,7 +235,6 @@ Unten finden Sie ein eigenständiges Programm, das Sie kopieren, einfügen und a
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man ein Textfeld-PDF hinzufügt – PDF-Formularfeld erstellen & bearbeitetes PDF-Dokument speichern](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
-- [PDF-Dokument mit Aspose erstellen – Textfeld hinzufügen](/pdf/english/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

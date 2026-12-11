@@ -51,7 +51,6 @@ Dessa handledningar ger också detaljerade kodexempel, tydliga förklaringar och
 | [Ställ in Java-skript](./set-java-script/) | Lås upp kraften hos Aspose.PDF för .NET. Lär dig hur du konfigurerar JavaScript i formulärfält med vår steg-för-steg-guide. |
 | [Ställ in bildtext för radioknapp](./set-radio-button-caption/) Lär dig hur du ställer in bildtexter för radioknappar i PDF-filer med Aspose.PDF för .NET. Den här steg-för-steg-guiden guidar dig genom hur du laddar, ändrar och sparar dina PDF-formulär. |
 | [Textruta](./text-box/) | Upptäck hur du enkelt lägger till textrutor i PDF-filer med Aspose.PDF för .NET med den här steg-för-steg-guiden. Förbättra användarinteraktionen. |
-| [Skapa PDF-dokument med Aspose – Lägg till textruta](./create-pdf-document-with-aspose-add-text-box-field/) | Lär dig hur du skapar ett PDF-dokument och lägger till ett textrutefält med Aspose.PDF för .NET i en steg-för-steg-guide. |
 | [Lägg till textruta i PDF-formulär – Komplett C#-guide](./add-text-box-to-pdf-form-complete-c-guide/) | Lär dig hur du lägger till en textruta i ett PDF-formulär med Aspose.PDF för .NET i denna kompletta C#-guide. |
 | [Hur man lägger till textruta i PDF med Aspose.PDF i C#](./how-to-add-text-field-pdf-with-aspose-pdf-in-c/) | Lär dig hur du lägger till en textruta i ett PDF‑formulär med Aspose.PDF för .NET i denna kompletta C#‑guide. |
 | [Skapa PDF‑textrutefält – steg‑för‑steg‑guide](./create-pdf-textbox-field-step-by-step-guide/) | Lär dig hur du skapar ett textrutefält i en PDF med Aspose.PDF för .NET i denna steg‑för‑steg‑guide. |
