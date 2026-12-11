@@ -67,8 +67,6 @@ Pelajari cara mengurangi ukuran file PDF secara cepat menggunakan Aspose.PDF di 
 
 
 
-### [Cara Mengoptimalkan PDF – Panduan Lengkap dengan Aspose.Pdf](./how-to-optimize-pdf-complete-guide-with-aspose-pdf/)
-Pelajari cara mengoptimalkan PDF secara menyeluruh dengan Aspose.Pdf melalui panduan lengkap ini.
 
 ### [Cara Mengoptimalkan PDF di .NET – Kompres PDF di .NET Langkah demi Langkah](./how-to-optimize-pdf-in-net-compress-pdf-in-net-step-by-step/)
 Pelajari cara mengompres PDF di .NET secara efisien dengan langkah demi langkah, meningkatkan ukuran file dan performa aplikasi.
