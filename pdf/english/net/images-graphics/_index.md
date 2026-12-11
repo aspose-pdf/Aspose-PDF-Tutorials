@@ -31,7 +31,6 @@ pdfDocument.Save("output.pdf");
 
 ### [How to set transparency in a PDF with Aspose.Pdf C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
 
-### [How to set transparency in a PDF using Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 
 
 ### [Add image stamps to PDFs using Aspose.PDF for .NET&#58; a step‑Step guide]({{< relref "add-image-stamp-to-pdf-aspose-dotnet" >}})

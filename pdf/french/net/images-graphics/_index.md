@@ -225,6 +225,3 @@ Découvrez comment améliorer vos documents PDF en définissant des images d'arr
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
-
-### [Comment définir la transparence dans un PDF avec Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
-Apprenez à appliquer la transparence aux éléments d'un PDF en utilisant Aspose.Pdf grâce à ce guide étape par étape.

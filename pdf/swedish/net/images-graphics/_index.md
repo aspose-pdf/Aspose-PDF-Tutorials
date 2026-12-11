@@ -132,8 +132,6 @@ Lär dig hur du använder anpassade ExtGState‑inställningar för att kontroll
 ### [Hur du ställer in transparens i en PDF med Aspose.Pdf C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
 Lär dig hur du ställer in genomskinlighet för element i en PDF med Aspose.Pdf för .NET i C#.
 
-### [Hur du ställer in transparens i en PDF med Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
-Lär dig hur du ställer in transparens för element i en PDF med Aspose.Pdf för .NET.
 
 ### [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Lär dig hur du använder anpassade ExtGState‑inställningar för att kontrollera grafik‑ och transparenseffekter i PDF‑dokument med Aspose.PDF för .NET.
@@ -217,8 +215,6 @@ Lär dig hur du använder anpassade ExtGState‑inställningar för att kontroll
 ### [Hur du ställer in transparens i en PDF med Aspose.Pdf C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
 Lär dig hur du ställer in genomskinlighet för element i en PDF med Aspose.Pdf för .NET i C#.
 
-### [Hur du ställer in transparens i en PDF med Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
-Lär dig hur du ställer in transparens för element i en PDF med Aspose.Pdf för .NET.
 
 ### [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Lär dig hur du använder anpassade ExtGState‑inställningar för att kontrollera grafik‑ och transparenseffekter i PDF‑dokument med Aspose.PDF för .NET.
@@ -302,8 +298,6 @@ Lär dig hur du använder anpassade ExtGState‑inställningar för att kontroll
 ### [Hur du ställer in transparens i en PDF med Aspose.Pdf C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
 Lär dig hur du ställer in genomskinlighet för element i en PDF med Aspose.Pdf för .NET i C#.
 
-### [Hur du ställer in transparens i en PDF med Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
-Lär dig hur du ställer in transparens för element i en PDF med Aspose.Pdf för .NET.
 
 ### [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Lär dig hur du använder anpassade ExtGState‑inställningar för att kontrollera grafik‑ och transparenseffekter i PDF‑dokument med Aspose.PDF för .NET.
@@ -452,8 +446,6 @@ Lär dig hur du använder anpassade ExtGState‑inställningar för att kontroll
 ### [Hur du ställer in transparens i en PDF med Aspose.Pdf C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
 Lär dig hur du ställer in genomskinlighet för element i en PDF med Aspose.Pdf för .NET i C#.
 
-### [Hur du ställer in transparens i en PDF med Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
-Lär dig hur du ställer in transparens för element i en PDF med Aspose.Pdf för .NET.
 
 ### [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Lär dig hur du använder anpassade ExtGState‑inställningar för att kontrollera grafik‑ och transparenseffekter i PDF‑dokument med Aspose.PDF för .NET.

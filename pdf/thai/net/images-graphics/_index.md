@@ -73,8 +73,6 @@
 ### [วิธีตั้งค่าความโปร่งใสใน PDF ด้วย Aspose PDF ใน C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
 เรียนรูธีกำหนดความโปร่งใสให้กับ PDF ด้วย Aspose.PDF สำหรับ .NET ผ่านตัวอย่างโค้ด C# อย่างละเอียด
 
-### [วิธีตั้งค่าความโปร่งใสใน PDF ด้วย Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
-เรียนรู้วิธีตั้งค่าความโปร่งใสให้กับไฟล์ PDF ด้วย Aspose.Pdf
 
 
 ### [การระบุรูปภาพ PDF ที่มีประสิทธิภาพด้วย Aspose.PDF สำหรับ .NET](./master-image-identification-aspose-pdf-net/)

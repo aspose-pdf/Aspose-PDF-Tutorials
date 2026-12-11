@@ -69,8 +69,6 @@ Aprenda a aplicar transparência a elementos de PDF usando Aspose.PDF em C# com 
 ### [Como definir transparência em um PDF com Aspose.Pdf C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
 Aprenda a definir a transparência de objetos em PDFs usando Aspose.Pdf para .NET com C#.
 
-### [Como definir transparência em um PDF usando Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
-Aprenda a definir a transparência de objetos em PDFs usando Aspose.Pdf.
 
 
 

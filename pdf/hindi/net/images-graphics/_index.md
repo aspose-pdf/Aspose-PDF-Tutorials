@@ -75,8 +75,6 @@ C# कोड के साथ PDF में विभिन्न आकृत�
 C# में Aspose.PDF का उपयोग करके PDF में पारदर्शिता जोड़ने की विस्तृत गाइड।
 
 
-### [Aspose.Pdf का उपयोग करके PDF में पारदर्शिता कैसे सेट करें](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
-Aspose.Pdf का उपयोग करके PDF में पारदर्शिता सेट करने की चरण‑दर‑गाइड।
 
 
 ### [.NET के लिए Aspose.PDF के साथ कुशल PDF छवि पहचान](./master-image-identification-aspose-pdf-net/)
