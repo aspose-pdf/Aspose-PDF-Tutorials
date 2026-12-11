@@ -161,8 +161,6 @@ Aprenda a aprimorar seus documentos PDF criando retângulos com transparência a
 ### [Como validar PDF e adicionar retângulo – Guia completo](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
 Aprenda a validar arquivos PDF e inserir retângulos usando Aspose.PDF para .NET com este guia completo.
 
-### [Adicionar retângulo a PDF com C# – Guia completo do Aspose PDF](./add-rectangle-to-pdf-with-c-full-aspose-pdf-guide/)
-Aprenda a adicionar retângulos a documentos PDF usando C# e Aspose.PDF com este guia completo passo a passo.
 ### [Como adicionar transparência a PDFs e desenhar um retângulo em PDF usando Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 Aprenda a aplicar transparência e desenhar retângulos em documentos PDF usando Aspose.PDF para .NET.
 ### [Como mudar a opacidade em um PDF usando Aspose.PDF para .NET](./how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)

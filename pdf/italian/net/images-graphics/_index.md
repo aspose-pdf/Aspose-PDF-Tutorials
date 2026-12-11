@@ -40,8 +40,6 @@ Scopri come creare e riempire rettangoli nei documenti PDF utilizzando Aspose.PD
 
 ### [Come disegnare un rettangolo in PDF con C# – Guida passo passo](./how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/)
 Scopri come disegnare rettangoli nei PDF utilizzando Aspose.PDF per .NET con C#. Segui questa guida passo passo con esempi di codice.
-### [Aggiungere un rettangolo a PDF con C# – Guida completa Aspose PDF](./add-rectangle-to-pdf-with-c-full-aspose-pdf-guide/)
-Scopri come inserire un rettangolo in un PDF usando C# e Aspose.PDF con esempi pratici passo passo.
 ### [Come validare PDF e aggiungere un rettangolo – Guida completa](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
 Scopri come verificare la validità di un PDF e inserire un rettangolo usando Aspose.PDF per .NET con esempi di codice passo passo.
 ### [Aggiungere rettangolo a PDF con Aspose.PDF – Guida completa di programmazione](./add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/)

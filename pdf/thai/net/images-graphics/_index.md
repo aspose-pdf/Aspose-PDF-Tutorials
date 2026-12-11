@@ -41,8 +41,6 @@
 ### [วิธีวาดสี่เหลี่ยมใน PDF ด้วย C# – คู่มือทีละขั้นตอน](./how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/)
 เรียนรู้วิธีวาดสี่เหลี่ยมในไฟล์ PDF ด้วย C# โดยใช้ Aspose.PDF สำหรับ .NET ผ่านคู่มือทีละขั้นตอนนี้
 
-### [เพิ่มสี่เหลี่ยมลงใน PDF ด้วย C# – คู่มือ Aspose PDF ฉบับเต็ม](./add-rectangle-to-pdf-with-c-full-aspose-pdf-guide/)
-เรียนรู้วิธีการเพิ่มสี่เหลี่ยมลงในไฟล์ PDF ด้วย C# โดยใช้ Aspose.PDF สำหรับ .NET พร้อมคำแนะนำทีละขั้นตอนและตัวอย่างโค้ด
 ### [เพิ่มสี่เหลี่ยมลงใน PDF ด้วย Aspose.PDF – คู่มือการเขียนโปรแกรมแบบครบถ้วน](./add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/)
 เรียนรู้วิธีเพิ่มสี่เหลี่ยมลงใน PDF ด้วย Aspose.PDF สำหรับ .NET ผ่านคู่มือการเขียนโปรแกรมแบบครบถ้วน
 ### [เพิ่มสี่เหลี่ยมลงใน PDF ด้วย C# – คู่มือทีละขั้นตอน](./add-rectangle-to-pdf-with-c-step-by-step-guide/)

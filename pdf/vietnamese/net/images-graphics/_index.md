@@ -40,8 +40,6 @@ Tìm hiểu cách tạo và điền hình chữ nhật trong tài liệu PDF b�
 ### [Cách xác thực PDF và thêm hình chữ nhật – Hướng dẫn đầy đủ](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
 Tìm hiểu cách xác thực PDF và vẽ hình chữ nhật trong tài liệu bằng Aspose.PDF cho .NET trong hướng dẫn chi tiết này.
 
-### [Thêm hình chữ nhật vào PDF bằng C# – Hướng dẫn đầy đủ Aspose PDF](./add-rectangle-to-pdf-with-c-full-aspose-pdf-guide/)
-Hướng dẫn chi tiết cách tạo và chèn hình chữ nhật vào tài liệu PDF bằng C# sử dụng Aspose.PDF cho .NET.
 
 ### [Thêm Hình Chữ Nhật vào PDF bằng Aspose.PDF – Hướng Dẫn Lập Trình Toàn Diện](./add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/)
 Hướng dẫn chi tiết cách tạo hình chữ nhật trong tài liệu PDF bằng Aspose.PDF cho .NET, bao gồm mã mẫu và các tùy chọn tùy chỉnh.

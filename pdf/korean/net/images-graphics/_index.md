@@ -40,8 +40,6 @@ Aspose.PDF for .NET을 사용하여 SVG 파일을 고품질 PDF로 원활하게 
 Aspose.PDF for .NET을 사용하여 PDF 문서에 사각형을 만들고 채우는 방법을 알아보세요. 이 단계별 가이드에서는 C#을 사용하여 설정부터 구현까지 모든 것을 다룹니다.
 
 ### [C#로 PDF에 사각형 그리기 – 단계별 가이드](./how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/)
-### [C#를 사용하여 PDF에 사각형 추가 – 전체 Aspose PDF 가이드](./add-rectangle-to-pdf-with-c-full-aspose-pdf-guide/)
-C#와 Aspose.PDF for .NET을 이용해 PDF에 사각형을 삽입하고 스타일링하는 방법을 단계별로 안내합니다.
 ### [PDF 검증 및 사각형 추가 방법 – 완전 가이드](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
 Aspose.PDF for .NET을 사용하여 PDF 파일을 검증하고 사각형을 그리는 전체 단계별 가이드를 제공합니다.
 ### [C#를 사용하여 PDF에 사각형 추가: 단계별 가이드](./add-rectangle-to-pdf-with-c-step-by-step-guide/)
