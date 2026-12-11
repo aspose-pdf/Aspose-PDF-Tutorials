@@ -43,8 +43,6 @@ Lär dig hur du optimerar PDF-dokument med Aspose.PDF .NET för förbättrad web
 ### [Optimera PDF-filer med Aspose.PDF .NET: Bemästra FlateDecode-komprimeringstekniker](./aspose-pdf-net-flatedecode-compression-guide/)
 Lär dig hur du minskar PDF-filstorlekar med FlateDecode-komprimering med Aspose.PDF för .NET. Följ den här guiden för att optimera bilder, förbättra prestanda och bibehålla kvaliteten.
 
-### [Hur man komprimerar PDF med Aspose.PDF i C# – Komplett steg‑för‑steg‑guide](./how-to-compress-pdf-with-aspose-pdf-in-c-complete-step-by-st/)
-Lär dig hur du komprimerar PDF-filer med Aspose.PDF i C# med en komplett steg‑för‑steg‑guide.
 ### [Hur man optimerar PDF i .NET – komprimera PDF i .NET steg för steg](./how-to-optimize-pdf-in-net-compress-pdf-in-net-step-by-step/)
 Lär dig att komprimera PDF-filer i .NET steg för steg med Aspose.PDF.
 
