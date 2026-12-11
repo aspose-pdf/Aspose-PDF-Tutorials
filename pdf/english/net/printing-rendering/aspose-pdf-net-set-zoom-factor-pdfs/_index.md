@@ -34,10 +34,7 @@ Adjusting the zoom level of PDFs programmatically can be challenging. With Aspos
 
 Before starting, ensure you have the following:
 - **Libraries and Dependencies**: You'll need Aspose.PDF for .NET. Familiarity with C# programming is recommended.
-- **Environment Setup**: This tutorial assumes a Windows-based environment using either .NET Core or .NET Framework.
-
-### Required Libraries
-You will use Aspose.PDF version 21.x (or later) for the examples provided. Ensure your development setup supports these versions.
+- **Environment Setup**: This tutorial assumes a .NET development environment.
 
 ## Setting Up Aspose.PDF for .NET
 
@@ -77,14 +74,13 @@ This section will guide you through setting a zoom factor for a PDF document. Th
 Instantiate a new `Document` object pointing to your existing PDF file:
 ```csharp
 // Define path to the input PDF file
-string dataDir = RunExamples.GetDataDir_AsposePdf_WorkingDocuments();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 Document doc = new Document(dataDir + "SetZoomFactor.pdf");
 ```
 
 #### Step 2: Set Up GoToAction with Zoom Factor
 Utilize `GoToAction` along with an `XYZExplicitDestination` to specify the zoom level:
 ```csharp
-// Define zoom factor (0.5 corresponds to 50% zoom)
 GoToAction action = new GoToAction(new XYZExplicitDestination(1, 0, 0, .5));
 doc.OpenAction = action;
 ```
@@ -99,7 +95,6 @@ Console.WriteLine("\nZoom factor setup successfully.\nFile saved at " + outputDi
 
 ### Parameters and Method Purposes
 - **XYZExplicitDestination**: Defines the page number, left, top coordinates, and zoom level.
-- **GoToAction**: Determines actions upon opening a document.
 
 ## Practical Applications
 1. **Document Previews**: Set specific zoom levels for previewing documents in web applications.
@@ -108,7 +103,7 @@ Console.WriteLine("\nZoom factor setup successfully.\nFile saved at " + outputDi
 4. **Digital Archives**: Ensure consistent presentation of archived documents.
 
 ## Performance Considerations
-- **Optimizing Memory Usage**: Always dispose of `Document` objects properly after use to free up memory.
+- **Optimizing Memory Usage**: Process PDFs efficiently to avoid excessive memory consumption.
 - **Handling Large PDFs**: Break down large operations into smaller tasks if processing large files to avoid bottlenecks.
 - **Best Practices**: Use efficient data structures and minimize unnecessary object creation.
 
@@ -123,16 +118,7 @@ Ready to try it out? Implement these skills in your next project and see the dif
 
 ## FAQ Section
 **Q1: Can I set a zoom factor for multiple pages at once?**
-A: Yes, you can configure each page individually using `XYZExplicitDestination`.
-
-**Q2: What happens if the specified destination is invalid?**
-A: Aspose.PDF will default to opening the document without applying custom settings.
-
-**Q3: Is there a limit to the zoom factor I can set?**
-A: The zoom factor should be between 0 and 1, representing percentages from 0% to 100%.
-
-**Q4: How does setting a zoom factor affect printing?**
-A: Zoom factors do not directly impact print settings; they only alter viewing conditions.
+A: No, the zoom factor can only be set at the document level using `OpenAction`; per‑page zoom configuration is not supported.
 
 **Q5: Can I automate the process for multiple PDFs in a directory?**
 A: Yes, iterate over files in a directory and apply the same logic to each file programmatically.
