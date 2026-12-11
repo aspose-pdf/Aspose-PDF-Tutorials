@@ -69,8 +69,6 @@ Naučte se, jak rychle zmenšit velikost PDF souboru pomocí Aspose.PDF pro .NET
 ### [Jak komprimovat PDF pomocí Aspose.PDF v C# – Kompletní průvodce krok za krokem](./how-to-compress-pdf-with-aspose-pdf-in-c-complete-step-by-st/)
 Naučte se, jak efektivně komprimovat PDF soubory v C# pomocí Aspose.PDF s podrobným krok za krokem návodem.
 
-### [Komprese obrázků v Aspose PDF v C# – Rychlé zmenšení velikosti PDF](./aspose-pdf-image-compression-in-c-reduce-pdf-size-quickly/)
-Naučte se, jak komprimovat obrázky v PDF pomocí Aspose.PDF v C# a rychle snížit velikost souboru.
 ### [Jak optimalizovat PDF – Kompletní průvodce s Aspose.PDF](./how-to-optimize-pdf-complete-guide-with-aspose-pdf/)
 Získejte podrobný návod, jak optimalizovat PDF soubory pomocí Aspose.PDF, včetně technik komprese, správy zdrojů a zrychlení zpracování.
 ### [Jak optimalizovat PDF v .NET – komprimovat PDF v .NET krok za krokem](./how-to-optimize-pdf-in-net-compress-pdf-in-net-step-by-step/)
