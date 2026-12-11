@@ -23,8 +23,6 @@ Een codetutorial voor Aspose.PDF Net
 ### [PDF naar PDF/A converteren met Aspose.PDF .NET: een stapsgewijze handleiding voor naleving](./convert-pdf-to-pdfa-aspose-dotnet-guide/)
 Leer hoe u gewone PDF's kunt converteren naar PDF/A-1b-compatibele documenten met Aspose.PDF .NET. Zorg voor archiefkwaliteit en naleving met deze gedetailleerde, stapsgewijze handleiding.
 
-### [PDF naar PDF/A converteren in C# – Stapsgewijze handleiding](./convert-pdf-to-pdf-a-in-c-step-by-step-guide/)
-Leer hoe u met C# PDF-bestanden omzet naar PDF/A-formaat met een duidelijke, stap‑voor‑stap handleiding.
 ### [PDF naar PDF/A converteren in C# – Complete stapsgewijze handleiding](./convert-pdf-to-pdf-a-in-c-complete-step-by-step-guide/)
 Leer hoe u met C# PDF-bestanden omzet naar PDF/A-formaat met een volledige, stapsgewijze uitleg en voorbeeldcode.
 

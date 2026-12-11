@@ -23,8 +23,6 @@ Aspose.PDF नेट के लिए एक कोड ट्यूटोरि�
 ### [Aspose.PDF .NET का उपयोग करके PDF को PDF/A में बदलें: अनुपालन के लिए चरण-दर-चरण मार्गदर्शिका](./convert-pdf-to-pdfa-aspose-dotnet-guide/)
 जानें कि Aspose.PDF .NET के साथ नियमित PDF को PDF/A-1b अनुरूप दस्तावेज़ों में कैसे परिवर्तित करें। इस विस्तृत, चरण-दर-चरण मार्गदर्शिका के माध्यम से अभिलेखीय गुणवत्ता और अनुपालन सुनिश्चित करें।
 
-### [C# में PDF को PDF/A में बदलें – चरण‑दर‑चरण मार्गदर्शिका](./convert-pdf-to-pdf-a-in-c-step-by-step-guide/)
-Aspose.PDF .NET का उपयोग करके C# में PDF को PDF/A में परिवर्तित करने के लिए चरण‑दर‑चरण निर्देश।
 
 ### [.NET के लिए Aspose.PDF के साथ PDF को PDF/A-3B में बदलें](./convert-pdf-to-pdfa-3b-aspose-net/)
 Aspose.PDF नेट के लिए एक कोड ट्यूटोरियल

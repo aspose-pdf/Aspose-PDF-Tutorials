@@ -22,8 +22,6 @@
 ### [Μετατροπή PDF σε PDF/A χρησιμοποιώντας το Aspose.PDF .NET: Ένας οδηγός βήμα προς βήμα για συμμόρφωση](./convert-pdf-to-pdfa-aspose-dotnet-guide/)
 Μάθετε πώς να μετατρέπετε κανονικά PDF σε έγγραφα συμβατά με PDF/A-1b με το Aspose.PDF .NET. Εξασφαλίστε την ποιότητα αρχειοθέτησης και τη συμμόρφωση μέσω αυτού του λεπτομερούς, βήμα προς βήμα οδηγού.
 
-### [Μετατροπή PDF σε PDF/A σε C# – Οδηγός βήμα προς βήμα](./convert-pdf-to-pdf-a-in-c-step-by-step-guide/)
-Μάθετε πώς να μετατρέπετε PDF σε PDF/A χρησιμοποιώντας C# και Aspose.PDF .NET με έναν λεπτομερή οδηγό βήμα‑βήμα.
 
 ### [Μετατροπή PDF σε PDF/A-3B με το Aspose.PDF για .NET](./convert-pdf-to-pdfa-3b-aspose-net/)
 Ένα σεμινάριο κώδικα για το Aspose.PDF Net

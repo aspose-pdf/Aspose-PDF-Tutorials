@@ -41,8 +41,6 @@ Naučte se, jak ověřit shodu s PDF/A-1a pomocí Aspose.PDF pro .NET. Tato př�
 ### [Validace PDF/A pomocí Aspose.PDF pro .NET v C#](./master-pdfa-validation-aspose-pdf-net/)
 Naučte se, jak ověřovat PDF dokumenty podle standardů PDF/A pomocí Aspose.PDF .NET. Zajistěte shodu s předpisy a zvyšte spolehlivost dokumentů s naším podrobným návodem.
 
-### [Převod PDF na PDF/A v C# – krok za krokem](./convert-pdf-to-pdf-a-in-c-step-by-step-guide/)
-Naučte se, jak v C# pomocí Aspose.PDF převést PDF soubory do formátu PDF/A pomocí podrobného průvodce krok za krokem.
 
 ### [Vytvoření souboru PDF/A v C# – Kompletní průvodce konverzí](./create-pdf-a-file-in-c-full-conversion-tutorial/)
 Naučte se, jak v C# pomocí Aspose.PDF vytvořit PDF/A soubor a provést kompletní konverzi od začátku až do konce.
