@@ -63,8 +63,6 @@ Leer hoe u PDF-bestanden snel kunt comprimeren met Aspose.PDF voor .NET, inclusi
 ### [Hoe PDF te optimaliseren in C# – Bestandsgrootte snel verkleinen](./how-to-optimize-pdf-in-c-reduce-file-size-quickly/)
 Leer hoe u PDF-bestanden snel kunt verkleinen met C# en Aspose.PDF, met praktische tips voor efficiënte compressie.
 
-### [Hoe PDF te optimaliseren in .NET – PDF comprimeren in .NET stap voor stap](./how-to-optimize-pdf-in-net-compress-pdf-in-net-step-by-step/)
-Leer hoe u PDF-bestanden in .NET kunt comprimeren met stapsgewijze instructies voor optimale bestandsgrootte en prestaties.
 
 ### [Hoe PDF te optimaliseren met Aspose.PDF in C#](./how-to-optimize-pdf-using-aspose-pdf-in-c/)
 

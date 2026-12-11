@@ -62,8 +62,6 @@ Ismerje meg, hogyan lehet gyorsan és hatékonyan tömöríteni PDF-fájlokat az
 ### [Hogyan optimalizálja a PDF-et C#-ban – Csökkentse a fájlméretet gyorsan](./how-to-optimize-pdf-in-c-reduce-file-size-quickly/)
 Ismerje meg, hogyan csökkentheti a PDF-fájlok méretét C#-ban az Aspose.PDF segítségével, gyors és hatékony módszerekkel.
 
-### [Hogyan optimalizálja a PDF-et .NET-ben – PDF tömörítése .NET-ben lépésről lépésre](./how-to-optimize-pdf-in-net-compress-pdf-in-net-step-by-step/)
-Ismerje meg, hogyan tömörítheti a PDF-fájlokat .NET-ben lépésről lépésre az Aspose.PDF segítségével.
 
 ### [Hogyan optimalizáljuk a PDF-et az Aspose.Pdf használatával C#-ban](./how-to-optimize-pdf-using-aspose-pdf-in-c/)
 Ismerje meg, hogyan optimalizálhatja a PDF-fájlokat az Aspose.Pdf segítségével C#-ban.

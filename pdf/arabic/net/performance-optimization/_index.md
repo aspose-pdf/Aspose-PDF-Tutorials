@@ -63,8 +63,6 @@
 ### [كيفية تحسين PDF في C# – تقليل حجم الملف بسرعة](./how-to-optimize-pdf-in-c-reduce-file-size-quickly/)
 تعلم خطوات سريعة لتقليل حجم ملفات PDF باستخدام C# و Aspose.PDF وتحسين الأداء.
 
-### [كيفية تحسين ملفات PDF في .NET – ضغط PDF في .NET خطوة بخطوة](./how-to-optimize-pdf-in-net-compress-pdf-in-net-step-by-step/)
-دليل خطوة بخطوة لضغط ملفات PDF باستخدام Aspose.PDF لـ .NET وتحسين الأداء.
 
 ### [كيفية تحسين PDF باستخدام Aspose.PDF في C#](./how-to-optimize-pdf-using-aspose-pdf-in-c/)
 
