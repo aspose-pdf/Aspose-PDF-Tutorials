@@ -52,8 +52,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET Schriftarten aus Ihren PDF-Dateie
 ### [Wie man PDF mit Aspose.PDF in C# komprimiert – vollständige Schritt‑für‑Schritt‑Anleitung](./how-to-compress-pdf-with-aspose-pdf-in-c-complete-step-by-st/)
 Erfahren Sie, wie Sie PDFs mit Aspose.PDF in C# komprimieren, um Dateigröße zu reduzieren und die Leistung zu steigern.
 
-### [Aspose PDF Bildkomprimierung in C# – PDF-Größe schnell reduzieren](./aspose-pdf-image-compression-in-c-reduce-pdf-size-quickly/)
-Erfahren Sie, wie Sie mit Aspose.PDF in C# Bilder komprimieren und die PDF-Dateigröße rasch verringern.
 
 ### [Optimiertes PDF erstellen – PDF-Bilder mit verlustfreiem JPEG komprimieren](./create-optimized-pdf-compress-pdf-images-with-lossless-jpeg/)
 Erfahren Sie, wie Sie PDF-Bilder mit verlustfreiem JPEG komprimieren, um die Dateigröße zu reduzieren und die Qualität beizubehalten.
