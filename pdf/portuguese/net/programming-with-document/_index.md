@@ -62,7 +62,6 @@ recurso inclui tutoriais sobre o recurso de programação com documento da bibli
 | [Como reparar arquivos PDF – Guia passo a passo usando Aspose.Pdf](./how-to-repair-pdf-files-step-by-step-guide-using-aspose-pdf/) | Aprenda a reparar arquivos PDF corrompidos usando Aspose.Pdf com este guia passo a passo. |
 | [Como Ler Documento Word e Extrair Página Específica do Word – Guia C#](./how-to-read-word-document-and-extract-specific-page-from-wor/) | Aprenda a ler um documento Word e extrair uma página específica usando Aspose.Words para .NET em C#. |
 | [Como criar dicionário PDF vazio e editar recursos PDF com Aspose.PDF em C#](./how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/) | Aprenda a criar um dicionário PDF vazio e modificar recursos de PDF usando Aspose.PDF para .NET em C#. |
-| [Criar plugin personalizado Aspose – Guia completo para automatizar o processamento de PDF](./create-custom-aspose-plugin-complete-guide-to-automate-pdf-p/) | Aprenda a criar um plugin Aspose personalizado para automatizar o processamento de PDFs com este guia passo a passo. |
 | [Como criar dicionário PDF vazio com Aspose.PDF em C#](./how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/) | Aprenda a criar um dicionário PDF vazio usando Aspose.PDF para .NET em C#. Guia passo a passo com exemplos de código. |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
