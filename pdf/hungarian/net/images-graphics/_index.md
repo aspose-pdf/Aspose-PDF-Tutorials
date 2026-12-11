@@ -112,7 +112,6 @@ Ismerje meg, hogyan méretezheti át, tömörítheti és állíthatja be hatéko
 Tanuld meg, hogyan állíthatsz be grafikai állapotot PDF-dokumentumokban az Aspose.PDF for .NET segítségével C#-ban.
 
 
-### [PDF validálása és téglalap hozzáadása – Teljes útmutató](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
 
 
 ### [Veszteségmentes képtömörítés Word dokumentumokban – Teljes útmutató](./lossless-image-compression-in-word-docs-complete-guide/)

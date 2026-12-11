@@ -127,8 +127,6 @@ Leer hoe u toegankelijke, getagde PDF's met ingesloten afbeeldingen maakt met As
 ### [Transparante rechthoeken maken in PDF's met Aspose.PDF voor .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Leer hoe u uw PDF-documenten kunt verbeteren door rechthoeken met alfatransparantie te maken met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding.
 
-### [Hoe PDF te valideren en een rechthoek toe te voegen – een volledige handleiding](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
-Leer hoe u een PDF valideert en een rechthoek toevoegt met Aspose.PDF voor .NET, inclusief codevoorbeelden en best practices.
 
 ### [Afbeeldingen uit PDF-bestanden verwijderen met Aspose.PDF voor .NET - Complete handleiding](./delete-images-aspose-pdf-net/)
 Leer hoe u efficiënt afbeeldingen uit PDF-bestanden verwijdert met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures.
@@ -240,8 +238,6 @@ Leer hoe u toegankelijke, getagde PDF's met ingesloten afbeeldingen maakt met As
 ### [Transparante rechthoeken maken in PDF's met Aspose.PDF voor .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Leer hoe u uw PDF-documenten kunt verbeteren door rechthoeken met alfatransparantie te maken met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding.
 
-### [Hoe PDF te valideren en een rechthoek toe te voegen – een volledige handleiding](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
-Leer hoe u een PDF valideert en een rechthoek toevoegt met Aspose.PDF voor .NET, inclusief codevoorbeelden en best practices.
 
 ### [Afbeeldingen uit PDF-bestanden verwijderen met Aspose.PDF voor .NET - Complete handleiding](./delete-images-aspose-pdf-net/)
 Leer hoe u efficiënt afbeeldingen uit PDF-bestanden verwijdert met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures.
@@ -353,8 +349,6 @@ Leer hoe u toegankelijke, getagde PDF's met ingesloten afbeeldingen maakt met As
 ### [Transparante rechthoeken maken in PDF's met Aspose.PDF voor .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Leer hoe u uw PDF-documenten kunt verbeteren door rechthoeken met alfatransparantie te maken met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding.
 
-### [Hoe PDF te valideren en een rechthoek toe te voegen – een volledige handleiding](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
-Leer hoe u een PDF valideert en een rechthoek toevoegt met Aspose.PDF voor .NET, inclusief codevoorbeelden en best practices.
 
 ### [Afbeeldingen uit PDF-bestanden verwijderen met Aspose.PDF voor .NET - Complete handleiding](./delete-images-aspose-pdf-net/)
 Leer hoe u efficiënt afbeeldingen uit PDF-bestanden verwijdert met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures.
@@ -466,8 +460,6 @@ Leer hoe u toegankelijke, getagde PDF's met ingesloten afbeeldingen maakt met As
 ### [Transparante rechthoeken maken in PDF's met Aspose.PDF voor .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Leer hoe u uw PDF-documenten kunt verbeteren door rechthoeken met alfatransparantie te maken met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding.
 
-### [Hoe PDF te valideren en een rechthoek toe te voegen – een volledige handleiding](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
-Leer hoe u een PDF valideert en een rechthoek toevoegt met Aspose.PDF voor .NET, inclusief codevoorbeelden en best practices.
 
 ### [Afbeeldingen uit PDF-bestanden verwijderen met Aspose.PDF voor .NET - Complete handleiding](./delete-images-aspose-pdf-net/)
 Leer hoe u efficiënt afbeeldingen uit PDF-bestanden verwijdert met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures.
@@ -579,8 +571,6 @@ Leer hoe u toegankelijke, getagde PDF's met ingesloten afbeeldingen maakt met As
 ### [Transparante rechthoeken maken in PDF's met Aspose.PDF voor .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Leer hoe u uw PDF-documenten kunt verbeteren door rechthoeken met alfatransparantie te maken met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding.
 
-### [Hoe PDF te valideren en een rechthoek toe te voegen – een volledige handleiding](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
-Leer hoe u een PDF valideert en een rechthoek toevoegt met Aspose.PDF voor .NET, inclusief codevoorbeelden en best practices.
 
 ### [Afbeeldingen uit PDF-bestanden verwijderen met Aspose.PDF voor .NET - Complete handleiding](./delete-images-aspose-pdf-net/)
 Leer hoe u efficiënt afbeeldingen uit PDF-bestanden verwijdert met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures.
@@ -692,8 +682,6 @@ Leer hoe u toegankelijke, getagde PDF's met ingesloten afbeeldingen maakt met As
 ### [Transparante rechthoeken maken in PDF's met Aspose.PDF voor .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Leer hoe u uw PDF-documenten kunt verbeteren door rechthoeken met alfatransparantie te maken met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding.
 
-### [Hoe PDF te valideren en een rechthoek toe te voegen – een volledige handleiding](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
-Leer hoe u een PDF valideert en een rechthoek toevoegt met Aspose.PDF voor .NET, inclusief codevoorbeelden en best practices.
 
 ### [Afbeeldingen uit PDF-bestanden verwijderen met Aspose.PDF voor .NET - Complete handleiding](./delete-images-aspose-pdf-net/)
 Leer hoe u efficiënt afbeeldingen uit PDF-bestanden verwijdert met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures.
@@ -805,8 +793,6 @@ Leer hoe u toegankelijke, getagde PDF's met ingesloten afbeeldingen maakt met As
 ### [Transparante rechthoeken maken in PDF's met Aspose.PDF voor .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Leer hoe u uw PDF-documenten kunt verbeteren door rechthoeken met alfatransparantie te maken met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding.
 
-### [Hoe PDF te valideren en een rechthoek toe te voegen – een volledige handleiding](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
-Leer hoe u een PDF valideert en een rechthoek toevoegt met Aspose.PDF voor .NET, inclusief codevoorbeelden en best practices.
 
 ### [Afbeeldingen uit PDF-bestanden verwijderen met Aspose.PDF voor .NET - Complete handleiding](./delete-images-aspose-pdf-net/)
 Leer hoe u efficiënt afbeeldingen uit PDF-bestanden verwijdert met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures.

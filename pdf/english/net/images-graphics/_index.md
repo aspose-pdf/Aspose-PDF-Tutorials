@@ -202,8 +202,6 @@ Learn how to efficiently replace images in PDF documents using Aspose.PDF for .N
 ### [How to Set Image Size in a PDF Using Aspose.PDF for .NET]({{< relref "set-image-size-pdf-aspose-dotnet" >}})
 Learn how to adjust image sizes in PDFs with Aspose.PDF for .NET, perfect for creating professional documents and presentations.
 
-### [How to Validate PDF and Add Rectangle – Complete Guide]({{< relref "how-to-validate-pdf-and-add-rectangle-complete-guide" >}})
-Learn how to validate PDF files and add rectangles using Aspose.PDF for .NET with step-by-step C# examples.
 
 ### [Lossless image compression in word docs – complete guide]({{< relref "lossless-image-compression-in-word-docs-complete-guide" >}})
 Learn how to compress images in Word documents without quality loss using Aspose.Words for .NET.
