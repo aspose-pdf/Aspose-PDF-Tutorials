@@ -48,12 +48,10 @@ In the following sections we’ll walk through a complete, runnable example, exp
 
 Before you start, make sure you have:
 
-* .NET 6.0 or later (the code also works with .NET Framework 4.7+)
+* A .NET development environment (Visual Studio or the `dotnet` CLI).
 * A valid Aspose.PDF for .NET license or a temporary evaluation key
 * Visual Studio 2022 (or any C# editor you prefer)
 * An input PDF file (`input.pdf`) that you own the rights to modify
-
-No additional NuGet packages are required beyond `Aspose.Pdf`.
 
 ## Step 1: Load the PDF document
 
@@ -61,10 +59,8 @@ The first operation is to open the source PDF. Aspose.PDF wraps the file in a `D
 
 ```csharp
 using Aspose.Pdf;
-using Aspose.Pdf.Generator;
 using Aspose.Pdf.Operators;
 using Aspose.Pdf.Text;
-using Aspose.Pdf.Xmp;
 
 string inputPath = @"YOUR_DIRECTORY\input.pdf";
 
@@ -82,19 +78,20 @@ using (var doc = new Document(inputPath))
 Every PDF page has a *Resources* dictionary that stores fonts, XObjects, and graphics states (`ExtGState`). To inject a new graphics state, we first retrieve this dictionary.
 
 ```csharp
+using Aspose.Pdf.DataEditor;
 // Inside the using block
 Page page = doc.Pages[1];                     // Get the first page (pages are 1‑based)
 var dictEditor = new DictionaryEditor(page.Resources);
-var extGState = dictEditor["ExtGState"].ToCosPdfDictionary();
+var extGState = dictEditor["ExtGState"]?.ToCosPdfDictionary();
 ```
 
-**Why this matters:** `ExtGState` is the key under which graphics state objects are stored. If the page does not yet contain an `ExtGState` entry, Aspose.PDF creates an empty dictionary automatically, so the code works for both cases.
 
 ## Step 3: Create a new graphics state dictionary
 
 A graphics state dictionary defines how drawing operations behave. For transparency we need the `CA` (stroke alpha), `ca` (fill alpha), and optionally the blend mode (`BM`). The code below builds that dictionary.
 
 ```csharp
+using Aspose.Pdf.DataEditor;
 // Create an empty COS dictionary that will become our new graphics state.
 CosPdfDictionary newGs = CosPdfDictionary.CreateEmptyDictionary(doc);
 
@@ -113,15 +110,13 @@ foreach (var entry in entries)
 ```
 
 **Why this matters:**  
-* `CA` controls the opacity of stroked paths (lines, borders).  
-* `ca` controls the opacity of filled objects (shapes, text).  
-* `BM` selects the blend mode; “Normal” is the most common and works with all PDF viewers.
 
 ### Edge case: missing `ExtGState` entry
 
-If `page.Resources` does not contain an `ExtGState` dictionary, `dictEditor["ExtGState"]` returns `null`. In that situation you can create it manually:
+In that situation you can create it manually:
 
 ```csharp
+using Aspose.Pdf.DataEditor;
 if (extGState == null)
 {
     extGState = CosPdfDictionary.CreateEmptyDictionary(doc);
@@ -148,10 +143,10 @@ If you want the current page’s existing elements to become transparent, you ca
 
 ```csharp
 // Prepend "GS0" graphics state to the page’s content
-page.Contents.Insert(0, new OperatorGraphicsState("GS0"));
+page.Contents.Insert(0, new GS("GS0"));
 ```
 
-**Why this matters:** Without this line the page will retain its original appearance. Adding the operator ensures everything drawn after the operator inherits the new opacity values.
+**Why this matters:** Without this line the page will retain its original appearance.
 
 ## Step 6: Save the modified PDF
 
@@ -169,13 +164,11 @@ doc.Save(outputPath);
 Putting all pieces together, here is a self‑contained program you can copy, paste, and run.
 
 ```csharp
+using Aspose.Pdf.DataEditor;
 using System;
 using Aspose.Pdf;
 using Aspose.Pdf.Operators;
-using Aspose.Pdf.Xmp;
 using Aspose.Pdf.Text;
-using Aspose.Pdf.Generator;
-using Aspose.Pdf.Cos;
 
 class AddGraphicsStateExample
 {
@@ -221,7 +214,7 @@ class AddGraphicsStateExample
             // -----------------------------------------------------------------
             // 5️⃣ (Optional) Apply the graphics state to existing content
             // -----------------------------------------------------------------
-            page.Contents.Insert(0, new OperatorGraphicsState("GS0"));
+            page.Contents.Insert(0, new GS("GS0"));
 
             // -----------------------------------------------------------------
             // 6️⃣ Save the modified PDF
@@ -244,14 +237,11 @@ After running the program, open `output.pdf` in Adobe Acrobat Reader or any PDF 
 |----------|--------|
 | **Can I add more than one graphics state?** | Yes. Create additional dictionaries (e.g., `GS1`, `GS2`) and reference them with different `gs` operators. |
 | **What if the PDF already uses a name like `GS0`?** | Choose a unique name (e.g., `MyGS`) or check the existing keys with `extGState.Keys`. |
-| **Does this work with encrypted PDFs?** | The document must be opened with the correct password. Use `new Document(inputPath, new LoadOptions { Password = "pwd" })`. |
-| **Will the changes affect other pages?** | No. The graphics state is added to the resources of the page you edit. To affect all pages, repeat the process for each page or add the dictionary to the *document‑level* resources. |
-| **Is there a performance impact?** | Adding a single graphics state is negligible. Large PDFs with many pages may need a loop, but the operation remains O(number of pages). |
+| **Does this work with encrypted PDFs?** | The document must be opened with the correct password. Use `new Document(inputPath, "pwd")`. |
+| **Will the changes affect other pages?** | No. The graphics state is added to the resources of the page you edit. To affect all pages, repeat the process for each page. |
 
 ## Pro tips
 
-* **Reuse graphics states:** If you need the same transparency on multiple pages, add the dictionary to the *document* resources (`doc.Resources`) and reference it from each page. This reduces file size.
-* **Blend modes:** Experiment with other `BM` values like `Multiply`, `Screen`, or `Overlay` for creative effects. Not all viewers support every blend mode, so test with your target audience.
 * **Testing:** Always compare the original and modified PDFs side‑by‑side. Use a diff tool that can render PDFs (e.g., `DiffPDF`) to verify that only the intended changes occurred.
 
 ## Next steps
