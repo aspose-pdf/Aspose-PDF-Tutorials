@@ -270,7 +270,6 @@ PDF updated successfully – opacity set and blend mode changed.
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [كيفية تغيير الشفافية في PDF باستخدام Aspose.PDF – دليل كامل](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-change-opacity-in-pdf-with-aspose-pdf-complete-guide/)
-- [كيفية تغيير الشفافية في PDF باستخدام Aspose.Pdf لـ .NET](/pdf/english/net/images-graphics/how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
 - [كيفية تغيير شفافية PDF باستخدام Aspose.Pdf في C#](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-using-aspose-pdf-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

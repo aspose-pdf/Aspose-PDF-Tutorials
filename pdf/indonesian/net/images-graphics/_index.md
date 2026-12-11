@@ -139,8 +139,6 @@ Pelajari cara menggambar persegi panjang dalam dokumen PDF menggunakan Aspose.PD
 Pelajari cara menyempurnakan dokumen PDF Anda dengan membuat persegi panjang dengan transparansi alfa menggunakan Aspose.PDF untuk .NET. Ikuti panduan langkah demi langkah ini.
 
 
-### [Cara Mengubah Opasitas dalam PDF dengan Aspose.Pdf untuk .NET](./how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
-Pelajari cara mengubah tingkat transparansi elemen dalam PDF menggunakan Aspose.Pdf untuk .NET.
 
 ### [Cara mengubah transparansi PDF dengan Aspose.PDF di C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 Pelajari cara mengubah tingkat transparansi elemen PDF menggunakan Aspose.PDF untuk .NET dengan contoh kode C#.

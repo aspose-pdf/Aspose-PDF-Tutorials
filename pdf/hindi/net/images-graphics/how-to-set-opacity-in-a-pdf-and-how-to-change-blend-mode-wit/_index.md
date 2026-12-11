@@ -271,7 +271,6 @@ PDF updated successfully – opacity set and blend mode changed.
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच का अन्वेषण करने में मदद करती हैं।
 
 - [Aspose.PDF के साथ PDF में अपारदर्शिता कैसे बदलें – पूर्ण गाइड](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-change-opacity-in-pdf-with-aspose-pdf-complete-guide/)
-- [Aspose.Pdf for .NET के साथ PDF में अपारदर्शिता कैसे बदलें](/pdf/english/net/images-graphics/how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
 - [C# में Aspose.Pdf का उपयोग करके PDF ट्रांसपेरेंसी कैसे बदलें](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-using-aspose-pdf-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

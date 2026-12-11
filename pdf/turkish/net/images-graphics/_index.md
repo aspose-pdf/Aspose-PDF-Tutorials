@@ -192,7 +192,6 @@ Aspose.PDF for .NET kullanarak PDF'lere görüntü bindirme, maske ekleme ve oto
 ### [C# ile Aspose.Pdf kullanarak PDF grafik durumunu oluşturma: Adım Adım Kılavuz](./how-to-create-pdf-graphics-state-in-c-with-aspose-pdf/)
 
 ### [.NET için Aspose.PDF ile Grafik Durumunu PDF'ye Ekleyin ve Şeffaflığı Kontrol Edin](./how-to-add-graphics-state-pdf-and-control-transparency-with/)
-### [Aspose.PDF ile PDF'de Opaklığı Değiştirme: Adım Adım Kılavuz](./how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
 
 ### [Aspose.PDF ile Özel ExtGState PDF Ekleme: Adım Adım Kılavuz](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Aspose.PDF for .NET kullanarak PDF'lerde özel ExtGState nesneleri ekleyerek şeffaflık ve karışım modlarını kontrol etmeyi öğrenin.
