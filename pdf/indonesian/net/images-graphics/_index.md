@@ -140,8 +140,6 @@ Pelajari cara menggambar persegi panjang dalam dokumen PDF menggunakan Aspose.PD
 ### [Cara Membuat Persegi Panjang Transparan dalam PDF Menggunakan Aspose.PDF untuk .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Pelajari cara menyempurnakan dokumen PDF Anda dengan membuat persegi panjang dengan transparansi alfa menggunakan Aspose.PDF untuk .NET. Ikuti panduan langkah demi langkah ini.
 
-### [Cara Menambahkan Transparansi ke PDF dan Menggambar Persegi Panjang pada PDF dengan Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Pelajari cara menambahkan efek transparansi dan menggambar persegi panjang pada PDF menggunakan Aspose.PDF untuk .NET.
 
 ### [Cara Mengubah Opasitas dalam PDF dengan Aspose.Pdf untuk .NET](./how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
 Pelajari cara mengubah tingkat transparansi elemen dalam PDF menggunakan Aspose.Pdf untuk .NET.

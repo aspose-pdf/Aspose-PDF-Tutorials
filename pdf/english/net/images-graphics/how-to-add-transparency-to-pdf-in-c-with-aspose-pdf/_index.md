@@ -249,7 +249,6 @@ The following tutorials cover closely related topics that build on the technique
 
 - [How to add graphics state PDF and control transparency with Aspose.PDF](/net/images-graphics/how-to-add-graphics-state-pdf-and-control-transparency-with/)
 - [How to set opacity in a PDF and how to change blend mode with Aspose.Pdf](/net/images-graphics/how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
-- [How to add transparency to PDF and draw a rectangle on PDF with Aspose.PDF](/net/images-graphics/how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

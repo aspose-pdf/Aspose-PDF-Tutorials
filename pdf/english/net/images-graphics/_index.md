@@ -141,8 +141,6 @@ Learn how to add image stamps to your PDF headers with Aspose.PDF for .NET, enha
 Learn how to add shapes to PDF documents using Aspose.PDF for .NET with C# in this step-by-step guide.
 
 ### [How to Convert PDF Pages to PNG Images Using Aspose.PDF for .NET]({{< relref "convert-pdf-page-to-png-aspose-dotnet" >}})
-### [How to add transparency to PDF and draw a rectangle on PDF with Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Learn how to add transparency and draw rectangles in PDFs using Aspose.PDF for .NET.
 ### [How to add transparency to PDF files using Aspose.PDF for .NET](./how-to-add-transparency-to-pdf-files-using-aspose-pdf-for-ne/)
 Learn how to apply transparency effects to PDF files using Aspose.PDF for .NET.
 
