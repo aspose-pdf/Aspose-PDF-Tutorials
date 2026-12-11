@@ -29,7 +29,6 @@ pdfDocument.Save("output.pdf");
 ## Available Tutorials
 
 
-### [How to set transparency in a PDF with Aspose.Pdf C#](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
 
 
 

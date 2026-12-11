@@ -271,8 +271,6 @@
 Узнайте, как с помощью GraphicsAbsorber извлекать векторные графические элементы из PDF‑документов, используя Aspose.Pdf для .NET.
 ### [Добавление пользовательского ExtGState в PDF с помощью Aspose.PDF – пошаговое руководство](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Узнайте, как создавать и применять пользовательские ExtGState объекты для управления прозрачностью и режимами наложения в PDF с помощью Aspose.PDF для .NET.
-### [Как установить прозрачность в PDF с помощью Aspose.PDF в C# – пошаговое руководство](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-Узнайте, как установить прозрачность в PDF‑документах с помощью Aspose.PDF в C# с подробными примерами кода.
 ### [Добавление графического состояния PDF с помощью Aspose.PDF в C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 
 ## Дополнительные ресурсы
