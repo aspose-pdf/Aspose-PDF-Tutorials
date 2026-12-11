@@ -62,7 +62,6 @@ La risorsa include tutorial sulla programmazione con funzionalità di gestione d
 | [Come leggere un documento Word ed estrarre una pagina specifica da Word – Guida C#](./how-to-read-word-document-and-extract-specific-page-from-wor/) | Scopri come leggere un documento Word ed estrarre una pagina specifica usando Aspose.Words per .NET in C#. |
 | [Apri file PDF C# – Come riparare un PDF corrotto in pochi minuti](./open-pdf-file-c-how-to-repair-a-corrupted-pdf-in-minutes/) | Scopri come aprire e riparare rapidamente un PDF corrotto con Aspose.PDF per .NET in C#. |  
 | [Come riparare i file PDF – Guida passo‑passo usando Aspose.Pdf](./how-to-repair-pdf-files-step-by-step-guide-using-aspose-pdf/) | Scopri come riparare i file PDF danneggiati con Aspose.Pdf in questa guida passo‑passo. |
-| [Aggiungi pagina vuota in documento Word con C# – Guida completa](./add-blank-page-in-word-document-with-c-complete-guide/) | Scopri come aggiungere una pagina vuota a un documento Word usando C# con questa guida passo passo. |
 | [Come creare un dizionario PDF vuoto con Aspose.PDF in C#](./how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/) | Scopri come creare un dizionario PDF vuoto utilizzando Aspose.PDF per .NET in C#. |
 | [Come creare un dizionario PDF vuoto e modificare le risorse PDF con Aspose.PDF in C#](./how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/) | Scopri come creare un dizionario PDF vuoto e modificare le risorse di un PDF usando Aspose.PDF per .NET in C#. |
 
