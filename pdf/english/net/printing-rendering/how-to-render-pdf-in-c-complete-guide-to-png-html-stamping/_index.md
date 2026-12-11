@@ -28,13 +28,13 @@ url: /net/printing-rendering/how-to-render-pdf-in-c-complete-guide-to-png-html-s
 
 # How to Render PDF in C# – Complete Guide to PNG, HTML & Stamping
 
-Ever wondered **how to render PDF** in a .NET application without losing a single glyph? Maybe you tried a quick `PdfRenderer` only to see missing characters, or you need a crisp PNG for a thumbnail but the output looks jagged. In my experience, the right combination of rendering options and font handling makes the difference between a broken preview and a pixel‑perfect image.  
+Maybe you tried a quick `PdfRenderer` only to see missing characters, or you need a crisp PNG for a thumbnail but the output looks jagged. In my experience, the right combination of rendering options and font handling makes the difference between a broken preview and a pixel‑perfect image.  
 
 In this tutorial we’ll walk through three real‑world scenarios with Aspose.PDF for .NET: rendering a PDF page to PNG while analyzing fonts, adding a `TextStamp` that automatically resizes its font, and saving a PDF as HTML using the font’s CMap table. By the end you’ll be able to **render PDF to PNG**, **convert PDF page PNG**, **export PDF page image**, and even **save PDF as HTML** without a hitch.
 
 ## Prerequisites
 
-- .NET 6.0 or later (the code works on .NET Framework 4.6+ as well)
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - Aspose.PDF for .NET NuGet package (`Install-Package Aspose.PDF`)
 - A PDF file with complex fonts (e.g., `complexFonts.pdf`) for the rendering demo
 - Basic familiarity with C# and Visual Studio (or any IDE you prefer)
@@ -115,8 +115,13 @@ var autoFitStamp = new TextStamp("Important notice")
     Width = 300,   // Desired stamp width in points
     Height = 150,  // Desired stamp height in points
     // Optional styling
-    Background = new BackgroundInfo(Color.Yellow),
-    TextState = new TextState { FontSize = 48, Font = FontRepository.FindFont("Arial") }
+    Background = true, // Place the stamp behind page content
+    TextState = 
+    { 
+        FontSize = 48, 
+        Font = FontRepository.FindFont("Arial"),
+        BackgroundColor = Color.Yellow // Stamp background color
+    }
 };
 
 // 2️⃣ Load the PDF you want to stamp
@@ -143,7 +148,7 @@ using (var pdfToStamp = new Document("YOUR_DIRECTORY/input.pdf"))
 
 ### Why bother with the CMap table?
 
-When you convert a PDF to HTML, preserving Unicode mapping is crucial for searchable text. The CMap‑based strategy forces Aspose to prioritize the font’s internal character map, which often yields more accurate text extraction than a generic encoding.
+When you convert a PDF to HTML, preserving Unicode mapping is crucial for searchable text.
 
 ### Step‑by‑step implementation
 
@@ -162,7 +167,7 @@ var htmlOptions = new HtmlSaveOptions
     // Optional: split each page into a separate HTML file
     SplitIntoPages = true,
     // Optional: embed CSS for better styling
-    EmbedCss = true
+    PartsEmbeddingMode = HtmlSaveOptions.PartsEmbeddingModes.EmbedAllIntoHtml
 };
 
 // 2️⃣ Load the PDF you wish to convert
@@ -173,12 +178,14 @@ using (var pdfForHtml = new Document("YOUR_DIRECTORY/sample.pdf"))
 }
 ```
 
-**What you’ll get:** A folder (if `SplitIntoPages` is true) containing `cmapHtml.html` and associated resources. Open the HTML in a browser and you’ll notice selectable, searchable text that matches the original PDF almost perfectly.
+**What you’ll get:** A folder (if `SplitIntoPages` is true) containing `cmapHtml.html` and associated resources.
 
 #### Tips for a clean HTML export
 
-- **Images vs. vectors:** Set `RasterImagesSavingMode` to `RasterImagesSavingMode.AsEmbeddedPartsOfPng` if you prefer PNGs over JPEGs for sharper graphics.
-- **Large PDFs:** Use `HtmlSaveOptions.PageSavingMode = HtmlSaveOptions.HtmlPageSavingModes.SplitIntoPages` to keep each page lightweight.
+- To omit images from the HTML output, set  
+  `htmlOptions.RasterImagesSavingMode = HtmlSaveOptions.RasterImagesSavingModes.DontSave;`.
+- To embed only CSS without other resources, set  
+  `htmlOptions.PartsEmbeddingMode = HtmlSaveOptions.PartsEmbeddingModes.EmbedCssOnly;`.
 
 ---
 
@@ -221,8 +228,13 @@ namespace AsposePdfDemo
                 WordWrapMode = TextFormattingOptions.WordWrapMode.ByWords,
                 Width = 300,
                 Height = 150,
-                Background = new BackgroundInfo(Color.Yellow),
-                TextState = new TextState { FontSize = 48, Font = FontRepository.FindFont("Arial") }
+                Background = true,
+                TextState = 
+                { 
+                    FontSize = 48, 
+                    Font = FontRepository.FindFont("Arial"),
+                    BackgroundColor = Color.Yellow
+                }
             };
             using (var pdfToStamp = new Document("YOUR_DIRECTORY/input.pdf"))
             {
@@ -238,7 +250,8 @@ namespace AsposePdfDemo
             {
                 FontEncodingStrategy = HtmlSaveOptions.FontEncodingRules.DecreaseToUnicodePriorityLevel,
                 SplitIntoPages = true,
-                EmbedCss = true
+                PartsEmbeddingMode = HtmlSaveOptions.PartsEmbeddingModes.EmbedAllIntoHtml,
+                RasterImagesSavingMode = HtmlSaveOptions.RasterImagesSavingModes.AsEmbeddedPartsOfPngPageBackground
             };
             using (var pdfForHtml = new Document("YOUR_DIRECTORY/sample.pdf"))
             {
@@ -263,12 +276,19 @@ Run the program, and you’ll find:
 ## ## Frequently Asked Questions (FAQ)
 
 **Q: Does `AnalyzeFonts` increase rendering time?**  
-A: Slightly, because Aspose scans each font stream. The trade‑off is usually worth it for complex PDFs where missing glyphs are unacceptable.
+The trade‑off is usually worth it for complex PDFs where missing glyphs are unacceptable.
 
 **Q: Can I render multiple pages in a loop?**  
 A: Absolutely. Just iterate over `sourcePdf.Pages` and call `pngDevice.Process(page, $"page{page.Number}.png")`. Remember to dispose of each `Document` if you open them separately.
 
-**Q: What if
+**Q: What if the stamp background should be visible behind the page content?**  
+A: Set `autoFitStamp.Background = true;` and optionally define `autoFitStamp.TextState.BackgroundColor` for a colored backdrop.
+
+**Q: How do I prevent images from being saved at all?**  
+A: Use `htmlOptions.RasterImagesSavingMode = HtmlSaveOptions.RasterImagesSavingModes.DontSave;` to omit images from the HTML output.
+
+**Q: Is there a way to embed only CSS without other resources?**  
+A: Yes. Set `htmlOptions.PartsEmbeddingMode = HtmlSaveOptions.PartsEmbeddingModes.EmbedCssOnly;`.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
