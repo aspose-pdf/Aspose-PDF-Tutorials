@@ -238,7 +238,6 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [How to Add Text Box PDF – Create PDF Form Field & Save Edited PDF Document](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 - [Create PDF Document with Aspose – Add Text Box Field](/pdf/english/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
-- [Set PDF opacity and change blend mode using Aspose.Pdf for .NET](/pdf/english/net/images-graphics/how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

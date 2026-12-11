@@ -182,8 +182,6 @@ Aspose.Pdf를 활용해 PDF에 그래픽 상태를 적용하고 관리하는 방
 ### [C#에서 Aspose.Pdf를 사용하여 그래픽 상태 PDF 추가](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 C#에서 Aspose.Pdf를 사용하여 그래픽 상태를 PDF에 추가하는 방법을 단계별로 안내합니다.
 
-### [Aspose.Pdf를 사용하여 PDF에 불투명도 설정 및 블렌드 모드 변경 방법](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
-Aspose.Pdf를 활용해 PDF의 불투명도와 블렌드 모드를 제어하는 단계별 가이드.
 
 ## 추가 자료
 

@@ -226,7 +226,6 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 - [Hogyan adjunk hozzá szövegdoboz PDF-et – PDF űrlapmező létrehozása és a szerkesztett PDF dokumentum mentése](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 - [PDF dokumentum létrehozása Aspose-szal – Szövegdoboz mező hozzáadása](/pdf/english/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
-- [PDF átlátszóság beállítása és keverési mód módosítása Aspose.Pdf for .NET használatával](/pdf/english/net/images-graphics/how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

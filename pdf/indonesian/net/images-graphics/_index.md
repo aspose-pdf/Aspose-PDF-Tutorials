@@ -161,8 +161,6 @@ Pelajari cara menyempurnakan dokumen PDF Anda dengan membuat persegi panjang den
 
 ### [Cara Mengatur Transparansi dalam PDF menggunakan Aspose.Pdf](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 
-### [Cara Mengatur Opasitas dalam PDF dan Mengubah Mode Campuran dengan Aspose.Pdf](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
-Pelajari cara mengatur opasitas elemen PDF dan mengubah mode campuran menggunakan Aspose.Pdf dalam C#.
 
 
 ## Sumber Daya Tambahan

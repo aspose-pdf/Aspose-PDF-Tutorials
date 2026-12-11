@@ -211,8 +211,6 @@
 ### [เพิ่ม ExtGState ที่กำหนดเองใน PDF ด้วย Aspose.PDF – คู่มือขั้นตอนโดยละเอียด](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 เรียนรู้วิธีการเพิ่ม ExtGState ที่กำหนดเองใน PDF ด้วย Aspose.PDF ผ่านคู่มือขั้นตอนโดยละเอียด
 
-### [วิธีตั้งค่าความทึบแสงใน PDF และวิธีเปลี่ยนโหมดผสมด้วย Aspose.Pdf](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
-เรียนรู้วิธีกำหนดความทึบแสงและเปลี่ยนโหมดผสมของวัตถุใน PDF ด้วย Aspose.Pdf
 
 
 

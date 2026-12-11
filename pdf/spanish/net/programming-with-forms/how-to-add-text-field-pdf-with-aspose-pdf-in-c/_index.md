@@ -228,7 +228,6 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 
 - [Cómo añadir un cuadro de texto PDF – crear un campo de formulario PDF y guardar el documento PDF editado](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 - [Crear documento PDF con Aspose – añadir campo de cuadro de texto](/pdf/english/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
-- [Establecer opacidad del PDF y cambiar el modo de fusión usando Aspose.Pdf para .NET](/pdf/english/net/images-graphics/how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

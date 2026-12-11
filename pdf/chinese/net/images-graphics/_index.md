@@ -78,8 +78,6 @@ Aspose.PDF Net 代码教程
 了解如何在 PDF 中设置整体或特定对象的不透明度，以实现视觉效果。
 ### [使用 Aspose.PDF for .NET 添加图形状态 PDF](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 
-### [如何在 PDF 中设置不透明度并使用 Aspose.Pdf 更改混合模式](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
-了解如何在 PDF 中调整不透明度并更改混合模式，实现高级视觉效果。
 
 ### [使用 Aspose.PDF for .NET 实现高效的 PDF 图像识别](./master-image-identification-aspose-pdf-net/)
 学习如何使用 Aspose.PDF for .NET 识别 PDF 中的灰度和 RGB 图像。本教程涵盖安装、图像提取和性能技巧。

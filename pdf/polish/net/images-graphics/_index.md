@@ -59,8 +59,6 @@ Dowiedz się, jak dodawać kształty do dokumentów PDF przy użyciu Aspose.PDF 
 ### [Ustaw przezroczystość PDF w C# przy użyciu Aspose.PDF – kompletny przewodnik](./set-pdf-opacity-in-c-with-aspose-pdf-complete-guide/)
 Dowiedz się, jak ustawić przezroczystość w dokumentach PDF przy użyciu Aspose.PDF w C#.
 
-### [Jak ustawić przezroczystość w PDF i jak zmienić tryb mieszania przy użyciu Aspose.Pdf](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
-Dowiedz się, jak ustawić przezroczystość i zmienić tryb mieszania w pliku PDF przy użyciu Aspose.Pdf.
 
 ### [Efektywna identyfikacja obrazów PDF z Aspose.PDF dla .NET](./master-image-identification-aspose-pdf-net/)
 Dowiedz się, jak identyfikować obrazy w skali szarości i RGB w plikach PDF za pomocą Aspose.PDF dla .NET. Ten samouczek obejmuje instalację, ekstrakcję obrazu i wskazówki dotyczące wydajności.

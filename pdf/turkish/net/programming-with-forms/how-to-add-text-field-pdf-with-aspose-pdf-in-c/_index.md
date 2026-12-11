@@ -235,7 +235,6 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [PDF'ye Metin Kutusu Ekleme – PDF Form Alanı Oluştur ve Düzenlenmiş PDF Belgesini Kaydet](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 - [Aspose ile PDF Belgesi Oluştur – Metin Kutusu Alanı Ekle](/pdf/english/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
-- [Aspose.Pdf for .NET kullanarak PDF opakitesini ayarlama ve karıştırma modunu değiştirme](/pdf/english/net/images-graphics/how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
