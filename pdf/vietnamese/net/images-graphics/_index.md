@@ -61,8 +61,6 @@ Tìm hiểu cách thêm hình dạng vào PDF bằng Aspose.PDF trong C# qua hư
 ### [Cách thêm trạng thái đồ họa PDF và kiểm soát độ trong suốt với Aspose.PDF](./how-to-add-graphics-state-pdf-and-control-transparency-with/)
 Hướng dẫn cách thêm trạng thái đồ họa và điều chỉnh độ trong suốt trong PDF bằng Aspose.PDF cho .NET.
 
-### [Đặt độ trong suốt PDF trong C# với Aspose.PDF – hướng dẫn đầy đủ](./set-pdf-opacity-in-c-with-aspose-pdf-complete-guide/)
-Hướng dẫn chi tiết cách thiết lập độ trong suốt cho tài liệu PDF bằng C# và Aspose.PDF.
 
 ### [Cách thay đổi độ trong suốt trong PDF bằng Aspose.PDF cho .NET](./how-to-change-opacity-in-a-pdf-withaspose-pdf-for-net/)
 Tìm hiểu cách thay đổi độ trong suốt của các phần tử trong tài liệu PDF bằng Aspose.PDF cho .NET.

@@ -66,8 +66,6 @@ Apprenez à dessiner un rectangle dans un PDF en C# avec Aspose.PDF .NET grâce 
 
 ### [Comment ajouter une forme à un PDF avec Aspose.PDF en C# – Guide étape par étape](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Apprenez à insérer et personnaliser des formes vectorielles dans vos documents PDF en C# avec Aspose.PDF grâce à ce guide détaillé.
-### [Définir l'opacité d'un PDF en C# avec Aspose.PDF – guide complet](./set-pdf-opacity-in-c-with-aspose-pdf-complete-guide/)
-Apprenez à ajuster l'opacité des pages PDF en C# avec Aspose.PDF grâce à ce guide complet pas à pas.
 
 ### [Comment ajouter un rectangle à un PDF en C# avec Aspose.Pdf](./how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/)
 Apprenez à ajouter un rectangle à un PDF en C# en utilisant Aspose.Pdf avec ce guide étape par étape.
