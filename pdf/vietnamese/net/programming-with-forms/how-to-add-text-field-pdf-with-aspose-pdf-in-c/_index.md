@@ -236,7 +236,6 @@ Dưới đây là một chương trình tự chứa mà bạn có thể sao ché
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Add Text Box PDF – Create PDF Form Field & Save Edited PDF Document](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 - [Create PDF Document with Aspose – Add Text Box Field](/pdf/english/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

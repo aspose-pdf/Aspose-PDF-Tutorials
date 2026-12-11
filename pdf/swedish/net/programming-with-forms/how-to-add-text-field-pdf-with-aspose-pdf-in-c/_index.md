@@ -226,7 +226,6 @@ Nedan är ett fristående program som du kan kopiera, klistra in och köra. Just
 
 Följande handledningar täcker närbesläktade ämnen som bygger på de tekniker som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man lägger till textruta PDF – Skapa PDF-formulärfält & spara redigerat PDF-dokument](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 - [Skapa PDF-dokument med Aspose – Lägg till textruta-fält](/pdf/english/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

@@ -301,7 +301,6 @@ class Program
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Add Text Box PDF – Create PDF Form Field & Save Edited PDF Document](/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 - [Create PDF Document with Aspose – Add Text Box Field](/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

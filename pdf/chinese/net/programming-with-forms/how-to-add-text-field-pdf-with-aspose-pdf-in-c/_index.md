@@ -234,7 +234,6 @@ Console.WriteLine($"Modified PDF saved to {outputPath}");
 
 以下教程与本指南紧密相关，帮助您进一步掌握相关 API 功能并探索在项目中的替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [如何添加文本框 PDF – 创建 PDF 表单字段并保存编辑后的 PDF 文档](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 - [使用 Aspose 创建 PDF 文档 – 添加文本框字段](/pdf/english/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

@@ -226,7 +226,6 @@ A continuación tienes un programa autónomo que puedes copiar, pegar y ejecutar
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo añadir un cuadro de texto PDF – crear un campo de formulario PDF y guardar el documento PDF editado](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 - [Crear documento PDF con Aspose – añadir campo de cuadro de texto](/pdf/english/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

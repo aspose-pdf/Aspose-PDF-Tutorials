@@ -65,7 +65,6 @@ Aspose.PDF for .NETの「フォームを使ったプログラミング」チュ�
 | [Aspose.PDF を使用して C# でテキストフィールドを PDF に追加する方法](./how-to-add-text-field-pdf-with-aspose-pdf-in-c/) |  |
 | [Aspose で PDF を作成 – コレクションにフィールドを追加](./how-to-create-pdf-with-aspose-add-field-to-collection/) Aspose.PDF for .NET を使用して、PDF のフィールドコレクションに新しいフィールドを追加する方法をステップバイステップで解説します。 |  
 
-| [テキストボックス PDF の追加方法 – PDF フォームフィールドの作成と編集済み PDF ドキュメントの保存](./how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/) Aspose.PDF for .NET を使用して PDF にテキストボックス フィールドを作成し、編集した PDF を保存する方法をステップバイステップで解説します。 |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

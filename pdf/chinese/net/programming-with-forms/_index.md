@@ -57,7 +57,6 @@ Aspose.PDF for .NET“表单编程”教程是开发人员创建和操作交互�
 | [创建 PDF 文档 C# – 多页表单分步指南](./create-pdf-document-c-step-by-step-guide-to-multi-page-forms/) 通过本分步指南学习如何使用 Aspose.PDF for .NET 在 C# 中创建包含多页的交互式 PDF 表单。|  
 | [向 PDF 表单添加文本框 – 完整 C# 指南](./add-text-box-to-pdf-form-complete-c-guide/) 通过本分步指南学习如何使用 Aspose.PDF for .NET 在 PDF 表单中添加文本框，提供完整的 C# 示例。|  
 | [如何使用 Aspose 创建 PDF – 将字段添加到集合](./how-to-create-pdf-with-aspose-add-field-to-collection/) 通过本分步指南学习如何使用 Aspose.PDF for .NET 将字段添加到 PDF 集合，实现动态表单构建。|  
-| [如何添加文本框 PDF – 创建 PDF 表单字段并保存编辑后的 PDF 文档](./how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/) 通过本分步指南学习如何使用 Aspose.PDF for .NET 在 PDF 中添加文本框、创建表单字段并保存编辑后的文档。|  
 | [如何使用 Aspose.PDF 在 C# 中添加文本字段 PDF](./how-to-add-text-field-pdf-with-aspose-pdf-in-c/) 通过本分步指南学习如何在 C# 项目中使用 Aspose.PDF 添加文本字段到 PDF 文档。|
 
 {{< /blocks/products/pf/tutorial-page-section >}}

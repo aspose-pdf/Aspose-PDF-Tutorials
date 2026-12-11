@@ -233,7 +233,6 @@ Aşağıda, kopyalayıp yapıştırıp çalıştırabileceğiniz bağımsız bir
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [PDF'ye Metin Kutusu Ekleme – PDF Form Alanı Oluştur ve Düzenlenmiş PDF Belgesini Kaydet](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 - [Aspose ile PDF Belgesi Oluştur – Metin Kutusu Alanı Ekle](/pdf/english/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
