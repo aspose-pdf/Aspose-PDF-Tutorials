@@ -81,7 +81,7 @@ Validating a PDF document against the PDF/A-1a standard ensures archival complia
 ### Step 1: Load Your Document
 Load your PDF using Aspose.PDF:
 ```csharp
-string dataDir = RunExamples.GetDataDir_AsposePdf_WorkingDocuments();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 Document pdfDocument = new Document(dataDir + "ValidatePDFAStandard.pdf");
 ```
 
