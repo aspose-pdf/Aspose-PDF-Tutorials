@@ -64,7 +64,6 @@
 تعلم خطوات سريعة لتقليل حجم ملفات PDF باستخدام C# و Aspose.PDF وتحسين الأداء.
 
 
-### [كيفية تحسين PDF باستخدام Aspose.PDF في C#](./how-to-optimize-pdf-using-aspose-pdf-in-c/)
 
 ## موارد إضافية
 

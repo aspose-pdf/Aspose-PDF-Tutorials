@@ -64,8 +64,6 @@ Rychlý návod, jak pomocí Aspose.PDF komprimovat PDF soubory a snížit jejich
 Naučte se, jak rychle zmenšit velikost PDF souboru pomocí Aspose.PDF pro .NET v C#.
 
 
-### [Jak optimalizovat PDF pomocí Aspose.PDF v C#](./how-to-optimize-pdf-using-aspose-pdf-in-c/)
-Naučte se, jak optimalizovat PDF soubory pomocí Aspose.PDF v C# pro menší velikost a vyšší výkon.
 
 ## Další zdroje
 
