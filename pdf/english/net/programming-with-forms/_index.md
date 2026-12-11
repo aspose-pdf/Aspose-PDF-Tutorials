@@ -77,7 +77,6 @@ pdf.Save("SampleForm.pdf");
 | [Create PDF with Pages and Text Box Fields – Full C# Guide]({{< relref "create-pdf-with-pages-and-text-box-fields-full-c-guide" >}}) | Learn how to create a PDF with multiple pages and add text box fields using Aspose.PDF for .NET in this comprehensive C# guide. |  
 | [Create PDF Document C# – Step‑by‑Step Guide to Multi‑Page Forms]({{< relref "create-pdf-document-c-step-by-step-guide-to-multi-page-forms" >}}) | Learn how to create multi‑page PDF forms in C# using Aspose.PDF for .NET with this step‑by‑step guide. |
 | [Create Multi Page Form in C# with Aspose.Pdf – Step‑by‑Step Guide]({{< relref "create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui" >}}) | Learn how to create a multi‑page form in C# using Aspose.PDF with this step‑by‑step guide. |
-| [Create PDF Textbox Field – Step‑by‑Step Guide]({{< relref "create-pdf-textbox-field-step-by-step-guide" >}}) | Learn how to create a textbox field in a PDF using Aspose.PDF for .NET in this step‑by‑step guide. |  
 
 
 
