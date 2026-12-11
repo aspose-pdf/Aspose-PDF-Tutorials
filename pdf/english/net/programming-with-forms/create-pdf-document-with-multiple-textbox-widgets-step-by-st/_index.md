@@ -35,7 +35,7 @@ We’ll cover everything you need to know: from initializing the document to sav
 
 ## What You’ll Need
 
-- **Aspose.Pdf for .NET** (any recent version; the API used here works with 23.x and later).  
+- **Aspose.Pdf for .NET** (any recent version; the API used here works with the latest version).  
 - A .NET development environment (Visual Studio, Rider, or even VS Code with the C# extension).  
 - Basic familiarity with C# syntax—no deep PDF knowledge required.
 
@@ -54,74 +54,56 @@ public class MultiWidgetExample
     public static void Main()
     {
         // Step 1: Create a new PDF document (the canvas)
-        using (var pdfDocument = new Document())
-        {
-            // Step 2: Add a blank page pdf to the document
-            var pdfPage = pdfDocument.Pages.Add();
+        var pdfDocument = new Document();
 
-            // The rest of the steps follow...
+        // Step 2: Add a blank page pdf to the document
+        var pdfPage = pdfDocument.Pages.Add();
+
+        // The rest of the steps follow...
 ```
 
-*Why this matters:* The `Document` class represents the whole file. Without a page, there’s nowhere to place form fields, so the blank page pdf is the foundation of any form you’ll build.
+*Why this matters:* The `Document` class represents the whole file, and a page is needed to place form fields.
 
-## Step 2: Create PDF Form Field – Define a TextBox that Can Hold Multiple Widgets
+## Step 2: Create PDF Form Field – Define a TextBox that Can Appear Multiple Times
 
-Now we create the actual **create pdf form field**. Aspose calls it `TextBoxField`. Setting `MultipleWidgets = true` tells the engine that this field can appear more than once.
+Now we create the actual **create pdf form field**. Aspose calls it `TextBoxField`.
 
 ```csharp
-            // Step 3: Create a TextBox field that supports multiple widgets
+            // Step 3: Create a TextBox field (first widget)
             var multiWidgetTextBox = new TextBoxField(
                 pdfPage,
                 new Rectangle(50, 700, 250, 730)); // position on the first page
-            multiWidgetTextBox.MultipleWidgets = true;   // enable multiple widgets
             multiWidgetTextBox.Value = "First widget";
-```
 
-*Pro tip:* The rectangle coordinates are expressed in points (1 pt = 1/72 in). Adjust them to fit your layout; the example puts the box near the top‑left corner.
+            // Add the first widget to the form
+            pdfDocument.Form.Add(multiWidgetTextBox, "MultiTB", 1);
 
-## Step 3: Add the First Widget to the Form
+            // Step 4: Change the rectangle for the second widget
+            multiWidgetTextBox.Rect = new Rectangle(300, 700, 500, 730); // new position
 
-With the field defined, we attach it to the document’s form collection. This is the **how to add textbox pdf** step for the primary widget.
-
-```csharp
-            // Step 4: Add the TextBox field to the form (first widget)
+            // Add the second widget to the form (same field name)
             pdfDocument.Form.Add(multiWidgetTextBox, "MultiTB", 1);
 ```
 
-The third argument (`1`) is the widget index—starting at 1 because we already have a widget on the page we created in the previous step.
-
-## Step 4: Attach a Second Widget Programmatically – The Real Power of Multiple Widgets
-
-If you ever wondered **how to create pdf form** elements that repeat, this is where the magic happens. We instantiate a `WidgetAnnotation` and add it to the field’s `Widgets` collection.
-
-```csharp
-            // Step 5: Create and attach a second widget programmatically
-            var secondWidget = new WidgetAnnotation(
-                new Rectangle(300, 700, 500, 730)); // position on the same page
-            multiWidgetTextBox.Widgets.Add(secondWidget);
-```
-
-*Why add a second widget?* Users might need to fill the same value in two places—think of a “Customer Name” field that appears at the top of a form and again in a signature block. By sharing the same field name (`MultiTB`), any change in one spot updates the other automatically.
+Adjust them to fit your layout; the example puts the boxes side by side on the same page.
 
 ## Step 5: Save the PDF – Verify Both Widgets Appear
 
-Finally, we write the document to disk. The file will contain two synchronized textbox widgets.
+Finally, we write the document to disk.
 
 ```csharp
-            // Step 6: Save the PDF with both widgets
+            // Step 5: Save the PDF with both widgets
             pdfDocument.Save("multiWidget.pdf");
         }
     }
 }
 ```
 
-When you open `multiWidget.pdf` in Adobe Acrobat, Foxit, or even a browser PDF viewer, you’ll see two text boxes side by side. Typing into one updates the other instantly—proof that we’ve successfully **how to add textbox pdf** with multiple widgets.
+When you open `multiWidget.pdf` in a PDF viewer, you’ll see the two text boxes.
 
 ### Expected Result
 
 - A single‑page PDF named `multiWidget.pdf`.  
-- Two textbox widgets labeled “First widget”.  
-- Both boxes share the same field name, so they mirror each other’s content.
 
 ![Create PDF document with multiple textbox widgets](https://example.com/images/multi-widget.png "Create PDF document example")
 
@@ -131,21 +113,17 @@ When you open `multiWidget.pdf` in Adobe Acrobat, Foxit, or even a browser PDF v
 
 ### Can I place widgets on different pages?
 
-Absolutely. Just create a new `Page` object for the second widget and use its coordinates. The field will still be linked because the name (`"MultiTB"`) stays the same.
+Absolutely. Just create a new `Page` object for the second widget and use its coordinates.
 
 ```csharp
 var secondPage = pdfDocument.Pages.Add();
-var thirdWidget = new WidgetAnnotation(new Rectangle(50, 700, 250, 730));
-multiWidgetTextBox.Widgets.Add(thirdWidget);
+multiWidgetTextBox.Rect = new Rectangle(50, 700, 250, 730);
+pdfDocument.Form.Add(multiWidgetTextBox, "MultiTB", 2);
 ```
-
-### What if I need a different default value for each widget?
-
-The `Value` property applies to the whole field, not individual widgets. If you need distinct defaults, you’ll have to create separate fields instead of using `MultipleWidgets`.
 
 ### Does this work with PDF/A or PDF/UA compliance?
 
-Yes, but you may need to set additional document properties (e.g., `pdfDocument.ConvertToPdfA()`) after adding the form fields. The widget linkage remains unchanged.
+Yes, but you may need to set additional document properties (e.g., `pdfDocument.Convert(new PdfFormatConversionOptions(PdfFormat.PDF_A_1B))`) after adding the form fields.
 
 ## Full Working Example (Copy‑Paste Ready)
 
@@ -162,39 +140,38 @@ namespace AsposePdfMultiWidget
         static void Main(string[] args)
         {
             // Create a new PDF document
-            using (var pdfDocument = new Document())
-            {
-                // Add a blank page pdf
-                var pdfPage = pdfDocument.Pages.Add();
+            var pdfDocument = new Document();
 
-                // Create a TextBox field that can contain multiple widgets
-                var multiWidgetTextBox = new TextBoxField(
-                    pdfPage,
-                    new Rectangle(50, 700, 250, 730));
-                multiWidgetTextBox.MultipleWidgets = true;   // enable multiple widgets
-                multiWidgetTextBox.Value = "First widget";
+            // Add a blank page pdf
+            var pdfPage = pdfDocument.Pages.Add();
 
-                // Add the TextBox field to the form (first widget)
-                pdfDocument.Form.Add(multiWidgetTextBox, "MultiTB", 1);
+            // Create a TextBox field (first widget)
+            var multiWidgetTextBox = new TextBoxField(
+                pdfPage,
+                new Rectangle(50, 700, 250, 730));
+            multiWidgetTextBox.Value = "First widget";
 
-                // Create and attach a second widget programmatically
-                var secondWidget = new WidgetAnnotation(
-                    new Rectangle(300, 700, 500, 730));
-                multiWidgetTextBox.Widgets.Add(secondWidget);
+            // Add the first widget
+            pdfDocument.Form.Add(multiWidgetTextBox, "MultiTB", 1);
 
-                // Save the PDF with both widgets
-                pdfDocument.Save("multiWidget.pdf");
-            }
+            // Define the second widget location
+            multiWidgetTextBox.Rect = new Rectangle(300, 700, 500, 730);
+
+            // Add the second widget
+            pdfDocument.Form.Add(multiWidgetTextBox, "MultiTB", 1);
+
+            // Save the PDF with both widgets
+            pdfDocument.Save("multiWidget.pdf");
         }
     }
 }
 ```
 
-Run the program and open `multiWidget.pdf`. You’ll see two synchronized text boxes—exactly what you wanted when you asked **how to create pdf form** with multiple entries.
+Run the program and open `multiWidget.pdf`.
 
 ## Recap & Next Steps
 
-We’ve just walked through how to **create pdf document**, add a **blank page pdf**, define a **create pdf form field**, and finally answer **how to add textbox pdf** widgets that share data. The core idea is that a single field name can be rendered multiple times, giving you flexible form layouts without extra coding.
+We’ve just walked through how to **create pdf document**, add a **blank page pdf**, define a **create pdf form field**, and finally answer **how to add textbox pdf** widgets that share data.
 
 Want to go further? Try these ideas:
 
