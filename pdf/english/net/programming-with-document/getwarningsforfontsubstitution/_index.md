@@ -17,7 +17,7 @@ url: /net/programming-with-document/getwarningsforfontsubstitution/
 
 ## Introduction
 
-In the world of document processing, ensuring that your PDFs look exactly as intended is crucial. Have you ever opened a PDF only to find that the fonts are all wrong? This can happen when the original fonts used in the document aren't available on the system where the PDF is being viewed. Fortunately, Aspose.PDF for .NET provides a robust solution to detect font substitution warnings, allowing you to maintain the integrity of your documents. In this guide, we’ll walk through the steps to set up font substitution detection in your PDF documents using Aspose.PDF for .NET.
+In the world of document processing, ensuring that your PDFs look exactly as intended is crucial. Have you ever opened a PDF only to find that the fonts are all wrong? This can happen when the original fonts used in the document aren't available on the system where the PDF is being viewed. In this guide, we’ll walk through the steps to set up font substitution detection in your PDF documents using Aspose.PDF for .NET.
 
 ## Prerequisites
 
@@ -51,6 +51,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
+using Aspose.Pdf;
 ```
 
 Now that you have everything set up, let’s break down the process of detecting font substitution warnings into manageable steps.
@@ -90,9 +91,10 @@ This line connects the event to your custom method, which we’ll define next.
 You need to create a method that will handle the font substitution warnings. This method will be called whenever a font substitution occurs.
 
 ```csharp
-private void OnFontSubstitution(object sender, Document.FontSubstitutionEventArgs e)
+using Aspose.Pdf.Text;
+private void OnFontSubstitution(Font oldFont, Font newFont)
 {
-    Console.WriteLine("Font substitution: {0} => {1}", e.OriginalFontName, e.SubstitutedFontName);
+    Console.WriteLine($"Font substitution: {oldFont.FontName} => {newFont.FontName}");
 }
 ```
 
