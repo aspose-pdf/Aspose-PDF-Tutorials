@@ -144,8 +144,6 @@ Un tutorial de código para Aspose.PDF Net
 Aprenda a extraer imágenes de páginas específicas de un PDF de forma eficiente con Aspose.PDF para .NET. Esta guía incluye consejos de configuración, implementación y rendimiento.
 ### [Cómo extraer información de páginas PDF y renderizar imágenes con Aspose.PDF para .NET (Guía 2023)](./extract-pdf-info-render-images-aspose-dotnet/)
 Aprenda a extraer las dimensiones de página y renderizar imágenes de archivos PDF con Aspose.PDF para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas.
-### [Cómo validar PDF y añadir un rectángulo – Guía completa](./how-to-validate-pdf-and-add-rectangle-complete-guide/)
-Aprenda a validar la integridad de un PDF y a dibujar un rectángulo usando Aspose.PDF para .NET en C#.
 ### [Dominar la colocación de imágenes en archivos PDF con Aspose.PDF para .NET](./optimize-image-placement-aspose-pdf-net/)
 Aprenda a optimizar la ubicación de imágenes en documentos PDF con Aspose.PDF para .NET. Mejore la calidad y la eficiencia de sus documentos con guías prácticas.
 ### [Cómo optimizar imágenes PDF con Aspose.PDF para .NET](./optimize-pdf-images-aspose-dotnet/)
