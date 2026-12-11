@@ -53,8 +53,6 @@ Leer hoe u lettertypen uit uw PDF-bestanden verwijdert met Aspose.PDF voor .NET.
 ### [Hoe PDF te optimaliseren in C#: lege pagina toevoegen, HTML exporteren, ondertekenen](./how-to-optimize-pdf-in-c-add-blank-page-export-html-sign/)
 Leer hoe u in C# een lege pagina toevoegt, PDF exporteert naar HTML en digitale handtekeningen toepast.
 
-### [Hoe PDF te comprimeren met Aspose – Snelle C#-gids](./how-to-compress-pdf-with-aspose-quick-c-guide/)
-Leer in een paar stappen hoe u PDF-bestanden comprimeert met Aspose.PDF in C# voor kleinere bestandsgrootte en snellere prestaties.
 
 ### [PDF-afbeeldingen optimaliseren – PDF-bestandsgrootte verkleinen met C#](./optimize-pdf-images-reduce-pdf-file-size-with-c/)
 Leer hoe u PDF-afbeeldingen kunt optimaliseren en de bestandsgrootte kunt verkleinen met C# en Aspose.PDF.
