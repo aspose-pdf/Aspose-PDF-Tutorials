@@ -30,12 +30,12 @@ Before we get started, let’s make sure you have everything set up and ready to
 
 ## Import Packages
 
-First things first, you need to import the necessary namespaces into your project. The following using directives are essential for working with Aspose.PDF for .NET:
+First things first, you need to import the necessary namespaces into your project. 
 
 ```csharp
 using System.IO;
 using Aspose.Pdf;
-using  Aspose.Pdf.Forms;
+using Aspose.Pdf.Forms;
 using System;
 ```
 
@@ -56,39 +56,39 @@ Document pdf = new Document(dataDir + "DetermineRequiredField.pdf");
 - `Document pdf = new Document(...)`: This initializes a new instance of the `Document` class by loading the specified PDF file.
 - `dataDir`: Replace `"YOUR DOCUMENT DIRECTORY"` with the actual directory path where your PDF file is located.
 
-## Step 2: Instantiate the Form Object
+## Step 2: Access the Form Object
 
-Next, we need to create an instance of the `Form` object, which is part of the `Aspose.Pdf.Facades` namespace. The `Form` object provides access to the form fields within the PDF, allowing us to check their properties, including whether they are required or not.
+The `Document` class provides a `Form` property that gives you access to the AcroForm of the PDF. This object allows you to work with the fields inside the form.
 
 ```csharp
-// Instantiate Form object
-Aspose.Pdf.Facades.Form pdfForm = new Aspose.Pdf.Facades.Form(pdf);
+// Get the Form object from the document
+Form pdfForm = pdf.Form;
 ```
 
-- The `Form` object is initialized with the PDF file loaded in step 1.
+- `pdf.Form` returns the `Form` instance associated with the loaded PDF.
 - This object will allow us to interact with the fields within the form.
 
 ## Step 3: Loop Through Each Field in the Form
 
-Once we have the form object, the next step is to loop through all the fields in the PDF form. This will allow us to check each field and determine whether it is marked as required.
+Now we iterate over all fields in the form and check the `Required` property of each field. If the property is `true`, the field is marked as required.
 
 ```csharp
 // Iterate through each field inside PDF form
-foreach (Field field in pdf.Form.Fields)
+foreach (Field field in pdfForm.Fields)
 {
-    // Determine if the field is marked as required or not
-    bool isRequired = pdfForm.IsRequiredField(field.FullName);
+    // Determine if the field is marked as required
+    bool isRequired = field.Required;
     
     // Print whether the field is required
     if (isRequired)
     {
-        Console.WriteLine("The field named " + field.FullName + " is required");
+        Console.WriteLine($"The field named {field.FullName} is required");
     }
 }
 ```
 
-- `foreach (Field field in pdf.Form.Fields)`: This loop goes through every field in the form.
-- `pdfForm.IsRequiredField(field.FullName)`: This method checks if the current field is marked as required. It returns a boolean value (`true` if the field is required, `false` otherwise).
+- `foreach (Field field in pdfForm.Fields)`: This loop goes through every field in the form.
+- `field.Required`: Returns `true` if the field is required, otherwise `false`.
 - `Console.WriteLine(...)`: If the field is required, the field’s name is printed to the console.
 
 ## Conclusion
@@ -102,15 +102,6 @@ A required field is a field that must be filled out before a form can be submitt
 
 ### Can I modify whether a field is required using Aspose.PDF for .NET?
 Yes, Aspose.PDF allows you to modify form fields, including marking fields as required or not required.
-
-### Does this code work with all types of PDF forms?
-Yes, this approach works with both AcroForms and XFA forms.
-
-### What happens if my PDF doesn’t have any required fields?
-The code will simply run without printing anything since there are no required fields to display.
-
-### Can I determine if a field is required without loading the entire PDF?
-No, you must load the PDF into memory to access and analyze its fields using Aspose.PDF for .NET.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
