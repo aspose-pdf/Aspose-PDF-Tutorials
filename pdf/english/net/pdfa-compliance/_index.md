@@ -31,8 +31,6 @@ A code tutorial for Aspose.PDF for .NET
 ### [Convert PDF to PDF/A Using Aspose.PDF for .NET: A Step‑By‑Step Guide for Compliance]({{< relref "convert-pdf-to-pdfa-aspose-dotnet-guide" >}})
 Learn how to convert regular PDFs into PDF/A-1b compliant documents with Aspose.PDF for .NET. Ensure archival quality and compliance through this detailed, step‑by‑step guide.
 
-### [Convert PDF to PDF/A in C# – Step‑by‑Step Guide](/net/pdfa-compliance/convert-pdf-to-pdf-a-in-c-step-by-step-guide/)
-Learn how to convert PDFs to PDF/A format using C# and Aspose.PDF for .NET with a clear, step‑by‑step tutorial.
 
 ### [Convert PDF to PDF/A-3B with Aspose.PDF for .NET]({{< relref "convert-pdf-to-pdfa-3b-aspose-net" >}})
 A code tutorial for Aspose.PDF for .NET

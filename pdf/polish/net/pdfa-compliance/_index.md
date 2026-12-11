@@ -39,8 +39,6 @@ Dowiedz się, jak sprawdzić zgodność PDF/A-1a przy użyciu Aspose.PDF dla .NE
 ### [Walidacja PDF/A przy użyciu Aspose.PDF dla .NET w C#](./master-pdfa-validation-aspose-pdf-net/)
 Dowiedz się, jak weryfikować dokumenty PDF pod kątem standardów PDF/A przy użyciu Aspose.PDF .NET. Zapewnij zgodność i zwiększ niezawodność dokumentów dzięki naszemu przewodnikowi krok po kroku.
 
-### [Konwersja PDF do PDF/A w C# – przewodnik krok po kroku](./convert-pdf-to-pdf-a-in-c-step-by-step-guide/)
-Dowiedz się, jak w prosty sposób konwertować pliki PDF do formatu PDF/A przy użyciu C# i Aspose.PDF .NET.
 
 ### [Jak utworzyć PDF/A w C# – Przewodnik Aspose krok po kroku](./how-to-create-pdf-a-in-c-step-by-step-aspose-guide/)
 Dowiedz się, jak w C# utworzyć dokument PDF/A, korzystając z Aspose.PDF .NET w prostym przewodniku krok po kroku.
