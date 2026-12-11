@@ -42,23 +42,22 @@ Imagine you’re processing invoices nightly, and one rogue PDF crashes your bat
 
 ### Prerequisites
 
-- .NET 6.0 or later (the code works with .NET Framework 4.5+ as well).
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - Basic familiarity with C# and Visual Studio or any preferred IDE.
 - Access to the NuGet package **Aspose.Pdf** (free trial or licensed version).
 
-> **Pro tip:** If you’re on a tight budget, grab a 30‑day evaluation key from Aspose’s website – it’s perfect for testing the repair flow.
 
 ## Step 1: Install the Aspose.Pdf NuGet Package
 
 Before we can **repair pdf** files, we need the library that knows how to read and fix PDF internals.
 
 ```bash
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
 Or, if you’re using Visual Studio’s UI, right‑click the project → *Manage NuGet Packages* → search for *Aspose.Pdf* and click **Install**.
 
-> **Why this matters:** Aspose.Pdf ships with a built‑in structural analyzer. When you call `Repair()`, the library parses the PDF’s cross‑reference table, fixes missing objects, and rebuilds the trailer. Without the package, you’d have to reinvent a lot of low‑level PDF logic.
+> **Why this matters:** Without the package, you’d have to reinvent a lot of low‑level PDF logic.
 
 ## Step 2: Open the Corrupted PDF Document
 
@@ -76,11 +75,10 @@ using (var document = new Document(sourcePath))
     // The document is now loaded, even if it has structural issues.
 ```
 
-> **What’s happening?** The constructor attempts a full parse but gracefully skips unreadable objects, leaving placeholders that the `Repair()` method will later address.
 
 ## Step 3: Repair the Document
 
-The heart of the solution lives here. Calling `Repair()` triggers a deep scan that rebuilds the PDF’s internal tables and removes orphaned streams.
+The heart of the solution lives here. The `Repair()` method attempts to fix structural issues in the PDF.
 
 ```csharp
     // Step 3: Repair the document to fix structural issues
@@ -89,18 +87,7 @@ The heart of the solution lives here. Calling `Repair()` triggers a deep scan th
 
 ### Why `Repair()` Works
 
-- **Cross‑reference reconstruction:** Corrupted PDFs often have broken XRef tables. `Repair()` rebuilds them, ensuring each object has a correct offset.
-- **Object stream cleanup:** Some PDFs store objects in compressed streams that become unreadable. The method extracts and rewrites them.
-- **Trailer correction:** The trailer dictionary holds critical metadata; a damaged trailer can prevent any viewer from opening the file. `Repair()` regenerates a valid trailer.
-
-If you’re curious, you can enable Aspose’s logging to see a detailed report of what was fixed:
-
-```csharp
-    // Optional: capture a repair log for debugging
-    var log = new MemoryStream();
-    document.Save(log, SaveFormat.Pdf);
-    Console.WriteLine("Repair log size: " + log.Length);
-```
+The `Repair()` method attempts to fix structural issues in the PDF.
 
 ## Step 4: Save the Repaired PDF
 
@@ -119,14 +106,19 @@ Console.WriteLine("PDF repaired and saved to: " + outputPath);
 Open `repaired.pdf` in any viewer (Adobe Reader, Edge, or even a browser). If the document loads without errors, you’ve successfully **fix broken pdf**. For an automated check, you could attempt to extract the text:
 
 ```csharp
+using Aspose.Pdf.Text;
 using (var repaired = new Document(outputPath))
 {
-    string text = repaired.Pages[1].ExtractText();
-    Console.WriteLine("First 100 characters of repaired PDF: " + text.Substring(0, 100));
+    // Extract text from the first page
+    var absorber = new TextAbsorber();
+    repaired.Pages[1].Accept(absorber);
+    string text = absorber.Text;
+    Console.WriteLine("First 100 characters of repaired PDF: " + 
+        (text.Length > 100 ? text.Substring(0, 100) : text));
 }
 ```
 
-If `ExtractText()` returns meaningful content, the repair was effective.
+If the extracted text contains meaningful content, the repair was effective.
 
 ## Step 5: Batch‑Processing Multiple Files (Optional)
 
@@ -157,15 +149,6 @@ foreach (var file in Directory.GetFiles(folder, "*.pdf"))
 
 ## Common Questions & Gotchas
 
-- **Can I repair password‑protected PDFs?**  
-  No. `Repair()` works only on unencrypted files. Remove the password first using `Document.Decrypt()` if you have the credentials.
-
-- **What if the file size shrinks dramatically after repair?**  
-  That usually means large unused streams were stripped away—a good sign that the PDF is now leaner.
-
-- **Is `Repair()` safe for PDFs with digital signatures?**  
-  The repair process may invalidate signatures because the underlying data changes. If you need to preserve signatures, consider a different approach (e.g., incremental updates).
-
 - **Does this method also **convert corrupted pdf** to other formats?**  
   Not directly, but once repaired you can call `document.Save("output.docx", SaveFormat.DocX)` or any other format supported by Aspose.Pdf.
 
@@ -177,6 +160,7 @@ Below is the complete program you can drop into a console app and run immediatel
 using System;
 using System.IO;
 using Aspose.Pdf;
+using Aspose.Pdf.Text;
 
 class PdfRepairDemo
 {
@@ -201,7 +185,9 @@ class PdfRepairDemo
         // Quick verification – extract some text
         using (var repaired = new Document(outputPath))
         {
-            string preview = repaired.Pages[1].ExtractText();
+            var absorber = new TextAbsorber();
+            repaired.Pages[1].Accept(absorber);
+            string preview = absorber.Text;
             Console.WriteLine("Preview of repaired PDF (first 200 chars):");
             Console.WriteLine(preview.Length > 200 ? preview.Substring(0, 200) + "…" : preview);
         }
@@ -217,7 +203,7 @@ Run the program, open `repaired.pdf`, and you should see a perfectly readable do
 
 ## Conclusion
 
-We’ve covered **how to repair pdf** files with Aspose.Pdf, from installing the package to batch‑processing dozens of documents. By invoking `document.Repair()` you can **fix broken pdf**, **convert corrupted pdf** into a usable version, and even lay the groundwork for further transformations such as **aspose pdf repair** to Word or images.  
+We’ve covered **how to repair pdf** files with Aspose.Pdf, from installing the package to batch‑processing dozens of documents.
 
 Take this knowledge, experiment with larger batches, and integrate the routine into your existing document‑processing pipeline. Next up you might explore **repair corrupted pdf** for scanned images, or combine this with OCR to extract searchable text. The possibilities are endless—happy coding!
 
