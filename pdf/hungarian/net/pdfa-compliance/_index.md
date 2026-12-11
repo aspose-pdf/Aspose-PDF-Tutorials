@@ -25,8 +25,6 @@ Tanulja meg, hogyan konvertálhat hagyományos PDF-fájlokat PDF/A-1b kompatibil
 
 ### [PDF konvertálása PDF/A formátumba C#-ban – Lépésről lépésre útmutató](./convert-pdf-to-pdf-a-in-c-step-by-step-guide/)
 Tanulja meg, hogyan konvertálhat PDF-fájlokat PDF/A formátumba C#-ban az Aspose.PDF .NET segítségével, lépésről lépésre útmutatóval.
-### [PDF konvertálása PDF/A formátumba C#‑ban – Teljes lépésről‑lépésre útmutató](./convert-pdf-to-pdf-a-in-c-complete-step-by-step-guide/)
-Tanulja meg, hogyan konvertálhat PDF fájlokat PDF/A kompatibilis formátumba C#‑ban az Aspose.PDF .NET segítségével, részletes lépésről‑lépésre útmutatóval.
 ### [Hogyan hozzunk létre PDF/A-t C#-ban – PDF konvertálása PDF/A formátumba egyszerűen](./how-to-create-pdf-a-in-c-convert-pdf-to-pdf-a-easily/)
 Ismerje meg, hogyan konvertálhatja a PDF-fájlokat PDF/A formátumba C# és az Aspose.PDF .NET segítségével egyszerűen.
 
