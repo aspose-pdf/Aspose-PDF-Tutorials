@@ -64,8 +64,6 @@ Master the art of converting SVG files to PDFs with precision and efficiency usi
 ### [Unembed fonts in pDFs using Aspose.PDF for .NET&#58; reduce file size and improve performance](./optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 Learn how to unembed fonts from your PDF files using Aspose.PDF for .NET. Optimize PDF performance, reduce file size, and improve load times with this step-by-step guide.
 
-### [Create optimized PDF – compress PDF images with lossless jPEG](./create-optimized-pdf-compress-pdf-images-with-lossless-jpeg/)
-Learn how to compress PDF images using lossless JPEG with Aspose.PDF for .NET, reducing file size while preserving image quality.
 
 ### [How to Optimize PDF in C# Add Blank Page, Export HTML, Sign](./how-to-optimize-pdf-in-c-add-blank-page-export-html-sign/)
 Learn to add blank pages, export PDFs to HTML, and apply digital signatures using Aspose.PDF for .NET in C#.

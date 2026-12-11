@@ -55,8 +55,6 @@ Erfahren Sie, wie Sie PDFs mit Aspose.PDF in C# komprimieren, um Dateigröße zu
 ### [Aspose PDF Bildkomprimierung in C# – PDF-Größe schnell reduzieren](./aspose-pdf-image-compression-in-c-reduce-pdf-size-quickly/)
 Erfahren Sie, wie Sie mit Aspose.PDF in C# Bilder komprimieren und die PDF-Dateigröße rasch verringern.
 
-### [Optimiertes PDF erstellen – PDF-Bilder mit verlustfreiem JPEG komprimieren](./create-optimized-pdf-compress-pdf-images-with-lossless-jpeg/)
-Erfahren Sie, wie Sie PDF-Bilder mit verlustfreiem JPEG komprimieren, um die Dateigröße zu reduzieren und die Qualität beizubehalten.
 
 ### [Wie man PDF in C# optimiert: Leere Seite hinzufügen, HTML exportieren, signieren](./how-to-optimize-pdf-in-c-add-blank-page-export-html-sign/)
 Erfahren Sie, wie Sie PDFs in C# optimieren, indem Sie leere Seiten hinzufügen, HTML exportieren und digitale Signaturen anwenden.
