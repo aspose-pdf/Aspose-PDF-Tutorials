@@ -243,7 +243,6 @@ class AddTransparencyDemo
 
 - [Aspose.PDF でグラフィックスステート PDF を追加し、透明度を制御する方法](/pdf/english/net/images-graphics/how-to-add-graphics-state-pdf-and-control-transparency-with/)
 - [PDF の不透明度を設定し、Aspose.Pdf でブレンドモードを変更する方法](/pdf/hongkong/net/images-graphics/how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
-- [Aspose.PDF で PDF に透明度を追加し、矩形を描画する方法](/pdf/english/net/images-graphics/how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

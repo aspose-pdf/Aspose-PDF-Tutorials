@@ -65,8 +65,6 @@
 
 ### [استخراج وتحويل مناطق PDF إلى صور باستخدام Aspose.PDF](./extract-convert-pdf-regions-aspose-net/)
 ### [كيفية تعيين الشفافية في ملفات PDF باستخدام Aspose.Pdf C# – دليل خطوة بخطوة](./how-to-set-transparency-in-a-pdf-with-aspose-pdf-c/)
-### [كيفية إضافة الشفافية إلى PDF ورسم مستطيل على PDF باستخدام Aspose.PDF](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-تعرّف على كيفية إضافة شفافية إلى ملفات PDF ورسم مستطيل باستخدام Aspose.PDF في C# خطوة بخطوة.
 
 ### [كيفية حذف الصور من ملفات PDF باستخدام Aspose.PDF لـ .NET - دليل كامل](./delete-images-aspose-pdf-net/)
 تعرّف على كيفية حذف الصور بكفاءة من ملفات PDF باستخدام Aspose.PDF لـ .NET. يغطي هذا الدليل الإعداد، وأمثلة التعليمات البرمجية، وأفضل الممارسات.

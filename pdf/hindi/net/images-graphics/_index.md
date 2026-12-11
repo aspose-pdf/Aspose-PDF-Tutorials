@@ -77,8 +77,6 @@ C# कोड के साथ PDF में विभिन्न आकृत�
 ### [C# में Aspose.PDF का उपयोग करके PDF में पारदर्शिता कैसे जोड़ें](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 C# में Aspose.PDF का उपयोग करके PDF में पारदर्शिता जोड़ने की विस्तृत गाइड।
 
-### [PDF में पारदर्शिता जोड़ें और आयत बनाएं: Aspose.PDF के साथ चरण-दर-चरण मार्गदर्शिका](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
-Aspose.PDF का उपयोग करके PDF में पारदर्शिता लागू करें और आयत आकृति बनाएं। C# कोड उदाहरण के साथ सीखें।
 
 ### [Aspose.Pdf का उपयोग करके PDF में पारदर्शिता कैसे सेट करें](./how-to-set-transparency-in-a-pdf-using-aspose-pdf/)
 Aspose.Pdf का उपयोग करके PDF में पारदर्शिता सेट करने की चरण‑दर‑गाइड।

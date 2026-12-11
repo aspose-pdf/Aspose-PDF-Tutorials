@@ -60,7 +60,6 @@ Aspose.PDF Net için bir kod öğreticisi
 ### [Aspose.PDF .NET Kullanarak Kenar Vurgulu PDF'ler Oluşturun: Geliştiriciler İçin Kapsamlı Bir Kılavuz](./create-pdf-borders-highlight-aspose-pdf-net/)
 Aspose.PDF .NET kullanarak paragrafları çıkarıp vurgulayarak görsel olarak çekici PDF belgeleri oluşturmayı öğrenin. Özel kenarlıklarla belgenizin okunabilirliğini artırın.
 
-### [Aspose.PDF .NET ile PDF'ye Şeffaflık Ekleme ve Dikdörtgen Çizme: Adım Adım Kılavuz](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 
 ### [C# ile Aspose PDF Kullanarak PDF'ye Şeffaflık Ekleme – Adım Adım Kılavuz](./add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Aspose PDF for .NET ile PDF belgelerine şeffaflık eklemeyi, C# kod örnekleriyle adım adım öğrenin.
