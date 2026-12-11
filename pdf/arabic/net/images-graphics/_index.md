@@ -20,7 +20,6 @@
 ### [How to change PDF transparency with Aspose.PDF in C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 
 
-### [How to add transparency to PDF in C# with Aspose.PDF](./how-to-add-transparency-to-pdf-in-c-with-aspose-pdf/)
 
 
 ### [إضافة طوابع الصور إلى ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](./add-image-stamp-to-pdf-aspose-dotnet/)

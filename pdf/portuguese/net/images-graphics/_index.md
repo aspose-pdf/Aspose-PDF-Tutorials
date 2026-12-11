@@ -224,7 +224,6 @@ Aprenda a criar e aplicar um ExtGState personalizado em PDFs usando Aspose.PDF p
 
 ### [How to add transparency to PDF with Aspose.Pdf – a step by step guide](./add-transparency-to-pdf-with-aspose-pdf-step-by-step-guide/)
 
-### [How to add transparency to PDF in C# with Aspose.PDF](./how-to-add-transparency-to-pdf-in-c-with-aspose-pdf/)
 
 
 ### [How to change opacity in a PDF with Aspose.PDF for .NET](./how-to-change-opacity-in-a-pdf-with-aspose-pdf-for-net/)
