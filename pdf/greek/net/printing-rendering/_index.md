@@ -58,8 +58,6 @@
 
 ### [Μετατροπή PDF για εκτύπωση με το Aspose.PDF – οδηγός βήμα προς βήμα](./convert-pdf-for-printing-with-aspose-pdf-step-by-step-guide/)
 
-### [Μετατροπή PDF σε PDF/X‑1A και προσθήκη προσαρμοσμένου προφίλ ICC σε C#](./convert-pdf-to-pdf-x-1a-and-add-a-custom-icc-profile-in-c/)
-Μάθετε πώς να μετατρέψετε ένα PDF σε μορφή PDF/X‑1A και να ενσωματώσετε προσαρμοσμένο προφίλ ICC χρησιμοποιώντας C# και Aspose.PDF.
 
 ## Πρόσθετοι Πόροι
 

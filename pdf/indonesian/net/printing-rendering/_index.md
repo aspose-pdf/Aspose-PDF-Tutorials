@@ -59,8 +59,6 @@ Pelajari cara mengonversi halaman PDF menjadi gambar PNG menggunakan Aspose.PDF 
 ### [Konversi PDF untuk pencetakan dengan Aspose.PDF – panduan langkah demi langkah](./convert-pdf-for-printing-with-aspose-pdf-step-by-step-guide/)
 Pelajari cara mengonversi PDF menjadi format yang optimal untuk pencetakan menggunakan Aspose.PDF dengan contoh kode C#.
 
-### [Konversi PDF ke PDF/X‑1A dan tambahkan profil ICC khusus dalam C#](./convert-pdf-to-pdf-x-1a-and-add-a-custom-icc-profile-in-c/)
-Pelajari cara mengonversi PDF ke standar PDF/X‑1A dan menambahkan profil ICC khusus menggunakan Aspose.PDF untuk .NET dengan contoh kode C#.
 
 ## Sumber Daya Tambahan
 

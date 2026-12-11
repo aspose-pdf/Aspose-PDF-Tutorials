@@ -59,8 +59,6 @@ Naučte se, jak pomocí Aspose.PDF pro .NET v jazyce C# převést PDF soubory na
 ### [Převod PDF pro tisk s Aspose.PDF – krok za krokem](./convert-pdf-for-printing-with-aspose-pdf-step-by-step-guide/)
 Naučte se, jak převést PDF dokumenty pro optimální tisk pomocí Aspose.PDF v .NET s podrobnými ukázkami kódu.
 
-### [Převést PDF na PDF/X‑1A a přidat vlastní ICC profil v C#](./convert-pdf-to-pdf-x-1a-and-add-a-custom-icc-profile-in-c/)
-Naučte se, jak převést PDF dokument na formát PDF/X‑1A a přidat vlastní ICC profil pomocí Aspose.PDF pro .NET v C#.
 
 ## Další zdroje
 

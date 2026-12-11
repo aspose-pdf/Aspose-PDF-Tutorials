@@ -58,7 +58,6 @@ Hướng dẫn chi tiết cách sử dụng Aspose.PDF cho .NET để chuyển �
 
 ### [Chuyển đổi PDF để in với Aspose.PDF – hướng dẫn từng bước](./convert-pdf-for-printing-with-aspose-pdf-step-by-step-guide/)
 
-### [Chuyển đổi PDF sang PDF/X‑1A và thêm hồ sơ ICC tùy chỉnh trong C#](./convert-pdf-to-pdf-x-1a-and-add-a-custom-icc-profile-in-c/)
 
 ## Tài nguyên bổ sung
 

@@ -68,7 +68,6 @@ Learn how to convert PDF pages to PNG images using Aspose.PDF for .NET with C# c
 
 ### [Convert PDF for Printing with Aspose.PDF – Step‑By‑Step Guide]({{< relref "./convert-pdf-for-printing-with-aspose-pdf-step-by-step-guide" >}})
 
-### [Convert PDF to PDF/X‑1A and Add a Custom ICC Profile in C#]({{< relref "./convert-pdf-to-pdf-x-1a-and-add-a-custom-icc-profile-in-c" >}})
 
 ## Additional Resources
 

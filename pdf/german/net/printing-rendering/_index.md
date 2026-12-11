@@ -59,8 +59,6 @@ Erfahren Sie, wie Sie PDF-Dokumente mit Aspose.PDF für .NET in PNG-Bilder konve
 ### [So konvertieren Sie PDF für den Druck mit Aspose.PDF – Schritt‑für‑Schritt‑Anleitung](./convert-pdf-for-printing-with-aspose-pdf-step-by-step-guide/)
 Erfahren Sie, wie Sie PDFs für den Druck optimieren und konvertieren, um optimale Druckergebnisse mit Aspose.PDF zu erzielen.
 
-### [PDF in PDF/X‑1A konvertieren und ein benutzerdefiniertes ICC‑Profil in C# hinzufügen](./convert-pdf-to-pdf-x-1a-and-add-a-custom-icc-profile-in-c/)
-Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDFs in das PDF/X‑1A‑Format konvertieren und ein benutzerdefiniertes ICC‑Profil einbetten.
 
 ## Weitere Ressourcen
 

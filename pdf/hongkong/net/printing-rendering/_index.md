@@ -59,8 +59,6 @@
 ### [使用 Aspose.PDF 轉換 PDF 以列印的逐步指南](./convert-pdf-for-printing-with-aspose-pdf-step-by-step-guide/)
 了解如何使用 Aspose.PDF 將 PDF 轉換為列印友好的格式，並透過程式碼實作完整的列印流程。
 
-### [將 PDF 轉換為 PDF/X‑1A 並在 C# 中加入自訂 ICC 色彩設定檔](./convert-pdf-to-pdf-x-1a-and-add-a-custom-icc-profile-in-c/)
-了解如何在 C# 使用 Aspose.PDF 轉換 PDF 為 PDF/X‑1A 並加入自訂 ICC 色彩設定檔。
 
 ## 其他資源
 

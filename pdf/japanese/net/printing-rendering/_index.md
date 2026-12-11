@@ -58,8 +58,6 @@ Aspose.PDF for .NET を使って PDF を PNG 画像に変換する手順とコ�
 
 ### [Aspose.PDF を使用して印刷用 PDF を変換する – ステップバイステップ ガイド](./convert-pdf-for-printing-with-aspose-pdf-step-by-step-guide/)
 
-### [C# で PDF を PDF/X‑1A に変換し、カスタム ICC プロファイルを追加する](./convert-pdf-to-pdf-x-1a-and-add-a-custom-icc-profile-in-c/)
-Aspose.PDF for .NET を使用して、C# で PDF を PDF/X‑1A 形式に変換し、カスタム ICC プロファイルを埋め込む方法を解説します。
 
 ## 追加リソース
 
