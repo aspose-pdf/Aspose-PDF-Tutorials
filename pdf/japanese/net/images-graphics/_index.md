@@ -45,7 +45,6 @@ Aspose.PDF for .NET を使用して、PDF ドキュメントに四角形を作�
 Aspose.PDF を使って PDF に四角形を描画し、位置やサイズ、塗りつぶしを設定する方法をステップバイステップで解説します。
 
 
-### [C# で PDF に四角形を追加する: ステップバイステップ ガイド](./add-rectangle-to-pdf-with-c-step-by-step-guide/)
 
 ### [C# で Aspose.Pdf を使用して PDF に四角形を追加する方法](./how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/)
 Aspose.PDF と C# を使って PDF に四角形を描画し、位置やサイズ、色を設定する手順を解説します。
