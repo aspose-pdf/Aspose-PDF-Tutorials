@@ -41,8 +41,6 @@ Aspose.PDF .NET kullanarak PDF belgelerini PDF/A standartlarına göre nasıl do
 ### [C# ile PDF'yi PDF/A'ya Dönüştür – Adım Adım Kılavuz](./convert-pdf-to-pdf-a-in-c-step-by-step-guide/)
 C# ve Aspose.PDF kullanarak PDF dosyalarını PDF/A standartlarına uygun şekilde dönüştürmeyi adım adım öğrenin.
 
-### [C# ile PDF/A Dosyası Oluşturma – Tam Dönüşüm Öğreticisi](./create-pdf-a-file-in-c-full-conversion-tutorial/)
-C# kullanarak PDF/A dosyası oluşturmayı ve tam dönüşüm sürecini adım adım öğrenin.
 ### [C# ile PDF/A Nasıl Oluşturulur – Adım Adım Aspose Kılavuzu](./how-to-create-pdf-a-in-c-step-by-step-aspose-guide/)
 Aspose.PDF for .NET kullanarak C# ile PDF/A uyumlu belgeler oluşturmayı adım adım öğrenin.
 ### [C# ile PDF'yi PDF/A'ya Dönüştür – Tam Adım Adım Kılavuz](./convert-pdf-to-pdf-a-in-c-complete-step-by-step-guide/)
