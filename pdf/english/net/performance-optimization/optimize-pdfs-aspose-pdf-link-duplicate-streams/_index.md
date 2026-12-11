@@ -70,16 +70,16 @@ Linking duplicate streams helps reduce the file size by merging identical data a
 #### Step 1: Load Your PDF Document
 Start by loading your existing PDF document into an instance of `Document`:
 ```csharp
-string dataDir = RunExamples.GetDataDir_AsposePdf_WorkingDocuments();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 Document pdfDocument = new Document(dataDir + "OptimizeDocument.pdf");
 ```
 
 #### Step 2: Configure Optimization Options
-Set the `LinkDuplicateStreams` property to true within a `Pdf.Optimization.OptimizationOptions` object:
+Set the `LinkDuplicateStreams` property to true within a `Aspose.Pdf.Optimization.OptimizationOptions` object:
 ```csharp
-var optimizeOptions = new Pdf.Optimization.OptimizationOptions
+var optimizeOptions = new Aspose.Pdf.Optimization.OptimizationOptions
 {
-    LinkDuplcateStreams = true
+    LinkDuplicateStreams = true
 };
 ```
 This configuration tells Aspose.PDF to identify and merge duplicate streams across the document.
@@ -129,10 +129,6 @@ You've now learned how to optimize PDFs by linking duplicate streams using Aspos
    - It's a method to reduce PDF file size by merging identical streams of data within a document.
 2. **Can I optimize images in my PDF using Aspose.PDF?**
    - Yes, explore additional `OptimizationOptions` for image compression and resolution reduction.
-3. **Does linking duplicate streams affect the visual quality of a PDF?**
-   - No, it only affects redundant data without altering visible content.
-4. **Can I use Aspose.PDF in any .NET project?**
-   - Yes, Aspose.PDF is compatible with various .NET environments and frameworks.
 5. **How do I handle errors during optimization?**
    - Ensure correct file paths and settings; consult the Aspose documentation for troubleshooting tips.
 
