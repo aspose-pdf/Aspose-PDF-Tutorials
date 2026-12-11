@@ -33,7 +33,6 @@ To work with Aspose.PDF, you need to import the necessary namespaces in your C# 
 
 ```csharp
 using Aspose.Pdf;
-using Aspose.Pdf.Outline;
 ```
 
 These namespaces will give you access to the classes and methods required to manipulate PDF documents and their bookmarks.
