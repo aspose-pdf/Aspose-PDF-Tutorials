@@ -54,8 +54,6 @@
 Узнайте, как с помощью Aspose.PDF отобразить PDF в C#, преобразовать его в PNG и HTML, а также добавить штампы к документу.
 ### [Как отобразить PDF в PNG в C# – пошаговое руководство](./how-to-render-pdf-as-png-in-c-step-by-step-guide/)
 Узнайте, как конвертировать PDF‑файлы в изображения PNG с помощью Aspose.PDF для .NET, используя C#.
-### [Конвертировать PDF для печати с помощью Aspose.PDF – пошаговое руководство](./convert-pdf-for-printing-with-aspose-pdf-step-by-step-guide/)
-Узнайте, как преобразовать PDF в формат, оптимизированный для печати, используя возможности Aspose.PDF в .NET.
 
 ### [Конвертировать PDF в PDF/X‑1A и добавить пользовательский ICC‑профиль в C#](./convert-pdf-to-pdf-x-1a-and-add-a-custom-icc-profile-in-c/)
 Узнайте, как конвертировать PDF в формат PDF/X‑1A и добавить пользовательский ICC‑профиль с помощью Aspose.PDF для .NET в C#.

@@ -56,8 +56,6 @@ Dowiedz się, jak renderować pliki PDF w C# do formatu PNG, HTML oraz jak dodaw
 ### [Jak renderować PDF jako PNG w C# – przewodnik krok po kroku](./how-to-render-pdf-as-png-in-c-step-by-step-guide/)
 Dowiedz się, jak przy użyciu Aspose.PDF .NET konwertować pliki PDF na obrazy PNG w języku C# krok po kroku.
 
-### [Konwertuj PDF do drukowania przy użyciu Aspose.PDF – przewodnik krok po kroku](./convert-pdf-for-printing-with-aspose-pdf-step-by-step-guide/)
-Dowiedz się, jak konwertować pliki PDF do formatu gotowego do drukowania przy użyciu Aspose.PDF.
 
 ### [Konwertuj PDF do PDF/X‑1A i dodaj niestandardowy profil ICC w C#](./convert-pdf-to-pdf-x-1a-and-add-a-custom-icc-profile-in-c/)
 Dowiedz się, jak konwertować pliki PDF do formatu PDF/X‑1A i dołączać własny profil ICC przy użyciu Aspose.PDF w C#.
