@@ -49,8 +49,6 @@ Aprenda a validar documentos PDF según los estándares PDF/A con Aspose.PDF .NE
 
 ### [Cómo crear PDF/A en C# – Guía paso a paso de Aspose](./how-to-create-pdf-a-in-c-step-by-step-aspose-guide/)
 Aprenda a generar documentos PDF/A en C# con Aspose paso a paso, con ejemplos de código claros y fáciles de seguir.
-### [Cómo crear PDF/A en C# – Convertir PDF a PDF/A fácilmente](./how-to-create-pdf-a-in-c-convert-pdf-to-pdf-a-easily/)
-Aprenda a generar documentos PDF/A en C# de forma sencilla, convirtiendo PDFs existentes con Aspose.PDF para .NET.
 ### [Cómo establecer ICC en Aspose PDF – Guía completa en C#](./how-to-set-icc-in-aspose-pdf-complete-c-guide/)
 Aprenda a configurar perfiles ICC en documentos PDF usando Aspose.PDF con C#, garantizando colores precisos y cumplimiento de estándares.
 

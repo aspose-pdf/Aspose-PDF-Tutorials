@@ -49,8 +49,6 @@
 ### [Конвертировать PDF в PDF/A на C# – Полное пошаговое руководство](./convert-pdf-to-pdf-a-in-c-complete-step-by-step-guide/)
 Узнайте, как преобразовать PDF в PDF/A с помощью C#, следуя полному пошаговому руководству.
 
-### [Как создать PDF/A в C# – легко конвертировать PDF в PDF/A](./how-to-create-pdf-a-in-c-convert-pdf-to-pdf-a-easily/)
-Узнайте, как быстро создать PDF/A из обычного PDF в C# с помощью Aspose.PDF .NET.
 
 ### [Aspose.PDF: сохранение в PDF/X‑4: пошаговое руководство](./aspose-pdf-save-as-pdfx4-step-by-step-guide/)
 Подробное руководство по сохранению PDF в формате PDF/X‑4 с помощью Aspose.PDF для .NET.

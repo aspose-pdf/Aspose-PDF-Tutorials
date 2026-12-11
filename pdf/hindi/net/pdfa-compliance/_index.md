@@ -49,8 +49,6 @@ Aspose.PDF .NET का उपयोग करके C# में PDF/A दस्
 ### [C# में PDF को PDF/A में परिवर्तित करें – पूर्ण चरण‑दर‑चरण गाइड](./convert-pdf-to-pdf-a-in-c-complete-step-by-step-guide/)
 Aspose.PDF .NET के साथ C# में PDF को PDF/A में बदलने की पूरी प्रक्रिया सीखें, जिसमें कोड उदाहरण और सर्वोत्तम प्रथाएँ शामिल हैं।
 
-### [C# में PDF/A कैसे बनाएं – PDF को आसानी से PDF/A में बदलें](./how-to-create-pdf-a-in-c-convert-pdf-to-pdf-a-easily/)
-Aspose.PDF .NET के साथ C# में PDF को सरलता से PDF/A में बदलने की चरण‑दर‑चरण मार्गदर्शिका।
 
 ### [Aspose PDF में ICC सेट करने का तरीका – पूर्ण C# गाइड](./how-to-set-icc-in-aspose-pdf-complete-c-guide/)
 Aspose.PDF .NET में ICC प्रोफ़ाइल सेट करने के लिए चरण‑दर‑चरण C# कोड उदाहरण और विस्तृत मार्गदर्शिका।
