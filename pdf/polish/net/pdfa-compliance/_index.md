@@ -44,8 +44,6 @@ Dowiedz się, jak weryfikować dokumenty PDF pod kątem standardów PDF/A przy u
 ### [Konwersja PDF do PDF/A w C# – przewodnik krok po kroku](./convert-pdf-to-pdf-a-in-c-step-by-step-guide/)
 Dowiedz się, jak w prosty sposób konwertować pliki PDF do formatu PDF/A przy użyciu C# i Aspose.PDF .NET.
 
-### [Utwórz plik PDF/A w C# – Pełny samouczek konwersji](./create-pdf-a-file-in-c-full-conversion-tutorial/)
-Kompletny przewodnik, jak w C# stworzyć plik PDF/A, konwertując istniejące PDF przy użyciu Aspose.PDF .NET.
 ### [Jak utworzyć PDF/A w C# – Przewodnik Aspose krok po kroku](./how-to-create-pdf-a-in-c-step-by-step-aspose-guide/)
 Dowiedz się, jak w C# utworzyć dokument PDF/A, korzystając z Aspose.PDF .NET w prostym przewodniku krok po kroku.
 ### [Konwertuj PDF do PDF/A w C# – Kompletny przewodnik krok po kroku](./convert-pdf-to-pdf-a-in-c-complete-step-by-step-guide/)

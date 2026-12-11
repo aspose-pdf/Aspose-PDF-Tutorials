@@ -47,8 +47,6 @@
 ### [Πώς να δημιουργήσετε PDF/A σε C# – Μετατρέψτε PDF σε PDF/A εύκολα](./how-to-create-pdf-a-in-c-convert-pdf-to-pdf-a-easily/)
 Μάθετε πώς να δημιουργήσετε PDF/A από C# με απλά βήματα, μετατρέποντας PDF σε PDF/A γρήγορα και αξιόπιστα.
 
-### [Δημιουργία αρχείου PDF/A σε C# – Πλήρης οδηγός μετατροπής](./create-pdf-a-file-in-c-full-conversion-tutorial/)
-Μάθετε πώς να δημιουργήσετε πλήρως αρχεία PDF/A σε C# με βήμα-βήμα οδηγίες και παραδείγματα κώδικα.
 ### [Πώς να δημιουργήσετε PDF/A σε C# – Οδηγός βήμα προς βήμα Aspose](./how-to-create-pdf-a-in-c-step-by-step-aspose-guide/)
 Μάθετε πώς να δημιουργήσετε έγγραφα PDF/A σε C# με το Aspose.PDF .NET, ακολουθώντας έναν πλήρη βήμα‑βήμα οδηγό.
 ### [Μετατροπή PDF σε PDF/A σε C# – Πλήρης Οδηγός Βήμα προς Βήμα](./convert-pdf-to-pdf-a-in-c-complete-step-by-step-guide/)

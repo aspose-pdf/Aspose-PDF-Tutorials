@@ -56,8 +56,6 @@ Learn how to validate PDF/A‑1a compliance using Aspose.PDF for .NET. This guid
 ### [Master PDF/A Validation Using Aspose.PDF for .NET in C#]({{< relref "master-pdfa-validation-aspose-pdf-net" >}})
 Learn how to validate PDF documents against PDF/A standards using Aspose.PDF for .NET. Ensure compliance and enhance document reliability with our step‑by‑step guide.
 
-### [Create PDF/A file in C# – full conversion tutorial]({{< relref "create-pdf-a-file-in-c-full-conversion-tutorial" >}})
-Step‑by‑step guide to create a PDF/A file in C# using Aspose.PDF for .NET, covering full conversion process for archival compliance.
 
 ### [How to Create PDF/A in C# – Step‑by‑Step Aspose Guide](/net/pdfa-compliance/how-to-create-pdf-a-in-c-step-by-step-aspose-guide/)
 Step‑by‑step guide to creating PDF/A compliant documents in C# using Aspose.PDF.

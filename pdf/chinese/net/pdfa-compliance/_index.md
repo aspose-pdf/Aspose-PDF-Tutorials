@@ -47,8 +47,6 @@ Aspose.PDF Net 代码教程
 ### [在 C# 中将 PDF 转换为 PDF/A – 分步指南](./convert-pdf-to-pdf-a-in-c-step-by-step-guide/)
 了解如何使用 Aspose.PDF for .NET 在 C# 中将普通 PDF 转换为符合 PDF/A 标准的文档，步骤详尽，代码示例完整。
 
-### [在 C# 中创建 PDF/A 文件 – 完整转换教程](./create-pdf-a-file-in-c-full-conversion-tutorial/)
-本教程详细演示如何使用 Aspose.PDF for .NET 在 C# 中将文档完整转换为符合 PDF/A 标准的文件。
 
 ### [如何在 C# 中创建 PDF/A – Aspose 分步指南](./how-to-create-pdf-a-in-c-step-by-step-aspose-guide/)
 了解如何使用 Aspose.PDF for .NET 在 C# 中创建符合 PDF/A 标准的文档，提供详细的代码示例和步骤说明。
