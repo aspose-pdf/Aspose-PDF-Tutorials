@@ -169,8 +169,6 @@ Learn how to enhance your PDF documents by creating rectangles with alpha transp
 Learn how to apply transparency effects to PDF elements using Aspose.PDF for .NET in C#. Follow this step‑by‑step guide for implementation.
 
 ### [How to Delete Images from PDF Files Using Aspose.PDF for .NET - Complete Guide]({{< relref "delete-images-aspose-pdf-net" >}})
-### [Add ExtGState to PDF with Aspose.Pdf – Complete Guide](./add-extgstate-to-pdf-with-aspose-pdf-complete-guide/)
-Learn how to add ExtGState objects to PDFs using Aspose.PDF for .NET to control transparency, blending, and other graphics state parameters.
 ### [Add graphics state pdf with Aspose.Pdf in C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 Learn how to manipulate the graphics state of PDF documents using Aspose.PDF for .NET in C#.
 
