@@ -81,8 +81,6 @@ Aprenda a crear documentos PDF visualmente atractivos extrayendo y resaltando p�
 
 ### [Cómo crear archivos PDF etiquetados con imágenes en .NET usando Aspose.PDF](./create-tagged-pdf-image-dotnet/)
 Aprenda a crear archivos PDF accesibles, etiquetados e incrustados con imágenes usando Aspose.PDF para .NET. Mejore la accesibilidad y la presentación de los documentos para todos los usuarios.
-### [Cómo agregar un rectángulo a un PDF con C# – Guía completa de Aspose PDF](./add-rectangle-to-pdf-with-c-full-aspose-pdf-guide/)
-Aprenda a añadir un rectángulo a un PDF usando C# y Aspose.PDF, con ejemplos paso a paso y mejores prácticas.
 ### [Cómo añadir transparencia a PDF y dibujar un rectángulo en PDF con Aspose.PDF: guía paso a paso](./how-to-add-transparency-to-pdf-and-draw-a-rectangle-on-pdf-w/)
 Aprenda a aplicar transparencia y dibujar rectángulos en documentos PDF usando Aspose.PDF para .NET.
 ### [Cómo establecer la opacidad de PDF en C# con Aspose.PDF – guía completa](./set-pdf-opacity-in-c-with-aspose-pdf-complete-guide/)
