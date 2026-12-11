@@ -38,7 +38,6 @@
 ### [.NET के लिए Aspose.PDF का उपयोग करके SVG को PDF में रूपान्तरण अनुकूलित करें | प्रदर्शन गाइड](./optimize-svg-to-pdf-conversion-aspose-pdf-net/)
 
 ### [.NET के लिए Aspose.PDF का उपयोग करके PDF में फ़ॉन्ट्स को अनएम्बेड करें: फ़ाइल का आकार कम करें और प्रदर्शन में सुधार करें](./optimize-pdfs-unembed-fonts-aspose-pdf-net/)
-### [ऑप्टिमाइज़्ड PDF बनाएं – लॉसलेस JPEG के साथ PDF छवियों को संपीड़ित करें](./create-optimized-pdf-compress-pdf-images-with-lossless-jpeg/)
 
 ### [C# में PDF को अनुकूलित करने का तरीका: खाली पृष्ठ जोड़ें, HTML निर्यात करें, साइन करें](./how-to-optimize-pdf-in-c-add-blank-page-export-html-sign/)
 

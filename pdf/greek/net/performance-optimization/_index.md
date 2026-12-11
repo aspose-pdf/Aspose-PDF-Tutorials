@@ -50,8 +50,6 @@
 
 ### [Πώς να συμπιέσετε PDF με το Aspose.PDF – γρήγορος οδηγός](./how-to-compress-pdf-with-aspose-pdf-quick-guide/)
 
-### [Δημιουργία βελτιστοποιημένου PDF – Συμπίεση εικόνων PDF με JPEG χωρίς απώλειες](./create-optimized-pdf-compress-pdf-images-with-lossless-jpeg/)
-Μάθετε πώς να δημιουργήσετε PDF με βελτιστοποιημένο μέγεθος, συμπιέζοντας εικόνες χρησιμοποιώντας JPEG χωρίς απώλειες με το Aspose.PDF για .NET.
 
 ### [Πώς να βελτιστοποιήσετε PDF σε C# Προσθήκη κενής σελίδας, Εξαγωγή HTML, Υπογραφή](./how-to-optimize-pdf-in-c-add-blank-page-export-html-sign/)
 
