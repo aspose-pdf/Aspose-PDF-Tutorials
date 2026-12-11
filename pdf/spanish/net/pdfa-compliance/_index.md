@@ -40,8 +40,6 @@ Aprenda a convertir documentos PDF estándar al robusto formato PDF/X-4 con Aspo
 ### [Aspose.PDF guardar como PDF/X‑4: guía paso a paso](./aspose-pdf-save-as-pdfx4-step-by-step-guide/)
 Guía paso a paso para guardar documentos como PDF/X‑4 usando Aspose.PDF en .NET.
 
-### [Convertir PDF a PDF/X-1A – Cómo crear un documento PDF/X-1A](./convert-pdf-to-pdf-x-1a-how-to-create-pdf-x-1a-document/)
-Aprenda a convertir archivos PDF a PDF/X-1A y crear documentos PDF/X-1A con Aspose.PDF para .NET.
 
 ### [Cómo validar PDF/A-1a con Aspose.PDF para .NET: una guía completa](./validate-pdf-a-1a-aspose-pdf-dotnet/)
 Aprenda a validar la conformidad con PDF/A-1a con Aspose.PDF para .NET. Esta guía ofrece instrucciones paso a paso, ejemplos de código y consejos de integración.

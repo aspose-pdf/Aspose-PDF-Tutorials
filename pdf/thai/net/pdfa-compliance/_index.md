@@ -34,8 +34,6 @@
 ### [Aspose.pdf บันทึกเป็น PDF/X-4: คู่มือทีละขั้นตอน](./aspose-pdf-save-as-pdfx4-step-by-step-guide/)
 บทช่วยสอนขั้นตอนการบันทึกไฟล์เป็น PDF/X-4 ด้วย Aspose.PDF
 
-### [แปลง PDF เป็น PDF/X-1A – วิธีสร้างเอกสาร PDF/X-1A](./convert-pdf-to-pdf-x-1a-how-to-create-pdf-x-1a-document/)
-เรียนรู้วิธีแปลงไฟล์ PDF เป็นรูปแบบ PDF/X-1A ที่สอดคล้องตามมาตรฐานการพิมพ์ด้วย Aspose.PDF .NET
 
 ### [วิธีการตรวจสอบ PDF/A-1a ด้วย Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์](./validate-pdf-a-1a-aspose-pdf-dotnet/)
 เรียนรู้วิธีการตรวจสอบการปฏิบัติตามมาตรฐาน PDF/A-1a โดยใช้ Aspose.PDF สำหรับ .NET คู่มือนี้มีคำแนะนำทีละขั้นตอน ตัวอย่างโค้ด และเคล็ดลับการผสานรวม
