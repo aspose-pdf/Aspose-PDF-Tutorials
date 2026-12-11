@@ -56,8 +56,6 @@ Samouczek dotyczący kodu dla Aspose.PDF Net
 
 ### [Jak dodać kształt do PDF przy użyciu Aspose.PDF w C# – przewodnik krok po kroku](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Dowiedz się, jak dodawać kształty do dokumentów PDF przy użyciu Aspose.PDF w C# w tym szczegółowym przewodniku krok po kroku.
-### [Ustaw przezroczystość PDF w C# przy użyciu Aspose.PDF – kompletny przewodnik](./set-pdf-opacity-in-c-with-aspose-pdf-complete-guide/)
-Dowiedz się, jak ustawić przezroczystość w dokumentach PDF przy użyciu Aspose.PDF w C#.
 
 
 ### [Efektywna identyfikacja obrazów PDF z Aspose.PDF dla .NET](./master-image-identification-aspose-pdf-net/)
