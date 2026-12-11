@@ -60,8 +60,6 @@ Hướng dẫn thêm trang trắng, xuất PDF sang HTML và ký tài liệu PDF
 
 ### [Tối ưu hóa hình ảnh PDF – Giảm kích thước tệp PDF bằng C#](./optimize-pdf-images-reduce-pdf-file-size-with-c/)
 Tìm hiểu cách giảm kích thước tệp PDF bằng cách tối ưu hóa hình ảnh sử dụng C# và Aspose.PDF.
-### [Cách nén PDF với Aspose – Hướng dẫn nhanh C#](./how-to-compress-pdf-with-aspose-quick-c-guide/)
-Hướng dẫn nhanh cách nén tệp PDF bằng Aspose.PDF trong C#, giảm kích thước và cải thiện hiệu suất.
 
 ### [Lưu PDF đã tối ưu trong C# – Giảm kích thước & Dọn dẹp các trang](./save-optimized-pdf-in-c-reduce-size-clean-pages/)
 ### [Cách nén PDF với Aspose.PDF – Hướng dẫn nhanh](./how-to-compress-pdf-with-aspose-pdf-quick-guide/)
