@@ -212,8 +212,6 @@
 เรียนรู้วิธีบีบอัดรูปภาพในไฟล์ Word โดยไม่สูญเสียคุณภาพด้วย Aspose.Words สำหรับ .NET อย่างละเอียด
 ### [บทแนะนำการซ้อนภาพบน PDF – เพิ่มมาสก์และเปิดใช้งานการเลือกถาดอัตโนมัติ](./image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/)
 เรียนรู้วิธีการซ้อนภาพบน PDF เพิ่มมาสก์และเปิดใช้งานการเลือกถาดอัตโนมัติด้วย Aspose.PDF สำหรับ .NET
-### [เพิ่ม ExtGState ไปยัง PDF ด้วย Aspose.PDF สำหรับ .NET – คู่มือฉบับสมบูรณ์](./add-extgstate-to-pdf-with-aspose-pdf-complete-guide/)
-เรียนรู้วิธีการใช้ ExtGState เพื่อควบคุมความโปร่งใสและการเรนเดอร์ใน PDF ด้วย Aspose.PDF สำหรับ .NET อย่างละเอียด
 
 ### [วิธีเพิ่มความโปร่งใสให้กับ PDF ด้วย Aspose.PDF ใน C#](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 เรียนรู้วิธีเพิ่มความโปร่งใสให้กับไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET อย่างละเอียด
@@ -228,8 +226,6 @@
 ### [วิธีตั้งค่าความทึบแสงใน PDF และวิธีเปลี่ยนโหมดผสมด้วย Aspose.Pdf](./how-to-set-opacity-in-a-pdf-and-how-to-change-blend-mode-wit/)
 เรียนรู้วิธีกำหนดความทึบแสงและเปลี่ยนโหมดผสมของวัตถุใน PDF ด้วย Aspose.Pdf
 
-### [เพิ่ม ExtGState ไปยัง PDF ด้วย Aspose.PDF สำหรับ .NET – คู่มือฉบับสมบูรณ์](./add-extgstate-to-pdf-with-aspose-pdf-complete-guide/)
-เรียนรู้วิธีการใช้ ExtGState เพื่อควบคุมความโปร่งใสและการเรนเดอร์ใน PDF ด้วย Aspose.PDF สำหรับ .NET อย่างละเอียด
 
 ### [วิธีเปลี่ยนความโปร่งใสของ PDF ด้วย Aspose.PDF ใน C#](./how-to-change-pdf-transparency-with-aspose-pdf-in-c/)
 เรียนรู้วิธีปรับความโปร่งใสของ PDF ด้วย Aspose.PDF สำหรับ .NET ผ่านขั้นตอนที่ชัดเจนใน C#

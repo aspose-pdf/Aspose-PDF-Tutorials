@@ -139,8 +139,6 @@ Ismerje meg, hogyan tömörítheti veszteségmentesen a képeket Word dokumentum
 ### [Képátfedés PDF oktatóanyag – maszk hozzáadása és automatikus tálca kiválasztás engedélyezése](./image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/)
 Ismerje meg, hogyan helyezhet fel maszkot a PDF-re, és engedélyezheti az automatikus tálcaválasztást az Aspose.PDF for .NET segítségével.
 
-### [ExtGState hozzáadása PDF-hez az Aspose.Pdf segítségével – Teljes útmutató](./add-extgstate-to-pdf-with-aspose-pdf-complete-guide/)
-Ismerje meg, hogyan adhat hozzá ExtGState objektumokat PDF-fájlokhoz az Aspose.Pdf használatával, részletes lépésekkel és C# példákkal.
 
 ### [Hogyan adjon hozzá grafikai állapotot PDF-hez és vezérelje az átlátszóságot az Aspose.PDF segítségével](./how-to-add-graphics-state-pdf-and-control-transparency-with/)
 Ismerje meg, hogyan állíthat be grafikai állapotot és szabályozhatja az átlátszóságot PDF dokumentumokban az Aspose.PDF for .NET segítségével.

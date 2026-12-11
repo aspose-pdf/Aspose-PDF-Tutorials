@@ -209,8 +209,6 @@ Aspose.Words .NET का उपयोग करके Word फ़ाइलों
 
 ### [इमेज ओवरले PDF ट्यूटोरियल – मास्क जोड़ें और स्वचालित ट्रे चयन सक्षम करें](./image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/)
 
-### [Aspose.Pdf के साथ PDF में ExtGState जोड़ें – पूर्ण गाइड](./add-extgstate-to-pdf-with-aspose-pdf-complete-guide/)
-Aspose.Pdf का उपयोग करके PDF में ExtGState सेट करके पारदर्शिता और ग्राफ़िक प्रभावों को नियंत्रित करने की पूरी प्रक्रिया सीखें।
 
 
 ### [Aspose.PDF के साथ कस्टम ExtGState PDF जोड़ें – चरण‑दर‑चरण गाइड](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
