@@ -189,8 +189,6 @@ Naučte se, jak přidat průhlednost do PDF dokumentů pomocí Aspose.PDF v C# k
 ### [Jak přidat průhlednost do PDF pomocí Aspose.PDF v C#](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 Naučte se, jak pomocí Aspose.PDF v C# přidat průhlednost do PDF dokumentů, včetně nastavení alfa kanálu a efektů.
 
-### [Jak přidat průhlednost do PDF v C# pomocí Aspose.PDF](./how-to-add-transparency-to-pdf-in-c-with-aspose-pdf/)
-Naučte se, jak přidat průhlednost do PDF v C# pomocí Aspose.PDF.
 
 ### [Přidání vlastního ExtGState PDF pomocí Aspose.PDF: Podrobný návod](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Naučte se, jak pomocí Aspose.PDF vytvořit a použít vlastní ExtGState pro nastavení průhlednosti a dalších grafických parametrů v PDF.

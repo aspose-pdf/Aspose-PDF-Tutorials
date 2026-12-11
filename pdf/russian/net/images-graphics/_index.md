@@ -201,8 +201,6 @@
 ### [Как добавить прозрачность в PDF с помощью Aspose.PDF в C# – пошаговое руководство](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 Узнайте, как применять прозрачность к элементам PDF с помощью Aspose.PDF в C#, следуя пошаговым инструкциям.
 
-### [Как добавить прозрачность в PDF в C# с Aspose.PDF](./how-to-add-transparency-to-pdf-in-c-with-aspose-pdf/)
-Узнайте, как добавить прозрачность в PDF‑документы с помощью Aspose.PDF в C#.
 
 
 ### [Как удалить изображения из PDF-файлов с помощью Aspose.PDF для .NET — полное руководство](./delete-images-aspose-pdf-net/)
@@ -270,8 +268,6 @@
 ### [Как добавить прозрачность в PDF с помощью Aspose.PDF в C# – пошаговое руководство](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 Узнайте, как применять прозрачность к элементам PDF с помощью Aspose.PDF в C#, следуя пошаговым инструкциям.
 
-### [Как добавить прозрачность в PDF в C# с Aspose.PDF](./how-to-add-transparency-to-pdf-in-c-with-aspose-pdf/)
-Узнайте, как добавить прозрачность в PDF‑документы с помощью Aspose.PDF в C#.
 
 
 ### [Учебник по наложению изображения в PDF – добавить маску и включить автоматический выбор лотка](./image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/)

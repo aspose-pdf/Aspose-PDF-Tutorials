@@ -57,7 +57,6 @@
 ### [Προσθήκη διαφάνειας σε PDF με Aspose PDF σε C# – Οδηγός βήμα προς βήμα](./add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 ### [Πώς να προσθέσετε διαφάνεια σε PDF χρησιμοποιώντας το Aspose.PDF σε C#](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 
-### [Πώς να προσθέσετε διαφάνεια σε PDF σε C# με το Aspose.PDF](./how-to-add-transparency-to-pdf-in-c-with-aspose-pdf/)
 
 ### [Πώς να προσθέσετε σχήμα σε PDF με το Aspose.PDF σε C# – Οδηγός βήμα προς βήμα](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Μάθετε πώς να προσθέσετε σχήματα σε PDF χρησιμοποιώντας το Aspose.PDF για .NET με παραδείγματα C#.
