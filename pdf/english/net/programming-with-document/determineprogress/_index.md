@@ -1,6 +1,6 @@
 ---
-title: Determine Progress To PDF File
-linktitle: Determine Progress To PDF File
+title: Determine Progress of PDF Conversion
+linktitle: Determine Progress of PDF Conversion
 second_title: Aspose.PDF for .NET API Reference
 description: Learn how to determine the progress of PDF conversions using Aspose.PDF for .NET in this comprehensive guide.
 weight: 110
@@ -13,21 +13,20 @@ url: /net/programming-with-document/determineprogress/
 
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Determine Progress To PDF File
+# Determine Progress of PDF Conversion
 
 ## Introduction
 
-In today’s digital landscape, handling PDF documents efficiently is crucial for businesses and developers alike. Aspose.PDF for .NET shines as a versatile library that offers a plethora of features to create, manipulate, and render PDF files effortlessly. Whether you’re looking to generate reports, automate document workflows, or integrate PDF functionalities within your applications, understanding how to harness this powerful tool can be a game-changer. This article aims to provide you with an exhaustive step-by-step guide on utilizing Aspose.PDF for .NET, particularly focusing on determining the progress of PDF file conversions.
+In today’s digital landscape, handling PDF documents efficiently is crucial for businesses and developers alike. Whether you’re looking to generate reports, automate document workflows, or integrate PDF functionalities within your applications, understanding how to harness this powerful tool can be a game-changer. This article aims to provide you with an exhaustive step-by-step guide on utilizing Aspose.PDF for .NET, particularly focusing on determining the progress of PDF file conversions.
 
 ## Prerequisites
 
 Before we embark on our journey into the world of PDF manipulation with Aspose.PDF, there are a few prerequisites you need to have in place to ensure a smooth experience:
 
 1. Visual Studio: You’ll need Microsoft Visual Studio installed on your machine. This provides an integrated development environment (IDE) to write and debug your .NET applications.
-2. .NET Framework: Make sure you have the .NET Framework installed. Aspose.PDF supports various versions of the .NET Framework, so choose the one that fits your needs.
-3. Aspose.PDF Library: Obtain the Aspose.PDF library. You can [download it here](https://releases.aspose.com/pdf/net/) to get started. An evaluation version is also available [here](https://releases.aspose.com/).
-4. Basic Knowledge of C#: Familiarity with C# programming will help you understand the code snippets and examples provided.
-5. A Sample PDF Document: Have a sample PDF document ready for testing. This can be any PDF file that you wish to manipulate.
+2. Aspose.PDF Library: Obtain the Aspose.PDF library. You can [download it here](https://releases.aspose.com/pdf/net/) to get started. An evaluation version is also available [here](https://releases.aspose.com/).
+3. Basic Knowledge of C#: Familiarity with C# programming will help you understand the code snippets and examples provided.
+4. A Sample PDF Document: Have a sample PDF document ready for testing. This can be any PDF file that you wish to manipulate.
 
 With these prerequisites handled, we can delve into the code and see how to make Aspose.PDF work for us.
 
@@ -74,7 +73,6 @@ DocSaveOptions saveOptions = new DocSaveOptions();
 saveOptions.CustomProgressHandler = new UnifiedSaveOptions.ConversionProgressEventHandler(ShowProgressOnConsole);
 ```
 
-- Here, we create an instance of `DocSaveOptions`, which allows us to specify options for saving the PDF document.
 - We set a custom progress handler, which we will define in the next step. This handler will provide real-time feedback on conversion progress.
 
 ## Step 3: Show Progress on Console
@@ -82,27 +80,27 @@ saveOptions.CustomProgressHandler = new UnifiedSaveOptions.ConversionProgressEve
 Now, let’s define our progress handler to display conversion progress to the console.
 
 ```csharp
-private void ShowProgressOnConsole(ConversionProgressEventArgs args)
+private void ShowProgressOnConsole(UnifiedSaveOptions.ProgressEventHandlerInfo info)
 {
-    Console.WriteLine("Conversion progress: {0}%", args.Percent);
+    int percent = info.MaxValue > 0 ? (int)(info.Value * 100 / info.MaxValue) : 0;
+    Console.WriteLine($"Conversion progress: {percent}%");
 }
 ```
 
-- The `ShowProgressOnConsole` function utilizes the `ConversionProgressEventArgs` to access the conversion progress percentage.
-- It prints the current progress to the console, providing an engaging way to track how much of the document has been processed.
+- The `ShowProgressOnConsole` function utilizes the `ProgressEventHandlerInfo` object to access the current progress value and the maximum possible value.
+- It calculates the percentage and prints the current progress to the console, providing an engaging way to track how much of the document has been processed.
 
 ## Step 4: Save the Document
 
 With our options configured and the progress handler in place, we can finally save the document and see the conversion in action.
 
 ```csharp
-dataDir = dataDir + "DetermineProgress_out.pdf";
-pdfDocument.Save(dataDir, saveOptions);
+string outputPath = dataDir + "DetermineProgress_out.doc";
+pdfDocument.Save(outputPath, saveOptions);
 Console.ReadLine();
 ```
 
-- Here, we adjust `dataDir` again to specify the output path for the newly created PDF file.
-- We utilize the `Save` method on our `pdfDocument` object, passing in the output file path and our configured `saveOptions`.
+- Here, we define `outputPath` to specify the output path for the newly created DOC file.
 - Finally, `Console.ReadLine()` is used to pause the console window, allowing you to see the output before it closes.
 
 ## Conclusion
