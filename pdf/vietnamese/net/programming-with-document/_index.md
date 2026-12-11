@@ -62,7 +62,6 @@ Tài nguyên này bao gồm các hướng dẫn về tính năng lập trình v�
 | [Mở tệp PDF C# – Cách sửa tệp PDF bị hỏng trong vài phút](./open-pdf-file-c-how-to-repair-a-corrupted-pdf-in-minutes/) | Tìm hiểu cách mở và sửa chữa tệp PDF bị hỏng bằng Aspose.PDF cho .NET trong vài phút. |  
 | [Cách Đọc Tài Liệu Word và Trích Xuất Trang Cụ Thể từ Word – Hướng Dẫn C#](./how-to-read-word-document-and-extract-specific-page-from-wor/) | Hướng dẫn cách đọc tệp Word và trích xuất một trang cụ thể bằng C# và Aspose.Words. |  
 | [Thêm số Bates vào Word – Hướng dẫn chi tiết từng bước](./add-bates-numbering-in-word-complete-step-by-step-guide/) | Tìm hiểu cách thêm số Bates vào tài liệu Word bằng Aspose.PDF cho .NET trong hướng dẫn chi tiết này. |  
-| [Thêm trang trống vào tài liệu Word bằng C# – Hướng dẫn chi tiết](./add-blank-page-in-word-document-with-c-complete-guide/) | Hướng dẫn chi tiết cách thêm trang trống vào tài liệu Word bằng C# sử dụng Aspose.Words cho .NET. |  
 | [Cách tạo từ điển PDF trống bằng Aspose.PDF trong C#](./how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/) | Hướng dẫn tạo một từ điển PDF trống bằng Aspose.PDF cho .NET trong C#. |  
 
 | [Tạo từ điển PDF trống và chỉnh sửa tài nguyên PDF bằng Aspose.PDF trong C#](./how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/) | Hướng dẫn tạo từ điển PDF trống và chỉnh sửa tài nguyên PDF bằng Aspose.PDF cho .NET trong C#. |
