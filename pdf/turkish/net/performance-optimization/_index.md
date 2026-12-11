@@ -65,7 +65,6 @@ Aspose.PDF for .NET kullanarak C# içinde PDF dosyalarını hızlıca küçültm
 
 
 
-### [PDF'yi Optimize Etme – Aspose.Pdf ile Tam Kılavuz](./how-to-optimize-pdf-complete-guide-with-aspose-pdf/)
 
 ### [PDF'yi .NET'te Nasıl Optimize Edilir – .NET'te PDF Sıkıştırma Adım Adım](./how-to-optimize-pdf-in-net-compress-pdf-in-net-step-by-step/)
 PDF dosyalarını .NET ortamında adım adım sıkıştırarak boyutlarını küçültün ve performansı artırın.
