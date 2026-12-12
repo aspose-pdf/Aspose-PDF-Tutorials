@@ -46,18 +46,17 @@ No prior experience with Aspose is required—just a basic .NET setup and a PDF 
 
 | Requirement | Why it matters |
 |------------|----------------|
-| .NET 6.0 or later (or .NET Framework 4.7+) | Aspose.Pdf supports both; newer runtimes give you async‑friendly APIs. |
-| Aspose.Pdf for .NET NuGet package (`Aspose.Pdf`) | The library provides `Document`, `TextStamp`, and many other PDF utilities. |
+| A .NET development environment (Visual Studio or the `dotnet` CLI) | Builds and runs the C# examples. |
 | A sample PDF (`input.pdf`) in a known folder | We’ll load this file, stamp it, and save the result. |
 | Visual Studio 2022 (or any IDE you like) | Makes debugging and NuGet management painless. |
 
 If you haven’t added Aspose.Pdf to your project yet, run:
 
 ```bash
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
-That one‑liner pulls the latest stable version (as of April 2026, 23.11).
+That one‑liner pulls the latest stable version.
 
 ---
 
@@ -104,19 +103,20 @@ var textStamp = new TextStamp("CONFIDENTIAL")
     WordWrapMode = TextFormattingOptions.WordWrapMode.ByWords,
 
     // Rotate the stamp to get that diagonal look
-    Rotation = 45,
+    RotateAngle = 45,
 
     // Semi‑transparent so underlying content remains readable
     Opacity = 0.3,
 
-    // Optional: set background to none for a clean overlay
-    Background = new Background() { Color = Color.Transparent }
+    // No background layer; the stamp is drawn on top of page content
+    Background = false
 };
 ```
 
 ### Quick tip
 
-*If you want the watermark to cover the whole page regardless of page size, calculate `Width` and `Height` from `pdfDocument.Pages[1].MediaBox` and set `Rotation = 45`.* That way the stamp scales automatically for A4, Letter, or any custom dimensions.
+*If you want the watermark to cover the whole page regardless of page size, calculate `Width` and `Height` from `pdfDocument.Pages[1].MediaBox` and set `RotateAngle = 45`.*
+That way the stamp scales automatically for A4, Letter, or any custom dimensions.
 
 ---
 
@@ -136,9 +136,20 @@ pdfDocument.Pages[1].AddStamp(textStamp);
 ```csharp
 foreach (Page page in pdfDocument.Pages)
 {
-    // Clone the stamp so each page gets its own instance
-    var stampClone = (TextStamp)textStamp.Clone();
-    page.AddStamp(stampClone);
+    // Create a new stamp instance for each page
+    var pageStamp = new TextStamp(textStamp.Value)
+    {
+        AutoAdjustFontSizeToFitStampRectangle = textStamp.AutoAdjustFontSizeToFitStampRectangle,
+        AutoAdjustFontSizePrecision = textStamp.AutoAdjustFontSizePrecision,
+        Width = textStamp.Width,
+        Height = textStamp.Height,
+        Scale = textStamp.Scale,
+        WordWrapMode = textStamp.WordWrapMode,
+        RotateAngle = textStamp.RotateAngle,
+        Opacity = textStamp.Opacity,
+        Background = textStamp.Background
+    };
+    page.AddStamp(pageStamp);
 }
 ```
 
@@ -168,7 +179,6 @@ Below is the complete, copy‑and‑paste‑ready program. It includes all using
 using System;
 using Aspose.Pdf;
 using Aspose.Pdf.Text;
-using Aspose.Pdf.Drawing;   // For Background & Color
 
 class Program
 {
@@ -196,9 +206,9 @@ class Program
             Height = 200,
             Scale = false,
             WordWrapMode = TextFormattingOptions.WordWrapMode.ByWords,
-            Rotation = 45,
+            RotateAngle = 45,
             Opacity = 0.3,
-            Background = new Background() { Color = Color.Transparent }
+            Background = false
         };
 
         // 3️⃣ Add the stamp to the first page
@@ -207,8 +217,19 @@ class Program
         // (Optional) Uncomment to stamp every page
         // foreach (Page page in pdfDocument.Pages)
         // {
-        //     var clone = (TextStamp)textStamp.Clone();
-        //     page.AddStamp(clone);
+        //     var pageStamp = new TextStamp(textStamp.Value)
+        //     {
+        //         AutoAdjustFontSizeToFitStampRectangle = textStamp.AutoAdjustFontSizeToFitStampRectangle,
+        //         AutoAdjustFontSizePrecision = textStamp.AutoAdjustFontSizePrecision,
+        //         Width = textStamp.Width,
+        //         Height = textStamp.Height,
+        //         Scale = textStamp.Scale,
+        //         WordWrapMode = textStamp.WordWrapMode,
+        //         RotateAngle = textStamp.RotateAngle,
+        //         Opacity = textStamp.Opacity,
+        //         Background = textStamp.Background
+        //     };
+        //     page.AddStamp(pageStamp);
         // }
 
         // 4️⃣ Save the result
@@ -232,7 +253,7 @@ class Program
 
 ## Common Questions & Edge Cases
 
-### 1. *What if the PDF has different page sizes?*  
+### 1.
 Aspose lets you query each page’s `MediaBox` to compute a dynamic rectangle. Replace the static `Width`/`Height` with:
 
 ```csharp
@@ -241,29 +262,25 @@ textStamp.Width = page.MediaBox.Width;
 textStamp.Height = page.MediaBox.Height / 4; // quarter‑height watermark
 ```
 
-### 2. *Can I use an image instead of text?*  
+### 2.
 Absolutely. Swap `TextStamp` for `ImageStamp` and point it at a PNG or JPEG. The same properties (opacity, rotation, etc.) still apply.
 
 ### 3. *Does this work with encrypted PDFs?*  
 If the source PDF is password‑protected, pass the password when constructing `Document`:
 
 ```csharp
-var loadOptions = new LoadOptions { Password = "mySecret" };
-Document pdfDocument = new Document(sourcePath, loadOptions);
+Document pdfDocument = new Document(sourcePath, "mySecret");
 ```
 
 ### 4. *What about performance on huge PDFs (1000+ pages)?*  
-Adding a stamp to each page incurs a modest memory overhead. For very large files, consider processing pages in batches or using `PdfProcessor` which streams pages without loading the whole document.
+For very large files, consider processing pages in batches.
 
 ---
 
 ## Pro Tips & Gotchas
 
 * **Avoid hard‑coded paths** – use `Path.Combine` or configuration files so your code is portable across environments.  
-* **Set `AutoAdjustFontSizePrecision`** to a low value (0.01) for crisp text; higher values can produce blurry glyphs.  
-* **Opacity matters** – a value between 0.2 and 0.5 usually yields a professional‑looking watermark that doesn’t obscure the underlying content.  
 * **Testing** – open the result in multiple viewers (Adobe Reader, Edge, Chrome) because rendering engines sometimes interpret rotation slightly differently.  
-* **Licensing** – the free trial of Aspose.Pdf adds a small “Evaluated” banner. Deploy a licensed copy to remove it.
 
 ---
 
