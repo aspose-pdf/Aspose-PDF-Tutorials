@@ -36,8 +36,8 @@ In this guide we’ll walk through the whole process: **create PDF from image**,
 
 ## What You’ll Need
 
-- **.NET 6+** (or .NET Framework 4.6+). The API works the same across versions, but the latest runtime gives you better performance.
-- **Aspose.Pdf for .NET** – you can grab it from NuGet (`Install-Package Aspose.Pdf`) or download the free trial from the official site.
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
+- **Aspose.Pdf for .NET** – you can grab it from NuGet (`Install-Package Aspose.PDF`) or download the free trial from the official site.
 - An image file (JPEG, PNG, etc.) placed somewhere on disk; we’ll call it `input.jpg`.
 - A code editor – Visual Studio, VS Code, or Rider—whatever you’re comfortable with.
 
@@ -52,6 +52,7 @@ The first thing we do is spin up a brand‑new PDF document and add a **blank PD
 ```csharp
 using System;
 using System.IO;
+using System.Drawing;
 using Aspose.Pdf;
 using Aspose.Pdf.Devices;
 
@@ -76,24 +77,7 @@ Why add a page first? The Aspose API expects a page object when you later place 
 
 If you simply want a PDF that contains *only* an image—no extra text, no extra pages—Aspose gives you a shortcut. This isn’t required for the main flow, but it’s useful to know.
 
-```csharp
-// Quick way: convert an image directly to a one‑page PDF
-// Comment out if you prefer the manual approach below
-pdfDocument.Pages.Add(ImageStreamToPdfPage("YOUR_DIRECTORY/input.jpg"));
-```
-
-```csharp
-static Page ImageStreamToPdfPage(string imagePath)
-{
-    var stream = File.OpenRead(imagePath);
-    var page = new Page(pdfDocument);
-    // The image fills the whole page by default
-    page.AddImage(stream, new Rectangle(0, 0, pdfDocument.PageInfo.Width, pdfDocument.PageInfo.Height));
-    return page;
-}
-```
-
-This snippet shows the **create pdf from image** shortcut, but we’ll continue with the manual method so we can **crop** and **resize** precisely.
+*The quick‑start approach is omitted here to keep the example focused on cropping and resizing.*
 
 ---
 
@@ -165,7 +149,7 @@ When you open `CroppedImage.pdf` in any viewer, you should see a single page wit
 
 ### What if My Image Is Smaller Than the Source Rectangle?
 
-Aspose will automatically stretch the image to fit the source rectangle, which might look blurry. To avoid that, calculate the source rectangle based on the actual image dimensions:
+To avoid that, calculate the source rectangle based on the actual image dimensions:
 
 ```csharp
 using var img = Image.FromStream(imageStream);
@@ -193,14 +177,21 @@ Repeat **Step 5** with different source/destination rectangles. Each call adds a
 
 ### Need High‑Resolution Output?
 
-Aspose works in points (1 pt = 1/72 in). If you require 300 dpi, multiply your desired size by 4.2 (300/72) before setting the destination rectangle.
+If you require 300 dpi, multiply your desired size by 4.2 (300/72) before setting the destination rectangle.
 
 ---
 
 ## Pro Tips for Production‑Ready PDFs
 
 - **Dispose properly:** The `using` statements in the sample guarantee that file handles close, preventing locked files on Windows.
-- **Compression:** Call `pdfDocument.Compress();` before saving to shrink file size.
+
+```csharp
+var opt = new Aspose.Pdf.Optimization.OptimizationOptions();
+opt.ImageCompressionOptions.CompressImages = true;
+opt.ImageCompressionOptions.ImageQuality = 75;
+pdfDocument.OptimizeResources(opt);
+```
+
 - **Security:** If you need to protect the PDF, set `pdfDocument.Encrypt` with a user password.
 - **Performance:** For batch processing, reuse a single `Document` instance and add pages in a loop—this reduces overhead.
 
@@ -210,7 +201,7 @@ Aspose works in points (1 pt = 1/72 in). If you require 300 dpi, multi
 
 ```csharp
 using System;
-using System.Drawing;          // Needed for Image class (System.Drawing.Common NuGet)
+using System.Drawing;
 using System.IO;
 using Aspose.Pdf;
 using Aspose.Pdf.Devices;
@@ -238,6 +229,12 @@ class CreatePdfWithCroppedImage
 
         // Place the cropped (full‑image here) and resized picture onto the page
         pdfPage.AddImage(imageStream, sourceRectangle, destinationRectangle);
+
+        // Optimize the PDF
+        var opt = new Aspose.Pdf.Optimization.OptimizationOptions();
+        opt.ImageCompressionOptions.CompressImages = true;
+        opt.ImageCompressionOptions.ImageQuality = 75;
+        pdfDocument.OptimizeResources(opt);
 
         // Save the PDF
         pdfDocument.Save("YOUR_DIRECTORY/CroppedImage.pdf");
