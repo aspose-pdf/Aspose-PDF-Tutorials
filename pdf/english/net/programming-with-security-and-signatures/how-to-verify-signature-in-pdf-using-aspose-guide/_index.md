@@ -44,7 +44,7 @@ In this tutorial we’ll walk through a complete, runnable example that shows **
 
 Before we dive into the code, make sure you have the following:
 
-- **.NET 6.0+** (or .NET Framework 4.6+ if you prefer)  
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - **Aspose.Pdf for .NET** NuGet package (latest version as of Jan 2026)  
 - A PDF file that already contains a digital signature (we’ll call it `signed.pdf`)  
 - Access to the CA’s OCSP endpoint (e.g., `https://ca.example.com/ocsp`)  
@@ -52,7 +52,7 @@ Before we dive into the code, make sure you have the following:
 If any of these are missing, install the NuGet package with:
 
 ```bash
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
 That’s it—nothing fancy, just the basics you need to get started.
@@ -66,7 +66,9 @@ The first thing we do is read the PDF that holds the signature. Think of it as o
 ```csharp
 using Aspose.Pdf;
 using Aspose.Pdf.Facades;
+using Aspose.Pdf.Security;
 using System;
+using System.Linq;
 
 namespace PdfSignatureDemo
 {
@@ -92,20 +94,21 @@ Next, we create a `PdfFileSignature` object. This class is the workhorse for all
             PdfFileSignature pdfSignature = new PdfFileSignature(pdfDocument);
 ```
 
-> **Pro tip:** If you’re dealing with multiple signatures, you can enumerate them via `pdfSignature.GetSignaturesNames()`. For this guide we focus on a single, known signature named `"Sig1"`.
+> **Pro tip:** If you’re dealing with multiple signatures, you can enumerate them via `pdfSignature.GetSignatureNames()`. For this guide we focus on a single, known signature named `"Sig1"`.
 
 ---
 
-## Step 3: Set Up Verification Options (CA Server & OCSP)
+## Step 3: Set Up Validation Options (CA Server & OCSP)
 
-Now comes the heart of *digital signature verification pdf*—configuring the verification engine to consult the Certificate Authority. By enabling `UseCaServer` and pointing to the OCSP URL, we let Aspose do the heavy lifting of revocation checking.
+Now comes the heart of *digital signature verification pdf*—configuring the validation engine to consult the Certificate Authority. By enabling OCSP checking we let Aspose do the heavy lifting of revocation checking.
 
 ```csharp
-            // Step 3: Define verification options – enable CA server validation and specify the OCSP URL
-            VerificationOptions verificationOptions = new VerificationOptions
+            // Step 3: Define validation options – enable OCSP checking and certificate chain validation
+            ValidationOptions validationOptions = new ValidationOptions
             {
-                UseCaServer = true,
-                CaServerUrl = "https://ca.example.com/ocsp"
+                ValidationMethod = ValidationMethod.Ocsp,
+                CheckCertificateChain = true,
+                ValidationMode = ValidationMode.Strict
             };
 ```
 
@@ -115,30 +118,48 @@ Now comes the heart of *digital signature verification pdf*—configuring the ve
 
 ## Step 4: Perform the Verification
 
-With everything set, we finally call `VerifySignature`. This method returns a Boolean—`true` means the signature passed all checks (including CA validation), `false` means something went wrong.
+With everything set, we finally call `VerifySignature`. This overload returns a Boolean—`true` means the signature is valid according to the configured validation options, `false` means it is not.
 
 ```csharp
             // Step 4: Verify the signature named "Sig1" using the configured options
-            bool isValid = pdfSignature.VerifySignature("Sig1", verificationOptions);
+            SignatureName sigName = pdfSignature.GetSignatureNames()
+                                                .FirstOrDefault(n => n.Name == "Sig1");
+
+            if (sigName == null)
+            {
+                Console.WriteLine("Signature 'Sig1' not found.");
+                return;
+            }
+
+            bool isValid = pdfSignature.VerifySignature(sigName, validationOptions, out ValidationResult validationResult);
 ```
 
-If you don’t know the exact name of the signature field, you can retrieve it first:
+If you don’t know the exact name of the signature field, you can retrieve and list them first:
 
 ```csharp
             // Optional: List all signature names
-            string[] signatures = pdfSignature.GetSignaturesNames();
-            Console.WriteLine("Found signatures: " + string.Join(", ", signatures));
+            var signatureNames = pdfSignature.GetSignatureNames()
+                                             .Select(n => n.Name)
+                                             .ToArray();
+            Console.WriteLine("Found signatures: " + string.Join(", ", signatureNames));
 ```
 
 ---
 
 ## Step 5: Interpret the Result
 
-The last step is simply reporting the outcome. In a real‑world app you might log this, raise an exception, or show a UI message.
+The last step is simply reporting the outcome. In a real‑world app you might log this, raise an exception, or show a UI message. If you need more detail about why a verification failed, inspect the `validationResult`.
 
 ```csharp
             // Step 5: Output the result of the CA‑validated verification
             Console.WriteLine($"CA‑validated: {isValid}");
+
+            // Detailed verification information if verification failed
+            if (!isValid && validationResult != null)
+            {
+                Console.WriteLine($"Validation status: {validationResult.Status}");
+                Console.WriteLine($"Message: {validationResult.Message}");
+            }
         }
     }
 }
@@ -150,7 +171,7 @@ The last step is simply reporting the outcome. In a real‑world app you might l
 CA‑validated: True
 ```
 
-If the signature is invalid or the OCSP check fails, you’ll see `False`. You can then dive deeper by inspecting `pdfSignature.GetSignatureInfo("Sig1")` for detailed error codes.
+If the signature is invalid or the OCSP check fails, you’ll see `False`. You can then dive deeper by inspecting the `validationResult` for details.
 
 ---
 
@@ -161,7 +182,9 @@ Below is the complete program you can copy‑paste into a console app. It includ
 ```csharp
 using Aspose.Pdf;
 using Aspose.Pdf.Facades;
+using Aspose.Pdf.Security;
 using System;
+using System.Linq;
 
 namespace PdfSignatureDemo
 {
@@ -177,21 +200,40 @@ namespace PdfSignatureDemo
             PdfFileSignature pdfSignature = new PdfFileSignature(pdfDocument);
 
             // Optional: list all signatures in the PDF
-            string[] signatures = pdfSignature.GetSignaturesNames();
-            Console.WriteLine("Signatures found: " + string.Join(", ", signatures));
+            var signatureNames = pdfSignature.GetSignatureNames()
+                                             .Select(n => n.Name)
+                                             .ToArray();
+            Console.WriteLine("Signatures found: " + string.Join(", ", signatureNames));
 
-            // Configure verification with CA server and OCSP
-            VerificationOptions verificationOptions = new VerificationOptions
+            // Configure validation with OCSP and certificate chain checking
+            ValidationOptions validationOptions = new ValidationOptions
             {
-                UseCaServer = true,
-                CaServerUrl = "https://ca.example.com/ocsp"
+                ValidationMethod = ValidationMethod.Ocsp,
+                CheckCertificateChain = true,
+                ValidationMode = ValidationMode.Strict
             };
 
             // Verify the specific signature (replace "Sig1" if needed)
-            bool isValid = pdfSignature.VerifySignature("Sig1", verificationOptions);
+            SignatureName sigName = pdfSignature.GetSignatureNames()
+                                                .FirstOrDefault(n => n.Name == "Sig1");
+
+            if (sigName == null)
+            {
+                Console.WriteLine("Signature 'Sig1' not found.");
+                return;
+            }
+
+            bool isValid = pdfSignature.VerifySignature(sigName, validationOptions, out ValidationResult validationResult);
 
             // Show the result
             Console.WriteLine($"CA‑validated: {isValid}");
+
+            // Detailed info if verification failed
+            if (!isValid && validationResult != null)
+            {
+                Console.WriteLine($"Validation status: {validationResult.Status}");
+                Console.WriteLine($"Message: {validationResult.Message}");
+            }
         }
     }
 }
@@ -203,26 +245,16 @@ Run the program, and you’ll instantly know whether your PDF’s digital signat
 
 ## Common Questions & Edge Cases
 
-**What if the OCSP server is unreachable?**  
-Aspose will treat the check as failed, returning `false`. You can catch this scenario by wrapping the verification call in a `try/catch` and handling `System.Net.WebException`.
-
 **Can I verify multiple signatures at once?**  
-Absolutely. Loop through `pdfSignature.GetSignaturesNames()` and call `VerifySignature` for each entry. Remember to pass the same `VerificationOptions` if you want uniform CA validation.
-
-**Does this work with self‑signed certificates?**  
-Self‑signed certs won’t have an OCSP endpoint, so `UseCaServer` will be ignored. The method will fall back to basic cryptographic validation, which may be sufficient for internal testing but not for production compliance.
+Absolutely. Loop through `pdfSignature.GetSignatureNames()` and call `VerifySignature` for each entry. Remember to pass the same `ValidationOptions` if you want uniform CA validation.
 
 **Is there a way to get a detailed verification report?**  
-Yes. After verification, call `pdfSignature.GetSignatureInfo("Sig1")`. The returned `SignatureInfo` object contains fields like `IsSignatureValid`, `IsCertificateValid`, and `RevocationStatus`.
+Yes. The `ValidationResult` returned by `VerifySignature` provides `Status` and `Message` properties that give insight into why a signature failed.
 
 ---
 
 ## Pro Tips for Reliable Signature Verification
 
-- **Cache OCSP responses** if you’re validating many PDFs against the same CA; this reduces network latency.  
-- **Validate the signing time** (`SignatureInfo.SigningTime`) against your business rules—e.g., reject signatures created before a certain date.  
-- **Enable revocation checking** on both the signing and timestamp certificates for maximum security.  
-- **Log the full certificate chain** when a signature fails; it often reveals mis‑configured intermediate certs.
 
 ---
 
