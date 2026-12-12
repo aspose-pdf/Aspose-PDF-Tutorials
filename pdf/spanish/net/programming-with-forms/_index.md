@@ -62,7 +62,6 @@ Estos tutoriales también ofrecen ejemplos de código detallados, explicaciones 
 | [Cómo crear PDF con Aspose – Agregar campo a la colección](./how-to-create-pdf-with-aspose-add-field-to-collection/) | Aprenda a agregar un campo a una colección en un PDF usando Aspose.PDF para .NET con esta guía paso a paso. |  
 
 | [Crear documento PDF con varios widgets de cuadro de texto](./create-pdf-document-with-multiple-textbox-widgets-step-by-st/) | Aprenda a crear un documento PDF con múltiples widgets de cuadro de texto usando Aspose.PDF para .NET en esta guía paso a paso. |
-| [Cómo agregar un cuadro de texto PDF – Crear campo de formulario PDF y guardar documento PDF editado](./how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/) Aprenda a crear y guardar campos de texto en formularios PDF usando Aspose.PDF para .NET. Guía paso a paso.  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

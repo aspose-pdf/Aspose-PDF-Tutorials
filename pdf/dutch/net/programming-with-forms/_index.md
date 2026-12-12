@@ -62,7 +62,6 @@ Deze tutorials bieden ook gedetailleerde codevoorbeelden, duidelijke uitleg en i
 | [Veld aan collectie toevoegen](./how-to-create-pdf-with-aspose-add-field-to-collection/) | Leer hoe u een veld toevoegt aan een collectie in een PDF met Aspose.PDF voor .NET in deze stapsgewijze tutorial. |  
 
 | [PDF-document maken met meerdere tekstvak-widgets – Stapsgewijze handleiding](./create-pdf-document-with-multiple-textbox-widgets-step-by-st/) | Leer hoe u een PDF-document maakt met meerdere tekstvak-widgets met Aspose.PDF voor .NET in deze stapsgewijze tutorial. |
-| [Hoe een tekstvak toevoegen aan PDF – PDF-formulierveld maken en bewerkt PDF-document opslaan](./how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/) | Leer hoe u een tekstvak toevoegt, een PDF-formulierveld maakt en het bewerkte PDF-document opslaat met Aspose.PDF voor .NET. |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

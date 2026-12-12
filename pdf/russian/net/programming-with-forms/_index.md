@@ -59,7 +59,6 @@
 | [Как создать PDF‑документ с интерактивными полями формы в C#](./how-to-create-pdf-document-with-interactive-form-fields-in-c/) | Узнайте, как создавать PDF‑документы с интерактивными полями формы на C# с помощью Aspose.PDF. |
 | [Как создать PDF с Aspose – Добавить поле в коллекцию](./how-to-create-pdf-with-aspose-add-field-to-collection/) | Узнайте, как добавить поле в коллекцию при создании PDF с помощью Aspose.PDF для .NET. |
 | [Создать PDF‑документ с несколькими виджетами TextBox – пошаговое руководство](./create-pdf-document-with-multiple-textbox-widgets-step-st/) | Узнайте, как создавать PDF‑документы с несколькими виджетами TextBox, используя Aspose.PDF для .NET в этом пошаговом руководстве. |
-| [Как добавить текстовое поле в PDF – создать поле формы PDF и сохранить отредактированный документ](./how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/) | Узнайте, как добавить текстовое поле в PDF, создать поле формы и сохранить изменённый документ с помощью Aspose.PDF для .NET. |
 | [Как добавить текстовое поле PDF с Aspose.PDF в C#](./how-to-add-text-field-pdf-with-aspose-pdf-in-c/) | Узнайте, как добавить текстовое поле в PDF с помощью Aspose.PDF для .NET на C#. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
