@@ -225,7 +225,6 @@ Console.WriteLine($"Modified PDF saved to {outputPath}");
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索替代實作方式。
 
 - [如何新增文字方塊 PDF – 建立 PDF 表單欄位並儲存編輯後的 PDF 文件](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
-- [使用 Aspose 建立 PDF 文件 – 新增文字方塊欄位](/pdf/english/net/programming-with-forms/create-pdf-document-with-aspose-add-text-box-field/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
