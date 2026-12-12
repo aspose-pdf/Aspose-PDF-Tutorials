@@ -28,15 +28,11 @@ schemas:
     text: We need a `Document` object that represents the existing file. Aspose.PDF
       makes this a one‑liner.
   - name: – Create a TextBox field on the target page
-    text: We’ll place the textbox on page 1 (index 0) inside a rectangle that defines
+    text: We’ll place the textbox on page 1 (index 1) inside a rectangle that defines
       its size and position. The rectangle uses points (1 inch = 72 points).
   - name: – Assign a name to the field
     text: Every form field needs a unique identifier. This name is what you’ll reference
       later when extracting data.
-  - name: – Enable multiple widget annotations (optional but handy)
-    text: If you want the same textbox to appear on several pages, set `MultipleWidgetAnnotations`
-      to `true`. For a single‑page comment field you can skip this, but it doesn’t
-      hurt.
   - name: – Add the TextBox field to the document’s form collection
     text: Now the field becomes part of the PDF’s interactive form.
   - name: – Save the modified PDF
@@ -45,10 +41,11 @@ schemas:
     text: Yes. Just assign `textBox.Value = "Enter your comment here";` before adding
       the field.
   - name: What if I need a multiline textbox?
-    text: 'Set the `IsMultiline` property:'
-  - name: How do I change the appearance (border, background)?
-    text: '```csharp textBox.BorderColor = Color.Black; textBox.BorderWidth = 1; textBox.BackgroundColor
-      = Color.LightYellow; ```'
+    text: 'Set the `Multiline` property:'
+  - name: How do I change the appearance (border)?
+    text: '```csharp
+textBox.Color = Color.Black; // border color
+```'
   - name: Does this work with PDF/A or encrypted PDFs?
     text: 'Aspose.PDF can handle PDF/A‑1b, PDF/A‑2b, and encrypted files as long as
       you provide the password when loading:'
@@ -71,11 +68,11 @@ url: /net/programming-with-forms/add-text-box-to-pdf-form-complete-c-guide/
 
 Ever needed to **add text box to PDF form** but weren’t sure which API calls to use? You’re not the only one. Whether you’re building a feedback collector, a contract‑signing portal, or a simple comment field, a fillable text box is the go‑to solution. In this guide we’ll walk through the exact steps to **create fillable PDF textbox** and also answer the common query **how to add comment field PDF** using Aspose.PDF for .NET.
 
-We’ll start with a clean PDF, sprinkle a textbox onto page 1, give it a friendly name, enable multiple widgets, and finally save the result. By the end you’ll have a ready‑to‑use PDF that anyone can open in Adobe Reader, type a comment, and hit Save. No external tools, no manual editing—just pure C# code.
+We’ll start with a clean PDF, sprinkle a textbox onto page 1, give it a friendly name, add it to additional pages if needed, and finally save the result. By the end you’ll have a ready‑to‑use PDF that anyone can open in Adobe Reader, type a comment, and hit Save. No external tools, no manual editing—just pure C# code.
 
 ## Prerequisites
 
-- .NET 6.0 or later (the code works with .NET Framework 4.7+ as well)  
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - Visual Studio 2022 or any IDE you prefer  
 - Aspose.PDF for .NET NuGet package (`Install-Package Aspose.PDF`)  
 - A source PDF (`input.pdf`) located in a folder you control  
@@ -93,7 +90,6 @@ We need a `Document` object that represents the existing file. Aspose.PDF makes 
 ```csharp
 using Aspose.Pdf;
 using Aspose.Pdf.Forms;
-using System.Drawing;
 
 // Load the source PDF
 Document doc = new Document(@"C:\MyPdfs\input.pdf");
@@ -103,11 +99,11 @@ Document doc = new Document(@"C:\MyPdfs\input.pdf");
 
 ### Step 2 – Create a TextBox field on the target page
 
-We’ll place the textbox on page 1 (index 0) inside a rectangle that defines its size and position. The rectangle uses points (1 inch = 72 points).
+We’ll place the textbox on page 1 (index 1) inside a rectangle that defines its size and position. The rectangle uses points (1 inch = 72 points).
 
 ```csharp
 // Define the rectangle: left, bottom, right, top
-Rectangle rect = new Rectangle(100, 600, 300, 630);
+Aspose.Pdf.Rectangle rect = new Aspose.Pdf.Rectangle(100, 600, 300, 630);
 
 // Create the TextBox field on page 1
 TextBoxField textBox = new TextBoxField(doc.Pages[1], rect);
@@ -120,20 +116,10 @@ TextBoxField textBox = new TextBoxField(doc.Pages[1], rect);
 Every form field needs a unique identifier. This name is what you’ll reference later when extracting data.
 
 ```csharp
-textBox.FieldName = "Comments";
+textBox.Name = "Comments";
 ```
 
 *Why this matters:* Naming the field `"Comments"` lets you retrieve the user’s input with `doc.Form["Comments"]` after the PDF is filled out. It also shows up in the PDF readers’ field list.
-
-### Step 4 – Enable multiple widget annotations (optional but handy)
-
-If you want the same textbox to appear on several pages, set `MultipleWidgetAnnotations` to `true`. For a single‑page comment field you can skip this, but it doesn’t hurt.
-
-```csharp
-textBox.MultipleWidgetAnnotations = true;
-```
-
-*Why this matters:* Multiple widgets share the same data, so a user can type once and see the same comment on every page that contains the widget. It’s a neat trick for multi‑page contracts.
 
 ### Step 5 – Add the TextBox field to the document’s form collection
 
@@ -163,7 +149,6 @@ Putting everything together, here’s a self‑contained console application you
 using System;
 using Aspose.Pdf;
 using Aspose.Pdf.Forms;
-using System.Drawing; // for Rectangle
 
 namespace PdfFormDemo
 {
@@ -176,19 +161,20 @@ namespace PdfFormDemo
             Document doc = new Document(inputPath);
 
             // 2️⃣ Define the rectangle where the textbox will live
-            Rectangle rect = new Rectangle(100, 600, 300, 630);
+            Aspose.Pdf.Rectangle rect = new Aspose.Pdf.Rectangle(100, 600, 300, 630);
 
             // 3️⃣ Create the TextBox field on page 1 (index 1)
             TextBoxField textBox = new TextBoxField(doc.Pages[1], rect)
             {
                 // 4️⃣ Give it a meaningful name
-                FieldName = "Comments",
+                Name = "Comments",
 
-                // 5️⃣ Allow the same widget on multiple pages (optional)
-                MultipleWidgetAnnotations = true
+                // 5️⃣ Enable multiline input (optional)
+                Multiline = true,
+                MaxLen = 500
             };
 
-            // 6️⃣ Add the field to the form collection
+            // 6️⃣ Add the field to the document’s form collection
             doc.Form.Add(textBox);
 
             // 7️⃣ Save the updated PDF
@@ -211,27 +197,27 @@ Yes. Just assign `textBox.Value = "Enter your comment here";` before adding the 
 
 ### What if I need a multiline textbox?
 
-Set the `IsMultiline` property:
+Set the `Multiline` property and optionally limit the length with `MaxLen`:
 
 ```csharp
-textBox.IsMultiline = true;
-textBox.MaxLength = 500; // optional limit
+textBox.Multiline = true;
+textBox.MaxLen = 500; // optional character limit
 ```
 
-### How do I change the appearance (border, background)?
+### How do I change the appearance (border)?
 
 ```csharp
-textBox.BorderColor = Color.Black;
-textBox.BorderWidth = 1;
-textBox.BackgroundColor = Color.LightYellow;
+textBox.Color = Aspose.Pdf.Color.Black; // sets the border color
 ```
+
+*Note:* Form fields do not expose a direct background‑fill property.
 
 ### Does this work with PDF/A or encrypted PDFs?
 
 Aspose.PDF can handle PDF/A‑1b, PDF/A‑2b, and encrypted files as long as you provide the password when loading:
 
 ```csharp
-Document doc = new Document(inputPath, new LoadOptions { Password = "secret" });
+Document doc = new Document(inputPath, "secret");
 ```
 
 ### What if I need the textbox on a different page?
@@ -240,7 +226,6 @@ Replace `doc.Pages[1]` with the desired page index (`doc.Pages[2]` for page 3,
 
 ## Pro Tips
 
-- **Pro tip:** Use `doc.Form.RefreshAppearance();` after adding multiple fields to ensure all widgets render correctly in older PDF viewers.
 - **Watch out for:** Overlapping rectangles. If two fields share the same area, Acrobat may hide one of them.
 - **Performance note:** When processing thousands of PDFs, reuse a single `Document` instance for reading and only clone the form field to avoid repeated allocations.
 
@@ -248,7 +233,6 @@ Replace `doc.Pages[1]` with the desired page index (`doc.Pages[2]` for page 3,
 
 Now that you know how to **add text box to PDF form**, you might want to explore related topics:
 
-- **Create fillable PDF textbox** with validation rules (`textBox.Validate = new RegExValidator("[A-Za-z0-9]+");`)
 - **Add radio buttons or check boxes** to build a full questionnaire
 - **Flatten the form** after submission to prevent further editing (`doc.Form.Flatten();`)
 - **Extract entered data** using `doc.Form["Comments"].Value` and store it in a database
