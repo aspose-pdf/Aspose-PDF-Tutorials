@@ -26,7 +26,7 @@ Before we jump into the code, there are a few things you’ll need to ensure you
 1. IDE for .NET Development: If you haven't already, choose and install an Integrated Development Environment (IDE) such as Visual Studio or JetBrains Rider. These tools will help you write, test, and debug your code efficiently.
 2. Aspose.PDF for .NET Library: You can get started by downloading the Aspose.PDF library. Visit the [download page](https://releases.aspose.com/pdf/net/) to grab the latest version. This library is essential for creating and manipulating PDF documents.
 3. Basic Knowledge of C#: While this guide will walk you through everything, having a basic understanding of C# will help you grasp the concepts more quickly.
-4. .NET Framework: Ensure you have the .NET framework installed on your machine. You can find the necessary requirements in the [Aspose documentation](https://reference.aspose.com/pdf/net/).
+4. A .NET development environment (Visual Studio or the `dotnet` CLI).
 
 Now that we've covered the prerequisites, let's move on to the fun part—importing the packages we’ll be working with.
 
@@ -83,19 +83,29 @@ By setting the left and top margins to zero, we ensure that our shapes will take
 
 ## Step 4: Add Rectangles with Z-order Control
 
-Now the exciting part—adding rectangles! Each rectangle can have a designated Z-order. The Z-order determines which rectangle appears on top of others. We'll define a method for adding rectangles.
+Now the exciting part—adding rectangles! Each rectangle can have a designated Z-order. We'll define a method for adding rectangles.
 
 ```csharp
 void AddRectangle(Aspose.Pdf.Page page, float x, float y, float width, float height, Aspose.Pdf.Color color, int zOrder)
 {
-    // Create a new rectangle
-    Aspose.Pdf.Rectangle rectangle = new Aspose.Pdf.Rectangle(x, y, x + width, y + height);
-    // Create the graph for the page
-    Aspose.Pdf.Operators.Graph graph = new Aspose.Pdf.Operators.Graph(page);
-    graph.ZOrder = zOrder; // Set Z-Order of the rectangle
-    // Create a color brush
-    Pen pen = new Pen(color);
-    graph.DrawRectangle(pen, rectangle);
+    // Create a rectangle shape
+    var rectShape = new Aspose.Pdf.Drawing.Rectangle(x, y, width, height);
+    // Set the shape's appearance (stroke and fill color)
+    rectShape.GraphInfo = new GraphInfo
+    {
+        Color = color,      // Border (stroke) color
+        FillColor = color   // Fill color
+    };
+
+    // Create a graph that covers the whole page
+    var graph = new Aspose.Pdf.Drawing.Graph(page.PageInfo.Width, page.PageInfo.Height);
+    // Set Z-Order (ZIndex) of the graph
+    graph.ZIndex = zOrder;
+
+    // Add the rectangle shape to the graph
+    graph.Shapes.Add(rectShape);
+    // Add the graph to the page
+    page.Paragraphs.Add(graph);
 }
 ```
 This method takes in parameters for positioning, size, color, and Z-order, allowing flexibility in how shapes are drawn on the page.
@@ -105,14 +115,14 @@ This method takes in parameters for positioning, size, color, and Z-order, allow
 Now we can create rectangles on our page using the method we defined above.
 
 ```csharp
-// Create a new rectangle with Color as Red, Z-Order as 0 and certain dimensions
+// Create a new rectangle with Color as Red and Z-Order as 2
 AddRectangle(page1, 50, 40, 60, 40, Aspose.Pdf.Color.Red, 2);
-// Create a new rectangle with Color as Blue, Z-Order as 0 and certain dimensions
+// Create a new rectangle with Color as Blue and Z-Order as 1
 AddRectangle(page1, 20, 20, 30, 30, Aspose.Pdf.Color.Blue, 1);
-// Create a new rectangle with Color as Green, Z-Order as 0 and certain dimensions
+// Create a new rectangle with Color as Green and Z-Order as 0
 AddRectangle(page1, 40, 40, 60, 30, Aspose.Pdf.Color.Green, 0);
 ```
-Here, we’re adding three rectangles with varying colors and Z-order values. The rectangle with the highest Z-order will appear on top when viewed in the PDF.
+Here, we’re adding three rectangles with varying colors and Z-order values.
 
 ## Step 6: Save the Document 
 
