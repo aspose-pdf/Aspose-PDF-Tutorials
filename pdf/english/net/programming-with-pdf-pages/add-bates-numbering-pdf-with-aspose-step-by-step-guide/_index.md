@@ -30,12 +30,10 @@ schemas:
   name: Add bates numbering pdf with Aspose – step‑by‑step guide
   steps:
   - name: What if I need a different font or position?
-    text: 'The `BatesNumberingArtifact` exposes properties such as `FontSize`, `FontColor`,
-      `HorizontalAlignment`, and `VerticalAlignment`. For example:'
+    text: 'The `BatesNArtifact` exposes properties such as `TextState.FontSize`,
+      `TextState.ForegroundColor`, `ArtifactHorizontalAlignment`, and `ArtifactVerticalAlignment`. For example:'
   - name: How do I exclude a specific page from numbering?
-    text: Create a separate `BatesNumberingArtifact` for the pages you want to number
-      and add it only to those pages. Pages without an attached artifact will remain
-      unnumbered.
+    text: Create a separate `BatesNArtifact` for the pages you want to number and add it only to those pages. Pages without an attached artifact will remain unnumbered.
   - name: Does this work with existing PDFs?
     text: 'Yes. Instead of `new Document()`, load an existing file:'
   type: HowTo
@@ -67,7 +65,7 @@ By the end you will have a fully functional C# console application that produces
 
 ## Prerequisites
 
-* .NET 6.0 SDK or later (the code also works with .NET Framework 4.8).  
+* A .NET development environment (Visual Studio or the `dotnet` CLI).
 * Visual Studio 2022 or any C#‑compatible IDE.  
 * A valid Aspose.Pdf for .NET license (or a free evaluation key).  
 * Basic familiarity with C# syntax.
@@ -81,17 +79,18 @@ Create a new console project and add the Aspose.Pdf NuGet package:
 ```bash
 dotnet new console -n BatesNumberingDemo
 cd BatesNumberingDemo
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
 The `using` directives required for the example are:
 
 ```csharp
+using System;
+using System.IO;
 using Aspose.Pdf;
-using Aspose.Pdf.Artifacts;
 ```
 
-These namespaces give you access to the `Document`, `Page`, and `BatesNumberingArtifact` classes used later.
+These namespaces give you access to the `Document`, `Page`, and `BatesNArtifact` classes used later.
 
 ## Step 2: Add a blank page pdf
 
@@ -100,35 +99,39 @@ A Bates number must be attached to a page, so we first create a blank page that 
 ```csharp
 // Step 2: Add a blank page pdf
 Document pdfDocument = new Document();          // creates an empty PDF
-Page pdfPage = pdfDocument.Pages.Add();         // adds the first (blank) page
+pdfDocument.Pages.Add();                        // adds the first (blank) page
 ```
 
 The `Document` class represents the whole PDF file, while `Pages.Add()` inserts a new, empty page at the end of the document’s page collection. Because the document starts empty, this call also creates the first page.
 
 ## Step 3: Configure the Bates numbering artifact
 
-Now we define how the Bates numbers should look. The `BatesNumberingArtifact` lets you set the start number, prefix, suffix, and formatting options.
+Now we define how the Bates numbers should look. The `BatesNArtifact` lets you set the start number, prefix, suffix, and formatting options.
 
 ```csharp
 // Step 3: Define Bates numbering settings
-BatesNumberingArtifact batesArtifact = new BatesNumberingArtifact(pdfPage)
+var batesArtifact = new BatesNArtifact
 {
     StartNumber = 1000,          // first number in the sequence
     Prefix = "CASE-",            // custom prefix before each number
-    // Optional: you can also set Suffix, FontSize, FontColor, etc.
+    // Optional styling
+    TextState = { FontSize = 12, ForegroundColor = Color.Blue },
+    ArtifactHorizontalAlignment = HorizontalAlignment.Right,
+    ArtifactVerticalAlignment = VerticalAlignment.Bottom,
+    Opacity = 0.8
 };
 ```
 
 **Why this matters:**  
-Setting `StartNumber` to **1000** matches typical legal case file conventions. The `Prefix` ensures each number appears as **CASE‑1000**, **CASE‑1001**, … which is easier to search and sort.
+Setting `StartNumber` to **1000** matches typical legal case file conventions. The `Prefix` ensures each number appears as **CASE‑1000**, **CASE‑1001**, … which is easier to search and sort. The additional properties control appearance and placement.
 
-## Step 4: Attach the artifact to the page
+## Step 4: Attach the artifact to the pages
 
-The artifact must be added to the page’s `Artifacts` collection so that Aspose renders it on every page during saving.
+The artifact must be added to the document’s page collection so that Aspose renders it on every page during saving.
 
 ```csharp
-// Step 4: Attach the Bates numbering artifact to the PDF page
-pdfPage.Artifacts.Add(batesArtifact);
+// Step 4: Attach the Bates numbering artifact to all pages
+pdfDocument.Pages.AddBatesNumbering(batesArtifact);
 ```
 
 When the document is saved, Aspose automatically repeats the artifact on all pages, incrementing the number for each subsequent page.
@@ -139,8 +142,8 @@ If you need more pages, simply repeat `pdfDocument.Pages.Add()`. The Bates numbe
 
 ```csharp
 // Example: add two more pages
-pdfDocument.Pages.Add();
-pdfDocument.Pages.Add();
+pdfDocument.Pages.Add(); // page 2
+pdfDocument.Pages.Add(); // page 3
 ```
 
 ## Step 6: Save the PDF – generate pdf programmatically
@@ -177,7 +180,6 @@ Putting everything together, here is a complete console program you can copy, pa
 using System;
 using System.IO;
 using Aspose.Pdf;
-using Aspose.Pdf.Artifacts;
 
 namespace BatesNumberingDemo
 {
@@ -189,17 +191,21 @@ namespace BatesNumberingDemo
             Document pdfDocument = new Document();
 
             // Add a blank page pdf
-            Page pdfPage = pdfDocument.Pages.Add();
+            pdfDocument.Pages.Add();
 
             // Define Bates numbering settings (add bates numbering pdf)
-            BatesNumberingArtifact batesArtifact = new BatesNumberingArtifact(pdfPage)
+            var batesArtifact = new BatesNArtifact
             {
                 StartNumber = 1000,
-                Prefix = "CASE-"
+                Prefix = "CASE-",
+                TextState = { FontSize = 12, ForegroundColor = Color.Blue },
+                ArtifactHorizontalAlignment = HorizontalAlignment.Right,
+                ArtifactVerticalAlignment = VerticalAlignment.Bottom,
+                Opacity = 0.8
             };
 
-            // Attach the artifact to the page
-            pdfPage.Artifacts.Add(batesArtifact);
+            // Attach the artifact to all pages
+            pdfDocument.Pages.AddBatesNumbering(batesArtifact);
 
             // (Optional) add more pages to see incremented numbers
             pdfDocument.Pages.Add(); // page 2
@@ -227,18 +233,19 @@ Run the program with `dotnet run`. After execution, locate the file on your desk
 
 ### What if I need a different font or position?
 
-The `BatesNumberingArtifact` exposes properties such as `FontSize`, `FontColor`, `HorizontalAlignment`, and `VerticalAlignment`. For example:
+The `BatesNArtifact` exposes properties such as `TextState.FontSize`,
+`TextState.ForegroundColor`, `ArtifactHorizontalAlignment`, and `ArtifactVerticalAlignment`. For example:
 
 ```csharp
-batesArtifact.FontSize = 12;
-batesArtifact.FontColor = Color.Blue;
-batesArtifact.HorizontalAlignment = HorizontalAlignment.Left;
-batesArtifact.VerticalAlignment = VerticalAlignment.Top;
+batesArtifact.TextState.FontSize = 14;
+batesArtifact.TextState.ForegroundColor = Color.Red;
+batesArtifact.ArtifactHorizontalAlignment = HorizontalAlignment.Left;
+batesArtifact.ArtifactVerticalAlignment = VerticalAlignment.Top;
 ```
 
 ### How do I exclude a specific page from numbering?
 
-Create a separate `BatesNumberingArtifact` for the pages you want to number and add it only to those pages. Pages without an attached artifact will remain unnumbered.
+Create a separate `BatesNArtifact` for the pages you want to number and add it only to those pages. Pages without an attached artifact will remain unnumbered.
 
 ### Does this work with existing PDFs?
 
