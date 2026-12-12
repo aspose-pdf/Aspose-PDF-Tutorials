@@ -15,16 +15,16 @@ description: The Aspose.PDF for .NET Programming with Operators tutorials teach 
 # Programming with Operators
 
 
-Aspose.PDF for .NET's "Programming with Operators" tutorials guide you through the essential concepts and techniques for working with operators in PDF programming. You will learn how to manipulate the content, layout and properties of PDF documents using operators. These tutorials will help you master common operations and create custom PDF documents with Aspose.PDF for .NET. Follow these tutorials to enrich your PDF programming skills and create professional looking documents.
+Aspose.PDF for .NET's "Programming with Operators" tutorials guide you through the essential concepts and techniques for working with operators in PDF programming. These tutorials will help you master common operations and create custom PDF documents with Aspose.PDF for .NET. Follow these tutorials to enrich your PDF programming skills and create professional looking documents.
 
 Below is a short code example that demonstrates adding a text operator to a PDF page:
 
 ```csharp
-// Example: Adding a text operator to a PDF page
-PdfDocument pdf = new PdfDocument();
-Page page = pdf.Pages.Add();
-page.Contents.Add(new TextFragment("Hello, PDF!"));
-pdf.Save("output.pdf");
+using Aspose.Pdf;
+Document doc = new Document();
+Page page = doc.Pages.Add();
+page.Paragraphs.Add(new TextFragment("Hello, PDF!"));
+doc.Save("output.pdf");
 ```
 
 ## Tutorials
