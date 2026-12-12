@@ -53,7 +53,6 @@ Az Aspose.PDF for .NET „Képekkel programozás” című oktatóanyagai végig
 | [Üres PDF oldal létrehozása – Teljes útmutató képek hozzáadásához, vágásához és átméretezéséhez](./create-blank-pdf-page-full-guide-to-adding-cropping-resizing/) | Ismerje meg, hogyan hozhat létre üres PDF oldalt, majd adjon hozzá, vágjon és méretezzen képeket az Aspose.PDF for .NET segítségével. |
 | [Képek tömörítése DOCX-ben – Fájlméret csökkentése](./compress-images-in-docx-reduce-file-size/) | Ismerje meg, hogyan tömörítheti a DOCX dokumentumok képeit a fájlméret csökkentése érdekében az Aspose.PDF for .NET segítségével. |  
 | [Kép vágása PDF-ben az Aspose.PDF segítségével – Teljes útmutató](./crop-image-in-pdf-with-aspose-pdf-complete-guide/) | Tanulja meg, hogyan vághat le képeket PDF-ben az Aspose.PDF for .NET segítségével lépésről lépésre útmutatóval. |  
-| [AI Copilot létrehozása PDF képleírásához – lépésről‑lépésre útmutató](./create-ai-copilot-for-pdf-image-description-step-by-step-gui/) | Ismerje meg, hogyan hozhat létre AI Copilotot a PDF képek leírásához az Aspose.PDF for .NET segítségével, lépésről‑lépésre útmutató. |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
