@@ -53,7 +53,6 @@ Tyto tutoriály také obsahují podrobné příklady kódu, jasná vysvětlení 
 | [Přidat textové pole do PDF formuláře – Kompletní průvodce C#](./add-text-box-to-pdf-form-complete-c-guide/) | Naučte se, jak pomocí Aspose.PDF pro .NET přidat textové pole do PDF formuláře v kompletním C# průvodci. |
 | [Jak vytvořit PDF pomocí Aspose – Přidat formulářové pole a stránky](./how-to-create-pdf-with-aspose-add-form-field-and-pages/) | Naučte se, jak pomocí Aspose.PDF pro .NET vytvořit PDF, přidat formulářová pole a stránky v jednom průvodci. |
 | [Jak vytvořit PDF dokument s interaktivními formulářovými poli v C#](./how-to-create-pdf-document-with-interactive-form-fields-in-c/) | Naučte se pomocí Aspose.PDF pro .NET vytvořit PDF dokument s interaktivními formulářovými poli v jazyce C#. |
-| [Jak přidat textové pole PDF pomocí Aspose.PDF v C#](./how-to-add-text-field-pdf-with-aspose-pdf-in-c/) | Naučte se, jak pomocí Aspose.PDF pro .NET přidat textové pole do PDF dokumentu v C#. |
 | [Import FDF do PDF pomocí C# – Kompletní průvodce krok za krokem](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) | Naučte se, jak importovat soubory FDF do PDF pomocí C# s podrobným krok za krokem návodem. |
 | [Uložit PDF dokument pomocí Aspose.PDF – kompletní průvodce](./save-pdf-document-with-aspose-pdf-complete-guide/) | Kompletní návod, jak uložit PDF dokument pomocí Aspose.PDF v .NET, včetně nastavení možností a optimalizace výstupu. |
 
