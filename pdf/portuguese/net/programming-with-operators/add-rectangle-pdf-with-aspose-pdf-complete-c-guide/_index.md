@@ -228,7 +228,6 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 
 - [Criar Documento PDF com Aspose.PDF – Adicionar Página, Forma & Salvar](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Criar Retângulo Preenchido Aspose Pdf Net](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-- [Como Criar PDF com Aspose – Adicionar Campo de Formulário e Páginas](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

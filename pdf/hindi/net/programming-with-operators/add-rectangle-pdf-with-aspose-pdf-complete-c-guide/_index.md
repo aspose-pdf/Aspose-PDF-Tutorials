@@ -227,7 +227,6 @@ class Program
 
 - [Aspose.PDF के साथ PDF दस्तावेज़ बनाएं – पेज, Shape जोड़ें और सहेजें](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Aspose Pdf Net में Fill Rectangle बनाएं](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-- [Aspose के साथ PDF कैसे बनाएं – फ़ॉर्म फ़ील्ड और पेज जोड़ें](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

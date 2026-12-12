@@ -228,7 +228,6 @@ Vous avez une variante à partager ? Laissez un commentaire ci‑dessous, et b
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer un PDF avec Aspose – Ajouter un champ de formulaire et des pages](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [Comment ajouter et extraire des champs de formulaire PDF en utilisant Aspose.PDF pour .NET : Guide complet](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

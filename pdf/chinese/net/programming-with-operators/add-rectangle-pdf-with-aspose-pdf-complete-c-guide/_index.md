@@ -226,7 +226,6 @@ class Program
 
 - [使用 Aspose.PDF 创建 PDF 文档 – 添加页面、形状并保存](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Aspose Pdf Net 创建填充矩形](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-- [使用 Aspose 创建 PDF – 添加表单字段和页面](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

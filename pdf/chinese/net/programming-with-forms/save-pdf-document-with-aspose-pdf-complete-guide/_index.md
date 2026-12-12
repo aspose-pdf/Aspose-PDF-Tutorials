@@ -223,7 +223,6 @@ namespace AsposePdfFormDemo
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本指南演示的技巧之上。每篇资源都提供完整的可运行代码示例以及逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [How to Create PDF with Aspose – Add Form Field and Pages](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [How to Add and Extract PDF Form Fields Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

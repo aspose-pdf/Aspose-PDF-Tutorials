@@ -227,7 +227,6 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Vytvoření PDF dokumentu pomocí Aspose.PDF – Přidání stránky, tvaru a uložení](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Vytvoření vyplněného obdélníku Aspose Pdf Net](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-- [Jak vytvořit PDF pomocí Aspose – Přidání formulářového pole a stránek](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
