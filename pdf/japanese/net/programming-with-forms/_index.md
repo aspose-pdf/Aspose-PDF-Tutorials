@@ -56,7 +56,6 @@ Aspose.PDF for .NETの「フォームを使ったプログラミング」チュ�
 | [AsposeでPDFを作成 – フィールドとページを追加](./how-to-create-pdf-with-aspose-add-form-field-and-pages/) Aspose.PDF for .NET を使用して、PDF にフォームフィールドとページを追加する手順をステップバイステップで解説します。 |  
 | [複数ウィジェットで PDF ドキュメントを作成 – ステップバイステップ ガイド](./create-pdf-document-with-multiple-widgets-step-by-step-guide/) Aspose.PDF for .NET を使用して、複数のウィジェットを含む PDF ドキュメントを作成する方法をステップバイステップで解説します。 |  
 | [ページとテキストボックスフィールドでPDFを作成 – 完全C#ガイド](./create-pdf-with-pages-and-text-box-fields-full-c-guide/) Aspose.PDF for .NET を使用して、ページとテキストボックスフィールドを含む PDF を作成する方法をステップバイステップで解説します。 |  
-| [PDF ドキュメント作成（C#） – マルチページフォームのステップバイステップガイド](./create-pdf-document-c-step-by-step-guide-to-multi-page-forms/) Aspose.PDF for .NET を使用して、C# でマルチページのフォーム付き PDF ドキュメントを作成する方法をステップバイステップで解説します。 |  
 | [C# と Aspose.Pdf を使用したマルチページフォームの作成 – ステップバイステップ ガイド](./create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/) Aspose.PDF for .NET を使用し、C# でマルチページ PDF フォームを作成する手順をステップバイステップで紹介します。 |  
 | [C# で FDF を PDF にインポート – 完全ステップバイステップ ガイド](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) Aspose.PDF for .NET を使用して、C# で FDF ファイルを PDF にインポートする方法をステップバイステップで解説します。 |  
 | [Aspose.PDF で PDF ドキュメントを保存する – 完全ガイド](./save-pdf-document-with-aspose-pdf-complete-guide/) Aspose.PDF を使用して PDF ドキュメントを保存する完全な手順を解説します。 |  
