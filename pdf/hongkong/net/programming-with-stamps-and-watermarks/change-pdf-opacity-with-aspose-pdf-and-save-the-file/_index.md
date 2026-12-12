@@ -216,7 +216,6 @@ pdfDoc.Save(@"YOUR_DIRECTORY\output.pdf");
 以下教學涵蓋與本指南密切相關的主題，並在此基礎上延伸技術。每個資源都提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
 - [如何在 C# 中使用 Aspose.PDF 為 PDF 加入透明度](/pdf/english/net/images-graphics/how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
-- [如何使用 Aspose.PDF 新增圖形狀態並控制透明度](/pdf/english/net/images-graphics/how-to-add-graphics-state-pdf-and-control-transparency-with/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

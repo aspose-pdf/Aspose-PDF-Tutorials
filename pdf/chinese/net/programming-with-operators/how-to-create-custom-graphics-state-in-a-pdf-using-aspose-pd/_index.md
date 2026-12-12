@@ -202,7 +202,6 @@ PDF 页面将其资源（字体、图像、图形状态等）存储在附加到�
 
 以下教程与本指南所示技术密切相关，帮助您进一步掌握 API 功能并探索替代实现方案。
 
-- [How to add graphics state pdf and control transparency with Aspose.PDF](/pdf/english/net/images-graphics/how-to-add-graphics-state-pdf-and-control-transparency-with/)
 - [How to create empty graphics state in a PDF with C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

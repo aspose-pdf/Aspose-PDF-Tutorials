@@ -115,8 +115,6 @@ Tanuld meg, hogyan állíthatsz be grafikai állapotot PDF-dokumentumokban az As
 Ismerje meg, hogyan helyezhet fel maszkot a PDF-re, és engedélyezheti az automatikus tálcaválasztást az Aspose.PDF for .NET segítségével.
 
 
-### [Hogyan adjon hozzá grafikai állapotot PDF-hez és vezérelje az átlátszóságot az Aspose.PDF segítségével](./how-to-add-graphics-state-pdf-and-control-transparency-with/)
-Ismerje meg, hogyan állíthat be grafikai állapotot és szabályozhatja az átlátszóságot PDF dokumentumokban az Aspose.PDF for .NET segítségével.
 
 ## További források
 

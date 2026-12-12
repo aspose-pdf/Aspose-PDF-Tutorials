@@ -123,8 +123,6 @@ Aprenda a adicionar carimbos de imagem aos cabeçalhos de PDF com o Aspose.PDF p
 ### [Como adicionar um carimbo de imagem a um PDF usando Aspose.PDF para .NET: um guia completo](./add-image-stamp-pdf-aspose-dotnet/)
 Aprenda a adicionar carimbos de imagem, como logotipos ou marcas d'água, aos seus PDFs usando o Aspose.PDF para .NET. Este guia aborda configuração, implementação e aplicações práticas.
 
-### [Como adicionar estado gráfico ao PDF e controlar transparência com Aspose.PDF](./how-to-add-graphics-state-pdf-and-control-transparency-with/)
-Aprenda a usar o estado gráfico para aplicar transparência avançada em PDFs com Aspose.PDF para .NET.
 
 ### [Como converter páginas PDF em imagens PNG usando Aspose.PDF para .NET](./convert-pdf-page-to-png-aspose-dotnet/)
 Aprenda a converter páginas PDF em imagens PNG de alta qualidade usando o Aspose.PDF para .NET. Siga este guia passo a passo com exemplos de código e práticas recomendadas.

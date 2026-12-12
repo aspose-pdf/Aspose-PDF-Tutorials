@@ -207,7 +207,6 @@ Nyugodtan módosítsa a kódot többoldalas dokumentumokhoz, különböző átl�
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan adhatunk hozzá grafikus állapotot PDF-hez és szabályozhatjuk az átlátszóságot az Aspose.PDF segítségével](/pdf/english/net/images-graphics/how-to-add-graphics-state-pdf-and-control-transparency-with/)
 - [Hogyan hozhatunk létre üres grafikus állapotot egy PDF-ben C#‑ban](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

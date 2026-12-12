@@ -241,7 +241,6 @@ class ChangePdfOpacityDemo
 निम्नलिखित ट्यूटोरियल्स निकट से संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
 - [C# में Aspose.PDF का उपयोग करके PDF में ट्रांसपेरेंसी कैसे जोड़ें](/pdf/english/net/images-graphics/how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
-- [Aspose.PDF के साथ ग्राफ़िक्स स्टेट PDF जोड़ें और ट्रांसपेरेंसी नियंत्रित करें](/pdf/english/net/images-graphics/how-to-add-graphics-state-pdf-and-control-transparency-with/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
