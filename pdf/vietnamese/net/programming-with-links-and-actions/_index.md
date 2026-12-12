@@ -23,7 +23,6 @@ Trang hướng dẫn "Lập trình với Liên kết và Hành động" trên As
 | [Tạo liên kết ứng dụng trong tệp PDF](./create-application-link/) Tìm hiểu cách tạo liên kết ứng dụng trong tệp PDF bằng Aspose.PDF cho .NET. Hướng dẫn từng bước để tăng cường tính tương tác trong tệp PDF của bạn. |  
 | [Tạo liên kết tài liệu](./create-document-link/) | Khám phá cách tạo liên kết tài liệu trong PDF bằng Aspose.PDF cho .NET. Tăng cường khả năng điều hướng và tương tác trong tài liệu PDF của bạn. |
 | [Tạo siêu liên kết cục bộ trong tệp PDF](./create-local-hyperlink/) | Tìm hiểu cách tạo siêu liên kết cục bộ trong tệp PDF bằng Aspose.PDF cho .NET một cách dễ dàng với hướng dẫn từng bước của chúng tôi. |
-| [Trích xuất liên kết trong tệp PDF](./extract-links/) | Tìm hiểu cách dễ dàng trích xuất liên kết từ tệp PDF bằng Aspose.PDF cho .NET trong hướng dẫn từng bước này. |
 | [Nhận Điểm Đến Siêu Liên Kết Trong Tệp PDF](./get-hyperlink-destinations/) | Tìm hiểu cách trích xuất đích đến siêu liên kết từ tệp PDF dễ dàng bằng Aspose.PDF cho .NET. Làm theo hướng dẫn từng bước đơn giản này. |
 | [Nhận văn bản siêu liên kết trong tệp PDF](./get-hyperlink-text/) Tìm hiểu cách trích xuất văn bản siêu liên kết dễ dàng từ tệp PDF bằng Aspose.PDF cho .NET. Hướng dẫn từng bước và mã kèm theo. |
 | [Xóa hành động mở](./remove-open-action/) | Dễ dàng xóa các hành động mở khỏi PDF bằng Aspose.PDF cho .NET! Một hướng dẫn đơn giản với hướng dẫn từng bước để quản lý PDF hiệu quả. |

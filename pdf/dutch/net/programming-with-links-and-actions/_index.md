@@ -23,7 +23,6 @@ De tutorialpagina 'Programmeren met koppelingen en acties' op Aspose.PDF voor .N
 | [Applicatielink maken in PDF-bestand](./create-application-link/) Leer hoe u applicatiekoppelingen in PDF-bestanden kunt maken met Aspose.PDF voor .NET. Stapsgewijze handleiding voor het verbeteren van de interactiviteit in uw PDF's. |  
 | [Documentkoppeling maken](./create-document-link/) | Ontdek hoe u documentkoppelingen in PDF's kunt maken met Aspose.PDF voor .NET. Verbeter de navigatie en interactiviteit in uw PDF-documenten. |  
 | [Lokale hyperlink maken in PDF-bestand](./create-local-hyperlink/) | Leer hoe u moeiteloos lokale hyperlinks in PDF-bestanden kunt maken met Aspose.PDF voor .NET met onze stapsgewijze handleiding. |  
-| [Links uit PDF-bestand extraheren](./extract-links/) | Leer hoe u eenvoudig koppelingen uit PDF-bestanden kunt extraheren met Aspose.PDF voor .NET in deze stapsgewijze zelfstudie. |  
 | [Hyperlinkbestemmingen in PDF-bestand ophalen](./get-hyperlink-destinations/) | Leer hoe u eenvoudig hyperlinkbestemmingen uit PDF-bestanden kunt extraheren met Aspose.PDF voor .NET. Volg deze eenvoudige stapsgewijze tutorial. |  
 | [Hyperlinktekst in PDF-bestand ophalen](./get-hyperlink-text/) Leer hoe u moeiteloos hyperlinktekst uit een PDF-bestand haalt met Aspose.PDF voor .NET. Inclusief stapsgewijze handleiding en code. |  
 | [Open actie verwijderen](./remove-open-action/) | Verwijder eenvoudig geopende acties uit PDF's met Aspose.PDF voor .NET! Een eenvoudige tutorial met stapsgewijze instructies voor effectief PDF-beheer. |  
