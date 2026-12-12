@@ -48,7 +48,7 @@ We’ll cover everything you need to know: the required NuGet package, the struc
 
 Before you start, make sure you have:
 
-* .NET 6.0 SDK or later installed  
+* A .NET development environment (Visual Studio or the `dotnet` CLI).
 * Visual Studio 2022 (or any IDE that supports .NET)  
 * An Aspose.PDF for .NET license (the free trial works for experimentation)  
 
@@ -56,7 +56,7 @@ You also need a PDF file (`input.pdf`) that you want to edit. Place it in a fold
 
 ## What is a PDF page resource dictionary?
 
-A PDF page contains a **resource dictionary** that groups all objects the page can use—fonts, images, XObjects, and graphics states. The entry `ExtGState` holds *extended graphics states*, which control parameters such as line width, opacity, and blend mode.
+A PDF page contains a **resource dictionary** that groups all objects the page can use—fonts, images, XObjects, and graphics states.
 
 When you edit PDF page resources, you are directly manipulating this dictionary. Adding a new graphics state lets you reuse the same rendering parameters across multiple content streams without repeating the settings.
 
@@ -77,7 +77,7 @@ using System;
 using System.Collections.Generic;
 using Aspose.Pdf;
 using Aspose.Pdf.Text;
-using Aspose.Pdf.XObjects;
+using Aspose.Pdf.DataEditor;
 ```
 
 > **Pro tip:** If you plan to edit many pages, wrap the `Document` object in a `using` block to ensure all file handles are released promptly.
@@ -93,7 +93,6 @@ using (var pdfDocument = new Document("YOUR_DIRECTORY/input.pdf"))
     // Grab the first page (PDF pages are 1‑based)
     Page firstPage = pdfDocument.Pages[1];
 
-    // Ensure the page has a Resources dictionary; Aspose creates it if missing
     DictionaryEditor resourcesEditor = new DictionaryEditor(firstPage.Resources);
 ```
 
@@ -102,10 +101,6 @@ If the page does not already contain an `ExtGState` entry, we’ll create one la
 ## Step 3: Build a custom graphics state dictionary
 
 A graphics state is represented by a `CosPdfDictionary`. We’ll create one with three parameters:
-
-* **CA** – stroke opacity (`1` = fully opaque)  
-* **ca** – fill opacity (`0.5` = 50 % transparent)  
-* **BM** – blend mode (`Normal`)
 
 ```csharp
     // Access (or create) the ExtGState dictionary
@@ -134,7 +129,7 @@ A graphics state is represented by a `CosPdfDictionary`. We’ll create one with
 
     // Add each parameter to the new graphics state
     foreach (var p in parameters)
-        newGraphicsState.Add(p);
+        newGraphicsState.Add(p.Key, p.Value);
 ```
 
 ### Why these keys matter
@@ -144,7 +139,7 @@ A graphics state is represented by a `CosPdfDictionary`. We’ll create one with
 
 ## Step 4: Insert the new graphics state into the page resources
 
-We now add the freshly built graphics state under a custom name (`GS0`). The name can be any valid PDF name; we choose `GS0` for simplicity.
+We now add the freshly built graphics state under a custom name (`GS0`).
 
 ```csharp
     // Register the new graphics state with a custom name
@@ -173,28 +168,25 @@ Finally, write the updated document to disk.
 
 ### Expected result
 
-Opening `output.pdf` in any PDF viewer will show the original content unchanged (the graphics state does not affect appearance until it is used). However, the file now contains a new entry `GS0` in the first page’s `ExtGState` dictionary, which you can verify with a PDF inspection tool (e.g., Adobe Acrobat’s “Preflight” or `pdfinfo`).
+However, the file now contains a new entry `GS0` in the first page’s `ExtGState` dictionary, which you can verify with a PDF inspection tool (e.g., Adobe Acrobat’s “Preflight” or `pdfinfo`).
 
 ## Handling common edge cases
 
 | Situation | What to do |
 |-----------|------------|
-| **The page has no `Resources` dictionary** | Aspose automatically creates one when you access `firstPage.Resources`. No extra code is needed. |
 | **`ExtGState` already contains a key named `GS0`** | Choose a different name (`GS1`, `MyState`, etc.) or overwrite deliberately with `extGState["GS0"] = newGraphicsState;`. |
 | **You need to edit a later page** | Change `pdfDocument.Pages[1]` to the desired page index (`pdfDocument.Pages[5]` for page 5). |
-| **You want to apply the graphics state immediately** | Insert a `PdfContentEditor` call after the dictionary update: <br>`new PdfContentEditor(pdfDocument).AddGraphicsState(firstPage, "GS0");` (requires additional Aspose calls). |
-| **Running on .NET Framework instead of .NET 6** | The same code works; just ensure the Aspose.PDF version you reference targets your framework. |
 
 ## Full, runnable example
 
 Below is the complete program you can copy‑paste into `Program.cs`. Adjust the file paths as needed.
 
 ```csharp
+using Aspose.Pdf.DataEditor;
 using System;
 using System.Collections.Generic;
 using Aspose.Pdf;
 using Aspose.Pdf.Text;
-using Aspose.Pdf.XObjects;
 
 namespace PdfResourceEditor
 {
@@ -237,7 +229,7 @@ namespace PdfResourceEditor
                     new KeyValuePair<string, ICosPdfPrimitive>("BM", new CosPdfName("Normal"))
                 };
                 foreach (var p in parameters)
-                    newGraphicsState.Add(p);
+                    newGraphicsState.Add(p.Key, p.Value);
 
                 // Add the new graphics state under a custom name
                 const string gsName = "GS0";
