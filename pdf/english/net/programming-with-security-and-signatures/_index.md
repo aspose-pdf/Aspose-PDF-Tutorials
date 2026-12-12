@@ -154,7 +154,6 @@ pdf.Save("encrypted.pdf");
 | [How to validate PDF signatures using Aspose.PDF in C#](./how-to-validate-pdf-signatures-using-aspose-pdf-in-c/) | Learn how to validate PDF signatures using Aspose.PDF for .NET in C#. Step-by-step guide for developers. |
 | [How to validate PDF signatures with a Certificate Authority in C#](./how-to-validate-pdf-signatures-with-a-certificate-authority/) | Learn how to validate PDF signatures using a Certificate Authority in C# with Aspose.PDF for .NET. Step‑by‑step guide for developers. |
 | [How to verify PDF signatures and detect tampering in C#](./how-to-verify-pdf-signatures-and-detect-tampering-in-c/) | Learn how to verify PDF signatures and detect tampering using Aspose.PDF for .NET in C#. |
-| [Save signed PDF with a custom digital signature in C#](./save-signed-pdf-with-a-custom-digital-signature-in-c/) | Learn how to save a PDF with a custom digital signature using Aspose.PDF for .NET in C#. Step-by-step guide for developers. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -76,7 +76,6 @@ Samouczek zapewnia szczegółowy przegląd metod i technik zapewniających poufn
 | [Utwórz opcje podpisu w C# – pełny przewodnik po cyfrowym podpisywaniu](./create-signature-options-in-c-full-guide-to-digital-signing/) | Kompletny przewodnik tworzenia opcji podpisu cyfrowego w C# przy użyciu Aspose.PDF. |  
 | [Jak zweryfikować podpisy PDF przy użyciu Aspose.PDF w C#](./how-to-validate-pdf-signatures-with-aspose-pdf-in-c/) | Dowiedz się, jak w C# zweryfikować podpisy PDF przy użyciu Aspose.PDF, krok po kroku. |  
 | [Jak zweryfikować podpisy PDF przy użyciu Aspose.PDF w C#](./how-to-validate-pdf-signatures-using-aspose-pdf-in-c/) | Jak zweryfikować podpisy PDF przy użyciu Aspose.PDF w C#. |
-| [Zapisz podpisany PDF z niestandardowym podpisem cyfrowym w C#](./save-signed-pdf-with-a-custom-digital-signature-in-c/) | Dowiedz się, jak zapisać podpisany plik PDF używając własnego podpisu cyfrowego w C# przy pomocy Aspose.PDF. |
 | [Jak zweryfikować podpisy PDF przy użyciu urzędu certyfikacji w C#](./how-to-validate-pdf-signatures-with-a-certificate-authority/) |  |
 | [Jak zweryfikować cyfrowy podpis PDF w C# przy użyciu Aspose.Pdf](./how-to-validate-pdf-digital-signature-in-c-with-aspose-pdf/) | Krok po kroku pokażemy, jak zweryfikować cyfrowy podpis PDF w C# przy użyciu biblioteki Aspose.Pdf. |
 | [Weryfikuj podpis PDF w C# – Kompletny przewodnik krok po kroku](./verify-pdf-signature-in-c-complete-step-by-step-guide/) | Dowiedz się, jak weryfikować podpisy cyfrowe w plikach PDF przy użyciu Aspose.PDF dla .NET w języku C#. Przewodnik krok po kroku. |  

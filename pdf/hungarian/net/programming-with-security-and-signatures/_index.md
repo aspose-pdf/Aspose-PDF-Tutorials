@@ -80,7 +80,6 @@ Az oktatóanyag részletes áttekintést nyújt a PDF-fájlok titkosságának é
 | [Hogyan ellenőrizze a PDF aláírásokat az Aspose.PDF segítségével C#-ban](./how-to-validate-pdf-signatures-with-aspose-pdf-in-c/) | Ismerje meg, hogyan ellenőrizheti a PDF aláírásokat az Aspose.PDF for .NET használatával C#-ban. |  
 
 | [Hogyan ellenőrizze a PDF aláírásokat és észlelje a manipulációt C#-ban](./how-to-verify-pdf-signatures-and-detect-tampering-in-c/) | Ismerje meg, hogyan ellenőrizheti a PDF aláírásokat és észlelheti a manipulációt C#-ban az Aspose.PDF for .NET segítségével. |
-| [Aláírt PDF mentése egyedi digitális aláírással C#-ban](./save-signed-pdf-with-a-custom-digital-signature-in-c/) | Mentse el az aláírt PDF-et egyedi digitális aláírással C#-ban. |
 | [PDF aláírások ellenőrzése tanúsítványhatósággal C#-ban](./how-to-validate-pdf-signatures-with-a-certificate-authority/) | Ismerje meg, hogyan ellenőrizheti a PDF aláírásokat tanúsítványhatóság segítségével C#-ban az Aspose.PDF for .NET használatával. |
 | [PDF aláírások ellenőrzése Aspose.PDF használatával C#-ban](./how-to-validate-pdf-signatures-using-aspose-pdf-in-c/) | Ismerje meg, hogyan ellenőrizheti a PDF aláírásokat az Aspose.PDF for .NET segítségével C#-ban. |
 

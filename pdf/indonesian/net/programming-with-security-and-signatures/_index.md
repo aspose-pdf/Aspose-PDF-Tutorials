@@ -78,7 +78,6 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Buat opsi tanda tangan di C# – panduan lengkap penandatanganan digital](./create-signature-options-in-c-full-guide-to-digital-signing/) | Pelajari cara membuat opsi tanda tangan digital di C# dengan panduan lengkap menggunakan Aspose.PDF untuk .NET. Bahasa Indonesia:  
 
 | [Cara memverifikasi tanda tangan PDF dan mendeteksi manipulasi dalam C#](./how-to-verify-pdf-signatures-and-detect-tampering-in-c/) | Pelajari cara memverifikasi tanda tangan PDF dan mendeteksi perubahan pada dokumen menggunakan Aspose.PDF untuk .NET dalam C#. Bahasa Indonesia:  
-| [Simpan PDF yang Ditandatangani dengan Tanda Tangan Digital Kustom di C#](./save-signed-pdf-with-a-custom-digital-signature-in-c/) | Pelajari cara menyimpan PDF yang telah ditandatangani dengan tanda tangan digital kustom menggunakan Aspose.PDF untuk .NET di C#. |  
 | [Cara memvalidasi tanda tangan PDF dengan Otoritas Sertifikat di C#](./how-to-validate-pdf-signatures-with-a-certificate-authority/) | Pelajari cara memvalidasi tanda tangan PDF menggunakan Otoritas Sertifikat di C# dengan Aspose.PDF. |
 | [Cara memvalidasi tanda tangan PDF menggunakan Aspose.PDF di C#](./how-to-validate-pdf-signatures-using-aspose-pdf-in-c/) | Pelajari cara memvalidasi tanda tangan PDF menggunakan Aspose.PDF di C# dengan panduan langkah demi langkah. |
 

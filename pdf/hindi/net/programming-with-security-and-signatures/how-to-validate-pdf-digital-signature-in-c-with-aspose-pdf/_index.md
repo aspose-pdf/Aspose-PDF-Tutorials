@@ -250,7 +250,6 @@ namespace PdfSignatureValidation
 नीचे दिए गए ट्यूटोरियल्स इस गाइड में प्रदर्शित तकनीकों पर आधारित निकट संबंधी विषयों को कवर करते हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का अन्वेषण कर सकें।
 
 - [C# में PDF डिजिटल सिग्नेचर को वैलिडेट करने के लिए OCSP का उपयोग कैसे करें](/pdf/english/net/programming-with-security-and-signatures/how-to-use-ocsp-to-validate-pdf-digital-signature-in-c/)
-- [Aspose.PDF का उपयोग करके C# में कस्टम डिजिटल सिग्नेचर के साथ PDF बनाएं और साइन करें](/pdf/english/net/programming-with-security-and-signatures/save-signed-pdf-with-a-custom-digital-signature-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

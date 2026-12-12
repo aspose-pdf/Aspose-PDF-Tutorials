@@ -55,7 +55,6 @@
 | [使用 Aspose.PDF 驗證 PDF 數位簽章的教學](./pdf-signature-tutorial-validate-a-pdf-digital-signature-with/) |  |  
 | [在 C# 中建立簽章選項 – 數位簽署完整指南](./create-signature-options-in-c-full-guide-to-digital-signing/) |了解如何在 C# 中建立多種簽章選項的完整指南。 |
 | [如何在 C# 中驗證 PDF 簽章並偵測篡改](./how-to-verify-pdf-signatures-and-detect-tampering-in-c/) |了解如何使用 Aspose.PDF for .NET 在 C# 中驗證 PDF 簽章並檢測文件是否被篡改。 |
-| [在 C# 中使用自訂數位簽章儲存已簽署的 PDF](./save-signed-pdf-with-a-custom-digital-signature-in-c/) |了解如何在 C# 中使用自訂數位簽章儲存已簽署的 PDF 檔案。 |  
 | [如何在 C# 中使用憑證授權機構驗證 PDF 簽章](./how-to-validate-pdf-signatures-with-a-certificate-authority/) |了解如何在 C# 中使用憑證授權機構驗證 PDF 簽章的完整步驟與技巧。 |
 | [如何使用 Aspose.PDF 在 C# 中驗證 PDF 簽章](./how-to-validate-pdf-signatures-using-aspose-pdf-in-c/) |了解如何使用 Aspose.PDF for .NET 在 C# 中驗證 PDF 簽章的完整步驟。 |
 

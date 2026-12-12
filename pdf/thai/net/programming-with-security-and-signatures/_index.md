@@ -77,7 +77,6 @@
 - [วิธีตรวจสอบลายเซ็น PDF ด้วย Aspose.PDF ใน C#](./how-to-validate-pdf-signatures-with-aspose-pdf-in-c/) | เรียนรู้วิธีตรวจสอบลายเซ็น PDF ด้วย Aspose.PDF สำหรับ .NET อย่างละเอียด
 - [วิธีตรวจสอบลายเซ็น PDF และตรวจจับการดัดแปลงใน C#](./how-to-verify-pdf-signatures-and-detect-tampering-in-c/) | เรียนรู้วิธีตรวจสอบลายเซ็น PDF และตรวจจับการดัดแปลงไฟล์ด้วย C# และ Aspose.PDF สำหรับ .NET  
 
-- [บันทึก PDF ที่ลงลายเซ็นด้วยลายเซ็นดิจิทัลแบบกำหนดเองใน C#](./save-signed-pdf-with-a-custom-digital-signature-in-c/) | เรียนรู้วิธีบันทึก PDF ที่ลงลายเซ็นด้วยลายเซ็นดิจิทัลแบบกำหนดเองโดยใช้ Aspose.PDF สำหรับ .NET  
 
 - [วิธีตรวจสอบลายเซ็น PDF ด้วย Certificate Authority ใน C#](./how-to-validate-pdf-signatures-with-a-certificate-authority/) | เรียนรู้วิธีตรวจสอบลายเซ็น PDF ด้วย Certificate Authority ใน C# อย่างละเอียด -  
 
