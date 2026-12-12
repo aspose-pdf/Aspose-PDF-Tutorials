@@ -1,40 +1,25 @@
 ---
-date: '2026-05-18'
-description: Lär dig hur du taggar PDF-dokument med Aspose.PDF för Java och genererar
-  tillgängliga PDF-filer som fungerar med skärmläsare.
+date: '2026-12-12'
+description: Lär dig hur du använder Aspose PDF Maven för att tagga PDF-dokument med
+  Aspose.PDF for Java och skapa tillgängliga PDF-filer som fungerar med skärmläsare.
 keywords:
-- how to tag pdf
-- create accessible pdf
-- generate tagged pdf
-- screen reader pdf
 - aspose pdf maven
+- tagged pdf java
+- accessible pdf
+- pdf accessibility
+lastmod: '2026-12-12'
+og_description: Aspose PDF Maven låter dig tagga PDF-dokument med Aspose.PDF for Java,
+  skapa tillgängliga PDF-filer som fungerar med skärmläsare och uppfyller PDF/UA-standarder.
+og_image_alt: Tutorial showing how to create tagged PDFs using Aspose.PDF for Java
+  with Maven
+og_title: Hur man använder Aspose PDF Maven för att skapa taggade PDF-filer i Java
 schemas:
 - author: Aspose
-  dateModified: '2026-05-18'
-  description: Learn how to tag PDF documents with Aspose.PDF for Java and generate
-    accessible PDFs that work with screen readers.
-  headline: How to Tag PDF with Aspose.PDF for Java – Guide
+  dateModified: '2026-12-12'
+  description: Learn how to use Aspose PDF Maven to tag PDF documents with Aspose.PDF
+    for Java and generate accessible PDFs that work with screen readers.
+  headline: How to use Aspose PDF Maven to create tagged PDFs in Java
   type: TechArticle
-- description: Learn how to tag PDF documents with Aspose.PDF for Java and generate
-    accessible PDFs that work with screen readers.
-  name: How to Tag PDF with Aspose.PDF for Java – Guide
-  steps:
-  - name: Create a New PDF Document
-    text: The `Document` class is Aspose.PDF's core object that represents a single
-      PDF file in memory.
-  - name: Access the Tagged Content API
-    text: '`ITaggedContent` provides methods to add and manipulate PDF tags such as
-      titles, language, and structural elements.'
-  - name: Set Document Title and Language
-    text: The `setTitle` and `setLanguage` methods belong to the `ITaggedContent`
-      interface and must be called before saving.
-  - name: Define the Output Path
-    text: Choose a file system location where the tagged PDF will be written. Using
-      an absolute or relative path works; ensure the application has write permissions.
-  - name: Save the Tagged PDF
-    text: Calling `save` persists the document along with all tags. The API automatically
-      writes the PDF/UA‑compliant structure, so no extra steps are required.
-  type: HowTo
 - questions:
   - answer: Yes. The library is engineered for high‑performance batch operations and
       includes methods like `optimizeResources()` that allow processing of multi‑hundred‑page
@@ -48,39 +33,39 @@ schemas:
       to confirm that tags, language, and reading order meet standards.
     question: Is there a way to validate the accessibility of the generated PDF?
   type: FAQPage
-title: Hur man taggar PDF med Aspose.PDF för Java – Guide
+title: Hur man använder Aspose PDF Maven för att skapa taggade PDF-filer i Java
 url: /sv/java/advanced-features/aspose-pdf-java-tagged-pdfs-creation/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
-# Hur man taggar PDF med Aspose.PDF för Java
+
+# Hur man använder Aspose PDF Maven för att tagga PDF-filer med Aspose.PDF för Java
 
 ## Introduktion
 
-Om du behöver **how to tag pdf** filer programatiskt, har du kommit till rätt ställe. I den här handledningen går vi igenom hur man genererar en tillgänglig PDF med Aspose.PDF för Java, och täcker allt från Maven‑inställning till att spara ett fullständigt taggat dokument som skärmläsare kan tolka. I slutet kommer du att kunna skapa PDF‑filer som uppfyller tillgänglighetsstandarder och förbättra upplevelsen för användare med synnedsättningar.
+Om du behöver **tagga PDF**-filer programatiskt med Maven, har du kommit till rätt ställe. I den här handledningen kommer du att lära dig hur du använder **Aspose PDF Maven** tillsammans med Aspose.PDF för Java för att skapa en tillgänglig PDF som skärmläsare kan tolka. I slutet har du ett fullständigt taggat dokument som uppfyller PDF/UA- och WCAG-tillgänglighetsstandarder.
 
 ### Snabba svar
-- **Vad är PDF-tagging?** Lägger till semantisk struktur (titlar, rubriker, språk) så att hjälpmedel kan läsa dokumentet korrekt.  
-- **Vilket bibliotek är bäst för Java?** Aspose.PDF for Java tillhandahåller ett kraftfullt API för taggning och tillgänglighet.  
+- **Vad är PDF-tagging?** Lägga till semantisk struktur (titlar, rubriker, språk) så att hjälpmedel kan läsa dokumentet korrekt.  
+- **Vilket bibliotek är bäst för Java?** Aspose.PDF för Java erbjuder ett rikt API för taggning och tillgänglighet.  
 - **Behöver jag en licens?** En gratis provversion fungerar för testning; en kommersiell licens krävs för produktion.  
 - **Kan jag använda Maven eller Gradle?** Ja – båda stöds och visas nedan.  
 - **Hur lång tid tar implementeringen?** Vanligtvis under 15 minuter för en grundläggande taggad PDF.
 
 ## Vad är PDF-tagging och varför är det viktigt?
 
-PDF-tagging inbäddar strukturell information—rubriker, tabeller, språk och läsordning—direkt i filen. Detta möjliggör för skärmläsare och andra hjälpmedel att förmedla dokumentets betydelse korrekt, och omvandlar en statisk visuell fil till en **accessible PDF** som uppfyller PDF/UA‑ och WCAG‑standarder.
+PDF-tagging bäddar in strukturell information—rubriker, tabeller, språk och läsordning—direkt i filen. Detta möjliggör för skärmläsare och andra hjälpmedel att förmedla dokumentets innebörd korrekt, och förvandlar en statisk visuell fil till en **tillgänglig PDF** som följer PDF/UA- och WCAG-standarderna.
 
 ## Förutsättningar
-- **Aspose.PDF for Java** – version 25.3 eller senare.  
+- **Aspose.PDF for Java** – version 25.3 eller senare.  
 - **Java Development Kit (JDK)** – 8 eller nyare, korrekt konfigurerad på din maskin.  
-- Grundläggande kunskap i Java‑programmering.  
+- Grundläggande kunskaper i Java-programmering.  
 
-### Aspose PDF Maven‑inställning (Secondary Keyword: aspose pdf maven setup)
+### Aspose PDF Maven‑inställning (secondary keyword: aspose pdf maven setup)
+
 Lägg till följande beroende i din `pom.xml`:
 
 ```xml
@@ -97,15 +82,13 @@ Om du föredrar Gradle, inkludera denna rad i din `build.gradle`:
 implementation 'com.aspose:aspose-pdf:25.3'
 ```
 
-**Licensanteckning:** För full funktionalitet, tillämpa en tillfällig eller köpt licens. En gratis provversion är tillräcklig för stegen som visas här.
+**Licensanteckning:** För full funktionalitet, applicera en tillfällig eller köpt licens. En gratis provversion är tillräcklig för stegen som visas här.
 
-## Hur man taggar PDF med Aspose.PDF för Java?
+## Hur man taggar PDF med Aspose PDF Maven och Aspose.PDF för Java?
 
-Läs in din PDF, applicera taggar, ange titel och språk, och spara – allt i fem koncisa steg. Aspose.PDF:s `ITaggedContent`‑API sköter det tunga arbetet och säkerställer att den resulterande filen känns igen av Adobe Acrobats Accessibility Checker och de flesta skärmläsare utan ytterligare efterbehandling.
+Läs in din PDF, applicera taggar, sätt titel och språk, och spara – allt i fem koncisa steg. Aspose.PDF:s `ITaggedContent`‑API hanterar det tunga arbetet och säkerställer att den resulterande filen känns igen av Adobe Acrobats Accessibility Checker och de flesta skärmläsare utan extra efterbearbetning.
 
-### Steg 1: Skapa ett nytt PDF‑dokument
-
-`Document`‑klassen är Aspose.PDF:s kärnobjekt som representerar en enskild PDF‑fil i minnet.
+Klassen `Document` representerar en PDF‑fil i minnet och fungerar som ingångspunkt för alla PDF‑operationer.
 
 ```java
 import com.aspose.pdf.Document;
@@ -115,9 +98,7 @@ String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Document document = new Document();
 ```
 
-### Steg 2: Åtkomst till Tagged Content‑API
-
-`ITaggedContent` tillhandahåller metoder för att lägga till och manipulera PDF‑taggar såsom titlar, språk och strukturella element.
+Gränssnittet `ITaggedContent` tillhandahåller metoder för att lägga till och manipulera PDF‑taggar såsom titlar, språk och strukturella element.
 
 ```java
 import com.aspose.pdf.tagged.ITaggedContent;
@@ -125,45 +106,40 @@ import com.aspose.pdf.tagged.ITaggedContent;
 ITaggedContent taggedContent = document.getTaggedContent();
 ```
 
-### Steg 3: Ange dokumenttitel och språk
-
-`setTitle`‑ och `setLanguage`‑metoderna tillhör `ITaggedContent`‑gränssnittet och måste anropas innan sparning.
+Metoderna `setTitle` och `setLanguage` tillhör `ITaggedContent`‑gränssnittet och måste anropas innan sparning.
 
 ```java
 taggedContent.setTitle("Simple Tagged Pdf Document");
 taggedContent.setLanguage("en-US");
 ```
 
-### Steg 4: Definiera utdatavägen
-
-Välj en plats i filsystemet där den taggade PDF‑filen ska skrivas. Att använda en absolut eller relativ sökväg fungerar; se till att applikationen har skrivbehörighet.
+Välj en filsystemplats där den taggade PDF‑filen ska skrivas. Att använda en absolut eller relativ sökväg fungerar; säkerställ att applikationen har skrivbehörighet.
 
 ```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY";
 String outputPath = outputDir + "/TaggedPDFContent.pdf";
 ```
 
-### Steg 5: Spara den taggade PDF‑filen
-
-Genom att anropa `save` sparas dokumentet tillsammans med alla taggar. API‑et skriver automatiskt den PDF/UA‑kompatibla strukturen, så inga extra steg krävs.
+Anropet `save` sparar dokumentet tillsammans med alla taggar. API:t skriver automatiskt den PDF/UA‑kompatibla strukturen, så inga extra steg krävs.
 
 ```java
 document.save(outputPath);
 ```
 
-## Praktiska tillämpningar (Secondary Keyword: generate accessible pdf)
-- **Financial Reports:** Skapa tillgängliga rapporter som uppfyller SEC‑ och EU‑regleringsstandarder.  
-- **Government Publications:** Säkerställ att offentliga dokument uppfyller tillgänglighetslagstiftning såsom US Section 508 och EU EN 301 549.  
-- **Educational Materials:** Skapa läroböcker och handouts som kan läsas av skärmläsarprogramvara, vilket stödjer inkluderande lärmiljöer.
+## Praktiska tillämpningar (secondary keyword: generate accessible pdf)
+
+- **Finansiella rapporter:** Producera tillgängliga uttalanden som uppfyller SEC- och EU‑regleringsstandarder.  
+- **Statliga publikationer:** Säkerställ att offentliga dokument uppfyller tillgänglighetslagstiftning såsom US Section 508 och EU EN 301 549.  
+- **Utbildningsmaterial:** Skapa läroböcker och handouts som kan läsas av skärmläsarprogram, vilket stödjer inkluderande lärandemiljöer.
 
 ## Prestandatips
-- Disposera `Document`‑objekt när de är klara för att frigöra minne.  
+
+- Avsluta `Document`‑objekt när de är klara för att frigöra minne.  
 - Använd streaming‑API:er för stora filer för att hålla minnesavtrycket lågt.  
-- Optimera resurser (typsnitt, bilder) för att hålla filstorleken rimlig—Aspose.PDF kan reducera en 20 MB PDF till under 5 MB efter optimering.
+- Optimera resurser (typsnitt, bilder) för att hålla filstorleken rimlig—Aspose.PDF kan reducera en 20 MB PDF till under 5 MB, vilket ger upp till **75 % storleksreduktion**.  
+- Biblioteket stöder **50+ in‑ och utdataformat**, vilket låter dig konvertera mellan DOCX, XLSX, PPTX, HTML, SVG och många bildtyper utan extra verktyg.
 
 ## Vanliga problem & lösningar
-
-`License`‑klassen används för att läsa in och tillämpa en Aspose.PDF‑licensfil, och metoden `Document.optimizeResources()` minskar PDF‑storleken genom att optimera typsnitt och bilder.
 
 | Problem | Lösning |
 |-------|----------|
@@ -174,45 +150,41 @@ document.save(outputPath);
 ## Vanliga frågor (FAQ)
 
 **Q: Kan Aspose.PDF hantera storskalig PDF‑behandling?**  
-A: Ja. Biblioteket är konstruerat för högpresterande batch‑operationer och inkluderar metoder som `optimizeResources()` som möjliggör bearbetning av PDF‑filer med flera hundra sidor med mindre än 200 MB heap‑minne.
+A: Ja. Biblioteket är konstruerat för högpresterande batch‑operationer och innehåller metoder som `optimizeResources()` som möjliggör bearbetning av PDF‑filer med flera hundra sidor med mindre än 200 MB heap‑minne.
 
 **Q: Vad händer om mina taggar visas i fel ordning?**  
-A: Se till att du lägger till innehåll i logisk läsordning och anger lämpliga taggtyper (t.ex. rubriker före stycken). `ITaggedContent`‑API:et respekterar insättningsordningen.
+A: Säkerställ att du lägger till innehåll i logisk läsordning och sätter rätt taggtyper (t.ex. rubriker före stycken). `ITaggedContent`‑API:t respekterar insättningsordningen.
 
-**Q: Finns det ett sätt att validera tillgängligheten i den genererade PDF‑filen?**  
+**Q: Finns det ett sätt att validera tillgängligheten för den genererade PDF‑filen?**  
 A: Använd Adobe Acrobats Accessibility Checker eller den öppna PDF/UA‑valideraren för att bekräfta att taggar, språk och läsordning uppfyller standarderna.
 
-**Q: Täcker den här handledningen hur man skapar PDF från grunden?** (Secondary Keyword: how to create pdf)  
-A: Exemplet visar de minsta stegen för att **how to create pdf** med taggning; du kan utöka det genom att lägga till sidor, text och bilder med det vanliga Aspose.PDF‑API:et.
+**Q: Täcker den här handledningen hur man skapar PDF från grunden?** (secondary keyword: how to create pdf)  
+A: Exemplet visar de minsta stegen för **how to create pdf** med taggning; du kan utöka det genom att lägga till sidor, text och bilder med det vanliga Aspose.PDF‑API:t.
 
-**Q: Var kan jag hitta mer detaljerade taggningsalternativ?** (Secondary Keyword: aspose pdf accessibility)  
-A: Se den officiella Aspose.PDF för Java‑dokumentationen under avsnittet “Tagged PDF” för avancerade funktioner som anpassad rollmappning, artifact‑taggar och manipulation av den logiska strukturtträdet.
+**Q: Var kan jag hitta mer detaljerade taggningsalternativ?** (secondary keyword: aspose pdf accessibility)  
+A: Se den officiella Aspose.PDF för Java‑dokumentationen under avsnittet “Tagged PDF” för avancerade funktioner som anpassad rollmappning, artefakt‑taggar och manipulation av den logiska strukturtträdet.
 
 ## Resurser
-- **Documentation:** [Aspose.PDF Java Reference](https://reference.aspose.com/pdf/java/)  
-- **Download:** [Aspose.PDF Java Releases](https://releases.aspose.com/pdf/java/)  
-- **Purchase:** [Buy Aspose Products](https://purchase.aspose.com/buy)  
-- **Free Trial:** [Get Free Aspose PDF Java](https://releases.aspose.com/pdf/java/)  
-- **Temporary License:** [Request a Temporary License](https://purchase.aspose.com/temporary-license/)  
-- **Support Forum:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
+- **Dokumentation:** [Aspose.PDF Java Reference](https://reference.aspose.com/pdf/java/)  
+- **Nedladdning:** [Aspose.PDF Java Releases](https://releases.aspose.com/pdf/java/)  
+- **Köp:** [Köp Aspose-produkter](https://purchase.aspose.com/buy)  
+- **Gratis provversion:** [Få gratis Aspose PDF Java](https://releases.aspose.com/pdf/java/)  
+- **Tillfällig licens:** [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)  
+- **Supportforum:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)  
 
----
-
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-12-12  
+**Testad med:** Aspose.PDF for Java 25.3  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 
-- [Skapa och hantera taggade PDF‑filer med Aspose.PDF för Java : förbättra tillgängligheten i dina dokument](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-- [Skapa tillgängliga PDF‑filer med bilder med Aspose.PDF för Java : en komplett guide till taggad PDF‑skapande](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
+- [Skapa och hantera taggade PDF‑filer med Aspose.PDF för Java : Förbättra tillgängligheten i dina dokument](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
+- [Skapa tillgängliga PDF‑filer med bilder med Aspose.PDF för Java : En komplett guide till taggade PDF‑skapande](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Skapa tillgängliga taggade tabeller i PDF‑filer med Aspose.PDF för Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
