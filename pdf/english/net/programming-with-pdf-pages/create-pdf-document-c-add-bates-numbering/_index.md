@@ -30,21 +30,19 @@ url: /net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/
 
 Ever needed to **create PDF document C#** and then tag each page with a unique identifier for legal or archival purposes? You're not the only one—law firms, courts, and even large corporations constantly ask, “How do I add Bates numbers to my PDFs automatically?” The good news is that with a few lines of code you can generate a PDF, sprinkle Bates numbers across every page, and save the result without ever opening an editor.
 
-In this tutorial we’ll walk through a practical, end‑to‑end example that shows **how to add Bates**, how to **add sequential page numbers**, and even how to **generate Bates** with custom prefixes. By the end you’ll have a reusable snippet that you can drop into any .NET project.
+In this tutorial we’ll walk through a practical, end‑to‑end example that shows **how to add Bates**, how to **add sequential page numbers**, and even **how to generate Bates** with custom prefixes. By the end you’ll have a reusable snippet that you can drop into any .NET project.
 
 ## What You’ll Need
 
-- **.NET 6+** (the code works on .NET Framework 4.6+ as well)
-- **Aspose.Pdf for .NET** – a commercial library that offers a clean API for PDF manipulation. A free evaluation works fine for testing.
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - A basic understanding of C# (you’re probably already comfortable with `using` statements and objects).
 
-No additional NuGet packages are required beyond `Aspose.Pdf`. If you haven’t installed it yet, run:
+If you haven’t installed it yet, run:
 
 ```bash
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
-> **Pro tip:** Keep your Aspose version up‑to‑date; the latest 23.x release adds performance tweaks for large documents.
 
 ## Step 1: Open (or Create) the Source PDF Document
 
@@ -60,45 +58,41 @@ using var pdfDocument = new Document(pdfPath);
 
 > **Why this matters:** Opening the document inside a `using` block guarantees the file handle is released promptly, avoiding file‑lock issues when you later try to overwrite the same file.
 
-## Step 2: Define Your Bates Numbering Options
+## Step 2: Define Your Bates Numbering Settings
 
-Bates numbers consist of a **prefix** (often a case identifier) and a **starting number**. You can also control the number of digits, the placement on the page, and the font style. Here we’ll use the secondary keyword **add bates numbering pdf** by configuring a `BatesNumberingOptions` object.
+Bates numbers consist of a **prefix** (often a case identifier) and a **starting number**. You can also control the number of digits, the placement on the page, and the font style. Here we’ll configure a `BatesNArtifact` via the `AddBatesNumbering` extension method.
 
 ```csharp
 // Step 2 – Set up Bates numbering preferences
-var batesOptions = new BatesNumberingOptions
+var batesArtifact = new BatesNArtifact
 {
-    // Primary keyword in action: create pdf document c# with custom settings
     Prefix = "CASE-",
-    Start = 1000,
-    // Optional: set zero‑padding to 6 digits (e.g., CASE-001000)
+    StartNumber = 1000,
     NumberOfDigits = 6,
-    // Optional: define where the number appears (bottom‑right corner)
-    HorizontalAlignment = HorizontalAlignment.Right,
-    VerticalAlignment   = VerticalAlignment.Bottom,
-    // Optional: choose a readable font
-    Font = FontRepository.FindFont("Arial")
+    ArtifactHorizontalAlignment = HorizontalAlignment.Right,
+    ArtifactVerticalAlignment = VerticalAlignment.Bottom,
+    // Choose a readable font
+    TextState = { Font = FontRepository.FindFont("Arial"), FontSize = 9 }
 };
 ```
 
-> **How to add bates:** By tweaking `Prefix` and `Start` you control the exact string that will appear on each page. The `NumberOfDigits` property ensures consistent width, which is handy for legal filings.
+> **How to add bates:** By tweaking `Prefix`, `StartNumber` and `NumberOfDigits` you control the exact string that will appear on each page.
 
 ## Step 3: Apply Bates Numbering to Every Page
 
-Now comes the core operation—adding the numbers. The `AddBatesNumbering` method walks through each page, draws the text, and respects the options we defined.
+Now comes the core operation—adding the numbers.
 
 ```csharp
 // Step 3 – Apply Bates numbering to all pages
-pdfDocument.AddBatesNumbering(batesOptions);
+pdfDocument.Pages.AddBatesNumbering(batesArtifact);
 ```
 
-Under the hood Aspose renders the text as a *content* element, meaning the numbers become part of the PDF and cannot be turned off in a viewer. This is exactly what you need when you want **add sequential page numbers** that are immutable.
+This is exactly what you need when you want **add sequential page numbers** that are immutable.
 
 ### Edge Cases & Variations
 
-- **Multiple prefixes:** If you need different prefixes per section, create separate `BatesNumberingOptions` and call `AddBatesNumbering` on a page range (`pdfDocument.Pages[1..5]`).
 - **Zero‑padding control:** Omit `NumberOfDigits` for a variable‑length number, or set it to a higher value for leading zeros.
-- **Custom positioning:** Use `Margin` to offset the number from the edge, or switch `HorizontalAlignment` to `Center` for a footer style.
+- **Custom positioning:** Use `BottomMargin`, `LeftMargin`, `RightMargin`, or `TopMargin` to offset the number from the edge, or switch `ArtifactHorizontalAlignment` to `Center` for a footer style.
 
 ## Step 4: Save the Modified PDF
 
@@ -119,6 +113,7 @@ Putting it all together, here’s the complete snippet you can copy‑paste into
 ```csharp
 using System;
 using Aspose.Pdf;
+using Aspose.Pdf.Text;
 
 class Program
 {
@@ -129,18 +124,18 @@ class Program
         using var pdf = new Document(inputFile);
 
         // 2️⃣ Configure Bates numbering (add bates numbering pdf)
-        var options = new BatesNumberingOptions
+        var bates = new BatesNArtifact
         {
             Prefix = "CASE-",
-            Start = 1000,
+            StartNumber = 1000,
             NumberOfDigits = 6,
-            HorizontalAlignment = HorizontalAlignment.Right,
-            VerticalAlignment = VerticalAlignment.Bottom,
-            Font = FontRepository.FindFont("Arial")
+            ArtifactHorizontalAlignment = HorizontalAlignment.Right,
+            ArtifactVerticalAlignment = VerticalAlignment.Bottom,
+            TextState = { Font = FontRepository.FindFont("Arial"), FontSize = 9 }
         };
 
         // 3️⃣ Apply the numbering (how to add bates)
-        pdf.AddBatesNumbering(options);
+        pdf.Pages.AddBatesNumbering(bates);
 
         // 4️⃣ Save the result (add sequential page numbers)
         var outputFile = @"C:\Docs\output.pdf";
@@ -158,23 +153,20 @@ Open `output.pdf` in any viewer (Adobe Reader, Edge, etc.). You’ll see each pa
 ## Common Questions & Troubleshooting
 
 - **“What if my PDF is password‑protected?”**  
-  Load it with the password: `new Document(inputFile, new LoadOptions { Password = "secret" })`.
+  Load it with the password: `new Document(inputFile, "secret")`.
 
 - **“Can I add Bates numbers to a newly created PDF?”**  
   Absolutely. Just create the document first (`var doc = new Document();`) then follow Steps 2‑4 before saving.
 
 - **“Is the font always embedded?”**  
-  Aspose automatically embeds the font if it isn’t already in the PDF. If you need a specific font family, set `options.Font` accordingly.
-
-- **“What about performance on 10,000‑page files?”**  
-  The library streams pages, so memory usage stays modest. However, you might want to increase the `PdfSaveOptions.CompressionMode` for faster I/O.
+  If you need a specific font family, set `bates.TextState.Font` accordingly.
 
 ## Pro Tips for Production Use
 
 1. **Batch processing:** Wrap the above logic in a loop that iterates over a folder of PDFs. Use `Directory.GetFiles("*.pdf")` and process each file individually.
 2. **Logging:** Emit the first and last Bates numbers to a log file—helps auditors verify that numbering was continuous.
 3. **Error handling:** Enclose the whole block in a `try/catch` and surface a clear message if the source PDF is missing or corrupted.
-4. **Zero‑padding flexibility:** If you need a dynamic digit count based on total pages, calculate `NumberOfDigits = (pdf.Pages.Count + options.Start).ToString().Length`.
+4. **Zero‑padding flexibility:** If you need a dynamic digit count based on total pages, calculate `NumberOfDigits = (pdf.Pages.Count + bates.StartNumber).ToString().Length`.
 
 ## Conclusion
 
