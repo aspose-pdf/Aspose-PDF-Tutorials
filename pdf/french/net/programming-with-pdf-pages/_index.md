@@ -68,7 +68,6 @@ Les tutoriels incluent des instructions étape par étape, des exemples de code 
 | [Comment modifier les ressources de page PDF avec Aspose.PDF en C#](./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/) | Guide étape par étape pour modifier les ressources d'une page PDF (polices, images, etc.) avec Aspose.PDF en C#. |
 
 | [Aspose PDF Tutoriel – Insérer une page vierge et mettre à jour la numérotation Bates](./aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/) | Apprenez à insérer une page blanche dans un PDF et à mettre à jour la numérotation Bates avec Aspose.PDF pour .NET, étape par étape. |  
-| [Créer une page PDF vierge – Tutoriel complet de dessin PDF](./create-blank-pdf-page-full-pdf-drawing-tutorial/) | Apprenez à créer une page PDF vierge et à la dessiner entièrement avec Aspose.PDF pour .NET, étape par étape. |  
 | [Ajouter des pages à un PDF avec Aspose – Guide complet C#](./add-pages-to-pdf-with-aspose-complete-c-guide/) | Guide étape par étape pour ajouter des pages à un PDF avec Aspose.PDF pour .NET en C#. Simple à suivre et à implémenter. |  
 | [Créer un document PDF en C# – Ajouter une page au PDF et un rectangle](./create-pdf-document-in-c-add-page-to-pdf-rectangle/) | Apprenez à créer un PDF, ajouter une page et dessiner un rectangle avec Aspose.PDF pour .NET en C#. |  
 
