@@ -224,7 +224,6 @@ Az alábbi önálló programot másolhatod, beillesztheted és futtathatod. Áll
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket felfedezni saját projektjeidben.
 
-- [Hogyan adjunk hozzá szövegdoboz PDF-et – PDF űrlapmező létrehozása és a szerkesztett PDF dokumentum mentése](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

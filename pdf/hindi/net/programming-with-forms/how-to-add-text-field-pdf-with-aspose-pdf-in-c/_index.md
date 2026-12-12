@@ -230,7 +230,6 @@ Console.WriteLine($"Modified PDF saved to {outputPath}");
 
 निम्नलिखित ट्यूटोरियल्स उन निकटतम संबंधित विषयों को कवर करते हैं जो इस गाइड में दर्शाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑बद्ध व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [PDF में टेक्स्ट बॉक्स कैसे जोड़ें – PDF फ़ॉर्म फ़ील्ड बनाएं और संपादित PDF दस्तावेज़ सहेजें](/pdf/english/net/programming-with-forms/how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

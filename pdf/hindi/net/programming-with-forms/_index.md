@@ -72,7 +72,6 @@
 
 
 | [एकाधिक टेक्स्टबॉक्स विजेट्स के साथ PDF दस्तावेज़ बनाएं – चरण‑दर‑चरण गाइड](./create-pdf-document-with-multiple-textbox-widgets-step-by-st/) | इस चरण‑दर‑चरण ट्यूटोरियल में .NET के लिए Aspose.PDF का उपयोग करके कई टेक्स्टबॉक्स विजेट्स वाले PDF दस्तावेज़ बनाने का तरीका सीखें। |
-| [टेक्स्ट बॉक्स PDF कैसे जोड़ें – PDF फ़ॉर्म फ़ील्ड बनाएं और संपादित PDF दस्तावेज़ सहेजें](./how-to-add-text-box-pdf-create-pdf-form-field-save-edited-pd/) | इस ट्यूटोरियल में .NET के लिए Aspose.PDF का उपयोग करके टेक्स्ट बॉक्स जोड़ना, फ़ॉर्म फ़ील्ड बनाना और संपादित PDF सहेजना सीखें। |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
