@@ -203,7 +203,6 @@ Düzeni özelleştirme, şifreli PDF'lerle başa çıkma veya bunu bir ASP.NET A
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Add page numbers pdf with C# – Full Step‑by‑Step Guide](/pdf/english/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/)
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Add Images & Page Numbers to PDFs Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/)
 

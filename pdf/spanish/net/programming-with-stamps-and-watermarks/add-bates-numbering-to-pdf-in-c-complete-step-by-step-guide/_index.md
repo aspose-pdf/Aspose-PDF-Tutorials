@@ -203,7 +203,6 @@ Si tienes preguntas sobre personalizar el diseño, manejar PDFs encriptados o in
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Add page numbers pdf with C# – Full Step‑by‑Step Guide](/pdf/english/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/)
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Add Images & Page Numbers to PDFs Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/)
 

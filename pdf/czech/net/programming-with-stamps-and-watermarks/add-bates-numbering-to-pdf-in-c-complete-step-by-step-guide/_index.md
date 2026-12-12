@@ -203,7 +203,6 @@ Máte otázky ohledně úpravy rozvržení, práce s šifrovanými PDF nebo inte
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, abyste si osvojili další funkce API a prozkoumali alternativní přístupy ve svých projektech.
 
-- [Přidání číslování stránek do PDF s C# – Kompletní krok‑za‑krokem průvodce](/pdf/english/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/)
 - [Jak přidat a přizpůsobit číslování stránek v PDF pomocí Aspose.PDF pro .NET | Průvodce manipulací s dokumenty](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Přidání obrázků a číslování stránek do PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce](/pdf/english/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/)
 

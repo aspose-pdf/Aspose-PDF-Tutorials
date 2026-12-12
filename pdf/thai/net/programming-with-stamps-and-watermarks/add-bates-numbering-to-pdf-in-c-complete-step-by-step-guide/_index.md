@@ -202,7 +202,6 @@ class Program
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [เพิ่มหมายเลขหน้า PDF ด้วย C# – คู่มือขั้นตอนเต็ม](/pdf/english/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/)
 - [วิธีเพิ่มและปรับแต่งหมายเลขหน้าใน PDF ด้วย Aspose.PDF สำหรับ .NET | คู่มือการจัดการเอกสาร](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [เพิ่มรูปภาพและหมายเลขหน้าใน PDF ด้วย Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/)
 

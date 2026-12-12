@@ -203,7 +203,6 @@ Nếu bạn có câu hỏi về tùy chỉnh bố cục, xử lý PDF được m
 
 Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Thêm số trang pdf với C# – Hướng Dẫn Chi Tiết Từng Bước](/pdf/english/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/)
 - [Cách Thêm và Tùy Chỉnh Số Trang trong PDF bằng Aspose.PDF cho .NET \| Hướng Dẫn Thao Tác Tài Liệu](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Thêm Hình Ảnh & Số Trang vào PDF bằng Aspose.PDF cho .NET: Hướng Dẫn Toàn Diện](/pdf/english/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/)
 

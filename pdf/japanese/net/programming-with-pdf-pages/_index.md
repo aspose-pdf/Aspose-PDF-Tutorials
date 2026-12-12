@@ -55,7 +55,6 @@ Aspose.PDF for .NET の「PDF ページを使ったプログラミング」ド�
 | [Aspose.Pdf で PDF ページを複製する – 完全ガイド](./duplicate-pdf-page-with-aspose-pdf-complete-guide/) Aspose.PDF for .NET を使用して PDF ページを複製する手順をステップバイステップで解説します。簡単に実装できます。 |  
 | [PDFファイルのページコンテンツにズーム](./zoom-to-page-contents/) この包括的なガイドでは、Aspose.PDF for .NET を使用して PDF ファイルのページコンテンツを拡大する方法を学習します。特定のニーズに合わせて PDF ドキュメントを強化しましょう。 |  
 | [PDF にページを追加 – C# 開発者向けステップバイステップガイド](./add-pages-to-pdf-step-by-step-guide-for-c-developers/) Aspose.PDF for .NET を使用して、C# で PDF にページを追加する方法をステップバイステップで解説します。 |  
-| [C# で PDF にページ番号を追加 – 完全ステップバイステップガイド](./add-page-numbers-pdf-with-c-full-step-by-step-guide/) Aspose.PDF for .NET を使用して、C# で PDF にページ番号を追加する手順をステップバイステップで解説します。 |
 | [C# で PDF ドキュメントを作成 – ベーツ番号を追加](./create-pdf-document-c-add-bates-numbering/) Aspose.PDF for .NET を使用して、PDF ドキュメントにベーツ番号を追加する手順をステップバイステップで解説します。 |
 | [Bates番号付与PDF – PDFページに番号を付けるステップバイステップガイド](./add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/) Aspose.PDF for .NET を使用して、PDF に Bates 番号を追加し、ページにシリアル番号を付与する手順をステップバイステップで解説します。 |  
 | [C# で PDF ドキュメントを作成 – シェイプと空白ページの追加ガイド](./create-pdf-document-c-add-shapes-blank-pages-guide/) Aspose.PDF for .NET を使用して、C# で PDF にシェイプや空白ページを追加する方法をステップバイステップで解説します。 |  

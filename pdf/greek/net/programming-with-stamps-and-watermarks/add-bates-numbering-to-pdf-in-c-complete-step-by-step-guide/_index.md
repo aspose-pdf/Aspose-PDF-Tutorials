@@ -201,7 +201,6 @@ class Program
 
 ## Τι Θα Μάθετε Στη Σειρά;
 
-- [Προσθήκη αριθμών σελίδας PDF με C# – Πλήρης Οδηγός Βήμα‑βήμα](/pdf/english/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/)
 - [Πώς να Προσθέσετε και να Προσαρμόσετε Αριθμούς Σελίδας σε PDF χρησιμοποιώντας Aspose.PDF για .NET | Οδηγός Διαχείρισης Εγγράφων](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Προσθήκη Εικόνων & Αριθμών Σελίδας σε PDF χρησιμοποιώντας Aspose.PDF για .NET: Πλήρης Οδηγός](/pdf/english/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/)
 

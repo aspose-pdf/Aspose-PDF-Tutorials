@@ -203,7 +203,6 @@ Heb je vragen over het aanpassen van de lay‑out, het omgaan met versleutelde P
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Pagina‑nummers toevoegen aan PDF met C# – Volledige stapsgewijze gids](/pdf/english/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/)
 - [Hoe paginanummers toevoegen en aanpassen in PDF’s met Aspose.PDF voor .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Afbeeldingen & paginanummers toevoegen aan PDF’s met Aspose.PDF voor .NET: Een complete gids](/pdf/english/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/)
 
