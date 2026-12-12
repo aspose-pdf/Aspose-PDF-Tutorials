@@ -87,7 +87,7 @@ Inside the loop, we will handle graphics save and restore commands to keep track
 if (opSaveState != null) 
 {
     // Save previous state
-    graphicsState.Push(((Matrix)graphicsState.Peek()).Clone());
+    graphicsState.Push(new Matrix((Matrix)graphicsState.Peek()));
 } 
 else if (opRestoreState != null) 
 {
