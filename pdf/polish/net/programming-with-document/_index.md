@@ -61,7 +61,6 @@ Zasób zawiera samouczki dotyczące programowania funkcji dokumentu w bibliotece
 | [Jak naprawić pliki PDF – Przewodnik krok po kroku przy użyciu Aspose.Pdf](./how-to-repair-pdf-files-step-by-step-guide-using-aspose-pdf/) | Dowiedz się, jak naprawić uszkodzone pliki PDF przy użyciu Aspose.Pdf w prostym przewodniku krok po kroku. |
 | [Otwórz plik PDF C# – Jak naprawić uszkodzony PDF w kilka minut](./open-pdf-file-c-how-to-repair-a-corrupted-pdf-in-minutes/) | Dowiedz się, jak otworzyć plik PDF w C# i naprawić uszkodzony dokument w kilka minut przy użyciu Aspose.PDF dla .NET. |
 | [Jak odczytać dokument Word i wyodrębnić określoną stronę – przewodnik C#](./how-to-read-word-document-and-extract-specific-page-from-wor/) | Dowiedz się, jak w C# odczytać dokument Word i wyodrębnić wybraną stronę przy użyciu Aspose.Words. |  
-| [Utwórz własną wtyczkę Aspose – Kompletny przewodnik automatyzacji przetwarzania PDF](./create-custom-aspose-plugin-complete-guide-to-automate-pdf-p/) | Dowiedz się, jak stworzyć własną wtyczkę Aspose, aby zautomatyzować przetwarzanie plików PDF przy użyciu .NET. |  
 | [Jak utworzyć pusty słownik PDF za pomocą Aspose.PDF w C#](./how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/) | Dowiedz się, jak utworzyć pusty słownik PDF przy użyciu Aspose.PDF w języku C#. |
 | [Jak utworzyć pusty słownik PDF i edytować zasoby PDF przy użyciu Aspose.PDF w C#](./how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/) | Dowiedz się, jak utworzyć pusty słownik PDF oraz modyfikować zasoby dokumentu przy pomocy Aspose.PDF w C#. |
 

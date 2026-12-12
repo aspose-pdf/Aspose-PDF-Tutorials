@@ -62,7 +62,6 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Cara Membuat Kamus PDF Kosong dengan Aspose.PDF di C#](./how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/) | Pelajari cara membuat kamus PDF kosong menggunakan Aspose.PDF untuk .NET dengan C#. Bahasa Indonesia:  |
 | [Cara Memperbaiki File PDF – Panduan Langkah demi Langkah Menggunakan Aspose.Pdf](./how-to-repair-pdf-files-step-by-step-guide-using-aspose-pdf/) | Pelajari cara memperbaiki file PDF yang rusak dengan Aspose.Pdf melalui panduan langkah demi langkah yang mudah diikuti. Bahasa Indonesia:  |
 | [Buka File PDF C# – Cara Memperbaiki PDF Rusak dalam Hitungan Menit](./open-pdf-file-c-how-to-repair-a-corrupted-pdf-in-minutes/) | Pelajari cara membuka file PDF dan memperbaiki PDF yang rusak dalam hitungan menit menggunakan Aspose.PDF untuk .NET dengan C#. |  
-| [Buat plugin Aspose khusus – Panduan Lengkap untuk Mengotomatiskan Pemrosesan PDF](./create-custom-aspose-plugin-complete-guide-to-automate-pdf-p/) | Pelajari cara membuat plugin Aspose khusus untuk mengotomatiskan proses PDF dengan panduan langkah demi langkah. |  
 | [Cara membuat kamus PDF kosong dan mengedit sumber daya PDF dengan Aspose.PDF di C#](./how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/) | Pelajari cara membuat kamus PDF kosong dan mengedit sumber daya PDF menggunakan Aspose.PDF dengan C#. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
