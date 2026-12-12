@@ -20,7 +20,6 @@ Aspose.PDF for .NET'teki "Bağlantılar ve Eylemlerle Programlama" öğretici sa
 | Başlık | Açıklama |
 | --- | --- | 
 | [PDF Dosyasına Köprü Ekle](./add-hyperlink/) | Aspose.PDF for .NET kullanarak PDF'lerinize kolayca köprü metinleri eklemeyi öğrenin. Belgelerinizdeki etkileşimi ve kullanıcı katılımını artırın. |  
-| [C#'ta PDF Köprüsü Oluştur – Adım Adım Kılavuz](./create-pdf-hyperlink-in-c-step-by-step-guide/) | Aspose.PDF for .NET kullanarak C# ile PDF belgesine köprü eklemeyi adım adım öğrenin. |  
 | [PDF Dosyasında Uygulama Bağlantısı Oluştur](./create-application-link/) Aspose.PDF for .NET kullanarak PDF dosyalarında uygulama bağlantıları oluşturmayı öğrenin. PDF'lerinizdeki etkileşimi artırmak için adım adım kılavuz. |  
 | [Belge Bağlantısı Oluştur](./create-document-link/) | Aspose.PDF for .NET kullanarak PDF'lerde belge bağlantıları oluşturmayı keşfedin. PDF belgelerinizde gezinmeyi ve etkileşimi geliştirin. |  
 | [PDF Dosyasında Yerel Köprü Oluştur](./create-local-hyperlink/) | Aspose.PDF for .NET'i kullanarak adım adım kılavuzumuzla PDF dosyalarında yerel köprü metinlerinin nasıl kolayca oluşturulacağını öğrenin.  

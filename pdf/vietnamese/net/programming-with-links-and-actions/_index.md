@@ -32,7 +32,6 @@ Trang hướng dẫn "Lập trình với Liên kết và Hành động" trên As
 | [Chỉ định trang khi xem](./specify-page-when-viewing/) | Tìm hiểu cách chỉ định trang để xem trong PDF bằng Aspose.PDF cho .NET. Cải thiện khả năng điều hướng của người dùng bằng hướng dẫn đơn giản này. |
 | [Cập nhật liên kết trong tệp PDF](./update-links/) Tìm hiểu cách cập nhật màu văn bản liên kết trong tệp PDF bằng Aspose.PDF cho .NET. Hướng dẫn từng bước này sẽ hướng dẫn bạn từng chi tiết với các ví dụ dễ làm theo. |
 | [Cập nhật màu văn bản liên kết trong tệp PDF](./update-link-text-color/) | Cập nhật liên kết trong tệp PDF của bạn một cách dễ dàng bằng Aspose.PDF cho .NET với hướng dẫn từng bước toàn diện này. Đơn giản hóa việc chỉnh sửa PDF của bạn. |
-| [Tạo Siêu Liên Kết PDF trong C# – Hướng Dẫn Từng Bước](./create-pdf-hyperlink-in-c-step-by-step-guide/) | Hướng dẫn chi tiết cách tạo siêu liên kết trong tệp PDF bằng C# và Aspose.PDF cho .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
