@@ -22,7 +22,7 @@ Aspose.PDF's "Programming with Stamps and Watermarks" tutorials for .NET walk yo
 var pdf = new Aspose.Pdf.Document("input.pdf");
 var stamp = new Aspose.Pdf.TextStamp("CONFIDENTIAL");
 stamp.HorizontalAlignment = Aspose.Pdf.HorizontalAlignment.Center;
-stamp.VerticalAlignment = Aspose.Pdf.VerticalAlignment.Middle;
+stamp.VerticalAlignment = Aspose.Pdf.VerticalAlignment.Center;
 pdf.Pages[1].AddStamp(stamp);
 pdf.Save("output.pdf");
 ```
@@ -82,7 +82,7 @@ pdf.Save("output.pdf");
 | [bates numbering tutorial: Add Bates Numbers to PDFs with C#]({{< relref "bates-numbering-tutorial-add-bates-numbers-to-pdfs-with-c" >}}) | Learn how to add Bates numbers to PDF documents using Aspose.PDF for .NET with C# in this step-by-step tutorial. |
 | [Add Bates Numbering PDF in C# – Complete Guide]({{< relref "add-bates-numbering-pdf-in-c-complete-guide" >}}) | Learn how to add Bates numbering to PDF files using Aspose.PDF for .NET with a comprehensive C# guide. |
 | [How to Add Bates – Step‑by‑Step Guide for PDFs]({{< relref "how-to-add-bates-step-by-step-guide-for-pdfs" >}}) | Learn how to add Bates numbering to PDF files using Aspose.PDF for .NET with a step-by-step guide and sample code. |
-| [Change PDF Opacity with Aspose.PDF – Complete C# Guide]({{< relref "change-pdf-opacity-with-aspose-pdf-complete-c-guide" >}}) | Learn how to change PDF opacity using Aspose.PDF for .NET with a complete C# guide. |
+| [Change PDF Opacity with Aspose.Pdf – Complete C# Guide]({{< relref "change-pdf-opacity-with-aspose-pdf-complete-c-guide" >}}) | Learn how to change PDF opacity using Aspose.PDF for .NET with a complete C# guide. |
 | [How to Save PDF — Add Bates Numbering with Aspose.Pdf]({{< relref "how-to-save-pdf-add-bates-numbering-with-aspose-pdf" >}}) | Learn how to add Bates numbering when saving PDF files using Aspose.PDF for .NET with this step-by-step guide. |
 | [How to Add Stamp to PDF with Aspose.Pdf – Step‑by‑Step Guide]({{< relref "how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide" >}}) | Learn how to add a stamp to a PDF using Aspose.PDF for .NET with this step‑by‑step guide, including customization of appearance and placement. |
 | [Create PDF full-page notice – Quick C# Guide]({{< relref "create-pdf-full-page-notice-quick-c-guide" >}}) | Learn how to create a full-page notice in a PDF using C# and Aspose.PDF with this quick step‑by‑step guide. |
@@ -94,7 +94,7 @@ pdf.Save("output.pdf");
 | [Counting Artifacts In PDF File](./counting-artifacts/) | Learn how to count watermarks in a PDF using Aspose.PDF for .NET. Step-by-step guide for beginners with no prior experience required. |
 | [Define Alignment In PDF File](./define-alignment/) | This guide covers how to define text alignment in PDF files using Aspose.PDF for .NET, complete with a step-by-step tutorial. |
 | [Extract Text From Stamp Annotation](./extract-text-from-stamp-annotation/) | Learn how to extract text from a stamp annotation in PDF using Aspose.PDF for .NET with this step-by-step tutorial, complete with a detailed code example. |
-| [Fill Stroke Text In PDF File](./fill-stroke-text/) | Learn how to fill stroke text in PDF files effortlessly using Aspose.PDF for .NET with this step-by-step guide packed with practical examples. |
+| [Fill Stroke Text In PDF File](./fill-stroke-text/) | Learn how to fill stroke text in PDF files effortlessly using Aspose.PDF for .NET with a step-by-step guide packed with practical examples. |
 | [Get Watermark From PDF File](./get-watermark/) | Learn how to extract watermarks from PDF files using Aspose.PDF for .NET with a step-by-step guide. Detailed tutorial for watermark extraction. |
 | [How to add stamp pdf – Complete guide with auto‑fit text](./how-to-add-stamp-pdf-complete-guide-with-auto-fit-text/) | Learn how to add a stamp with auto‑fit text to a PDF using Aspose.PDF for .NET in this comprehensive guide. |
 | [Image and Page Number In Header Footer Section](./image-and-page-number-in-header-footer-section/) | Learn how to add an image and page numbers to your PDF’s header and footer using Aspose.PDF for .NET in this step-by-step tutorial. |
