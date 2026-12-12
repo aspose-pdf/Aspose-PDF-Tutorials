@@ -272,7 +272,6 @@ Sentiti libero di sperimentare con valori alfa diversi.
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Aggiungere trasparenza a PDF usando Aspose – Guida completa C#](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 - [Come aggiungere un timbro di testo a PDF usando Aspose.PDF .NET&#58; Guida completa](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Come aggiungere immagini a PDF usando Aspose.PDF per .NET&#58; Guida passo passo](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
 

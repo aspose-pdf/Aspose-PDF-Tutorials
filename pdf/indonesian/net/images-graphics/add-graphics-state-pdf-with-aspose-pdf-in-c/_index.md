@@ -240,7 +240,6 @@ class Program
 Tutorial berikut mencakup topik terkait yang membangun pada teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Tambahkan Transparansi ke PDF dengan Aspose PDF di C# – Panduan Langkah demi Langkah](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Tambahkan Transparansi ke PDF menggunakan Aspose – Panduan Lengkap C#](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 - [Cara Menambahkan Stempel Gambar ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

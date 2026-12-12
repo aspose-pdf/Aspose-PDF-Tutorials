@@ -242,7 +242,6 @@ class Program
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Transparenz zu PDF mit Aspose PDF in C# hinzufügen – Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Transparenz zu PDF mit Aspose hinzufügen – Vollständige C#‑Anleitung](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 - [Wie man einen Bildstempel zu einem PDF mit Aspose.PDF für .NET hinzufügt: Ein umfassender Leitfaden](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

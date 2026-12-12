@@ -290,7 +290,6 @@ Bạn có thể tự do thử nghiệm các giá trị, đổi tên trạng thá
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Thêm Độ Trong Suốt vào PDF bằng Aspose – Hướng Dẫn C# Đầy Đủ](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 - [Cách Thêm Dấu Trang vào PDF bằng Aspose.PDF cho Java (Hướng Dẫn 2023)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [Cách Thêm Dấu Văn Bản vào PDF bằng Aspose.PDF cho Java: Hướng Dẫn Toàn Diện](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
 

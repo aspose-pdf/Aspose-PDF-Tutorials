@@ -269,7 +269,6 @@ Känn dig fri att experimentera med olika alfa‑värden
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Lägg till transparens till PDF med Aspose – Komplett C#‑guide](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 - [Hur man lägger till en textstämpel i PDF med Aspose.PDF .NET&#58; Omfattande guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Hur man lägger till bilder i PDF‑filer med Aspose.PDF för .NET&#58; En steg‑för‑steg‑guide](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
 

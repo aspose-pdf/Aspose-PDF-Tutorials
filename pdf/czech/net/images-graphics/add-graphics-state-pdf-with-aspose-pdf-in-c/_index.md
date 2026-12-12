@@ -192,7 +192,6 @@ Níže je kompletní program, který můžete zkopírovat a vložit do konzolov�
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Přidání průhlednosti do PDF pomocí Aspose PDF v C# – krok za krokem](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Přidání průhlednosti do PDF pomocí Aspose – kompletní průvodce C#](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 - [Jak přidat obrázkový razítko do PDF pomocí Aspose.PDF pro .NET: komplexní průvodce](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

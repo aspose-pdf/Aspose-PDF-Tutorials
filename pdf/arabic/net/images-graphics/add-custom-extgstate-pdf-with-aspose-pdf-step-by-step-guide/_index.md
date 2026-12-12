@@ -288,7 +288,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [إضافة شفافية إلى PDF باستخدام Aspose – دليل C# كامل](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 - [كيفية إضافة ختم صفحة إلى ملفات PDF باستخدام Aspose.PDF للـ Java (دليل 2023)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [كيفية إضافة ختم نص إلى PDF باستخدام Aspose.PDF للـ Java: دليل شامل](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
 

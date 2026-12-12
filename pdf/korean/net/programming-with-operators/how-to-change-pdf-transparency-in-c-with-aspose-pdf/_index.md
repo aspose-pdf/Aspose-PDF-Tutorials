@@ -252,7 +252,6 @@ class ChangePdfTransparency
 
 - [Aspose.PDF로 PDF 불투명도 변경 – 완전 C# 가이드](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [C#에서 Aspose PDF로 PDF에 투명도 추가 – 단계별 가이드](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Aspose를 사용해 PDF에 투명도 추가 – 완전 C# 가이드](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

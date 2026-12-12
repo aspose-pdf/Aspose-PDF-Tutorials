@@ -249,7 +249,6 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 
 - [Ubah Opacity PDF dengan Aspose.PDF – Panduan C# Lengkap](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [Tambahkan Transparansi ke PDF dengan Aspose PDF di C# – Panduan Langkah‑per‑Langkah](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Tambahkan Transparansi ke PDF menggunakan Aspose – Panduan C# Lengkap](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -272,7 +272,6 @@ N’hésitez pas à expérimenter avec différentes valeurs alpha.
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Ajouter de la transparence à un PDF avec Aspose – Guide complet C#](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 - [Comment ajouter un tampon texte à un PDF avec Aspose.PDF .NET : Guide complet](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Comment ajouter des images aux PDF avec Aspose.PDF for .NET : Guide étape par étape](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
 

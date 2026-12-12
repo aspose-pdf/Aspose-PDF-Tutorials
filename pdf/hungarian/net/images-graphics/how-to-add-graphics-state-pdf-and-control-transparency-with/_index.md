@@ -272,7 +272,6 @@ Nyugodtan kísérletezzen különböző alfa értékekkel
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Átlátszóság hozzáadása PDF-hez az Aspose használatával – Teljes C# útmutató](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 - [Hogyan adjon hozzá szövegbélyeget PDF-hez az Aspose.PDF .NET használatával: Átfogó útmutató](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Hogyan adjon képeket PDF-ekhez az Aspose.PDF for .NET használatával: Lépésről‑lépésre útmutató](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
 

@@ -164,7 +164,6 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 
 - [Aspose.PDF ile PDF Opaklığını Değiştir – Tam C# Kılavuzu](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [C# içinde PDF Opaklığını Değiştir – Tam Aspose Kılavuzu](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-in-c-complete-aspose-guide/)
-- [Aspose kullanarak PDF'ye Şeffaflık Ekle – Tam C# Kılavuzu](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

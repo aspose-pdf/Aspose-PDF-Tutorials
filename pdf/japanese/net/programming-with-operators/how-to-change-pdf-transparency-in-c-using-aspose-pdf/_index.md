@@ -161,7 +161,6 @@ PDF をビューアで開くと、`GS0` を参照しているすべてのコン�
 
 - [Aspose.PDF で PDF の不透明度を変更 – 完全な C# ガイド](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [C# で PDF の不透明度を変更 – 完全な Aspose ガイド](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-in-c-complete-aspose-guide/)
-- [Aspose を使用して PDF に透明度を追加 – 完全な C# ガイド](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

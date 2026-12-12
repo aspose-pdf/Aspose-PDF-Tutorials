@@ -287,7 +287,6 @@ class Program
 
 以下教學涵蓋與本指南密切相關的主題，建立在此處示範的技巧之上。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [使用 Aspose 為 PDF 添加透明度 – 完整 C# 教學](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 - [如何使用 Aspose.PDF for Java 為 PDF 添加頁面印章（2023 教學）](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [如何使用 Aspose.PDF for Java 為 PDF 添加文字印章：完整指南](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
 

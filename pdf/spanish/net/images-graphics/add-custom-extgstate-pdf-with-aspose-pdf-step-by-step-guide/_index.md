@@ -292,7 +292,6 @@ Siéntete libre de experimentar con los valores, renombrar el estado gráfico, o
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Añadir transparencia a PDF usando Aspose – Guía completa en C#](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 - [Cómo añadir una marca de página a PDFs usando Aspose.PDF para Java (Guía 2023)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [Cómo añadir una marca de texto a PDF usando Aspose.PDF para Java: Guía completa](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
 

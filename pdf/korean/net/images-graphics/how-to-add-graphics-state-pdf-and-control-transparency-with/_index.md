@@ -268,7 +268,6 @@ class AddGraphicsStateExample
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 코드 예제와 자세한 설명을 포함하고 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose를 사용한 PDF 투명도 추가 – 완전한 C# 가이드](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 - [Aspose.PDF .NET을 사용하여 PDF에 텍스트 스탬프 추가 방법&#58; 종합 가이드](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Aspose.PDF for .NET을 사용하여 PDF에 이미지 추가 방법&#58; 단계별 가이드](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
 

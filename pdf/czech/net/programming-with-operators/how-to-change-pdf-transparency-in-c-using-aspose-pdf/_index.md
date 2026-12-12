@@ -164,7 +164,6 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Změna neprůhlednosti PDF pomocí Aspose.PDF – Kompletní C# průvodce](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [Změna neprůhlednosti PDF v C# – Kompletní Aspose průvodce](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-in-c-complete-aspose-guide/)
-- [Přidání průhlednosti do PDF pomocí Aspose – Kompletní C# průvodce](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -290,7 +290,6 @@ Neváhejte experimentovat s hodnotami, přejmenovat grafický stav nebo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Přidání průhlednosti do PDF pomocí Aspose – Kompletní C# průvodce](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 - [Jak přidat vodoznak stránky do PDF pomocí Aspose.PDF pro Java (průvodce 2023)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [Jak přidat textový vodoznak do PDF pomocí Aspose.PDF pro Java: Kompletní průvodce](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
 

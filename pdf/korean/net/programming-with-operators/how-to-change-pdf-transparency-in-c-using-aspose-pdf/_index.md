@@ -165,7 +165,6 @@ PDF를 뷰어에서 열면 `GS0`를 참조하는 모든 콘텐츠가 정의된 �
 
 - [Aspose.PDF로 PDF 불투명도 변경 – 완전한 C# 가이드](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [C#에서 PDF 불투명도 변경 – 완전한 Aspose 가이드](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-in-c-complete-aspose-guide/)
-- [Aspose를 사용해 PDF에 투명도 추가 – 완전한 C# 가이드](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

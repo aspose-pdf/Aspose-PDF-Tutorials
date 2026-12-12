@@ -272,7 +272,6 @@ class AddGraphicsStateExample
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Προσθήκη διαφάνειας σε PDF χρησιμοποιώντας το Aspose – Πλήρης Οδηγός C#](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 - [Πώς να προσθέσετε σήμα κειμένου σε PDF χρησιμοποιώντας το Aspose.PDF .NET: Ολοκληρωμένος Οδηγός](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Πώς να προσθέσετε εικόνες σε PDF χρησιμοποιώντας το Aspose.PDF for .NET: Βήμα‑βήμα Οδηγός](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
 

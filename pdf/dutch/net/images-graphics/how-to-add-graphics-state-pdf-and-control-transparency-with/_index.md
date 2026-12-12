@@ -271,7 +271,6 @@ Voel je vrij om te experimenteren met verschillende alfa‑waarden
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Transparantie toevoegen aan PDF met Aspose – Complete C#‑gids](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 - [Hoe een tekststempel toe te voegen aan PDF met Aspose.PDF .NET: Uitgebreide gids](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Hoe afbeeldingen toe te voegen aan PDF's met Aspose.PDF voor .NET: Een stap‑voor‑stap gids](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
 
