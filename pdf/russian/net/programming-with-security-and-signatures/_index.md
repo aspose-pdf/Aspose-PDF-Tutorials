@@ -68,7 +68,6 @@
 | [Как извлечь подписи из PDF в C# – пошаговое руководство](./how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/) | Узнайте, как извлекать подписи из PDF-файлов с помощью Aspose.PDF для .NET на C# в пошаговом руководстве. |  
 | [Как проверить PDF с помощью Aspose: проверка цифровых подписей](./how-to-validate-pdf-with-aspose-verify-digital-signatures/) | Узнайте, как проверять цифровые подписи в PDF-файлах с помощью Aspose.PDF для .NET. Пошаговое руководство для разработчиков. |  
 | [Получить встроенные подписи PDF в C# – Полное руководство](./get-embedded-signatures-pdf-in-c-complete-guide/) | Узнайте, как извлекать встроенные подписи из PDF-файлов с помощью Aspose.PDF для .NET на C#. Пошаговое руководство. |  
-| [Проверка цифровой подписи PDF в C# с Aspose.PDF](./validate-pdf-digital-signature-in-c-with-aspose-pdf/) | Узнайте, как проверять цифровую подпись PDF в C# с помощью Aspose.PDF. Пошаговое руководство. |
 | [Как проверить цифровую подпись PDF в C# с Aspose.Pdf](./how-to-validate-pdf-digital-signature-in-c-with-aspose-pdf/) | Узнайте, как проверять цифровую подпись PDF в C# с помощью Aspose.Pdf. Пошаговое руководство. |
 | [Проверка подписи PDF с Aspose.Pdf – полное руководство](./verify-pdf-signature-in-c-with-aspose-pdf-complete-guide/) | Подробное руководство по проверке цифровой подписи PDF в C# с использованием Aspose.PDF. |
 | [Проверка цифровой подписи PDF с Aspose.Pdf](./pdf-signature-tutorial-validate-a-pdf-digital-signature-with/) | Узнайте, как проверить цифровую подпись PDF-файла с помощью Aspose.PDF для .NET. |

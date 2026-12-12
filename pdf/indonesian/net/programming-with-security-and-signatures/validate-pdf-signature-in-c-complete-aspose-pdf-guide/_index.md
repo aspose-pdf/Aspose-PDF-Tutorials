@@ -254,7 +254,6 @@ Dengan menguasai ekstensi ini, Anda akan mengubah skrip validasi sederhana menja
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Validasi Tanda Tangan Digital PDF di C# dengan Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/validate-pdf-digital-signature-in-c-with-aspose-pdf/)
 - [tutorial tanda tangan pdf: validasi tanda tangan digital PDF dengan Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/pdf-signature-tutorial-validate-a-pdf-digital-signature-with/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
