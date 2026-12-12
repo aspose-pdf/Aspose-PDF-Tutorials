@@ -56,7 +56,6 @@ Các hướng dẫn này cũng cung cấp các ví dụ mã chi tiết, giải t
 | [Thêm Hộp Văn Bản vào Biểu Mẫu PDF – Hướng Dẫn C# Đầy Đủ](./add-text-box-to-pdf-form-complete-c-guide/) | Tìm hiểu cách thêm hộp văn bản vào biểu mẫu PDF bằng Aspose.PDF cho .NET với hướng dẫn chi tiết bằng C#. |  
 | [Nhập FDF vào PDF bằng C# – Hướng dẫn chi tiết từng bước](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) | Tìm hiểu cách nhập tệp FDF vào tài liệu PDF bằng C# sử dụng Aspose.PDF cho .NET trong hướng dẫn chi tiết từng bước. |  
 | [Lưu tài liệu PDF với Aspose.PDF – hướng dẫn đầy đủ](./save-pdf-document-with-aspose-pdf-complete-guide/) | Hướng dẫn chi tiết cách lưu tài liệu PDF bằng Aspose.PDF cho .NET, bao gồm các tùy chọn và ví dụ thực tế. |
-| [Cách tạo tài liệu PDF với các trường biểu mẫu tương tác trong C#](./how-to-create-pdf-document-with-interactive-form-fields-in-c/) | Hướng dẫn tạo tài liệu PDF có các trường biểu mẫu tương tác bằng C# và Aspose.PDF. |
 | [Cách tạo PDF với Aspose – Thêm trường vào bộ sưu tập](./how-to-create-pdf-with-aspose-add-field-to-collection/) | Tìm hiểu cách tạo tệp PDF và thêm trường vào bộ sưu tập bằng Aspose.PDF cho .NET trong hướng dẫn chi tiết này. |  
 | [Tạo tài liệu PDF với nhiều widget Hộp văn bản – Hướng dẫn từng bước](./create-pdf-document-with-multiple-textbox-widgets-step-by-st/) | Tìm hiểu cách tạo tài liệu PDF có nhiều hộp văn bản bằng Aspose.PDF cho .NET trong hướng dẫn chi tiết này. |
 

@@ -56,7 +56,6 @@ Ezek az oktatóanyagok részletes kódpéldákat, világos magyarázatokat és i
 | [Szövegdoboz hozzáadása PDF űrlaphoz – Teljes C# útmutató](./add-text-box-to-pdf-form-complete-c-guide/) | Lépésről lépésre bemutatjuk, hogyan adhat szövegdobozt PDF űrlaphoz C#-ban az Aspose.PDF for .NET használatával. |
 | [FDF importálása PDF-be C#‑val – Teljes lépésről‑lépésre útmutató](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) | Tanulja meg, hogyan importálhat FDF fájlokat PDF dokumentumokba C#‑ban az Aspose.PDF for .NET segítségével, lépésről‑lépésre. |
 | [PDF dokumentum mentése az Aspose.PDF segítségével – teljes útmutató](./save-pdf-document-with-aspose-pdf-complete-guide/) | Ismerje meg, hogyan menthet PDF dokumentumot az Aspose.PDF használatával ebben a teljes útmutatóban. |
-| [Hogyan hozzunk létre PDF dokumentumot interaktív űrlapmezőkkel C#-ban](./how-to-create-pdf-document-with-interactive-form-fields-in-c/) | Lépésről lépésre útmutató PDF dokumentum interaktív űrlapmezőkkel C#-ban. |
 | [PDF létrehozása az Aspose-szal – Mező hozzáadása a gyűjteményhez](./how-to-create-pdf-with-aspose-add-field-to-collection/) | Tanulja meg, hogyan adhat hozzá mezőt egy gyűjteményhez PDF létrehozásakor az Aspose.PDF for .NET használatával. |  
 
 | [PDF dokumentum létrehozása több szövegdoboz widgettel – Lépésről lépésre útmutató](./create-pdf-document-with-multiple-textbox-widgets-step-by-st/) | Lépésről lépésre bemutatja, hogyan hozhat létre PDF dokumentumot több szövegdoboz widgettel az Aspose.PDF for .NET segítségével. |

@@ -56,7 +56,6 @@ Aspose.PDF for .NET「使用表單程式設計」教學課程是希望建立和�
 | [使用 Aspose.Pdf 在 C# 中建立多頁表單 – 步驟指南](./create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/) |在本逐步教學中了解如何使用 Aspose.PDF for .NET 在 C# 中建立多頁 PDF 表單，提升表單功能與使用者體驗。 |
 | [使用 C# 將 FDF 匯入 PDF – 完整步驟指南](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) |本教學示範如何使用 Aspose.PDF for .NET 透過 C# 將 FDF 檔案匯入 PDF，完整步驟說明。 |  
 | [使用 Aspose.PDF 保存 PDF 文件 – 完整指南](./save-pdf-document-with-aspose-pdf-complete-guide/) |本完整指南說明如何使用 Aspose.PDF for .NET 將 PDF 文件儲存至檔案或串流。 |  
-| [如何使用 C# 建立具有互動式表單欄位的 PDF 文件](./how-to-create-pdf-document-with-interactive-form-fields-in-c/) |透過本逐步教學了解如何使用 Aspose.PDF for .NET 以 C# 建立包含互動表單欄位的 PDF 文件。 |  
 
 
 

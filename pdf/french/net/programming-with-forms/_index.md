@@ -56,7 +56,6 @@ Ces tutoriels proposent également des exemples de code détaillés, des explica
 | [Ajouter une zone de texte à un formulaire PDF – Guide complet C#](./add-text-box-to-pdf-form-complete-c-guide/) | Apprenez à ajouter une zone de texte à un formulaire PDF avec Aspose.PDF pour .NET en suivant ce guide complet C# étape par étape. |
 | [Importer un FDF dans un PDF avec C# – Guide complet étape par étape](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) | Apprenez à importer un fichier FDF dans un PDF en C# avec Aspose.PDF pour .NET grâce à ce guide complet étape par étape. |
 | [Enregistrer un document PDF avec Aspose.PDF – guide complet](./save-pdf-document-with-aspose-pdf-complete-guide/) | Apprenez à enregistrer un document PDF avec Aspose.PDF grâce à ce guide complet étape par étape. |
-| [Comment créer un PDF avec des champs de formulaire interactifs en C#](./how-to-create-pdf-document-with-interactive-form-fields-in-c/) | Apprenez à créer un document PDF contenant des champs de formulaire interactifs en C# avec Aspose.PDF pour .NET. |
 
 | [Comment créer un PDF avec Aspose – Ajouter un champ à la collection](./how-to-create-pdf-with-aspose-add-field-to-collection/) | Apprenez à créer un PDF et à ajouter un champ à une collection avec Aspose.PDF pour .NET grâce à ce guide étape par étape. |  
 
