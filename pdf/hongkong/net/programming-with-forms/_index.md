@@ -52,7 +52,6 @@ Aspose.PDF for .NET「使用表單程式設計」教學課程是希望建立和�
 | [文字方塊](./text-box/) |透過本逐步指南了解如何使用 Aspose.PDF for .NET 輕鬆地將文字方塊新增至 PDF。增強用戶互動。 |  
 | [在 PDF 表單中新增文字方塊 – 完整 C# 指南](./add-text-box-to-pdf-form-complete-c-guide/) |透過本完整 C# 教學，學習如何在 PDF 表單中新增文字方塊，提升表單互動性。 |  
 | [如何使用 Aspose 建立 PDF – 新增表單欄位與頁面](./how-to-create-pdf-with-aspose-add-form-field-and-pages/) |透過本逐步指南了解如何使用 Aspose.PDF for .NET 建立 PDF，並新增表單欄位與頁面。 |  
-| [使用 C# 完整指南建立包含頁面與文字方塊欄位的 PDF](./create-pdf-with-pages-and-text-box-fields-full-c-guide/) |本逐步教學說明如何使用 Aspose.PDF for .NET 以 C# 建立 PDF，並新增頁面與文字方塊欄位。 |  
 | [建立 PDF 文件（C#）– 多頁表單逐步指南](./create-pdf-document-c-step-by-step-guide-to-multi-page-forms/) |本逐步指南說明如何使用 Aspose.PDF for .NET 以 C# 建立包含多頁表單的 PDF 文件。 |  
 | [使用 Aspose.Pdf 在 C# 中建立多頁表單 – 步驟指南](./create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/) |在本逐步教學中了解如何使用 Aspose.PDF for .NET 在 C# 中建立多頁 PDF 表單，提升表單功能與使用者體驗。 |
 | [使用 C# 將 FDF 匯入 PDF – 完整步驟指南](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) |本教學示範如何使用 Aspose.PDF for .NET 透過 C# 將 FDF 檔案匯入 PDF，完整步驟說明。 |  
