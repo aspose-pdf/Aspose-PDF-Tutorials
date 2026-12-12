@@ -213,7 +213,6 @@ static void ApplyBatesNumbering(string src, string dst, string prefix, int start
 
 - [إنشاء مستند PDF C# – إضافة ترقيم بايتس](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
 - [إضافة ترقيم بايتس PDF – دليل خطوة بخطوة لترقيم صفحات PDF](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
-- [دورة Aspose PDF – إدراج صفحة فارغة وتحديث ترقيم بايتس](/pdf/english/net/programming-with-pdf-pages/aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

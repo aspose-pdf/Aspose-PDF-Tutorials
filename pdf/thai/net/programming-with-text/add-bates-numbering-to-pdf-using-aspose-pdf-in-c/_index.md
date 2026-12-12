@@ -213,7 +213,6 @@ static void ApplyBatesNumbering(string src, string dst, string prefix, int start
 
 - [สร้างเอกสาร PDF C# – เพิ่มหมายเลขบาเตส](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
 - [เพิ่มหมายเลขบาเตส PDF – คู่มือขั้นตอนต่อขั้นตอนในการใส่หมายเลขหน้า PDF](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
-- [บทเรียน Aspose PDF – แทรกหน้าว่างและอัปเดตหมายเลขบาเตส](/pdf/english/net/programming-with-pdf-pages/aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

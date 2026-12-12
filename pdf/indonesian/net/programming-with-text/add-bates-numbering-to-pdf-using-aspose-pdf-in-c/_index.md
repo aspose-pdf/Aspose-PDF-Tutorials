@@ -215,7 +215,6 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Buat Dokumen PDF C# – Tambahkan Penomoran Bates](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
 - [Tambahkan Penomoran Bates PDF – Panduan Langkah‑per‑Langkah untuk Menomori Halaman PDF](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
-- [Tutorial Aspose PDF – Sisipkan Halaman Kosong dan Perbarui Penomoran Bates](/pdf/english/net/programming-with-pdf-pages/aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

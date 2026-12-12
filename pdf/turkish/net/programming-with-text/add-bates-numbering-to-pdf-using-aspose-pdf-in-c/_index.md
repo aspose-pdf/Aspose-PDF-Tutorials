@@ -217,7 +217,6 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 
 - [PDF Belgesi Oluştur C# – Bates Numaralandırması Ekle](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
 - [Bates Numaralandırması PDF – PDF Sayfalarını Numaralandırma Adım Adım Kılavuzu](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
-- [Aspose PDF Öğreticisi – Boş Sayfa Ekle ve Bates Numaralandırmasını Güncelle](/pdf/english/net/programming-with-pdf-pages/aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

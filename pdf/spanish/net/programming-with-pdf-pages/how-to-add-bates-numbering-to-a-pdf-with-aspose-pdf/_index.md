@@ -339,7 +339,6 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 
 - [Crear documento PDF C# – Guía para agregar numeración Bates](/pdf/english/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/)
 - [Cómo agregar numeración Bates en PDF con C# – Guía completa](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-c-complete-guide/)
-- [Tutorial de Aspose PDF – Insertar una página en blanco y actualizar la numeración Bates](/pdf/english/net/programming-with-pdf-pages/aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

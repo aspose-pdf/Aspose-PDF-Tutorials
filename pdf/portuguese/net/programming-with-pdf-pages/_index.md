@@ -69,7 +69,6 @@ Os tutoriais incluem instruções passo a passo, exemplos de código detalhados 
 | [Alterar opacidade de PDF em C# com Aspose.PDF – guia passo a passo](./change-opacity-pdf-in-c-with-aspose-pdf-step-by-step-guide/) | Aprenda a mudar a opacidade de elementos em um PDF usando C# e Aspose.PDF neste guia passo a passo. |
 | [Adicionar numeração Bates a PDF com Aspose – guia passo a passo](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Aprenda a adicionar numeração Bates a arquivos PDF usando Aspose.PDF em um guia passo a passo. |
 
-| [Tutorial Aspose PDF – Inserir uma Página em Branco e Atualizar a Numeração Bates](./aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/) | Aprenda a inserir uma página em branco e atualizar a numeração Bates em um PDF usando Aspose.PDF para .NET. |  
 
 | [Criar página PDF em branco – Tutorial completo de desenho PDF](./create-blank-pdf-page-full-pdf-drawing-tutorial/) | Aprenda a criar uma página PDF em branco usando o Aspose.PDF para .NET com este tutorial passo a passo. |  
 | [Adicionar páginas ao PDF com Aspose – Guia completo em C#](./add-pages-to-pdf-with-aspose-complete-c-guide/) | Guia passo a passo para adicionar páginas a um PDF usando Aspose.PDF para .NET com C#. |
