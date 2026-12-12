@@ -24,25 +24,19 @@ schemas:
     document C# and extract digital signatures PDF with clear code examples.
   name: Retrieve PDF Signature Names with Aspose.PDF in C#
   steps:
-  - name: '**Validate each signature** using `ValidateSignature` – perfect for compliance
-      checks.'
-    text: '**Validate each signature** using `ValidateSignature` – perfect for compliance
-      checks.'
   - name: '**Remove a signature** if you need to re‑sign the document (use `RemoveSignature`).'
     text: '**Remove a signature** if you need to re‑sign the document (use `RemoveSignature`).'
-  - name: '**Add new signatures** programmatically – Aspose supports both visible
-      and invisible signatures.'
-    text: '**Add new signatures** programmatically – Aspose supports both visible
-      and invisible signatures.'
   - name: '**Load PDF document C#** using `Document`.'
     text: '**Load PDF document C#** using `Document`.'
   - name: '**Create a signature handler** (`PdfFileSignature`).'
     text: '**Create a signature handler** (`PdfFileSignature`).'
   - name: '**Call `GetSignatureNames`** to pull out every signature field.'
     text: '**Call `GetSignatureNames`** to pull out every signature field.'
-  - name: '**Optionally extract digital signatures PDF** details with `GetSignatureInfo`.'
-    text: '**Optionally extract digital signatures PDF** details with `GetSignatureInfo`.'
-  type: HowTo
+  - name: '**Optionally extract digital signatures PDF** details with `GetSignerName`,
+      `GetDateTime`, `GetReason`, and `GetLocation`.'
+    text: '**Optionally extract digital signatures PDF** details with `GetSignerName`,
+      `GetDateTime`, `GetReason`, and `GetLocation`.'
+    type: HowTo
 tags:
 - Aspose.PDF
 - C#
@@ -65,7 +59,7 @@ In this tutorial we’ll walk through a complete, ready‑to‑run example that 
 
 Before we dive in, make sure you have:
 
-- .NET 6.0 SDK or later (the code works with .NET Framework 4.6+ as well)
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - Visual Studio 2022 or any editor that supports C#
 - An Aspose.PDF for .NET license (you can start with a free temporary key)
 - A signed PDF file (we’ll call it `signed.pdf`)
@@ -111,17 +105,19 @@ Now `sig` can inspect, add, or validate signatures. In our case we only need to 
 
 ## Step 4: Retrieve PDF Signature Names
 
-Here’s the heart of the tutorial—using the `GetSignatureNames` method to **retrieve PDF signature names**. The method returns a string array containing every signature field identifier that Aspose finds.
+Here’s the heart of the tutorial—using the `GetSignatureNames` method to **retrieve PDF signature names**. The method returns a list of `SignatureName` objects that represent each signature field Aspose finds.
 
 ```csharp
+using System.Linq;
+
 // Grab all signature field names
-string[] signatureNames = sig.GetSignatureNames();
+IList<SignatureName> signatureNames = sig.GetSignatureNames();
 
 // Show them in the console
-Console.WriteLine("Found signatures: " + string.Join(", ", signatureNames));
+Console.WriteLine("Found signatures: " + string.Join(", ", signatureNames.Select(n => n.Name)));
 ```
 
-If the PDF has no signatures, `signatureNames` will be an empty array, and the output will simply read “Found signatures: ”. That’s a useful edge‑case to handle in production code.
+That’s a useful edge‑case to handle in production code.
 
 ## Full Working Example
 
@@ -129,8 +125,12 @@ Put everything together and you have a self‑contained console app. Copy the sn
 
 ```csharp
 using System;
+using System.Collections.Generic;
+using System.Linq;
 using Aspose.Pdf;
 using Aspose.Pdf.Facades;
+using Aspose.Pdf.Facades;
+using Aspose.Pdf;
 
 namespace RetrievePdfSignatureNamesDemo
 {
@@ -146,16 +146,16 @@ namespace RetrievePdfSignatureNamesDemo
             using var sig = new PdfFileSignature(doc);
 
             // 3️⃣ Retrieve all signature field names
-            string[] signatureNames = sig.GetSignatureNames();
+            IList<SignatureName> signatureNames = sig.GetSignatureNames();
 
             // 4️⃣ Display the retrieved signature names
-            if (signatureNames.Length == 0)
+            if (signatureNames.Count == 0)
             {
                 Console.WriteLine("No digital signatures were found in the PDF.");
             }
             else
             {
-                Console.WriteLine("Signature field names: " + string.Join(", ", signatureNames));
+                Console.WriteLine("Signature field names: " + string.Join(", ", signatureNames.Select(n => n.Name)));
             }
 
             // Optional: keep the console window open
@@ -186,19 +186,22 @@ Press any key to exit...
 
 ## Step 5: Extract Digital Signatures PDF – Beyond Names
 
-Sometimes you need more than just the field names; you might want the signer’s certificate, signing time, or validation status. Aspose lets you dig deeper with the `GetSignatureInfo` method.
+Sometimes you need more than just the field names; you might want the signer’s certificate, signing time, or validation status. Aspose lets you dig deeper with the individual getter methods.
 
 ```csharp
-foreach (var name in signatureNames)
+foreach (var sigName in signatureNames)
 {
     // Retrieve detailed info for each signature
-    var info = sig.GetSignatureInfo(name);
+    var signer   = sig.GetSignerName(sigName);
+    var dateTime = sig.GetDateTime(sigName);
+    var reason   = sig.GetReason(sigName);
+    var location = sig.GetLocation(sigName);
 
-    Console.WriteLine($"\nSignature: {name}");
-    Console.WriteLine($"  Signer: {info.SignerName}");
-    Console.WriteLine($"  Signing Date: {info.SigningDate}");
-    Console.WriteLine($"  Reason: {info.Reason}");
-    Console.WriteLine($"  Location: {info.Location}");
+    Console.WriteLine($"\nSignature: {sigName.Name}");
+    Console.WriteLine($"  Signer: {signer}");
+    Console.WriteLine($"  Signing Date: {dateTime}");
+    Console.WriteLine($"  Reason: {reason}");
+    Console.WriteLine($"  Location: {location}");
 }
 ```
 
@@ -211,15 +214,12 @@ Running the above after the previous block will list each signature’s metadata
 | `FileNotFoundException` | Wrong path or missing file | Use `Path.Combine` and double‑check the file location |
 | Empty signature list | PDF isn’t actually signed or uses a non‑standard field type | Open the PDF in Adobe Reader → *Signatures* panel to verify |
 | License warning | Using the free trial without a key | Apply your temporary or permanent license via `License license = new License(); license.SetLicense("Aspose.PDF.lic");` |
-| Performance slowdown on large PDFs | Loading the whole document into memory | Use `PdfFileSignature.LoadDocument` overload that streams the file if you only need signatures |
 
 ## Extending the Solution
 
 Now that you know how to **retrieve PDF signature names**, you can easily:
 
-1. **Validate each signature** using `ValidateSignature` – perfect for compliance checks.
 2. **Remove a signature** if you need to re‑sign the document (use `RemoveSignature`).
-3. **Add new signatures** programmatically – Aspose supports both visible and invisible signatures.
 
 All of those actions build on the same `PdfFileSignature` object we used to fetch the names.
 
@@ -230,7 +230,7 @@ We’ve covered how to **retrieve PDF signature names** with Aspose.PDF in C#. T
 1. **Load PDF document C#** using `Document`.
 2. **Create a signature handler** (`PdfFileSignature`).
 3. **Call `GetSignatureNames`** to pull out every signature field.
-4. **Optionally extract digital signatures PDF** details with `GetSignatureInfo`.
+4. **Optionally extract digital signatures PDF** details with `GetSignerName`, `GetDateTime`, `GetReason`, and `GetLocation`.
 
 That’s the complete, end‑to‑end solution you can drop into any .NET project today.
 
@@ -241,8 +241,6 @@ That’s the complete, end‑to‑end solution you can drop into any .NET projec
 - Combine this with Aspose’s PDF generation API to create signed documents from scratch.
 
 Got a twist you’d like to try? Maybe you need to batch‑process a folder of PDFs and collect all signature names into a CSV. The same pattern applies—just wrap the code in a `foreach` over files.
-
----
 
 Feel free to experiment, tweak the console output, or integrate the logic into a web API. If you hit any snags, drop a comment below and I’ll help you sort it out. Happy coding!
 
