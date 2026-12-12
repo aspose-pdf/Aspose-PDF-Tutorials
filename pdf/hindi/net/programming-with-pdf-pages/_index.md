@@ -71,7 +71,6 @@
 
 | [खाली PDF पेज बनाएं – पूर्ण PDF ड्राइंग ट्यूटोरियल](./create-blank-pdf-page-full-pdf-drawing-tutorial/) | .NET के लिए Aspose.PDF का उपयोग करके एक खाली PDF पेज बनाना और पूर्ण ड्राइंग क्षमताओं को सीखें। |
 | [Aspose के साथ PDF में पृष्ठ जोड़ें – पूर्ण C# गाइड](./add-pages-to-pdf-with-aspose-complete-c-guide/) | Aspose.PDF का उपयोग करके C# में PDF में पृष्ठ जोड़ने की पूरी गाइड। चरण‑दर‑स्टेप कोड उदाहरण और व्याख्याएँ। |
-| [C# में PDF दस्तावेज़ बनाएं – PDF में पेज जोड़ें और आयत बनाएं](./create-pdf-document-in-c-add-page-to-pdf-rectangle/) | C# के साथ Aspose.PDF का उपयोग करके PDF बनाना, पेज जोड़ना और आयत बनाना सीखें। |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

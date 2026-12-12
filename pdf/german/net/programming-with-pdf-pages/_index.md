@@ -71,7 +71,6 @@ Die Tutorials enthalten Schritt‑für‑Schritt‑Anleitungen, detaillierte Cod
 
 | [Seiten zu PDF hinzufügen mit Aspose – Vollständiger C#‑Leitfaden](./add-pages-to-pdf-with-aspose-complete-c-guide/) | Schritt‑für‑Schritt‑Anleitung zum Hinzufügen von Seiten zu einer PDF‑Datei mit Aspose.PDF für .NET in C#. |  
 | [Leere PDF-Seite erstellen – Vollständiges PDF-Zeichnungstutorial](./create-blank-pdf-page-full-pdf-drawing-tutorial/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET eine leere PDF-Seite erstellen und vollständig zeichnen können – Schritt‑für‑Schritt‑Anleitung. |  
-| [PDF-Dokument in C# erstellen – Seite zu PDF hinzufügen & Rechteck](./create-pdf-document-in-c-add-page-to-pdf-rectangle/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET ein PDF‑Dokument in C# erstellen, eine Seite hinzufügen und ein Rechteck zeichnen. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

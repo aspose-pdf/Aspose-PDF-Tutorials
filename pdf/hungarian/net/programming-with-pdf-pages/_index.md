@@ -70,7 +70,6 @@ Az oktatóanyagok lépésről lépésre bemutatják az utasításokat, részlete
 
 | [Üres PDF oldal létrehozása – Teljes PDF rajzolási útmutató](./create-blank-pdf-page-full-pdf-drawing-tutorial/) | Lépésről lépésre útmutató üres PDF oldal létrehozásához és teljes PDF rajzoláshoz az Aspose.PDF for .NET használatával. |
 | [Oldalak hozzáadása PDF-hez Aspose-szal – Teljes C# útmutató](./add-pages-to-pdf-with-aspose-complete-c-guide/) | Lépésről lépésre bemutatja, hogyan adhat hozzá oldalakat egy PDF-hez az Aspose.PDF for .NET használatával C#-ban. |
-| [PDF dokumentum létrehozása C#-ban – Oldal hozzáadása PDF-hez és téglalap](./create-pdf-document-in-c-add-page-to-pdf-rectangle/) | Lépésről lépésre bemutatja, hogyan hozhat létre PDF dokumentumot C#-ban, adhat hozzá oldalt és rajzolhat téglalapot az Aspose.PDF for .NET segítségével. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

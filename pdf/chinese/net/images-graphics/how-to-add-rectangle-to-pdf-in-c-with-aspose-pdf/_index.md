@@ -209,7 +209,6 @@ class AddRectangleExample
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本教程演示的技术之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方式。
 
-- [在 C# 中创建 PDF 文档 – 向 PDF 添加页面和矩形](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-in-c-add-page-to-pdf-rectangle/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
