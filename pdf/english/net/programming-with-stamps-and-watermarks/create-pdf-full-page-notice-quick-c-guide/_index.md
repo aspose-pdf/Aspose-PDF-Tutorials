@@ -42,7 +42,7 @@ Imagine you’re generating legal contracts and must stamp “CONFIDENTIAL” ac
 - Tips for edge cases, such as different page sizes or multi‑page documents.
 
 **Prerequisites**  
-- .NET 6+ (or .NET Framework 4.6+).  
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - Aspose.PDF for .NET installed (`dotnet add package Aspose.PDF`).  
 - A basic understanding of C# syntax.  
 
@@ -64,7 +64,6 @@ Document document = new Document("YOUR_DIRECTORY/input.docx");
 **Why this matters:**  
 The `Document` class abstracts the underlying file format, letting you work with pages, annotations, and stamps in a unified way. If you try to manipulate the raw PDF bytes yourself, you’ll quickly run into encoding headaches.
 
-> **Pro tip:** If you already have a PDF, just change the file extension in the constructor – Aspose will detect the format automatically.
 
 ## Step 2: Create a TextStamp with the notice text
 
@@ -98,8 +97,8 @@ fullPageStamp.Width  = targetPage.PageInfo.Width;
 fullPageStamp.Height = targetPage.PageInfo.Height;
 
 // Optional: center the text and rotate if you need a diagonal watermark
-fullPageStamp.TextState.Alignment = HorizontalAlignment.Center;
-fullPageStamp.Rotation = 45; // degrees, makes it look like a classic watermark
+fullPageStamp.TextAlignment = HorizontalAlignment.Center;
+fullPageStamp.RotateAngle = 45; // degrees, makes it look like a classic watermark
 ```
 
 **Edge case note:**  
@@ -115,7 +114,7 @@ targetPage.AddStamp(fullPageStamp);
 ```
 
 **What’s happening under the hood?**  
-Aspose inserts a new `StampAnnotation` into the page’s content stream. Because we set `AutoAdjustFontSizeToFitStampRectangle`, the library recalculates the font size so the text touches the rectangle edges without clipping.
+Because we set `AutoAdjustFontSizeToFitStampRectangle`, the library recalculates the font size so the text touches the rectangle edges without clipping.
 
 ## Step 5: Save the modified document
 
@@ -156,8 +155,8 @@ class Program
         fullPageStamp.Height = targetPage.PageInfo.Height;
 
         // Optional styling – center and rotate for a classic watermark look
-        fullPageStamp.TextState.Alignment = HorizontalAlignment.Center;
-        fullPageStamp.Rotation = 45;
+        fullPageStamp.TextAlignment = HorizontalAlignment.Center;
+        fullPageStamp.RotateAngle = 45;
 
         // 5️⃣ Add the stamp to the second page
         targetPage.AddStamp(fullPageStamp);
@@ -177,11 +176,9 @@ Open `output.pdf` and you’ll see the words “Full‑page notice” stretched 
 
 | Question | Answer |
 |----------|--------|
-| *What if the document has only one page?* | Use `document.Pages[0]` (index 0) or loop through `document.Pages` to stamp every page. |
+| *What if the document has only one page?* | Use `document.Pages[1]` (index 1) or loop through `document.Pages` to stamp every page. |
 | *Can I use a different font or color?* | Yes. Set `fullPageStamp.TextState.Font` and `fullPageStamp.TextState.ForegroundColor` before adding the stamp. |
-| *Will the stamp be printable?* | By default, stamps are part of the page content and will print. Set `fullPageStamp.IsPrint = false` if you need a non‑printable overlay. |
-| *How do I stamp all pages at once?* | Iterate: `foreach (Page p in document.Pages) { p.AddStamp(fullPageStamp.Clone()); }` – cloning ensures each page gets its own instance. |
-| *Is there a performance impact on large PDFs?* | Minimal. Aspose works in-memory; however, for PDFs > 200 MB you might want to use `Document.Save` with `PdfSaveOptions.Compression = CompressionType.Flate` to reduce output size. |
+| *How do I stamp all pages at once?* | Iterate through the pages and create a new `TextStamp` for each page (or adjust its size per page) before adding it, e.g.:<br><br>```csharp\nforeach (Page p in document.Pages)\n{\n    var stamp = new TextStamp(\"Full‑page notice\")\n    {\n        AutoAdjustFontSizeToFitStampRectangle = true,\n        Width = p.PageInfo.Width,\n        Height = p.PageInfo.Height,\n        TextAlignment = HorizontalAlignment.Center,\n        RotateAngle = 45\n    };\n    p.AddStamp(stamp);\n}\n``` |
 
 ## Conclusion
 
