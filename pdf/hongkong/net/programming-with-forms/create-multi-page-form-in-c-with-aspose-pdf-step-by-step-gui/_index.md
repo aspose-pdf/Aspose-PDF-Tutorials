@@ -224,7 +224,6 @@ class Program
 
 以下教學與本篇內容密切相關，能進一步深化你對 API 的運用，並提供其他實作方式的範例：
 
-- [How to Create PDF with Aspose – Add Form Field and Pages](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [How to Add and Extract PDF Form Fields Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

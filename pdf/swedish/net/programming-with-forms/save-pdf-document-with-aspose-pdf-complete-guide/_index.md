@@ -224,7 +224,6 @@ Lycka till med kodningen!
 
 De följande handledningarna täcker nära besläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar PDF med Aspose – Lägg till formulärfält och sidor](/pdf/english/net/programming-with-forms/how-to-create-pdf-with-aspose-add-form-field-and-pages/)
 - [Hur man lägger till och extraherar PDF‑formulärfält med Aspose.PDF för .NET: En omfattande guide](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

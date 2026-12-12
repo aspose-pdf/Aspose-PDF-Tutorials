@@ -50,7 +50,6 @@ Các hướng dẫn này cũng cung cấp các ví dụ mã chi tiết, giải t
 | [Đặt Java Script](./set-java-script/) | Mở khóa sức mạnh của Aspose.PDF cho .NET. Tìm hiểu cách thiết lập JavaScript trên các trường biểu mẫu với hướng dẫn từng bước của chúng tôi. |  
 | [Đặt tiêu đề nút radio](./set-radio-button-caption/) Tìm hiểu cách đặt tiêu đề nút radio trong PDF bằng Aspose.PDF cho .NET. Hướng dẫn từng bước này hướng dẫn bạn cách tải, sửa đổi và lưu biểu mẫu PDF. |  
 | [Hộp văn bản](./text-box/) | Khám phá cách dễ dàng thêm hộp văn bản vào PDF bằng Aspose.PDF cho .NET với hướng dẫn từng bước này. Tăng cường tương tác của người dùng. |  
-| [Cách tạo PDF với Aspose – Thêm trường biểu mẫu và trang](./how-to-create-pdf-with-aspose-add-form-field-and-pages/) | Hướng dẫn tạo PDF, thêm trường biểu mẫu và các trang bằng Aspose.PDF cho .NET trong các bước đơn giản. |  
 | [Tạo tài liệu PDF C# – Hướng dẫn từng bước cho biểu mẫu đa trang](./create-pdf-document-c-step-by-step-guide-to-multi-page-forms/) | Hướng dẫn chi tiết cách tạo tài liệu PDF đa trang với các biểu mẫu bằng C# và Aspose.PDF cho .NET. |  
 | [Tạo biểu mẫu đa trang trong C# với Aspose.Pdf – Hướng dẫn từng bước](./create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/) | Hướng dẫn chi tiết cách tạo biểu mẫu PDF đa trang bằng C# và Aspose.Pdf, bao gồm các bước thực hiện từng phần. |
 | [Thêm Hộp Văn Bản vào Biểu Mẫu PDF – Hướng Dẫn C# Đầy Đủ](./add-text-box-to-pdf-form-complete-c-guide/) | Tìm hiểu cách thêm hộp văn bản vào biểu mẫu PDF bằng Aspose.PDF cho .NET với hướng dẫn chi tiết bằng C#. |  

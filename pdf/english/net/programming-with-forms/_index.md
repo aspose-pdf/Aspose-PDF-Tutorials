@@ -80,7 +80,6 @@ pdf.Save("SampleForm.pdf");
 
 
 | [Create PDF Document with Multiple TextBox Widgets – Step‑by‑Step Guide]({{< relref "create-pdf-document-with-multiple-textbox-widgets-step-by-st" >}}) | Learn how to create a PDF with multiple TextBox widgets using Aspose.PDF for .NET in this step‑by‑step guide. |
-| [How to Create PDF with Aspose – Add Form Field and Pages]({{< relref "how-to-create-pdf-with-aspose-add-form-field-and-pages" >}}) | Learn how to create a PDF, add form fields, and insert pages using Aspose.PDF for .NET in this step‑by‑step tutorial. |
 | [Add Tooltip To Field](./add-tooltip-to-field/) | Learn how to add tooltips to form fields in PDF documents using Aspose.PDF for .NET in this step‑by‑step guide. Improve usability and user experience. |  
 | [Arabic Text Filling](./arabic-text-filling/) | Learn how to fill Arabic text in PDF forms using Aspose.PDF for .NET with this step‑by‑step tutorial. Enhance your PDF manipulation skills. |  
 | [Combo Box](./combo-box/) | Learn how to add a Combo Box to a PDF using Aspose.PDF for .NET. Follow our step‑by‑step guide to create interactive PDF forms easily. |  
@@ -99,7 +98,6 @@ pdf.Save("SampleForm.pdf");
 | [Get XFAProperties](./get-xfaproperties/) | Learn how to retrieve XFA properties using Aspose.PDF for .NET in this comprehensive tutorial. Step‑by‑step guide included. |  
 | [Grouped Check Boxes In PDF Document](./grouped-check-boxes/) | Learn how to create grouped checkboxes (radio buttons) in a PDF document using Aspose.PDF for .NET with this step‑by‑step tutorial. |  
 | [Horizontally And Vertically Radio Buttons](./horizontally-and-vertically-radio-buttons/) | Learn how to create horizontally and vertically aligned radio buttons in PDF using Aspose.PDF for .NET with this step‑by‑step tutorial. |  
-| [How to Create PDF with Aspose – Add Form Field and Pages](./how-to-create-pdf-with-aspose-add-form-field-and-pages/) | Learn how to create a PDF, add form fields, and insert pages using Aspose.PDF for .NET in this step‑by‑step tutorial. |
 | [Modify Form Field In PDF Document](./modify-form-field/) | Learn how to modify form fields in PDF documents using Aspose.PDF for .NET with this step‑by‑step guide. Perfect for developers looking to enhance PDF functionality. |  
 | [Move Form Field](./move-form-field/) | Learn how to move form fields in PDF documents using Aspose.PDF for .NET with this guide. Follow this detailed tutorial to modify text box locations easily. |  
 | [Preserve Rights](./preserve-rights/) | Preserve form rights in your PDF documents with Aspose.PDF for .NET. |  
