@@ -50,7 +50,6 @@ Aspose.PDF for .NETの「フォームを使ったプログラミング」チュ�
 | [Java Scriptを設定する](./set-java-script/) Aspose.PDF for .NET のパワーを解き放ちましょう。ステップバイステップガイドで、フォームフィールドに JavaScript を設定する方法を学びましょう。 |  
 | [ラジオボタンのキャプションを設定する](./set-radio-button-caption/) Aspose.PDF for .NET を使用してPDFにラジオボタンのキャプションを設定する方法を学びましょう。このステップバイステップガイドでは、PDFフォームの読み込み、変更、保存の手順を詳しく説明します。 |  
 | [テキストボックス](./text-box/) Aspose.PDF for .NET を使って PDF にテキストボックスを簡単に追加する方法をステップバイステップで解説します。ユーザーインタラクションを強化します。 |  
-| [AsposeでPDFを作成 – テキストボックスフィールドを追加](./create-pdf-document-with-aspose-add-text-box-field/) Aspose.PDF for .NET を使用して、PDF ドキュメントにテキストボックス フィールドを追加する手順をステップバイステップで解説します。 |  
 | [PDF フォームにテキストボックスを追加 – 完全な C# ガイド](./add-text-box-to-pdf-form-complete-c-guide/) Aspose.PDF for .NET を使用して PDF フォームにテキストボックスを追加する方法をステップバイステップで解説します。 |  
 | [PDF テキストボックス フィールドの作成 – ステップバイステップ ガイド](./create-pdf-textbox-field-step-by-step-guide/) Aspose.PDF for .NET を使用して PDF にテキストボックス フィールドを作成する方法をステップバイステップで解説します。 |  
 | [AsposeでPDFを作成 – フィールドとページを追加](./how-to-create-pdf-with-aspose-add-form-field-and-pages/) Aspose.PDF for .NET を使用して、PDF にフォームフィールドとページを追加する手順をステップバイステップで解説します。 |  
