@@ -31,8 +31,7 @@ schemas:
     text: '**Create** a `TextBoxField` on the first page – this is our form field.'
   - name: '**Add** a widget annotation on the second page so the same field appears
       there too.'
-    text: '**Add** a widget annotation on the second page so the same field appears
-      there too.'
+    text: '**Add** a widget annotation on the second page so the same field appears there too.'
   - name: '**Save** the modified document as a new file.'
     text: '**Save** the modified document as a new file.'
   type: HowTo
@@ -54,11 +53,10 @@ Ever wondered how to **create multi page form** in C# without wrestling with low
 
 In this tutorial we’ll walk through a real‑world example that **adds textbox to pdf**, **creates pdf form field**, and finally **saves updated pdf**. By the end you’ll have a fully functional two‑page form you can drop into any .NET project.
 
-> **Pro tip:** Aspose.Pdf works on .NET 6+, .NET Framework 4.6+ and even .NET Core, so you’re covered whether you’re on Windows or Linux.
 
 ## What You’ll Need
 
-- **Aspose.Pdf for .NET** (NuGet package `Aspose.Pdf`).  
+- **Aspose.Pdf for .NET** (NuGet package `Aspose.PDF`).  
 - A simple PDF file (`input.pdf`) that already has at least two pages.  
 - Visual Studio 2022 or any editor that supports C#.  
 - A folder you can read/write to – we’ll reference it as `YOUR_DIRECTORY`.
@@ -123,18 +121,15 @@ commentsField.Value = "";          // start with a blank textbox
 A *widget* is the visual representation of a form field on a particular page. By default the field we created lives only on page 1. To make the same textbox appear on page 2 we add a widget annotation.
 
 ```csharp
-// Step 4: Place the same TextBoxField on page 2 via a widget
-commentsField.Widgets.Add(
-    new Aspose.Pdf.Forms.WidgetAnnotation(
-        pdfDocument.Pages[2],                               // second page
-        new Aspose.Pdf.Rectangle(50, 50, 250, 70)));       // widget rectangle
+// Step 4: Place the same TextBoxField on page 2 via the Form API
+pdfDocument.Form.Add(commentsField, 2);
 ```
 
-Why a widget? Because PDF forms separate **field definition** (the data) from **widget appearance** (what the user sees). Adding a widget lets the user fill the same field on multiple pages—a classic requirement for multi‑page forms.
+The `Form.Add(Field field, int pageNumber)` overload creates an additional widget for the existing field on the specified page, keeping the field’s data synchronized across pages.
 
 ### Edge‑Case Tip
 
-If your source PDF has more than two pages and you want the textbox on every page, loop over `pdfDocument.Pages` and add a widget for each one. Just remember to keep the rectangle size appropriate for each page’s layout.
+If your source PDF has more than two pages and you want the textbox on every page, loop over `pdfDocument.Pages` and call `pdfDocument.Form.Add(commentsField, pageNumber)` for each page. Just remember to keep the rectangle size appropriate for each page’s layout.
 
 ## Step 5 – Save the Updated PDF (how to save pdf)
 
@@ -172,10 +167,7 @@ class Program
         commentsField.Value = ""; // blank by default
 
         // Add a widget on the second page so the same field appears there
-        commentsField.Widgets.Add(
-            new WidgetAnnotation(
-                pdfDocument.Pages[2],
-                new Rectangle(50, 50, 250, 70)));
+        pdfDocument.Form.Add(commentsField, 2);
 
         // Save the modified PDF
         pdfDocument.Save(@"YOUR_DIRECTORY\output.pdf");
@@ -191,7 +183,7 @@ class Program
 When you open `output.pdf` in Adobe Acrobat Reader:
 
 - Page 1 shows an empty textbox at coordinates (100, 100)‑(300, 120).  
-- Page 2 shows the same textbox at (50, 50)‑(250, 70).  
+- Page 2 shows the same textbox (default size) on that page.  
 - Both boxes share the **field name** `Comments`, meaning the data entered on either page syncs automatically.
 
 ## Common Questions & Gotchas
@@ -199,9 +191,7 @@ When you open `output.pdf` in Adobe Acrobat Reader:
 | Question | Answer |
 |----------|--------|
 | *Can I add more than one textbox?* | Absolutely. Just repeat steps 2‑4 with a new `TextBoxField` instance and a unique `Name`. |
-| *What if the PDF has no second page?* | The code will throw an `ArgumentOutOfRangeException`. Guard it with `if (pdfDocument.Pages.Count >= 2) { … }`. |
 | *Do I need to set fonts?* | Aspose uses the default Helvetica. For custom fonts, set `commentsField.DefaultAppearance.Font` before saving. |
-| *Is the field printable?* | Yes – Aspose marks widgets as printable by default. You can toggle `WidgetAnnotation.Flags` if needed. |
 | *How to extract the entered value later?* | After users fill the form and you receive the PDF, call `pdfDocument.Form["Comments"].Value` to read the data. |
 
 ## Next Steps
