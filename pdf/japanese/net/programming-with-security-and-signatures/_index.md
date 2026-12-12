@@ -47,7 +47,6 @@
 | [C# で PDF 署名を確認する – デジタル署名を検証するクイックガイド](./check-pdf-signatures-in-c-quick-guide-to-verify-digital-sign/) Aspose.PDF for .NET を使用して、C# で PDF のデジタル署名を素早く検証する手順を解説します。 |  
 | [PDF のデジタル署名を C# で検証する](./pdf-signature-tutorial-verify-a-pdf-s-digital-signature-in-c/) Aspose.PDF for .NET を使用して、C# で PDF のデジタル署名を検証する方法を学びます。ステップバイステップガイド。 |  
 | [C# でデジタル署名 PDF を検証する – 完全な Aspose.PDF ガイド](./validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/) Aspose.PDF for .NET を使用して、C# でデジタル署名 PDF の検証手順を完全に解説します。 |  
-| [C# で CA サーバーを構成 – Word 文書署名検証の完全ガイド](./configure-ca-server-in-c-complete-guide-to-validate-word-doc/) Aspose.Words for .NET を使って C# で CA サーバーを構成し、Word 文書の署名を検証する方法を学びます。ステップバイステップのガイドです。 |  
 | [PDF デジタル署名の検証 – 完全な C# ガイド](./validate-pdf-digital-signature-complete-c-guide/) Aspose.PDF for .NET を使用して、C# で PDF のデジタル署名を検証し、信頼性を確認する方法をステップバイステップで解説します。 |  
 | [C# で PDF 署名を検証する – 完全ガイド](./how-to-verify-pdf-signatures-in-c-full-guide/) Aspose.PDF for .NET を使用して、C# で PDF 署名を検証する完全な手順をご紹介します。 |  
 | [PDF の署名を読み取る方法 – 完全 C# ガイド](./how-to-read-signatures-in-a-pdf-complete-c-guide/) Aspose.PDF for .NET を使い、C# で PDF の署名情報を完全に読み取る手順をステップバイステップで解説します。 |  
