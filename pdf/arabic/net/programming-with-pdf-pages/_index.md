@@ -61,7 +61,6 @@
 | [إضافة صفحات إلى PDF – دليل خطوة بخطوة لمطوري C#](./add-pages-to-pdf-step-by-step-guide-for-c-developers/) | دليل خطوة بخطوة لإضافة صفحات إلى ملفات PDF باستخدام Aspose.PDF لـ .NET ومطوري C#. |
 | [إعادة ترتيب صفحات PDF في C# – دليل شامل خطوة بخطوة](./reorder-pdf-pages-in-c-complete-step-by-step-guide/) | دليل خطوة بخطوة لإعادة ترتيب صفحات PDF باستخدام C# و Aspose.PDF لـ .NET. |
 | [إعادة ترتيب صفحات PDF باستخدام Aspose.Pdf – دليل كامل C#](./reorder-pdf-pages-with-aspose-pdf-complete-c-guide/) | دليل خطوة بخطوة لإعادة ترتيب صفحات PDF باستخدام Aspose.PDF لـ .NET مع أمثلة C# واضحة. |  
-| [إضافة ترقيم بايتس إلى ملفات PDF باستخدام C# – دليل كامل](./add-bates-numbering-to-pdfs-with-c-complete-guide/) | دليل خطوة بخطوة لإضافة ترقيم بايتس إلى ملفات PDF باستخدام C# و Aspose.PDF لـ .NET. |  
 | [تكرار صفحة PDF باستخدام Aspose.Pdf – دليل كامل](./duplicate-pdf-page-with-aspose-pdf-complete-guide/) | دليل خطوة بخطوة لتكرار صفحة في ملف PDF باستخدام Aspose.PDF لـ .NET. |  
 | [إضافة ترقيم بايتس إلى PDF باستخدام Aspose.PDF – دليل كامل](./add-bates-numbering-to-pdf-with-aspose-pdf-complete-guide/) | دليل خطوة بخطوة لإضافة ترقيم بايتس إلى ملفات PDF باستخدام Aspose.PDF لـ .NET. |  
 | [تغيير شفافية PDF في C# باستخدام Aspose.PDF – دليل خطوة بخطوة](./change-opacity-pdf-in-c-with-aspose-pdf-step-by-step-guide/) | دليل خطوة بخطوة لتغيير شفافية ملفات PDF باستخدام Aspose.PDF لـ .NET في C#. |
