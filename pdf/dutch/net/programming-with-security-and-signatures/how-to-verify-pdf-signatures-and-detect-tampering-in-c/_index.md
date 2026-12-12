@@ -221,7 +221,6 @@ Voel je vrij om te experimenteren met meerdere handtekeningen, versleutelde PDF'
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Hoe PDF-handtekeninginformatie te extraheren met Aspose.PDF .NET: Een stapsgewijze gids](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [PDF controleren op handtekeningen – Hoe handtekeningen te lijsten in C# met Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

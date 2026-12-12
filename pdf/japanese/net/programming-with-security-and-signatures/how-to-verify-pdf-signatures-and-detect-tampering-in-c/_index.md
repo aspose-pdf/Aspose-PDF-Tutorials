@@ -218,7 +218,6 @@ Signature 0 compromised: False
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
 - [Aspose.PDF .NET を使用した PDF 署名情報の抽出方法：ステップバイステップガイド](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [PDF の署名をチェック – Aspose.PDF を使用した C# での署名一覧取得方法](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

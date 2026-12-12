@@ -221,7 +221,6 @@ Birden fazla imza, şifreli PDF'ler veya özel günlükleme ile denemeler yapmak
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri içerir.
 
 - [Aspose.PDF .NET Kullanarak PDF İmza Bilgilerini Çıkarma: Adım Adım Kılavuz](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [PDF'de İmzaları Kontrol Et – Aspose.PDF ile C#'ta İmzaları Listeleme](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
