@@ -40,7 +40,7 @@ We'll use the Aspose.Pdf library because it offers a rich, high‑level API that
 
 Before diving in, make sure you have:
 
-- **.NET 6.0** or later (the code works with .NET Framework 4.6+ as well).
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - A **license** for Aspose.Pdf (the free trial works for testing, but a license removes evaluation watermarks).
 - An input PDF that contains at least one digital signature (so we can demonstrate **extract digital signatures pdf** and **list pdf signatures**).
 - Visual Studio 2022 or any editor you prefer.
@@ -54,7 +54,7 @@ If any of these sound unfamiliar, pause here and set them up—otherwise the res
 First, add the Aspose.Pdf package to your project. Open the Package Manager Console and run:
 
 ```powershell
-Install-Package Aspose.Pdf
+Install-Package Aspose.PDF
 ```
 
 Or, if you prefer the UI, right‑click your project → **Manage NuGet Packages** → search for **Aspose.Pdf** → click **Install**. This step is crucial because all subsequent PDF operations depend on the library’s classes like `Document` and `PdfFileSignature`.
@@ -73,41 +73,34 @@ using Aspose.Pdf.Facades;
 PdfFileSignature signatureHelper = new PdfFileSignature(document);
 
 // Get all signature names
-foreach (string name in signatureHelper.GetSignNames())
+foreach (var sig in signatureHelper.GetSignatureNames())
 {
-    Console.WriteLine($"Found signature: {name}");
+    Console.WriteLine($"Found signature: {sig.Name}");
 }
 ```
 
 **Why list signatures first?**  
-Digital signatures embed cryptographic hashes inside the PDF. If the file is corrupted, those hashes may become invalid, but the signature objects themselves usually survive. By enumerating them early you can log which signatures you expect to retain after the repair.
+By enumerating them early you can log which signatures are present before the repair.
 
 ---
 
 ## Step 3: Repair the PDF – How to Repair PDF
 
-Now for the core of the tutorial: actually fixing the file. Aspose.Pdf’s `Document.Repair()` method scans the internal structure, fixes broken cross‑references, and corrects malformed annotation rectangles.
+Now for the core of the tutorial: actually fixing the file. Aspose.Pdf’s `Document.Repair()` method attempts to repair the PDF.
 
 ```csharp
-// Repair any annotation rectangle issues and other structural problems
+// Repair the PDF
 document.Repair();
 ```
-
-**What does `Repair()` do under the hood?**  
-- Rewrites the cross‑reference table so page offsets match the actual byte positions.  
-- Normalizes annotation coordinates that might be outside the page bounds (a common cause of PDF viewers crashing).  
-- Removes orphaned objects that reference non‑existent resources.
-
-Running this method is usually enough to make a previously unopenable PDF readable again. If you still encounter errors, consider using `ConvertErrorAction.Delete` in the next step to discard problematic elements.
 
 ---
 
 ## Step 4: Convert PDF to PDF/X‑4 – Convert PDF to PDF/X‑4
 
-Many industries (printing, archiving) require PDFs to conform to the PDF/X‑4 standard. Converting after repair ensures the output complies with strict color‑space and transparency rules.
+Many industries (printing, archiving) require PDFs to conform to the PDF/X‑4 standard.
 
 ```csharp
-// Set conversion options: target PDF/X‑4, delete problematic elements
+// Set conversion options: target PDF/X‑4
 var conversionOptions = new PdfFormatConversionOptions(
     PdfFormat.PDF_X_4,
     ConvertErrorAction.Delete
@@ -116,10 +109,6 @@ var conversionOptions = new PdfFormatConversionOptions(
 // Perform the conversion
 document.Convert(conversionOptions);
 ```
-
-**Why convert to PDF/X‑4?**  
-- Guarantees that all fonts are embedded and color profiles are standardized.  
-- Removes features not allowed in PDF/X (like certain annotations), which aligns nicely with our earlier repair step.  
 
 If you don’t need PDF/X compliance, you can skip this step, but the code is left here because the **convert pdf to pdf/x-4** keyword is part of the tutorial’s goal.
 
@@ -160,35 +149,34 @@ class PdfRepairAndConvert
         // --------------------------------------------------------------
         // Step 1: Load the PDF document
         // --------------------------------------------------------------
-        using (var document = new Document(inputPdfPath))
-        {
-            // --------------------------------------------------------------
-            // Step 2: List all embedded digital signatures (extract digital signatures pdf)
-            // --------------------------------------------------------------
-            var signatureHelper = new PdfFileSignature(document);
-            Console.WriteLine("=== Signature List ===");
-            foreach (var name in signatureHelper.GetSignNames())
-                Console.WriteLine($"Found signature: {name}");
+        var document = new Document(inputPdfPath);
 
-            // --------------------------------------------------------------
-            // Step 3: Repair the PDF (how to repair pdf)
-            // --------------------------------------------------------------
-            document.Repair();
+        // --------------------------------------------------------------
+        // Step 2: List all embedded digital signatures (extract digital signatures pdf)
+        // --------------------------------------------------------------
+        var signatureHelper = new PdfFileSignature(document);
+        Console.WriteLine("=== Signature List ===");
+        foreach (var sig in signatureHelper.GetSignatureNames())
+            Console.WriteLine($"Found signature: {sig.Name}");
 
-            // --------------------------------------------------------------
-            // Step 4: Convert to PDF/X‑4 (convert pdf to pdf/x-4)
-            // --------------------------------------------------------------
-            var conversionOptions = new PdfFormatConversionOptions(
-                PdfFormat.PDF_X_4,
-                ConvertErrorAction.Delete);
-            document.Convert(conversionOptions);
+        // --------------------------------------------------------------
+        // Step 3: Repair the PDF (how to repair pdf)
+        // --------------------------------------------------------------
+        document.Repair();
 
-            // --------------------------------------------------------------
-            // Step 5: Save the processed PDF (save processed pdf)
-            // --------------------------------------------------------------
-            document.Save(outputPdfPath);
-            Console.WriteLine($"Processed PDF saved to: {outputPdfPath}");
-        }
+        // --------------------------------------------------------------
+        // Step 4: Convert to PDF/X‑4 (convert pdf to pdf/x-4)
+        // --------------------------------------------------------------
+        var conversionOptions = new PdfFormatConversionOptions(
+            PdfFormat.PDF_X_4,
+            ConvertErrorAction.Delete);
+        document.Convert(conversionOptions);
+
+        // --------------------------------------------------------------
+        // Step 5: Save the processed PDF (save processed pdf)
+        // --------------------------------------------------------------
+        document.Save(outputPdfPath);
+        Console.WriteLine($"Processed PDF saved to: {outputPdfPath}");
     }
 }
 ```
@@ -207,14 +195,6 @@ If the input PDF was broken, you should now be able to open `final_output.pdf` i
 ---
 
 ## Common Pitfalls & Pro Tips
-
-| Issue | Why it Happens | How to Fix / Avoid |
-|-------|----------------|--------------------|
-| **Missing license throws evaluation watermark** | Aspose.Pdf defaults to a trial mode. | Apply your license early (`License license = new License(); license.SetLicense("Aspose.Pdf.lic");`). |
-| **`GetSignNames()` returns empty** | The PDF may use a different signature container (e.g., PAdES). | Use `PdfFileSignature.GetSignatureNames()` overloads or inspect the document’s `/AcroForm` manually. |
-| **`Repair()` throws `ArgumentException`** | The file path is wrong or the PDF is severely corrupted. | Validate the path, and consider loading the PDF into a `MemoryStream` first to catch format errors. |
-| **Conversion removes needed annotations** | `ConvertErrorAction.Delete` discards anything it can’t map to PDF/X‑4. | If you need the annotation, run `Convert` with `ConvertErrorAction.Keep` and manually adjust offending objects. |
-| **Performance slowdown on large files** | Each step creates internal copies of the PDF. | Reuse the same `Document` instance and call `document.Save` with `SaveOptions` that enable incremental saving. |
 
 **Pro tip:** Wrap the entire block in a `try/catch` and log any `PdfException` details. This makes debugging broken PDFs far less painful.
 
