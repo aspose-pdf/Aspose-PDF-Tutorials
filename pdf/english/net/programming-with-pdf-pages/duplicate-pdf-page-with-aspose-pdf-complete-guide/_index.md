@@ -58,8 +58,7 @@ We’ll use the popular **Aspose.Pdf for .NET** library because it offers a clea
 
 ## What You’ll Need
 
-- **Aspose.Pdf for .NET** (NuGet package `Aspose.Pdf`)
-- .NET 6.0 or later (the code works with .NET Framework 4.7+ as well)
+- **Aspose.Pdf for .NET** (NuGet package `Aspose.PDF`)
 - A sample PDF file named `with_artifacts.pdf` located in a folder you can reference
 - Visual Studio, Rider, or any C# editor you like
 
@@ -98,15 +97,13 @@ class Program
 
 ## Step 2: Insert Page Into PDF – Duplicate the Third Page as the New Second Page
 
-Aspose lets you clone a page simply by referencing it again. The `Insert` method takes a zero‑based index, so `1` means “second position”. We grab the third page (`doc.Pages[2]`) and insert it at index `1`.
+We grab the third page (`doc.Pages[2]`) and insert it at index `1`.
 
 ```csharp
             // Step 2: Duplicate the third page and insert it as the new second page
             // Note: Pages collection is 1‑based, so Pages[2] is the third page.
             doc.Pages.Insert(1, doc.Pages[2]);
 ```
-
-**What’s happening under the hood?** The library copies all resources (fonts, images, annotations) from the source page into a brand‑new `Page` instance, then places that instance at the desired location. This operation does **not** alter the original third page—so you end up with two identical pages.
 
 ---
 
@@ -116,40 +113,19 @@ A blank page is often used as a placeholder for a signature or a table of conten
 
 ```csharp
             // Step 3: Append a blank page at the end of the document
-            doc.Pages.Add();
-```
-
-**Tip:** If you need a specific page size (A4, Letter, etc.), you can pass a `PageSize` enum or custom dimensions to `Add()`:
-
-```csharp
-            // Example: A4 landscape blank page
             var blank = doc.Pages.Add();
-            blank.PageInfo.Width = 842;   // points for A4 width
-            blank.PageInfo.Height = 595;  // points for A4 height
-            blank.PageInfo.Orientation = PageOrientation.Landscape;
+            blank.PageInfo.Width = 842;
+            blank.PageInfo.Height = 595;
 ```
 
 ---
 
-## Step 4: Reorder PDF Pages – Refresh Page‑Number Fields
-
-When you insert or delete pages, any automatic page‑number fields (like `{page}` placeholders) become stale. The `UpdatePagination()` method walks through the document, recalculates numbers, and updates fields accordingly.
-
-```csharp
-            // Step 4: Refresh all page‑number fields to reflect the new pagination
-            doc.Pages.UpdatePagination();
-```
-
-**Why you need this:** Without calling `UpdatePagination`, a PDF that originally had a footer like “Page 1 of 5” would still show “Page 1 of 5” on the newly added pages, confusing readers.
-
----
-
-## Step 5: Save Modified PDF – Persist Your Changes
+## Step 4: Save Modified PDF – Persist Your Changes
 
 Finally, we write the altered document back to disk. You can overwrite the original file or, as we do here, save to a new name to keep the source intact.
 
 ```csharp
-            // Step 5: Save the modified PDF
+            // Step 4: Save the modified PDF
             const string outputPath = @"YOUR_DIRECTORY/updated.pdf";
             doc.Save(outputPath);
         } // using ends – file handle released
@@ -165,7 +141,7 @@ Finally, we write the altered document back to disk. You can overwrite the origi
 4. Remaining original pages (shifted down)  
 5. A blank page at the very end  
 
-All page‑number fields will be correct, and the file is ready for distribution.
+The file is ready for distribution.
 
 ---
 
@@ -173,10 +149,8 @@ All page‑number fields will be correct, and the file is ready for distribution
 
 | Situation | What to Watch For | Quick Fix |
 |-----------|-------------------|-----------|
-| **Encrypted source PDF** | `Document` constructor throws `PdfException` | Pass the password: `new Document(inputPath, new LoadOptions { Password = "secret" })` |
-| **Very large PDFs (>500 MB)** | Memory pressure may cause `OutOfMemoryException` | Use `PdfFileEditor` for *streaming* modifications instead of loading the whole file |
-| **Custom page numbering formats** | `UpdatePagination()` only updates default fields | Manually iterate `doc.Pages` and set `PageInfo` properties or replace field text with `TextFragmentAbsorber` |
-| **Need to keep original order for later** | Inserting pages changes collection order permanently | Clone the document first: `var clone = (Document)doc.Clone();` then work on the clone |
+| **Encrypted source PDF** | `Document` constructor throws `PdfException` | Pass the password: `new Document(inputPath, "secret")` |
+| **Need to keep original order for later** | Inserting pages changes collection order permanently | Save the original document to a separate file before making changes, e.g., `doc.Save("original_copy.pdf")` |
 
 These snippets aren’t required for the basic flow, but they save you headaches when you bump into real‑world PDFs.
 
@@ -202,12 +176,11 @@ class Program
             doc.Pages.Insert(1, doc.Pages[2]);
 
             // 2️⃣ Append a blank page at the end (add blank page pdf)
-            doc.Pages.Add();
+            var blank = doc.Pages.Add();
+            blank.PageInfo.Width = 842;
+            blank.PageInfo.Height = 595;
 
-            // 3️⃣ Refresh pagination fields (reorder pdf pages internally)
-            doc.Pages.UpdatePagination();
-
-            // 4️⃣ Save the result (save modified pdf)
+            // 3️⃣ Save the result (save modified pdf)
             doc.Save(outputPath);
         }
 
