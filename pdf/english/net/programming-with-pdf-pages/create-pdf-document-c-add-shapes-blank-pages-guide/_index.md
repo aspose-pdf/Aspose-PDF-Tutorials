@@ -30,13 +30,13 @@ url: /net/programming-with-pdf-pages/create-pdf-document-c-add-shapes-blank-page
 
 Ever wondered how to **create pdf document c#** that contains custom graphics and empty pages without wrestling with low‑level streams? You're not the only one. In many business apps you need to sprinkle a rectangle, a logo, or a simple border onto a freshly‑minted PDF—think invoices, certificates, or quick reports.  
 
-In this tutorial we’ll walk through exactly that: we'll **add blank page pdf**, then **add rectangle to pdf**, and finally show the two ways to **how to add shape pdf**—with strict bounds verification or with silent clipping. By the end you’ll have a reusable snippet you can drop into any .NET project, and you’ll also understand **how to create pdf c#** code that plays nicely with Aspose.Pdf’s API.
+In this tutorial we’ll walk through exactly that: we'll **add blank page pdf**, then **add rectangle to pdf**, and finally show two ways to **how to add shape pdf**—with strict bounds verification or with silent clipping. By the end you’ll have a reusable snippet you can drop into any .NET project, and you’ll also understand **how to create pdf c#** code that plays nicely with Aspose.Pdf’s API.
 
 ## Prerequisites
 
-- .NET 6.0 or later (the code works on .NET Framework 4.8 too)  
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - Visual Studio 2022 (or any editor you prefer)  
-- Aspose.Pdf for .NET NuGet package (`Aspose.Pdf`) – install via `dotnet add package Aspose.Pdf`  
+- Aspose.Pdf for .NET NuGet package (`Aspose.PDF`) – install via `dotnet add package Aspose.PDF`  
 - Basic familiarity with C# syntax (nothing exotic)  
 
 No additional configuration is required; the library ships with all the rendering logic you need.
@@ -55,7 +55,7 @@ using Aspose.Pdf.Drawing;
 using var pdfDocument = new Document();
 ```
 
-> **Why this matters:** The `Document` class holds the internal PDF structure (cross‑reference tables, objects, etc.). By using the `using` statement we guarantee that the file handle is released as soon as we’re done saving.
+> **Why this matters:** By using the `using` statement we guarantee that the file handle is released as soon as we’re done saving.
 
 ## Step 2 – Add a Blank Page to Your PDF
 
@@ -66,7 +66,6 @@ A PDF without pages is pretty much a silent file. To **add blank page pdf**, sim
 var pdfPage = pdfDocument.Pages.Add();
 ```
 
-> **Pro tip:** If you need a specific page size (A4, Letter, etc.), pass a `PageSize` enum or custom dimensions to `Add(width, height)`. The default size matches the standard A4 (595 × 842 points).
 
 ## Step 3 – Define an Oversized Rectangle
 
@@ -74,32 +73,67 @@ Now we’ll **add rectangle to pdf**. For demonstration we’ll create a rectang
 
 ```csharp
 // Step 3: Define a rectangle that exceeds the typical A4 page size (595x842)
-var oversizedRect = new Rectangle(0, 0, 1200, 1600);
+var oversizedRect = new Aspose.Pdf.Rectangle(0, 0, 1200, 1600);
 ```
 
 > **What’s happening:** The `Rectangle` constructor takes `(llx, lly, urx, ury)` – lower‑left x/y and upper‑right x/y in points. Here we start at the origin (0,0) and stretch far beyond the page bounds.
 
 ## Step 4 – Add the Rectangle with Bounds Verification
 
-If you want to be strict—i.e., you **how to add shape pdf** only when it fully fits—set the second argument to `true`. Aspose will throw an exception if the shape exceeds the page area.
+If you want to be strict—i.e., you **how to add shape pdf** only when it fully fits—check the shape’s bounds before adding it to the page.
 
 ```csharp
 // Step 4: Add the rectangle with bounds verification (throws if out of bounds)
-pdfPage.Shapes.AddRectangle(oversizedRect, true); // true → verify bounds
+var graphVerify = new Graph(pdfPage.PageInfo.Width, pdfPage.PageInfo.Height);
+var rectVerify = new Aspose.Pdf.Drawing.Rectangle(
+    (float)oversizedRect.LLX,
+    (float)oversizedRect.LLY,
+    (float)(oversizedRect.URX - oversizedRect.LLX),
+    (float)(oversizedRect.URY - oversizedRect.LLY));
+
+rectVerify.GraphInfo = new GraphInfo
+{
+    Color = Color.Black,
+    LineWidth = 1,
+    FillColor = Color.LightGray
+};
+
+if (!rectVerify.CheckBounds(pdfPage.PageInfo.Width, pdfPage.PageInfo.Height))
+{
+    throw new InvalidOperationException("Rectangle exceeds page bounds.");
+}
+
+graphVerify.Shapes.Add(rectVerify);
+pdfPage.Paragraphs.Add(graphVerify);
 ```
 
-> **Why use verification?** In automated pipelines you often need to guarantee that graphics never spill over, because that could break downstream PDF validators. The exception gives you a clear signal to resize or reposition the shape.
+> **Why use verification?** In automated pipelines you often need to guarantee that graphics never spill over, because that could break downstream PDF validators. Throwing an exception gives you a clear signal to resize or reposition the shape.
 
 ## Step 5 – Add the Same Rectangle with Silent Clipping
 
-Sometimes you don’t care about the overflow and just want the library to trim the shape to the page edges. Pass `false` to silence the exception and let Aspose clip automatically.
+Sometimes you don’t care about the overflow and just want the library to trim the shape to the page edges. We can achieve this by creating a clipped rectangle that fits inside the page before adding it.
 
 ```csharp
-// Step 5: Alternatively, add the rectangle with silent clipping (no exception)
-pdfPage.Shapes.AddRectangle(oversizedRect, false); // false → clip to page bounds
+// Step 5: Add the rectangle with silent clipping (no exception)
+var graphClip = new Graph(pdfPage.PageInfo.Width, pdfPage.PageInfo.Height);
+var clippedRect = new Aspose.Pdf.Drawing.Rectangle(
+    0,                                   // left
+    0,                                   // bottom
+    (float)pdfPage.PageInfo.Width,       // width (fits page)
+    (float)pdfPage.PageInfo.Height);    // height (fits page)
+
+clippedRect.GraphInfo = new GraphInfo
+{
+    Color = Color.Black,
+    LineWidth = 1,
+    FillColor = Color.LightGray
+};
+
+graphClip.Shapes.Add(clippedRect);
+pdfPage.Paragraphs.Add(graphClip);
 ```
 
-> **When clipping is handy:** Think of watermarking a PDF where the watermark may extend beyond the printable area. Clipping ensures the watermark stays visible without raising errors.
+> **When clipping is handy:** Think of watermarking a PDF where the watermark may extend beyond the printable area.
 
 ## Step 6 – Save the PDF to Disk
 
@@ -110,7 +144,7 @@ Finally, write the document to a file. The path can be absolute or relative to y
 pdfDocument.Save("shape-verified.pdf");
 ```
 
-> **Result:** You’ll end up with a one‑page PDF (`shape-verified.pdf`) that contains a huge rectangle. If you used verification (`true`), the file won’t be created because an exception is thrown; switch to `false` to get a clipped rectangle instead.
+> **Result:** You’ll end up with a one‑page PDF (`shape-verified.pdf`). The verification version will throw an exception because the rectangle is oversized, while the clipping version will produce a rectangle that fills the page.
 
 ## Full Working Example
 
@@ -123,19 +157,53 @@ using Aspose.Pdf.Drawing;
 using var pdfDocument = new Document();                 // Create PDF document
 var pdfPage = pdfDocument.Pages.Add();                  // Add a blank page
 
-var oversizedRect = new Rectangle(0, 0, 1200, 1600);    // Define oversized rectangle
+var oversizedRect = new Aspose.Pdf.Rectangle(0, 0, 1200, 1600);    // Define oversized rectangle
 
-// Try verification first – will throw if out of bounds
+// ---- Verification approach (throws if out of bounds) ----
 try
 {
-    pdfPage.Shapes.AddRectangle(oversizedRect, true);
+    var graphVerify = new Graph(pdfPage.PageInfo.Width, pdfPage.PageInfo.Height);
+    var rectVerify = new Aspose.Pdf.Drawing.Rectangle(
+        (float)oversizedRect.LLX,
+        (float)oversizedRect.LLY,
+        (float)(oversizedRect.URX - oversizedRect.LLX),
+        (float)(oversizedRect.URY - oversizedRect.LLY));
+
+    rectVerify.GraphInfo = new GraphInfo
+    {
+        Color = Color.Black,
+        LineWidth = 1,
+        FillColor = Color.LightGray
+    };
+
+    if (!rectVerify.CheckBounds(pdfPage.PageInfo.Width, pdfPage.PageInfo.Height))
+        throw new InvalidOperationException("Rectangle exceeds page bounds.");
+
+    graphVerify.Shapes.Add(rectVerify);
+    pdfPage.Paragraphs.Add(graphVerify);
 }
 catch (Exception ex)
 {
     Console.WriteLine($"Verification failed: {ex.Message}");
-    // Fallback to clipping so the file still gets generated
-    pdfPage.Shapes.AddRectangle(oversizedRect, false);
 }
+
+// ---- Clipping approach (silently fits to page) ----
+var graphClip = new Graph(pdfPage.PageInfo.Width, pdfPage.PageInfo.Height);
+var clippedRect = new Aspose.Pdf.Drawing.Rectangle(
+    0,
+    0,
+    (float)pdfPage.PageInfo.Width,
+    (float)pdfPage.PageInfo.Height);
+
+clippedRect.GraphInfo = new GraphInfo
+{
+    Color = Color.Black,
+    LineWidth = 1,
+    FillColor = Color.LightGray
+};
+
+graphClip.Shapes.Add(clippedRect);
+pdfPage.Paragraphs.Add(graphClip);
 
 // Save the file
 pdfDocument.Save("shape-verified.pdf");
@@ -143,25 +211,24 @@ Console.WriteLine("PDF saved as shape-verified.pdf");
 ```
 
 **Expected output:**  
-- Console prints either “Verification failed: …” (if you kept the rectangle oversized) followed by the clipped version, or silently succeeds if the rectangle fits.  
-- Opening `shape-verified.pdf` shows a single page with a large rectangle clipped to the page edges (when clipping is used).
+- Console prints “Verification failed: Rectangle exceeds page bounds.” (because the rectangle is oversized) and then creates a PDF with the clipped rectangle.  
+- Opening `shape-verified.pdf` shows a single page with a rectangle that fits the page dimensions.
 
 ## Common Questions & Edge Cases
 
 | Question | Answer |
 |----------|--------|
-| *What if I need a rectangle that exactly matches the page size?* | Use `pdfPage.PageInfo.Width` and `Height` to build the `Rectangle` dynamically: `new Rectangle(0, 0, pdfPage.PageInfo.Width, pdfPage.PageInfo.Height)`. |
-| *Can I change the rectangle’s line style or fill color?* | Yes. Use the overload `AddRectangle(Rectangle rect, bool verify, Color strokeColor, Color fillColor, float lineWidth)`. |
-| *Is there a way to add multiple shapes on the same page?* | Absolutely. Call `pdfPage.Shapes.AddRectangle` (or `AddEllipse`, `AddPolygon`, etc.) as many times as you need. |
-| *Will this work on .NET Core?* | Aspose.Pdf is cross‑platform; the same code runs on .NET 5/6/7 and .NET Framework. |
-| *How do I handle the exception when verification fails?* | Wrap the call in a `try/catch` block (as shown) and decide whether to resize, clip, or abort the operation. |
+| *What if I need a rectangle that exactly matches the page size?* | Use `pdfPage.PageInfo.Width` and `Height` to build the `Rectangle` dynamically: `new Aspose.Pdf.Drawing.Rectangle(0, 0, (float)pdfPage.PageInfo.Width, (float)pdfPage.PageInfo.Height)`. |
+| *Can I change the rectangle’s line style or fill color?* | Yes. Set the `GraphInfo` properties (`Color`, `FillColor`, `LineWidth`) on the shape before adding it to the graph. |
+| *Is there a way to add multiple shapes on the same page?* | Absolutely. Create a single `Graph`, add as many shapes as you need (`graph.Shapes.Add(rect)`, `graph.Shapes.Add(new Line(...))`, etc.), then add the graph once to `page.Paragraphs`. |
+| *How do I handle the exception when verification fails?* | Wrap the verification call in a `try/catch` block (as shown) and decide whether to resize, clip, or abort the operation. |
 
 ## Tips for Production‑Ready PDF Generation
 
 - **Reuse the `Document` instance** when creating multi‑page reports; add pages in a loop instead of rebuilding the object each time.  
 - **Dispose of streams** explicitly if you write to a `MemoryStream` for web APIs (`using var ms = new MemoryStream(); pdfDocument.Save(ms);`).  
 - **Set PDF metadata** (`pdfDocument.Info.Title`, `Author`, etc.) to improve searchability of the generated file.  
-- **Consider PDF/A compliance** if you need archival‑grade PDFs; Aspose offers a `PdfAConversionOptions` class for that.
+- **Consider PDF/A compliance** if you need archival‑grade PDFs; Aspose offers a `PdfFormatConversionOptions` class for that.
 
 ## Conclusion
 
