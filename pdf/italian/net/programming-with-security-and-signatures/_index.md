@@ -85,7 +85,6 @@ Questo tutorial offre una panoramica dettagliata di metodi e tecniche per garant
 | [Come verificare le firme PDF in C# – Guida completa passo‑per‑passo](./how-to-verify-pdf-signatures-in-c-complete-step-by-step-guid/) | Scopri come verificare le firme digitali dei PDF in C# con una guida dettagliata passo dopo passo. |
 | [Come verificare la firma in PDF usando Aspose – Guida](./how-to-verify-signature-in-pdf-using-aspose-guide/) | Scopri come verificare la firma in un PDF usando Aspose con una guida passo passo. |
 | [Verifica della firma digitale PDF in C# – Guida completa](./verify-pdf-digital-signature-in-c-complete-guide/) | Scopri come verificare le firme digitali dei PDF in C# con Aspose.PDF per .NET, passo passo. |
-| [Convalida firma PDF in C# – Guida passo‑a‑passo](./validate-pdf-signature-in-c-step-by-step-guide/) | Scopri come convalidare le firme PDF in C# con Aspose.PDF per .NET, passo dopo passo. |
 | [Crea gestore di firme PDF – Elenca le firme in C#](./create-pdf-signature-handler-list-signatures-in-c/) | Scopri come creare un gestore di firme PDF in C# per elencare tutte le firme presenti in un documento. |
 | [Carica documento PDF C# – Guida completa alla lettura e all'elenco delle firme](./load-pdf-document-c-complete-guide-to-reading-and-listing-si/) | Scopri come caricare un PDF in C#, leggere le firme e elencarle con Aspose.PDF per .NET in questa guida passo passo. |
 | [Crea PDF firmato in C# – Guida passo‑passo](./create-signed-pdf-in-c-step-by-step-guide/) | Impara a creare PDF firmati in C# con Aspose.PDF passo dopo passo, includendo certificati e opzioni di firma digitale. |  
@@ -99,7 +98,6 @@ Questo tutorial offre una panoramica dettagliata di metodi e tecniche per garant
 | [Convalida firma digitale PDF in C# – Guida completa Aspose.PDF](./validate-pdf-digital-signature-in-c-complete-aspose-pdf-guid/) | Scopri come convalidare firme digitali nei PDF usando C# e Aspose.PDF per .NET con C#. Guida passo passo completa. |
 | [Convalida firma PDF in C# – guida completa Aspose.Pdf](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) | Scopri come convalidare le firme PDF in C# con Aspose.Pdf, guida completa passo passo. |
 | [Convalida firma PDF in C# – Guida completa C#](./validate-pdf-signature-in-c-complete-c-guide/) | Scopri come convalidare le firme PDF in C# con Aspose.PDF per .NET, passo passo. |
-| [Convalida firma PDF in C# – Guida completa passo‑a‑passo](./validate-pdf-signature-in-c-step-by-step-guide/) | Scopri come convalidare le firme PDF in C# con Aspose.PDF per .NET, passo dopo passo. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

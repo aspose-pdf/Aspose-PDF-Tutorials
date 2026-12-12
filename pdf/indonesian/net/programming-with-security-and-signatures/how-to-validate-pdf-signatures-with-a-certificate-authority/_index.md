@@ -254,7 +254,6 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Cara Memverifikasi Tanda Tangan PDF di C# – Panduan Lengkap](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)
 - [Cara Menggunakan OCSP untuk Memvalidasi Tanda Tangan Digital PDF di C#](/pdf/english/net/programming-with-security-and-signatures/how-to-use-ocsp-to-validate-pdf-digital-signature-in-c/)
-- [Validasi Tanda Tangan PDF di C# – Panduan Langkah‑per‑Langkah](/pdf/english/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

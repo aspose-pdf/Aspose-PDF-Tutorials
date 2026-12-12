@@ -254,7 +254,6 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak ověřit PDF podpis v C# – Kompletní průvodce](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)
 - [Jak použít OCSP k ověření digitálního PDF podpisu v C#](/pdf/english/net/programming-with-security-and-signatures/how-to-use-ocsp-to-validate-pdf-digital-signature-in-c/)
-- [Ověřit PDF podpis v C# – Krok za krokem průvodce](/pdf/english/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
