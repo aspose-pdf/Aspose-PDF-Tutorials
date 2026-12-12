@@ -61,7 +61,6 @@ Diese Tutorials bieten detaillierte Codebeispiele, klare Erklärungen und Illust
 | [PDF mit Aspose erstellen – Feld zur Sammlung hinzufügen](./how-to-create-pdf-with-aspose-add-field-to-collection/) | Erfahren Sie in dieser Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.PDF für .NET ein Feld zu einer Sammlung hinzufügen. |  
 
 | [PDF-Dokument mit mehreren Textfeld-Widgets erstellen – Schritt‑für‑Schritt‑Anleitung](./create-pdf-document-with-multiple-textbox-widgets-step-by-st/) | Erfahren Sie in dieser Schritt‑für‑Schritt‑Anleitung, wie Sie mit Aspose.PDF für .NET ein PDF‑Dokument mit mehreren Textfeld‑Widgets erstellen. |
-| [Textfeld zu PDF mit Aspose.PDF in C# hinzufügen](./how-to-add-text-field-pdf-with-aspose-pdf-in-c/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET ein Textfeld zu einem PDF hinzufügen und das Dokument speichern. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

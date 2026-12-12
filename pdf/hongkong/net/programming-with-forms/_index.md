@@ -68,7 +68,6 @@ Aspose.PDF for .NET「使用表單程式設計」教學課程是希望建立和�
 
 
 | [建立多個文字方塊小部件的 PDF 文件 – 步驟指南](./create-pdf-document-with-multiple-textbox-widgets-step-by-st/) |本逐步教學說明如何使用 Aspose.PDF for .NET 在 PDF 中建立包含多個文字方塊的小部件。 |  
-| [如何在 C# 中使用 Aspose.PDF 新增文字欄位 PDF](./how-to-add-text-field-pdf-with-aspose-pdf-in-c/) |透過本逐步教學了解如何在 C# 中使用 Aspose.PDF 新增文字欄位至 PDF。 |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

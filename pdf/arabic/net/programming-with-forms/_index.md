@@ -60,7 +60,6 @@
 
 | [كيفية إنشاء PDF باستخدام Aspose – إضافة حقل إلى مجموعة](./how-to-create-pdf-with-aspose-add-field-to-collection/) تعرّف على كيفية إضافة حقل إلى مجموعة في مستند PDF باستخدام Aspose.PDF لـ .NET خطوة بخطوة.  
 
-| [كيفية إضافة حقل نص إلى PDF باستخدام Aspose.PDF في C#](./how-to-add-text-field-pdf-with-aspose-pdf-in-c/) تعلم كيفية إضافة حقل نص إلى ملف PDF باستخدام Aspose.PDF في C# خطوة بخطوة.  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

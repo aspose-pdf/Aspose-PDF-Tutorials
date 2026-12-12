@@ -58,7 +58,6 @@ Questi tutorial forniscono anche esempi di codice dettagliati, spiegazioni chiar
 | [Salva documento PDF con Aspose.PDF – guida completa](./save-pdf-document-with-aspose-pdf-complete-guide/) | Scopri come salvare un documento PDF usando Aspose.PDF con questa guida passo passo completa. |
 | [Come creare un documento PDF con campi modulo interattivi in C#](./how-to-create-pdf-document-with-interactive-form-fields-in-c/) | Scopri come creare un documento PDF con campi modulo interattivi usando Aspose.PDF per .NET in C#. |
 | [Come creare PDF con Aspose – Aggiungere campo modulo e pagine](./how-to-create-pdf-with-aspose-add-form-field-and-pages/) | Scopri come creare un PDF, aggiungere campi modulo e gestire le pagine usando Aspose.PDF per .NET. |
-| [Come aggiungere un campo di testo PDF con Aspose.PDF in C#](./how-to-add-text-field-pdf-with-aspose-pdf-in-c/) | Scopri come aggiungere un campo di testo a un PDF usando Aspose.PDF per .NET in C# con questa guida passo passo. |
 | [Crea documento PDF con più widget di casella di testo – Guida passo‑passo](./create-pdf-document-with-multiple-textbox-widgets-step-by-st/) | Scopri come creare un documento PDF con più widget di casella di testo usando Aspose.PDF per .NET in questa guida passo‑passo. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}

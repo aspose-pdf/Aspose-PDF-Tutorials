@@ -61,7 +61,6 @@
 | [Πώς να δημιουργήσετε PDF με το Aspose – Προσθήκη πεδίου σε συλλογή](./how-to-create-pdf-with-aspose-add-field-to-collection/) | Μάθετε πώς να προσθέσετε ένα πεδίο σε μια συλλογή PDF χρησιμοποιώντας το Aspose.PDF για .NET σε αυτόν τον βήμα-βήμα οδηγό. |  
 
 | [Δημιουργία εγγράφου PDF με πολλαπλά πλαίσια κειμένου – Οδηγός βήμα‑βήμα](./create-pdf-document-with-multiple-textbox-widgets-step-by-st/) | Μάθετε πώς να δημιουργήσετε PDF με πολλαπλά πλαίσια κειμένου χρησιμοποιώντας το Aspose.PDF για .NET. |  
-| [Πώς να προσθέσετε πεδίο κειμένου PDF με Aspose.PDF σε C#](./how-to-add-text-field-pdf-with-aspose-pdf-in-c/) | Μάθετε πώς να προσθέσετε πεδίο κειμένου σε PDF χρησιμοποιώντας Aspose.PDF με C# σε αυτόν τον βήμα‑βήμα οδηγό. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

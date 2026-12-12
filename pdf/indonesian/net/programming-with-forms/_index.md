@@ -59,7 +59,6 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Cara Membuat Dokumen PDF dengan Bidang Formulir Interaktif di C#](./how-to-create-pdf-document-with-interactive-form-fields-in-c/) | Pelajari cara membuat dokumen PDF dengan bidang formulir interaktif menggunakan Aspose.PDF untuk .NET dalam C#. |
 | [Cara Membuat PDF dengan Aspose – Tambahkan Bidang ke Koleksi](./how-to-create-pdf-with-aspose-add-field-to-collection/) | Pelajari cara menambahkan bidang ke koleksi dalam PDF menggunakan Aspose.PDF untuk .NET dengan panduan langkah demi langkah ini. |
 | [Buat Dokumen PDF dengan Beberapa Widget Kotak Teks – Panduan Langkah‑demi‑Langkah](./create-pdf-document-with-multiple-textbox-widgets-step-by-st/) | Pelajari cara membuat dokumen PDF dengan beberapa widget kotak teks menggunakan Aspose.PDF untuk .NET dalam panduan langkah demi langkah ini. |
-| [Cara Menambahkan Kolom Teks PDF dengan Aspose.PDF di C#](./how-to-add-text-field-pdf-with-aspose-pdf-in-c/) | Pelajari cara menambahkan bidang teks ke PDF menggunakan Aspose.PDF dalam C# dengan panduan langkah demi langkah. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
