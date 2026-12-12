@@ -25,7 +25,6 @@ The "Programming with Links and Actions" tutorial page on Aspose.PDF for .NET of
 | [Create Local Hyperlink In PDF File](./create-local-hyperlink/) | Learn how to create local hyperlinks in PDF files using Aspose.PDF for .NET effortlessly with our step-by-step guide. |  
 | [Extract Links In PDF File](./extract-links/) | Learn how to easily extract links from PDF files using Aspose.PDF for .NET in this step-by-step tutorial. |  
 | [Get Hyperlink Destinations In PDF File](./get-hyperlink-destinations/) | Learn how to extract hyperlink destinations from PDF files easily using Aspose.PDF for .NET. Follow this simple step-by-step tutorial. |  
-| [Get Hyperlink Text In PDF File](./get-hyperlink-text/) | Learn how to effortlessly extract hyperlink text from a PDF file using Aspose.PDF for .NET. Step-by-step guide and code included. |  
 | [Remove Open Action](./remove-open-action/) | Easily remove open actions from PDFs using Aspose.PDF for .NET! A simple tutorial with step-by-step guidance for effective PDF management. |  
 | [Set Destination Link In PDF File](./set-destination-link/) | Learn how to set destination links in PDF files with Aspose.PDF for .NET. A step-by-step guide for boosting your PDF interactivity. |  
 | [Set Target Link In PDF File](./set-target-link/) | Learn how to efficiently set target links in PDF files using Aspose.PDF for .NET with our step-by-step guide. Perfect for enhancing document navigation. |  

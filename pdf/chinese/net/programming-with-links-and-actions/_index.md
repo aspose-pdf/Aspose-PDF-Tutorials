@@ -25,7 +25,6 @@ Aspose.PDF for .NET 上的“使用链接和操作进行编程”教程页面为
 | [在 PDF 文件中创建本地超链接](./create-local-hyperlink/) 通过我们的分步指南，了解如何使用 Aspose.PDF for .NET 轻松在 PDF 文件中创建本地超链接。|  
 | [提取PDF文件中的链接](./extract-links/) 在本分步教程中了解如何使用 Aspose.PDF for .NET 轻松地从 PDF 文件中提取链接。|  
 | [获取 PDF 文件中的超链接目标](./get-hyperlink-destinations/) 学习如何使用 Aspose.PDF for .NET 轻松从 PDF 文件中提取超链接目标。请遵循这个简单的分步教程。|  
-| [获取 PDF 文件中的超链接文本](./get-hyperlink-text/) 学习如何使用 Aspose.PDF for .NET 轻松从 PDF 文件中提取超链接文本。包含分步指南和代码。|  
 | [删除打开的动作](./remove-open-action/) 使用 Aspose.PDF for .NET 轻松移除 PDF 中的打开操作！简易教程，一步步指导您有效管理 PDF。|  
 | [在 PDF 文件中设置目标链接](./set-destination-link/) 了解如何使用 Aspose.PDF for .NET 在 PDF 文件中设置目标链接。提升 PDF 交互性的分步指南。|  
 | [在 PDF 文件中设置目标链接](./set-target-link/) 学习如何使用 Aspose.PDF for .NET 在 PDF 文件中高效设置目标链接，并遵循我们的分步指南。非常适合增强文档导航。|  

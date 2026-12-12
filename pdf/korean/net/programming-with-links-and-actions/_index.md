@@ -25,7 +25,6 @@ Aspose.PDF for .NET의 "링크 및 액션 프로그래밍" 튜토리얼 페이�
 | [PDF 파일에 로컬 하이퍼링크 만들기](./create-local-hyperlink/) | Aspose.PDF for .NET을 사용하여 단계별 가이드를 통해 PDF 파일에 로컬 하이퍼링크를 쉽게 만드는 방법을 알아보세요. |  
 | [PDF 파일에서 링크 추출](./extract-links/) | 이 단계별 튜토리얼에서는 Aspose.PDF for .NET을 사용하여 PDF 파일에서 링크를 쉽게 추출하는 방법을 알아봅니다. |  
 | [PDF 파일에서 하이퍼링크 대상 가져오기](./get-hyperlink-destinations/) | Aspose.PDF for .NET을 사용하여 PDF 파일에서 하이퍼링크 대상을 쉽게 추출하는 방법을 알아보세요. 간단한 단계별 튜토리얼을 따라 해 보세요. |  
-| [PDF 파일에서 하이퍼링크 텍스트 가져오기](./get-hyperlink-text/) Aspose.PDF for .NET을 사용하여 PDF 파일에서 하이퍼링크 텍스트를 손쉽게 추출하는 방법을 알아보세요. 단계별 가이드와 코드가 포함되어 있습니다. |  
 | [열린 작업 제거](./remove-open-action/) | Aspose.PDF for .NET을 사용하여 PDF에서 열린 작업을 쉽게 제거하세요! 효과적인 PDF 관리를 위한 단계별 가이드가 담긴 간단한 튜토리얼입니다. |  
 | [PDF 파일에 대상 링크 설정](./set-destination-link/) | Aspose.PDF for .NET을 사용하여 PDF 파일에 대상 링크를 설정하는 방법을 알아보세요. PDF 상호작용성을 향상시키기 위한 단계별 가이드입니다. |  
 | [PDF 파일에 대상 링크 설정](./set-target-link/) | Aspose.PDF for .NET을 사용하여 PDF 파일에 대상 링크를 효율적으로 설정하는 방법을 단계별 가이드를 통해 알아보세요. 문서 탐색 기능을 향상시키는 데 적합합니다. |  

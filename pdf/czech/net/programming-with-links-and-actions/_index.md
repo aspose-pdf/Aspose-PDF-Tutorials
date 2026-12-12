@@ -26,7 +26,6 @@ Výuková stránka „Programování s odkazy a akcemi“ na Aspose.PDF pro .NET
 | [Vytvořit lokální hypertextový odkaz v souboru PDF](./create-local-hyperlink/) | Naučte se, jak snadno a podrobně vytvářet lokální hypertextové odkazy v souborech PDF pomocí Aspose.PDF pro .NET. |  
 | [Extrahovat odkazy v PDF souboru](./extract-links/) | Naučte se v tomto podrobném návodu, jak snadno extrahovat odkazy ze souborů PDF pomocí Aspose.PDF pro .NET. |  
 | [Získat cílové adresy hypertextových odkazů v souboru PDF](./get-hyperlink-destinations/) | Naučte se, jak snadno extrahovat cílové odkazy z PDF souborů pomocí Aspose.PDF pro .NET. Postupujte podle tohoto jednoduchého podrobného návodu. |  
-| [Získat text hypertextového odkazu v souboru PDF](./get-hyperlink-text/) Naučte se, jak snadno extrahovat text hypertextového odkazu ze souboru PDF pomocí Aspose.PDF pro .NET. Součástí je podrobný návod a kód. |  
 | [Odebrat otevřenou akci](./remove-open-action/) | Snadno odstraňte otevřené akce z PDF souborů pomocí Aspose.PDF pro .NET! Jednoduchý tutoriál s podrobnými pokyny pro efektivní správu PDF. |  
 | [Nastavit cílový odkaz v souboru PDF](./set-destination-link/) | Naučte se, jak nastavit cílové odkazy v souborech PDF pomocí Aspose.PDF pro .NET. Podrobný návod pro zvýšení interaktivity vašich PDF souborů. |  
 | [Nastavit cílový odkaz v souboru PDF](./set-target-link/) | Naučte se, jak efektivně nastavit cílové odkazy v souborech PDF pomocí Aspose.PDF pro .NET s naším podrobným návodem. Ideální pro vylepšení navigace v dokumentech. |  

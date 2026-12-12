@@ -25,7 +25,6 @@ Aspose.PDF for .NET 上的「使用連結和操作進行程式設計」教學頁
 | [在 PDF 文件中建立本地超鏈接](./create-local-hyperlink/) |透過我們的逐步指南，了解如何使用 Aspose.PDF for .NET 輕鬆在 PDF 檔案中建立本機超連結。 |  
 | [提取PDF文件中的鏈接](./extract-links/) |在本逐步教學中學習如何使用 Aspose.PDF for .NET 輕鬆地從 PDF 文件中提取連結。 |  
 | [取得 PDF 檔案中的超連結目標](./get-hyperlink-destinations/) |了解如何使用 Aspose.PDF for .NET 輕鬆地從 PDF 文件中提取超連結目標。按照這個簡單的逐步教學進行操作。 |  
-| [取得 PDF 檔案中的超連結文本](./get-hyperlink-text/) |了解如何使用 Aspose.PDF for .NET 輕鬆地從 PDF 文件中提取超連結文字。包含逐步指南和程式碼。 |  
 | [刪除打開的動作](./remove-open-action/) |使用 Aspose.PDF for .NET 輕鬆從 PDF 中刪除開啟的操作！一個簡單的教程，提供有效的 PDF 管理的逐步指導。 |  
 | [在 PDF 文件中設定目標鏈接](./set-destination-link/) |了解如何使用 Aspose.PDF for .NET 在 PDF 檔案中設定目標連結。提高 PDF 互動性的分步指南。 |  
 | [在 PDF 文件中設定目標鏈接](./set-target-link/) |透過我們的逐步指南了解如何使用 Aspose.PDF for .NET 在 PDF 文件中有效地設定目標連結。非常適合增強文件導航。 |  

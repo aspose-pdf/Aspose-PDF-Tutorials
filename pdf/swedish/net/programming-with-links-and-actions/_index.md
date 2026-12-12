@@ -26,7 +26,6 @@ Handledningssidan "Programmering med länkar och åtgärder" på Aspose.PDF för
 | [Skapa lokal hyperlänk i PDF-fil](./create-local-hyperlink/) | Lär dig hur du enkelt skapar lokala hyperlänkar i PDF-filer med Aspose.PDF för .NET med vår steg-för-steg-guide. |  
 | [Extrahera länkar i PDF-fil](./extract-links/) | Lär dig hur du enkelt extraherar länkar från PDF-filer med Aspose.PDF för .NET i den här steg-för-steg-handledningen. |  
 | [Hämta hyperlänkdestinationer i PDF-fil](./get-hyperlink-destinations/) | Lär dig hur du enkelt extraherar hyperlänkdestinationer från PDF-filer med Aspose.PDF för .NET. Följ den här enkla steg-för-steg-handledningen. |  
-| [Hämta hyperlänktext i PDF-fil](./get-hyperlink-text/) Lär dig hur du enkelt extraherar hyperlänktext från en PDF-fil med Aspose.PDF för .NET. Steg-för-steg-guide och kod ingår. |  
 | [Ta bort öppen åtgärd](./remove-open-action/) | Ta enkelt bort öppna åtgärder från PDF-filer med Aspose.PDF för .NET! En enkel handledning med steg-för-steg-anvisningar för effektiv PDF-hantering. |  
 | [Ange destinationslänk i PDF-fil](./set-destination-link/) | Lär dig hur du ställer in destinationslänkar i PDF-filer med Aspose.PDF för .NET. En steg-för-steg-guide för att förbättra din PDF-interaktivitet. |  
 | [Ange mållänk i PDF-fil](./set-target-link/) | Lär dig hur du effektivt ställer in mållänkar i PDF-filer med Aspose.PDF för .NET med vår steg-för-steg-guide. Perfekt för att förbättra dokumentnavigering. |  
