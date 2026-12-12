@@ -56,7 +56,6 @@ Handledningen ger dig en detaljerad översikt över metoder och tekniker för at
 | [Hur man verifierar PDF-signaturer i C# – Fullständig guide](./how-to-verify-pdf-signatures-in-c-full-guide/) | Lär dig steg för steg hur du verifierar PDF‑signaturer i C# med Aspose.PDF för .NET. |
 | [Hur man läser signaturer i en PDF – Komplett C#-guide](./how-to-read-signatures-in-a-pdf-complete-c-guide/) | Lär dig steg för steg hur du läser signaturer i PDF-filer med Aspose.PDF för .NET i C#. |
 | [PDF-signaturhandledning – Verifiera och validera PDF-signaturer i C#](./pdf-signature-tutorial-verify-and-validate-pdf-signatures-in/) | Lär dig hur du verifierar och validerar PDF-signaturer i C# med Aspose.PDF för .NET. |
-| [Validera PDF-signatur i C# – Komplett guide](./validate-pdf-signature-in-c-complete-guide/) | Lär dig hur du validerar PDF‑signaturer med Aspose.Pdf för .NET i C#. En steg-för-steg-guide för att säkerställa signaturens äkthet. |
 | [Kontrollera PDF-signaturer med Aspose.Pdf – Komplett guide](./check-pdf-signatures-with-aspose-pdf-complete-guide/) | Lär dig hur du kontrollerar och verifierar PDF-signaturer med Aspose.Pdf i en komplett guide. |
 | [Validera PDF‑signatur i C# – Komplett steg‑för‑steg‑guide](./validate-pdf-signature-in-c-complete-step-by-step-guide/) | Lär dig hur du validerar PDF‑signaturer med Aspose.Pdf för .NET i C#. |
 | [Skapa PKCS7 fristående signerare i C# – Komplett guide](./create-pkcs7-detached-signer-in-c-complete-guide/) | Lär dig hur du skapar en PKCS7 fristående signatur i C# med Aspose.Pdf för .NET. |
@@ -83,7 +82,6 @@ Handledningen ger dig en detaljerad översikt över metoder och tekniker för at
 | [Hur man verifierar PDF-signaturer i C# – Fullständig guide](./how-to-verify-pdf-signatures-in-c-full-guide/) | Lär dig steg för steg hur du verifierar PDF‑signaturer i C# med Aspose.Pdf för .NET. |
 | [Hur man läser signaturer i en PDF – Komplett C#-guide](./how-to-read-signatures-in-a-pdf-complete-c-guide/) | Lär dig steg för steg hur du läser signaturer i PDF-filer med Aspose.Pdf för .NET i C#. |
 | [PDF-signaturhandledning – Verifiera och validera PDF-signaturer i C#](./pdf-signature-tutorial-verify-and-validate-pdf-signatures-in/) | Lär dig hur du verifierar och validerar PDF‑signaturer i C# med Aspose.Pdf för .NET. |
-| [Validera PDF-signatur i C# – Komplett guide](./validate-pdf-signature-in-c-complete-guide/) | Lär dig hur du validerar PDF‑signaturer med Aspose.Pdf för .NET i C#. En steg-för-steg-guide för att säkerställa signaturens äkthet. |
 | [Kontrollera PDF-signaturer med Aspose.Pdf – Komplett guide](./check-pdf-signatures-with-aspose-pdf-complete-guide/) | Lär dig hur du kontrollerar och verifierar PDF-signaturer med Aspose.Pdf i en komplett guide. |
 | [Validera PDF‑signatur i C# – Komplett steg‑för‑steg‑guide](./validate-pdf-signature-in-c-complete-step-by-step-guide/) | Lär dig hur du validerar PDF‑signaturer med Aspose.Pdf för .NET i C#. |
 | [Skapa PKCS7 fristående signerare i C# – Komplett guide](./create-pkcs7-detached-signer-in-c-complete-guide/) | Lär dig hur du skapar en PKCS7 fristående signatur i C# med Aspose.Pdf för .NET. |

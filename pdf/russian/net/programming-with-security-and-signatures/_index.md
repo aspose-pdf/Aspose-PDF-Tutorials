@@ -52,7 +52,6 @@
 | [Проверка подписей PDF в C# – Полное руководство](./how-to-verify-pdf-signatures-in-c-full-guide/) | Подробное руководство по проверке подписей PDF в C# с использованием Aspose.PDF для .NET. |  
 | [Учебник по подписи PDF – проверка и валидация подписей PDF в C#](./pdf-signature-tutorial-verify-and-validate-pdf-signatures-in/) | Узнайте, как проверять и валидировать цифровые подписи PDF в C# с помощью Aspose.PDF для .NET. |  
 | [Как проверить подпись PDF в C# – Полное руководство](./how-to-verify-pdf-signature-in-c-complete-guide/) | Узнайте, как полностью проверить подписи PDF в C# с помощью Aspose.PDF для .NET. Подробное пошаговое руководство. |  
-| [Проверка подписи PDF в C# – Полное руководство](./validate-pdf-signature-in-c-complete-guide/) | Узнайте, как проверять подписи PDF в C# с помощью Aspose.PDF, шаг за шагом, обеспечивая подлинность и целостность документов. |  
 | [Проверка подписей PDF с Aspose.Pdf – Полное руководство](./check-pdf-signatures-with-aspose-pdf-complete-guide/) | Узнайте, как проверять подписи PDF с помощью Aspose.Pdf в полном пошаговом руководстве. |  
 | [Создание PKCS7 Detached Signer в C# – Полное руководство](./create-pkcs7-detached-signer-in-c-complete-guide/) | Узнайте, как создать PKCS7 Detached Signer в C# с помощью Aspose.PDF для .NET. Пошаговое полное руководство. |  
 | [Получить имена подписей PDF с Aspose.PDF в C#](./retrieve-pdf-signature-names-with-aspose-pdf-in-c/) | Узнайте, как извлечь имена подписей PDF с помощью Aspose.PDF для .NET в C#. |  
