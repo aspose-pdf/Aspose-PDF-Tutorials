@@ -31,14 +31,14 @@ url: /net/programming-with-security-and-signatures/pdf-signature-tutorial-verify
 
 Ever wondered how to **check signature validity** of a PDF you received from a client? Maybe you’ve stared at a signed document and thought, “Is this really signed by the right authority?” That’s a common pain point, especially when you need to automate compliance checks. In this **pdf signature tutorial** we’ll walk through a **digital signature example** that shows you exactly how to **verify pdf signature** and **validate pdf signature** against a Certificate Authority (CA) server—no guesswork required.
 
-What you’ll get out of this guide: a complete, runnable C# snippet, an explanation of why each line matters, tips for handling edge cases, and a quick way to display the CA validation result. No external docs needed; everything you need is right here. By the end, you’ll be able to embed this logic into any .NET service that processes signed PDFs.
+What you’ll get out of this guide: a complete, runnable C# snippet, an explanation of why each line matters, tips for handling edge cases, and a quick way to display the validation result. No external docs needed; everything you need is right here. By the end, you’ll be able to embed this logic into any .NET service that processes signed PDFs.
 
 ## Prerequisites
 
 Before we dive in, make sure you have:
 
-- .NET 6.0 or later (the API used is compatible with .NET Core and .NET Framework)
-- A PDF library that provides `Document`, `PdfFileSignature`, and `ValidationContext` classes (e.g., **Aspose.PDF**, **iText7**, or a proprietary SDK)
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
+- A PDF library that provides `Document`, `PdfFileSignature`, and `ValidationOptions` classes (e.g., **Aspose.PDF**, **iText7**, or a proprietary SDK)
 - Access to the CA server that issued the signatures (you’ll need its validation endpoint)
 - A signed PDF file named `signed.pdf` placed in a folder you control
 
@@ -55,8 +55,9 @@ dotnet add package Aspose.PDF
 The first thing we do is load the PDF you want to inspect. Think of `Document` as the container that gives you read/write access to every object inside the file.
 
 ```csharp
-using Aspose.Pdf;               // Core PDF classes
-using Aspose.Pdf.Facades;       // Signature‑related facades
+using Aspose.Pdf;
+using Aspose.Pdf.Facades;
+using Aspose.Pdf.Security;
 using System;
 
 // Step 1: Open the signed PDF document
@@ -79,50 +80,68 @@ var fileSignature = new PdfFileSignature(signedDocument);
 
 > **Explanation:** `PdfFileSignature` abstracts away the low‑level PDF structure, letting you query signatures by name or index. It’s the bridge between the raw PDF bytes and the higher‑level validation logic.
 
-## Step 3 – Prepare a Validation Context with the CA Server URL
+## Step 3 – Prepare Validation Options
 
-To actually **check signature validity**, we need to tell the library where to ask for revocation information. That’s where `ValidationContext` comes in.
+To actually **check signature validity**, we need to tell the library how to perform the verification. `ValidationOptions` lets you control chain checking, timeout, and the validation method.
 
 ```csharp
-// Step 3: Prepare a validation context with the CA server URL
-var validationContext = new ValidationContext
+// Step 3: Prepare validation options
+var validationOptions = new ValidationOptions
 {
-    CaServerUrl = "https://ca.example.com/validate"
+    // Check the whole certificate chain (set to false if you only need revocation status)
+    CheckCertificateChain = true,
+    // Timeout for network calls (e.g., OCSP/CRL) in milliseconds
+    RequestTimeout = 10000,
+    // Use automatic selection of OCSP or CRL
+    ValidationMethod = ValidationMethod.Auto,
+    // Choose the strictness of validation
+    ValidationMode = ValidationMode.Strict
 };
 ```
 
-> **What’s happening:** The `CaServerUrl` points to a REST endpoint that returns OCSP/CRL data. The SDK will call this service behind the scenes, so you don’t have to parse certificates manually.
+> **What’s happening:** The SDK will use the provided options when contacting the CA server for revocation information and when building the certificate chain.
 
-## Step 4 – Verify the Desired Signature Using the Context
+## Step 4 – Verify the Desired Signature Using the Options
 
-Now we actually **verify pdf signature**. You can pass the signature’s name (e.g., “Signature1”) or its index. The method returns a Boolean indicating whether the signature passes all checks.
+Now we actually **verify pdf signature**. First we locate the signature object, then we call the overload that accepts a `SignatureName`.
 
 ```csharp
-// Step 4: Verify the desired signature using the context
-bool isValid = fileSignature.VerifySignature("Signature1", validationContext);
+using System.Linq;
+
+// Step 4: Verify the desired signature using the options
+var sigName = fileSignature.GetSignatureNames()
+                           .FirstOrDefault(s => s.Name == "Signature1");
+
+if (sigName == null)
+{
+    Console.WriteLine("Signature 'Signature1' not found.");
+    return;
+}
+
+bool isValid = fileSignature.VerifySignature(sigName, validationOptions, out ValidationResult validationResult);
 ```
 
 > **Why this is crucial:** `VerifySignature` does three things under the hood:
 > 1️⃣ Confirms the cryptographic hash matches the signed data.  
-> 2️⃣ Checks the certificate chain up to a trusted root.  
-> 3️⃣ Contacts the CA server for revocation status.  
+> 2️⃣ Checks the certificate chain up to a trusted root (controlled by `CheckCertificateChain`).  
+> 3️⃣ Contacts the CA server for revocation status (controlled by `ValidationMethod` and `RequestTimeout`).  
 
-If any of those steps fail, `isValid` will be `false`.
+If any of those steps fail, `isValid` will be `false`. The `validationResult.Status` property tells you whether the result is `Valid`, `Invalid` or `Undefined`.
 
-## Step 5 – Display the CA Validation Result
+## Step 5 – Display the Validation Result
 
 Finally, we output the result. In a real service you’d probably log this or store it in a database, but for a quick demo a console write‑out is enough.
 
 ```csharp
-// Step 5: Display the CA validation result
-Console.WriteLine("CA validation: " + isValid);
+// Step 5: Display the validation result
+Console.WriteLine($"Signature validation result: {isValid} (Status: {validationResult.Status})");
 ```
 
 > **Expected output:**  
 > ```
-> CA validation: True
+> Signature validation result: True (Status: Valid)
 > ```
-> If the signature is tampered with or the certificate is revoked, you’ll see `False`.
+> If the signature is tampered with or the certificate is revoked, you’ll see `False` and a status of `Invalid` or `Undefined`.
 
 ## Full Working Example
 
@@ -131,7 +150,9 @@ Putting it all together, here’s the **complete code** you can copy‑paste int
 ```csharp
 using Aspose.Pdf;
 using Aspose.Pdf.Facades;
+using Aspose.Pdf.Security;
 using System;
+using System.Linq;
 
 class Program
 {
@@ -143,17 +164,30 @@ class Program
             // Create a signature handler for the document
             var fileSignature = new PdfFileSignature(signedDocument);
 
-            // Prepare a validation context with the CA server URL
-            var validationContext = new ValidationContext
+            // Prepare validation options
+            var validationOptions = new ValidationOptions
             {
-                CaServerUrl = "https://ca.example.com/validate"
+                CheckCertificateChain = true,
+                RequestTimeout = 10000,
+                ValidationMethod = ValidationMethod.Auto,
+                ValidationMode = ValidationMode.Strict
             };
 
-            // Verify the desired signature using the context
-            bool isValid = fileSignature.VerifySignature("Signature1", validationContext);
+            // Find the signature by name
+            var sigName = fileSignature.GetSignatureNames()
+                                       .FirstOrDefault(s => s.Name == "Signature1");
 
-            // Display the CA validation result
-            Console.WriteLine("CA validation: " + isValid);
+            if (sigName == null)
+            {
+                Console.WriteLine("Signature 'Signature1' not found.");
+                return;
+            }
+
+            // Verify the desired signature using the options
+            bool isValid = fileSignature.VerifySignature(sigName, validationOptions, out ValidationResult validationResult);
+
+            // Display the validation result
+            Console.WriteLine($"Signature validation result: {isValid} (Status: {validationResult.Status})");
         }
     }
 }
@@ -165,14 +199,14 @@ class Program
 
 ### Multiple Signatures in One PDF
 
-If a document contains more than one signature, iterate over them:
+If a document contains more than one signature, iterate over them using the real API `GetSignatureNames()`:
 
 ```csharp
-var signatures = fileSignature.GetSignatures(); // returns collection
+var signatures = fileSignature.GetSignatureNames(); // returns IList<SignatureName>
 foreach (var sigInfo in signatures)
 {
-    bool valid = fileSignature.VerifySignature(sigInfo.Name, validationContext);
-    Console.WriteLine($"{sigInfo.Name} valid: {valid}");
+    bool valid = fileSignature.VerifySignature(sigInfo, validationOptions, out ValidationResult result);
+    Console.WriteLine($"{sigInfo.Name} valid: {valid} (Status: {result.Status})");
 }
 ```
 
@@ -184,21 +218,13 @@ When the CA server is unreachable, `VerifySignature` throws an exception. Wrap t
 bool isValid;
 try
 {
-    isValid = fileSignature.VerifySignature("Signature1", validationContext);
+    isValid = fileSignature.VerifySignature(sigName, validationOptions, out ValidationResult result);
 }
 catch (Exception ex)
 {
     Console.WriteLine($"Validation error: {ex.Message}");
     isValid = false; // or decide based on policy
 }
-```
-
-### Offline Validation (CRL Files)
-
-If your environment cannot reach the CA server, you can load a local Certificate Revocation List (CRL) into the `ValidationContext`:
-
-```csharp
-validationContext.CrlFilePath = "path/to/crl.pem";
 ```
 
 ### Using a Different PDF Library
@@ -230,9 +256,9 @@ In this **pdf signature tutorial** we:
 
 1. Opened a signed PDF (`Document`).
 2. Created a `PdfFileSignature` handler.
-3. Built a `ValidationContext` pointing at the CA server.
-4. Called `VerifySignature` to **check signature validity**.
-5. Printed the **CA validation** outcome.
+3. Built `ValidationOptions` to control the verification process.
+4. Called `VerifySignature` to **check signature validity** and obtained a detailed `ValidationResult`.
+5. Printed the **validation** outcome.
 
 You now have a solid foundation to **verify pdf signature** and **validate pdf signature** in any .NET application, whether you’re processing invoices, contracts, or government forms.
 
