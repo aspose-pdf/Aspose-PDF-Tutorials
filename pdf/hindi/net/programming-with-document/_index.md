@@ -61,7 +61,6 @@
 | [PDF फ़ाइलों की मरम्मत कैसे करें – Aspose.Pdf का उपयोग करके चरण‑दर‑चरण गाइड](./how-to-repair-pdf-files-step-by-step-guide-using-aspose-pdf/) | .NET के लिए Aspose.PDF का उपयोग करके PDF फ़ाइलों को कैसे मरम्मत करें, इस चरण‑दर‑चरण गाइड में सीखें। |
 | [PDF फ़ाइल खोलें C# – मिनटों में भ्रष्ट PDF को कैसे ठीक करें](./open-pdf-file-c-how-to-repair-a-corrupted-pdf-in-minutes/) | .NET के लिए Aspose.PDF का उपयोग करके C# में PDF फ़ाइल खोलें और क्षतिग्रस्त PDF को मिनटों में ठीक करें। चरण-दर-चरण कोड ट्यूटोरियल। |
 | [Word दस्तावेज़ पढ़ें और विशिष्ट पृष्ठ निकालें – C# गाइड](./how-to-read-word-document-and-extract-specific-page-from-wor/) | C# में Aspose.Words का उपयोग करके Word फ़ाइल पढ़ें और विशिष्ट पृष्ठ निकालें। चरण-दर-चरण मार्गदर्शिका। |
-| [कस्टम Aspose प्लगइन बनाएं – PDF प्रोसेसिंग को स्वचालित करने के लिए पूर्ण गाइड](./create-custom-aspose-plugin-complete-guide-to-automate-pdf-p/) | .NET के लिए Aspose PDF के साथ कस्टम प्लगइन बनाकर PDF प्रोसेसिंग को स्वचालित करने की पूरी प्रक्रिया सीखें। |
 | [C# में Aspose.PDF के साथ खाली PDF शब्दकोश बनाएं](./how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/) | .NET के लिए Aspose.PDF का उपयोग करके C# में खाली PDF शब्दकोश कैसे बनाएं, इस चरण‑दर‑चरण मार्गदर्शिका में सीखें। |
 
 | [Aspose.PDF के साथ खाली PDF डिक्शनरी बनाना और PDF संसाधनों को संपादित करना C# में](./how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/) | C# में Aspose.PDF का उपयोग करके खाली PDF डिक्शनरी बनाना और PDF संसाधनों को संपादित करना सीखें। |
