@@ -37,7 +37,6 @@ In this tutorial we’ll walk through the entire process: loading a PDF, pulling
 ## What You’ll Need
 
 - **Aspose.Pdf for .NET** (the free trial works fine for testing).  
-- .NET 6 or later (the code compiles with .NET Framework 4.7+ as well).  
 - A PDF that already contains at least one digital signature.  
 
 If you haven’t added Aspose.Pdf to your project yet, run:
@@ -97,11 +96,11 @@ static void VerifyAllSignatures(Document pdfDocument)
 
 ## Step 3 – Retrieve All Signature Field Names
 
-A PDF can contain multiple signature fields (think of a multi‑signer contract). `GetSignNames()` returns every field name so you can loop through them.
+A PDF can contain multiple signature fields (think of a multi‑signer contract). `GetSignatureNames()` returns every field name so you can loop through them.
 
 ```csharp
     // Grab every signature field name present in the document
-    var signatureNames = pdfSignature.GetSignNames();
+    var signatureNames = pdfSignature.GetSignatureNames();
 
     if (signatureNames == null || signatureNames.Count == 0)
     {
@@ -110,13 +109,12 @@ A PDF can contain multiple signature fields (think of a multi‑signer contract)
     }
 ```
 
-> **Edge case:** Some PDFs embed a signature without a visible field. In that scenario `GetSignNames()` still returns the hidden field name, so you won’t miss it.
 
 ---
 
 ## Step 4 – Verify Each Signature
 
-Now the core of the **c# verify digital signature** task: ask Aspose to validate each signature. The `VerifySignature` method returns `true` only when the cryptographic hash matches, the signing certificate is trusted (if you’ve supplied a trust store), and the document hasn’t been altered.
+Now the core of the **c# verify digital signature** task: ask Aspose to validate each signature.
 
 ```csharp
     foreach (var signatureName in signatureNames)
@@ -125,7 +123,7 @@ Now the core of the **c# verify digital signature** task: ask Aspose to validate
         bool isValid = pdfSignature.VerifySignature(signatureName);
 
         // Friendly console output
-        Console.WriteLine($"{signatureName} valid? {isValid}");
+        Console.WriteLine($"{signatureName.Name} valid? {isValid}");
     }
 }
 ```
@@ -141,32 +139,12 @@ If `isValid` is `false`, you might be looking at an expired certificate, a revok
 
 ---
 
-## Step 5 – (Optional) Add Trust Store for Certificate Validation
-
-By default Aspose only checks the cryptographic integrity. To **validate digital signature** against a trusted root CA you can supply a `X509Certificate2Collection`.
-
-```csharp
-using System.Security.Cryptography.X509Certificates;
-
-// Load your trusted root certificates (e.g., from a .pfx or Windows store)
-var trustedRoots = new X509Certificate2Collection();
-trustedRoots.Import(@"C:\certs\MyRootCA.pfx", "pfxPassword", X509KeyStorageFlags.DefaultKeySet);
-
-// Pass the collection to the verification method
-bool isValid = pdfSignature.VerifySignature(signatureName, trustedRoots);
-```
-
-> **Why add this step?** In regulated industries (finance, healthcare) a signature is only acceptable if the signer’s certificate chains to a known, trusted authority.
-
----
-
 ## Full Working Example
 
 Putting it all together, here’s a single file you can copy‑paste into a console project and run immediately.
 
 ```csharp
 using System;
-using System.Security.Cryptography.X509Certificates;
 using Aspose.Pdf;
 using Aspose.Pdf.Facades;
 
@@ -183,7 +161,7 @@ class PdfSignatureVerifier
             var pdfSignature = new PdfFileSignature(pdfDocument);
 
             // 3️⃣ Get all signature field names
-            var signatureNames = pdfSignature.GetSignNames();
+            var signatureNames = pdfSignature.GetSignatureNames();
 
             if (signatureNames == null || signatureNames.Count == 0)
             {
@@ -191,16 +169,12 @@ class PdfSignatureVerifier
                 return;
             }
 
-            // OPTIONAL: Load trusted root certificates
-            var trustedRoots = new X509Certificate2Collection();
-            // trustedRoots.Import(@"C:\certs\MyRootCA.pfx", "pfxPassword", X509KeyStorageFlags.DefaultKeySet);
-
             // 4️⃣ Verify each signature
             foreach (var name in signatureNames)
             {
-                // Use the overload with trustedRoots if you need full validation
-                bool isValid = pdfSignature.VerifySignature(name/*, trustedRoots*/);
-                Console.WriteLine($"{name} valid? {isValid}");
+                // Simple integrity check
+                bool isValid = pdfSignature.VerifySignature(name);
+                Console.WriteLine($"{name.Name} valid? {isValid}");
             }
         }
     }
@@ -215,20 +189,22 @@ Run the program, and you’ll see a clear “valid? True/False” line for each 
 
 | Question | Answer |
 |----------|--------|
-| **What if the PDF has no visible signature fields?** | `GetSignNames()` still returns hidden fields. If the collection is empty, the PDF truly has no digital signatures. |
-| **Can I verify a PDF that’s password‑protected?** | Yes—call `pdfSignature.BindPdf(pdfDocument, "ownerPassword")` before `GetSignNames()`. |
-| **How do I handle revoked certificates?** | Load a CRL or OCSP response into an `X509Certificate2Collection` and pass it to `VerifySignature`. Aspose will then flag revoked signers as invalid. |
-| **Is the verification fast for large PDFs?** | Verification time scales with the number of signatures, not the file size, because Aspose hashes only the signed byte ranges. |
+| **Can I verify a PDF that’s password‑protected?** | Yes—call `pdfSignature.BindPdf(pdfDocument, "ownerPassword")` before `GetSignatureNames()`. |
 | **Do I need a commercial license for production?** | The free trial works for evaluation. For production you’ll need a paid Aspose.Pdf license to remove evaluation watermarks. |
 
 ---
 
 ## Pro Tips & Best Practices
 
-- **Cache the `PdfFileSignature` object** if you need to verify many PDFs in a batch; creating it repeatedly adds overhead.  
-- **Log the signing certificate details** (`pdfSignature.GetSignatureInfo(signatureName).Signer`) for audit trails.  
-- **Never trust a signature without checking revocation**—even a valid hash can be meaningless if the certificate was revoked after signing.  
-- **Wrap verification in a try/catch** to gracefully handle corrupted PDFs; Aspose throws `PdfException` for malformed files.
+- **Log the signing certificate details** using `TryExtractCertificate` for audit trails, e.g.:
+
+  ```csharp
+using System.Security.Cryptography.X509Certificates;
+  if (pdfSignature.TryExtractCertificate(name, out X509Certificate2 cert))
+  {
+      Console.WriteLine($"Signer: {cert.Subject}");
+  }
+  ```
 
 ---
 
