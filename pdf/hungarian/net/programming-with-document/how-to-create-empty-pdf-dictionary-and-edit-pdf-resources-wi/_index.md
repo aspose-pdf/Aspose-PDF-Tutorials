@@ -277,7 +277,6 @@ Most már tudod, hogyan kell **create empty PDF dictionary** objektumokat **edit
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [PDF erőforrás‑szótár szerkesztése Aspose.PDF‑vel – C# útmutató](/pdf/english/net/programming-with-operators/edit-pdf-resource-dictionary-with-aspose-pdf-c-guide/)
 - [Egyedi graphics state létrehozása PDF-ben az Aspose.Pdf használatával](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
 - [Hogyan hozzunk létre üres graphics state‑t PDF-ben C#-al](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
 
