@@ -33,12 +33,10 @@ The good news? It’s pretty straightforward once you grasp the core concepts. B
 
 ## What You’ll Need
 
-- **Aspose.Pdf for .NET** (version 23.10 or later). The library is commercial, but a free trial works just fine for learning.
-- .NET 6+ SDK (any recent version will do).
+- **Aspose.Pdf for .NET** (the latest version). The library is commercial, but a free trial works just fine for learning.
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - A basic C# development environment—Visual Studio, VS Code, or Rider.
 - An input PDF to experiment with (any multi‑page document will illustrate the effect).
-
-No extra NuGet packages beyond Aspose.Pdf are required, and the code runs on Windows, Linux, or macOS without modification.
 
 ## Step 1: Load the Source PDF Document (bates numbering tutorial – initialization)
 
@@ -62,25 +60,21 @@ if (pdfDocument.Pages.Count == 0)
 
 ## Step 2: Define the Bates Numbering Artifact (how to add bates)
 
-A *BatesNumberingArtifact* tells Aspose where and how to draw the identifier. You can control the prefix, start number, zero padding, font size, and exact X/Y coordinates.
+A *BatesNArtifact* tells Aspose where and how to draw the identifier. You can control the prefix, start number, number of digits, font size, and exact X/Y coordinates.
 
 ```csharp
 // Configure the Bates numbering artifact
-BatesNumberingArtifact batesArtifact = new BatesNumberingArtifact
+BatesNArtifact batesArtifact = new BatesNArtifact
 {
-    Prefix = "ABC",          // Text that appears before the number
-    Start = 1000,            // First number in the sequence
-    LeadingZeros = 5,        // Pad the number with zeros (e.g., 01000)
-    FontSize = 9,            // Small enough to sit in the margin
-    Position = new Position   // Position measured from the lower‑left corner
-    {
-        X = 50,               // Horizontal offset (points)
-        Y = 30                // Vertical offset (points)
-    }
+    Prefix = "ABC",               // Text that appears before the number
+    StartNumber = 1000,           // First number in the sequence
+    NumberOfDigits = 5,           // Pad the number with zeros (e.g., 01000)
+    TextState = { FontSize = 9 }, // Font size for the label
+    Position = new Point(50, 30)  // Position measured from the lower‑left corner
 };
 ```
 
-**Why this matters:** The `LeadingZeros` property ensures every label has the same length, which is crucial for legal documents where alignment matters. Adjust `X` and `Y` to move the stamp to the top‑right, bottom‑left, or wherever your workflow demands.
+**Why this matters:** The `NumberOfDigits` property ensures every label has the same length, which is crucial for legal documents where alignment matters. Adjust `Position` to move the stamp to the top‑right, bottom‑left, or wherever your workflow demands.
 
 ## Step 3: Attach the Artifact to Every Page (add page numbers pdf)
 
@@ -110,7 +104,7 @@ pdfDocument.Save("YOUR_DIRECTORY/bates_out.pdf");
 Console.WriteLine("Bates numbering applied successfully! Output saved to bates_out.pdf");
 ```
 
-**Why this matters:** The `Save` method writes the entire PDF, embedding the artifacts as part of the page content stream. The resulting file can be opened in any PDF viewer and will display the Bates numbers exactly as specified.
+**Why this matters:** The resulting file can be opened in any PDF viewer and will display the Bates numbers exactly as specified.
 
 ## Full Working Example (All Steps Combined)
 
@@ -133,13 +127,13 @@ namespace BatesNumberingDemo
                 throw new InvalidOperationException("The PDF you provided contains no pages.");
 
             // 2️⃣ Configure the Bates numbering artifact
-            BatesNumberingArtifact batesArtifact = new BatesNumberingArtifact
+            BatesNArtifact batesArtifact = new BatesNArtifact
             {
                 Prefix = "ABC",
-                Start = 1000,
-                LeadingZeros = 5,
-                FontSize = 9,
-                Position = new Position { X = 50, Y = 30 }
+                StartNumber = 1000,
+                NumberOfDigits = 5,
+                TextState = { FontSize = 9 },
+                Position = new Point(50, 30)
             };
 
             // 3️⃣ Attach the artifact to every page
@@ -165,10 +159,10 @@ Open *bates_out.pdf* in Adobe Reader, Foxit, or any viewer. You should see a lab
 | Scenario | How to Adjust |
 |----------|---------------|
 | **Different prefix** | Change `Prefix = "XYZ"` in the artifact definition. |
-| **Start at a custom number** | Set `Start = 5000` (or any integer). |
-| **Place the number in the top‑right corner** | Use `Position = new Position { X = pdfDocument.PageInfo.Width - 50, Y = pdfDocument.PageInfo.Height - 30 }`. |
-| **Change font size for larger documents** | Modify `FontSize = 12` (or any size). |
-| **Add a background rectangle** | Create a `RectangleArtifact` and add it before the `BatesNumberingArtifact`. |
+| **Start at a custom number** | Set `StartNumber = 5000` (or any integer). |
+| **Place the number in the top‑right corner** | Use `Position = new Point(pdfDocument.PageInfo.Width - 50, pdfDocument.PageInfo.Height - 30)`. |
+| **Change font size for larger documents** | Modify `TextState = { FontSize = 12 }` (or any size). |
+| **Add a background rectangle** | Use a `Graph` with a `Drawing.Rectangle` shape and add it to the page before the `BatesNArtifact`. |
 | **Skip certain pages** | Inside the `foreach` loop, add an `if (page.Number % 2 == 0) continue;` to skip even pages. |
 
 **Pro tip:** Always test with a short PDF first. It’s faster to verify positioning before you run the script on a 200‑page case file.
@@ -176,10 +170,10 @@ Open *bates_out.pdf* in Adobe Reader, Foxit, or any viewer. You should see a lab
 ## Frequently Asked Questions
 
 - **Does this work with encrypted PDFs?**  
-  Aspose.Pdf can open password‑protected files if you provide the password via `Document(string, string)`. The Bates artifact will still be applied after decryption.
+  Aspose.Pdf can open password‑protected files if you provide the password via `new Document(string filename, string password)`. The Bates artifact will still be applied after decryption.
 
 - **Can I add both Bates numbers and regular page numbers?**  
-  Yes. Add a `PageNumberArtifact` alongside the `BatesNumberingArtifact`. Each artifact maintains its own counter.
+  Yes. Add a `PaginationArtifact` alongside the `BatesNArtifact`. Each artifact maintains its own counter.
 
 - **What if my PDF has different page sizes?**  
   The `Position` values are absolute points. For mixed‑size documents, compute the position per page inside the loop using `page.PageInfo.Width` and `page.PageInfo.Height`.
@@ -189,7 +183,6 @@ Open *bates_out.pdf* in Adobe Reader, Foxit, or any viewer. You should see a lab
 Now that you’ve mastered the **bates numbering tutorial**, you might want to explore:
 
 - **Adding watermarks** – similar artifact approach with `TextArtifact`.
-- **Merging multiple PDFs** – use `Document.AppendDocument`.
 - **Extracting text for search indexing** – `TextAbsorber` class.
 - **Automating batch processing** – loop over a folder of PDFs and apply the same artifact.
 
