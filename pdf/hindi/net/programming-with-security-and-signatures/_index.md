@@ -86,7 +86,6 @@
 
 | [C# में PDF हस्ताक्षर सत्यापित करें – पूर्ण गाइड](./validate-pdf-signature-in-c-complete-guide/) | .NET के लिए Aspose.PDF का उपयोग करके C# में PDF हस्ताक्षर कैसे सत्यापित करें, इस पूर्ण गाइड में जानें। |
 | [C# में PDF हस्ताक्षर सत्यापित करें – पूर्ण Aspose.Pdf गाइड](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) | .NET के लिए Aspose.PDF का उपयोग करके C# में PDF हस्ताक्षर सत्यापित करने की पूर्ण गाइड। |
-| [साइन किए गए PDF को खोलें – इसके डिजिटल हस्ताक्षर कैसे पढ़ें](./open-signed-pdf-how-to-read-its-digital-signatures/) | .NET के लिए Aspose.PDF का उपयोग करके साइन किए गए PDF के डिजिटल हस्ताक्षर पढ़ना सीखें। |
 
 
 

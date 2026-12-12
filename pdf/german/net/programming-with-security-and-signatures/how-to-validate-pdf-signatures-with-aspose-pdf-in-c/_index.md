@@ -317,7 +317,6 @@ Viel Spaß beim Coden und behalten Sie Ihre PDFs vertrauenswürdig!
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Meistern von Aspose.PDF .NET: Wie man digitale Signaturen in PDF‑Dateien überprüft](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-- [Signiertes PDF öffnen – Wie man seine digitalen Signaturen liest](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -317,7 +317,6 @@ Chúc lập trình vui vẻ, và giữ cho các PDF của bạn luôn đáng tin
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Làm chủ Aspose.PDF .NET&#58; Cách xác minh chữ ký số trong tệp PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-- [Mở PDF đã ký – Cách đọc các chữ ký số của nó](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

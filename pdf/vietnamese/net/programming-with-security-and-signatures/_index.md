@@ -87,7 +87,6 @@ Hướng dẫn cung cấp cho bạn tổng quan chi tiết về các phương ph
 
 
 | [Xác minh chữ ký PDF trong C# – Hướng dẫn chi tiết từng bước](./verify-pdf-signature-in-c-complete-step-by-step-guide/) | Tìm hiểu cách xác minh chữ ký PDF trong C# bằng Aspose.PDF cho .NET. Hướng dẫn chi tiết từng bước. |  
-| [Mở PDF đã ký – Cách đọc chữ ký số](./open-signed-pdf-how-to-read-its-digital-signatures/) | Hướng dẫn cách mở tệp PDF đã ký và đọc các chữ ký số bên trong bằng Aspose.PDF cho .NET. |  
 
 
 

@@ -83,7 +83,6 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Cara memvalidasi tanda tangan PDF menggunakan Aspose.PDF di C#](./how-to-validate-pdf-signatures-using-aspose-pdf-in-c/) | Pelajari cara memvalidasi tanda tangan PDF menggunakan Aspose.PDF di C# dengan panduan langkah demi langkah. |
 
 | [Verifikasi Tanda Tangan PDF di C# – Panduan Lengkap Langkah demi Langkah](./verify-pdf-signature-in-c-complete-step-by-step-guide/) | Pelajari cara memverifikasi tanda tangan digital pada file PDF menggunakan Aspose.PDF untuk .NET dengan panduan langkah demi langkah. Bahasa Indonesia:  
-| [Buka PDF yang Ditandatangani – Cara Membaca Tanda Tangan Digital](./open-signed-pdf-how-to-read-its-digital-signatures/) | Pelajari cara membuka PDF yang ditandatangani dan membaca tanda tangan digitalnya menggunakan Aspose.PDF untuk .NET. Panduan langkah demi langkah. Bahasa Indonesia:  
 
 | [Cara Memvalidasi Tanda Tangan dalam PDF menggunakan Aspose – Tutorial C#](./how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/) | Pelajari cara memvalidasi tanda tangan digital dalam dokumen PDF menggunakan Aspose.PDF untuk .NET dengan contoh kode C#. |  
 | [Verifikasi Tanda Tangan PDF di C# – Panduan Pemrograman Lengkap](./verify-pdf-signature-in-c-complete-programming-guide/) | Pelajari cara memverifikasi tanda tangan PDF menggunakan C# dengan Aspose.PDF untuk .NET dalam panduan pemrograman lengkap. |

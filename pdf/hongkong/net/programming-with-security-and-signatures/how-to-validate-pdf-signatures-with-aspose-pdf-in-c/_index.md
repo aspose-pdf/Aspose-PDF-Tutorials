@@ -312,7 +312,6 @@ namespace PdfSignatureValidator
 以下教學與本指南緊密相關，能進一步深化您對 API 功能的掌握，並提供不同實作方式的範例說明。
 
 - [精通 Aspose.PDF .NET：如何驗證 PDF 檔案中的數位簽名](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-- [開啟已簽署的 PDF – 如何讀取其數位簽名](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
