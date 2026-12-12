@@ -245,7 +245,6 @@ Happy coding!
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Thêm đánh số Bates PDF trong C# – Hướng dẫn đầy đủ](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
 - [Cách thêm và tùy chỉnh số trang trong PDF bằng Aspose.PDF cho .NET | Hướng dẫn thao tác tài liệu](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Cách thêm chú thích văn bản vào chân trang trong PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
 

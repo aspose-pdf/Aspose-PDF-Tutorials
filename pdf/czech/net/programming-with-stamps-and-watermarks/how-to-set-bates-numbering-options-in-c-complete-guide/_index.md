@@ -241,7 +241,6 @@ Odtud můžete zkoumat související témata, jako je **generování PDF v C#**,
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Přidání Bates číslování PDF v C# – Kompletní průvodce](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
 - [Jak přidat a přizpůsobit číslování stránek v PDF pomocí Aspose.PDF pro .NET | Průvodce manipulací s dokumenty](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Jak přidat textový razítkový zápatí v PDF pomocí Aspose.PDF pro .NET&#58; Průvodce krok za krokem](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
 

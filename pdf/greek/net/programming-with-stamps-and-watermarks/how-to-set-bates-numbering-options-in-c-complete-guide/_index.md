@@ -244,7 +244,6 @@ viewer.View(viewOptions); // OCR step
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Προσθήκη αρίθμησης Bates σε PDF σε C# – Πλήρης Οδηγός](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
 - [Πώς να προσθέσετε και να προσαρμόσετε αριθμούς σελίδων σε PDF χρησιμοποιώντας Aspose.PDF για .NET | Οδηγός Διαχείρισης Εγγράφων](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Πώς να προσθέσετε υποσέλιδο σήματος κειμένου σε PDF χρησιμοποιώντας Aspose.PDF για .NET&#58; Οδηγός βήμα‑βήμα](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
 

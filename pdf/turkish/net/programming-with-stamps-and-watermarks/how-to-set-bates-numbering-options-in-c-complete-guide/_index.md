@@ -245,7 +245,6 @@ Kodlamanın tadını çıkarın!
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [C#'ta Bates Numaralandırma PDF Ekle – Tam Kılavuz](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
 - [Aspose.PDF for .NET Kullanarak PDF'lerde Sayfa Numaralarını Ekleme ve Özelleştirme – Belge Manipülasyonu Kılavuzu](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Aspose.PDF for .NET Kullanarak PDF'lere Metin Damga Altbilgisi Ekleme: Adım Adım Kılavuz](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
 

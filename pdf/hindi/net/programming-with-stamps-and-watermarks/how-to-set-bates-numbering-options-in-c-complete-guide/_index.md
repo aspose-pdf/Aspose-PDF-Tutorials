@@ -241,7 +241,6 @@ viewer.View(viewOptions); // OCR step
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [C# में Bates नंबरिंग PDF जोड़ें – पूर्ण गाइड](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
 - [Aspose.PDF for .NET का उपयोग करके PDFs में पेज नंबर जोड़ना और कस्टमाइज़ करना | दस्तावेज़ मैनिपुलेशन गाइड](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Aspose.PDF for .NET का उपयोग करके PDFs में टेक्स्ट स्टैम्प फुटर जोड़ना&#58; चरण‑दर‑चरण गाइड](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
 

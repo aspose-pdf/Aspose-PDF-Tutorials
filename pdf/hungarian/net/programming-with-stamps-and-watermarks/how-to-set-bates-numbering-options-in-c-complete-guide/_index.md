@@ -243,7 +243,6 @@ Boldog kódolást!
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Bates számozás PDF hozzáadása C#-ban – Teljes útmutató](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
 - [Hogyan adjunk hozzá és testre szabjuk az oldalszámokat PDF‑ekben az Aspose.PDF for .NET használatával | Dokumentumkezelési útmutató](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Hogyan adjunk hozzá szöveges pecsét láblécet PDF‑ekhez az Aspose.PDF for .NET&#58; Lépésről‑lépésre útmutató](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
 

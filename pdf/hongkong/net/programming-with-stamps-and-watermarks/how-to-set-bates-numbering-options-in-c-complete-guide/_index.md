@@ -238,7 +238,6 @@ viewer.View(viewOptions); // OCR step
 
 以下教學與本指南緊密相關，能在您已掌握的技巧上再度深化。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您熟悉更多 API 功能，或在專案中嘗試不同的實作方式。
 
-- [在 C# 中加入 Bates 編號 PDF – 完整指南](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
 - [如何在 PDF 中使用 Aspose.PDF for .NET 添加與自訂頁碼 | 文件操作指南](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [如何在 PDF 中使用 Aspose.PDF for .NET 添加文字印章頁腳：逐步指南](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
 

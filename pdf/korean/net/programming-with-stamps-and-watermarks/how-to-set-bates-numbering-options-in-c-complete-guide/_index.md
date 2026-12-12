@@ -242,7 +242,6 @@ viewer.View(viewOptions); // OCR step
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색할 수 있습니다.
 
-- [C#에서 베이츠 번호 매기기 PDF 추가 – 완전 가이드](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
 - [Aspose.PDF for .NET을 사용해 PDF에 페이지 번호 추가 및 맞춤 설정 방법 | 문서 조작 가이드](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Aspose.PDF for .NET을 사용해 PDF에 텍스트 스탬프 바닥글 추가 방법&#58; 단계별 가이드](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
 

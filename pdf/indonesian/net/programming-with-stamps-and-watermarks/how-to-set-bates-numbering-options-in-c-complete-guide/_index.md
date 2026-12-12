@@ -242,7 +242,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Tambahkan Penomoran Bates PDF di C# – Panduan Lengkap](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
 - [Cara Menambahkan dan Menyesuaikan Nomor Halaman di PDF Menggunakan Aspose.PDF untuk .NET | Panduan Manipulasi Dokumen](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Cara Menambahkan Footer Stempel Teks di PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah‑per‑Langkah](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
 
