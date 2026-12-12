@@ -35,7 +35,6 @@ Die Tutorials „Programmieren mit Operatoren“ von Aspose.PDF für .NET führe
 | [Wie man die PDF-Transparenz mit Aspose.Pdf in C# ändert](./how-to-change-pdf-transparency-using-aspose-pdf-in-c/) | Erfahren Sie, wie Sie mit Aspose.Pdf für .NET die Transparenz von PDF-Elementen in C# anpassen. |  
 | [Wie man die PDF-Transparenz in C# mit Aspose.PDF ändert](./how-to-change-pdf-transparency-in-c-with-aspose-pdf/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET die Transparenz von PDF-Elementen in C# anpassen. |
 | [Grafikzustand-PDF mit Aspose.PDF in C# hinzufügen](./how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET den Grafikzustand in einer PDF-Datei in C# hinzufügen. |  
-| [Wie man die PDF-Transparenz in C# mit Aspose.Pdf ändert – Schritt‑für‑Schritt‑Anleitung](./how-to-change-pdf-opacity-in-c-with-aspose-pdf-step-by-step/) | Erfahren Sie, wie Sie mit Aspose.Pdf für .NET die Opazität von PDF-Elementen in C# anpassen. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

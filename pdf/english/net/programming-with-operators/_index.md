@@ -46,7 +46,6 @@ doc.Save("output.pdf");
 | [How to change PDF transparency using Aspose.PDF in C#]({{< relref "how-to-change-pdf-transparency-using-aspose-pdf-in-c" >}}) | Step-by-step guide to changing PDF transparency using Aspose.PDF for .NET in C#. |
 | [How to change PDF transparency in C# with Aspose.PDF]({{< relref "how-to-change-pdf-transparency-in-c-with-aspose-pdf" >}}) | Step-by-step guide to changing PDF transparency using Aspose.PDF for .NET in C#. |
 | [How to add graphics state PDF using Aspose.PDF in C#]({{< relref "how-to-add-graphics-state-pdf-using-aspose-pdf-in-c" >}}) | Step-by-step guide to adding graphics state to a PDF using Aspose.PDF for .NET in C#. |
-| [How to change PDF opacity in C# with Aspose.PDF – step‑by‑step guide]({{< relref "how-to-change-pdf-opacity-in-c-with-aspose-pdf-step-by-step" >}}) | Step-by-step guide to changing PDF opacity using Aspose.PDF for .NET in C#. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
