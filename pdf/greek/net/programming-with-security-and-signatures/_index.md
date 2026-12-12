@@ -51,7 +51,6 @@
 | [Πώς να διαβάσετε υπογραφές σε PDF – Πλήρης οδηγός C#](./how-to-read-signatures-in-a-pdf-complete-c-guide/) | Μάθετε πώς να διαβάζετε υπογραφές PDF με πλήρη οδηγό C# και Aspose.PDF. |
 | [Πώς να επαληθεύσετε τις υπογραφές PDF σε C# – Πλήρης οδηγός](./how-to-verify-pdf-signatures-in-c-full-guide/) | Μάθετε πώς να επαληθεύσετε υπογραφές PDF χρησιμοποιώντας C# και Aspose.PDF. Οδηγός βήμα προς βήμα για ασφαλή επαλήθευση. |  
 | [Οδηγός υπογραφής PDF – Επαλήθευση και επικύρωση υπογραφών PDF σε C#](./pdf-signature-tutorial-verify-and-validate-pdf-signatures-in/) | Μάθετε πώς να επαληθεύετε και να επικυρώνετε ψηφιακές υπογραφές PDF με C# και Aspose.PDF. |
-| [Πώς να επαληθεύσετε την υπογραφή PDF σε C# – Πλήρης οδηγός](./how-to-verify-pdf-signature-in-c-complete-guide/) | Μάθετε πώς να επαληθεύετε ψηφιακές υπογραφές PDF χρησιμοποιώντας C# και Aspose.PDF, βήμα προς βήμα. |
 | [Δημιουργία αποσπασμένου υπογράφοντος PKCS7 σε C# – Πλήρης οδηγός](./create-pkcs7-detached-signer-in-c-complete-guide/) | Μάθετε πώς να δημιουργήσετε αποσπαστικό υπογραφέα PKCS7 σε C# με βήμα-βήμα οδηγίες. |
 | [Ανάκτηση ονομάτων υπογραφών PDF με Aspose.PDF σε C#](./retrieve-pdf-signature-names-with-aspose-pdf-in-c/) | Μάθετε πώς να ανακτήσετε τα ονόματα των υπογραφών PDF με το Aspose.PDF σε C#. |
 | [Πώς να διαβάσετε υπογραφές από PDF σε C# – Πλήρης οδηγός](./how-to-read-signatures-from-a-pdf-in-c-complete-guide/) | Μάθετε πώς να διαβάζετε ψηφιακές υπογραφές από αρχεία PDF χρησιμοποιώντας C# και Aspose.PDF. |

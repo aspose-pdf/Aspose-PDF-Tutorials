@@ -249,7 +249,6 @@ bool ValidateWithCache(Signature signature, string caUrl)
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方法。
 
-- [如何在 C# 中验证 PDF 签名 – 完整指南](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)
 - [如何在 C# 中使用 OCSP 验证 PDF 数字签名](/pdf/english/net/programming-with-security-and-signatures/how-to-use-ocsp-to-validate-pdf-digital-signature-in-c/)
 - [在 C# 中验证 PDF 签名 – 步骤指南](/pdf/english/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-step-by-step-guide/)
 

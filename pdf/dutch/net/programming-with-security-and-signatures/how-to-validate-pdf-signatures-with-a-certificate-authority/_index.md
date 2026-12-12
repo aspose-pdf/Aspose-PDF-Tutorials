@@ -252,7 +252,6 @@ Voel je vrij om te experimenteren met verschillende CA's, aangepaste trust‑sto
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF-handtekening te verifiëren in C# – Complete gids](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)
 - [Hoe OCSP te gebruiken om PDF digitale handtekening te valideren in C#](/pdf/english/net/programming-with-security-and-signatures/how-to-use-ocsp-to-validate-pdf-digital-signature-in-c/)
 - [PDF-handtekening valideren in C# – Stapsgewijze gids](/pdf/english/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-step-by-step-guide/)
 

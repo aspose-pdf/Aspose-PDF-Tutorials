@@ -52,7 +52,6 @@ Handledningen ger dig en detaljerad översikt över metoder och tekniker för at
 | [Validera PDF-digital signatur – Komplett C#-guide](./validate-pdf-digital-signature-complete-c-guide/) | Lär dig hur du validerar digitala signaturer i PDF-filer med Aspose.PDF för .NET i en komplett C#-guide. |
 | [Hur du validerar PDF‑signaturer med en certifikatutfärdare i C#](./how-to-validate-pdf-signatures-with-a-certificate-authority/) | Lär dig hur du validerar PDF‑signaturer med en certifikatutfärdare i C# med Aspose.PDF. |
 | [Hur du validerar PDF‑signaturer med Aspose.PDF i C#](./how-to-validate-pdf-signatures-using-aspose-pdf-in-c/) | Lär dig hur du validerar PDF‑signaturer med Aspose.PDF i C#. |
-| [Hur man verifierar PDF‑signatur i C# – Komplett guide](./how-to-verify-pdf-signature-in-c-complete-guide/) | Lär dig steg för steg hur du verifierar PDF‑signaturer i C# med Aspose.PDF för .NET. |
 | [Hur man verifierar PDF-signaturer i C# – Fullständig guide](./how-to-verify-pdf-signatures-in-c-full-guide/) | Lär dig steg för steg hur du verifierar PDF‑signaturer i C# med Aspose.PDF för .NET. |
 | [Hur man läser signaturer i en PDF – Komplett C#-guide](./how-to-read-signatures-in-a-pdf-complete-c-guide/) | Lär dig steg för steg hur du läser signaturer i PDF-filer med Aspose.PDF för .NET i C#. |
 | [PDF-signaturhandledning – Verifiera och validera PDF-signaturer i C#](./pdf-signature-tutorial-verify-and-validate-pdf-signatures-in/) | Lär dig hur du verifierar och validerar PDF-signaturer i C# med Aspose.PDF för .NET. |
@@ -79,7 +78,6 @@ Handledningen ger dig en detaljerad översikt över metoder och tekniker för at
 | [Verifiera PDF-signatur i C# – Komplett Aspose.Pdf-guide](./verify-pdf-signature-in-c-complete-aspose-pdf-guide/) | Lär dig hur du verifierar PDF‑signaturer i C# med en komplett guide för Aspose.Pdf. |
 | [Hur man kontrollerar PDF-digital signatur i C# – Komplett guide](./how-to-check-pdf-digital-signature-in-c-complete-guide/) | Lär dig hur du kontrollerar och verifierar PDF‑digitala signaturer i C# med Aspose.Pdf för .NET. En komplett steg‑för‑steg‑guide. |
 | [Verifiera PDF digital signatur i C# – validera PDF-signatur](./verify-pdf-digital-signature-in-c-validate-pdf-signature/) | Lär dig hur du verifierar och validerar digitala PDF‑signaturer i C# med Aspose.Pdf. |  
-| [Hur man verifierar PDF‑signatur i C# – Komplett guide](./how-to-verify-pdf-signature-in-c-complete-guide/) | Lär dig steg för steg hur du verifierar PDF‑signaturer i C# med Aspose.Pdf för .NET. |
 | [Hur man verifierar PDF-signaturer i C# – Fullständig guide](./how-to-verify-pdf-signatures-in-c-full-guide/) | Lär dig steg för steg hur du verifierar PDF‑signaturer i C# med Aspose.Pdf för .NET. |
 | [Hur man läser signaturer i en PDF – Komplett C#-guide](./how-to-read-signatures-in-a-pdf-complete-c-guide/) | Lär dig steg för steg hur du läser signaturer i PDF-filer med Aspose.Pdf för .NET i C#. |
 | [PDF-signaturhandledning – Verifiera och validera PDF-signaturer i C#](./pdf-signature-tutorial-verify-and-validate-pdf-signatures-in/) | Lär dig hur du verifierar och validerar PDF‑signaturer i C# med Aspose.Pdf för .NET. |

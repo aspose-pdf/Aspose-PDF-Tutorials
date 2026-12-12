@@ -51,7 +51,6 @@ Eğitim, PDF dosyalarınızın gizliliğini ve gerçekliğini sağlamak için y�
 | [C# ile PDF İmzalarını Doğrulama – Tam Rehber](./how-to-verify-pdf-signatures-in-c-full-guide/) | Aspose.PDF for .NET kullanarak C# ile PDF imzalarını doğrulama ve detaylı inceleme rehberi. |
 | [PDF'de İmzaları Okuma – Tam C# Rehberi](./how-to-read-signatures-in-a-pdf-complete-c-guide/) | Aspose.PDF for .NET kullanarak PDF imzalarını nasıl okuyacağınızı adım adım öğrenin. |
 | [PDF imza öğreticisi – C#'ta PDF İmzalarını Doğrulama ve Geçerlilik Kontrolü](./pdf-signature-tutorial-verify-and-validate-pdf-signatures-in/) | Aspose.PDF for .NET kullanarak C# ile PDF imzalarını doğrulama ve geçerliliğini kontrol etme adımlarını öğrenin. |
-| [C# ile PDF İmzasını Doğrulama – Tam Rehber](./how-to-verify-pdf-signature-in-c-complete-guide/) | Aspose.PDF for .NET kullanarak C# ile PDF imzasını nasıl doğrulayacağınızı adım adım öğrenin. |
 | [C# ile PDF İmzasını Doğrulama – Tam Rehber](./validate-pdf-signature-in-c-complete-guide/) | Aspose.PDF for .NET kullanarak C# ile PDF imzalarını doğrulamayı ve imzalı belgelerin bütünlüğünü kontrol etmeyi öğrenin. |  
 | [Aspose.Pdf ile PDF İmzalarını Kontrol Et – Tam Kılavuz](./check-pdf-signatures-with-aspose-pdf-complete-guide/) | Aspose.PDF for .NET kullanarak PDF imzalarını kontrol etmeyi ve tam bir rehberle nasıl doğrulayacağınızı öğrenin. |  
 | [C# ile PKCS7 Ayrı İmzalayıcı Oluşturma – Tam Kılavuz](./create-pkcs7-detached-signer-in-c-complete-guide/) | Aspose.PDF for .NET kullanarak C# ile PKCS7 ayrık imza oluşturmayı adım adım öğrenin. |  
