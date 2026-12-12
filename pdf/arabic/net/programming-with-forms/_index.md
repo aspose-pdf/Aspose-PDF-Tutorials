@@ -56,7 +56,6 @@
 | [إنشاء نموذج متعدد الصفحات في C# باستخدام Aspose.Pdf – دليل خطوة بخطوة](./create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/) تعلم كيفية إنشاء نموذج PDF متعدد الصفحات باستخدام Aspose.PDF لـ .NET في دليل شامل خطوة بخطوة.  
 | [استيراد FDF إلى PDF باستخدام C# – دليل شامل خطوة بخطوة](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) تعرّف على كيفية استيراد ملفات FDF إلى مستندات PDF باستخدام Aspose.PDF لـ .NET مع C# خطوة بخطوة. |
 | [حفظ مستند PDF باستخدام Aspose.PDF – دليل كامل](./save-pdf-document-with-aspose-pdf-complete-guide/) تعلم كيفية حفظ مستند PDF باستخدام Aspose.PDF خطوة بخطوة. |
-| [كيفية إنشاء مستند PDF مع حقول نموذج تفاعلية في C#](./how-to-create-pdf-document-with-interactive-form-fields-in-c/) تعلم كيفية إنشاء مستند PDF يحتوي على حقول نموذج تفاعلية باستخدام C# و Aspose.PDF.  
 
 | [كيفية إنشاء PDF باستخدام Aspose – إضافة حقل إلى مجموعة](./how-to-create-pdf-with-aspose-add-field-to-collection/) تعرّف على كيفية إضافة حقل إلى مجموعة في مستند PDF باستخدام Aspose.PDF لـ .NET خطوة بخطوة.  
 

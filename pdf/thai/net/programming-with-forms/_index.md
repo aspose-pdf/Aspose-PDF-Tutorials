@@ -55,7 +55,6 @@
 | [สร้างเอกสาร PDF ด้วย C# – คู่มือขั้นตอนการสร้างแบบฟอร์มหลายหน้า](./create-pdf-document-c-step-by-step-guide-to-multi-page-forms/) | เรียนรู้วิธีสร้าง PDF หลายหน้าและเพิ่มฟิลด์ฟอร์มด้วย Aspose.PDF สำหรับ .NET อย่างง่ายดาย |  
 | [นำเข้า FDF ไปยัง PDF ด้วย C# – คู่มือขั้นตอนเต็ม](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) | เรียนรู้วิธีนำเข้าไฟล์ FDF ไปยัง PDF ด้วย C# โดยใช้ Aspose.PDF สำหรับ .NET ในคู่มือทีละขั้นตอนนี้ |
 | [บันทึกเอกสาร PDF ด้วย Aspose.PDF – คู่มือฉบับสมบูรณ์](./save-pdf-document-with-aspose-pdf-complete-guide/) | เรียนรู้วิธีบันทึกไฟล์ PDF อย่างครบถ้วนด้วย Aspose.PDF สำหรับ .NET ผ่านขั้นตอนละเอียดในคู่มือฉบับสมบูรณ์นี้ |  
-| [วิธีสร้างเอกสาร PDF พร้อมฟิลด์ฟอร์มโต้ตอบใน C#](./how-to-create-pdf-document-with-interactive-form-fields-in-c/) | เรียนรู้วิธีสร้างเอกสาร PDF พร้อมฟิลด์ฟอร์มโต้ตอบโดยใช้ C# และ Aspose.PDF สำหรับ .NET อย่างละเอียด |  
 
 - [วิธีสร้าง PDF ด้วย Aspose – เพิ่มฟิลด์ลงในคอลเลกชัน](./how-to-create-pdf-with-aspose-add-field-to-collection/) | เรียนรู้วิธีเพิ่มฟิลด์ลงในคอลเลกชันของ PDF ด้วย Aspose.PDF สำหรับ .NET ผ่านขั้นตอนที่เข้าใจง่าย |  
 
