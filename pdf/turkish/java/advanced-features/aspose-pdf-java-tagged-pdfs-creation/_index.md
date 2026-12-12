@@ -1,40 +1,27 @@
 ---
-date: '2026-05-18'
-description: Aspose.PDF for Java ile PDF belgelerini nasıl etiketleyeceğinizi öğrenin
-  ve ekran okuyucularla çalışan erişilebilir PDF'ler oluşturun.
+date: '2026-12-12'
+description: Aspose PDF Maven'i Aspose.PDF for Java ile PDF belgelerini etiketlemek
+  ve ekran okuyucularla çalışan erişilebilir PDF'ler oluşturmak için nasıl kullanacağınızı
+  öğrenin.
 keywords:
-- how to tag pdf
-- create accessible pdf
-- generate tagged pdf
-- screen reader pdf
 - aspose pdf maven
+- tagged pdf java
+- accessible pdf
+- pdf accessibility
+lastmod: '2026-12-12'
+og_description: Aspose PDF Maven, PDF belgelerini Aspose.PDF for Java ile etiketlemenizi
+  sağlar, ekran okuyucularla çalışan ve PDF/UA standartlarına uyan erişilebilir PDF'ler
+  oluşturur.
+og_image_alt: Tutorial showing how to create tagged PDFs using Aspose.PDF for Java
+  with Maven
+og_title: Aspose PDF Maven'i Java'da etiketli PDF'ler oluşturmak için nasıl kullanılır
 schemas:
 - author: Aspose
-  dateModified: '2026-05-18'
-  description: Learn how to tag PDF documents with Aspose.PDF for Java and generate
-    accessible PDFs that work with screen readers.
-  headline: How to Tag PDF with Aspose.PDF for Java – Guide
+  dateModified: '2026-12-12'
+  description: Learn how to use Aspose PDF Maven to tag PDF documents with Aspose.PDF
+    for Java and generate accessible PDFs that work with screen readers.
+  headline: How to use Aspose PDF Maven to create tagged PDFs in Java
   type: TechArticle
-- description: Learn how to tag PDF documents with Aspose.PDF for Java and generate
-    accessible PDFs that work with screen readers.
-  name: How to Tag PDF with Aspose.PDF for Java – Guide
-  steps:
-  - name: Create a New PDF Document
-    text: The `Document` class is Aspose.PDF's core object that represents a single
-      PDF file in memory.
-  - name: Access the Tagged Content API
-    text: '`ITaggedContent` provides methods to add and manipulate PDF tags such as
-      titles, language, and structural elements.'
-  - name: Set Document Title and Language
-    text: The `setTitle` and `setLanguage` methods belong to the `ITaggedContent`
-      interface and must be called before saving.
-  - name: Define the Output Path
-    text: Choose a file system location where the tagged PDF will be written. Using
-      an absolute or relative path works; ensure the application has write permissions.
-  - name: Save the Tagged PDF
-    text: Calling `save` persists the document along with all tags. The API automatically
-      writes the PDF/UA‑compliant structure, so no extra steps are required.
-  type: HowTo
 - questions:
   - answer: Yes. The library is engineered for high‑performance batch operations and
       includes methods like `optimizeResources()` that allow processing of multi‑hundred‑page
@@ -48,39 +35,39 @@ schemas:
       to confirm that tags, language, and reading order meet standards.
     question: Is there a way to validate the accessibility of the generated PDF?
   type: FAQPage
-title: Aspose.PDF for Java ile PDF'yi Etiketleme – Rehber
+title: Aspose PDF Maven'i Java'da etiketli PDF'ler oluşturmak için nasıl kullanılır
 url: /tr/java/advanced-features/aspose-pdf-java-tagged-pdfs-creation/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
-# Aspose.PDF for Java ile PDF'yi Nasıl Etiketlersiniz
+
+# Aspose PDF Maven'ı Aspose.PDF for Java ile PDF'leri etiketlemek için nasıl kullanılır
 
 ## Giriş
 
-Programlı olarak **how to tag pdf** dosyalarını etiketlemeniz gerekiyorsa, doğru yere geldiniz. Bu öğreticide Aspose.PDF for Java kullanarak erişilebilir bir PDF oluşturma sürecini adım adım inceleyeceğiz; Maven kurulumundan tamamen etiketlenmiş bir belgeyi ekran okuyucuların yorumlayabileceği şekilde kaydetmeye kadar her şeyi kapsayacağız. Sonunda, erişilebilirlik standartlarına uyan ve görme engelli kullanıcıların deneyimini iyileştiren PDF'ler oluşturabileceksiniz.
+Maven kullanarak PDF dosyalarını programlı olarak **etiketlemek** istiyorsanız, doğru yere geldiniz. Bu öğreticide, ekran okuyucuların yorumlayabileceği erişilebilir bir PDF oluşturmak için **Aspose PDF Maven**'ı Aspose.PDF for Java ile birlikte nasıl kullanacağınızı öğreneceksiniz. Sonunda, PDF/UA ve WCAG erişilebilirlik standartlarına uygun tamamen etiketlenmiş bir belgeye sahip olacaksınız.
 
-### Hızlı Yanıtlar
-- **PDF etiketleme nedir?** Belgeye başlıklar, alt başlıklar, dil gibi anlamsal yapı ekleyerek yardımcı araçların belgeyi doğru okumasını sağlar.  
-- **Java için en iyi kütüphane hangisidir?** Aspose.PDF for Java, etiketleme ve erişilebilirlik için zengin bir API sunar.  
-- **Lisans gerekir mi?** Test için ücretsiz deneme çalışır; üretim için ticari bir lisans gereklidir.  
+### Hızlı cevaplar
+- **PDF etiketleme nedir?** Belgenin doğru okunabilmesi için yardımcı araçların kullanabileceği anlamsal yapı (başlıklar, alt başlıklar, dil) eklenir.  
+- **Java için en iyi kütüphane hangisidir?** Aspose.PDF for Java, etiketleme ve erişilebilirlik için zengin bir API sağlar.  
+- **Lisans gerekiyor mu?** Test için ücretsiz deneme yeterlidir; üretim için ticari bir lisans gereklidir.  
 - **Maven veya Gradle kullanabilir miyim?** Evet – her ikisi de desteklenir ve aşağıda gösterilmiştir.  
-- **Uygulama ne kadar sürer?** Genellikle temel bir etiketli PDF için 15 dakikadan az sürer.
+- **Uygulama ne kadar sürer?** Temel bir etiketli PDF için genellikle 15 dakikadan az sürer.
 
-## PDF Etiketleme Nedir ve Neden Önemlidir?
+## PDF etiketleme nedir ve neden önemlidir?
 
-PDF etiketleme, başlıklar, tablolar, dil ve okuma sırası gibi yapısal bilgileri doğrudan dosyaya gömer. Bu, ekran okuyucuların ve diğer yardımcı teknolojilerin belgenin anlamını doğru bir şekilde iletmesini sağlar; statik bir görsel dosyayı PDF/UA ve WCAG standartlarına uygun **erişilebilir PDF**'ye dönüştürür.
+PDF etiketleme, yapısal bilgileri—başlıklar, tablolar, dil ve okuma sırası—dosyaya doğrudan gömer. Bu, ekran okuyucuların ve diğer yardımcı teknolojilerin belgenin anlamını doğru bir şekilde iletmesini sağlar ve statik bir görsel dosyayı PDF/UA ve WCAG standartlarına uygun **erişilebilir PDF**'ye dönüştürür.
 
 ## Önkoşullar
-- **Aspose.PDF for Java** – sürüm 25.3 veya üzeri.  
-- **Java Development Kit (JDK)** – 8 veya daha yeni, makinenizde düzgün yapılandırılmış.  
+- **Aspose.PDF for Java** – sürüm 25.3 veya üzeri.  
+- **Java Development Kit (JDK)** – 8 veya daha yeni, makinenizde doğru şekilde yapılandırılmış.  
 - Temel Java programlama bilgisi.  
 
-### Aspose PDF Maven Kurulumu (Secondary Keyword: aspose pdf maven setup)
+### Aspose PDF Maven kurulumu (secondary keyword: aspose pdf maven setup)
+
 pom.xml dosyanıza aşağıdaki bağımlılığı ekleyin:
 
 ```xml
@@ -99,13 +86,11 @@ implementation 'com.aspose:aspose-pdf:25.3'
 
 **Lisans notu:** Tam işlevsellik için geçici veya satın alınmış bir lisans uygulayın. Burada gösterilen adımlar için ücretsiz deneme yeterlidir.
 
-## Aspose.PDF for Java ile PDF'yi Nasıl Etiketlersiniz?
+## Aspose PDF Maven ve Aspose.PDF for Java ile PDF nasıl etiketlenir?
 
-PDF'nizi yükleyin, etiketleri uygulayın, başlık ve dili ayarlayın, ardından kaydedin – tüm bunlar beş kısa adımda. Aspose.PDF'nin `ITaggedContent` API'si ağır işi üstlenir ve ortaya çıkan dosyanın Adobe Acrobat'ın Erişilebilirlik Denetleyicisi ve çoğu ekran okuyucu tarafından ek bir işlem gerektirmeden tanınmasını sağlar.
+PDF'nizi yükleyin, etiketleri uygulayın, başlık ve dili ayarlayın, ardından kaydedin – tüm bunlar beş kısa adımda. Aspose.PDF'nin `ITaggedContent` API'si ağır işleri halleder ve ortaya çıkan dosyanın Adobe Acrobat'ın Erişilebilirlik Denetleyicisi ve çoğu ekran okuyucu tarafından ek bir işlem gerektirmeden tanınmasını sağlar.
 
-### Adım 1: Yeni Bir PDF Belgesi Oluşturun
-
-`Document` sınıfı, Aspose.PDF'nin bellekte tek bir PDF dosyasını temsil eden temel nesnesidir.
+`Document` sınıfı, bellekte bir PDF dosyasını temsil eder ve tüm PDF işlemleri için giriş noktasıdır.
 
 ```java
 import com.aspose.pdf.Document;
@@ -115,17 +100,13 @@ String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Document document = new Document();
 ```
 
-### Adım 2: Etiketli İçerik API'sine Erişin
-
-`ITaggedContent`, başlıklar, dil ve yapısal öğeler gibi PDF etiketlerini eklemek ve yönetmek için yöntemler sunar.
+`ITaggedContent` arayüzü, başlıklar, dil ve yapısal öğeler gibi PDF etiketlerini eklemek ve düzenlemek için yöntemler sağlar.
 
 ```java
 import com.aspose.pdf.tagged.ITaggedContent;
 // Obtain tagged content from the document
 ITaggedContent taggedContent = document.getTaggedContent();
 ```
-
-### Adım 3: Belge Başlığını ve Dilini Ayarlayın
 
 `setTitle` ve `setLanguage` yöntemleri `ITaggedContent` arayüzüne aittir ve kaydetmeden önce çağrılmalıdır.
 
@@ -134,85 +115,80 @@ taggedContent.setTitle("Simple Tagged Pdf Document");
 taggedContent.setLanguage("en-US");
 ```
 
-### Adım 4: Çıktı Yolunu Tanımlayın
-
-Etiketli PDF'nin yazılacağı bir dosya sistemi konumu seçin. Mutlak ya da göreli bir yol kullanabilirsiniz; uygulamanın yazma izinlerine sahip olduğundan emin olun.
+Etiketli PDF'nin yazılacağı bir dosya sistemi konumu seçin. Mutlak veya göreli bir yol kullanmak çalışır; uygulamanın yazma izinlerine sahip olduğundan emin olun.
 
 ```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY";
 String outputPath = outputDir + "/TaggedPDFContent.pdf";
 ```
 
-### Adım 5: Etiketli PDF'yi Kaydedin
-
-`save` çağrısı, belgeyi tüm etiketlerle birlikte kalıcı hale getirir. API, PDF/UA uyumlu yapıyı otomatik olarak yazar, bu yüzden ek bir adım gerekmez.
+`save` çağrısı, belgeyi tüm etiketlerle birlikte kalıcı hâle getirir. API, PDF/UA uyumlu yapıyı otomatik olarak yazar, bu yüzden ekstra adım gerekmez.
 
 ```java
 document.save(outputPath);
 ```
 
-## Pratik Uygulamalar (Secondary Keyword: generate accessible pdf)
-- **Finansal Raporlar:** SEC ve AB düzenleyici standartlarına uygun erişilebilir raporlar üretin.  
-- **Kamu Yayınları:** ABD Section 508 ve AB EN 301 549 gibi erişilebilirlik yasalarına uygun kamu belgelerini sağlayın.  
-- **Eğitim Materyalleri:** Ekran okuyucu yazılımları tarafından okunabilir ders kitapları ve el kitapları oluşturun, kapsayıcı öğrenme ortamlarını destekleyin.
+## Pratik uygulamalar (secondary keyword: generate accessible pdf)
 
-## Performans İpuçları
-- `Document` nesnelerini işiniz bittiğinde bellekten temizleyin.  
-- Büyük dosyalar için bellek kullanımını düşük tutmak amacıyla akış API'lerini kullanın.  
-- Kaynakları (fontlar, görüntüler) optimize ederek dosya boyutunu makul tutun—Aspose.PDF, 20 MB bir PDF'yi optimizasyon sonrası 5 MB'nin altına indirebilir.
+- **Finansal raporlar:** SEC ve AB düzenleyici standartlarına uygun erişilebilir beyanlar üretin.  
+- **Kamu yayınları:** ABD Section 508 ve AB EN 301 549 gibi erişilebilirlik mevzuatına uygun kamu belgelerini sağlayın.  
+- **Eğitim materyalleri:** Ekran okuma yazılımı tarafından okunabilir ders kitapları ve el kitapları oluşturun, kapsayıcı öğrenme ortamlarını destekleyin.
 
-## Yaygın Sorunlar ve Çözümler
+## Performans ipuçları
 
-`License` sınıfı bir Aspose.PDF lisans dosyasını yüklemek ve uygulamak için kullanılır ve `Document.optimizeResources()` yöntemi fontları ve görüntüleri optimize ederek PDF boyutunu azaltır.
+- `Document` nesnelerini işiniz bittiğinde serbest bırakın, böylece bellek boşaltılır.  
+- Büyük dosyalar için bellek kullanımını düşük tutmak amacıyla akış (streaming) API'lerini kullanın.  
+- Kaynakları (fontlar, görseller) optimize edin, böylece dosya boyutu makul kalır—Aspose.PDF, 20 MB bir PDF'yi 5 MB'nin altına düşürebilir ve **%75'e kadar boyut azaltma** sağlar.  
+- Kütüphane **50+ giriş ve çıkış formatını** destekler, böylece ek araçlar kullanmadan DOCX, XLSX, PPTX, HTML, SVG ve birçok görüntü türü arasında dönüştürme yapabilirsiniz.
+
+## Yaygın sorunlar ve çözümler
+
+`License` sınıfı, bir Aspose.PDF lisans dosyasını yüklemek ve uygulamak için kullanılır ve `Document.optimizeResources()` yöntemi, font ve görselleri optimize ederek PDF boyutunu azaltır.
 
 | Sorun | Çözüm |
 |-------|----------|
 | Erişilebilirlik araçları tarafından etiketler tanınmıyor | `setTitle` ve `setLanguage`'in kaydetmeden önce çağrıldığını doğrulayın. |
-| Büyük PDF'ler OutOfMemoryError hatasına neden oluyor | Kaydetmeden önce `Document.optimizeResources()` kullanın. |
+| Büyük PDF'ler OutOfMemoryError hatasına neden olur | Kaydetmeden önce `Document.optimizeResources()` kullanın. |
 | Lisans uygulanmadı | Kodunuzun başında `License license = new License(); license.setLicense("Aspose.PDF.lic");` çağırın. |
 
-## Sıkça Sorulan Sorular (SSS)
+## Sıkça Sorulan Sorular (FAQ)
 
-**S: Aspose.PDF büyük ölçekli PDF işleme yapabilir mi?**  
-C: Evet. Kütüphane yüksek performanslı toplu işlemler için tasarlanmıştır ve `optimizeResources()` gibi yöntemler, yüzlerce sayfalık PDF'leri 200 MB'den az yığın belleği kullanarak işleyebilir.
+**Q: Aspose.PDF büyük ölçekli PDF işleme yapabilir mi?**  
+A: Evet. Kütüphane, yüksek performanslı toplu işlemler için tasarlanmıştır ve `optimizeResources()` gibi yöntemler, 200 MB'den az heap belleğiyle çok sayfalı PDF'leri işlemeye olanak tanır.
 
-**S: Etiketlerim sıralı gelmezse ne olur?**  
-C: İçeriği mantıksal okuma sırasına göre eklediğinizden ve uygun etiket türlerini (ör. paragraflardan önce başlıklar) ayarladığınızdan emin olun. `ITaggedContent` API'si ekleme sırasına saygı gösterir.
+**Q: Etiketlerim sırasız göründüğünde ne yapmalıyım?**  
+A: İçeriği mantıksal okuma sırasına göre eklediğinizden ve uygun etiket türlerini (ör. paragraflardan önce başlıklar) ayarladığınızdan emin olun. `ITaggedContent` API'si ekleme sırasına saygı gösterir.
 
-**S: Oluşturulan PDF'nin erişilebilirliğini doğrulamanın bir yolu var mı?**  
-C: Etiketlerin, dilin ve okuma sırasının standartlara uygun olduğunu teyit etmek için Adobe Acrobat'ın Erişilebilirlik Denetleyicisini veya açık kaynak PDF/UA doğrulayıcısını kullanın.
+**Q: Oluşturulan PDF'nin erişilebilirliğini doğrulamanın bir yolu var mı?**  
+A: Etiketlerin, dilin ve okuma sırasının standartlara uygun olduğunu teyit etmek için Adobe Acrobat'ın Erişilebilirlik Denetleyicisini veya açık kaynaklı PDF/UA doğrulayıcısını kullanın.
 
-**S: Bu öğretici sıfırdan PDF oluşturmayı kapsıyor mu?** (Secondary Keyword: how to create pdf)  
-C: Örnek, etiketleme ile **how to create pdf** için minimum adımları gösterir; normal Aspose.PDF API'sini kullanarak sayfalar, metin ve görüntüler ekleyerek genişletebilirsiniz.
+**Q: Bu öğretici sıfırdan PDF oluşturmayı kapsıyor mu?** (secondary keyword: how to create pdf)  
+A: Örnek, etiketleme ile **how to create pdf** için minimum adımları gösterir; sayfalar, metin ve görseller ekleyerek düzenli Aspose.PDF API'siyle genişletebilirsiniz.
 
-**S: Daha ayrıntılı etiketleme seçeneklerini nerede bulabilirim?** (Secondary Keyword: aspose pdf accessibility)  
-C: “Tagged PDF” bölümü altında, özel rol eşlemesi, artefakt etiketleri ve mantıksal yapı ağacı manipülasyonu gibi gelişmiş özellikler için resmi Aspose.PDF for Java belgelerine bakın.
+**Q: Daha ayrıntılı etiketleme seçeneklerini nerede bulabilirim?** (secondary keyword: aspose pdf accessibility)  
+A: “Tagged PDF” bölümü altında, özel rol eşlemesi, artifact etiketleri ve mantıksal yapı ağacı manipülasyonu gibi gelişmiş özellikler için resmi Aspose.PDF for Java belgelerine bakın.
 
 ## Kaynaklar
 - **Dokümantasyon:** [Aspose.PDF Java Reference](https://reference.aspose.com/pdf/java/)  
 - **İndirme:** [Aspose.PDF Java Releases](https://releases.aspose.com/pdf/java/)  
-- **Satın Alma:** [Aspose Ürünlerini Satın Al](https://purchase.aspose.com/buy)  
-- **Ücretsiz Aspose PDF Java Al:** [Ücretsiz Aspose PDF Java Al](https://releases.aspose.com/pdf/java/)  
-- **Geçici Lisans İste:** [Geçici Lisans İste](https://purchase.aspose.com/temporary-license/)  
-- **Destek Forumu:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
+- **Satın Alma:** [Buy Aspose Products](https://purchase.aspose.com/buy)  
+- **Ücretsiz deneme:** [Get Free Aspose PDF Java](https://releases.aspose.com/pdf/java/)  
+- **Geçici lisans:** [Request a Temporary License](https://purchase.aspose.com/temporary-license/)  
+- **Destek forumu:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)  
 
----
-
-**Son Güncelleme:** 2026-05-18  
+**Son Güncelleme:** 2026-12-12  
 **Test Edilen Versiyon:** Aspose.PDF for Java 25.3  
 **Yazar:** Aspose
 
-## İlgili Öğreticiler
+## İlgili öğreticiler
 
 - [Aspose.PDF for Java Kullanarak Etiketli PDF'ler Oluşturma ve Yönetme : Belgelerinizde Erişilebilirliği Artırın](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Aspose.PDF for Java Kullanarak Görsellerle Erişilebilir PDF'ler Oluşturma : Etiketli PDF Oluşturma İçin Tam Kılavuz](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Aspose.PDF for Java Kullanarak PDF'lerde Erişilebilir Etiketli Tablolar Oluşturma](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 
-
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}

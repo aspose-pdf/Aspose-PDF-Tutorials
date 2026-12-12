@@ -1,40 +1,25 @@
 ---
-date: '2026-05-18'
-description: เรียนรู้วิธีการแท็กเอกสาร PDF ด้วย Aspose.PDF for Java และสร้าง PDF ที่เข้าถึงได้ซึ่งทำงานกับ
-  screen readers
+date: '2026-12-12'
+description: เรียนรู้วิธีใช้ Aspose PDF Maven เพื่อทำแท็กเอกสาร PDF ด้วย Aspose.PDF
+  for Java และสร้าง PDF ที่เข้าถึงได้ซึ่งทำงานร่วมกับ screen readers.
 keywords:
-- how to tag pdf
-- create accessible pdf
-- generate tagged pdf
-- screen reader pdf
 - aspose pdf maven
+- tagged pdf java
+- accessible pdf
+- pdf accessibility
+lastmod: '2026-12-12'
+og_description: Aspose PDF Maven ช่วยให้คุณทำแท็กเอกสาร PDF ด้วย Aspose.PDF for Java
+  สร้าง PDF ที่เข้าถึงได้ซึ่งทำงานร่วมกับ screen readers และตรงตามมาตรฐาน PDF/UA.
+og_image_alt: Tutorial showing how to create tagged PDFs using Aspose.PDF for Java
+  with Maven
+og_title: วิธีใช้ Aspose PDF Maven เพื่อสร้าง PDF ที่มีแท็กใน Java
 schemas:
 - author: Aspose
-  dateModified: '2026-05-18'
-  description: Learn how to tag PDF documents with Aspose.PDF for Java and generate
-    accessible PDFs that work with screen readers.
-  headline: How to Tag PDF with Aspose.PDF for Java – Guide
+  dateModified: '2026-12-12'
+  description: Learn how to use Aspose PDF Maven to tag PDF documents with Aspose.PDF
+    for Java and generate accessible PDFs that work with screen readers.
+  headline: How to use Aspose PDF Maven to create tagged PDFs in Java
   type: TechArticle
-- description: Learn how to tag PDF documents with Aspose.PDF for Java and generate
-    accessible PDFs that work with screen readers.
-  name: How to Tag PDF with Aspose.PDF for Java – Guide
-  steps:
-  - name: Create a New PDF Document
-    text: The `Document` class is Aspose.PDF's core object that represents a single
-      PDF file in memory.
-  - name: Access the Tagged Content API
-    text: '`ITaggedContent` provides methods to add and manipulate PDF tags such as
-      titles, language, and structural elements.'
-  - name: Set Document Title and Language
-    text: The `setTitle` and `setLanguage` methods belong to the `ITaggedContent`
-      interface and must be called before saving.
-  - name: Define the Output Path
-    text: Choose a file system location where the tagged PDF will be written. Using
-      an absolute or relative path works; ensure the application has write permissions.
-  - name: Save the Tagged PDF
-    text: Calling `save` persists the document along with all tags. The API automatically
-      writes the PDF/UA‑compliant structure, so no extra steps are required.
-  type: HowTo
 - questions:
   - answer: Yes. The library is engineered for high‑performance batch operations and
       includes methods like `optimizeResources()` that allow processing of multi‑hundred‑page
@@ -48,40 +33,40 @@ schemas:
       to confirm that tags, language, and reading order meet standards.
     question: Is there a way to validate the accessibility of the generated PDF?
   type: FAQPage
-title: วิธีการแท็ก PDF ด้วย Aspose.PDF for Java – คู่มือ
+title: วิธีใช้ Aspose PDF Maven เพื่อสร้าง PDF ที่มีแท็กใน Java
 url: /th/java/advanced-features/aspose-pdf-java-tagged-pdfs-creation/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
-# วิธีการใส่แท็ก PDF ด้วย Aspose.PDF สำหรับ Java
+
+# วิธีใช้ Aspose PDF Maven เพื่อทำแท็ก PDF ด้วย Aspose.PDF for Java
 
 ## บทนำ
 
-หากคุณต้องการ **how to tag pdf** ไฟล์โดยโปรแกรม คุณมาถูกที่แล้ว ในบทเรียนนี้เราจะอธิบายขั้นตอนการสร้าง PDF ที่เข้าถึงได้โดยใช้ Aspose.PDF สำหรับ Java ครอบคลุมตั้งแต่การตั้งค่า Maven จนถึงการบันทึกเอกสารที่มีแท็กครบถ้วนซึ่งเครื่องอ่านหน้าจอสามารถตีความได้ เมื่อเสร็จสิ้นคุณจะสามารถสร้าง PDF ที่ตรงตามมาตรฐานการเข้าถึงและปรับปรุงประสบการณ์สำหรับผู้ใช้ที่มีปัญหาการมองเห็น
+หากคุณต้องการ **ทำแท็ก PDF** ไฟล์โดยใช้โปรแกรมแบบอัตโนมัติผ่าน Maven คุณมาถูกที่แล้ว ในบทเรียนนี้คุณจะได้เรียนรู้วิธีใช้ **Aspose PDF Maven** ร่วมกับ Aspose.PDF for Java เพื่อสร้าง PDF ที่เข้าถึงได้ซึ่งโปรแกรมอ่านหน้าจอสามารถตีความได้ เมื่อจบคุณจะมีเอกสารที่ทำแท็กครบถ้วนซึ่งสอดคล้องกับมาตรฐานการเข้าถึง PDF/UA และ WCAG
 
 ### คำตอบสั้น
-- **PDF tagging คืออะไร?** การเพิ่มโครงสร้างเชิงความหมาย (หัวเรื่อง, ส่วนหัว, ภาษา) เพื่อให้เครื่องมือช่วยเหลือสามารถอ่านเอกสารได้อย่างถูกต้อง.  
-- **ไลบรารีใดดีที่สุดสำหรับ Java?** Aspose.PDF for Java มี API ที่ครบครันสำหรับการใส่แท็กและการเข้าถึง.  
-- **ฉันต้องการไลเซนส์หรือไม่?** การทดลองใช้ฟรีเพียงพอสำหรับการทดสอบ; จำเป็นต้องมีไลเซนส์เชิงพาณิชย์สำหรับการใช้งานจริง.  
-- **ฉันสามารถใช้ Maven หรือ Gradle ได้หรือไม่?** ได้ – ทั้งสองได้รับการสนับสนุนและแสดงด้านล่าง.  
-- **การดำเนินการใช้เวลานานแค่ไหน?** โดยทั่วไปใช้เวลาน้อยกว่า 15 นาทีสำหรับ PDF ที่มีแท็กพื้นฐาน.
+- **PDF tagging คืออะไร?** การเพิ่มโครงสร้างเชิงความหมาย (titles, headings, language) เพื่อให้เครื่องมือช่วยเหลือสามารถอ่านเอกสารได้อย่างถูกต้อง.  
+- **ไลบรารีที่ดีที่สุดสำหรับ Java คืออะไร?** Aspose.PDF for Java มี API ที่ครบครันสำหรับการทำแท็กและการเข้าถึง.  
+- **ต้องการใบอนุญาตหรือไม่?** การทดลองใช้ฟรีเพียงพอสำหรับการทดสอบ; จำเป็นต้องมีใบอนุญาตเชิงพาณิชย์สำหรับการใช้งานจริง.  
+- **ฉันสามารถใช้ Maven หรือ Gradle ได้หรือไม่?** ใช่ – ทั้งสองได้รับการสนับสนุนและแสดงด้านล่าง.  
+- **การดำเนินการใช้เวลานานเท่าไหร่?** โดยทั่วไปใช้เวลาน้อยกว่า 15 นาทีสำหรับ PDF ที่ทำแท็กพื้นฐาน.
 
-## PDF Tagging คืออะไรและทำไมจึงสำคัญ?
+## PDF tagging คืออะไรและทำไมจึงสำคัญ?
 
-PDF tagging ฝังข้อมูลโครงสร้าง—ส่วนหัว, ตาราง, ภาษา, และลำดับการอ่าน—โดยตรงลงในไฟล์ สิ่งนี้ทำให้เครื่องอ่านหน้าจอและเทคโนโลยีช่วยเหลืออื่น ๆ สามารถสื่อความหมายของเอกสารได้อย่างแม่นยำ เปลี่ยนไฟล์ภาพแบบคงที่ให้เป็น **accessible PDF** ที่สอดคล้องกับมาตรฐาน PDF/UA และ WCAG
+PDF tagging ฝังข้อมูลโครงสร้าง—headings, tables, language, และ reading order—โดยตรงลงในไฟล์ ทำให้โปรแกรมอ่านหน้าจอและเทคโนโลยีช่วยเหลืออื่น ๆ สามารถสื่อความหมายของเอกสารได้อย่างแม่นยำ เปลี่ยนไฟล์ภาพแบบคงที่ให้เป็น **accessible PDF** ที่สอดคล้องกับมาตรฐาน PDF/UA และ WCAG
 
 ## ข้อกำหนดเบื้องต้น
-- **Aspose.PDF for Java** – เวอร์ชัน 25.3 หรือใหม่กว่า.  
+- **Aspose.PDF for Java** – เวอร์ชัน 25.3 หรือใหม่กว่า.  
 - **Java Development Kit (JDK)** – 8 หรือใหม่กว่า, ตั้งค่าอย่างถูกต้องบนเครื่องของคุณ.  
 - ความรู้พื้นฐานการเขียนโปรแกรม Java.  
 
-### การตั้งค่า Aspose PDF Maven (Secondary Keyword: aspose pdf maven setup)
-เพิ่ม dependency ต่อไปนี้ลงในไฟล์ `pom.xml` ของคุณ:
+### การตั้งค่า Aspose PDF Maven (secondary keyword: aspose pdf maven setup)
+
+เพิ่ม dependency ต่อไปนี้ในไฟล์ `pom.xml` ของคุณ:
 
 ```xml
 <dependency>
@@ -97,15 +82,13 @@ PDF tagging ฝังข้อมูลโครงสร้าง—ส่ว�
 implementation 'com.aspose:aspose-pdf:25.3'
 ```
 
-**License note:** สำหรับการทำงานเต็มรูปแบบ ให้ใช้ไลเซนส์ชั่วคราวหรือไลเซนส์ที่ซื้อไว้ การทดลองใช้ฟรีเพียงพอสำหรับขั้นตอนที่แสดงในที่นี้.
+**หมายเหตุใบอนุญาต:** เพื่อการทำงานเต็มรูปแบบ ให้ใช้ใบอนุญาตชั่วคราวหรือที่ซื้อมา การทดลองใช้ฟรีเพียงพอสำหรับขั้นตอนที่แสดงในที่นี้.
 
-## วิธีการใส่แท็ก PDF ด้วย Aspose.PDF สำหรับ Java?
+## วิธีทำแท็ก PDF ด้วย Aspose PDF Maven และ Aspose.PDF for Java?
 
-โหลด PDF ของคุณ, ใส่แท็ก, ตั้งชื่อเรื่องและภาษา, แล้วบันทึก – ทั้งหมดในห้าขั้นตอนสั้น ๆ API `ITaggedContent` ของ Aspose.PDF จัดการส่วนที่ซับซ้อน, ทำให้ไฟล์ที่ได้ถูกจดจำโดย Accessibility Checker ของ Adobe Acrobat และเครื่องอ่านหน้าจอส่วนใหญ่โดยไม่ต้องทำการประมวลผลเพิ่มเติม.
+โหลด PDF ของคุณ, ใส่แท็ก, ตั้งชื่อเรื่องและภาษ, แล้วบันทึก – ทั้งหมดในห้าขั้นตอนสั้น ๆ API `ITaggedContent` ของ Aspose.PDF จะจัดการงานหนักให้, ทำให้ไฟล์ที่ได้ได้รับการรับรู้โดย Accessibility Checker ของ Adobe Acrobat และโปรแกรมอ่านหน้าจอส่วนใหญ่โดยไม่ต้องทำการประมวลผลเพิ่มเติม.
 
-### ขั้นตอนที่ 1: สร้างเอกสาร PDF ใหม่
-
-คลาส `Document` เป็นวัตถุหลักของ Aspose.PDF ที่แสดงถึงไฟล์ PDF เดียวในหน่วยความจำ.
+คลาส `Document` แสดงไฟล์ PDF ในหน่วยความจำและทำหน้าที่เป็นจุดเริ่มต้นสำหรับการดำเนินการ PDF ทั้งหมด.
 
 ```java
 import com.aspose.pdf.Document;
@@ -115,9 +98,7 @@ String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Document document = new Document();
 ```
 
-### ขั้นตอนที่ 2: เข้าถึง Tagged Content API
-
-`ITaggedContent` มีเมธอดสำหรับเพิ่มและจัดการแท็ก PDF เช่น ชื่อเรื่อง, ภาษา, และองค์ประกอบโครงสร้าง.
+อินเทอร์เฟซ `ITaggedContent` ให้เมธอดสำหรับเพิ่มและจัดการแท็ก PDF เช่น ชื่อเรื่อง, ภาษา, และองค์ประกอบโครงสร้าง.
 
 ```java
 import com.aspose.pdf.tagged.ITaggedContent;
@@ -125,94 +106,87 @@ import com.aspose.pdf.tagged.ITaggedContent;
 ITaggedContent taggedContent = document.getTaggedContent();
 ```
 
-### ขั้นตอนที่ 3: ตั้งชื่อเรื่องและภาษาของเอกสาร
-
-เมธอด `setTitle` และ `setLanguage` เป็นของอินเทอร์เฟซ `ITaggedContent` และต้องเรียกใช้ก่อนการบันทึก.
+เมธอด `setTitle` และ `setLanguage` เป็นส่วนของอินเทอร์เฟซ `ITaggedContent` และต้องถูกเรียกก่อนการบันทึก.
 
 ```java
 taggedContent.setTitle("Simple Tagged Pdf Document");
 taggedContent.setLanguage("en-US");
 ```
 
-### ขั้นตอนที่ 4: กำหนดเส้นทางการบันทึกผลลัพธ์
-
-เลือกตำแหน่งในระบบไฟล์ที่ต้องการให้ PDF ที่มีแท็กถูกเขียนลงไป การใช้เส้นทางแบบเต็มหรือแบบสัมพันธ์ก็ได้; ตรวจสอบว่าแอปพลิเคชันมีสิทธิ์เขียน.
+เลือกตำแหน่งในระบบไฟล์ที่ PDF ที่ทำแท็กจะถูกเขียนลงไป การใช้พาธแบบ absolute หรือ relative ทำงานได้; ตรวจสอบให้แน่ใจว่าแอปพลิเคชันมีสิทธิ์เขียน.
 
 ```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY";
 String outputPath = outputDir + "/TaggedPDFContent.pdf";
 ```
 
-### ขั้นตอนที่ 5: บันทึก PDF ที่มีแท็ก
-
-การเรียก `save` จะบันทึกเอกสารพร้อมกับแท็กทั้งหมด API จะเขียนโครงสร้างที่สอดคล้องกับ PDF/UA โดยอัตโนมัติ, ดังนั้นไม่จำเป็นต้องทำขั้นตอนเพิ่มเติม.
+การเรียก `save` จะบันทึกเอกสารพร้อมแท็กทั้งหมด API จะเขียนโครงสร้างที่สอดคล้องกับ PDF/UA โดยอัตโนมัติ, ดังนั้นไม่ต้องทำขั้นตอนเพิ่มเติม.
 
 ```java
 document.save(outputPath);
 ```
 
-## การประยุกต์ใช้งานจริง (Secondary Keyword: generate accessible pdf)
-- **รายงานการเงิน:** สร้างรายงานที่เข้าถึงได้ซึ่งสอดคล้องกับมาตรฐานการกำกับดูแลของ SEC และ EU.  
-- **เอกสารของรัฐบาล:** รับรองว่าเอกสารสาธารณะเป็นไปตามกฎหมายการเข้าถึง เช่น Section 508 ของสหรัฐและ EN 301 549 ของ EU.  
-- **สื่อการศึกษา:** สร้างตำราเรียนและเอกสารแจกที่สามารถอ่านได้โดยซอฟต์แวร์อ่านหน้าจอ, สนับสนุนสภาพแวดล้อมการเรียนรู้แบบรวม
+## การประยุกต์ใช้ในเชิงปฏิบัติ (secondary keyword: generate accessible pdf)
+
+- **Financial reports:** ผลิตรายงานที่เข้าถึงได้ซึ่งสอดคล้องกับมาตรฐานการกำกับดูแลของ SEC และ EU.  
+- **Government publications:** ตรวจสอบให้เอกสารสาธารณะเป็นไปตามกฎหมายการเข้าถึง เช่น Section 508 ของสหรัฐและ EN 301 549 ของ EU.  
+- **Educational materials:** สร้างตำราและเอกสารประกอบที่โปรแกรมอ่านหน้าจอสามารถอ่านได้, สนับสนุนสภาพแวดล้อมการเรียนรู้ที่รวมทุกคน.  
 
 ## เคล็ดลับด้านประสิทธิภาพ
-- ทำลายอ็อบเจ็กต์ `Document` เมื่อเสร็จเพื่อปล่อยหน่วยความจำ.  
-- ใช้ Streaming API สำหรับไฟล์ขนาดใหญ่เพื่อรักษาการใช้หน่วยความจำน้อย.  
-- ปรับแต่งทรัพยากร (ฟอนต์, รูปภาพ) เพื่อให้ขนาดไฟล์อยู่ในระดับที่เหมาะสม—Aspose.PDF สามารถลด PDF ขนาด 20 MB ให้เหลือน้อยกว่า 5 MB หลังการปรับแต่ง.
 
-## ปัญหาทั่วไปและวิธีแก้
+- ปล่อยวัตถุ `Document` เมื่อเสร็จเพื่อคืนหน่วยความจำ.  
+- ใช้ streaming APIs สำหรับไฟล์ขนาดใหญ่เพื่อรักษาการใช้หน่วยความจำให้ต่ำ.  
+- ปรับแต่งทรัพยากร (fonts, images) เพื่อให้ขนาดไฟล์อยู่ในระดับที่เหมาะสม—Aspose.PDF สามารถลด PDF ขนาด 20 MB ให้เหลือน้อยกว่า 5 MB, ลดขนาดได้สูงถึง **75 %**.  
+- ไลบรารีรองรับ **รูปแบบเข้าและออกกว่า 50+** ชนิด, ช่วยให้คุณแปลงระหว่าง DOCX, XLSX, PPTX, HTML, SVG, และรูปภาพหลายประเภทโดยไม่ต้องใช้เครื่องมือเพิ่มเติม.  
 
-คลาส `License` ใช้ในการโหลดและใช้ไฟล์ไลเซนส์ของ Aspose.PDF, และเมธอด `Document.optimizeResources()` ลดขนาด PDF โดยการปรับแต่งฟอนต์และรูปภาพ.
+## ปัญหาที่พบบ่อยและวิธีแก้
+
+คลาส `License` ใช้ในการโหลดและใช้ไฟล์ใบอนุญาต Aspose.PDF, ส่วนเมธอด `Document.optimizeResources()` ลดขนาด PDF โดยการปรับแต่งฟอนต์และรูปภาพ.
 
 | ปัญหา | วิธีแก้ |
 |-------|----------|
 | แท็กไม่ถูกเครื่องมือการเข้าถึงรับรู้ | ตรวจสอบว่าได้เรียก `setTitle` และ `setLanguage` ก่อนการบันทึก. |
 | PDF ขนาดใหญ่ทำให้เกิด OutOfMemoryError | ใช้ `Document.optimizeResources()` ก่อนการบันทึก. |
-| ไลเซนส์ไม่ได้ถูกนำไปใช้ | เรียก `License license = new License(); license.setLicense("Aspose.PDF.lic");` ตั้งแต่ต้นโค้ดของคุณ. |
+| ไม่ได้ใช้ใบอนุญาต | เรียก `License license = new License(); license.setLicense("Aspose.PDF.lic");` ตั้งแต่ต้นโค้ดของคุณ. |
 
 ## คำถามที่พบบ่อย (FAQ)
 
 **Q: Aspose.PDF สามารถจัดการการประมวลผล PDF ขนาดใหญ่ได้หรือไม่?**  
-A: ใช่. ไลบรารีนี้ออกแบบมาสำหรับการทำงานแบบแบตช์ที่มีประสิทธิภาพสูงและมีเมธอดเช่น `optimizeResources()` ที่ช่วยให้ประมวลผล PDF หลายร้อยหน้าได้โดยใช้หน่วยความจำ heap น้อยกว่า 200 MB.
+A: ใช่. ไลบรารีออกแบบมาสำหรับการทำงานแบบแบตช์ที่มีประสิทธิภาพสูงและมีเมธอดเช่น `optimizeResources()` ที่ช่วยให้ประมวลผล PDF หลายร้อยหน้าโดยใช้หน่วยความจำ heap น้อยกว่า 200 MB.
 
-**Q: ถ้าแท็กของฉันแสดงลำดับไม่ถูกต้องจะทำอย่างไร?**  
-A: ตรวจสอบว่าคุณเพิ่มเนื้อหาในลำดับการอ่านที่เป็นตรรกะและตั้งค่าชนิดของแท็กที่เหมาะสม (เช่น ส่วนหัวก่อนย่อหน้า) API `ITaggedContent` จะเคารพลำดับการแทรก.
+**Q: หากแท็กของฉันปรากฏไม่เป็นลำดับ?**  
+A: ตรวจสอบให้คุณเพิ่มเนื้อหาในลำดับการอ่านที่เป็นตรรกะและตั้งค่าชนิดแท็กที่เหมาะสม (เช่น headings ก่อน paragraphs). API `ITaggedContent` เคารพลำดับการแทรก.
 
 **Q: มีวิธีตรวจสอบการเข้าถึงของ PDF ที่สร้างขึ้นหรือไม่?**  
-A: ใช้ Accessibility Checker ของ Adobe Acrobat หรือเครื่องตรวจสอบ PDF/UA แบบโอเพ่นซอร์สเพื่อยืนยันว่าแท็ก, ภาษา, และลำดับการอ่านเป็นไปตามมาตรฐาน.
+A: ใช้ Accessibility Checker ของ Adobe Acrobat หรือเครื่องมือตรวจสอบ PDF/UA แบบโอเพนซอร์สเพื่อยืนยันว่าแท็ก, ภาษา, และลำดับการอ่านเป็นไปตามมาตรฐาน.
 
-**Q: บทเรียนนี้ครอบคลุมการสร้าง PDF ตั้งแต่ต้นหรือไม่?** (Secondary Keyword: how to create pdf)  
-A: ตัวอย่างแสดงขั้นตอนขั้นต่ำเพื่อ **how to create pdf** พร้อมแท็ก; คุณสามารถขยายโดยเพิ่มหน้า, ข้อความ, และรูปภาพโดยใช้ Aspose.PDF API ปกติ.
+**Q: บทเรียนนี้ครอบคลุมการสร้าง PDF ตั้งแต่ต้นหรือไม่?** (secondary keyword: how to create pdf)  
+A: ตัวอย่างแสดงขั้นตอนขั้นต่ำเพื่อ **how to create pdf** พร้อมการทำแท็ก; คุณสามารถขยายโดยเพิ่มหน้า, ข้อความ, และรูปภาพโดยใช้ Aspose.PDF API ปกติ.
 
-**Q: ฉันจะหาออปชันการใส่แท็กที่ละเอียดมากขึ้นได้จากที่ไหน?** (Secondary Keyword: aspose pdf accessibility)  
-A: ตรวจสอบเอกสารอย่างเป็นทางการของ Aspose.PDF สำหรับ Java ในส่วน “Tagged PDF” เพื่อดูฟีเจอร์ขั้นสูงเช่นการแมปบทบาทแบบกำหนดเอง, แท็ก artifact, และการจัดการโครงสร้างต้นไม้เชิงตรรกะ.
+**Q: ฉันจะหา ตัวเลือกการทำแท็ก อย่างละเอียดได้จากที่ไหน?** (secondary keyword: aspose pdf accessibility)  
+A: ตรวจสอบเอกสารอย่างเป็นทางการของ Aspose.PDF for Java ในส่วน “Tagged PDF” เพื่อดูคุณลักษณะขั้นสูงเช่น custom role mapping, artifact tags, และการจัดการ logical structure tree.
 
 ## แหล่งข้อมูล
 - **เอกสารอ้างอิง:** [อ้างอิง Aspose.PDF Java](https://reference.aspose.com/pdf/java/)  
-- **ดาวน์โหลด:** [รุ่น Aspose.PDF Java](https://releases.aspose.com/pdf/java/)  
-- **ซื้อ:** [ซื้อผลิตภัณฑ์ Aspose](https://purchase.aspose.com/buy)  
-- **ทดลองใช้ฟรี:** [รับ Aspose PDF Java ฟรี](https://releases.aspose.com/pdf/java/)  
-- **ไลเซนส์ชั่วคราว:** [ขอไลเซนส์ชั่วคราว](https://purchase.aspose.com/temporary-license/)  
-- **ฟอรั่มสนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
+- **ดาวน์โหลด:** [ดาวน์โหลด Aspose.PDF Java Releases](https://releases.aspose.com/pdf/java/)  
+- **ซื้อผลิตภัณฑ์ Aspose:** [ซื้อผลิตภัณฑ์ Aspose](https://purchase.aspose.com/buy)  
+- **รับ Aspose PDF Java ฟรี:** [รับ Free Aspose PDF Java](https://releases.aspose.com/pdf/java/)  
+- **ขอใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)  
+- **ฟอรั่ม Aspose:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)  
 
----
-
-**อัปเดตล่าสุด:** 2026-05-18  
-**ทดสอบกับ:** Aspose.PDF for Java 25.3  
+**อัปเดตล่าสุด:** 2026-12-12  
+**ทดสอบด้วย:** Aspose.PDF for Java 25.3  
 **ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 
-- [สร้างและจัดการ Tagged PDFs ด้วย Aspose.PDF for Java : ปรับปรุงการเข้าถึงในเอกสารของคุณ](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-- [สร้าง PDF ที่เข้าถึงได้ด้วยภาพโดยใช้ Aspose.PDF for Java : คู่มือเต็มสำหรับการสร้าง Tagged PDF](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
-- [สร้างตารางที่มีแท็กที่เข้าถึงได้ใน PDF ด้วย Aspose.PDF for Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
+- [สร้างและจัดการ Tagged PDFs ด้วย Aspose.PDF for Java : เพิ่มการเข้าถึงในเอกสารของคุณ](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
+- [สร้าง PDF ที่เข้าถึงได้พร้อมรูปภาพด้วย Aspose.PDF for Java : คู่มือครบถ้วนสำหรับการสร้าง Tagged PDF](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
+- [สร้างตารางที่ทำแท็กและเข้าถึงได้ใน PDF ด้วย Aspose.PDF for Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
