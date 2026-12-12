@@ -49,7 +49,6 @@ Eğitimler, adım adım talimatlar, ayrıntılı kod örnekleri ve anlaşılmas�
 | [PDF'e Sayfa Ekle – C# Geliştiricileri için Adım‑Adım Kılavuz](./add-pages-to-pdf-step-by-step-guide-for-c-developers/) | Aspose.PDF for .NET kullanarak C# ile PDF dosyalarına sayfa eklemeyi adım adım öğrenin. |
 | [Sonuna Boş Sayfa Ekle](./insert-empty-page-at-end/) | Bu başlangıç seviyesindeki kullanıcı dostu kılavuzda Aspose.PDF for .NET ile PDF belgesine zahmetsizce boş bir sayfa eklemeyi öğrenin. Hızlı düzenlemeler için mükemmel. |
 | [Aspose.PDF ile Boş Sayfa PDF Ekle – Tam Kılavuz](./add-blank-page-pdf-with-aspose-pdf-complete-guide/) | Aspose.PDF kullanarak bir PDF dosyasına boş sayfa eklemenin adım adım tam rehberi. |
-| [Aspose.Pdf ile PDF'e Bates Numaralandırması Ekleme](./how-to-add-bates-numbering-to-a-pdf-with-aspose-pdf/) | Aspose.PDF for .NET kullanarak bir PDF dosyasına Bates numaralandırması eklemeyi adım adım öğrenin. |
 | [Sayfalara Böl](./split-to-pages/) Bu kapsamlı eğitimle Aspose.PDF for .NET'i kullanarak PDF'leri kolayca tek tek sayfalara bölün. Adım adım kılavuz dahildir. |
 | [PDF Sayfa Boyutlarını Güncelle](./update-dimensions/) | Bu kapsamlı, adım adım kılavuzda, Aspose.PDF for .NET ile PDF sayfa boyutlarını zahmetsizce nasıl güncelleyeceğinizi keşfedin. |
 | [Aspose.Pdf ile PDF Sayfalarını Yeniden Sıralama – Tam C# Kılavuzu](./reorder-pdf-pages-with-aspose-pdf-complete-c-guide/) | Aspose.PDF for .NET kullanarak PDF sayfalarını istediğiniz sıraya göre yeniden düzenlemeyi adım adım öğrenin. |

@@ -50,7 +50,6 @@ Tutorials include step-by-step instructions, detailed code examples, and clear e
 | [Get Page Count In PDF File](./get-page-count/) | Learn how to get the page count in a PDF file using Aspose.PDF for .NET. Follow our step-by-step guide for a simple and effective solution. |  
 | [Get Particular Page](./get-particular-page/) | Learn how to extract a particular page from a PDF and save it as a new document using Aspose.PDF for .NET in this step-by-step guide. |  
 | [Get PDF Properties](./get-properties/) | Learn how to efficiently extract PDF properties using Aspose.PDF for .NET. Step-by-step guide with code examples and best practices. |
-| [How to add bates numbering to a PDF with Aspose.Pdf](./how-to-add-bates-numbering-to-a-pdf-with-aspose-pdf/) | Step-by-step guide to add Bates numbering to a PDF using Aspose.PDF for .NET. |
 | [Set Image As Page Background In PDF File](./image-as-background/) | Learn how to set an image as the page background in a PDF using Aspose.PDF for .NET with this step-by-step guide. Create professional, visually appealing documents. |
 | [Insert Empty Page In PDF File](./insert-empty-page/) | Learn how to insert an empty page into a PDF document using Aspose.PDF for .NET. Step-by-step tutorial with code examples for seamless PDF manipulation. |
 | [Insert Empty Page At End](./insert-empty-page-at-end/) | Learn to insert an empty page into a PDF document effortlessly with Aspose.PDF for .NET in this beginner-friendly guide. Perfect for quick edits. |
