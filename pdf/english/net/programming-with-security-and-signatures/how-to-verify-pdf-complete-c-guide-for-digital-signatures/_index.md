@@ -38,10 +38,9 @@ In this tutorial we’ll walk through a **full, runnable example** that shows yo
 
 ## What You’ll Need
 
-- **Aspose.Pdf for .NET** (version 23.12 or later). You can grab it from NuGet: `Install-Package Aspose.Pdf`.
-- **.NET 6+** (or .NET Framework 4.7.2 if you prefer the classic runtime).
+- **Aspose.Pdf for .NET** (the latest version). You can grab it from NuGet: `Install-Package Aspose.PDF`.
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - A PDF file that contains at least one digital signature.
-- Access to the CA’s OCSP endpoint (e.g., `https://ca.example.com/ocsp`).
 
 No additional SDKs or external tools are required—everything lives inside the Aspose API.
 
@@ -83,49 +82,52 @@ PdfFileSignature pdfSignature = new PdfFileSignature(pdfDocument);
 
 ## Step 3 – Retrieve the First Signature Name
 
-Most PDFs contain a collection of signatures, each identified by a unique name. For this demo we’ll just look at the first one, but you can loop over `GetSignNames()` if you need to handle many.
+Most PDFs contain a collection of signatures, each identified by a unique name. For this demo we’ll just look at the first one, but you can loop over `GetSignatureNames()` if you need to handle many.
 
 ```csharp
-// Get all signature names and pick the first entry
-string[] signatureNames = pdfSignature.GetSignNames();
+using Aspose.Pdf.Security;
+using System.Linq;
 
-if (signatureNames.Length == 0)
+// Get all signature names and pick the first entry
+var signatureNames = pdfSignature.GetSignatureNames(); // IList<SignatureName>
+
+if (!signatureNames.Any())
 {
     Console.WriteLine("No digital signatures were found in the PDF.");
     return;
 }
 
-string firstSignatureName = signatureNames[0];
-Console.WriteLine($"Found signature: {firstSignatureName}");
+SignatureName firstSignature = signatureNames[0];
+Console.WriteLine($"Found signature: {firstSignature.Name}");
 ```
 
-*Why we do it:* The name acts as a key when you later ask Aspose to validate a specific signature.
+*Why we do it:* The `SignatureName` object uniquely identifies a signature for subsequent validation calls.
 
 ---
 
-## Step 4 – Validate the Signature with the Issuing CA (OCSP)
+## Step 4 – Validate the Signature
 
-Now comes the core of **how to verify PDF** authenticity: ask the CA’s OCSP responder whether the certificate that signed the document is still good.
+You can obtain a detailed result via `TryVerifySignature`.
 
 ```csharp
-// OCSP URL of the issuing Certificate Authority
-string ocspUrl = "https://ca.example.com/ocsp";
+// Perform the validation.
+bool verificationSucceeded = pdfSignature.TryVerifySignature(firstSignature, out VerificationResult verificationResult);
 
-// Perform the validation. This call contacts the CA over HTTPS.
-bool isSignatureValid = pdfSignature.ValidateSignatureWithCA(firstSignatureName, ocspUrl);
-
-// Show the result
-Console.WriteLine($"Signature '{firstSignatureName}' validation result: {isSignatureValid}");
+if (!verificationSucceeded)
+{
+    Console.WriteLine($"Verification process failed: {verificationResult?.Message}");
+}
+else
+{
+    Console.WriteLine($"Signature '{firstSignature.Name}' verification state: {verificationResult.State}");
+    Console.WriteLine($"Is compromised: {verificationResult.IsCompromised}");
+    Console.WriteLine($"Message: {verificationResult.Message}");
+}
 ```
 
 ### What’s happening under the hood?
 
-1. **Certificate extraction** – Aspose pulls the signing certificate from the PDF.
-2. **OCSP request** – It builds a lightweight request (RFC 6960) and sends it to `ocspUrl`.
-3. **Response parsing** – The responder replies with a status: *good*, *revoked*, or *unknown*.
-4. **Result mapping** – The boolean `true` means the certificate is still trusted; `false` signals a problem.
-
-If the OCSP service is unreachable, the method throws an exception—wrap it in a try/catch if you need graceful degradation.
+3. **Result mapping** – The `VerificationResult` tells you whether the signature is valid, compromised, or undefined.
 
 ---
 
@@ -134,7 +136,7 @@ If the OCSP service is unreachable, the method throws an exception—wrap it in 
 A simple console output is fine for a quick test, but in a real‑world service you’d probably log the result or raise an alert.
 
 ```csharp
-if (isSignatureValid)
+if (verificationSucceeded && verificationResult.State == VerificationState.Valid && !verificationResult.IsCompromised)
 {
     Console.WriteLine("✅ The PDF signature is valid. You can safely process the document.");
 }
@@ -146,8 +148,6 @@ else
 
 **Edge case handling:**  
 - **Multiple signatures:** Loop over `signatureNames` and validate each one individually.  
-- **Self‑signed certificates:** OCSP won’t work; you’ll need to fall back to CRL checks or manual trust lists.  
-- **Network timeouts:** Set a reasonable `HttpClient.Timeout` before calling Aspose if you anticipate slow OCSP responders.
 
 ---
 
@@ -160,8 +160,10 @@ Below is the complete program you can copy‑paste into a new console project. I
 // How to Verify PDF – Complete C# Example
 // ------------------------------------------------------------
 using System;
+using System.Linq;
 using Aspose.Pdf;
 using Aspose.Pdf.Facades;
+using Aspose.Pdf.Security;
 
 namespace PdfSignatureVerifier
 {
@@ -177,38 +179,40 @@ namespace PdfSignatureVerifier
             PdfFileSignature pdfSignature = new PdfFileSignature(pdfDocument);
 
             // 3️⃣ Retrieve the name of the first digital signature in the PDF
-            string[] signatureNames = pdfSignature.GetSignNames();
+            var signatureNames = pdfSignature.GetSignatureNames(); // IList<SignatureName>
 
-            if (signatureNames.Length == 0)
+            if (!signatureNames.Any())
             {
                 Console.WriteLine("No digital signatures were found in the PDF.");
                 return;
             }
 
-            string firstSignatureName = signatureNames[0];
-            Console.WriteLine($"Found signature: {firstSignatureName}");
+            SignatureName firstSignature = signatureNames[0];
+            Console.WriteLine($"Found signature: {firstSignature.Name}");
 
-            // 4️⃣ Validate the signature against the issuing Certificate Authority (CA) using OCSP
-            string ocspUrl = "https://ca.example.com/ocsp";
-            bool isSignatureValid = false;
+            // 4️⃣ Validate the signature
+            bool verificationSucceeded = pdfSignature.TryVerifySignature(firstSignature, out VerificationResult verificationResult);
 
-            try
+            if (!verificationSucceeded)
             {
-                isSignatureValid = pdfSignature.ValidateSignatureWithCA(firstSignatureName, ocspUrl);
+                Console.WriteLine($"Verification process failed: {verificationResult?.Message}");
             }
-            catch (Exception ex)
-            {
-                Console.WriteLine($"Error during OCSP validation: {ex.Message}");
-                // You might want to treat unknown as invalid in a strict workflow
-            }
-
-            // 5️⃣ Display the validation result
-            Console.WriteLine($"Signature '{firstSignatureName}' validation result: {isSignatureValid}");
-
-            if (isSignatureValid)
-                Console.WriteLine("✅ The PDF signature is valid. You can safely process the document.");
             else
+            {
+                Console.WriteLine($"Signature '{firstSignature.Name}' verification state: {verificationResult.State}");
+                Console.WriteLine($"Is compromised: {verificationResult.IsCompromised}");
+                Console.WriteLine($"Message: {verificationResult.Message}");
+            }
+
+            // 5️⃣ Display the final result
+            if (verificationSucceeded && verificationResult.State == VerificationState.Valid && !verificationResult.IsCompromised)
+            {
+                Console.WriteLine("✅ The PDF signature is valid. You can safely process the document.");
+            }
+            else
+            {
                 Console.WriteLine("❌ The PDF signature failed validation. Consider rejecting the file.");
+            }
         }
     }
 }
@@ -218,11 +222,13 @@ namespace PdfSignatureVerifier
 
 ```
 Found signature: Signature1
-Signature 'Signature1' validation result: True
+Signature 'Signature1' verification state: Valid
+Is compromised: False
+Message: The signature is valid.
 ✅ The PDF signature is valid. You can safely process the document.
 ```
 
-If the signature is revoked or the OCSP call fails, you’ll see `False` and the warning message.
+If the signature is revoked or the verification check fails, you’ll see the corresponding message and the warning line.
 
 ---
 
@@ -230,18 +236,14 @@ If the signature is revoked or the OCSP call fails, you’ll see `False` and the
 
 | Question | Answer |
 |----------|--------|
-| **Can I validate more than one signature?** | Absolutely. Loop through `pdfSignature.GetSignNames()` and call `ValidateSignatureWithCA` for each entry. |
-| **What if my CA doesn’t expose OCSP?** | Use `ValidateSignature` (which falls back to CRL) or manually load the CA’s certificate chain and verify it locally. |
+| **Can I validate more than one signature?** | Absolutely. Loop through `pdfSignature.GetSignatureNames()` and call `TryVerifySignature` for each entry. |
 | **Is this approach thread‑safe?** | `PdfFileSignature` isn’t documented as thread‑safe. Create a separate instance per thread or protect it with a lock. |
-| **Do I need to trust the CA’s root certificate?** | Yes. Make sure the root is in the Windows certificate store or provide a custom trust store to Aspose. |
 
 ---
 
 ## Next Steps & Related Topics
 
-- **Read PDF digital signatures** in detail: explore `PdfFileSignature.GetSignatureInfo()` to extract signer name, signing time, and certificate details.
-- **Validate PDF without internet** by caching OCSP responses or using offline CRL files.
-- **Sign PDFs programmatically**—the flip side of verification. Look into `PdfFileSignature.SignDocument`.
+- **Sign PDFs programmatically**—the flip side of verification. Look into `PdfFileSignature.Sign`.  
 - **Integrate with ASP.NET Core**: expose an API endpoint that receives a PDF stream and returns a JSON validation result.
 
 ---
