@@ -55,7 +55,6 @@
 | [إنشاء PDF مع صفحات وحقول مربعات النص – دليل C# كامل](./create-pdf-with-pages-and-text-box-fields-full-c-guide/) تعلم كيفية إنشاء مستند PDF يحتوي على صفحات وحقول مربعات نصية باستخدام C# ومكتبة Aspose.PDF خطوة بخطوة.  
 | [إنشاء مستند PDF باستخدام C# – دليل خطوة بخطوة للنماذج متعددة الصفحات](./create-pdf-document-c-step-by-step-guide-to-multi-page-forms/) تعلم كيفية إنشاء مستند PDF متعدد الصفحات مع نماذج تفاعلية باستخدام Aspose.PDF لـ .NET وC# خطوة بخطوة.  
 | [إنشاء نموذج متعدد الصفحات في C# باستخدام Aspose.Pdf – دليل خطوة بخطوة](./create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/) تعلم كيفية إنشاء نموذج PDF متعدد الصفحات باستخدام Aspose.PDF لـ .NET في دليل شامل خطوة بخطوة.  
-| [إنشاء حقل نص في PDF – دليل خطوة بخطوة](./create-pdf-textbox-field-step-by-step-guide/) تعلم كيفية إنشاء حقل نص في مستند PDF باستخدام Aspose.PDF لـ .NET خطوة بخطوة. |
 | [استيراد FDF إلى PDF باستخدام C# – دليل شامل خطوة بخطوة](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) تعرّف على كيفية استيراد ملفات FDF إلى مستندات PDF باستخدام Aspose.PDF لـ .NET مع C# خطوة بخطوة. |
 | [حفظ مستند PDF باستخدام Aspose.PDF – دليل كامل](./save-pdf-document-with-aspose-pdf-complete-guide/) تعلم كيفية حفظ مستند PDF باستخدام Aspose.PDF خطوة بخطوة. |
 | [كيفية إنشاء مستند PDF مع حقول نموذج تفاعلية في C#](./how-to-create-pdf-document-with-interactive-form-fields-in-c/) تعلم كيفية إنشاء مستند PDF يحتوي على حقول نموذج تفاعلية باستخدام C# و Aspose.PDF.  
