@@ -43,7 +43,6 @@
 | [C# で PDF の署名を検証する – 完全な Aspose ガイド](./how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/) Aspose.PDF for .NET を使用して、C# で PDF のデジタル署名を検証し、信頼性を確認する手順をステップバイステップで解説します。 |  
 | [C# で PDF にデジタル署名を追加 – 完全ステップバイステップガイド](./add-digital-signature-pdf-in-c-complete-step-by-step-guide/) Aspose.PDF for .NET を使用して、C# で PDF にデジタル署名を追加する方法を完全に解説します。ステップバイステップで実装できます。 |  
 | [C# で PDF デジタル署名を検証する (Aspose.Pdf)](./verify-pdf-digital-signature-in-c-with-aspose-pdf/) Aspose.PDF for .NET を使用して、C# で PDF のデジタル署名を検証する方法を学びます。 |  
-| [PFX 証明書の読み込み C# – PKCS7 デタッチド署名の作成](./load-pfx-certificate-c-create-pkcs7-detached-signature/) Aspose.PDF for .NET を使用して、PFX 証明書を読み込み、PKCS7 デタッチド署名を作成する方法をステップバイステップで解説します。 |  
 | [C# で PDF 署名を確認する – デジタル署名を検証するクイックガイド](./check-pdf-signatures-in-c-quick-guide-to-verify-digital-sign/) Aspose.PDF for .NET を使用して、C# で PDF のデジタル署名を素早く検証する手順を解説します。 |  
 | [PDF のデジタル署名を C# で検証する](./pdf-signature-tutorial-verify-a-pdf-s-digital-signature-in-c/) Aspose.PDF for .NET を使用して、C# で PDF のデジタル署名を検証する方法を学びます。ステップバイステップガイド。 |  
 | [C# でデジタル署名 PDF を検証する – 完全な Aspose.PDF ガイド](./validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/) Aspose.PDF for .NET を使用して、C# でデジタル署名 PDF の検証手順を完全に解説します。 |  
