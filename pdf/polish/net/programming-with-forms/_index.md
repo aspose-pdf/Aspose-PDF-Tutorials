@@ -51,7 +51,6 @@ Te samouczki zawierają również szczegółowe przykłady kodu, jasne wyjaśnie
 | [Ustaw podpis przycisku radiowego](./set-radio-button-caption/) Dowiedz się, jak ustawić podpisy przycisków radiowych w plikach PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik krok po kroku przeprowadzi Cię przez ładowanie, modyfikowanie i zapisywanie formularzy PDF. |
 | [Pole tekstowe](./text-box/) | Dowiedz się, jak bez wysiłku dodawać pola tekstowe do plików PDF za pomocą Aspose.PDF dla .NET dzięki temu przewodnikowi krok po kroku. Ulepsz interakcję użytkownika. |
 | [Jak utworzyć PDF przy użyciu Aspose – Dodaj pole formularza i strony](./how-to-create-pdf-with-aspose-add-form-field-and-pages/) | Dowiedz się, jak tworzyć pliki PDF, dodawać pola formularzy i zarządzać stronami przy użyciu Aspose.PDF dla .NET w tym przewodniku krok po kroku. |
-| [Utwórz PDF z stronami i polami tekstowymi – Pełny przewodnik C#](./create-pdf-with-pages-and-text-box-fields-full-c-guide/) | Dowiedz się, jak tworzyć pliki PDF z wieloma stronami i polami tekstowymi przy użyciu Aspose.PDF dla .NET w pełnym przewodniku C#. |
 | [Jak utworzyć dokument PDF z interaktywnymi polami formularza w C#](./how-to-create-pdf-document-with-interactive-form-fields-in-c/) | Dowiedz się, jak w C# tworzyć dokument PDF z interaktywnymi polami formularza przy użyciu Aspose.PDF. |
 
 
