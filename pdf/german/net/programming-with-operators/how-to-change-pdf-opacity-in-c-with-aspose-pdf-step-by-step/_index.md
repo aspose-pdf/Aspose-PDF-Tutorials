@@ -246,7 +246,6 @@ Bereit für die nächste Herausforderung? Versuchen Sie, diese Technik mit **Asp
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [PDF‑Deckkraft ändern mit Aspose.PDF – Komplett‑C#‑Leitfaden](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
-- [PDF‑Deckkraft ändern in C# mit Aspose.Pdf – Schritt‑für‑Schritt‑Leitfaden](/pdf/english/net/programming-with-pdf-pages/change-opacity-pdf-in-c-with-aspose-pdf-step-by-step-guide/)
 - [Wie man PDF‑Transparenz in C# mit Aspose.Pdf ändert](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

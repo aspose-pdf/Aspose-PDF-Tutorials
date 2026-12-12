@@ -244,7 +244,6 @@ var fillOpacity = ((CosPdfNumber)gs["ca"]).Value; // Should be 0.5
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का पता लगाने में मदद करेंगे।
 
 - [Aspose.PDF के साथ PDF अपारदर्शिता बदलें – पूर्ण C# गाइड](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
-- [C# में Aspose.Pdf के साथ PDF अपारदर्शिता बदलें – चरण‑दर‑चरण गाइड](/pdf/english/net/programming-with-pdf-pages/change-opacity-pdf-in-c-with-aspose-pdf-step-by-step-guide/)
 - [C# में Aspose.Pdf का उपयोग करके PDF पारदर्शिता कैसे बदलें](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

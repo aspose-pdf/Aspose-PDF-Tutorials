@@ -246,7 +246,6 @@ Pronto para o próximo desafio? Experimente combinar esta técnica com **opacida
 ## O que você deve aprender a seguir?
 
 - [Alterar a opacidade de PDF com Aspose.PDF – Guia completo C#](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
-- [Alterar a opacidade de PDF em C# com Aspose.Pdf – guia passo a passo](/pdf/english/net/programming-with-pdf-pages/change-opacity-pdf-in-c-with-aspose-pdf-step-by-step-guide/)
 - [Como alterar a transparência de PDF em C# usando Aspose.Pdf](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

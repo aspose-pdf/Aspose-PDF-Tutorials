@@ -247,7 +247,6 @@ var fillOpacity = ((CosPdfNumber)gs["ca"]).Value; // Should be 0.5
 ## Τι Πρέπει Να Μάθετε Στη Σειρά;
 
 - [Αλλαγή Διαφάνειας PDF με Aspose.PDF – Πλήρης Οδηγός C#](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
-- [Αλλαγή διαφάνειας PDF σε C# με Aspose.Pdf – βήμα‑βήμα οδηγός](/pdf/english/net/programming-with-pdf-pages/change-opacity-pdf-in-c-with-aspose-pdf-step-by-step-guide/)
 - [Πώς να αλλάξετε τη διαφάνεια PDF σε C# χρησιμοποιώντας Aspose.Pdf](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
