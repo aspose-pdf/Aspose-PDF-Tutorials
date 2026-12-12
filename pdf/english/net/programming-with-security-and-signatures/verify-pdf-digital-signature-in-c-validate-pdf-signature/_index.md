@@ -47,7 +47,7 @@ Document integrity is critical for legal contracts, financial statements, and an
 
 Before you start, make sure you have:
 
-* .NET 6.0 SDK or later installed  
+* A .NET development environment (Visual Studio or the `dotnet` CLI).
 * A C# development environment (Visual Studio, VS Code, or Rider)  
 * A signed PDF file named `signed.pdf` placed in a known directory  
 * An active Aspose.PDF for .NET license (or a free evaluation key)  
@@ -62,7 +62,7 @@ Aspose.PDF provides a high‑level API for working with PDF files, including dig
 dotnet add package Aspose.PDF
 ```
 
-The package adds the `Aspose.Pdf` namespace, which contains the `Document` class and the `DigitalSignature` collection used later in the tutorial.
+The package adds the `Aspose.Pdf` namespace, which contains the `Document` class. Signature‑related functionality is provided by classes in the `Aspose.Pdf.Facades` and `Aspose.Pdf.Security` namespaces.
 
 ## Step 2: Load the signed PDF document
 
@@ -70,6 +70,8 @@ Loading the file creates an in‑memory representation of the PDF. The `using` d
 
 ```csharp
 using Aspose.Pdf;
+using Aspose.Pdf.Facades;
+using Aspose.Pdf.Security;
 using System;
 
 namespace PdfSignatureVerification
@@ -85,46 +87,53 @@ namespace PdfSignatureVerification
             using var pdfDocument = new Document(pdfPath);
 ```
 
-*Why this matters*: The `Document` object parses the PDF structure, exposing the `DigitalSignatures` collection that holds every embedded signature.
+*Why this matters*: The `Document` object parses the PDF structure, after which the `PdfFileSignature` facade can be used to enumerate embedded signatures.
 
 ## Step 3: Access and iterate digital signatures
 
-A PDF can contain one or many signatures. The `DigitalSignatures` property returns a collection that you can enumerate. Each `DigitalSignature` object exposes the `IsCompromised` property, which is `true` when the signature data has been altered after signing.
+A PDF can contain one or many signatures. The `PdfFileSignature` facade provides the `GetSignatureNames()` method, which returns a collection of `SignatureName` objects. Each signature can be verified with `TryVerifySignature`, yielding a `VerificationResult` that contains the `IsCompromised` flag.
 
 ```csharp
-            // Step 3: Access the collection of digital signatures
-            var signatures = pdfDocument.DigitalSignatures;
+            // Step 3: Access the collection of digital signatures via PdfFileSignature
+            var pdfSignature = new PdfFileSignature(pdfDocument);
+            var signatureNames = pdfSignature.GetSignatureNames();
 
             // If the PDF has no signatures, inform the caller early
-            if (signatures.Count == 0)
+            if (signatureNames.Count == 0)
             {
                 Console.WriteLine("The document does not contain any digital signatures.");
                 return;
             }
 
             // Iterate through each signature and evaluate its integrity
-            foreach (var signature in signatures)
+            foreach (SignatureName sigName in signatureNames)
             {
-                // IsCompromised == true means the signature is invalid or tampered
-                bool compromised = signature.IsCompromised;
-
-                // Step 4: Output the verification result for each signature
-                Console.WriteLine($"Signature ID: {signature.Id}, Compromised: {compromised}");
+                // Try to verify the signature and obtain detailed result
+                if (pdfSignature.TryVerifySignature(sigName, out VerificationResult result))
+                {
+                    bool compromised = result.IsCompromised;
+                    Console.WriteLine($"Signature Name: {sigName.Name}, Compromised: {compromised}");
+                }
+                else
+                {
+                    // Verification failed; output the associated message
+                    Console.WriteLine($"Signature Name: {sigName.Name}, Verification failed: {result?.Message}");
+                }
             }
         }
     }
 }
 ```
 
-*Why this matters*: Checking `IsCompromised` is the core of **verify PDF digital signature** logic. The property internally recomputes the hash of the signed content and compares it against the stored value, detecting any post‑signing modifications.
+*Why this matters*: `VerificationResult.IsCompromised` indicates whether the signature structure has been altered after signing.
 
 ## Step 4: Interpret the verification result
 
 The console output provides a quick overview:
 
 ```
-Signature ID: 1, Compromised: False
-Signature ID: 2, Compromised: True
+Signature Name: Sig1, Compromised: False
+Signature Name: Sig2, Compromised: True
 ```
 
 * `Compromised: False` → the signature is intact and the document has not been altered since signing.  
@@ -138,6 +147,8 @@ Below is the complete program that you can copy, paste, and run after adjusting 
 
 ```csharp
 using Aspose.Pdf;
+using Aspose.Pdf.Facades;
+using Aspose.Pdf.Security;
 using System;
 
 namespace PdfSignatureVerification
@@ -155,30 +166,38 @@ namespace PdfSignatureVerification
             // Load the PDF document inside a using block to guarantee disposal
             using var pdfDocument = new Document(pdfPath);
 
-            // Retrieve the digital signatures collection
-            var signatures = pdfDocument.DigitalSignatures;
+            // Retrieve the digital signatures via PdfFileSignature facade
+            var pdfSignature = new PdfFileSignature(pdfDocument);
+            var signatureNames = pdfSignature.GetSignatureNames();
 
             // Guard clause for PDFs without signatures
-            if (signatures.Count == 0)
+            if (signatureNames.Count == 0)
             {
                 Console.WriteLine("The document does not contain any digital signatures.");
                 return;
             }
 
             // Examine each signature
-            foreach (var signature in signatures)
+            foreach (SignatureName sigName in signatureNames)
             {
-                // The IsCompromised property indicates integrity status
-                bool compromised = signature.IsCompromised;
-
-                // Output the result; Id uniquely identifies the signature object
-                Console.WriteLine($"Signature ID: {signature.Id}, Compromised: {compromised}");
+                // Verify the signature and obtain detailed result
+                if (pdfSignature.TryVerifySignature(sigName, out VerificationResult result))
+                {
+                    bool compromised = result.IsCompromised;
+                    Console.WriteLine($"Signature Name: {sigName.Name}, Compromised: {compromised}");
+                }
+                else
+                {
+                    Console.WriteLine($"Signature Name: {sigName.Name}, Verification failed: {result?.Message}");
+                }
             }
 
             // Optional: you can further inspect certificate details, signing time, etc.
             // For example:
-            // var cert = signatures[0].Certificate;
-            // Console.WriteLine($"Signer: {cert.Subject}");
+            // if (pdfSignature.TryExtractCertificate(signatureNames[0], out var cert))
+            // {
+            //     Console.WriteLine($"Signer: {cert.Subject}");
+            // }
         }
     }
 }
@@ -189,7 +208,7 @@ namespace PdfSignatureVerification
 Running the program against a correctly signed PDF yields:
 
 ```
-Signature ID: 1, Compromised: False
+Signature Name: Sig1, Compromised: False
 ```
 
 If the file has been edited after signing, you will see `Compromised: True` for the affected signatures.
@@ -197,26 +216,23 @@ If the file has been edited after signing, you will see `Compromised: True` for 
 ## Handling multiple signatures and edge cases
 
 * **Multiple signatures** – PDFs used in approval workflows often contain a chain of signatures. The loop above automatically processes each entry, preserving order.
-* **Missing certificates** – If a signature references a certificate that is not present in the local store, `IsCompromised` still returns `true`. You may want to retrieve `signature.Certificate` and perform additional trust validation.
 * **Password‑protected PDFs** – For encrypted PDFs, pass the password to the `Document` constructor:  
   ```csharp
-  using var pdfDocument = new Document(pdfPath, new LoadOptions { Password = "yourPassword" });
+  using var pdfDocument = new Document(pdfPath, "yourPassword");
   ```
-* **Performance** – Verification is CPU‑bound but fast for typical document sizes. For batch processing, consider parallelizing the loop across documents while reusing a single `License` instance.
 
 ## Pro tips
 
-* **License early** – Register your Aspose.PDF license before loading any document to avoid evaluation watermarks:
   ```csharp
   var license = new License();
   license.SetLicense("Aspose.PDF.lic");
   ```
-* **Log detailed information** – Capture `signature.SigningTime`, `signature.SignerInfo`, and certificate thumbprints for audit trails.
+* **Log detailed information** – Capture `result.Message`, `result.State`, and, if needed, certificate details for audit trails.
 * **Integrate with a validation service** – Expose the verification logic through a Web API so downstream systems can request a “validate PDF signature” operation without needing the full SDK.
 
 ## Conclusion
 
-You now know how to **verify PDF digital signature** in C# and reliably **validate PDF signature** status using Aspose.PDF. The tutorial covered installing the library, loading a signed PDF, iterating through all signatures, interpreting the `IsCompromised` flag, and handling common edge cases. Apply this pattern to secure document workflows, automate compliance checks, or build a signature‑aware PDF viewer.
+You now know how to **verify PDF digital signature** in C# and reliably **validate PDF signature** status using Aspose.PDF. The tutorial covered installing the library, loading a signed PDF, iterating through all signatures via `PdfFileSignature`, interpreting the `IsCompromised` flag, and handling common edge cases. Apply this pattern to secure document workflows, automate compliance checks, or build a signature‑aware PDF viewer.
 
 **Next steps**
 
