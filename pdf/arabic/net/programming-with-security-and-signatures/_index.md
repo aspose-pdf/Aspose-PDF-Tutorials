@@ -86,7 +86,6 @@
 | [التحقق من التوقيع الرقمي لملف PDF في C# باستخدام Aspose.Pdf](./verify-pdf-digital-signature-in-c-with-aspose-pdf/) | تعلم كيفية التحقق من صحة التوقيع الرقمي لملفات PDF باستخدام Aspose.PDF لـ .NET مع C# خطوة بخطوة. |
 | [دليل توقيع PDF: التحقق من التوقيع الرقمي لملف PDF في C#](./pdf-signature-tutorial-verify-a-pdf-s-digital-signature-in-c/) | تعلم كيفية التحقق من صحة التوقيع الرقمي لملف PDF باستخدام C# و Aspose.PDF خطوة بخطوة. |
 | [تحميل شهادة PFX C# – إنشاء توقيع PKCS7 منفصل](./load-pfx-certificate-c-create-pkcs7-detached-signature/) | تعلم كيفية تحميل شهادة PFX وإنشاء توقيع PKCS7 منفصل باستخدام Aspose.PDF لـ .NET. |
-| [كيفية التحقق من توقيعات PDF في C# – دليل خطوة بخطوة كامل](./how-to-verify-pdf-signatures-in-c-complete-step-by-step-guid/) | تعرّف على كيفية التحقق من صحة توقيعات PDF باستخدام Aspose.PDF لـ .NET في دليل شامل خطوة بخطوة. |  
 | [كيفية التحقق من توقيعات PDF باستخدام Aspose.PDF – دليل كامل](./how-to-verify-pdf-signatures-with-aspose-pdf-complete-guide/) | تعرّف على خطوات التحقق من صحة توقيعات PDF باستخدام Aspose.PDF لـ .NET في دليل شامل خطوة بخطوة. |
 | [كيفية التحقق من التوقيع في PDF باستخدام Aspose – دليل](./how-to-verify-signature-in-pdf-using-aspose-guide/) | تعرّف على خطوات التحقق من صحة توقيع PDF باستخدام Aspose.PDF لـ .NET في دليل شامل خطوة بخطوة. |
 | [التحقق من التوقيع الرقمي لملف PDF في C# – دليل كامل](./verify-pdf-digital-signature-in-c-complete-guide/) | تعلم كيفية التحقق من صحة التوقيع الرقمي لملفات PDF باستخدام C# و Aspose.PDF خطوة بخطوة. |  

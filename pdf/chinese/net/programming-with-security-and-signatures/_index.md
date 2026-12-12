@@ -87,7 +87,6 @@
 | [PDF 签名提取教程 – 如何在 C# 中列出 PDF 签名](./pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/) 了解如何使用 Aspose.PDF for .NET 在 C# 中提取并列出 PDF 文档的数字签名，分步指南帮助您快速实现。|  
 | [在 C# 中检查 PDF 签名 – 完整编程指南](./verify-pdf-signature-in-c-complete-programming-guide/) 了解如何使用 Aspose.PDF for .NET 在 C# 中验证 PDF 签名并检查其完整性。分步指南帮助您确保文档安全。|  
 
-| [如何在 C# 中验证 PDF 签名 – 完整分步指南](./how-to-verify-pdf-signatures-in-c-complete-step-by-step-guid/) 了解如何使用 Aspose.PDF for .NET 在 C# 中验证 PDF 签名，分步指南帮助您确保文档完整性。|  
 | [如何使用 Aspose 验证 PDF 中的签名 – 指南](./how-to-verify-signature-in-pdf-using-aspose-guide/) 了解如何使用 Aspose.PDF for .NET 验证 PDF 签名，提供完整的分步指南。|  
 | [使用 Aspose.PDF 验证 PDF 签名 – 完整指南](./how-to-verify-pdf-signatures-with-aspose-pdf-complete-guide/) 了解如何使用 Aspose.PDF for .NET 完整验证 PDF 签名，提供详细的分步指南。|  
 | [加载 PDF 文档 C# – 阅读和列出签名的完整指南](./load-pdf-document-c-complete-guide-to-reading-and-listing-si/) 了解如何使用 Aspose.PDF for .NET 在 C# 中加载 PDF 并读取、列出数字签名。|  
