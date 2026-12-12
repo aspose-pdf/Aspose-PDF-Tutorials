@@ -210,7 +210,6 @@ class AddTransparencyExample
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Dodaj przezroczystość do PDF przy użyciu Aspose.PDF – Kompletny przewodnik C#](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [Jak dodać pieczątki stron w PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Jak dodać obrazy do PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
 

@@ -196,7 +196,6 @@ PDF 页面在 *资源字典* 中存储图形对象（字体、图像、ExtGState
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [Add transparency to PDF with Aspose.PDF – Complete C# Guide](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [How to Add Page Stamps in PDFs Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [How to Add Images to PDFs Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
 

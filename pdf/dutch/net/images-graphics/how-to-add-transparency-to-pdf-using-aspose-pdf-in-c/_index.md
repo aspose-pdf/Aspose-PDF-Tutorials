@@ -197,7 +197,6 @@ Open `output.pdf` in een PDF‑viewer (Adobe Reader, Chrome, enz.) en je zou de 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Transparantie toevoegen aan PDF met Aspose.PDF – Complete C#‑gids](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [Hoe paginastempels toe te voegen aan PDF's met Aspose.PDF voor .NET: Een complete gids](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Hoe afbeeldingen toe te voegen aan PDF's met Aspose.PDF voor .NET: Een complete gids](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
 

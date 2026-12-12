@@ -197,7 +197,6 @@ PDF ページはグラフィック オブジェクト（フォント、画像、
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [Aspose.PDF で PDF に透明度を追加 – 完全 C# ガイド](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [Aspose.PDF for .NET を使用した PDF へのページスタンプ追加方法 – 完全ガイド](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Aspose.PDF for .NET を使用した PDF への画像追加方法 – 完全ガイド](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
 

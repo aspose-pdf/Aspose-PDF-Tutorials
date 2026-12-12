@@ -196,7 +196,6 @@ PDF 頁面將圖形物件（字型、影像、ExtGState 條目）儲存在 *資�
 
 以下教學涵蓋與本指南示範技術密切相關的主題。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Aspose.PDF 為 PDF 添加透明度 – 完整 C# 指南](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [如何使用 Aspose.PDF for .NET 為 PDF 添加頁面印章：完整指南](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [如何使用 Aspose.PDF for .NET 為 PDF 添加影像：完整指南](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
 

@@ -210,7 +210,6 @@ class AddTransparencyExample
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 함께 완전한 작동 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방법을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.PDF를 사용하여 PDF에 투명도 추가 – 완전한 C# 가이드](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [Aspose.PDF for .NET을 사용하여 PDF에 페이지 스탬프 추가 방법: 완전한 가이드](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Aspose.PDF for .NET을 사용하여 PDF에 이미지 추가 방법: 완전한 가이드](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
 

@@ -197,7 +197,6 @@ PDF‑страницы хранят графические объекты (шр�
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Добавить прозрачность в PDF с Aspose.PDF – Полное руководство на C#](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [Как добавить штампы на страницы в PDF с помощью Aspose.PDF для .NET: Полное руководство](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Как добавить изображения в PDF с помощью Aspose.PDF для .NET: Полное руководство](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
 

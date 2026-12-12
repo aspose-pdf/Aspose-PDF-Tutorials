@@ -197,7 +197,6 @@ Abre `output.pdf` en cualquier visor de PDF (Adobe Reader, Chrome, etc.) y deber
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Agregar transparencia a PDF con Aspose.PDF – Guía completa en C#](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [Cómo agregar sellos de página en PDFs usando Aspose.PDF para .NET: Guía completa](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Cómo agregar imágenes a PDFs usando Aspose.PDF para .NET: Guía completa](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
 

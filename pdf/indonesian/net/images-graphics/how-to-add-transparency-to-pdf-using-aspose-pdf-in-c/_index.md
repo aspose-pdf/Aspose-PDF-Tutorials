@@ -198,7 +198,6 @@ Buka `output.pdf` di penampil PDF apa pun (Adobe Reader, Chrome, dll.) dan Anda 
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun pada teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Menambahkan transparansi ke PDF dengan Aspose.PDF – Panduan Lengkap C#](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [Cara Menambahkan Stempel Halaman pada PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Cara Menambahkan Gambar ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
 
