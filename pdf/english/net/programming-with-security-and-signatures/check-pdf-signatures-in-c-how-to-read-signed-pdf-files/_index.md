@@ -44,11 +44,11 @@ All of this is presented in a clear, conversational style so you can follow alon
 
 Before we dive into the code, make sure you have the following:
 
-1. **.NET 6.0 or later** – Aspose.Pdf supports .NET Standard 2.0+, so any recent SDK works.  
+1. A .NET development environment (Visual Studio or the `dotnet` CLI).
 2. **Aspose.Pdf for .NET** – You can grab it from NuGet:  
 
    ```bash
-   dotnet add package Aspose.Pdf
+   dotnet add package Aspose.PDF
    ```
 
 3. A **sample PDF** that contains one or more digital signatures (e.g., `SignedDoc.pdf`).  
@@ -60,7 +60,7 @@ That’s it. No extra certificates or external services required for simply read
 
 ## Check PDF Signatures – Overview
 
-When a PDF is signed, the signature data is stored in special form fields. Aspose.Pdf exposes these fields through the `PdfFileSignature` class. By calling `GetSignatureNames()` we can retrieve an array of all the field identifiers that hold a signature. This is the quickest way to **check PDF signatures** without diving into cryptographic verification.
+When a PDF is signed, the signature data is stored in special form fields. Aspose.Pdf exposes these fields through the `PdfFileSignature` class. By calling `GetSignatureNames()` we can retrieve a collection of all the field identifiers that hold a signature. This is the quickest way to **check PDF signatures** without diving into cryptographic verification.
 
 Below is the full, ready‑to‑run example. Feel free to copy‑paste it into a console app and point the file path at your own PDF.
 
@@ -84,27 +84,26 @@ namespace PdfSignatureReader
 
             // Using blocks ensure proper disposal of resources.
             using (var pdfDocument = new Document(pdfPath))
-            // Step 2: Create a helper object for accessing signature information
             using (var signatureHelper = new PdfFileSignature(pdfDocument))
             {
                 // -------------------------------------------------
-                // Step 3: Retrieve the names of all signature fields in the document
+                // Step 2: Retrieve the names of all signature fields in the document
                 // -------------------------------------------------
-                string[] signatureFieldNames = signatureHelper.GetSignatureNames();
+                var signatureNames = signatureHelper.GetSignatureNames();
 
                 // -------------------------------------------------
-                // Step 4: Output each signature field name to the console
+                // Step 3: Output each signature field name to the console
                 // -------------------------------------------------
-                if (signatureFieldNames.Length == 0)
+                if (signatureNames.Count == 0)
                 {
                     Console.WriteLine("No signature fields were found – the PDF appears unsigned.");
                 }
                 else
                 {
-                    Console.WriteLine($"Found {signatureFieldNames.Length} signature field(s):");
-                    foreach (var fieldName in signatureFieldNames)
+                    Console.WriteLine($"Found {signatureNames.Count} signature field(s):");
+                    foreach (var sigName in signatureNames)
                     {
-                        Console.WriteLine($"Signature field: {fieldName}");
+                        Console.WriteLine($"Signature field: {sigName.Name}");
                     }
                 }
             }
@@ -142,7 +141,13 @@ using (var pdfDocument = new Document(pdfPath))
 ```
 
 - **Why?** The `Document` class represents the entire PDF file in memory.  
-- **What if the file is encrypted?** `Document` will throw an `ArgumentException`. In a production scenario you might catch that exception and prompt for a password.
+- **What if the file is encrypted?** Open an encrypted PDF by supplying the password to the constructor, e.g.:
+
+  ```csharp
+  var pdfDocument = new Document(pdfPath, "userPassword");
+  ```
+
+  The `PdfFileSignature` helper will then work with the decrypted content.
 
 ### Step 2 – Create the Signature Helper
 
@@ -151,16 +156,16 @@ using (var signatureHelper = new PdfFileSignature(pdfDocument))
 ```
 
 - **Why?** `PdfFileSignature` is a façade that bundles all signature‑related APIs. It avoids the need to manually parse the PDF’s AcroForm structure.  
-- **Edge case:** If the PDF has no AcroForm at all, `GetSignatureNames()` simply returns an empty array—no extra null checks needed.
+- **Edge case:** If the PDF has no AcroForm at all, `GetSignatureNames()` simply returns an empty collection—no extra null checks needed.
 
 ### Step 3 – Get All Signature Field Names
 
 ```csharp
-string[] signatureFieldNames = signatureHelper.GetSignatureNames();
+var signatureNames = signatureHelper.GetSignatureNames();
 ```
 
-- **What you get:** An array of strings, each representing the internal name of a signature field (e.g., `Signature1`).  
-- **Why is this useful?** Knowing the field names lets you later retrieve the actual signature object, validate it, or even remove it.
+- **What you get:** An `IList<SignatureName>` where each item provides the internal name of a signature field (`SignatureName.Name`).  
+- **Why is this useful?** Knowing the field names lets you later retrieve details such as the signer’s name, signing date, or verification result.
 
 ### Step 4 – Display the Results
 
@@ -170,29 +175,26 @@ The `foreach` loop prints each field name. We also handle the “no signatures�
 
 ### 1. Reading a PDF Without Signatures
 
-Our example already checks `signatureFieldNames.Length == 0`. In a larger application you might log this condition or inform the user via UI.
+Our example already checks `signatureNames.Count == 0`. In a larger application you might log this condition or inform the user via UI.
 
 ### 2. Dealing with Encrypted PDFs
 
-If you need to open a password‑protected PDF, supply the password before creating the `PdfFileSignature`:
-
-```csharp
-pdfDocument.EncryptDocument("userPassword", "ownerPassword", EncryptionAlgorithms.AES256);
-```
-
-Then proceed as usual. The signature fields are still readable as long as you have the correct password.
+If the PDF is password‑protected, open it with the password‑accepting constructor as shown in **Step 1**. The signature fields are still readable as long as you have the correct password.
 
 ### 3. Large PDFs and Performance
 
-For PDFs with hundreds of pages, loading the entire document may be heavy. Aspose.Pdf supports **partial loading** via `Document` constructor overloads that accept `LoadOptions`. You can set `LoadOptions.LoadMode = LoadOptions.LoadModes.MemoryOptimized` to reduce memory footprint.
+For PDFs with hundreds of pages, loading the entire document may be heavy. Aspose.Pdf supports **partial loading** via `Document` constructor overloads that accept `LoadOptions`.
 
 ### 4. Verifying the Signature Content (Beyond Scope)
 
-If you eventually need to **validate** the cryptographic integrity of each signature (e.g., check certificate chain), you can retrieve the actual `Signature` object:
+If you eventually need to **validate** the cryptographic integrity of each signature (e.g., check certificate chain), you can use the verification methods on `PdfFileSignature`:
 
 ```csharp
-Signature signature = signatureHelper.GetSignature(fieldName);
-bool isValid = signature.Validate();
+foreach (var sigName in signatureNames)
+{
+    bool isValid = signatureHelper.VerifySignature(sigName);
+    Console.WriteLine($"{sigName.Name} is valid: {isValid}");
+}
 ```
 
 That’s a natural next step after you’ve mastered **checking PDF signatures**.
