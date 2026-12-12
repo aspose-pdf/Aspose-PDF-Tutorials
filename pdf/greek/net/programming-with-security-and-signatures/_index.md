@@ -72,7 +72,6 @@
 | [Δημιουργία επιλογών υπογραφής σε C# – πλήρης οδηγός ψηφιακής υπογραφής](./create-signature-options-in-c-full-guide-to-digital-signing/) | Μάθετε πώς να δημιουργήσετε επιλογές υπογραφής σε C# για ψηφιακή υπογραφή PDF με το Aspose.PDF. |
 | [Επικύρωση υπογραφής PDF σε C# – Πλήρης οδηγός](./validate-pdf-signature-in-c-complete-guide/) | Μάθετε πώς να επικυρώνετε ψηφιακές υπογραφές PDF χρησιμοποιώντας C# και Aspose.PDF. |
 | [Έλεγχος υπογραφών PDF με Aspose.Pdf – Πλήρης οδηγός](./check-pdf-signatures-with-aspose-pdf-complete-guide/) | Μάθετε πώς να ελέγχετε και να επαληθεύετε υπογραφές PDF χρησιμοποιώντας το Aspose.Pdf σε πλήρη οδηγό βήμα προς βήμα. |  
-| [Επικύρωση υπογραφής PDF σε C# – Πλήρης οδηγός βήμα‑βήμα](./validate-pdf-signature-in-c-complete-step-by-step-guide/) | Μάθετε πώς να επικυρώνετε ψηφιακές υπογραφές PDF χρησιμοποιώντας C# και Aspose.PDF, βήμα‑βήμα οδηγίες. |
 | [Πώς να επικυρώσετε υπογραφές PDF με Aspose.PDF σε C#](./how-to-validate-pdf-signatures-with-aspose-pdf-in-c/) | Μάθετε πώς να επικυρώνετε υπογραφές PDF χρησιμοποιώντας Aspose.PDF σε C#. |
 | [Πώς να επικυρώσετε υπογραφές PDF με Αρχή Πιστοποίησης σε C#](./how-to-validate-pdf-signatures-with-a-certificate-authority/) | Μάθετε πώς να επικυρώνετε ψηφιακές υπογραφές PDF χρησιμοποιώντας Αρχή Πιστοποίησης σε C#. |
 | [Αποθήκευση υπογεγραμμένου PDF με προσαρμοσμένη ψηφιακή υπογραφή σε C#](./save-signed-pdf-with-a-custom-digital-signature-in-c/) | Μάθετε πώς να αποθηκεύετε PDF με προσαρμοσμένη ψηφιακή υπογραφή χρησιμοποιώντας C# και Aspose.PDF. |
