@@ -76,7 +76,6 @@
 | [C#에서 PDF 서명을 확인하고 변조를 감지하는 방법](./how-to-verify-pdf-signatures-and-detect-tampering-in-c/) | Aspose.PDF for .NET을 사용하여 C#에서 PDF 서명의 유효성을 확인하고 변조 여부를 감지하는 단계별 가이드입니다. |
 | [C#에서 사용자 지정 디지털 서명으로 서명된 PDF 저장](./save-signed-pdf-with-a-custom-digital-signature-in-c/) | Aspose.PDF for .NET을 사용하여 C#에서 사용자 지정 디지털 서명으로 서명된 PDF를 저장하는 방법을 단계별로 안내합니다. |
 | [C#에서 인증 기관을 사용하여 PDF 서명 검증하는 방법](./how-to-validate-pdf-signatures-with-a-certificate-authority/) | Aspose.PDF for .NET을 사용하여 C#에서 인증 기관을 통해 PDF 서명을 검증하는 방법을 단계별로 안내합니다. |
-| [C#에서 Aspose.PDF를 사용하여 PDF 서명 검증하는 방법](./how-to-validate-pdf-signatures-using-aspose-pdf-in-c/) | Aspose.PDF for .NET을 사용하여 C#에서 PDF 서명을 검증하는 방법을 단계별로 안내합니다. |
 | [C#에서 PDF 서명 검증 – 완전한 단계별 가이드](./verify-pdf-signature-in-c-complete-step-by-step-guide/) | Aspose.PDF for .NET을 사용하여 C#에서 PDF 서명을 검증하는 방법을 단계별로 안내합니다. |
 | [서명된 PDF 열기 – 디지털 서명 읽는 방법](./open-signed-pdf-how-to-read-its-digital-signatures/) | Aspose.PDF for .NET을 사용하여 서명된 PDF 파일의 디지털 서명을 확인하고 읽는 방법을 단계별로 안내합니다. |
 | [PDF 문서 로드 C# – 서명 읽기 및 목록화 완전 가이드](./load-pdf-document-c-complete-guide-to-reading-and-listing-si/) | Aspose.PDF for .NET을 사용하여 PDF 문서에서 서명을 읽고 목록화하는 방법을 단계별로 안내합니다. |

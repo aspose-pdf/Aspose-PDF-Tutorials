@@ -77,7 +77,6 @@
 | [在 C# 中验证 PDF 签名并检测篡改](./how-to-verify-pdf-signatures-and-detect-tampering-in-c/) 了解如何使用 Aspose.PDF for .NET 在 C# 中验证 PDF 签名并检测文档是否被篡改。|  
 | [在 C# 中使用自定义数字签名保存已签名的 PDF](./save-signed-pdf-with-a-custom-digital-signature-in-c/) 了解如何使用 Aspose.PDF for .NET 在 C# 中创建自定义数字签名并保存已签名的 PDF 文档。|  
 | [如何在 C# 中使用证书颁发机构验证 PDF 签名](./how-to-validate-pdf-signatures-with-a-certificate-authority/) 了解如何使用 Aspose.PDF for .NET 在 C# 中通过证书颁发机构验证 PDF 签名，确保签名真实性。|  
-| [如何使用 Aspose.PDF 在 C# 中验证 PDF 签名](./how-to-validate-pdf-signatures-using-aspose-pdf-in-c/) |  
 
 | [在 C# 中验证 PDF 签名 – 完整分步指南](./verify-pdf-signature-in-c-complete-step-by-step-guide/) 了解如何使用 Aspose.PDF for .NET 在 C# 中验证 PDF 签名，分步指导确保文档完整性和真实性。|  
 | [打开已签名的 PDF – 如何读取其数字签名](./open-signed-pdf-how-to-read-its-digital-signatures/) 了解如何使用 Aspose.PDF for .NET 打开已签名的 PDF 并读取其数字签名。分步指南帮助您检查签名信息。|  

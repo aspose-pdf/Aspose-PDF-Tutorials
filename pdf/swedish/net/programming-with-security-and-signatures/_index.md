@@ -51,7 +51,6 @@ Handledningen ger dig en detaljerad översikt över metoder och tekniker för at
 | [Konfigurera CA-server i C# – Komplett guide för att validera Word-dokumentsignaturer](./configure-ca-server-in-c-complete-guide-to-validate-word-doc/) | Lär dig hur du konfigurerar en CA‑server i C# för att validera signaturer i Word‑dokument. |
 | [Validera PDF-digital signatur – Komplett C#-guide](./validate-pdf-digital-signature-complete-c-guide/) | Lär dig hur du validerar digitala signaturer i PDF-filer med Aspose.PDF för .NET i en komplett C#-guide. |
 | [Hur du validerar PDF‑signaturer med en certifikatutfärdare i C#](./how-to-validate-pdf-signatures-with-a-certificate-authority/) | Lär dig hur du validerar PDF‑signaturer med en certifikatutfärdare i C# med Aspose.PDF. |
-| [Hur du validerar PDF‑signaturer med Aspose.PDF i C#](./how-to-validate-pdf-signatures-using-aspose-pdf-in-c/) | Lär dig hur du validerar PDF‑signaturer med Aspose.PDF i C#. |
 | [Hur man verifierar PDF‑signatur i C# – Komplett guide](./how-to-verify-pdf-signature-in-c-complete-guide/) | Lär dig steg för steg hur du verifierar PDF‑signaturer i C# med Aspose.PDF för .NET. |
 | [Hur man verifierar PDF-signaturer i C# – Fullständig guide](./how-to-verify-pdf-signatures-in-c-full-guide/) | Lär dig steg för steg hur du verifierar PDF‑signaturer i C# med Aspose.PDF för .NET. |
 | [Hur man läser signaturer i en PDF – Komplett C#-guide](./how-to-read-signatures-in-a-pdf-complete-c-guide/) | Lär dig steg för steg hur du läser signaturer i PDF-filer med Aspose.PDF för .NET i C#. |

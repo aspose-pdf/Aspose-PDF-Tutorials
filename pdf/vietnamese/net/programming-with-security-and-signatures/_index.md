@@ -79,7 +79,6 @@ Hướng dẫn cung cấp cho bạn tổng quan chi tiết về các phương ph
 
 | [Cách xác minh chữ ký PDF và phát hiện giả mạo trong C#](./how-to-verify-pdf-signatures-and-detect-tampering-in-c/) | Học cách xác minh chữ ký PDF và phát hiện việc giả mạo tài liệu trong C# bằng Aspose.PDF cho .NET. |
 | [Cách xác thực chữ ký PDF với Tổ chức chứng chỉ trong C#](./how-to-validate-pdf-signatures-with-a-certificate-authority/) | Học cách xác thực chữ ký PDF bằng một Certificate Authority trong C# với Aspose.PDF. |
-| [Cách xác thực chữ ký PDF bằng Aspose.PDF trong C#](./how-to-validate-pdf-signatures-using-aspose-pdf-in-c/) | Học cách xác thực chữ ký PDF bằng Aspose.PDF trong C#. |
 
 
 

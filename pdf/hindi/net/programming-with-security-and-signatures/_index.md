@@ -77,7 +77,6 @@
 
 | [C# में कस्टम डिजिटल हस्ताक्षर के साथ साइन किया गया PDF सहेजें](./save-signed-pdf-with-a-custom-digital-signature-in-c/) | .NET के लिए Aspose.PDF का उपयोग करके कस्टम डिजिटल हस्ताक्षर के साथ PDF को सहेजना सीखें। |
 | [C# में प्रमाणपत्र प्राधिकरण के साथ PDF हस्ताक्षर सत्यापित करें](./how-to-validate-pdf-signatures-with-a-certificate-authority/) | C# और Aspose.PDF का उपयोग करके प्रमाणपत्र प्राधिकरण के माध्यम से PDF हस्ताक्षर कैसे सत्यापित करें, सीखें। |
-| [Aspose.PDF का उपयोग करके C# में PDF हस्ताक्षर कैसे सत्यापित करें](./how-to-validate-pdf-signatures-using-aspose-pdf-in-c/) | .NET के लिए Aspose.PDF का उपयोग करके PDF हस्ताक्षर सत्यापित करने की चरण‑दर‑शरण गाइड। |
 
 
 
