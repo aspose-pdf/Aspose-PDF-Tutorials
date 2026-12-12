@@ -49,9 +49,9 @@ The guide covers everything required to **list pdf signatures** in a single meth
 
 Before you start, make sure you have:
 
-* .NET 6.0 or later installed
+* A .NET development environment (Visual Studio or the `dotnet` CLI).
 * A C# development environment (Visual Studio, VS Code, or Rider)
-* The **Aspose.PDF for .NET** NuGet package (provides `Document.GetSignatureNames()`)
+* The **Aspose.PDF for .NET** NuGet package
 * A PDF file that contains at least one digital signature  
 
 You can install the library with the following command:
@@ -62,12 +62,14 @@ dotnet add package Aspose.PDF
 
 ## Step 1: Load the PDF document in C#
 
-Loading the PDF is the first operation because all subsequent calls depend on a valid `Document` instance. The `Document` class represents the whole PDF file and gives access to its signature collection.
+Loading the PDF is the first operation because all subsequent calls depend on a valid `Document` instance. The `Document` class represents the whole PDF file.
 
 ```csharp
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using Aspose.Pdf;
+using Aspose.Pdf.Facades;
 
 class Program
 {
@@ -75,18 +77,22 @@ class Program
     {
         // Step 1: Load the PDF document
         string pdfPath = @"C:\Files\signed.pdf";
+
+        // If the PDF is password‑protected, provide the password in the constructor:
+        // Document pdf = new Document(pdfPath, "yourPassword");
         Document pdf = new Document(pdfPath);
 ```
 
-*Why this step matters*: If the file path is incorrect or the PDF is corrupted, the `Document` constructor throws an exception, preventing the rest of the code from executing. Always verify the path before proceeding.
+Always verify the path before proceeding.
 
 ## Step 2: Retrieve the names of all signatures
 
-The `GetSignatureNames()` method returns an `IEnumerable<string>` containing every signature identifier stored in the PDF. This list is the source for both **list pdf signatures** and **get pdf digital signatures** operations.
+Signatures are accessed through the `PdfFileSignature` class. Its `GetSignatureNames()` method returns a list of `SignatureName` objects, each containing the name of a signature field.
 
 ```csharp
         // Step 2: Retrieve the names of all signatures in the document
-        IEnumerable<string> signatureNames = pdf.GetSignatureNames();
+        var signatureHandler = new PdfFileSignature(pdf);
+        IList<SignatureName> signatureNames = signatureHandler.GetSignatureNames();
 ```
 
 *Why this step matters*: PDF signatures are stored as named fields. Accessing their names lets you enumerate, validate, or extract each signature individually.
@@ -98,9 +104,14 @@ Printing the names provides a quick visual confirmation that the extraction succ
 ```csharp
         // Step 3: Output each signature name to the console
         Console.WriteLine("Signatures found in the PDF:");
-        foreach (string name in signatureNames)
+        foreach (var sigName in signatureNames)
         {
-            Console.WriteLine($"- {name}");
+            Console.WriteLine($"- {sigName.Name}");
+        }
+
+        if (!signatureNames.Any())
+        {
+            Console.WriteLine("No digital signatures were found.");
         }
 ```
 
@@ -112,29 +123,19 @@ Signatures found in the PDF:
 - Signature2
 ```
 
-If the PDF contains no signatures, the loop produces no output. To make the result explicit, add a fallback message:
-
-```csharp
-        if (!signatureNames.Any())
-        {
-            Console.WriteLine("No digital signatures were found.");
-        }
-```
+If the PDF contains no signatures, the loop produces no output.
 
 ## Step 4: Handle common edge cases
 
 A robust solution anticipates PDFs that are password‑protected or lack signatures. The following code demonstrates how to open an encrypted PDF and safely handle an empty signature collection.
 
 ```csharp
-        // Optional: Open a password‑protected PDF
-        if (pdf.IsEncrypted)
-        {
-            // Replace "yourPassword" with the actual password
-            pdf.Decrypt("yourPassword");
-        }
+        // Optional: Open a password‑protected PDF (uncomment and provide the password)
+        // Document pdf = new Document(pdfPath, "yourPassword");
+        // var signatureHandler = new PdfFileSignature(pdf);
 
-        // Re‑fetch signatures after decryption
-        signatureNames = pdf.GetSignatureNames();
+        // Re‑fetch signatures after opening with a password
+        signatureNames = signatureHandler.GetSignatureNames();
 
         // Provide user‑friendly feedback
         if (!signatureNames.Any())
@@ -144,27 +145,26 @@ A robust solution anticipates PDFs that are password‑protected or lack signatu
         else
         {
             Console.WriteLine("Signatures found in the PDF:");
-            foreach (string name in signatureNames)
+            foreach (var sigName in signatureNames)
             {
-                Console.WriteLine($"- {name}");
+                Console.WriteLine($"- {sigName.Name}");
             }
         }
     }
 }
 ```
 
-*Why this step matters*: Encrypted PDFs cannot be read until they are decrypted, and an empty signature list should not be mistaken for a processing error. Providing clear messages improves the developer experience and aids troubleshooting.
+*Why this step matters*: Encrypted PDFs cannot be read until they are opened with the correct password, and an empty signature list should not be mistaken for a processing error.
 
 ## Pro tip: Verify each signature’s validity
 
-If you need to **get pdf digital signatures** beyond their names, Aspose.PDF lets you access the `Signature` object for each field. The following snippet shows how to check a signature’s validity:
+If you need to **get pdf digital signatures** beyond their names, you can verify each signature using the same `PdfFileSignature` instance. The following snippet shows how to check a signature’s validity:
 
 ```csharp
-        foreach (var fieldName in signatureNames)
+        foreach (var sigName in signatureNames)
         {
-            var signature = pdf.DigitalSignatures[fieldName];
-            bool isValid = signature.Validate();
-            Console.WriteLine($"{fieldName}: {(isValid ? "Valid" : "Invalid")}");
+            bool isValid = signatureHandler.VerifySignature(sigName);
+            Console.WriteLine($"{sigName.Name}: {(isValid ? "Valid" : "Invalid")}");
         }
 ```
 
@@ -179,6 +179,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using Aspose.Pdf;
+using Aspose.Pdf.Facades;
 
 class Program
 {
@@ -187,18 +188,15 @@ class Program
         // Path to the PDF file
         string pdfPath = @"C:\Files\signed.pdf";
 
-        // Load the PDF document
+        // Load the PDF document (provide password if needed)
         Document pdf = new Document(pdfPath);
+        // Document pdf = new Document(pdfPath, "yourPassword"); // for encrypted PDFs
 
-        // Decrypt if the PDF is password‑protected
-        if (pdf.IsEncrypted)
-        {
-            // Provide the correct password here
-            pdf.Decrypt("yourPassword");
-        }
+        // Create a signature handler
+        var signatureHandler = new PdfFileSignature(pdf);
 
         // Retrieve signature names
-        IEnumerable<string> signatureNames = pdf.GetSignatureNames();
+        IList<SignatureName> signatureNames = signatureHandler.GetSignatureNames();
 
         // Output results
         if (!signatureNames.Any())
@@ -208,18 +206,17 @@ class Program
         }
 
         Console.WriteLine("Signatures found in the PDF:");
-        foreach (string name in signatureNames)
+        foreach (var sigName in signatureNames)
         {
-            Console.WriteLine($"- {name}");
+            Console.WriteLine($"- {sigName.Name}");
         }
 
         // Optional: Validate each signature
         Console.WriteLine("\nSignature validation results:");
-        foreach (var fieldName in signatureNames)
+        foreach (var sigName in signatureNames)
         {
-            var signature = pdf.DigitalSignatures[fieldName];
-            bool isValid = signature.Validate();
-            Console.WriteLine($"{fieldName}: {(isValid ? "Valid" : "Invalid")}");
+            bool isValid = signatureHandler.VerifySignature(sigName);
+            Console.WriteLine($"{sigName.Name}: {(isValid ? "Valid" : "Invalid")}");
         }
     }
 }
