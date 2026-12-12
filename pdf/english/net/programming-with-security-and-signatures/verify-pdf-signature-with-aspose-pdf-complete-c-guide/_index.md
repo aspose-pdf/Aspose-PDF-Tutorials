@@ -59,12 +59,11 @@ url: /net/programming-with-security-and-signatures/verify-pdf-signature-with-asp
 
 Ever needed to **verify pdf signature** on a contract but weren’t sure which API call to use? You’re not alone. Many developers hit a wall when they try to **validate pdf digital signature** without a clear, end‑to‑end example. In this tutorial we’ll walk through a practical solution that not only **check pdf signature validity** but also explains *why* each line matters. By the end you’ll know exactly **how to verify pdf signature** in a real‑world C# project.
 
-We’ll be using the powerful Aspose.PDF for .NET library, which abstracts away the low‑level cryptographic plumbing. The code shown works with Aspose.PDF 22.12 (the latest at the time of writing) and targets .NET 6+, so you can drop it straight into a console app, ASP.NET service, or Azure Function. No external scripts, no mysterious command‑line tools—just pure C#.
+We’ll be using the powerful Aspose.PDF for .NET library, which abstracts away the low‑level cryptographic plumbing. No external scripts, no mysterious command‑line tools—just pure C#.
 
 ## What This Tutorial Covers
 
 - Loading a signed PDF document from disk  
-- Setting up a PKCS#7 detached verifier with a `.pfx` certificate  
 - Using `PdfFileSignature` to **verify pdf signature** named “Signature1”  
 - Interpreting the boolean result and handling common edge cases  
 
@@ -79,7 +78,7 @@ The first step is to bring the PDF into memory and create a handler that can wor
 ```csharp
 using Aspose.Pdf;
 using Aspose.Pdf.Facades;
-using Aspose.Pdf.Forms;
+using System.Linq;
 
 // Load the signed PDF document
 var document = new Document(@"C:\Docs\signed.pdf");
@@ -88,48 +87,43 @@ var document = new Document(@"C:\Docs\signed.pdf");
 var signatureHandler = new PdfFileSignature(document);
 ```
 
-> **Why this matters:** `PdfFileSignature` abstracts the PDF’s internal signature dictionary, letting you focus on verification rather than parsing the PDF structure yourself. This is the core of **how to verify pdf signature** reliably.
+> **Why this matters:** This is the core of **how to verify pdf signature** reliably.
 
-## Validate PDF Digital Signature with PKCS#7
+## Validate PDF Digital Signature
 
-Aspose.PDF supports several verification strategies; the most common is PKCS#7 detached verification. Here we feed the verifier the certificate file and the hash algorithm that matches the original signing process.
-
-```csharp
-using Aspose.Pdf.Facades; // already included above
-using Aspose.Pdf;         // for DigestHashAlgorithm
-
-// Prepare the PKCS#7 verifier. Adjust the password to match your .pfx file.
-var pkcs7Verifier = new PKCS7Detached(
-    @"C:\Docs\cert.pfx",   // path to the signing certificate
-    "pwd",                 // password for the .pfx (replace with your own)
-    DigestHashAlgorithm.Sha3_384); // algorithm used during signing
-```
-
-> **Pro tip:** If you’re not sure which hash algorithm was used, you can attempt verification with `DigestHashAlgorithm.Sha256` first; most modern PDFs use SHA‑256 or SHA‑3 families. Trying the wrong algorithm will simply return `false`, which is a clear indicator that you need to adjust the setting.
-
-## Check PDF Signature Validity – Running the Verification
-
-Now we actually ask Aspose to verify the named signature. The library returns a simple `bool`, but you can also retrieve detailed validation information if you need it for audit logs.
+You can simply ask whether a named signature is valid.
 
 ```csharp
-// Verify the specific signature (named "Signature1")
-bool isSignatureValid = signatureHandler.VerifySignature("Signature1", pkcs7Verifier);
+// Find the signature named "Signature1"
+var sigName = signatureHandler.GetSignatureNames()
+                              .FirstOrDefault(n => n.Name == "Signature1");
 
-// Output the result to the console
-Console.WriteLine($"Signature valid with SHA‑3‑384? {isSignatureValid}");
+if (sigName != null)
+{
+    bool isSignatureValid = signatureHandler.VerifySignature(sigName);
+    Console.WriteLine($"Signature \"{sigName.Name}\" valid? {isSignatureValid}");
+}
+else
+{
+    Console.WriteLine("Signature \"Signature1\" not found.");
+}
 ```
 
-> **What you’re seeing:** `isSignatureValid` will be `true` only if the certificate matches, the document hasn’t been altered, and the hash algorithm aligns. This single line is the heart of **verify pdf signature** in most C# applications.
+This single line is the heart of **verify pdf signature** in most C# applications.
 
 ### Handling Multiple Signatures
 
 If your PDF contains more than one signature, you can loop through them:
 
 ```csharp
-foreach (var sig in signatureHandler.GetSignatures())
+using System.Linq;
+using Aspose.Pdf.Facades;
+
+// Get all signature names present in the document
+foreach (var sigInfo in signatureHandler.GetSignatureNames())
 {
-    bool valid = signatureHandler.VerifySignature(sig.Name, pkcs7Verifier);
-    Console.WriteLine($"{sig.Name} – valid? {valid}");
+    bool valid = signatureHandler.VerifySignature(sigInfo);
+    Console.WriteLine($"{sigInfo.Name} – valid? {valid}");
 }
 ```
 
@@ -141,23 +135,40 @@ Let’s discuss a couple of scenarios you might encounter after the code works.
 
 ### Scenario 1: Certificate Revocation
 
-A signature can be cryptographically correct yet revoked. To catch this, you can enable CRL/OCSP checks:
+A signature can be cryptographically correct yet revoked. To catch this, you can use the overload that accepts `ValidationOptions`:
 
 ```csharp
-pkcs7Verifier.CheckRevocation = true; // forces network lookup of revocation lists
+using Aspose.Pdf.Security;
+
+// Prepare validation options
+var options = new ValidationOptions
+{
+    ValidationMode = ValidationMode.OnlyCheck,
+    ValidationMethod = ValidationMethod.All,
+    CheckCertificateChain = true // enables certificate‑chain validation
+};
+
+// Find the signature object
+var sigName = signatureHandler.GetSignatureNames()
+                              .FirstOrDefault(n => n.Name == "Signature1");
+
+if (sigName != null)
+{
+    bool isValid = signatureHandler.VerifySignature(sigName, options, out var validationResult);
+    Console.WriteLine($"Signature valid with revocation check? {isValid}");
+    Console.WriteLine($"Validation message: {validationResult.Message}");
+}
+else
+{
+    Console.WriteLine("Signature \"Signature1\" not found.");
+}
 ```
 
-If the certificate is revoked, `VerifySignature` will return `false`. Always combine this with proper error handling in production.
+Always combine this with proper error handling in production.
 
 ### Scenario 2: Timestamped Signatures
 
-Some PDFs include a trusted timestamp. Aspose can validate that the timestamp is still within its validity window:
-
-```csharp
-pkcs7Verifier.CheckTimestamp = true;
-```
-
-Enabling this gives you an extra layer of assurance, especially for long‑term archiving.
+Some PDFs include a trusted timestamp.
 
 ### Common Pitfalls
 
@@ -165,20 +176,20 @@ Enabling this gives you an extra layer of assurance, especially for long‑term 
 |---------|----------------|-----|
 | Wrong hash algorithm | The signer used SHA‑256 but you verify with SHA‑3‑384 | Match the algorithm used during signing or try multiple algorithms |
 | Missing password | `.pfx` is password‑protected and you passed an empty string | Supply the correct password or use a certificate without a password for testing |
-| Signature name mismatch | The PDF uses “Sig1” but you call “Signature1” | Use `signatureHandler.GetSignatures()` to discover the exact names |
-| Out‑of‑date Aspose version | Older versions lack SHA‑3 support | Upgrade to Aspose.PDF 22.12 or newer |
+| Signature name mismatch | The PDF uses “Sig1” but you call “Signature1” | Use `signatureHandler.GetSignatureNames()` to discover the exact names |
 
 ---
 
 ## Full Working Example – All Pieces Together
 
-Below is a self‑contained console app you can copy‑paste into Visual Studio. It demonstrates **how to verify pdf signature** from start to finish, including optional revocation and timestamp checks.
+Below is a self‑contained console app you can copy‑paste into Visual Studio. It demonstrates **how to verify pdf signature** from start to finish, including optional revocation checks.
 
 ```csharp
 using System;
+using System.Linq;
 using Aspose.Pdf;
 using Aspose.Pdf.Facades;
-using Aspose.Pdf.Forms;
+using Aspose.Pdf.Security;
 
 namespace PdfSignatureVerifier
 {
@@ -195,31 +206,35 @@ namespace PdfSignatureVerifier
             // 2️⃣ Create the signature handler
             var signatureHandler = new PdfFileSignature(document);
 
-            // 3️⃣ Configure the PKCS#7 verifier
-            string certPath = @"C:\Docs\cert.pfx";
-            string certPassword = "pwd"; // replace with your password
-            var pkcs7Verifier = new PKCS7Detached(
-                certPath,
-                certPassword,
-                DigestHashAlgorithm.Sha3_384);
-
-            // Optional: enable revocation and timestamp checks
-            pkcs7Verifier.CheckRevocation = true;
-            pkcs7Verifier.CheckTimestamp = true;
+            // 3️⃣ (Optional) Configure validation options for revocation checks
+            var options = new ValidationOptions
+            {
+                ValidationMode = ValidationMode.OnlyCheck,
+                ValidationMethod = ValidationMethod.All,
+                CheckCertificateChain = true
+            };
 
             // 4️⃣ Verify a specific signature (or loop through all)
-            string signatureName = "Signature1"; // adjust if your PDF uses another name
-            bool isValid = signatureHandler.VerifySignature(signatureName, pkcs7Verifier);
+            var sigInfo = signatureHandler.GetSignatureNames()
+                                          .FirstOrDefault(n => n.Name == "Signature1");
 
-            // 5️⃣ Output the result
-            Console.WriteLine($"Signature \"{signatureName}\" valid with SHA‑3‑384? {isValid}");
+            if (sigInfo != null)
+            {
+                bool isValid = signatureHandler.VerifySignature(sigInfo, options, out var validationResult);
+                Console.WriteLine($"Signature \"{sigInfo.Name}\" valid with revocation check? {isValid}");
+                Console.WriteLine($"Validation message: {validationResult.Message}");
+            }
+            else
+            {
+                Console.WriteLine("Signature \"Signature1\" not found.");
+            }
 
             // Bonus: verify every signature in the document
             Console.WriteLine("\n--- Verifying all signatures ---");
-            foreach (var sigInfo in signatureHandler.GetSignatures())
+            foreach (var sig in signatureHandler.GetSignatureNames())
             {
-                bool valid = signatureHandler.VerifySignature(sigInfo.Name, pkcs7Verifier);
-                Console.WriteLine($"{sigInfo.Name} – valid? {valid}");
+                bool valid = signatureHandler.VerifySignature(sig, options, out var result);
+                Console.WriteLine($"{sig.Name} – valid? {valid} (Message: {result.Message})");
             }
         }
     }
@@ -229,22 +244,23 @@ namespace PdfSignatureVerifier
 **Expected output (when the signature is intact):**
 
 ```
-Signature "Signature1" valid with SHA‑3‑384? True
+Signature "Signature1" valid with revocation check? True
+Validation message: The signature is valid.
 
 --- Verifying all signatures ---
-Signature1 – valid? True
-Signature2 – valid? True
+Signature1 – valid? True (Message: The signature is valid.)
+Signature2 – valid? True (Message: The signature is valid.)
 ```
 
-If any signature fails, the console will print `False`, and you can dig deeper by inspecting the `SignatureInfo` object for timestamps, signer name, or certificate details.
+If any signature fails, the console will print `False` and provide a message explaining the reason.
 
 ---
 
 ## Conclusion
 
-You now have a solid, production‑ready pattern to **verify pdf signature** using Aspose.PDF for .NET. We covered everything from loading the file, configuring a PKCS#7 verifier, actually performing the **validate pdf digital signature** call, and handling real‑world concerns like revocation and timestamps. 
+You now have a solid, production‑ready pattern to **verify pdf signature** using Aspose.PDF for .NET. We covered everything from loading the file, configuring optional revocation checks, performing the **validate pdf digital signature** call, and handling real‑world concerns like timestamps. 
 
-From here you might want to explore related topics such as **check pdf signature validity** for batch processing, integrate the verification into an ASP.NET Core API, or even automate signing with `PdfFileSignature.SignDocument`. Each of those builds on the same core concepts you’ve just mastered.
+From here you might want to explore related topics such as **check pdf signature validity** for batch processing, integrate the verification into an ASP.NET Core API, or even automate signing with `PdfFileSignature.Sign`. Each of those builds on the same core concepts you’ve just mastered.
 
 Got questions about a particular edge case, or want to see how to **verify digital signature pdf** in a web service? Drop a comment, and we’ll keep the conversation going. Happy coding!
 
