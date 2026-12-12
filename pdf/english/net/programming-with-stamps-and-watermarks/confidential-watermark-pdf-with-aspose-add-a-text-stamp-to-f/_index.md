@@ -47,17 +47,17 @@ By the end you’ll have a ready‑to‑use snippet that you can drop into any C
 
 ## Prerequisites
 
-* .NET 6+ (the code works on .NET Core and .NET Framework alike).
+* A .NET development environment (Visual Studio or the `dotnet` CLI).
 * Visual Studio 2022 or any IDE you prefer.
-* Aspose.Pdf for .NET – version 23.10 or newer is recommended for the latest bug fixes.
+* Aspose.Pdf for .NET – the latest version is recommended for the latest bug fixes.
 
 If you haven’t added Aspose.Pdf to your project yet, run:
 
 ```bash
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
-That’s it—no extra DLLs, no licensing headaches for the trial (just remember to apply your license key before shipping).
+That’s it—no licensing headaches for the trial (just remember to apply your license key before shipping).
 
 ## Step 1: Load the Source PDF Document
 
@@ -166,7 +166,7 @@ Yes—set `confidentialStamp.HorizontalAlignment` and `confidentialStamp.Vertica
 Aspose can open encrypted files if you provide the password:
 
 ```csharp
-var pdfDocument = new Document(inputPdfPath, new LoadOptions { Password = "mySecret" });
+var pdfDocument = new Document(inputPdfPath, "mySecret");
 ```
 
 ### What about performance on large batches?
