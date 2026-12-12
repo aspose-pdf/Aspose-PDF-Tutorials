@@ -37,11 +37,11 @@ We’ll cover everything from loading the source document to saving the stamped 
 
 ## What You’ll Need
 
-- **Aspose.Pdf for .NET** (any recent version, e.g., 23.10) – the library that makes PDF manipulation painless.  
+- **Aspose.Pdf for .NET** – the library that makes PDF manipulation painless.  
 - A .NET development environment (Visual Studio, VS Code, Rider – whatever you like).  
 - An input PDF file (we’ll call it `input.pdf`) placed in a folder you can reference.  
 
-No extra NuGet packages beyond Aspose.Pdf are required, and the code works on .NET 6+ as well as .NET Framework 4.7.2.
+No extra NuGet packages beyond Aspose.Pdf are required.
 
 ---
 
@@ -100,9 +100,7 @@ Now we’ll **add note to PDF** by creating a `TextStamp`. This object behaves l
 
 **Key points to remember:**
 
-- `AutoAdjustFontSizeToFitStampRectangle` lets the stamp shrink or grow so the text never overflows – handy when **applying watermark PDF** to different page sizes.  
 - `WordWrapMode.ByWords` ensures the text wraps at word boundaries, making the note readable.  
-- Setting `Scale = false` prevents the stamp from being stretched if the page DPI changes.
 
 ---
 
@@ -156,11 +154,11 @@ Aspose also supports `ImageStamp` if you prefer a logo over text. The same prope
 
 ### Positioning the Stamp
 
-By default the stamp appears at the top‑left corner of the rectangle. To move it, set `HorizontalAlignment` and `VerticalAlignment`:
+To move it, set `HorizontalAlignment` and `VerticalAlignment`:
 
 ```csharp
 textStamp.HorizontalAlignment = HorizontalAlignment.Center;
-textStamp.VerticalAlignment = VerticalAlignment.Middle;
+textStamp.VerticalAlignment = VerticalAlignment.Center;
 ```
 
 ---
@@ -168,8 +166,6 @@ textStamp.VerticalAlignment = VerticalAlignment.Middle;
 ## Common Pitfalls & Pro Tips
 
 - **File locks:** If you get an `IOException` saying the file is in use, make sure no other process (including Explorer) has the PDF open. The `using` block helps, but double‑check.  
-- **Font issues:** Aspose uses system fonts by default. For non‑Latin scripts, embed the required font or set `textStamp.Font` explicitly.  
-- **Large PDFs:** For PDFs over 100 MB, consider using `pdfDocument.Optimize()` before saving to reduce file size.  
 - **Testing:** Open the resulting `Stamped.pdf` in multiple viewers (Adobe Reader, Edge, Chrome) to verify the stamp renders consistently.  
 
 ---
@@ -199,7 +195,7 @@ class PdfStampDemo
             Height = 200,
             Scale = false,
             HorizontalAlignment = HorizontalAlignment.Center,
-            VerticalAlignment = VerticalAlignment.Middle
+            VerticalAlignment = VerticalAlignment.Center
         };
 
         // 3️⃣ Add the stamp to the first page (add stamp first page)
