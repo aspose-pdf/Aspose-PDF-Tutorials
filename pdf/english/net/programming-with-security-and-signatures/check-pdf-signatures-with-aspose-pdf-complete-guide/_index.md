@@ -42,7 +42,7 @@ We’ll cover everything from loading a signed PDF to interrogating each signatu
 
 Before we dive in, make sure you have:
 
-- .NET 6.0 or later (the code works with .NET Framework 4.7+ as well)  
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - An active license for **Aspose.Pdf** (the free trial works for testing)  
 - A PDF file that already contains at least one digital signature (we’ll call it `signed.pdf`)  
 
@@ -84,10 +84,10 @@ Notice we don’t need to pass the file path again; the facade works directly on
 
 ## Step 3: Enumerate All Signature Names
 
-A PDF can contain multiple signatures, each identified by a unique name. The `GetSignNames()` method returns a collection of those names, which we can iterate over.
+A PDF can contain multiple signatures, each identified by a unique name. The `GetSignatureNames()` method returns a collection of those names, which we can iterate over.
 
 ```csharp
-foreach (var signatureName in signatureFacade.GetSignNames())
+foreach (var signatureName in signatureFacade.GetSignatureNames())
 {
     // Process each signature individually.
 }
@@ -95,41 +95,61 @@ foreach (var signatureName in signatureFacade.GetSignNames())
 
 If you’re wondering *“how many signatures might a PDF have?”*—the answer is “as many as the author added”. This loop scales automatically, so you never have to guess.
 
-## Step 4: Pull Detailed Information for Each Signature
+## Step 4: Retrieve Details and Verify Each Signature
 
-Now that we have a name, we can ask Aspose for a `SignatureInfo` object. This object contains everything we need to **validate digital signature pdf**—including whether the signature is compromised, the signing time, and the signer’s certificate.
+For each signature name we can:
 
-```csharp
-var signatureInfo = signatureFacade.GetSignatureInfo(signatureName);
-```
+* Verify the cryptographic integrity with `TryVerifySignature`, which returns a `VerificationResult` containing the `IsCompromised` flag.
+* Get the signer’s name via `GetSignerName`.
+* Get the signing date via `GetDateTime`.
+* Extract the signing certificate (if present) with `TryExtractCertificate` and read its subject.
 
-The `SignatureInfo` class is your single source of truth. It tells you if the signature is intact (`IsCompromised == false`) or if something went wrong (e.g., the document was altered after signing).
-
-## Step 5: Detect Compromised Signatures – The Core of Verify PDF Signature
-
-The most common scenario is checking whether a signature has been tampered with. Aspose makes this a one‑liner:
+These calls give us everything needed to **validate digital signature pdf** without any non‑existent `SignatureInfo` class.
 
 ```csharp
-if (signatureInfo.IsCompromised)
+using Aspose.Pdf.Security;
+// Example inside the foreach loop:
+if (signatureFacade.TryVerifySignature(signatureName, out VerificationResult verificationResult))
 {
-    Console.WriteLine($"⚠️ Signature \"{signatureName}\" is compromised!");
+    string signer = signatureFacade.GetSignerName(signatureName);
+    DateTime signDate = signatureFacade.GetDateTime(signatureName);
+
+    Console.WriteLine($"Signed by : {signer}");
+    Console.WriteLine($"Signed on : {signDate}");
+
+    if (signatureFacade.TryExtractCertificate(signatureName, out X509Certificate2 cert))
+    {
+        Console.WriteLine($"Certificate Subject: {cert.Subject}");
+    }
+
+    // Integrity check.
+    if (verificationResult.IsCompromised)
+    {
+        Console.WriteLine($"⚠️ Signature \"{signatureName.Name}\" is compromised!");
+    }
+    else
+    {
+        Console.WriteLine($"✅ Signature \"{signatureName.Name}\" is valid.");
+    }
 }
 else
 {
-    Console.WriteLine($"✅ Signature \"{signatureName}\" is valid.");
+    Console.WriteLine($"❌ Failed to verify signature \"{signatureName.Name}\".");
 }
 ```
 
-When `IsCompromised` is `true`, the PDF’s cryptographic hash no longer matches the original, meaning the file has changed since it was signed. This is the essence of **verify pdf digital signature**—we’re confirming the document’s integrity.
+The `VerificationResult.IsCompromised` property tells you whether the document’s hash matches the original signature hash. When it’s `true`, the PDF has been altered since it was signed.
 
 ## Full Working Example
 
 Putting all the pieces together, here’s a complete, ready‑to‑run console app that **check pdf signatures** and reports their status:
 
 ```csharp
+using Aspose.Pdf.Security;
 using System;
 using Aspose.Pdf;
 using Aspose.Pdf.Facades;
+using System.Security.Cryptography.X509Certificates;
 
 class Program
 {
@@ -145,7 +165,7 @@ class Program
             using (var signatureFacade = new PdfFileSignature(doc))
             {
                 // Step 3: Get all signature names.
-                var names = signatureFacade.GetSignNames();
+                var names = signatureFacade.GetSignatureNames();
 
                 if (names.Count == 0)
                 {
@@ -153,28 +173,40 @@ class Program
                     return;
                 }
 
-                // Step 4 & 5: Examine each signature.
+                // Step 4: Examine each signature.
                 foreach (var signatureName in names)
                 {
-                    var info = signatureFacade.GetSignatureInfo(signatureName);
-
-                    // Output basic details.
-                    Console.WriteLine($"--- Signature: {signatureName} ---");
-                    Console.WriteLine($"Signed by : {info.SignerName}");
-                    Console.WriteLine($"Signed on : {info.SignDate}");
-                    Console.WriteLine($"Certificate Subject: {info.CertificateSubject}");
-
-                    // Verify integrity.
-                    if (info.IsCompromised)
+                    // Verify integrity and retrieve details.
+                    if (signatureFacade.TryVerifySignature(signatureName, out VerificationResult verificationResult))
                     {
-                        Console.WriteLine($"⚠️ Signature \"{signatureName}\" is compromised!");
+                        string signer = signatureFacade.GetSignerName(signatureName);
+                        DateTime signDate = signatureFacade.GetDateTime(signatureName);
+
+                        Console.WriteLine($"--- Signature: {signatureName.Name} ---");
+                        Console.WriteLine($"Signed by : {signer}");
+                        Console.WriteLine($"Signed on : {signDate}");
+
+                        if (signatureFacade.TryExtractCertificate(signatureName, out X509Certificate2 cert))
+                        {
+                            Console.WriteLine($"Certificate Subject: {cert.Subject}");
+                        }
+
+                        // Integrity check.
+                        if (verificationResult.IsCompromised)
+                        {
+                            Console.WriteLine($"⚠️ Signature \"{signatureName.Name}\" is compromised!");
+                        }
+                        else
+                        {
+                            Console.WriteLine($"✅ Signature \"{signatureName.Name}\" is valid.");
+                        }
+
+                        Console.WriteLine(); // Blank line for readability.
                     }
                     else
                     {
-                        Console.WriteLine($"✅ Signature \"{signatureName}\" is valid.");
+                        Console.WriteLine($"❌ Failed to verify signature \"{signatureName.Name}\".");
                     }
-
-                    Console.WriteLine(); // Blank line for readability.
                 }
             }
         }
@@ -207,10 +239,9 @@ The basic check tells you whether the document was altered, but sometimes you al
 ```csharp
 using System.Security.Cryptography.X509Certificates;
 
-// Inside the foreach loop, after retrieving `info`:
-if (info.Certificate != null)
+// Inside the foreach loop, after retrieving the certificate:
+if (cert != null)
 {
-    var cert = new X509Certificate2(info.Certificate);
     var chain = new X509Chain();
     chain.ChainPolicy.RevocationMode = X509RevocationMode.Online;
     chain.Build(cert);
@@ -227,9 +258,9 @@ This snippet adds an extra layer of assurance, effectively turning a simple **ve
 ## Common Pitfalls & Pro Tips
 
 - **Don’t forget the `using` blocks.** Skipping them can leave file handles open, which leads to “file in use” errors when you try to overwrite the PDF later.
-- **Check for null certificates.** Some PDFs contain empty signature placeholders; always guard against `info.Certificate == null` before creating an `X509Certificate2`.
-- **Beware of timestamped signatures.** A signature may appear compromised if you compare the hash against a newer version of the PDF. Use `info.SignDate` to decide whether a change is legitimate.
-- **Performance tip:** If you only need to know whether a PDF is signed, call `signatureFacade.GetSignNames().Count` first—no need to fetch full `SignatureInfo` for every entry.
+- **Check for null certificates.** Some PDFs contain empty signature placeholders; always guard against `cert == null` before using it.
+- **Beware of timestamped signatures.** A signature may appear compromised if you compare the hash against a newer version of the PDF. Use `GetDateTime` to decide whether a change is legitimate.
+- **Performance tip:** If you only need to know whether a PDF is signed, call `signatureFacade.GetSignatureNames().Count` first—no need to fetch full verification data for every entry.
 
 ## Summary
 
