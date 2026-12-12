@@ -37,7 +37,7 @@ In this guide we’ll walk through a real‑world example, explain why each sett
 
 Before we dive in, make sure you have:
 
-- .NET 6.0 or later (the code works with .NET Framework 4.6+ as well)
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - A valid Aspose.Pdf for .NET license (or a free evaluation key)
 - Visual Studio 2022 (or any C# editor you prefer)
 - A source PDF named `source.pdf` in a folder you can reference
@@ -67,13 +67,14 @@ Now we tell Aspose how we want the Bates numbers to look. Every property maps di
 
 ```csharp
 // Step 2: Set up Bates numbering preferences
-var batesOptions = new BatesNumberingOptions
+var batesArtifact = new BatesNArtifact
 {
     Prefix = "2025-",               // Text before the number
     Suffix = "-A",                  // Text after the number
-    Start = 5000,                   // First number in the sequence
+    StartNumber = 5000,             // First number in the sequence
     NumberOfDigits = 5,             // Pads with leading zeros (e.g., 05000)
-    Placement = BatesNumberPlacement.BottomRight // Where the number appears
+    ArtifactHorizontalAlignment = HorizontalAlignment.Right, // Horizontal placement
+    ArtifactVerticalAlignment = VerticalAlignment.Bottom   // Vertical placement
 };
 ```
 
@@ -82,11 +83,9 @@ var batesOptions = new BatesNumberingOptions
 | Property | What it does | When to change it |
 |----------|--------------|-------------------|
 | **Prefix / Suffix** | Adds static text before/after the numeric part. | Use a case ID, project code, or “CONF‑” for confidential docs. |
-| **Start** | The first number in the series. | If you’re continuing a numbering scheme from a previous batch, set this accordingly. |
+| **StartNumber** | The first number in the series. | If you’re continuing a numbering scheme from a previous batch, set this accordingly. |
 | **NumberOfDigits** | Controls zero‑padding. | For legal filings you often need exactly 6 digits; set to `6`. |
-| **Placement** | BottomRight, BottomLeft, TopRight, TopLeft, Center. | Choose based on your document layout; BottomRight is the most common for Bates numbers. |
-
-> **Pro tip:** If you need to **number pdf pages** in multiple columns, you can call `pdfDocument.AddBatesNumbering` twice with different `Placement` values and distinct `Prefix` strings.
+| **ArtifactHorizontalAlignment / ArtifactVerticalAlignment** | Determines where the number appears on the page (e.g., BottomRight). | Choose based on your document layout; BottomRight is the most common for Bates numbers. |
 
 ## Step 3 – Apply the Bates Numbering to the Document
 
@@ -94,10 +93,8 @@ With the options ready, the actual stamping is a single method call. Aspose hand
 
 ```csharp
 // Step 3: Apply the numbering to every page
-pdfDocument.AddBatesNumbering(batesOptions);
+pdfDocument.Pages.AddBatesNumbering(batesArtifact);
 ```
-
-> **Why a single call works:** Under the hood Aspose iterates over `pdfDocument.Pages`, creates a `TextFragment` for each page, and positions it based on the `Placement` you chose. This abstraction saves you from writing a manual loop and dealing with coordinate transforms.
 
 ## Step 4 – Save the Updated PDF
 
@@ -122,6 +119,7 @@ Putting it all together, here’s the complete, ready‑to‑run program:
 
 ```csharp
 using System;
+using System.IO;
 using Aspose.Pdf;
 using Aspose.Pdf.Text;
 
@@ -133,17 +131,18 @@ class Program
         using (var pdfDocument = new Document(@"C:\MyDocs\source.pdf"))
         {
             // Configure Bates numbering
-            var batesOptions = new BatesNumberingOptions
+            var batesArtifact = new BatesNArtifact
             {
                 Prefix = "2025-",
                 Suffix = "-A",
-                Start = 5000,
+                StartNumber = 5000,
                 NumberOfDigits = 5,
-                Placement = BatesNumberPlacement.BottomRight
+                ArtifactHorizontalAlignment = HorizontalAlignment.Right,
+                ArtifactVerticalAlignment = VerticalAlignment.Bottom
             };
 
             // Apply the numbering
-            pdfDocument.AddBatesNumbering(batesOptions);
+            pdfDocument.Pages.AddBatesNumbering(batesArtifact);
 
             // Save the result
             pdfDocument.Save(@"C:\MyDocs\bates_numbered.pdf");
@@ -164,63 +163,42 @@ class Program
 
 ### 1. Different Page Sizes
 
-If your PDF mixes portrait and landscape pages, you may notice the number being clipped on the wider side. To fix this, enable the `AutoFit` property:
+If your PDF mixes portrait and landscape pages, you may notice the number being clipped on the wider side.
 
 ```csharp
-batesOptions.AutoFit = true; // Adjusts font size to fit within page margins
+batesArtifact.TextState.FontSize = 8; // Smaller font to fit narrow margins
+batesArtifact.BottomMargin = 20;      // Add extra bottom margin if needed
 ```
 
 ### 2. Custom Font or Color
 
-Bates numbers default to black, 12‑pt Times New Roman. Change the appearance by accessing the `TextState`:
+Change the appearance by accessing the `TextState`:
 
 ```csharp
-batesOptions.TextState = new TextState
+batesArtifact.TextState = new TextState
 {
     FontSize = 10,
     Font = FontRepository.FindFont("Courier New"),
-    ForegroundColor = Color.GetBlue()
+    ForegroundColor = Color.Blue
 };
 ```
 
 ### 3. Skipping Pages
 
-Suppose you want to **number pdf pages** but skip the title page. Use a page range:
+Suppose you want to **number pdf pages** but skip the title page.
 
 ```csharp
-pdfDocument.AddBatesNumbering(batesOptions, new PageNumbering { Start = 2 });
-```
-
-### 4. Adding Multiple Numbering Schemes
-
-Legal teams sometimes require both a Bates number and a confidential watermark. Run two separate `AddBatesNumbering` calls with different `Placement` values:
-
-```csharp
-// First scheme – bottom right
-pdfDocument.AddBatesNumbering(batesOptions);
-
-// Second scheme – top left, different prefix
-var confidentialOptions = new BatesNumberingOptions
-{
-    Prefix = "CONF-",
-    Start = 1,
-    NumberOfDigits = 4,
-    Placement = BatesNumberPlacement.TopLeft,
-    TextState = new TextState { FontSize = 8, ForegroundColor = Color.GetRed() }
-};
-pdfDocument.AddBatesNumbering(confidentialOptions);
+batesArtifact.StartPage = 2; // Numbering will begin with the second page
+pdfDocument.Pages.AddBatesNumbering(batesArtifact);
 ```
 
 ## Frequently Asked Questions
 
-**Q: Does this work with PDFs that already have existing text?**  
-A: Yes. Aspose adds the Bates number as a separate layer, so existing content stays untouched. If you need the numbers to appear *behind* existing text (rare), you’d have to manipulate the page’s content streams manually.
-
 **Q: What if the PDF is password‑protected?**  
-A: Load it with the password first: `new Document(path, new LoadOptions { Password = "secret" })`. After stamping, you can re‑apply encryption via `pdfDocument.Encrypt(...)`.
+A: Load it with the password first: `new Document(path, "secret")`. After stamping, you can re‑apply encryption via `pdfDocument.Encrypt(...)`.
 
 **Q: Can I use this in a .NET Core console app?**  
-A: Absolutely. The same code works in .NET Core, .NET 5+, and .NET Framework. Just reference the appropriate Aspose.Pdf NuGet package.
+A: Absolutely. Just reference the appropriate Aspose.Pdf NuGet package.
 
 ## Conclusion
 
@@ -230,7 +208,6 @@ Ready for the next step? Try combining this approach with:
 
 - **Batch processing** – loop over a folder of PDFs and apply the same numbering scheme.
 - **Dynamic prefixes** – pull case IDs from a database and inject them per document.
-- **PDF/A compliance** – after numbering, call `pdfDocument.Convert(..., PdfFormat.PdfA2b)` to ensure long‑term preservation.
 
 Feel free to experiment, share your findings, or ask questions in the comments. Happy coding, and may your PDFs always stay perfectly indexed! 
 
