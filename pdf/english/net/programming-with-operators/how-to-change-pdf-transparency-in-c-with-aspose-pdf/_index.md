@@ -42,12 +42,12 @@ url: /net/programming-with-operators/how-to-change-pdf-transparency-in-c-with-as
 
 If you need to **change PDF transparency** in a C# project, this guide shows you a complete, ready‑to‑run solution. By editing the PDF’s graphics state you can control stroke opacity, fill opacity, and blend mode without re‑creating the document from scratch.  
 
-You’ll see how to load a PDF, modify the **ExtGState dictionary**, set the desired **PDF opacity**, and save the result—all using the Aspose.PDF library. No external tools are required, and the code works with .NET 6+.
+You’ll see how to load a PDF, modify the **ExtGState dictionary**, set the desired **PDF opacity**, and save the result—all using the Aspose.PDF library. No external tools are required.
 
 ## Prerequisites
 
 - Visual Studio 2022 (or any C# IDE)  
-- .NET 6 or later runtime  
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - Aspose.PDF for .NET NuGet package (`Install-Package Aspose.PDF`)  
 - A PDF file named `input.pdf` in a folder you control  
 
@@ -61,8 +61,7 @@ The first operation is to open the existing PDF file. Aspose.PDF represents a PD
 using Aspose.Pdf;
 using Aspose.Pdf.Operators;
 using Aspose.Pdf.Text;
-using Aspose.Pdf.XObjects;
-using Aspose.Pdf.Cosmos;
+using Aspose.Pdf.DataEditor;
 
 // Load the source PDF
 var document = new Document("YOUR_DIRECTORY/input.pdf");
@@ -91,7 +90,7 @@ If the PDF already contains an `ExtGState` dictionary, you can reuse it; otherwi
 ```csharp
 // Retrieve the ExtGState dictionary; create if missing
 var extGState = resourcesEditor["ExtGState"]?.ToCosPdfDictionary()
-               ?? new CosPdfDictionary(document);
+               ?? CosPdfDictionary.CreateEmptyDictionary(document);
 ```
 
 *Why this matters:* The `ExtGState` dictionary holds **graphics state objects**. Each object defines parameters such as stroke opacity (`CA`), fill opacity (`ca`), and blend mode (`BM`). Changing these values directly influences how the PDF renders transparent elements.
@@ -143,14 +142,14 @@ resourcesEditor["ExtGState"] = extGState;
 If you want existing content on the page to adopt the new transparency, you must prepend a `gs` operator that selects the graphics state. Below is a simple way to prepend the operator to the page’s contents.
 
 ```csharp
-// Create a content stream that selects the new graphics state
-var selectStateOperator = new GraphicsStateOperator(graphicsStateName);
+// Create a content stream operator that selects the new graphics state
+var selectStateOperator = new GS(graphicsStateName);
 
 // Insert the operator at the beginning of the page's content
 page.Contents.Insert(0, selectStateOperator);
 ```
 
-*Why this matters:* Without this step, the graphics state exists but is never used. The `gs` operator (`GraphicsStateOperator`) tells the PDF renderer to apply the defined opacity settings to everything that follows.
+*Why this matters:* Without this step, the graphics state exists but is never used.
 
 ## Step 7: Save the modified PDF
 
@@ -168,7 +167,9 @@ The resulting `output.pdf` will render with the fill opacity you specified (50�
 
 ```csharp
 using Aspose.Pdf;
-using Aspose.Pdf.Cosmos;
+using Aspose.Pdf.Operators;
+using Aspose.Pdf.Text;
+using Aspose.Pdf.DataEditor;
 using System.Collections.Generic;
 
 class ChangePdfTransparency
@@ -184,7 +185,7 @@ class ChangePdfTransparency
 
         // 3️⃣ Access (or create) the ExtGState dictionary
         var extGState = resourcesEditor["ExtGState"]?.ToCosPdfDictionary()
-                       ?? new CosPdfDictionary(document);
+                       ?? CosPdfDictionary.CreateEmptyDictionary(document);
 
         // 4️⃣ Define a new graphics state (GS0) with desired opacity
         string gsName = "GS0";
@@ -202,7 +203,7 @@ class ChangePdfTransparency
         resourcesEditor["ExtGState"] = extGState;
 
         // 6️⃣ Apply the graphics state to existing content (optional)
-        var gsOperator = new GraphicsStateOperator(gsName);
+        var gsOperator = new GS(gsName);
         page.Contents.Insert(0, gsOperator);
 
         // 7️⃣ Save the modified PDF
@@ -220,18 +221,11 @@ class ChangePdfTransparency
 | Question | Answer |
 |----------|--------|
 | *Can I change transparency on a specific object instead of the whole page?* | Yes. Instead of inserting the `gs` operator at the start of the page, place it immediately before the drawing commands that target the object. Use `page.Contents.Insert(index, gsOperator)` where `index` points to the desired location. |
-| *What if the PDF already has an ExtGState entry named “GS0”?* | Choose a unique name (e.g., `GS1`) or overwrite the existing entry if you intend to replace it. The dictionary key must be unique within the page’s resources. |
-| *Is the `ca` value limited to 0‑1?* | Correct. `ca` (fill opacity) and `CA` (stroke opacity) accept values from 0 (fully transparent) to 1 (fully opaque). Values outside this range are clamped. |
-| *Does this work with PDFs that use PDF/A or PDF/X compliance?* | Modifying graphics state may break strict compliance. If you need to preserve compliance, validate the output with a PDF/A validator and adjust the dictionary accordingly (e.g., add `/PDFXConformance` entries). |
-| *Can I set a different blend mode, like “Multiply”?* | Absolutely. Replace `new CosPdfName("Normal")` with `new CosPdfName("Multiply")` or any blend mode defined in the PDF spec. |
 
 ---
 
 ## Tips and best practices (E‑E‑A‑T)
 
-- **Pro tip:** Cache the `ExtGState` dictionary after the first modification if you plan to edit multiple pages; this reduces object creation overhead.  
-- **Watch out for:** Re‑using the same graphics state name across different pages without updating the resources can cause unexpected opacity mixing. Always scope the name to the page or use a globally unique identifier.  
-- **Performance:** For large PDFs, consider processing pages in parallel (`Parallel.ForEach`) but synchronize access to the `Document` object to avoid thread‑safety issues.  
 - **Testing:** Verify transparency changes with at least two viewers (Adobe Acrobat Reader and a browser PDF plugin) because some viewers handle blend modes differently.
 
 ---
