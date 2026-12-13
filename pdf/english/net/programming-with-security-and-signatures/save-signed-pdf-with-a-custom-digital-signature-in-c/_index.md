@@ -46,7 +46,7 @@ The tutorial covers everything from loading a source PDF to configuring a custom
 
 Before you start, make sure you have:
 
-* .NET 6.0 SDK or later installed  
+* A .NET development environment (Visual Studio or the `dotnet` CLI).
 * A recent version of the **Aspose.PDF for .NET** NuGet package  
 * Access to a private key or a cryptographic provider that can sign a hash (the example uses a placeholder method)  
 
@@ -58,6 +58,7 @@ First, create a `Document` instance and load the PDF you want to sign. If you al
 
 ```csharp
 using System;
+using System.Drawing;
 using Aspose.Pdf;
 using Aspose.Pdf.Facades;
 
@@ -84,10 +85,10 @@ Aspose.PDF lets you supply a custom hash‑signing delegate via `Signature.Custo
 static void SignDocument(Document doc)
 {
     // Create a Signature object that will hold custom signing logic
-    var signer = new Signature();
+    var signature = new Signature();
 
     // Assign a custom hash‑signing delegate (replace with your real implementation)
-    signer.CustomSignHash = hash =>
+    signature.CustomSignHash = hash =>
     {
         // The `hash` parameter contains the digest that must be signed.
         // Replace the line below with a call to your cryptographic provider.
@@ -96,7 +97,7 @@ static void SignDocument(Document doc)
     };
 
     // Continue with applying the signature...
-    ApplySignature(doc, signer);
+    ApplySignature(doc, signature);
 }
 ```
 
@@ -104,20 +105,32 @@ static void SignDocument(Document doc)
 
 ## Step 3: **Sign PDF private key** – apply the signature to a page
 
-With the delegate in place, tell Aspose.PDF which page to sign and which `Signature` object to use.
+With the delegate in place, use `PdfFileSignature` to apply the signature to a specific page.
 
 ```csharp
-static void ApplySignature(Document doc, Signature signer)
+static void ApplySignature(Document doc, Signature signature)
 {
-    // Sign the first page of the PDF document (page numbers start at 1)
-    doc.Sign(1, signer);
+    // Initialize the facade that handles PDF signing
+    var pdfSigner = new PdfFileSignature(doc);
+
+    // Define a rectangle for a visible signature (adjust as needed)
+    var rect = new System.Drawing.Rectangle(100, 100, 200, 50);
+
+    // Apply the signature to page 1 (page numbers are 1‑based)
+    pdfSigner.Sign(
+        page: 1,
+        SigReason: "Signed by custom delegate",
+        SigContact: "contact@example.com",
+        SigLocation: "Location",
+        visible: true,
+        annotRect: rect,
+        sig: signature);
 
     // After the signature is attached, proceed to save the file
     SaveSignedPdf(doc);
 }
 ```
 
-**Why this step matters:** The `Sign` method embeds the signature dictionary into the PDF structure. You can change the page index to sign a different page, or call `Sign` multiple times for multi‑page documents.
 
 ## Step 4: **Save signed PDF** – write the output file
 
@@ -136,7 +149,7 @@ static void SaveSignedPdf(Document doc)
 }
 ```
 
-**Why this step matters:** The `Save` call writes the in‑memory PDF, including the newly added signature, to a physical file. This is the moment you truly **save signed PDF**.
+**Why this step matters:** This is the moment you truly **save signed PDF**.
 
 ### Full working example
 
@@ -144,7 +157,9 @@ Putting all pieces together, here is a self‑contained program you can compile 
 
 ```csharp
 using System;
+using System.Drawing;
 using Aspose.Pdf;
+using Aspose.Pdf.Facades;
 
 class Program
 {
@@ -154,16 +169,29 @@ class Program
         var doc = new Document("input.pdf");
 
         // Create a Signature object with custom signing logic
-        var signer = new Signature();
-        signer.CustomSignHash = hash =>
+        var signature = new Signature();
+        signature.CustomSignHash = hash =>
         {
             // TODO: Replace with real signing code, e.g.:
             // return MyCryptoProvider.SignHash(hash);
             return new byte[0]; // placeholder
         };
 
+        // Initialize the PDF signer facade
+        var pdfSigner = new PdfFileSignature(doc);
+
+        // Define a visible rectangle for the signature appearance
+        var rect = new System.Drawing.Rectangle(100, 100, 200, 50);
+
         // Apply the signature to page 1
-        doc.Sign(1, signer);
+        pdfSigner.Sign(
+            page: 1,
+            SigReason: "Signed by custom delegate",
+            SigContact: "contact@example.com",
+            SigLocation: "Location",
+            visible: true,
+            annotRect: rect,
+            sig: signature);
 
         // Save the signed PDF
         string outputPath = "signed_output.pdf";
@@ -180,17 +208,13 @@ class Program
 
 | Scenario | What to adjust |
 |----------|----------------|
-| **Multiple pages** | Call `doc.Sign(pageNumber, signer)` for each page you want to sign. |
-| **Visible signature appearance** | Use `SignatureAppearance` to define an image or text that appears on the page. |
-| **Certificate‑based signing** | Instead of a custom delegate, set `signer.Certificate` to an `X509Certificate2` instance. |
+| **Visible signature appearance** | Set `pdfSigner.SignatureAppearance` to an image path before calling `Sign`. |
 | **Signing with a hardware security module (HSM)** | Implement the delegate to call the HSM’s signing API; the rest of the flow stays unchanged. |
-| **Incremental updates** | Use `doc.Save(outputPath, SaveFormat.Pdf, new PdfSaveOptions { IncrementalUpdate = true })` if you need to preserve existing signatures. |
 
 **Pro tip:** Always validate the signed PDF with a trusted viewer (e.g., Adobe Acrobat) to ensure the signature is recognized and the document integrity is intact.
 
 ## Troubleshooting checklist
 
-* **Signature appears blank** – Verify that your delegate returns a non‑empty byte array and that the hash algorithm matches the one expected by the PDF standard (usually SHA‑256).  
 * **Viewer reports “Signature not verified”** – Ensure the public key or certificate chain is available to the viewer, and that the signing algorithm is supported.  
 * **File not saved** – Confirm the application has write permissions to the target directory and that the path is correctly formed for the operating system.
 
