@@ -189,7 +189,6 @@ if (!resourcesEditor.ContainsKey("ExtGState"))
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步学习。每篇资源都提供完整的可运行代码示例和逐步说明，助您掌握更多 API 功能并在项目中探索替代实现方案。
 
 - [使用 Aspose PDF 在 C# 中为 PDF 添加透明度 – 步骤指南](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [使用 Aspose 为 PDF 添加透明度 – 完整 C# 指南](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 - [使用 Aspose.PDF for .NET 为 PDF 添加图像水印的完整指南](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

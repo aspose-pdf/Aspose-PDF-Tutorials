@@ -248,7 +248,6 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Ändra PDF-opacitet med Aspose.PDF – Komplett C#‑guide](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [Lägg till transparens i PDF med Aspose PDF i C# – Steg‑för‑steg‑guide](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Lägg till transparens i PDF med Aspose – Komplett C#‑guide](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

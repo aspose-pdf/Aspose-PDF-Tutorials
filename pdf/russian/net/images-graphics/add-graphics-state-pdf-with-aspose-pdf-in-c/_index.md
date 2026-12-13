@@ -193,7 +193,6 @@ if (!resourcesEditor.ContainsKey("ExtGState"))
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Добавить прозрачность в PDF с Aspose PDF в C# – пошаговое руководство](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Добавить прозрачность в PDF с помощью Aspose – полное руководство на C#](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 - [Как добавить штамп‑изображение в PDF с помощью Aspose.PDF для .NET: подробное руководство](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

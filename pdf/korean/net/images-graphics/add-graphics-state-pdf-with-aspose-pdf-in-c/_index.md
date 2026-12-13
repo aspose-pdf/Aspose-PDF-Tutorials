@@ -191,7 +191,6 @@ if (!resourcesEditor.ContainsKey("ExtGState"))
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 전체 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [C#에서 Aspose PDF로 PDF 투명도 추가 – 단계별 가이드](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Aspose를 사용한 PDF 투명도 추가 – 완전한 C# 가이드](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 - [Aspose.PDF for .NET를 사용하여 PDF에 이미지 스탬프 추가하기: 종합 가이드](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

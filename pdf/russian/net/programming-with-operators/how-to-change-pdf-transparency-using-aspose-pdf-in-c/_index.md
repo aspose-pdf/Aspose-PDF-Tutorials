@@ -290,7 +290,6 @@ class ChangePdfTransparency
 
 - [Изменить непрозрачность PDF с помощью Aspose.PDF – Полное руководство C#](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [Изменить непрозрачность PDF в C# – Полное руководство Aspose](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-in-c-complete-aspose-guide/)
-- [Добавить прозрачность в PDF с помощью Aspose – Полное руководство C#](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
