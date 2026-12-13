@@ -246,7 +246,6 @@ Klaar voor de volgende uitdaging? Probeer deze techniek te combineren met **Aspo
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [PDF‑opaciteit wijzigen met Aspose.PDF – Complete C#‑handleiding](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
-- [PDF‑opaciteit wijzigen in C# met Aspose.Pdf – stapsgewijze handleiding](/pdf/english/net/programming-with-pdf-pages/change-opacity-pdf-in-c-with-aspose-pdf-step-by-step-guide/)
 - [Hoe PDF‑transparantie te wijzigen in C# met Aspose.Pdf](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
