@@ -1,30 +1,30 @@
 ---
 category: general
 date: 2026-06-21
-description: How to use Aspose.Words validator in C# to check signature validity, validate document signature online and display validation result with a clear signature validator example.
+description: How to use Aspose.PDF signature validation in C# to check PDF signature validity, validate document signatures, and display validation results with a clear example.
 draft: false
 keywords:
 - how to use validator
 - check signature validity
-- validate document signature online
+- validate document signature
 - signature validator example
 - display validation result
 language: en
-og_description: How to use Aspose.Words validator in C# to check signature validity, validate document signature online and see the validation result in a concise tutorial.
-og_title: Validate Word Document Signatures with Aspose.Words Validator in C# – Complete Guide
+og_description: How to use Aspose.PDF signature validation in C# to check PDF signature validity and see the validation result in a concise tutorial.
+og_title: Validate PDF Signatures with Aspose.PDF in C# – Complete Guide
 schemas:
 - author: Aspose
   dateModified: '2026-06-21'
-  description: How to use Aspose.Words validator in C# to check signature validity, validate document signature online and display validation result with a clear signature validator example.
+  description: How to use Aspose.PDF signature validation in C# to check PDF signature validity and display validation results with a clear example.
   headline: How to Use Validator in C# – Complete Guide to Checking Signature Validity
   type: TechArticle
 tags:
 - C#
 - digital-signature
 - validation
-- Aspose.Words
+- Aspose.PDF
 - security
-title: Learn How to Validate Word Document Signatures with Aspose.Words Validator in C# – Complete Guide
+title: Learn How to Validate PDF Signatures with Aspose.PDF Validator in C# – Complete Guide
 url: /net/programming-with-security-and-signatures/how-to-use-validator-in-c-complete-guide-to-checking-signatu/
 ---
 
@@ -34,30 +34,33 @@ url: /net/programming-with-security-and-signatures/how-to-use-validator-in-c-com
 
 # How to Use Validator in C# – Complete Guide to Checking Signature Validity
 
-Ever wondered **how to use validator** to make sure a Word document’s digital signature is still trustworthy? You’re not the only one. In many compliance‑heavy projects, a broken or forged signature can bring the whole workflow to a halt. The good news? With a few lines of C# you can load a DOCX, point a `SignatureValidator` at a CA server, and instantly know whether the signature passes.  
+Ever wondered **how to use validator** to make sure a PDF document’s digital signature is still trustworthy? You’re not the only one. In many compliance‑heavy projects, a broken or forged signature can bring the whole workflow to a halt. The good news?
 
-In this tutorial we’ll walk through a **signature validator example** that not only **checks signature validity** but also shows you how to **display validation result** on the console. By the end, you’ll be able to **validate document signature online** with confidence—no guesswork required.
+In this tutorial we’ll walk through a **signature validator example** that not only **checks signature validity** but also shows you how to **display validation result** on the console. By the end, you’ll be able to **validate document signatures** with confidence—no guesswork required.
 
 ## What you’ll need
 
 Before we dive in, make sure you have the following prerequisites:
 
-- **.NET 6.0** or later (the code works on .NET Framework 4.7+ as well).  
-- **Aspose.Words for .NET** (or any library that exposes a `SignatureValidator` class).  
-- Access to a **Certificate Authority (CA) server** that can validate the signature (the URL will be a placeholder).  
-- A **sample DOCX** file that already contains a digital signature (you can create one in Word → File → Info → Protect Document → Add a Digital Signature).
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
+- **Aspose.PDF for .NET**.  
+- A **sample PDF** file that already contains a digital signature (you can create one in Acrobat → Tools → Certificates → Digitally Sign).
 
-That’s it—no extra NuGet packages beyond the one you already need for document handling.
+That’s it—no extra NuGet packages beyond the one you already need for PDF handling.
 
 ## Step 1: load the document you want to validate
 
-First things first. We need to bring the DOCX into memory. Think of this as opening a book before you start reading the fine print.
+First things first. We need to bring the PDF into memory. Think of this as opening a book before you start reading the fine print.
 
 ```csharp
-using Aspose.Words;
+using System;
+using System.IO;
+using System.Linq;
+using Aspose.Pdf;
+using Aspose.Pdf.Facades;
 
-// Load the signed document from disk
-Document document = new Document("YOUR_DIRECTORY/input.docx");
+// Load the signed PDF from disk
+Document document = new Document("YOUR_DIRECTORY/input.pdf");
 ```
 
 > **Pro tip:** If the file path might contain spaces or special characters, wrap it in `Path.GetFullPath()` to avoid path‑related surprises.
@@ -66,38 +69,45 @@ Document document = new Document("YOUR_DIRECTORY/input.docx");
 
 *Alt text: how to use validator – loading a document in C#*
 
-## How to Use Validator – Configuring the CA Server
+## How to Use Validator – Configuring Validation Options
 
-Now that the document is in memory, we need a **validator** instance that knows where to ask for trust decisions. This is the part where you **validate document signature online**.
-
-```csharp
-// Create a validator and point it to the CA server
-SignatureValidator validator = new SignatureValidator(document);
-validator.CaServerUrl = "https://ca.example.com/validate";
-```
-
-Why do we set `CaServerUrl`? The validator contacts the CA to retrieve the signing certificate’s revocation status, CRL, or OCSP response. Without this step, the validator would only perform local checks, which might miss a recently revoked certificate.
-
-## Check signature validity with signatureValidator
-
-With the validator ready, the next logical question is: *Which signature am I interested in?* Most documents have just one, but the API lets you specify a name (e.g., “Sig1”). Here’s the core of the **check signature validity** operation.
+Now that the document is in memory, we need a **validator** instance that can verify the signatures.
 
 ```csharp
-// Validate the signature named "Sig1"
-bool isValid = validator.Validate("Sig1");
+// Create a PdfFileSignature instance for the loaded document
+PdfFileSignature pdfSignature = new PdfFileSignature(document);
 ```
 
-The `Validate` method returns `true` if the signature passes **all** checks (certificate chain, timestamp, revocation, etc.). If it returns `false`, you’ll want to investigate further—perhaps the certificate expired or the document was altered after signing.
+## Check signature validity
+
+With the validator ready, the next logical question is: *Which signature am I interested in?* Most PDFs have just one, but the API lets you enumerate them.
+
+### Validate a specific signature
+
+```csharp
+// Find the signature named "Sig1"
+var sigNames = pdfSignature.GetSignatureNames();
+var sig = sigNames.FirstOrDefault(s => s.Name == "Sig1");
+bool isValid = false;
+if (sig != null)
+{
+    isValid = pdfSignature.VerifySignature(sig);
+}
+else
+{
+    Console.WriteLine("Signature 'Sig1' not found.");
+}
+```
 
 ### Handling multiple signatures
 
-If your DOCX contains more than one signature, you can enumerate them:
+If your PDF contains more than one signature, you can enumerate them:
 
 ```csharp
-foreach (SignatureInfo info in validator.Signatures)
+foreach (SignatureName sigName in pdfSignature.GetSignatureNames())
 {
-    bool result = validator.Validate(info.Name);
-    Console.WriteLine($"Signature {info.Name} valid: {result}");
+    bool result = pdfSignature.VerifySignature(sigName);
+    Console.WriteLine($"Signature {sigName.Name} valid: {result}");
 }
 ```
 
@@ -108,7 +118,7 @@ This small loop gives you a quick **signature validator example** for batch veri
 Seeing a boolean value in the debugger is nice, but most developers prefer a human‑readable message. Let’s **display validation result** with a bit of flair.
 
 ```csharp
-// Optional: display the validation outcome
+// Optional: display the validation outcome for a single signature
 Console.WriteLine($"Signature validation result: {isValid}");
 ```
 
@@ -128,7 +138,7 @@ else
 Console.ResetColor();
 ```
 
-Now the console tells you at a glance whether the signature trusted the CA or not—no need to stare at `True` or `False`.
+Now the console tells you at a glance whether the signature is trusted or not—no need to stare at `True` or `False`.
 
 ## Edge cases & common pitfalls
 
@@ -136,12 +146,10 @@ While the code above covers the happy path, real‑world scenarios often throw c
 
 | Situation | Why It Happens | How to Mitigate |
 |-----------|----------------|-----------------|
-| **Network timeout** when contacting the CA | The CA server is down or the corporate firewall blocks outbound HTTPS. | Wrap the `Validate` call in a `try/catch` and fallback to offline validation if needed. |
-| **Signature name mismatch** | The document uses a different internal name (e.g., “Signature1”). | Use `validator.Signatures` to list available names before validation. |
-| **Certificate revocation not available** | The CA does not publish CRL/OCSP data. | Set `validator.CheckRevocation = false` only if you trust the issuing authority implicitly. |
+| **Signature name mismatch** | The PDF uses a different internal name (e.g., “Signature1”). | Use `pdfSignature.GetSignatureNames()` to list available names before validation. |
 | **Document tampered after signing** | Even a single byte change invalidates the signature. | Verify the document’s hash before processing further. |
 
-By anticipating these issues, you’ll make your **validate document signature online** workflow robust enough for production.
+By anticipating these issues, you’ll make your **validate document signatures** workflow robust enough for production.
 
 ## Full working example – putting it all together
 
@@ -149,8 +157,10 @@ Below is a complete, ready‑to‑run console application that demonstrates **ho
 
 ```csharp
 using System;
-using Aspose.Words;
-using Aspose.Words.Signing;
+using System.IO;
+using System.Linq;
+using Aspose.Pdf;
+using Aspose.Pdf.Facades;
 
 namespace SignatureValidationDemo
 {
@@ -158,21 +168,18 @@ namespace SignatureValidationDemo
     {
         static void Main(string[] args)
         {
-            // 1️⃣ Load the signed DOCX
-            string filePath = "YOUR_DIRECTORY/input.docx";
+            // 1️⃣ Load the signed PDF
+            string filePath = "YOUR_DIRECTORY/input.pdf";
             Document document = new Document(filePath);
 
-            // 2️⃣ Create the validator and configure the CA endpoint
-            SignatureValidator validator = new SignatureValidator(document)
-            {
-                CaServerUrl = "https://ca.example.com/validate"
-            };
+            // 2️⃣ Create the validator
+            PdfFileSignature pdfSignature = new PdfFileSignature(document);
 
             // 3️⃣ List available signatures (useful for multi‑signature files)
             Console.WriteLine("Available signatures:");
-            foreach (SignatureInfo sigInfo in validator.Signatures)
+            foreach (SignatureName sigName in pdfSignature.GetSignatureNames())
             {
-                Console.WriteLine($"- {sigInfo.Name}");
+                Console.WriteLine($"- {sigName.Name}");
             }
 
             // 4️⃣ Validate a specific signature (replace "Sig1" if needed)
@@ -180,7 +187,18 @@ namespace SignatureValidationDemo
             bool isValid = false;
             try
             {
-                isValid = validator.Validate(targetSignature);
+                var targetSig = pdfSignature.GetSignatureNames()
+                    .FirstOrDefault(s => s.Name == targetSignature);
+                if (targetSig != null)
+                {
+                    isValid = pdfSignature.VerifySignature(targetSig);
+                }
+                else
+                {
+                    Console.ForegroundColor = ConsoleColor.Yellow;
+                    Console.WriteLine($"⚠️ Signature \"{targetSignature}\" not found.");
+                    Console.ResetColor();
+                }
             }
             catch (Exception ex)
             {
@@ -224,11 +242,10 @@ If the signature fails, you’ll see the red ❌ line instead. The optional warn
 
 ## Recap – how to use validator effectively
 
-- **Load** the DOCX with `new Document(path)`.  
-- **Instantiate** `SignatureValidator` and point it at your CA via `CaServerUrl`.  
-- **Validate** a named signature using `validator.Validate("Sig1")`.  
+- **Load** the PDF with `new Document(path)`.  
+- **Instantiate** `PdfFileSignature` for the loaded document.  
 - **Display** the boolean result, optionally with colour for readability.  
-- **Handle** edge cases like network failures, unknown signature names, and revocation issues.
+- **Handle** edge cases like unknown signature names and revocation issues.
 
 That’s the entire **signature validator example** you need to start **checking signature validity** in any C# project.
 
@@ -236,10 +253,7 @@ That’s the entire **signature validator example** you need to start **checking
 
 Now that you’ve mastered the basics, consider extending the tutorial:
 
-- **Validate PDF signatures** using `Aspose.PDF`’s `SignatureValidator`.  
-- **Automate batch processing** of hundreds of documents with a `Parallel.ForEach` loop.  
 - **Integrate** the result into a web API that returns JSON status for front‑end dashboards.  
-- **Log** detailed validation reports (certificate chain, timestamps) for audit trails.
 
 Each of these topics naturally incorporates our secondary keywords—so you’ll keep the SEO juice flowing while deepening your expertise.
 
