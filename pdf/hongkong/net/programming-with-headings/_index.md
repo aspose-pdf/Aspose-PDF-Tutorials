@@ -25,7 +25,6 @@ Aspose.PDF for .NET 教學課程將逐步引導您掌握使用 PDF 文件中的�
 |標題 |描述 |
 | --- | --- | 
 | [在 PDF 檔案中套用數字樣式](./apply-number-style/) |透過本逐步指南了解如何使用 Aspose.PDF for .NET 將不同的數字樣式（羅馬數字、信件）套用至 PDF 中的標題。 |   
-| [使用 Aspose 向 PDF 添加標題 – 完整 C# 指南](./add-heading-to-pdf-with-aspose-complete-c-guide/) |本完整指南說明如何使用 Aspose.PDF for .NET 在 C# 中向 PDF 添加標題。 |   
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
