@@ -51,7 +51,6 @@ Aspose.PDF for .NET 的“图像编程”教程将指导您完成操作和管理
 | [将图像存储在 XImage 集合中](./store-image-in-ximage-collection/) 通过本完整的分步指南了解如何使用 Aspose.PDF for .NET 将图像存储在 XImage 集合中。|  
 | [创建空白 PDF 页面 – 添加、裁剪和调整图像的完整指南](./create-blank-pdf-page-full-guide-to-adding-cropping-resizing/) 学习如何使用 Aspose.PDF for .NET 创建空白 PDF 页面，并添加、裁剪和调整图像，完整分步指南。|  
 | [使用 Aspose.PDF 在 PDF 中裁剪图像 – 完整指南](./crop-image-in-pdf-with-aspose-pdf-complete-guide/) 学习如何使用 Aspose.PDF for .NET 在 PDF 文档中裁剪图像的完整步骤和代码示例。|  
-| [创建 PDF 图像描述的 AI 副驾驶 - 步骤指南](./create-ai-copilot-for-pdf-image-description-step-by-step-gui/) | 学习如何使用 Aspose.PDF for .NET 创建 AI 副驾驶，为 PDF 中的图像生成自动描述。|  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
