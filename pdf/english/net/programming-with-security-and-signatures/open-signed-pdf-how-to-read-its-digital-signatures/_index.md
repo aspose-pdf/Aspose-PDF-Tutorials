@@ -36,8 +36,8 @@ In this tutorial we’ll crack open a signed PDF, pull out every signature field
 
 Before we dive in, make sure you have:
 
-- **.NET 6.0** or later (the example works on .NET Framework 4.6+ as well)
-- **Aspose.Pdf for .NET** NuGet package (`Install-Package Aspose.Pdf`)
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
+- **Aspose.Pdf for .NET** NuGet package (`Install-Package Aspose.PDF`)
 - A PDF file that contains at least one digital signature (e.g., `signed.pdf`)
 
 No additional SDKs or external tools are required—Aspose.Pdf handles everything under the hood.
@@ -48,8 +48,8 @@ To start, create a new console app (or add the code to an existing project). The
 
 ```csharp
 using System;
-using Aspose.Pdf;          // Core PDF classes
-using Aspose.Pdf.Forms;   // Signature‑related extensions
+using Aspose.Pdf;
+using Aspose.Pdf.Facades;
 ```
 
 > **Pro tip:** If you’re using Visual Studio, right‑click the project → *Manage NuGet Packages* → search for **Aspose.Pdf** and install it. The library is fully managed, so you won’t have to wrestle with native DLLs.
@@ -67,33 +67,51 @@ using (var pdfDocument = new Document("YOUR_DIRECTORY/signed.pdf"))
 
 > **Why this matters:** By wrapping the `Document` in a `using` block we guarantee deterministic disposal. This prevents file‑locking issues that can crop up when you later try to move or delete the PDF on Windows.
 
-## Step 3: Retrieve All Signature Field Names
+## Step 3: Retrieve All Signature Names
 
-Aspose.Pdf exposes the `GetSignatureNames()` extension method, which returns an `IEnumerable<string>` containing every signature field identifier present in the document.
+Aspose.Pdf provides the `PdfFileSignature` class, which can enumerate every digital signature present in a document via its `GetSignatureNames()` method.
 
 ```csharp
-    // Step 3: Retrieve the collection of signature field names
-    var signatureNames = pdfDocument.GetSignatureNames(); // IEnumerable<string>
+    // Step 3: Retrieve the collection of signature names using PdfFileSignature
+    var pdfSignature = new PdfFileSignature(pdfDocument);
+    var signatureNames = pdfSignature.GetSignatureNames(); // IList<SignatureName>
 ```
 
 If the PDF has no signatures, `signatureNames` will be empty—no exception is thrown. This makes the method safe for **checking PDF for signatures** in batch jobs.
 
-## Step 4: Output the Signatures to the Console
+## Step 4: Output the Signatures and Basic Details
 
-Now we simply iterate over the collection and print each name. This is the quickest way to **read PDF signatures** for debugging or logging purposes.
+Now we iterate over the collection, printing each signature’s name, signer, and signing date. The `SignatureName` object is passed back to the `PdfFileSignature` instance to obtain the additional information.
 
 ```csharp
-    // Step 4: Output each signature name to the console
-    foreach (var name in signatureNames)
-        Console.WriteLine(name);
+    // Step 4: Output each signature name and basic details to the console
+    if (signatureNames == null || signatureNames.Count == 0)
+    {
+        Console.WriteLine("No digital signatures found in the PDF.");
+    }
+    else
+    {
+        Console.WriteLine("Digital signatures detected:");
+        foreach (var sigName in signatureNames)
+        {
+            Console.WriteLine($"- Name: {sigName.Name}");
+            Console.WriteLine($"  Signer: {pdfSignature.GetSignerName(sigName)}");
+            Console.WriteLine($"  Signed on: {pdfSignature.GetDateTime(sigName)}");
+        }
+    }
 }
 ```
 
 Running the program against a PDF that contains two signatures might produce:
 
 ```
-Signature1
-Signature2
+Digital signatures detected:
+- Name: Signature1
+  Signer: John Doe
+  Signed on: 3/12/2024 10:15:00 AM
+- Name: Signature2
+  Signer: Jane Smith
+  Signed on: 3/13/2024 2:45:00 PM
 ```
 
 If the output is blank, you’ve just learned that the file **does not contain any digital signatures**, which is valuable information in itself.
@@ -105,7 +123,7 @@ Putting all the pieces together, here’s the complete program you can copy‑pa
 ```csharp
 using System;
 using Aspose.Pdf;
-using Aspose.Pdf.Forms;
+using Aspose.Pdf.Facades;
 
 class Program
 {
@@ -117,20 +135,27 @@ class Program
         // Open the PDF document
         using (var pdfDocument = new Document(pdfPath))
         {
-            // Get all signature field names
-            var signatureNames = pdfDocument.GetSignatureNames();
+            // Create a PdfFileSignature helper
+            var pdfSignature = new PdfFileSignature(pdfDocument);
+
+            // Get all signature names
+            var signatureNames = pdfSignature.GetSignatureNames();
 
             // If there are none, let the user know
-            if (signatureNames == null || !signatureNames.GetEnumerator().MoveNext())
+            if (signatureNames == null || signatureNames.Count == 0)
             {
                 Console.WriteLine("No digital signatures found in the PDF.");
                 return;
             }
 
-            // List each signature name
+            // List each signature with basic details
             Console.WriteLine("Digital signatures detected:");
-            foreach (var name in signatureNames)
-                Console.WriteLine($"- {name}");
+            foreach (var sigName in signatureNames)
+            {
+                Console.WriteLine($"- Name: {sigName.Name}");
+                Console.WriteLine($"  Signer: {pdfSignature.GetSignerName(sigName)}");
+                Console.WriteLine($"  Signed on: {pdfSignature.GetDateTime(sigName)}");
+            }
         }
     }
 }
@@ -140,8 +165,12 @@ class Program
 
 ```
 Digital signatures detected:
-- Signature1
-- Signature2
+- Name: Signature1
+  Signer: John Doe
+  Signed on: 3/12/2024 10:15:00 AM
+- Name: Signature2
+  Signer: Jane Smith
+  Signed on: 3/13/2024 2:45:00 PM
 ```
 
 Or, if the file is unsigned:
@@ -157,24 +186,23 @@ No digital signatures found in the PDF.
 Aspose.Pdf lets you supply a password when opening the document:
 
 ```csharp
-var pdfDocument = new Document(pdfPath, new LoadOptions { Password = "mySecretPwd" });
+var pdfDocument = new Document(pdfPath, "mySecretPwd");
 ```
 
 Add this line inside the `using` block and you’ll still be able to **get PDF signatures**.
 
-### 2. Need more than just the field name?
+### 2. Need more than just the basic details?
 
-Each signature field can be cast to a `SignatureField` object, giving you access to signer info, signing time, and certificate details:
+`PdfFileSignature` also provides methods such as `GetReason`, `GetLocation`, `GetContactInfo`, and `TryExtractCertificate` for deeper inspection of each signature.
 
 ```csharp
-foreach (var name in signatureNames)
+foreach (var sigName in signatureNames)
 {
-    var field = pdfDocument.Form[name] as SignatureField;
-    if (field != null)
+    Console.WriteLine($"Reason: {pdfSignature.GetReason(sigName)}");
+    Console.WriteLine($"Location: {pdfSignature.GetLocation(sigName)}");
+    if (pdfSignature.TryExtractCertificate(sigName, out var cert))
     {
-        Console.WriteLine($"Name: {name}");
-        Console.WriteLine($"Signer: {field.SignerName}");
-        Console.WriteLine($"Signed on: {field.SignatureDate}");
+        Console.WriteLine($"Certificate Subject: {cert.Subject}");
     }
 }
 ```
@@ -185,8 +213,8 @@ When processing thousands of PDFs, consider reusing a single `Aspose.Pdf` instan
 
 ## Pro Tips for Robust Signature Checks
 
-- **Validate the certificate chain** – after retrieving a `SignatureField`, call `field.ValidateSignature()` to ensure the signature is cryptographically sound.
-- **Log timestamps** – many compliance regimes require the exact signing time. Store `field.SignatureDate` in UTC to avoid timezone confusion.
+- **Validate the signature** – call `pdfSignature.TryVerifySignature(sigName, out var result)` and inspect `result.IsCompromised` to ensure the signature is cryptographically sound.
+- **Log timestamps** – many compliance regimes require the exact signing time. Store `pdfSignature.GetDateTime(sigName)` in UTC to avoid timezone confusion.
 - **Beware of incremental updates** – PDFs can be signed multiple times. The `GetSignatureNames()` method returns *all* signature fields, regardless of order, so you can decide whether to inspect the latest one only.
 
 ## Summary
@@ -194,8 +222,8 @@ When processing thousands of PDFs, consider reusing a single `Aspose.Pdf` instan
 We’ve walked through a concise, production‑ready method to **open signed PDF** files, **check PDF for signatures**, **read PDF signatures**, and **get PDF signatures** using Aspose.Pdf for .NET. The key takeaways:
 
 1. Load the document inside a `using` block.
-2. Call `GetSignatureNames()` to fetch every signature field.
-3. Iterate and display (or further process) each name.
+2. Use `PdfFileSignature` to enumerate signature names.
+3. Retrieve signer, date, and other details via the same helper.
 4. Extend the logic for password‑protected files, detailed signer data, or batch processing.
 
 Now you can embed this logic into any C# backend—whether it’s a document‑management system, an e‑signature verification service, or a simple utility script.
@@ -204,8 +232,8 @@ Now you can embed this logic into any C# backend—whether it’s a document‑m
 
 ### Next Steps
 
-- **Validate signatures**: explore `SignatureField.ValidateSignature()` to ensure authenticity.
-- **Extract signer certificates**: use `field.Certificate` for deeper PKI analysis.
+- **Validate signatures**: explore `PdfFileSignature.TryVerifySignature` to ensure authenticity.
+- **Extract signer certificates**: use `TryExtractCertificate` for deeper PKI analysis.
 - **Combine with PDF manipulation**: merge, split, or redact PDFs after confirming signatures.
 
 Feel free to experiment, adapt the code to your own workflow, and share any pitfalls you encounter. Happy coding, and may your PDFs always stay securely signed!  
