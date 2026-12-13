@@ -45,7 +45,6 @@
 | [ข้อความในส่วนหัวของไฟล์ PDF](./text-in-header/) | เรียนรู้การเพิ่มส่วนหัวข้อความในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET ด้วยบทช่วยสอนทีละขั้นตอนนี้ ปรับปรุงเอกสารของคุณอย่างมีประสิทธิภาพและมีประสิทธิผล |  
 | [ลายน้ำความลับ PDF ด้วย Aspose: เพิ่มแสตมป์ข้อความในหน้าแรก](./confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f/) | เรียนรู้วิธีเพิ่มแสตมป์ข้อความลายน้ำความลับลงในหน้าแรกของไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET |
 - [บทช่วยสอนบาเตส: เพิ่มหมายเลขบาเตสลงใน PDF ด้วย C#](./bates-numbering-tutorial-add-bates-numbers-to-pdfs-with-c/) เรียนรู้วิธีเพิ่มหมายเลขบาเตสลงในไฟล์ PDF ด้วย C# โดยใช้ Aspose.PDF สำหรับ .NET ด้วยขั้นตอนที่ชัดเจน
-| [วิธีบันทึก PDF — เพิ่มหมายเลข Bates ด้วย Aspose.PDF](./how-to-save-pdf-add-bates-numbering-with-aspose-pdf/) | เรียนรู้วิธีเพิ่มหมายเลข Bates ลงในไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET ผ่านคู่มือขั้นตอนที่ชัดเจน |
 | [เพิ่มแสตมป์ลงใน PDF – ใช้ลายน้ำ PDF บนหน้าแรก](./add-stamp-to-pdf-apply-watermark-pdf-on-first-page/) | เรียนรู้วิธีเพิ่มแสตมป์และลายน้ำบนหน้าแรกของไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET อย่างง่ายดาย |  
 | [เพิ่มหมายเลขบาเตสในไฟล์ PDF – คู่มือ C# ฉบับสมบูรณ์](./add-bates-numbering-pdf-complete-c-guide/) | เรียนรู้วิธีเพิ่มหมายเลขบาเตสใน PDF ด้วย Aspose.PDF สำหรับ .NET ด้วยคู่มือขั้นตอนเต็มรูปแบบสำหรับ C# |
 | [วิธีเพิ่มแสตมป์ลงใน PDF ด้วย Aspose.Pdf – คู่มือทีละขั้นตอน](./how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/) | เรียนรู้วิธีเพิ่มแสตมป์ลงในไฟล์ PDF ด้วย Aspote.Pdf สำหรับ .NET
