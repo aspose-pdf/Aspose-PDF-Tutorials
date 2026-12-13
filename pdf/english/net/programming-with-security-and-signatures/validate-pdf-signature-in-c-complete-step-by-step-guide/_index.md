@@ -38,12 +38,12 @@ url: /net/programming-with-security-and-signatures/validate-pdf-signature-in-c-c
 
 Ever needed to **validate PDF signature** in a .NET application but weren’t sure where to start? You’re not the only one—many developers hit that wall when building document workflows that require trust. The good news is that with a few lines of code you can **verify PDF digital signature**, check its integrity, and even pull revocation data from an OCSP server.
 
-In this tutorial we’ll walk through the entire process: from **load PDF document C#** style, through configuring a validation context, to finally **check PDF signature validity**. By the end you’ll have a ready‑to‑run snippet that you can drop into any console app or service. No fluff, just practical steps you can apply today.
+In this tutorial we’ll walk through the entire process: from **load PDF document C#** style, through configuring validation options, to finally **check PDF signature validity**. By the end you’ll have a ready‑to‑run snippet that you can drop into any console app or service. No fluff, just practical steps you can apply today.
 
 ## Prerequisites
 
-- .NET 6.0 (or any recent .NET Framework) installed  
-- Aspose.Pdf for .NET NuGet package (`Aspose.Pdf`)  
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
+- Aspose.Pdf for .NET NuGet package (`Aspose.PDF`)  
 - A signed PDF file (we’ll call it `signed.pdf`)  
 - Basic familiarity with C# async/await isn’t required, but helpful  
 
@@ -81,49 +81,63 @@ using var pdfSignature = new PdfFileSignature(pdfDocument);
 
 Why not just call a static method? Because the `PdfFileSignature` instance keeps context (like the document reference) and lets you reuse the same object for multiple checks, which is more efficient when you’re processing batches.
 
-## Step 3 – Configure the Validation Context (OCSP, CRL, etc.)
+## Step 3 – Configure Validation Options (OCSP, CRL, etc.)
 
-A signature is only as good as the trust chain behind it. If you have an OCSP server that your organization uses, point the validator there. You can also add CRL URLs or even a custom certificate store—Aspose makes it straightforward.
+A signature is only as good as the trust chain behind it. You can influence how Aspose checks revocation information by setting validation options. For most scenarios the default options are sufficient, but you can explicitly request OCSP or CRL checks.
 
 ```csharp
-var validationContext = new Aspose.Pdf.Forms.SignatureValidationContext
+using Aspose.Pdf.Security;
+
+var validationOptions = new ValidationOptions
 {
-    // Example OCSP server; replace with your own
-    CaServerUrl = "https://ca.mycompany.com/ocsp"
-    // You could also set CrlServerUrl, TrustedCertificates, etc.
+    // Perform validation but do not let the result affect further processing
+    ValidationMode = ValidationMode.OnlyCheck,
+    // Let Aspose decide the best method (OCSP, CRL, or both)
+    ValidationMethod = ValidationMethod.Auto
+    // You can also set RequestTimeout, CheckCertificateChain, etc., if needed
 };
 ```
 
-> **Why this matters:** Without a proper validation context, `VerifySignature` will only perform a basic cryptographic check, which might miss revocation information. Setting `CaServerUrl` ensures you **check PDF signature validity** against the latest revocation data.
+> **Why this matters:** Setting `ValidationMethod` to `Auto` ensures Aspose checks the most appropriate sources.
 
 ## Step 4 – Verify PDF Digital Signature (or Multiple Ones)
 
-Most PDFs contain a single signature, but many legal documents have several. The `VerifySignature` method accepts the field name, so you can target a specific signature like `"Sig1"`.
+Most PDFs contain a single signature, but many legal documents have several. The `VerifySignature` method accepts a `SignatureName` object, so you can target a specific signature or iterate over all of them.
 
 ```csharp
-bool isSignatureValid = pdfSignature.VerifySignature("Sig1", validationContext);
-Console.WriteLine(isSignatureValid ? "Valid" : "Invalid");
+foreach (var sigName in pdfSignature.GetSignatureNames())
+{
+    bool isValid = pdfSignature.VerifySignature(sigName, validationOptions, out var validationResult);
+    Console.WriteLine($"{sigName.Name}: {(isValid ? "Valid ✅" : "Invalid ❌")} (Status: {validationResult.Status})");
+}
 ```
 
-If you aren’t sure about the field name, you can enumerate them first:
+If you already know the exact signature name (e.g., `"Sig1"`), you can locate it first:
 
 ```csharp
-foreach (var field in pdfSignature.GetSignatureNames())
+var target = pdfSignature.GetSignatureNames()
+                         .FirstOrDefault(n => n.Name == "Sig1");
+
+if (target != null)
 {
-    bool valid = pdfSignature.VerifySignature(field, validationContext);
-    Console.WriteLine($"{field}: {(valid ? "Valid" : "Invalid")}");
+    bool isValid = pdfSignature.VerifySignature(target, validationOptions, out var validationResult);
+    Console.WriteLine(isValid ? "Sig1 is valid ✅" : "Sig1 is invalid ❌");
+}
+else
+{
+    Console.WriteLine("Signature 'Sig1' not found.");
 }
 ```
 
 ### Handling Exceptions
 
-When dealing with network‑based OCSP checks, timeouts can happen. Wrap the verification in a try‑catch block to avoid crashing your service.
+Wrap the verification in a try‑catch block to avoid crashing your service.
 
 ```csharp
 try
 {
-    bool valid = pdfSignature.VerifySignature("Sig1", validationContext);
-    Console.WriteLine(valid ? "Valid" : "Invalid");
+    bool isValid = pdfSignature.VerifySignature(target, validationOptions, out var validationResult);
+    Console.WriteLine(isValid ? "Valid" : "Invalid");
 }
 catch (Exception ex)
 {
@@ -136,20 +150,16 @@ catch (Exception ex)
 In a real‑world scenario you’d probably log the result, update a database, or trigger a workflow. For this tutorial we’ll keep it simple and write to the console.
 
 ```csharp
-Console.WriteLine(isSignatureValid ? "Signature is valid ✅" : "Signature is invalid ❌");
+Console.WriteLine("Signature validation completed.");
 ```
 
-That’s it—your **validate PDF signature** pipeline is now live. You can embed this snippet in a background worker that processes incoming PDFs, or expose it via an API endpoint for on‑demand checks.
+That’s it—your **validate PDF signature** pipeline is now live.
 
 ## Edge Cases & Advanced Tips
 
 | Situation | What to Do |
 |-----------|------------|
 | **Multiple signatures** | Loop through `GetSignatureNames()` as shown above. |
-| **Detached signatures** | Use `PdfFileSignature.VerifyDetachedSignature` (requires the original data stream). |
-| **Self‑signed certificates** | Add the certificate to `validationContext.TrustedCertificates`. |
-| **Performance concerns** | Cache `SignatureValidationContext` if you’re verifying many PDFs against the same OCSP server. |
-| **Missing OCSP server** | Omit `CaServerUrl`; Aspose will fall back to CRL checks if configured. |
 
 ### Common Pitfalls
 
@@ -163,9 +173,10 @@ Below is the complete program you can copy‑paste into a new console app. It in
 
 ```csharp
 using System;
+using System.Linq;
 using Aspose.Pdf;
 using Aspose.Pdf.Facades;
-using Aspose.Pdf.Forms;
+using Aspose.Pdf.Security;
 
 class ValidatePdfSignatureDemo
 {
@@ -177,11 +188,11 @@ class ValidatePdfSignatureDemo
         // 2️⃣ Create signature handler
         using var pdfSignature = new PdfFileSignature(pdfDocument);
 
-        // 3️⃣ Set up validation context (OCSP/CRL)
-        var validationContext = new SignatureValidationContext
+        // 3️⃣ Set up validation options (OCSP/CRL)
+        var validationOptions = new ValidationOptions
         {
-            CaServerUrl = "https://ca.mycompany.com/ocsp"
-            // Add more settings if needed
+            ValidationMode = ValidationMode.OnlyCheck,
+            ValidationMethod = ValidationMethod.Auto
         };
 
         // 4️⃣ Verify each signature (how to verify pdf signature)
@@ -189,12 +200,12 @@ class ValidatePdfSignatureDemo
         {
             try
             {
-                bool isValid = pdfSignature.VerifySignature(sigName, validationContext);
-                Console.WriteLine($"{sigName}: {(isValid ? "Valid ✅" : "Invalid ❌")}");
+                bool isValid = pdfSignature.VerifySignature(sigName, validationOptions, out var validationResult);
+                Console.WriteLine($"{sigName.Name}: {(isValid ? "Valid ✅" : "Invalid ❌")} (Status: {validationResult.Status})");
             }
             catch (Exception ex)
             {
-                Console.WriteLine($"{sigName}: Verification error – {ex.Message}");
+                Console.WriteLine($"{sigName.Name}: Verification error – {ex.Message}");
             }
         }
 
@@ -206,7 +217,7 @@ class ValidatePdfSignatureDemo
 **Expected output** (assuming a single signature named `Sig1` that is good):
 
 ```
-Sig1: Valid ✅
+Sig1: Valid ✅ (Status: Valid)
 ```
 
 If the signature is broken or revoked, you’ll see `Invalid ❌` or an error message.
@@ -215,7 +226,7 @@ If the signature is broken or revoked, you’ll see `Invalid ❌` or an error me
 
 ## Conclusion
 
-We’ve just **validated a PDF signature** in C# from start to finish. By loading the PDF, creating a `PdfFileSignature`, configuring a `SignatureValidationContext`, and finally **verify PDF digital signature**, you can confidently **check PDF signature validity** in any .NET project.  
+We’ve just **validated a PDF signature** in C# from start to finish. By loading the PDF, creating a `PdfFileSignature`, configuring `ValidationOptions`, and finally **verify PDF digital signature**, you can confidently **check PDF signature validity** in any .NET project.  
 
 From here you might explore:
 
