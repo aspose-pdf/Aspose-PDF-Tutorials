@@ -32,7 +32,6 @@
 | [Добавить прямоугольник в PDF с Aspose.Pdf – Полное руководство C#](./add-rectangle-pdf-with-aspose-pdf-complete-c-guide/) | Подробное руководство по добавлению прямоугольника в PDF с помощью Aspose.PDF для .NET на C#. |
 | [Создать пустой PDF-словарь в C# с Aspose.Pdf](./create-empty-pdf-dictionary-in-c-with-aspose-pdf/) | Узнайте, как создать пустой словарь PDF в C# с помощью Aspose.Pdf. |  
 | [Как создать пустое графическое состояние в PDF с помощью C#](./how-to-create-empty-graphics-state-in-a-pdf-with-c/) | Узнайте, как создать пустое графическое состояние в PDF с использованием Aspose.PDF для .NET и C#. |
-| [Как изменить прозрачность PDF с помощью Aspose.Pdf в C#](./how-to-change-pdf-transparency-using-aspose-pdf-in-c/) | Узнайте, как изменить прозрачность элементов PDF с помощью Aspose.Pdf для .NET в C#. |  
 | [Как добавить графическое состояние PDF с помощью Aspose.PDF в C#](./how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/) | Узнайте, как добавить графическое состояние в PDF с помощью Aspose.PDF для .NET на C#. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}

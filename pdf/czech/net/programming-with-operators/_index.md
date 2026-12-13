@@ -31,7 +31,6 @@ Výukové programy „Programování s operátory“ v Aspose.PDF pro .NET vás 
 | [Přidání obdélníku do PDF s Aspose.Pdf – Kompletní průvodce C#](./add-rectangle-pdf-with-aspose-pdf-complete-c-guide/) | Naučte se, jak pomocí Aspose.PDF přidat obdélník do PDF souboru v jazyce C#. |  
 | [Vytvořit prázdný PDF slovník v C# pomocí Aspose.Pdf](./create-empty-pdf-dictionary-in-c-with-aspose-pdf/) | Naučte se, jak vytvořit prázdný PDF slovník v C# pomocí Aspose.Pdf. |  
 | [Jak vytvořit prázdný grafický stav v PDF pomocí C#](./how-to-create-empty-graphics-state-in-a-pdf-with-c/) | Naučte se, jak pomocí Aspose.PDF pro .NET vytvořit prázdný grafický stav v PDF pomocí C#. |  
-| [Jak změnit průhlednost PDF pomocí Aspose.Pdf v C#](./how-to-change-pdf-transparency-using-aspose-pdf-in-c/) | Naučte se, jak upravit průhlednost objektů v PDF pomocí Aspose.PDF pro .NET v jazyce C#. |  
 | [Jak přidat stav grafiky PDF pomocí Aspose.PDF v C#](./how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/) | Naučte se, jak přidat stav grafiky do PDF pomocí Aspose.PDF v C#. |  
 | [Jak vytvořit vlastní grafický stav v PDF pomocí Aspose.Pdf](./how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/) | Naučte se, jak pomocí Aspose.PDF vytvořit vlastní grafický stav v PDF dokumentu. |  
 

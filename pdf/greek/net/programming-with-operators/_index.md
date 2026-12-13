@@ -31,7 +31,6 @@
 | [Προσθήκη ορθογωνίου PDF με Aspose.Pdf – Πλήρης οδηγός C#](./add-rectangle-pdf-with-aspose-pdf-complete-c-guide/) | Οδηγός βήμα προς βήμα για την προσθήκη ορθογωνίου σε PDF με Aspose.PDF για .NET σε C#. |  
 | [Δημιουργία κενής λεξικού PDF σε C# με Aspose.Pdf](./create-empty-pdf-dictionary-in-c-with-aspose-pdf/) | Μάθετε πώς να δημιουργήσετε ένα κενό λεξικό PDF σε C# χρησιμοποιώντας το Aspose.Pdf. |  
 | [Πώς να δημιουργήσετε κενή κατάσταση γραφικών σε PDF με C#](./how-to-create-empty-graphics-state-in-a-pdf-with-c/) | Μάθετε πώς να δημιουργήσετε μια κενή κατάσταση γραφικών σε PDF χρησιμοποιώντας C# και Aspose.PDF. |
-| [Πώς να αλλάξετε τη διαφάνεια PDF χρησιμοποιώντας Aspose.Pdf σε C#](./how-to-change-pdf-transparency-using-aspose-pdf-in-c/) | Μάθετε πώς να ρυθμίσετε τη διαφάνεια σε έγγραφα PDF με Aspose.Pdf για .NET σε C#. |  
 | [Πώς να προσθέσετε κατάσταση γραφικών PDF χρησιμοποιώντας Aspose.PDF σε C#](./how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/) | Μάθετε πώς να προσθέσετε κατάσταση γραφικών σε PDF με Aspose.PDF για .NET σε C#. |
 | [Πώς να δημιουργήσετε προσαρμοσμένη κατάσταση γραφικών σε PDF χρησιμοποιώντας το Aspose.Pdf](./how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/) | Οδηγός για τη δημιουργία προσαρμοσμένης κατάστασης γραφικών σε PDF με Aspose.Pdf. |
 

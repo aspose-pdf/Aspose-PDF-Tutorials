@@ -32,7 +32,6 @@ De tutorials "Programmeren met operatoren" van Aspose.PDF voor .NET begeleiden u
 | [Rechthoek toevoegen aan PDF met Aspose.Pdf – Complete C#-gids](./add-rectangle-pdf-with-aspose-pdf-complete-c-guide/) | Leer hoe u een rechthoek toevoegt aan een PDF-bestand met Aspose.Pdf in C# met deze volledige stap‑voor‑stap gids. |  
 | [Lege PDF-dictionary maken in C# met Aspose.Pdf](./create-empty-pdf-dictionary-in-c-with-aspose-pdf/) | Leer hoe u een lege PDF-dictionary maakt met Aspose.Pdf in C#. |  
 | [Lege grafische status maken in een PDF met C#](./how-to-create-empty-graphics-state-in-a-pdf-with-c/) | Leer hoe u een lege grafische status maakt in een PDF met C#. |  
-| [Hoe PDF-transparantie te wijzigen met Aspose.Pdf in C#](./how-to-change-pdf-transparency-using-aspose-pdf-in-c/) | Leer hoe u de transparantie van PDF‑objecten aanpast met Aspose.PDF voor .NET in C#. |
 | [Hoe graphics state PDF toe te voegen met Aspose.PDF in C#](./how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/) | Leer hoe u een graphics state PDF toevoegt met Aspose.PDF in C#. |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}

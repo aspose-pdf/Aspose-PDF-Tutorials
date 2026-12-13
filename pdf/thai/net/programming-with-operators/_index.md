@@ -32,7 +32,6 @@
 - [เพิ่มสี่เหลี่ยม PDF ด้วย Aspose.Pdf – คู่มือ C# ฉบับสมบูรณ์](./add-rectangle-pdf-with-aspose-pdf-complete-c-guide/) | เรียนรู้วิธีเพิ่มสี่เหลี่ยมลงในไฟล์ PDF ด้วย Aspose.Pdf สำหรับ .NET ด้วยตัวอย่างโค้ด C# อย่างละเอียด  
 - [สร้างพจนานุกรม PDF ว่างใน C# ด้วย Aspose.PDF](./create-empty-pdf-dictionary-in-c-with-aspose-pdf/) | สร้างพจนานุกรม PDF ว่างใน C# ด้วย Aspose.PDF
 - [วิธีสร้างสถานะกราฟิกว่างใน PDF ด้วย C#](./how-to-create-empty-graphics-state-in-a-pdf-with-c/) | เรียนรู้วิธีสร้างสถานะกราฟิกเปล่าใน PDF ด้วย C#
-- [วิธีเปลี่ยนความโปร่งใสของ PDF ด้วย Aspose.Pdf ใน C#](./how-to-change-pdf-transparency-using-aspose-pdf-in-c/) | เรียนรู้วิธีปรับความโปร่งใสของวัตถุในไฟล์ PDF ด้วย Aspose.Pdf สำหรับ .NET ในภาษา C#
 - [วิธีเพิ่ม Graphics State PDF ด้วย Aspose.PDF ใน C#](./how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/) | เรียนรู้วิธีการเพิ่มกราฟิกสเตตใน PDF ด้วย Aspose.PDF สำหรับ .NET ด้วยภาษา C#
 
 {{< /blocks/products/pf/tutorial-page-section >}}
