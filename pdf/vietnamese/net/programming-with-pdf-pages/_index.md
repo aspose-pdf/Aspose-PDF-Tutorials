@@ -60,7 +60,6 @@ Hướng dẫn bao gồm hướng dẫn từng bước, ví dụ mã chi tiết 
 | [Sắp xếp lại các trang PDF trong C# – Hướng dẫn chi tiết từng bước](./reorder-pdf-pages-in-c-complete-step-by-step-guide/) | Hướng dẫn chi tiết cách sắp xếp lại thứ tự các trang PDF bằng C# với Aspose.PDF cho .NET. |  
 | [Thêm đánh số Bates vào PDF bằng C# – Hướng dẫn chi tiết](./add-bates-numbering-to-pdfs-with-c-complete-guide/) | Hướng dẫn chi tiết cách thêm đánh số Bates vào tài liệu PDF bằng C# với Aspose.PDF cho .NET. |  
 | [Sao chép trang PDF với Aspose.Pdf – Hướng dẫn chi tiết](./duplicate-pdf-page-with-aspose-pdf-complete-guide/) | Hướng dẫn từng bước để sao chép một trang PDF bằng Aspose.Pdf cho .NET, giúp bạn nhân bản nội dung nhanh chóng và dễ dàng. |  
-| [Thêm số Bates vào PDF với Aspose.PDF – Hướng dẫn toàn diện](./add-bates-numbering-to-pdf-with-aspose-pdf-complete-guide/) | Hướng dẫn chi tiết cách thêm số Bates vào tài liệu PDF bằng Aspose.PDF cho .NET. |  
 | [Thêm trang trống PDF với Aspose.PDF – Hướng dẫn đầy đủ](./add-blank-page-pdf-with-aspose-pdf-complete-guide/) | Hướng dẫn chi tiết cách thêm một trang trống vào PDF bằng Aspose.PDF cho .NET trong hướng dẫn toàn diện. |  
 | [Thêm đánh số Bates cho PDF bằng Aspose – hướng dẫn từng bước](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Hướng dẫn chi tiết cách thêm đánh số Bates vào tài liệu PDF bằng Aspose.PDF cho .NET. |  
 
