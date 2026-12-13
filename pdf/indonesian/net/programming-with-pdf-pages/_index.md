@@ -66,7 +66,6 @@ Bahasa Indonesia: --- | Bahasa Indonesia:
 | [Cara menambahkan penomoran Bates ke PDF dengan Aspose.Pdf](./how-to-add-bates-numbering-to-a-pdf-with-aspose-pdf/) | Panduan langkah demi langkah menambahkan penomoran Bates ke file PDF menggunakan Aspose.PDF untuk .NET. |
 
 
-| [Buat Halaman PDF Kosong – Tutorial Menggambar PDF Lengkap](./create-blank-pdf-page-full-pdf-drawing-tutorial/) | Panduan lengkap untuk membuat halaman PDF kosong menggunakan Aspose.PDF untuk .NET dengan teknik menggambar PDF penuh. |  
 | [Buat Dokumen PDF di C# – Tambahkan Halaman ke PDF & Persegi Panjang](./create-pdf-document-in-c-add-page-to-pdf-rectangle/) | Panduan langkah demi langkah untuk membuat dokumen PDF di C#, menambahkan halaman serta menggambar persegi panjang menggunakan Aspose.PDF untuk .NET. |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}

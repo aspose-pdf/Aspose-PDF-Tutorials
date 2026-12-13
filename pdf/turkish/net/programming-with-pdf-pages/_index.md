@@ -65,7 +65,6 @@ Eğitimler, adım adım talimatlar, ayrıntılı kod örnekleri ve anlaşılmas�
 | [Aspose.PDF ile PDF'e Bates Numaralandırması Ekle – Tam Kılavuz](./add-bates-numbering-to-pdf-with-aspose-pdf-complete-guide/) | Aspose.PDF for .NET kullanarak PDF belgelerine Bates numaralandırması eklemeyi adım adım öğrenin. |
 | [Aspose ile Bates Numaralandırması PDF Ekle – Tam Adım‑Adım Kılavuz](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Aspose.PDF for .NET kullanarak PDF dosyalarına Bates numaralandırması eklemeyi adım adım öğrenin. |
 
-| [Boş PDF Sayfası Oluştur – Tam PDF Çizim Eğitimi](./create-blank-pdf-page-full-pdf-drawing-tutorial/) | Aspose.PDF for .NET kullanarak tam PDF çizim teknikleriyle boş bir PDF sayfası oluşturmayı adım adım öğrenin. |  
 | [C# ile PDF Belgesi Oluştur – PDF'ye Sayfa Ekle ve Dikdörtgen](./create-pdf-document-in-c-add-page-to-pdf-rectangle/) | Aspose.PDF for .NET kullanarak C# ile yeni bir PDF oluşturun, sayfa ekleyin ve dikdörtgen şekli çizin. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}

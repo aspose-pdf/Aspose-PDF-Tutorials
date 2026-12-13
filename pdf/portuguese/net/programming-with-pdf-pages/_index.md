@@ -68,7 +68,6 @@ Os tutoriais incluem instruções passo a passo, exemplos de código detalhados 
 | [Adicionar numeração Bates a PDF com Aspose – guia passo a passo](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Aprenda a adicionar numeração Bates a arquivos PDF usando Aspose.PDF em um guia passo a passo. |
 
 
-| [Criar página PDF em branco – Tutorial completo de desenho PDF](./create-blank-pdf-page-full-pdf-drawing-tutorial/) | Aprenda a criar uma página PDF em branco usando o Aspose.PDF para .NET com este tutorial passo a passo. |  
 | [Criar documento PDF em C# – Adicionar página ao PDF e retângulo](./create-pdf-document-in-c-add-page-to-pdf-rectangle/) | Aprenda a criar um documento PDF em C#, adicionar uma nova página e desenhar um retângulo usando Aspose.PDF para .NET. |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
