@@ -62,7 +62,6 @@ Návody obsahují podrobné pokyny, podrobné příklady kódu a jasná vysvětl
 | [Jak upravit zdroje stránky PDF pomocí Aspose.PDF v C#](./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/) | Naučte se upravovat zdroje stránky PDF, jako jsou fonty a obrázky, pomocí Aspose.PDF pro .NET v C#. |
 
 | [Přidat Batesovo číslování PDF pomocí Aspose – Kompletní průvodce](./add-bates-numbering-pdf-with-aspose-complete-guide/) | Kompletní průvodce přidáním Batesova číslování do PDF souborů pomocí Aspose.PDF pro .NET. |  
-| [Vytvořit PDF dokument C# – Přidat tvary a prázdné stránky – Průvodce](./create-pdf-document-c-add-shapes-blank-pages-guide/) | Naučte se, jak pomocí Aspose.PDF pro .NET v C# přidávat tvary a prázdné stránky do PDF dokumentu. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
