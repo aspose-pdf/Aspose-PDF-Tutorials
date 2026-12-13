@@ -56,7 +56,6 @@
 | [Προσθήκη αριθμού Bates σε C# – Οδηγός βήμα‑βήμα](./add-bates-numbering-in-c-step-by-step-guide/) | Μάθετε πώς να προσθέσετε αριθμητική Bates σε έγγραφα PDF χρησιμοποιώντας C# με οδηγίες βήμα‑βήμα. |
 | [Δημιουργία PDF Εγγράφου C# – Προσθήκη Αρίθμησης Bates](./create-pdf-document-c-add-bates-numbering/) | Μάθετε πώς να προσθέσετε αρίθμηση Bates σε PDF με C# και Aspose.PDF. |
 | [Προσθήκη Αρίθμησης Bates σε PDF – Οδηγός βήμα‑βήμα για την αρίθμηση σελίδων PDF](./add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/) | Μάθετε πώς να προσθέσετε αρίθμηση Bates σε PDF χρησιμοποιώντας C# και Aspose.PDF, με αναλυτικές οδηγίες βήμα‑βήμα. |
-| [Δημιουργία PDF Εγγράφου C# – Οδηγός Προσθήκης Σχημάτων & Κενών Σελίδων](./create-pdf-document-c-add-shapes-blank-pages-guide/) | Μάθετε πώς να δημιουργήσετε PDF με C#, προσθέτοντας σχήματα και κενές σελίδες, βήμα‑βήμα οδηγός. |
 | [Προσθήκη αρίθμησης Bates σε PDF με Aspose – Πλήρης οδηγός](./add-bates-numbering-pdf-with-aspose-complete-guide/) | Μάθετε πώς να προσθέσετε αρίθμηση Bates σε PDF χρησιμοποιώντας το Aspose.PDF για .NET με αυτόν τον πλήρη οδηγό βήμα‑βήμα. |
 | [Προσθήκη αρίθμησης Bates σε PDF με Aspose.Pdf](./how-to-add-bates-numbering-to-a-pdf-with-aspose-pdf/) | Μάθετε πώς να προσθέσετε αρίθμηση Bates σε PDF χρησιμοποιώντας Aspose.Pdf για .NET. |
 | [Αντιγραφή σελίδας PDF με Aspose.Pdf – Πλήρης οδηγός](./duplicate-pdf-page-with-aspose-pdf-complete-guide/) | Μάθετε πώς να αντιγράψετε μια σελίδα PDF χρησιμοποιώντας το Aspose.PDF για .NET με αυτόν τον πλήρη οδηγό βήμα‑βήμα. |
