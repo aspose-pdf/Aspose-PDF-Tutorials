@@ -61,7 +61,6 @@ Aspose.PDF for .NET の「PDF ページを使ったプログラミング」ド�
 | [Aspose を使用したベーツ番号付け PDF の追加 – 完全ガイド](./add-bates-numbering-pdf-with-aspose-complete-guide/) Aspose.PDF for .NET を使用して、PDF にベーツ番号を付与する方法をステップバイステップで解説します。 |
 | [C# でベーツ番号を追加 – 完全ステップバイステップガイド](./add-bates-numbering-in-c-step-by-step-guide/) Aspose.PDF for .NET を使用して、C# で PDF 文書にベーツ番号を付与する手順をステップバイステップで解説します。 |
 | [C# で PDF ページを並べ替える – 完全ステップバイステップガイド](./reorder-pdf-pages-in-c-complete-step-by-step-guide/) Aspose.PDF for .NET を使用して、C# で PDF のページ順序を変更する手順をステップバイステップで解説します。簡単に実装可能です。 |
-| [C# で PDF にベーツ番号を追加 – 完全ガイド](./add-bates-numbering-to-pdfs-with-c-complete-guide/) Aspose.PDF for .NET を使用して、C# で PDF にベーツ番号を追加する手順をステップバイステップで解説します。 |
 | [Aspose.PDF を使用した PDF へのベーツ番号付与 – 完全ガイド](./add-bates-numbering-to-pdf-with-aspose-pdf-complete-guide/) Aspose.PDF for .NET を使用して PDF にベーツ番号を付与する手順をステップバイステップで解説します。 |
 | [Aspose を使ったベーツ番号付け PDF の追加 – 完全ステップバイステップガイド](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) Aspose.PDF for .NET を使用して、PDF にベーツ番号を追加する方法をステップバイステップで解説します。 |
 | [Aspose.Pdf で PDF にベーツ番号を追加する方法](./how-to-add-bates-numbering-to-a-pdf-with-aspose-pdf/) Aspose.PDF for .NET を使用して、PDF にベーツ番号を追加し、ページ番号付与を行う手順をステップバイステップで解説します。 |
