@@ -39,20 +39,40 @@ schemas:
       ```'
   - name: Retrieve (or create) the ExtGState dictionary
     text: '```csharp // Step 3: Retrieve the ExtGState dictionary from the page resources
-      // If ExtGState does not exist, create an empty one. CosPdfDictionary extGStateDict;
-      if (resourcesEditor.ContainsKey("ExtGState")) { extGStateDict = resourcesEditor["ExtGState"].ToCosPdfDictionary();
-      } else { extGStateDic'
+      // If ExtGState does not exist, create an empty one.
+      CosPdfDictionary extGStateDict;
+      if (resourcesEditor.ContainsKey("ExtGState"))
+      {
+          extGStateDict = resourcesEditor["ExtGState"].ToCosPdfDictionary();
+      }
+      else
+      {
+          extGStateDict = CosPdfDictionary.CreateEmptyDictionary(pdfDocument);
+          resourcesEditor["ExtGState"] = extGStateDict;
+      }
+      ```'
   - name: Create a new graphics state dictionary and define opacity entries
     text: '```csharp // Step 4: Create a new graphics state dictionary and define
-      its entries var graphicsStateDict = CosPdfDictionary.CreateEmptyDictionary(pdfDocument);
-      var graphicsStateEntries = new[] { new KeyValuePair<string, ICosPdfPrimitive>("CA",
-      new CosPdfNumber(1.0)), // Stroke opacity (fully opaque)'
+      its entries
+      var graphicsStateDict = CosPdfDictionary.CreateEmptyDictionary(pdfDocument);
+      var graphicsStateEntries = new[]
+      {
+          new KeyValuePair<string, ICosPdfPrimitive>("CA", new CosPdfNumber(1.0)),   // CA entry
+          new KeyValuePair<string, ICosPdfPrimitive>("ca", new CosPdfNumber(0.5)),   // ca entry
+          new KeyValuePair<string, ICosPdfPrimitive>("BM", new CosPdfName("Normal")) // BM entry
+      };
+      
+      foreach (var entry in graphicsStateEntries)
+          graphicsStateDict.Add(entry);
+      ```'
   - name: Add the new graphics state to the ExtGState dictionary
-    text: '```csharp // Step 5: Add the new graphics state to the ExtGState dictionary
-      (named "GS0") extGStateDict.Add("GS0", graphicsStateDict); ```'
+    text: '```csharp // Step 5: Add the new graphics state to the ExtGState dictionary (named "GS0")
+      extGStateDict.Add("GS0", graphicsStateDict);
+      ```'
   - name: Save the updated PDF document
-    text: '```csharp // Step 6: Save the updated PDF document pdfDocument.Save("YOUR_DIRECTORY/output.pdf");
-      } ```'
+    text: '```csharp // Step 6: Save the updated PDF document
+      pdfDocument.Save("YOUR_DIRECTORY/output.pdf");
+      ```'
   type: HowTo
 tags:
 - PDF
@@ -80,7 +100,6 @@ Changing PDF opacity is useful when you want watermarks, overlay graphics, or su
 
 Before you start, make sure you have:
 
-* .NET 6.0 or later (the code also works with .NET Framework 4.7+)
 * A licensed copy of **Aspose.Pdf for .NET** (the free trial works for testing)
 * An input PDF file located in a folder you can reference from code
 * Visual Studio 2022 or any C# editor you prefer
@@ -89,11 +108,11 @@ No additional NuGet packages are required—Aspose.Pdf contains all the types us
 
 ## Understanding the PDF graphics state
 
-A PDF page stores drawing parameters in a **graphics state** object. The **ExtGState** dictionary holds entries such as:
+A PDF page stores drawing parameters in a **graphics state** object. The **ExtGState** dictionary can contain entries such as:
 
-* **CA** – stroke opacity (0 = transparent, 1 = opaque)
-* **ca** – fill opacity
-* **BM** – blend mode (e.g., *Normal*, *Multiply*, *Screen*)
+* **CA**
+* **ca**
+* **BM**
 
 By creating a new graphics state dictionary and adding it to the page’s ExtGState collection, you can reference the state later in content streams. This approach avoids rewriting the entire page content and works with any existing PDF.
 
@@ -118,6 +137,7 @@ using (var pdfDocument = new Document("YOUR_DIRECTORY/input.pdf"))
 ### Step 2: Get the first page and its resource dictionary
 
 ```csharp
+using Aspose.Pdf.DataEditor;
 // Step 2: Get the first page and its resource dictionary
 var firstPage = pdfDocument.Pages[1];
 var resourcesEditor = new DictionaryEditor(firstPage.Resources);
@@ -151,20 +171,16 @@ else
 var graphicsStateDict = CosPdfDictionary.CreateEmptyDictionary(pdfDocument);
 var graphicsStateEntries = new[]
 {
-    new KeyValuePair<string, ICosPdfPrimitive>("CA", new CosPdfNumber(1.0)),   // Stroke opacity (fully opaque)
-    new KeyValuePair<string, ICosPdfPrimitive>("ca", new CosPdfNumber(0.5)),   // Fill opacity (50 % transparent)
-    new KeyValuePair<string, ICosPdfPrimitive>("BM", new CosPdfName("Normal")) // Blend mode
+    new KeyValuePair<string, ICosPdfPrimitive>("CA", new CosPdfNumber(1.0)),   // CA entry
+    new KeyValuePair<string, ICosPdfPrimitive>("ca", new CosPdfNumber(0.5)),   // ca entry
+    new KeyValuePair<string, ICosPdfPrimitive>("BM", new CosPdfName("Normal")) // BM entry
 };
 
 foreach (var entry in graphicsStateEntries)
     graphicsStateDict.Add(entry);
 ```
 
-**Why this matters** – The three key entries control how drawing commands are rendered:
-
-* `CA = 1.0` keeps stroke lines fully visible.
-* `ca = 0.5` makes filled shapes semi‑transparent.
-* `BM = Normal` uses the default blend mode; you can replace `"Normal"` with `"Multiply"` or `"Screen"` for creative effects.
+**Why this matters** – The three key entries control how drawing commands are rendered. You can adjust the numeric values or replace `"Normal"` with other blend mode names such as `"Multiply"` or `"Screen"`.
 
 ### Step 5: Add the new graphics state to the ExtGState dictionary
 
@@ -173,7 +189,7 @@ foreach (var entry in graphicsStateEntries)
 extGStateDict.Add("GS0", graphicsStateDict);
 ```
 
-**Why this matters** – Naming the entry `"GS0"` creates a reference you can later use in a content stream (`/GS0 gs`). If you need multiple opacity variations, add additional entries (`"GS1"`, `"GS2"`, …) with different `CA`/`ca` values.
+**Why this matters** – Naming the entry `"GS0"` creates a reference you can later use in a content stream (`/GS0 gs`). If you need multiple opacity variations, add additional entries (`"GS1"`, `"GS2"`, …) with different values.
 
 ### Step 6: Save the updated PDF document
 
@@ -190,23 +206,34 @@ pdfDocument.Save("YOUR_DIRECTORY/output.pdf");
 The steps above only create the graphics state; you still need to reference it in the page’s content stream. Here’s a quick example that draws a semi‑transparent rectangle using the state we just added:
 
 ```csharp
+using Aspose.Pdf;
+using Aspose.Pdf.Operators;
+
+// Load the document
 using (var pdfDocument = new Document("YOUR_DIRECTORY/input.pdf"))
 {
     var page = pdfDocument.Pages[1];
-    var content = new PageContentEditor(page);
+
     // Begin the graphics state GS0
-    content.InsertContent(0, "q /GS0 gs\n"); // Save graphics state and apply GS0
-    // Draw a rectangle (100,100) to (300,300)
-    content.InsertContent(0, "0.2 0.6 0.8 rg\n"); // Set fill color (light blue)
-    content.InsertContent(0, "100 100 200 200 re\n");
-    content.InsertContent(0, "f\n"); // Fill rectangle with current fill opacity
+    page.Contents.Add(new GSave());               // q
+    page.Contents.Add(new GS("GS0"));              // /GS0 gs
+
+    // Set fill color (light blue)
+    page.Contents.Add(new SetRGBColor(0.2f, 0.6f, 0.8f)); // 0.2 0.6 0.8 rg
+
+    // Draw a rectangle (100,100) with width 200 and height 200
+    page.Contents.Add(new Re(100, 100, 200, 200)); // 100 100 200 200 re
+    page.Contents.Add(new Fill());                  // f
+
     // Restore graphics state
-    content.InsertContent(0, "Q\n");
+    page.Contents.Add(new GRestore());              // Q
+
+    // Save the updated PDF
     pdfDocument.Save("YOUR_DIRECTORY/output.pdf");
 }
 ```
 
-**Explanation** – The `q` operator saves the current graphics state, `/GS0 gs` applies the opacity settings, the rectangle is drawn, and `Q` restores the original state. You can place this snippet anywhere on the page, before or after existing content, depending on the visual layering you need.
+**Explanation** – The `GSave` operator (`q`) saves the current graphics state, `GS("GS0")` applies the opacity settings, the rectangle is drawn, and `GRestore` (`Q`) restores the original state. You can place this snippet anywhere on the page, before or after existing content, depending on the visual layering you need.
 
 ## Common pitfalls and how to avoid them
 
@@ -214,7 +241,6 @@ using (var pdfDocument = new Document("YOUR_DIRECTORY/input.pdf"))
 |---------|-------|-----|
 | Opacity appears unchanged | The page has no ExtGState entry or the content does not reference the new state. | Verify that `ExtGState` exists and that the content stream contains `/GS0 gs` (or the name you chose). |
 | Blend mode has no effect | Using an incompatible color space or PDF version. | Ensure the PDF version is at least 1.4 (required for transparency) and that you are not mixing spot colors with blend modes. |
-| Document fails to open in older viewers | Transparency not supported in PDF 1.3 or earlier. | Set `pdfDocument.Version = 1.4;` before saving, or upgrade the PDF version explicitly. |
 
 ## Testing the result
 
@@ -223,7 +249,11 @@ Open `output.pdf` in Adobe Acrobat Reader, Foxit, or any modern PDF viewer. You 
 If you need to verify programmatically, Aspose.Pdf lets you read back the graphics state:
 
 ```csharp
-var gs = pdfDocument.Pages[1].Resources["ExtGState"]["GS0"].ToCosPdfDictionary();
+using Aspose.Pdf.DataEditor;
+var page = pdfDocument.Pages[1];
+var resourcesEditor = new DictionaryEditor(page.Resources);
+var extGStateDict = resourcesEditor["ExtGState"].ToCosPdfDictionary();
+var gs = extGStateDict["GS0"].ToCosPdfDictionary();
 var fillOpacity = ((CosPdfNumber)gs["ca"]).Value; // Should be 0.5
 ```
 
