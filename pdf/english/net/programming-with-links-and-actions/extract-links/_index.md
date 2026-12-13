@@ -119,7 +119,7 @@ if (list.Count > 0) // Ensure there are links before attempting to access them
     foreach (Annotation annotation in list)
     {
         // Perform operations on each annotation if needed
-        Console.WriteLine("Extracted Link: " + annotation.Title);
+        Console.WriteLine("Extracted Link: " + annotation.Contents);
     }
 }
 
@@ -129,7 +129,7 @@ document.Save(dataDir);
 Console.WriteLine("\nLinks extracted successfully.\nFile saved at " + dataDir);
 ```
 
-In this snippet, we're checking if there are any annotations found. If they are, we loop through the list and print out their titles. Finally, we save the document, creating a new file that contains your extracted data!
+In this snippet, we're checking if there are any annotations found. If they are, we loop through the list and print out their contents. Finally, we save the document, creating a new file that contains your extracted data!
 
 ## Conclusion
 
