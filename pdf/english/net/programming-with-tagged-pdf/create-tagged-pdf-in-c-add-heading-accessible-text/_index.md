@@ -30,7 +30,7 @@ url: /net/programming-with-tagged-pdf/create-tagged-pdf-in-c-add-heading-accessi
 
 Ever needed to **create tagged PDF** files but weren’t sure where to start? In this tutorial we’ll walk through the exact steps to add heading to PDF, set accessible text, and even add a new page to PDF—all using Aspose.Pdf for .NET.  
 
-If you’ve ever wondered *how to add heading* that screen‑readers can understand, you’re in the right place. By the end you’ll have a fully‑tagged, accessible PDF you can ship to compliance‑hungry clients or internal auditors.
+If you’ve ever wondered *how to add heading* that screen‑readers can understand, you’re in the right place.
 
 ## What You’ll Learn
 
@@ -40,7 +40,7 @@ If you’ve ever wondered *how to add heading* that screen‑readers can underst
 - A quick tip for **add page to pdf** when you need more space  
 - Best‑practice pitfalls to avoid (and a few pro tips)
 
-> **Prerequisite:** .NET 6+ (or .NET Framework 4.6+) and a valid Aspose.Pdf license or trial DLL. No other libraries are required.
+> **Prerequisite:** No other libraries are required.
 
 ![Create tagged PDF example](image.png "Screenshot showing a tagged PDF with heading and paragraph – create tagged pdf")
 
@@ -55,6 +55,7 @@ Aspose.Pdf exposes a `TaggedContent` object that lets you build that tree progra
 ```csharp
 using Aspose.Pdf;
 using Aspose.Pdf.Tagged;
+using Aspose.Pdf.LogicalStructure;
 
 namespace TaggedPdfDemo
 {
@@ -67,13 +68,16 @@ namespace TaggedPdfDemo
             Page pdfPage = pdfDocument.Pages.Add();
 
             // 2️⃣ Access the tagged content and create a level‑1 heading (add heading to pdf)
-            TaggedContent taggedContent = pdfDocument.TaggedContent;
-            HeadingElement heading = taggedContent.CreateHeadingElement(1);
-            heading.Position = new Position { X = 50, Y = 750 }; // coordinates in points
+            ITaggedContent taggedContent = pdfDocument.TaggedContent;
+            HeaderElement heading = taggedContent.CreateHeaderElement(1);
+            heading.AdjustPosition(new PositionSettings
+            {
+                Margin = new MarginInfo { Left = 50, Top = 750 }
+            });
 
             // 3️⃣ Create a paragraph and set its accessible text (set accessible text)
             ParagraphElement paragraph = taggedContent.CreateParagraphElement();
-            paragraph.Text = "This is an accessible paragraph.";
+            paragraph.SetText("This is an accessible paragraph.");
 
             // 4️⃣ Build the hierarchy – heading contains the paragraph
             heading.AppendChild(paragraph);
@@ -99,30 +103,22 @@ Even a single‑page document can be tagged, but most real‑world PDFs need mor
 Page newPage = pdfDocument.Pages.Add();
 ```
 
-> **Why add a page?**  
-> Tags are attached to specific page coordinates. If you try to place a heading at Y‑coordinates that exceed the page height, the text will be clipped. Adding a fresh page gives you a clean canvas and ensures your layout stays consistent.
-
 **Pro tip:** If you need a landscape page, set `newPage.PageInfo.Orientation = PageOrientation.Landscape;` before positioning elements.
 
 ## Add Heading to PDF
 
-Headings give structure. In the code above we used `CreateHeadingElement(1)` to generate a **Level‑1** heading. You can create deeper levels (2, 3, …) for sub‑sections.
+Headings give structure. In the code above we used `CreateHeaderElement(1)` to generate a **Level‑1** heading. You can create deeper levels (2, 3, …) for sub‑sections.
 
 ```csharp
-HeadingElement heading = taggedContent.CreateHeadingElement(1);
-heading.Position = new Position { X = 50, Y = 750 };
+HeaderElement heading = taggedContent.CreateHeaderElement(1);
+heading.AdjustPosition(new PositionSettings
+{
+    Margin = new MarginInfo { Left = 50, Top = 750 }
+});
 ```
 
-- **X** and **Y** are measured in points (1 pt = 1/72 in).  
-- Adjust `Y` to move the heading up or down; lower values push it toward the bottom of the page.
 
-> **Common mistake:** Forgetting to set `heading.Position`. Without coordinates the heading lives in the tag tree but never appears on the page, leaving screen readers confused.
-
-If you need a bold style, you can attach a `TextState`:
-
-```csharp
-heading.TextState = new TextState { FontSize = 18, FontStyle = FontStyles.Bold };
-```
+> **Common mistake:** Forgetting to set the position.
 
 ## Set Accessible Text for Paragraph
 
@@ -130,10 +126,8 @@ Paragraphs hold the bulk of your content. To make them readable by assistive tec
 
 ```csharp
 ParagraphElement paragraph = taggedContent.CreateParagraphElement();
-paragraph.Text = "This is an accessible paragraph.";
+paragraph.SetText("This is an accessible paragraph.");
 ```
-
-The `Text` property is what a screen reader will announce. You can also embed Unicode characters, emojis, or even right‑to‑left scripts—Aspose.Pdf handles them gracefully.
 
 **Edge case:** If you need a paragraph that contains a hyperlink, use `LinkElement` inside the paragraph and set its `Alt` attribute for a descriptive label.
 
@@ -173,14 +167,12 @@ If the hierarchy looks correct, you’ve successfully **create[d] tagged pdf** t
 |---------|--------------|
 | Forgetting to call `AppendChild` on the root element | Always end with `taggedContent.RootElement.AppendChild(heading);` |
 | Using coordinates outside page bounds | Use `pdfPage.PageInfo.Width/Height` to calculate safe ranges |
-| Not setting `TextState` for readability | Define a default font size (12‑14 pt) and sufficient contrast |
+| Not setting a default font size for readability | Define a default font size (12‑14 pt) and sufficient contrast |
 | Over‑tagging (adding unnecessary elements) | Stick to semantic tags: heading, paragraph, list, table |
-| Ignoring language metadata | Set `pdfDocument.Language = "en-US";` for better screen‑reader detection |
 
 ## Next Steps
 
 - **Add more content types:** tables (`TableElement`), images (`ImageElement`), and lists (`ListElement`).  
-- **Internationalization:** change `pdfDocument.Language` and supply Unicode text.  
 - **Digital signatures:** secure your tagged PDF with `SignatureField`.  
 
 All of these build on the foundation you now have for **create tagged pdf** files that are both machine‑readable and human‑friendly.
