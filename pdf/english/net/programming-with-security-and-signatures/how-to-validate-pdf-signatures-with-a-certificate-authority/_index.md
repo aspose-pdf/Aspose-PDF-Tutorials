@@ -255,7 +255,6 @@ Feel free to experiment with different CAs, custom trust stores, or alternative 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Verify PDF Signature in C# – Complete Guide]({{< relref "/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/" >}})
-- [Validate PDF Signature in C# – Step‑by‑Step Guide]({{< relref "/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-step-by-step-guide/" >}})
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
