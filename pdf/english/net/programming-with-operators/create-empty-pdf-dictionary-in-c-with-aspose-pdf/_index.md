@@ -59,12 +59,12 @@ You’ll learn how to load a PDF, access the first page’s resource dictionary,
 
 Before you start, make sure you have:
 
-- .NET 6.0 or later (the code also works with .NET Framework 4.6+)
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - Visual Studio 2022 or any C# IDE you prefer
 - An Aspose.Pdf for .NET license (or a temporary evaluation key)
 - A sample PDF named **input.pdf** placed in a folder you control (the folder path will be used as `dataDir`)
 
-No additional NuGet packages are required beyond `Aspose.Pdf`.
+No additional NuGet packages are required beyond `Aspose.PDF`.
 
 ## Step 1: Set up the project and reference Aspose.Pdf
 
@@ -72,7 +72,7 @@ No additional NuGet packages are required beyond `Aspose.Pdf`.
 2. Open the **NuGet Package Manager** and install `Aspose.Pdf`:
 
    ```bash
-   dotnet add package Aspose.Pdf
+   dotnet add package Aspose.PDF
    ```
 
 3. Add the following `using` directives at the top of `Program.cs`:
@@ -81,14 +81,10 @@ No additional NuGet packages are required beyond `Aspose.Pdf`.
    using Aspose.Pdf;
    using Aspose.Pdf.Text;
    using Aspose.Pdf.Operators;
-   using Aspose.Pdf.Facades;
-   using Aspose.Pdf.InteractiveFeatures;
-   using Aspose.Pdf.Xmp;
-   using Aspose.Pdf.Operators.Filters;
-   using Aspose.Pdf.Operators.Gfx;
+   using Aspose.Pdf.DataEditor;
    ```
 
-   *Why these namespaces?* `Aspose.Pdf` contains the core `Document` class, while `Aspose.Pdf.Operators.Gfx` provides `CosPdfDictionary`, `CosPdfNumber`, and related low‑level PDF objects needed to **create empty PDF dictionary** structures.
+   *Why these namespaces?* `Aspose.Pdf` contains the core `Document` class, while `Aspose.Pdf.DataEditor` provides `CosPdfDictionary`, `CosPdfNumber`, and related low‑level PDF objects needed to **create empty PDF dictionary** structures.
 
 ## Step 2: Load the source PDF
 
@@ -133,7 +129,7 @@ else
 }
 ```
 
-*Why this check?* Some PDFs omit the `ExtGState` entry altogether. By handling both cases, the tutorial remains robust for any input file.
+*Why this check?* By handling both cases, the tutorial remains robust for any input file.
 
 ## Step 5: **Create empty PDF dictionary** for a new graphics state
 
@@ -157,22 +153,20 @@ newGraphicsState.Add("BM", new CosPdfName("Normal"));
 
 | Key | Type | Meaning |
 |-----|------|---------|
-| **CA** | `CosPdfNumber` | Stroke opacity (range 0‑1). |
-| **ca** | `CosPdfNumber` | Fill opacity (range 0‑1). |
+| **CA** | `CosPdfNumber` | Stroke opacity. |
+| **ca** | `CosPdfNumber` | Fill opacity. |
 | **BM** | `CosPdfName`   | Blend mode; `"Normal"` is the most common. |
 
 Because we started with an **empty PDF dictionary**, we have full control over which entries are added. You can extend this dictionary with additional graphics state parameters such as `LW` (line width) or `LC` (line cap) whenever needed.
 
 ## Step 6: Insert the new graphics state into ExtGState
 
-The `ExtGState` dictionary works like a map where each entry is identified by a name (e.g., `GS0`, `GS1`). We add our freshly built dictionary under a unique key.
+We add our freshly built dictionary under a unique key.
 
 ```csharp
 // Step 6: Add the graphics state to the ExtGState collection
 extGStateDict.Add("GS0", newGraphicsState);
 ```
-
-If you plan to add multiple states, increment the suffix (`GS1`, `GS2`, …) to avoid name collisions.
 
 ## Step 7: Save the modified PDF
 
@@ -193,7 +187,7 @@ Putting all the pieces together, here is the full program you can copy‑paste i
 using System;
 using Aspose.Pdf;
 using Aspose.Pdf.Text;
-using Aspose.Pdf.Operators.Gfx;
+using Aspose.Pdf.DataEditor;
 
 class Program
 {
@@ -248,7 +242,7 @@ class Program
 }
 ```
 
-**Expected output** – The console prints a confirmation line, and `output.pdf` contains the new `GS0` entry under `ExtGState`. When you render a page that references `GS0` (e.g., via a content stream operator `gs`), strokes will be fully opaque while fills are 50 % transparent.
+**Expected output** – The console prints a confirmation line, and `output.pdf` contains the new `GS0` entry under `ExtGState`.
 
 ## Common questions and edge‑case handling
 
@@ -256,9 +250,6 @@ class Program
 |----------|--------|
 | *What if the PDF has multiple pages?* | The example targets the first page (`Pages[1]`). To affect all pages, loop through `pdfDocument.Pages` and repeat steps 3‑5 for each page’s resources. |
 | *Can I add the dictionary to a page that already has an ExtGState entry named “GS0”?* | Yes, but you must use a different key (`GS1`, `GS2`, …) to avoid overwriting the existing entry. |
-| *Is it safe to modify the dictionary after saving?* | Once you call `Save`, the in‑memory representation is detached from the file. You can continue editing the `Document` object and call `Save` again if needed. |
-| *Do I need a license for Aspose.Pdf to use `
-
 
 ## What Should You Learn Next?
 
