@@ -57,7 +57,6 @@ Bahasa Indonesia: --- | Bahasa Indonesia:
 | [Menambahkan penomoran Bates pada PDF dengan Aspose – Panduan Lengkap](./add-bates-numbering-pdf-with-aspose-complete-guide/) | Panduan langkah demi langkah untuk menambahkan penomoran Bates pada file PDF menggunakan Aspose.PDF untuk .NET. |
 | [Menambahkan Penomoran Bates di C# – Panduan Langkah demi Langkah](./add-bates-numbering-in-c-step-by-step-guide/) | Panduan lengkap menambahkan penomoran Bates pada PDF menggunakan Aspose.PDF untuk .NET dengan C#. |
 | [Duplikat Halaman PDF dengan Aspose.Pdf – Panduan Lengkap](./duplicate-pdf-page-with-aspose-pdf-complete-guide/) | Panduan lengkap untuk menduplikasi halaman PDF menggunakan Aspose.Pdf dalam aplikasi .NET Anda. |  
-| [Menambahkan Penomoran Bates ke PDF dengan Aspose.PDF – Panduan Lengkap](./add-bates-numbering-to-pdf-with-aspose-pdf-complete-guide/) | Panduan langkah demi langkah menambahkan penomoran Bates pada file PDF menggunakan Aspose.PDF untuk .NET. |  
 | [Menambahkan penomoran Bates pada PDF dengan Aspose – panduan langkah demi langkah](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Panduan lengkap menambahkan penomoran Bates pada file PDF menggunakan Aspose.PDF untuk .NET. |  
 
 

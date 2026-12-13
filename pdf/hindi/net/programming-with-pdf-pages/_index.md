@@ -57,7 +57,6 @@
 | [Aspose के साथ बेट्स नंबरिंग PDF जोड़ें – पूर्ण गाइड](./add-bates-numbering-pdf-with-aspose-complete-guide/) | .NET के लिए Aspose.PDF का उपयोग करके PDF में बेट्स नंबरिंग जोड़ने की पूरी चरण‑दर‑चरण मार्गदर्शिका। |
 | [C# में Bates नंबरिंग जोड़ें – पूर्ण चरण‑दर‑चरण गाइड](./add-bates-numbering-in-c-step-by-step-guide/) | .NET के लिए Aspose.PDF का उपयोग करके C# में PDF फ़ाइलों में Bates नंबरिंग जोड़ने की विस्तृत चरण‑दर‑चरण मार्गदर्शिका। |
 | [Aspose.Pdf के साथ PDF पृष्ठ को डुप्लिकेट करें – पूर्ण गाइड](./duplicate-pdf-page-with-aspose-pdf-complete-guide/) | Aspose.PDF का उपयोग करके .NET में PDF पृष्ठ को डुप्लिकेट करने की पूरी चरण‑दर‑चरण गाइड। |
-| [Aspose.PDF के साथ PDF में Bates नंबरिंग जोड़ें – पूर्ण गाइड](./add-bates-numbering-to-pdf-with-aspose-pdf-complete-guide/) | .NET के लिए Aspose.PDF का उपयोग करके PDF में Bates नंबरिंग जोड़ने की पूर्ण चरण‑दर‑चरण मार्गदर्शिका। |
 | [Aspose के साथ Bates नंबरिंग PDF जोड़ें – चरण‑दर‑चरण गाइड](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Aspose के साथ PDF में Bates नंबरिंग जोड़ने की चरण‑दर‑चरण गाइड। |
 
 
