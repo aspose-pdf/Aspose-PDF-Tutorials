@@ -276,7 +276,6 @@ PDF updated successfully.
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का पता लगा सकें।
 
-- [Aspose.PDF के साथ PDF रिसोर्स डिक्शनरी संपादित करें – C# गाइड](/pdf/english/net/programming-with-operators/edit-pdf-resource-dictionary-with-aspose-pdf-c-guide/)
 - [Aspose.Pdf का उपयोग करके PDF में कस्टम ग्राफ़िक्स स्टेट बनाएं](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
 - [C# के साथ PDF में खाली ग्राफ़िक्स स्टेट कैसे बनाएं](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
 
