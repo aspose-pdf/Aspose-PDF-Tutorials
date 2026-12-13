@@ -31,7 +31,6 @@
 | [إضافة مستطيل PDF باستخدام Aspose.Pdf – دليل C# كامل](./add-rectangle-pdf-with-aspose-pdf-complete-c-guide/) | دليل شامل خطوة بخطوة لإضافة مستطيل إلى ملف PDF باستخدام Aspose.PDF في C#. |  
 | [إنشاء قاموس PDF فارغ في C# باستخدام Aspose.Pdf](./create-empty-pdf-dictionary-in-c-with-aspose-pdf/) | تعلم كيفية إنشاء قاموس PDF فارغ باستخدام Aspose.Pdf في C# لتخصيص ملفات PDF بسهولة. |
 | [كيفية إنشاء حالة رسومية فارغة في ملف PDF باستخدام C#](./how-to-create-empty-graphics-state-in-a-pdf-with-c/) | تعلم كيفية إنشاء حالة رسومية فارغة في PDF باستخدام Aspose.PDF لـ .NET مع C#. |  
-| [كيفية تغيير شفافية PDF باستخدام Aspose.Pdf في C#](./how-to-change-pdf-transparency-using-aspose-pdf-in-c/) | تعلم كيفية تعديل شفافية عناصر PDF باستخدام Aspose.Pdf في C# خطوة بخطوة. |
 | [كيفية إضافة حالة رسومية PDF باستخدام Aspose.PDF في C#](./how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/) | تعلم كيفية إضافة حالة رسومية إلى ملف PDF باستخدام Aspose.PDF في C#. |
 | [إنشاء حالة رسومية مخصصة في PDF باستخدام Aspose.Pdf](./how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/) | تعلم كيفية إنشاء حالة رسومية مخصصة في ملف PDF باستخدام Aspose.Pdf |
 

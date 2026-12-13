@@ -31,7 +31,6 @@ Az Aspose.PDF for .NET „Operátorokkal való programozás” című oktatóany
 | [Téglalap hozzáadása PDF-hez Aspose.Pdf segítségével – Teljes C# útmutató](./add-rectangle-pdf-with-aspose-pdf-complete-c-guide/) | Ismerd meg, hogyan adhatsz hozzá téglalap alakú elemet PDF-hez Aspose.Pdf használatával C#-ban, lépésről lépésre útmutató. |  
 | [Üres PDF szótár létrehozása C#-ban az Aspose.Pdf segítségével](./create-empty-pdf-dictionary-in-c-with-aspose-pdf/) | Ismerje meg, hogyan hozhat létre üres PDF szótárat C#-ban az Aspose.Pdf könyvtárral. |  
 | [Üres grafikus állapot létrehozása PDF-ben C#-val](./how-to-create-empty-graphics-state-in-a-pdf-with-c/) | Ismerd meg, hogyan hozhatsz létre üres grafikus állapotot PDF-ben C# használatával az Aspose.PDF for .NET segítségével. |  
-| [PDF átlátszóság módosítása Aspose.Pdf használatával C#-ban](./how-to-change-pdf-transparency-using-aspose-pdf-in-c/) | Ismerje meg, hogyan állíthatja be a PDF átlátszóságát Aspose.Pdf segítségével C# nyelven. |  
 | [Grafikus állapot hozzáadása PDF-hez Aspose.PDF használatával C#-ban](./how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/) | Ismerje meg, hogyan adhat hozzá grafikus állapotot egy PDF-hez C#-ban az Aspose.PDF segítségével. |
 | [Egyéni grafikai állapot létrehozása PDF-ben az Aspose.Pdf használatával](./how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/) | Ismerje meg, hogyan hozhat létre egyedi grafikai állapotot PDF-ben az Aspose.Pdf segítségével. |
 
