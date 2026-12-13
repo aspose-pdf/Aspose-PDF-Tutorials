@@ -56,7 +56,6 @@ No external tools are required; the complete, runnable code is included.
 
 ## Prerequisites
 
-* .NET 6.0 or later (the code also works with .NET Framework 4.7.2+).  
 * A valid Aspose.PDF for .NET license or a free evaluation key.  
 * Visual Studio 2022 (or any C# IDE).  
 
@@ -84,7 +83,7 @@ Page firstPage = pdfDocument.Pages.Add();
 Page secondPage = pdfDocument.Pages.Add();
 ```
 
-*Why this matters:* Each `Page` object represents a printable canvas. By adding pages early you can reference them later when positioning form elements.
+By adding pages early you can reference them later when positioning form elements.
 
 ## How to create PDF form with Aspose.PDF
 
@@ -100,7 +99,7 @@ var commentsField = new TextBoxField(firstPage,
 };
 ```
 
-*Why this matters:* The `Rectangle` coordinates are expressed in points (1 pt = 1/72 in). Adjust the values to fit your design.
+Adjust the values to fit your design.
 
 ## Populate PDF form field
 
@@ -118,15 +117,11 @@ If you need to fill the field later (e.g., from user input), simply assign a new
 A widget annotation makes the form field visible on a page. By adding a second widget, the same logical field appears on both pages, demonstrating **create PDF with form fields** that span multiple pages.
 
 ```csharp
-// Create a widget annotation on the second page
-var widget = new WidgetAnnotation(secondPage,
-    new Rectangle(100, 400, 300, 450));
-
-// Associate the widget with the existing field
-commentsField.Widgets.Add(widget);
+// Add the same field as a widget on the second page
+pdfDocument.Form.Add(commentsField, secondPage.Number);
 ```
 
-*Why this matters:* The `Widgets` collection can hold any number of visual representations. Users can interact with the field on either page, and the entered value stays synchronized.
+*Why this matters:* Adding the field to the form on a different page creates an additional visual representation while keeping the underlying field value synchronized.
 
 ## Attach the field to the first page annotations
 
@@ -177,10 +172,8 @@ namespace AsposePdfFormDemo
                 Value = "Enter your feedback here"
             };
 
-            // Step 3: Add a widget annotation for the same field on the second page
-            var widget = new WidgetAnnotation(secondPage,
-                new Rectangle(100, 400, 300, 450));
-            commentsField.Widgets.Add(widget);
+            // Step 3: Add the same field as a widget on the second page
+            pdfDocument.Form.Add(commentsField, secondPage.Number);
 
             // Step 4: Attach the field (with its widget) to the first page annotations
             firstPage.Annotations.Add(commentsField);
@@ -194,23 +187,21 @@ namespace AsposePdfFormDemo
 }
 ```
 
-**Expected output:** A file named `output.pdf` containing two pages. Page 1 shows a text box labeled “Comments” at coordinates (100, 600). Page 2 shows the same field at (100, 400). The field is pre‑filled with “Enter your feedback here”. Changing the text on either page updates the same value when the document is saved again.
+**Expected output:** A file named `output.pdf` containing two pages. Page 1 shows a text box labeled “Comments” at coordinates (100, 600). The field is pre‑filled with “Enter your feedback here”.
 
 ## Common questions and edge‑case handling
 
 | Question | Answer |
 |----------|--------|
-| *Can I add more than one widget for the same field?* | Yes. Append additional `WidgetAnnotation` objects to `commentsField.Widgets`. Each widget can be placed on any page. |
+| *Can I add more than one widget for the same field?* | Yes. Call `pdfDocument.Form.Add(commentsField, pageNumber)` for each additional page where you want the field to appear. |
 | *What if I need to set the field’s appearance (font, border, background)?* | Use `commentsField.DefaultAppearance` to specify a font and color, and set `commentsField.Border` properties for line style. |
 | *How do I make the field read‑only?* | Set `commentsField.ReadOnly = true;`. The field will still display its value but cannot be edited by the user. |
 | *Is it possible to populate the field after the PDF is created?* | Yes. Load the saved PDF with `new Document("output.pdf")`, locate the field via `pdfDocument.Form["Comments"]`, assign a new `Value`, and call `Save` again. |
-| *What if the PDF must conform to PDF/A for archiving?* | After building the document, call `pdfDocument.Convert(new PdfSaveOptions { Compliance = PdfCompliance.PdfA1b });` before saving. |
+| *What if the PDF must conform to PDF/A for archiving?* | After building the document, call `pdfDocument.Convert(new PdfFormatConversionOptions(PdfFormat.PDF_A_1B));` before saving. |
 
 ## Tips from the field
 
 * **Pro tip:** Keep the logical field name short and unique; it’s the identifier you’ll use when programmatically filling the form later.  
-* **Watch out for:** Overlapping widget rectangles. Overlaps cause rendering artifacts in some viewers.  
-* **Performance note:** Adding many pages or widgets in a tight loop can be optimized by reusing a single `Rectangle` instance and only changing its coordinates.
 
 ## Conclusion
 
