@@ -42,7 +42,7 @@ We’ll walk through every line of code, explain why each setting matters, and g
 
 ### Prerequisites
 
-- .NET 6+ (or .NET Framework 4.7.2) with Visual Studio 2022 or any IDE you like.
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - Aspose.Pdf for .NET (you can grab a free trial from the Aspose website).
 - A sample PDF called `source.pdf` placed in a folder you control.
 
@@ -52,41 +52,30 @@ If you’ve got those, let’s dive in.
 
 ## How to Add Bates – Core Implementation
 
-The heart of the solution is a `TextStamp` that we treat as an **artifact**. Artifacts are ignored by text‑extraction engines, which is why this approach doubles as an **add invisible watermark pdf** technique.
+The heart of the solution is a `BatesNArtifact` that we treat as an **artifact**. Artifacts are ignored by text‑extraction engines, which is why this approach doubles as an **add invisible watermark pdf** technique.
 
 ```csharp
 using Aspose.Pdf;
 using Aspose.Pdf.Annotations;
+using Aspose.Pdf.Text;
 
 // Load the source PDF
 using var pdfDocument = new Document("YOUR_DIRECTORY/source.pdf");
 
-// Grab the first page (or loop over all pages later)
-var firstPage = pdfDocument.Pages[1];
-
-// Create the Bates stamp
-var batesStamp = new TextStamp("Bates 00123")
+// Create a Bates artifact
+var batesArtifact = new BatesNArtifact
 {
-    // Mark it as an artifact so OCR skips it
-    Artifact = new Artifact(ArtifactType.Artifact),
-
-    // Position it like a typical page footer
-    HorizontalAlignment = HorizontalAlignment.Center,
-    VerticalAlignment   = VerticalAlignment.Bottom,
-
-    // Keep the background transparent – essential for an invisible watermark effect
-    BackgroundColor = Color.Transparent,
-
-    // Define the look of the text
-    TextState = new TextState
-    {
+    Text = "Bates 00123",
+    TextState = {
         FontSize = 9,
-        Font     = FontRepository.FindFont("Arial")
-    }
+        Font = FontRepository.FindFont("Arial")
+    },
+    ArtifactHorizontalAlignment = HorizontalAlignment.Center,
+    ArtifactVerticalAlignment = VerticalAlignment.Bottom
 };
 
-// Add the stamp to the chosen page
-firstPage.AddStamp(batesStamp);
+// Add Bates numbering to all pages
+pdfDocument.Pages.AddBatesNumbering(batesArtifact);
 
 // Save the new PDF
 pdfDocument.Save("YOUR_DIRECTORY/bates_artifact.pdf");
@@ -94,48 +83,40 @@ pdfDocument.Save("YOUR_DIRECTORY/bates_artifact.pdf");
 
 ### Why This Works
 
-1. **Artifact flag** – By setting `Artifact = new Artifact(ArtifactType.Artifact)`, the stamp is treated like a non‑content element. Search engines and legal e‑discovery tools ignore it, which is exactly what you want for an **add invisible watermark pdf**.
+1. **Artifact flag** – By using `BatesNArtifact`, the number is stored as a non‑content element. Search engines and legal e‑discovery tools ignore it, which is exactly what you want for an **add invisible watermark pdf**.
 2. **Horizontal/Vertical alignment** – Center‑bottom mimics a classic **add page footer pdf** style, making the Bates number look professional.
-3. **Transparent background** – Guarantees the stamp doesn’t obscure underlying content, a subtle but crucial detail when you later need to print or view the PDF on different devices.
 
 ---
 
 ## Add Bates Number PDF – Scaling to Multiple Pages
 
-Most real‑world PDFs have more than one page. The snippet above only touches the first page, but extending it is a breeze:
+`AddBatesNumbering` automatically applies the artifact to every page. If you need to start the numbering at a specific value or change the format, set the corresponding properties on the `BatesNArtifact` before adding it:
 
 ```csharp
-// Loop through every page in the document
-foreach (Page page in pdfDocument.Pages)
-{
-    // Clone the stamp so each page gets its own instance
-    var pageStamp = (TextStamp)batesStamp.Clone();
-
-    // Optionally, update the number based on page index
-    pageStamp.Text = $"Bates {page.Number:D5}";
-
-    page.AddStamp(pageStamp);
-}
+batesArtifact.StartNumber = 1000;      // start at 1000 instead of 1
+batesArtifact.NumberOfDigits = 6;     // pad with leading zeros
+batesArtifact.Prefix = "CASE-";       // custom prefix
+batesArtifact.Suffix = "";            // optional suffix
 ```
 
-**Pro tip:** If you need a sequential number that isn’t tied to the physical page order (e.g., start at 1000), just initialize a counter before the loop and increment it inside.
+Then call `pdfDocument.Pages.AddBatesNumbering(batesArtifact);` as shown above.
 
 ---
 
 ## Add Custom Stamp PDF – Going Beyond Plain Text
 
-Sometimes a plain text stamp isn’t enough—you might want a logo, a QR code, or a colored bar. Aspose.Pdf lets you swap `TextStamp` for `ImageStamp` or even combine both with `Stamp` objects.
+Sometimes a plain text stamp isn’t enough—you might want a logo, a QR code, or a colored bar. Aspose.Pdf lets you swap `TextStamp` for `ImageStamp` or combine both with `Stamp` objects.
 
 ```csharp
+var firstPage = pdfDocument.Pages[1];
+
 var imageStamp = new ImageStamp("YOUR_DIRECTORY/logo.png")
 {
     // Position it in the top‑right corner
     HorizontalAlignment = HorizontalAlignment.Right,
     VerticalAlignment   = VerticalAlignment.Top,
     Width = 100,
-    Height = 50,
-    // Keep it an artifact as well
-    Artifact = new Artifact(ArtifactType.Artifact)
+    Height = 50
 };
 
 firstPage.AddStamp(imageStamp);
@@ -150,11 +131,11 @@ Mixing stamps is as simple as adding both to the same page. The **add custom sta
 If you truly need the stamp to be invisible to the human eye *and* to extraction tools, you can set the font color to match the page background (usually white) and reduce opacity:
 
 ```csharp
-batesStamp.TextState.ForegroundColor = Color.White; // assumes white background
-batesStamp.Opacity = 0.0; // 0% opacity – completely invisible
+batesArtifact.TextState.ForegroundColor = Color.White; // assumes white background
+batesArtifact.Opacity = 0.0; // 0% opacity – completely invisible
 ```
 
-Even with `Opacity = 0`, the artifact still exists in the PDF structure, so legal software can still locate it if it knows the artifact ID. This is the ultimate **add invisible watermark pdf** trick.
+This is the ultimate **add invisible watermark pdf** trick.
 
 ---
 
@@ -163,22 +144,22 @@ Even with `Opacity = 0`, the artifact still exists in the PDF structure, so lega
 A professional footer often includes more than just a Bates number: date, document title, or confidentiality notice. Here’s a quick way to bundle multiple pieces of text into one stamp:
 
 ```csharp
-var footerText = $"Bates {page.Number:D5}   Confidential   {DateTime.Today:MM/dd/yyyy}";
-var footerStamp = new TextStamp(footerText)
+foreach (Page page in pdfDocument.Pages)
 {
-    HorizontalAlignment = HorizontalAlignment.Center,
-    VerticalAlignment   = VerticalAlignment.Bottom,
-    BackgroundColor = Color.Transparent,
-    TextState = new TextState
+    var footerText = $"Bates {page.Number:D5}   Confidential   {DateTime.Today:MM/dd/yyyy}";
+    var footerStamp = new TextStamp(footerText)
     {
-        FontSize = 8,
-        Font     = FontRepository.FindFont("Times New Roman"),
-        ForegroundColor = Color.Gray
-    },
-    Artifact = new Artifact(ArtifactType.Artifact)
-};
+        HorizontalAlignment = HorizontalAlignment.Center,
+        VerticalAlignment   = VerticalAlignment.Bottom,
+        TextState = {
+            FontSize = 8,
+            Font = FontRepository.FindFont("Times New Roman"),
+            ForegroundColor = Color.Gray
+        }
+    };
 
-page.AddStamp(footerStamp);
+    page.AddStamp(footerStamp);
+}
 ```
 
 Notice the subtle gray color—perfect for a **add page footer pdf** that doesn’t distract from the main content but still satisfies legal requirements.
@@ -198,16 +179,16 @@ After running the full script, open `bates_artifact.pdf` in any PDF viewer:
 ## Common Questions & Edge Cases
 
 **What if my PDF already has a footer?**  
-You can adjust `VerticalAlignment` to `VerticalAlignment.Top` or change the `Margin` property to nudge the stamp above the existing footer.
+You can adjust `ArtifactVerticalAlignment` to `VerticalAlignment.Top` or change the `Margin` property to nudge the stamp above the existing footer.
 
 **Can I use a different font?**  
-Absolutely. Just replace `"Arial"` with any font name that Aspose can locate, or embed a custom TTF file via `FontRepository.AddFont("path/to/font.ttf")`.
+Absolutely. Just replace `"Arial"` with any font name that Aspose can locate, or embed a custom TTF file via `FontRepository.Sources.Add(new FolderFontSource("path/to/fontfolder"))`.
 
 **Is this approach compatible with .NET Core?**  
-Yes—Aspose.Pdf for .NET works across .NET Framework, .NET Core, and .NET 5/6. Just make sure you reference the correct NuGet package.
+Just make sure you reference the correct NuGet package.
 
 **What about performance on huge PDFs (1000+ pages)?**  
-Creating a single `TextStamp` and cloning it inside the loop is memory‑efficient. For massive files, consider processing in batches or using `PdfProcessor` to avoid loading the entire document into memory.
+For massive files, consider processing in batches or using `PdfProcessor` to avoid loading the entire document into memory.
 
 ---
 
