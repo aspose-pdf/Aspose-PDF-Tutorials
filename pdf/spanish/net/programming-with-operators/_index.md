@@ -29,7 +29,6 @@ Los tutoriales "Programación con Operadores" de Aspose.PDF para .NET le guiará
 | [Cómo cambiar la opacidad de PDF en C# con Aspose.Pdf – guía paso a paso](./how-to-change-pdf-opacity-in-c-with-aspose-pdf-step-by-step/) | Aprenda a modificar la opacidad de objetos PDF en C# con Aspose.PDF. |
 | [Crear estado gráfico personalizado en PDF usando Aspose.Pdf](./create-custom-graphics-state-in-pdf-using-aspose-pdf/) | Aprenda a crear y aplicar estados gráficos personalizados en PDF con Aspose.PDF para .NET. |
 | [Crear estado gráfico personalizado en PDF usando Aspose.Pdf](./how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/) | Guía paso a paso para crear y aplicar un estado gráfico personalizado en PDF usando Aspose.PDF para .NET. |
-| [Agregar rectángulo PDF con Aspose.Pdf – Guía completa en C#](./add-rectangle-pdf-with-aspose-pdf-complete-c-guide/) | Aprenda a añadir un rectángulo a un PDF usando Aspose.PDF para .NET con esta guía paso a paso en C#. |
 | [Crear diccionario PDF vacío en C# con Aspose.Pdf](./create-empty-pdf-dictionary-in-c-with-aspose-pdf/) Aprenda a crear un diccionario PDF vacío en C# usando Aspose.PDF para .NET.  
 | [Cómo crear un estado gráfico vacío en un PDF con C#](./how-to-create-empty-graphics-state-in-a-pdf-with-c/) | Aprenda a crear un estado gráfico vacío en un PDF usando Aspose.PDF para .NET con C#. |
 | [Cómo agregar estado gráfico PDF usando Aspose.PDF en C#](./how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/) | Aprenda a agregar y manipular el estado gráfico en un PDF con Aspose.PDF para .NET usando C#. |
