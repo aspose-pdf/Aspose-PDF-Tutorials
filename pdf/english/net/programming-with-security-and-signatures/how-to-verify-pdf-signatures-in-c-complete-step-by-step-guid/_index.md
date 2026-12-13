@@ -40,8 +40,8 @@ The good news? With just a few lines of C# and the Aspose.PDF library you can **
 
 ## Prerequisites
 
-- .NET 6.0 or later (the code works with .NET Core and .NET Framework alike).  
-- Aspose.PDF for .NET NuGet package (`Aspose.Pdf`).  
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
+- Aspose.PDF for .NET NuGet package (`Aspose.PDF`).  
 - A signed PDF file (we’ll call it `signed.pdf`).  
 - Basic familiarity with C# and the console.
 
@@ -54,7 +54,7 @@ If you’ve got those, let’s dive in.
 First things first: you need the Aspose.PDF library. Open your terminal or Package Manager Console and run:
 
 ```bash
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
 Or, if you prefer the Visual Studio UI, search for **Aspose.Pdf** in the NuGet Package Manager and install it.
@@ -96,14 +96,12 @@ using var pdfSignature = new PdfFileSignature(pdfDocument);
 
 ## Step 4 – Enumerate All Signatures in the PDF
 
-A PDF can contain multiple signatures (e.g., one per reviewer). The `GetSignNames()` method returns a collection of their internal identifiers.
+A PDF can contain multiple signatures (e.g., one per reviewer). The `GetSignatureNames()` method returns a collection of their internal identifiers.
 
 ```csharp
 // Grab every signature name – these are the IDs Aspose.PDF uses internally.
-var signatureNames = pdfSignature.GetSignNames();
+var signatureNames = pdfSignature.GetSignatureNames();
 ```
-
-If the collection is empty, the PDF simply isn’t signed, and you can skip verification altogether.
 
 ---
 
@@ -118,44 +116,41 @@ foreach (var signatureName in signatureNames)
     bool isValid = pdfSignature.VerifySignature(signatureName);
 
     // Show the outcome in the console.
-    Console.WriteLine($"Signature {signatureName} is {(isValid ? "OK" : "COMPROMISED")}");
+    Console.WriteLine($"Signature {signatureName.Name} is {(isValid ? "OK" : "COMPROMISED")}");
 }
 ```
 
-### What “OK” vs “COMPROMISED” Means
-
-- **OK** – The signature’s certificate is trusted (or at least present) and the PDF’s hash matches the signed hash. No tampering detected.
-- **COMPROMISED** – Either the document was altered after signing, the certificate is revoked/expired, or the signature data itself is corrupted.
-
-> **Edge case:** Some PDFs contain timestamps or long‑term validation (LTV) data. If you need to verify against a Certificate Revocation List (CRL) or an Online Certificate Status Protocol (OCSP) responder, you’ll have to configure `PdfFileSignature` with a `VerificationOptions` object. That’s a more advanced scenario we’ll touch on later.
+> **Edge case:** Some PDFs contain timestamps or long‑term validation (LTV) data. If you need to verify against a Certificate Revocation List (CRL) or an Online Certificate Status Protocol (OCSP) responder, you’ll have to configure `PdfFileSignature` with a `ValidationOptions` object. That’s a more advanced scenario we’ll touch on later.
 
 ---
 
-## Step 6 – (Optional) Advanced Validation with VerificationOptions
+## Step 6 – (Optional) Advanced Validation with ValidationOptions
 
-If you’re working in a regulated industry, you might need to ensure the signer’s certificate was valid at the time of signing. Here’s a quick example:
+If you’re working in a regulated industry, you might need to ensure the signer’s certificate was valid at the time of signing. Here’s a quick example using the real API:
 
 ```csharp
-using Aspose.Pdf.Facades;
-using Aspose.Pdf.Signature;
+using Aspose.Pdf.Security;
 
-// Create verification options.
-var verificationOptions = new VerificationOptions
+// Create validation options.
+var validationOptions = new ValidationOptions
 {
-    // Enable revocation checking (CRL/OCSP).
-    RevocationChecking = true,
-    // Use system trust store.
-    TrustedRootCertificates = CertificateStore.GetSystemStore()
+    // Enable revocation checking (CRL/OCSP) and strict validation.
+    ValidationMethod = ValidationMethod.All,
+    ValidationMode = ValidationMode.Strict,
+    CheckCertificateChain = true
 };
 
 foreach (var name in signatureNames)
 {
-    bool isValid = pdfSignature.VerifySignature(name, verificationOptions);
-    Console.WriteLine($"Advanced check – Signature {name}: {(isValid ? "VALID" : "INVALID")}");
+    // The overload returns a bool and also provides detailed information via out parameter.
+    bool isValid = pdfSignature.VerifySignature(name, validationOptions, out var validationResult);
+
+    Console.WriteLine($"Advanced check – Signature {name.Name}: {(isValid ? "VALID" : "INVALID")}");
+    Console.WriteLine($"  Message: {validationResult.Message}");
 }
 ```
 
-*Why bother?* Because a simple hash check might say “OK” even if the certificate was revoked later. Enabling revocation checking gives you a more legally defensible result.
+*Why bother?* Because a simple hash check might say “OK” even if the certificate was revoked later.
 
 ---
 
@@ -167,7 +162,7 @@ Putting everything together, here’s a single file you can copy‑paste into a 
 using System;
 using Aspose.Pdf;
 using Aspose.Pdf.Facades;
-using Aspose.Pdf.Signature;
+using Aspose.Pdf.Security;
 
 class Program
 {
@@ -186,7 +181,7 @@ class Program
         // -----------------------------------------------------------------
         // Step 3: Retrieve all signature identifiers
         // -----------------------------------------------------------------
-        var signatureNames = pdfSignature.GetSignNames();
+        var signatureNames = pdfSignature.GetSignatureNames();
 
         if (signatureNames.Count == 0)
         {
@@ -200,23 +195,25 @@ class Program
         foreach (var name in signatureNames)
         {
             bool isValid = pdfSignature.VerifySignature(name);
-            Console.WriteLine($"Signature {name} is {(isValid ? "OK" : "COMPROMISED")}");
+            Console.WriteLine($"Signature {name.Name} is {(isValid ? "OK" : "COMPROMISED")}");
         }
 
         // -----------------------------------------------------------------
         // Optional Step 5: Advanced verification with revocation checking
         // -----------------------------------------------------------------
-        var verificationOptions = new VerificationOptions
+        var validationOptions = new ValidationOptions
         {
-            RevocationChecking = true,
-            TrustedRootCertificates = CertificateStore.GetSystemStore()
+            ValidationMethod = ValidationMethod.All,
+            ValidationMode = ValidationMode.Strict,
+            CheckCertificateChain = true
         };
 
         Console.WriteLine("\n--- Advanced verification results ---");
         foreach (var name in signatureNames)
         {
-            bool isValid = pdfSignature.VerifySignature(name, verificationOptions);
-            Console.WriteLine($"Signature {name} (advanced) is {(isValid ? "VALID" : "INVALID")}");
+            bool isValid = pdfSignature.VerifySignature(name, validationOptions, out var validationResult);
+            Console.WriteLine($"Signature {name.Name} (advanced) is {(isValid ? "VALID" : "INVALID")}");
+            Console.WriteLine($"  Message: {validationResult.Message}");
         }
     }
 }
@@ -229,6 +226,7 @@ Signature Sig1 is OK
 
 --- Advanced verification results ---
 Signature Sig1 (advanced) is VALID
+  Message: The signature is valid.
 ```
 
 If the PDF was altered after signing, you’d see `COMPROMISED` or `INVALID` instead.
@@ -237,17 +235,14 @@ If the PDF was altered after signing, you’d see `COMPROMISED` or `INVALID` ins
 
 ## Common Questions & Gotchas
 
-- **What if `GetSignNames()` returns an empty list?**  
-  The PDF simply isn’t signed. You might want to alert the user or reject the document outright.
-
 - **Can I verify a PDF that’s password‑protected?**  
-  Yes, but you must first open it with the correct password: `new Document(path, new LoadOptions { Password = "secret" })`.
+  Yes, but you must first open it with the correct password: `new Document(path, "secret")`.
 
 - **Do I need a license for Aspose.PDF?**  
   The free evaluation works, but it adds a watermark to the output. For production use, purchase a license to remove the watermark and unlock full features.
 
 - **How do I handle signatures from unknown CAs?**  
-  Use `VerificationOptions.CustomTrustStore` to add your own root certificates, then run the verification.
+  Use `validationOptions.TrustedRootCertificates` is not available; instead, you can add custom certificates to the system store or adjust `CheckCertificateChain` as needed.
 
 ---
 
@@ -255,9 +250,7 @@ If the PDF was altered after signing, you’d see `COMPROMISED` or `INVALID` ins
 
 We’ve walked through **how to verify pdf** signatures using Aspose.PDF, covered both basic and advanced verification, and highlighted practical tips for real‑world scenarios. By following this guide you can confidently **check pdf digital signature**, **validate pdf signature**, and **verify pdf signature** in any .NET application.
 
-Next steps? Try integrating this logic into a web API that receives PDFs via HTTP, or automate batch verification for a document repository. You might also explore creating your own digital signatures with `PdfFileSignature.SignDocument`—the flip side of verification.
-
-Happy coding, and keep those PDFs trustworthy!
+Next steps? Try integrating this logic into a web API that receives PDFs via HTTP, or automate batch verification for a document repository.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
