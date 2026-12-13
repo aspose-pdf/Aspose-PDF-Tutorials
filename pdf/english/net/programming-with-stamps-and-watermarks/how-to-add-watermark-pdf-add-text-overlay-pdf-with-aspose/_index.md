@@ -32,8 +32,7 @@ schemas:
       (Page page in pdfDocument.Pages) { page.AddStamp(textStamp); } */ ```'
   - name: Expected Output
     text: Open `stamp.pdf` in any PDF viewer. You should see the semi‑transparent
-      text **“Auto‑fit”** slanted at a 45° angle, centered within a 400 × 200‑point
-      rectangle. The rest of the page content remains untouched.
+      text **“Auto‑fit”** slanted at a 45° angle.
   type: HowTo
 tags:
 - Aspose.PDF
@@ -64,18 +63,15 @@ By the end of this guide you’ll have a small console app that:
 3. Places the stamp on the first page (or every page, if you like).
 4. Saves the result as `stamp.pdf`.
 
-No external tools, no manual UI clicks—just pure C# code that you can drop into any .NET 6+ project.
+No external tools, no manual UI clicks.
 
 ---
 
 ## Prerequisites
 
-- **Aspose.PDF for .NET** (NuGet package `Aspose.Pdf`). The free trial works fine for testing.
-- .NET 6 SDK or later installed.
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - A sample PDF (`input.pdf`) placed in a folder you can reference.
 - Basic familiarity with C# and Visual Studio (or your favorite IDE).
-
-> **Pro tip:** If you’re targeting .NET Framework instead of .NET Core, the same code works; just adjust the project file accordingly.
 
 ---
 
@@ -86,10 +82,9 @@ First, spin up a console project:
 ```bash
 dotnet new console -n PdfWatermarkDemo
 cd PdfWatermarkDemo
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
-> **Why this matters:** Adding the NuGet package pulls in all the low‑level PDF parsing logic, so you don’t have to reinvent the wheel.
 
 ---
 
@@ -114,7 +109,7 @@ class Program
 }
 ```
 
-> **What’s happening?** The `Document` class parses the file and builds an in‑memory representation of pages, fonts, and resources. This is the foundation for any further manipulation.
+> **What’s happening?** This is the foundation for any further manipulation.
 
 ---
 
@@ -132,12 +127,11 @@ var textStamp = new TextStamp("Auto‑fit")
     Width = 400,
     Height = 200,
     // Optional: rotate the watermark for a classic diagonal look
-    Rotate = RotationAngle.FromDegrees(45),
+    RotateAngle = 45,
     // Optional: set opacity (0 = fully transparent, 1 = opaque)
     Opacity = 0.3,
     // Optional: choose a font and color that matches your brand
-    TextState = new TextState
-    {
+    TextState = {
         FontSize = 72,               // initial size; will be auto‑adjusted
         Font = FontRepository.FindFont("Arial"),
         FontStyle = FontStyles.Bold,
@@ -173,7 +167,7 @@ foreach (Page page in pdfDocument.Pages)
 */
 ```
 
-> **Design note:** Adding to every page is the typical **add text overlay pdf** scenario for corporate branding. The loop is cheap—Aspose handles the heavy lifting under the hood.
+> **Design note:** Adding to every page is the typical **add text overlay pdf** scenario for corporate branding.
 
 ---
 
@@ -213,10 +207,9 @@ class Program
                 AutoAdjustFontSizeToFitStampRectangle = true,
                 Width = 400,
                 Height = 200,
-                Rotate = RotationAngle.FromDegrees(45),
+                RotateAngle = 45,
                 Opacity = 0.3,
-                TextState = new TextState
-                {
+                TextState = {
                     FontSize = 72,
                     Font = FontRepository.FindFont("Arial"),
                     FontStyle = FontStyles.Bold,
@@ -238,7 +231,7 @@ class Program
 
 ### Expected Output
 
-Open `stamp.pdf` in any PDF viewer. You should see the semi‑transparent text **“Auto‑fit”** slanted at a 45° angle, centered within a 400 × 200‑point rectangle. The rest of the page content remains untouched.
+Open `stamp.pdf` in any PDF viewer. You should see the semi‑transparent text **“Auto‑fit”** slanted at a 45° angle.
 
 ---
 
@@ -252,10 +245,9 @@ var customStamp = new TextStamp("Confidential – For Internal Use Only")
     AutoAdjustFontSizeToFitStampRectangle = true,
     Width = 500,
     Height = 250,
-    Rotate = RotationAngle.FromDegrees(30),
+    RotateAngle = 30,
     Opacity = 0.2,
-    TextState = new TextState
-    {
+    TextState = {
         FontSize = 60,
         Font = FontRepository.FindFont("Times New Roman"),
         FontStyle = FontStyles.Italic,
@@ -272,14 +264,9 @@ Then add `customStamp` to the desired pages just like before. This flexibility i
 
 | Issue | Why it Happens | Fix |
 |-------|----------------|-----|
-| **Watermark appears behind existing content** | By default Aspose adds stamps **above** page content, but some PDFs have layers that obscure it. | Set `StampAlignment` to `StampAlignment.Center` *and* ensure `Opacity` is low enough to see through. |
 | **Text is clipped** | Rectangle (`Width`/`Height`) too small for the chosen font size. | Enable `AutoAdjustFontSizeToFitStampRectangle` (already done) or increase rectangle dimensions. |
-| **Performance slowdown on large PDFs** | Looping over thousands of pages adds overhead. | Create a single `TextStamp` instance and reuse it; avoid re‑instantiating inside the loop. |
-| **Font not found** | The specified font isn’t installed on the server. | Use `FontRepository.FindFont("Arial")` which falls back to a built‑in font, or embed a custom TTF using `FontRepository
-
 
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
