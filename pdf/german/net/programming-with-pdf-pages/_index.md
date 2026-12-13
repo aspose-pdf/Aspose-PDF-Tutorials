@@ -60,7 +60,6 @@ Die Tutorials enthalten Schritt‑für‑Schritt‑Anleitungen, detaillierte Cod
 | [Bates‑Nummerierung zu PDF hinzufügen mit Aspose.PDF – Vollständige Anleitung](./add-bates-numbering-to-pdf-with-aspose-pdf-complete-guide/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET eine Bates‑Nummerierung zu PDF‑Dokumenten hinzufügen – Schritt‑für‑Schritt‑Anleitung. |
 | [Leere Seite zu PDF hinzufügen – Vollständige Schritt‑für‑Schritt‑Anleitung](./add-blank-page-pdf-with-aspose-pdf-complete-guide/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET eine leere Seite zu einer PDF-Datei hinzufügen – vollständige Schritt‑für‑Schritt‑Anleitung. |
 | [Bates‑Nummerierung zu PDF hinzufügen mit Aspose – Schritt‑für‑Schritt‑Anleitung](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET eine Bates‑Nummerierung zu PDFs hinzufügen – detaillierte Schritt‑für‑Schritt‑Anleitung. |
-| [Bates‑Nummerierung zu PDF hinzufügen mit Aspose.Pdf – Schritt‑für‑Schritt‑Anleitung](./how-to-add-bates-numbering-to-a-pdf-with-aspose-pdf/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET die Bates‑Nummerierung zu einem PDF hinzufügen – detaillierte Schritt‑für‑Schritt‑Anleitung. |
 
 
 
