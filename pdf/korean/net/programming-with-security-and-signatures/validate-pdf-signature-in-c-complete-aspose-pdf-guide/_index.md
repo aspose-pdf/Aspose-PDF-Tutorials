@@ -258,7 +258,6 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 자료는 단계별 설명과 완전한 코드 예제를 제공해 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
-- [Aspose.PDF와 함께 C#에서 PDF 디지털 서명 검증](/pdf/english/net/programming-with-security-and-signatures/validate-pdf-digital-signature-in-c-with-aspose-pdf/)
 - [PDF 서명 튜토리얼: Aspose.PDF로 PDF 디지털 서명 검증](/pdf/english/net/programming-with-security-and-signatures/pdf-signature-tutorial-validate-a-pdf-digital-signature-with/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
