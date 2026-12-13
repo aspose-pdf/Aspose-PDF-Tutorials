@@ -35,10 +35,10 @@ In this tutorial you’ll see a ready‑to‑run C# example that **loops through
 
 ## Add page numbers pdf – Overview
 
-Before we dive into code, let’s clarify what “add page numbers pdf” really means in the Aspose.Pdf world. The library treats any piece of text you place on a page as a **TextStamp**. By creating one stamp with a page placeholder (`{page}`) and applying it to each page, you automatically get sequential numbering. The same stamp can carry additional text, so you can **add footer text** like “Confidential” or a case‑specific identifier.
+Before we dive into code, let’s clarify what “add page numbers pdf” really means in the Aspose.Pdf world. The library provides several ways to add text, including `TextStamp`, `TextFragment`, and other text objects. A stamp can contain any text you assign, so you can include extra footer text such as “Confidential” together with the page number by using a formatted string or adding a second stamp.
 
 > **Why use a stamp instead of editing the PDF content stream?**  
-> Stamps are high‑level objects that respect page margins, rotation, and existing graphics. They’re also far easier to maintain—just change a few properties and re‑run the script.
+> They can be configured via properties, making it straightforward to adjust their appearance.
 
 ## Loop through PDF pages to apply stamps
 
@@ -65,11 +65,11 @@ using (var pdfDocument = new Document(sourcePdfPath))
 }
 ```
 
-> **Pro tip:** If your PDF is huge (hundreds of pages), consider processing it in batches to keep memory usage low. Aspose.Pdf streams pages lazily, so the loop itself is already pretty efficient.
+> **Pro tip:** If your PDF is huge (hundreds of pages), consider processing it in batches to keep memory usage low.
 
 ## Add bates numbering and footer text
 
-Now that we can walk through each page, let’s create a **reusable TextStamp** that carries both the page number and optional footer text. The `{page}` placeholder is automatically replaced by the current page index.
+Now that we can walk through each page, let’s create a **reusable TextStamp** that carries both the page number and optional footer text.
 
 ```csharp
 // Create a stamp that will be reused for every page
@@ -81,9 +81,12 @@ var batesStamp = new TextStamp("Bates-{page} – Confidential")
     // Align left‑bottom so it behaves like a traditional footer
     HorizontalAlignment = HorizontalAlignment.Left,
     VerticalAlignment   = VerticalAlignment.Bottom,
-    // Font styling – Times New Roman, 10pt, bold, gray
-    Font = new Font(FontFamily.TimesRoman, 10, FontStyle.Bold),
-    TextState = { ForegroundColor = Color.Gray }
+    // Font styling – Times New Roman, 10pt, gray
+    TextState = {
+        Font = FontRepository.FindFont("Times New Roman"),
+        FontSize = 10,
+        ForegroundColor = Color.Gray
+    }
 };
 
 // Attach the stamp to every page
@@ -93,9 +96,7 @@ foreach (Page page in pdfDocument.Pages)
 
 ### Why this works
 
-* **`Bates-{page}`** – Aspose substitutes `{page}` with the actual page number, giving you a classic Bates number automatically.
-* **`Confidential`** – This is the **add footer text** part. You can replace it with any string, even pull data from a database.
-* **Styling** – Using `TextState` lets you tweak color, opacity, and even rotation without touching the PDF's inner content streams.
+* **`Confidential`** – This is the **add footer text** part. You can replace it with any string, even data pulled from a database.
 
 If you only need plain numbers, drop the “Bates‑” prefix and the extra text:
 
@@ -106,8 +107,11 @@ var simpleStamp = new TextStamp("{page}")
     YIndent = 20,
     HorizontalAlignment = HorizontalAlignment.Center,
     VerticalAlignment   = VerticalAlignment.Bottom,
-    Font = new Font(FontFamily.Helvetica, 12, FontStyle.Regular),
-    TextState = { ForegroundColor = Color.Black }
+    TextState = {
+        Font = FontRepository.FindFont("Helvetica"),
+        FontSize = 12,
+        ForegroundColor = Color.Black
+    }
 };
 ```
 
@@ -122,9 +126,12 @@ var watermark = new TextStamp("DRAFT")
     HorizontalAlignment = HorizontalAlignment.Center,
     VerticalAlignment   = VerticalAlignment.Center,
     // Make it big and light
-    Font = new Font(FontFamily.Helvetica, 72, FontStyle.Bold),
-    TextState = { ForegroundColor = Color.Red, FontSize = 72, FontStyle = FontStyle.Bold, 
-                  Transparency = 0.5f }   // 50% transparent
+    TextState = {
+        Font = FontRepository.FindFont("Helvetica"),
+        FontSize = 72,
+        ForegroundColor = Color.Red
+    },
+    Opacity = 0.5 // 50% transparent
 };
 
 // Apply the watermark on top of the page‑number stamp
@@ -135,7 +142,6 @@ foreach (Page page in pdfDocument.Pages)
 }
 ```
 
-> **Note:** Order matters. Adding the watermark first ensures the page numbers stay readable on top of the semi‑transparent text.
 
 ## Save the PDF and verify results
 
@@ -182,8 +188,11 @@ using (var pdfDocument = new Document(sourcePdfPath))
         YIndent = 20,
         HorizontalAlignment = HorizontalAlignment.Left,
         VerticalAlignment   = VerticalAlignment.Bottom,
-        Font = new Font(FontFamily.TimesRoman, 10, FontStyle.Bold),
-        TextState = { ForegroundColor = Color.Gray }
+        TextState = {
+            Font = FontRepository.FindFont("Times New Roman"),
+            FontSize = 10,
+            ForegroundColor = Color.Gray
+        }
     };
 
     // ---------- Optional watermark ----------
@@ -191,8 +200,12 @@ using (var pdfDocument = new Document(sourcePdfPath))
     {
         HorizontalAlignment = HorizontalAlignment.Center,
         VerticalAlignment   = VerticalAlignment.Center,
-        Font = new Font(FontFamily.Helvetica, 72, FontStyle.Bold),
-        TextState = { ForegroundColor = Color.Red, Transparency = 0.5f }
+        TextState = {
+            Font = FontRepository.FindFont("Helvetica"),
+            FontSize = 72,
+            ForegroundColor = Color.Red
+        },
+        Opacity = 0.5 // 50% transparent
     };
 
     // ---------- Apply stamps to every page ----------
@@ -208,7 +221,7 @@ using (var pdfDocument = new Document(sourcePdfPath))
 }
 ```
 
-Save this as `AddPageNumbers.cs`, restore the Aspose.Pdf NuGet package (`Install-Package Aspose.Pdf`), and run it. You’ll get a **add page numbers pdf** file that also demonstrates **add bates numbering**, **add footer text**, **add custom watermark**, and the classic **loop through pdf pages** pattern—all in one tidy script.
+Save this as `AddPageNumbers.cs`, restore the Aspose.Pdf NuGet package (`Install-Package Aspose.PDF`), and run it. You’ll get a **add page numbers pdf** file that also demonstrates **add bates numbering**, **add footer text**, **add custom watermark**, and the classic **loop through pdf pages** pattern—all in one tidy script.
 
 ![add page numbers pdf example](https://example.com/images/add-page-numbers-pdf.png "Screenshot showing numbered PDF pages with footer and watermark")
 
