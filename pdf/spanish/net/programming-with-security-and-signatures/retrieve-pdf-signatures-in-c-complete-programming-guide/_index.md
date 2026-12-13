@@ -304,7 +304,6 @@ Ahora sabes exactamente cómo **retrieve PDF signatures** en C# con Aspose.Pdf, 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Verificar firmas PDF en C# – Cómo leer archivos PDF firmados](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Dominar Aspose.PDF .NET: Cómo verificar firmas digitales en archivos PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Cómo eliminar firmas digitales PDF usando Aspose.PDF .NET | Guía completa](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
 

@@ -295,7 +295,6 @@ Ada pertanyaan atau PDF yang sulit yang menolak bekerja sama? Tinggalkan komenta
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Periksa Tanda Tangan PDF di C# – Cara Membaca File PDF yang Ditandatangani](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Menguasai Aspose.PDF .NET&#58; Cara Memverifikasi Tanda Tangan Digital dalam File PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Cara Menghapus Tanda Tangan Digital PDF Menggunakan Aspose.PDF .NET | Panduan Lengkap](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
 

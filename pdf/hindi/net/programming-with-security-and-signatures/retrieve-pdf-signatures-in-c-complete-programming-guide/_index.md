@@ -295,7 +295,6 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स उन निकटवर्ती विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करती हैं।
 
-- [Check PDF Signatures in C# – How to Read Signed PDF Files](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Mastering Aspose.PDF .NET&#58; How to Verify Digital Signatures in PDF Files](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
 

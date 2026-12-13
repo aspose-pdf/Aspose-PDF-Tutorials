@@ -305,7 +305,6 @@ Des questions ou un PDF récalcitrant ? Laissez un commentaire ci‑dessous—
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Vérifier les signatures PDF en C# – Comment lire les fichiers PDF signés](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Maîtriser Aspose.PDF .NET : comment vérifier les signatures numériques dans les fichiers PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Comment supprimer les signatures numériques PDF avec Aspose.PDF .NET | Guide complet](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
 

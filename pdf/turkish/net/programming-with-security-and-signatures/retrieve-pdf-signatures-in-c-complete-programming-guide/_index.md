@@ -305,7 +305,6 @@ Sorularınız mı var ya da işbirliği yapmayı reddeden zor bir PDF mi var? A�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#'ta PDF İmzalarını Kontrol Et – İmzalı PDF Dosyalarını Nasıl Okursunuz](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Aspose.PDF .NET'de Uzmanlaşma: PDF Dosyalarında Dijital İmzaları Nasıl Doğrularsınız](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Aspose.PDF .NET Kullanarak PDF Dijital İmzalarını Nasıl Kaldırırsınız | Tam Kılavuz](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
 

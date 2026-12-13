@@ -304,7 +304,6 @@ Har du frågor eller en knepig PDF som vägrar samarbeta? Lämna en kommentar ne
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Kontrollera PDF‑signaturer i C# – Hur man läser signerade PDF‑filer](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Mästra Aspose.PDF .NET&#58; Hur man verifierar digitala signaturer i PDF‑filer](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Hur man tar bort PDF‑digitala signaturer med Aspose.PDF .NET | Komplett guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
 

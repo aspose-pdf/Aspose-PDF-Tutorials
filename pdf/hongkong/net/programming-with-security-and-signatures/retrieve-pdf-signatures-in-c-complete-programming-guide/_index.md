@@ -292,7 +292,6 @@ class Program
 
 以下教學涵蓋與本指南緊密相關的主題，建立在所示技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [在 C# 中檢查 PDF 簽章 – 如何讀取已簽署的 PDF 檔案](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [精通 Aspose.PDF .NET：如何驗證 PDF 檔案中的數位簽章](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [使用 Aspose.PDF .NET 移除 PDF 數位簽章 | 完整指南](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
 

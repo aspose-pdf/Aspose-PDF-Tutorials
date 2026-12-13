@@ -303,7 +303,6 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 관련 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [C#에서 PDF 서명 확인 – 서명된 PDF 파일 읽는 방법](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Aspose.PDF .NET 마스터하기: PDF 파일에서 디지털 서명 검증하는 방법](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Aspose.PDF .NET을 사용해 PDF 디지털 서명 제거하기 | 완전 가이드](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
 

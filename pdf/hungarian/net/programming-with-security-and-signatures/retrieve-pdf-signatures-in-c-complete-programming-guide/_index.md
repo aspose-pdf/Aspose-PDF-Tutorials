@@ -305,7 +305,6 @@ Van kérdésed vagy egy nehézkes PDF, ami nem akar együttműködni? Hagyj egy 
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [PDF aláírások ellenőrzése C#‑ban – Hogyan olvassuk az aláírt PDF fájlokat](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Az Aspose.PDF .NET mesterfogása: Digitális aláírások ellenőrzése PDF fájlokban](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [PDF digitális aláírások eltávolítása Aspose.PDF .NET használatával | Teljes útmutató](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
 

@@ -305,7 +305,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Έλεγχος Υπογραφών PDF σε C# – Πώς να Διαβάσετε Υπογεγραμμένα PDF Αρχεία](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Αριστοτεχνική Χρήση του Aspose.PDF .NET&#58; Πώς να Επαληθεύσετε Ψηφιακές Υπογραφές σε Αρχεία PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Πώς να Αφαιρέσετε Ψηφιακές Υπογραφές PDF Χρησιμοποιώντας το Aspose.PDF .NET | Πλήρης Οδηγός](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
 
