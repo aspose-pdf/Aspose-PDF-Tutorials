@@ -49,10 +49,10 @@ Working with PDF opacity is a common requirement for watermarks, overlay graphic
 
 Before you start, make sure you have:
 
-* **Aspose.Pdf for .NET** (version 23.12 or later). You can install it via NuGet:
+* **Aspose.Pdf for .NET** (the latest version). You can install it via NuGet:
 
 ```bash
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
 * A .NET development environment (Visual Studio, VS Code, or the `dotnet` CLI).
@@ -66,8 +66,6 @@ The first operation is to open the existing PDF. Using a `using` block guarantee
 
 ```csharp
 using Aspose.Pdf;
-using Aspose.Pdf.Cos;
-using Aspose.Pdf.Tools;
 
 // ...
 
@@ -105,7 +103,7 @@ if (resourcesEditor.ContainsKey("ExtGState"))
 else
 {
     // Create a fresh ExtGState dictionary and add it to the resources
-    extGStateDict = new CosPdfDictionary(pdfDocument);
+    extGStateDict = new CosPdfDictionary(firstPage.Resources);
     resourcesEditor["ExtGState"] = extGStateDict;
 }
 ```
@@ -118,14 +116,13 @@ A graphics state is a collection of PDF rendering parameters. Here we set:
 
 * **CA** – stroke opacity (1 = fully opaque)
 * **ca** – fill opacity (0.5 = 50 % transparent)
-* **BM** – blend mode (`Normal` is the default, but you can experiment with `Multiply`, `Screen`, etc.)
 
 ```csharp
 // Create an empty dictionary that will become the new graphics state
 var graphicsState = CosPdfDictionary.CreateEmptyDictionary(pdfDocument);
 
 // Prepare the entries
-var graphicsStateEntries = new KeyValuePair<string, ICosPdfPrimitive>[]
+var graphicsStateEntries = new[]
 {
     new KeyValuePair<string, ICosPdfPrimitive>("CA", new CosPdfNumber(1)),   // stroke opacity
     new KeyValuePair<string, ICosPdfPrimitive>("ca", new CosPdfNumber(0.5)), // fill opacity
@@ -139,7 +136,7 @@ foreach (var entry in graphicsStateEntries)
 }
 ```
 
-*Insight*: The `CosPdfNumber` values are floating‑point numbers between 0 and 1. Changing them lets you fine‑tune how transparent strokes and fills appear. The blend mode determines how the transparent content interacts with underlying graphics.
+Changing them lets you fine‑tune how transparent strokes and fills appear. The blend mode determines how the transparent content interacts with underlying graphics.
 
 ## Step 5: Register the graphics state in ExtGState
 
@@ -153,20 +150,29 @@ extGStateDict.Add("GS0", graphicsState); // "GS0" becomes the identifier you’l
 
 ## Step 6: Apply the graphics state to page content (optional)
 
-If you want to apply the new opacity to existing page elements, you need to modify the page’s content stream. Below is a simple example that adds a semi‑transparent rectangle on top of the page.
+If you want to apply the new opacity to existing page elements, you need to modify the page’s content stream. Below is a simple example that adds a semi‑transparent rectangle on top of the page by inserting the required PDF operators directly.
 
 ```csharp
-// Build a content stream that sets the graphics state and draws a rectangle
-var contentBuilder = new Aspose.Pdf.Operators.ContentBuilder(pdfDocument);
-contentBuilder.SetGraphicsState("GS0");
-contentBuilder.SetFillColor(Color.FromRgb(255, 0, 0)); // red fill
-contentBuilder.Rectangle(100, 500, 200, 100); // x, y, width, height
-contentBuilder.FillPath();
+// Save the current graphics state
+firstPage.Contents.Add(new GSave());
 
-firstPage.Contents.Add(contentBuilder);
+// Select the custom graphics state we just created
+firstPage.Contents.Add(new GS("GS0"));
+
+// Set the fill color to red (values are 0‑1)
+firstPage.Contents.Add(new SetRGBColor(1, 0, 0));
+
+// Draw a rectangle: x = 100, y = 500, width = 200, height = 100
+firstPage.Contents.Add(new Re(100, 500, 200, 100));
+
+// Fill the rectangle using the current graphics state
+firstPage.Contents.Add(new Fill());
+
+// Restore the previous graphics state
+firstPage.Contents.Add(new GRestore());
 ```
 
-*Why it works*: The `SetGraphicsState` operator tells the PDF interpreter to use the parameters defined in `GS0` for all subsequent drawing commands. The rectangle therefore appears with 50 % fill opacity while keeping its stroke fully opaque.
+The rectangle therefore appears with 50 % fill opacity while keeping its stroke fully opaque.
 
 ## Step 7: Save the modified PDF
 
@@ -189,12 +195,10 @@ Putting everything together, here is a single, runnable program that changes PDF
 
 ```csharp
 using System;
-using Aspose.Pdf;
-using Aspose.Pdf.Cos;
-using Aspose.Pdf.Tools;
 using System.Collections.Generic;
+using Aspose.Pdf;
+using Aspose.Pdf.DataEditor;
 using Aspose.Pdf.Operators;
-using Aspose.Pdf.Drawing;
 
 class ChangePdfTransparency
 {
@@ -213,7 +217,7 @@ class ChangePdfTransparency
                 extGStateDict = resourcesEditor["ExtGState"].ToCosPdfDictionary();
             else
             {
-                extGStateDict = new CosPdfDictionary(pdfDocument);
+                extGStateDict = new CosPdfDictionary(firstPage.Resources);
                 resourcesEditor["ExtGState"] = extGStateDict;
             }
 
@@ -231,12 +235,12 @@ class ChangePdfTransparency
             extGStateDict.Add("GS0", graphicsState);
 
             // OPTIONAL: draw a semi‑transparent rectangle using GS0
-            var builder = new ContentBuilder(pdfDocument);
-            builder.SetGraphicsState("GS0");
-            builder.SetFillColor(Color.FromRgb(255, 0, 0)); // red
-            builder.Rectangle(100, 500, 200, 100);
-            builder.FillPath();
-            firstPage.Contents.Add(builder);
+            firstPage.Contents.Add(new GSave());
+            firstPage.Contents.Add(new GS("GS0"));
+            firstPage.Contents.Add(new SetRGBColor(1, 0, 0)); // red fill
+            firstPage.Contents.Add(new Re(100, 500, 200, 100));
+            firstPage.Contents.Add(new Fill());
+            firstPage.Contents.Add(new GRestore());
 
             // Save the result
             pdfDocument.Save("YOUR_DIRECTORY/output.pdf");
@@ -258,10 +262,7 @@ class ChangePdfTransparency
 | Question | Answer |
 |----------|--------|
 | **Can I change only the stroke opacity?** | Set `CA` to the desired value and leave `ca` at `1`. |
-| **What blend modes are supported?** | All standard PDF blend modes (`Normal`, `Multiply`, `Screen`, `Overlay`, etc.) are accepted via the `BM` entry. |
-| **Do I need to clean up the dictionary after use?** | No. The `CosPdfDictionary` objects are managed by Aspose.Pdf and are written to the file when you call `Save`. |
 | **How does this work with encrypted PDFs?** | Load the document with the proper password (`new Document(path, password)`). The graphics‑state manipulation works the same once the document is decrypted in memory. |
-| **Is it possible to apply the same graphics state to multiple pages?** | Yes. Add the `GS0` entry to each page’s `ExtGState` dictionary, or create a single shared dictionary in the document’s global resources and reference it from each page. |
 
 ## Tips and best practices
 
