@@ -214,7 +214,6 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Vytvoření PDF dokumentu C# – Přidání Bates číslování](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
 - [Přidání Bates číslování PDF – Průvodce krok za krokem číslování PDF stránek](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
-- [Aspose PDF tutoriál – Vložení prázdné stránky a aktualizace Bates číslování](/pdf/english/net/programming-with-pdf-pages/aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

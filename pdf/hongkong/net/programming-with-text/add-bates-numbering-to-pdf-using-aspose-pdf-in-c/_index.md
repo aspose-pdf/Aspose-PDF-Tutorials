@@ -211,7 +211,6 @@ static void ApplyBatesNumbering(string src, string dst, string prefix, int start
 
 - [建立 PDF 文件 C# – 添加 Bates 編號](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
 - [添加 Bates 編號 PDF – 步驟說明指南：為 PDF 頁面編號](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
-- [Aspose PDF 教學 – 插入空白頁並更新 Bates 編號](/pdf/english/net/programming-with-pdf-pages/aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

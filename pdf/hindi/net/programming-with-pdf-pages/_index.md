@@ -66,7 +66,6 @@
 | [Aspose के साथ Bates नंबरिंग PDF जोड़ें – चरण‑दर‑चरण गाइड](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Aspose के साथ PDF में Bates नंबरिंग जोड़ने की चरण‑दर‑चरण गाइड। |
 | [Aspose.Pdf के साथ PDF में बेट्स नंबरिंग कैसे जोड़ें](./how-to-add-bates-numbering-to-a-pdf-with-aspose-pdf/) | Aspose.Pdf का उपयोग करके PDF में बेट्स नंबरिंग जोड़ने की चरण‑दर‑श... |
 
-| [Aspose PDF ट्यूटोरियल – खाली पृष्ठ डालें और Bates नंबरिंग अपडेट करें](./aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/) | .NET के लिए Aspose.PDF का उपयोग करके PDF में खाली पृष्ठ डालें और Bates नंबरिंग अपडेट करने की चरण‑दर‑श... |
 
 | [खाली PDF पेज बनाएं – पूर्ण PDF ड्राइंग ट्यूटोरियल](./create-blank-pdf-page-full-pdf-drawing-tutorial/) | .NET के लिए Aspose.PDF का उपयोग करके एक खाली PDF पेज बनाना और पूर्ण ड्राइंग क्षमताओं को सीखें। |
 | [C# में PDF दस्तावेज़ बनाएं – PDF में पेज जोड़ें और आयत बनाएं](./create-pdf-document-in-c-add-page-to-pdf-rectangle/) | C# के साथ Aspose.PDF का उपयोग करके PDF बनाना, पेज जोड़ना और आयत बनाना सीखें। |

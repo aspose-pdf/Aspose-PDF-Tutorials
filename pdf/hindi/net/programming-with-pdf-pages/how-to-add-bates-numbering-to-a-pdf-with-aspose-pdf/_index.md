@@ -338,7 +338,6 @@ using (var ms = new MemoryStream())
 
 - [PDF दस्तावेज़ बनाएं C# – Bates नंबरिंग गाइड](/pdf/english/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/)
 - [C# के साथ PDF में Bates नंबरिंग कैसे जोड़ें – पूर्ण गाइड](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-c-complete-guide/)
-- [Aspose PDF ट्यूटोरियल – खाली पृष्ठ डालें और Bates नंबरिंग अपडेट करें](/pdf/english/net/programming-with-pdf-pages/aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

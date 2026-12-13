@@ -66,7 +66,6 @@
 | [تغيير شفافية PDF في C# باستخدام Aspose.PDF – دليل خطوة بخطوة](./change-opacity-pdf-in-c-with-aspose-pdf-step-by-step-guide/) | دليل خطوة بخطوة لتغيير شفافية ملفات PDF باستخدام Aspose.PDF لـ .NET في C#. |
 | [إضافة ترقيم Bates إلى PDF باستخدام Aspose – دليل خطوة بخطوة](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | دليل خطوة بخطوة لإضافة ترقيم Bates إلى ملفات PDF باستخدام Aspose.PDF لـ .NET. |  
 
-| [إدراج صفحة فارغة وتحديث ترقيم Bates](./aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/) | دليل خطوة بخطوة لإدراج صفحة فارغة في ملف PDF وتحديث ترقيم Bates باستخدام Aspose.PDF لـ .NET. |  
 
 | [إنشاء صفحة PDF فارغة – دليل كامل لرسم PDF](./create-blank-pdf-page-full-pdf-drawing-tutorial/) | دليل خطوة بخطوة لإنشاء صفحة PDF فارغة باستخدام Aspose.PDF لـ .NET مع شرح كامل للرسم. |
 | [إنشاء مستند PDF في C# – إضافة صفحة إلى PDF ومربع](./create-pdf-document-in-c-add-page-to-pdf-rectangle/) | دليل خطوة بخطوة لإنشاء مستند PDF وإضافة صفحة ومربع باستخدام Aspose.PDF لـ .NET. |

@@ -337,7 +337,6 @@ using (var ms = new MemoryStream())
 
 - [PDF 문서 만들기 C# – Bates Numbering 가이드](/pdf/english/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/)
 - [C#로 PDF에 Bates Numbering 추가 방법 – 완전 가이드](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-c-complete-guide/)
-- [Aspose PDF 튜토리얼 – 빈 페이지 삽입 및 Bates Numbering 업데이트](/pdf/english/net/programming-with-pdf-pages/aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
