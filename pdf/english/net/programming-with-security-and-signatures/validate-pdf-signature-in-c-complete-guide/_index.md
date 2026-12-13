@@ -31,7 +31,7 @@ url: /net/programming-with-security-and-signatures/validate-pdf-signature-in-c-c
 
 Ever needed to **validate PDF signature** but weren’t sure where to start? You’re not alone. In many enterprise apps we have to prove that a PDF really comes from a trusted source, and the simplest way is to call a Certificate Authority (CA) from C#.  
 
-In this tutorial we’ll walk through a **complete, runnable solution** that shows you how to **verify PDF digital signature**, check its validity, and even **validate signature against CA** using the Aspose.Pdf library. By the end you’ll have a self‑contained program you can drop into any .NET project—no missing pieces, no vague “see the docs” shortcuts.
+In this tutorial we’ll walk through a **complete, runnable solution** that shows you how to **verify PDF digital signature**, check its validity, and optionally **validate the signature against a Certificate Authority** using a custom HTTP call. By the end you’ll have a self‑contained program you can drop into any .NET project—no missing pieces, no vague “see the docs” shortcuts.
 
 ## What You’ll Learn
 
@@ -43,8 +43,8 @@ In this tutorial we’ll walk through a **complete, runnable solution** that sho
 
 ### Prerequisites
 
-- .NET 6.0 or later (the code works with .NET Core and .NET Framework as well).
-- Aspose.Pdf for .NET (you can grab the latest NuGet package with `dotnet add package Aspose.Pdf`).
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
+- Aspose.Pdf for .NET (you can grab the latest NuGet package with `dotnet add package Aspose.PDF`).
 - A PDF that already contains a digital signature.
 - Access to a CA validation service (the example uses `https://ca.example.com/validate` as a placeholder).
 
@@ -59,7 +59,7 @@ First, create a console app (or integrate the code into your existing solution).
 ```bash
 dotnet new console -n PdfSignatureValidator
 cd PdfSignatureValidator
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
 > **Why this matters:** Without the Aspose.Pdf library you won’t have access to `PdfFileSignature`, the class that actually talks to the signature data inside the PDF.
@@ -80,7 +80,6 @@ class Program
         // Step 2: Load the PDF document you want to validate
         string pdfPath = @"YOUR_DIRECTORY/input.pdf";
 
-        // The Document constructor reads the file into memory.
         Document pdfDocument = new Document(pdfPath);
 
         // From here on we can work with the signature facade.
@@ -88,11 +87,11 @@ class Program
     }
 ```
 
-> **What’s happening?** `Document` parses the PDF structure, exposing pages, annotations, and, importantly for us, any embedded signatures. If the file isn’t a valid PDF, Aspose throws a `FileFormatException`—catch it if you need graceful error handling.
+> **What’s happening?** `Document` parses the PDF structure, exposing pages, annotations, and, importantly for us, any embedded signatures.
 
 ## Step 3: Create a `PdfFileSignature` Object
 
-The `PdfFileSignature` class is the gateway to all signature‑related operations. It wraps the `Document` we just loaded.
+It wraps the `Document` we just loaded.
 
 ```csharp
     private static void ValidateSignature(Document pdfDocument)
@@ -109,22 +108,31 @@ Before we call the external CA, it’s good practice to check that the PDF actua
 
 ```csharp
         // Optional: Ensure at least one signature exists
-        if (!pdfSignature.SignaturesExist)
+        if (!pdfSignature.ContainsSignature())
         {
             Console.WriteLine("No digital signatures found in the PDF.");
             return;
         }
 
-        // Optional: Perform a quick integrity check
-        bool isLocallyValid = pdfSignature.VerifySignature();
+        // Optional: Perform a quick integrity check on the first signature
+        var signatureNames = pdfSignature.GetSignatureNames();
+        if (signatureNames.Count == 0)
+        {
+            Console.WriteLine("No signature names were returned.");
+            return;
+        }
+
+        // Verify the first signature (you can iterate over all names if needed)
+        var firstSignature = signatureNames[0];
+        bool isLocallyValid = pdfSignature.VerifySignature(firstSignature);
         Console.WriteLine($"Local integrity check passed: {isLocallyValid}");
 ```
 
-> **Edge case:** Some PDFs embed multiple signatures. `VerifySignature()` checks the *first* one by default. If you need to iterate, use `pdfSignature.GetSignatures()` and validate each entry.
+> **Edge case:** Some PDFs embed multiple signatures. `VerifySignature(firstSignature)` checks the specific signature you pass. If you need to iterate, use `pdfSignature.GetSignatureNames()` and validate each entry.
 
 ## Step 5: Validate the Signature Against a Certificate Authority
 
-Now comes the core of the tutorial—sending the signature data to a CA endpoint. Aspose abstracts the HTTP call behind `ValidateSignatureAgainstCa`.
+Now comes the core of the tutorial—sending the signature’s certificate to a CA endpoint. Aspose does not provide a built‑in `ValidateSignatureAgainstCa` method, so we extract the certificate ourselves and perform a simple HTTP POST.
 
 ```csharp
         // Step 5: Validate the digital signature against a CA endpoint
@@ -132,8 +140,32 @@ Now comes the core of the tutorial—sending the signature data to a CA endpoint
 
         try
         {
-            bool isSignatureValid = pdfSignature.ValidateSignatureAgainstCa(caUrl);
-            Console.WriteLine($"Signature validation result: {isSignatureValid}");
+            // Extract the X.509 certificate for the first signature
+            if (pdfSignature.TryExtractCertificate(firstSignature, out System.Security.Cryptography.X509Certificates.X509Certificate2 cert))
+            {
+                // Prepare the certificate data (Base64‑encoded DER)
+                string certBase64 = Convert.ToBase64String(cert.Export(System.Security.Cryptography.X509Certificates.X509ContentType.Cert));
+
+                // Build a minimal JSON payload
+                string jsonPayload = $"{{ \"certificate\": \"{certBase64}\" }}";
+
+                using var httpClient = new System.Net.Http.HttpClient();
+                var content = new System.Net.Http.StringContent(jsonPayload, System.Text.Encoding.UTF8, "application/json");
+
+                // Send the request synchronously for simplicity
+                var response = httpClient.PostAsync(caUrl, content).Result;
+                response.EnsureSuccessStatusCode();
+
+                // Expect a JSON response like { "valid": true }
+                string responseBody = response.Content.ReadAsStringAsync().Result;
+                bool isSignatureValid = responseBody.Contains("\"valid\":true");
+
+                Console.WriteLine($"Signature validation result from CA: {isSignatureValid}");
+            }
+            else
+            {
+                Console.WriteLine("Failed to extract the certificate from the signature.");
+            }
         }
         catch (Exception ex)
         {
@@ -144,14 +176,13 @@ Now comes the core of the tutorial—sending the signature data to a CA endpoint
 }
 ```
 
-### What the Method Does Behind the Scenes
+### What the Code Does
 
-1. **Extracts the X.509 certificate** embedded in the PDF signature.
-2. **Serializes the certificate** (usually in PEM format) and sends it via HTTPS POST to the CA URL.
-3. **Receives a JSON response** like `{ "valid": true, "reason": "Trusted root" }`.
-4. **Parses the response** and returns `true` if the CA says the certificate is trusted.
+1. **Extracts the X.509 certificate** embedded in the selected PDF signature.
+2. **Base64‑encodes** the certificate and wraps it in a tiny JSON document.
+3. **Posts** the JSON to the CA URL using `HttpClient`.
 
-> **Why validate against a CA?** A local hash check only proves the document hasn’t been tampered with *since it was signed*. The CA step confirms that the signer’s certificate chains up to a root you trust.
+> **Why validate against a CA?** A local hash check only proves the document hasn’t been tampered with *since it was signed*.
 
 ## Step 6: Run the Program and Interpret the Output
 
@@ -165,21 +196,18 @@ Typical console output:
 
 ```
 Local integrity check passed: True
-Signature validation result: True
+Signature validation result from CA: True
 ```
 
 - If `Local integrity check passed` is `False`, the PDF was altered after signing.
-- If `Signature validation result` is `False`, the CA could not validate the certificate—maybe it’s revoked or the chain is broken.
 
 ## Handling Common Edge Cases
 
 | Situation                              | What to Do                                                                                         |
 |----------------------------------------|----------------------------------------------------------------------------------------------------|
-| **Multiple signatures**                | Loop through `pdfSignature.GetSignatures()` and validate each individually.                       |
+| **Multiple signatures**                | Loop through `pdfSignature.GetSignatureNames()` and validate each individually.                   |
 | **CA endpoint unreachable**            | Wrap the call in a `try/catch` (as shown) and fallback to a cached trust list if you have one.   |
-| **Certificate revocation check**       | Use `pdfSignature.VerifySignature(true)` to enable CRL/OCSP checks (requires network access).     |
-| **Large PDFs ( > 100 MB )**            | Load the file with a `FileStream` and pass it to `new Document(stream)` to reduce memory pressure. |
-| **Self‑signed certificates**           | You’ll need to add the signer’s public key to your trusted store before validation.               |
+| **Self‑signed certificates**           | Add the signer’s public key to your trusted store before validation.                             |
 
 ## Full Working Example (All Code in One Place)
 
@@ -187,6 +215,9 @@ Signature validation result: True
 using System;
 using Aspose.Pdf;
 using Aspose.Pdf.Facades;
+using System.Net.Http;
+using System.Text;
+using System.Security.Cryptography.X509Certificates;
 
 class Program
 {
@@ -206,13 +237,21 @@ class Program
         // -------------------------------------------------
         // Step 3: Quick local verification (optional)
         // -------------------------------------------------
-        if (!pdfSignature.SignaturesExist)
+        if (!pdfSignature.ContainsSignature())
         {
             Console.WriteLine("No digital signatures found in the PDF.");
             return;
         }
 
-        bool isLocallyValid = pdfSignature.VerifySignature();
+        var signatureNames = pdfSignature.GetSignatureNames();
+        if (signatureNames.Count == 0)
+        {
+            Console.WriteLine("No signature names were returned.");
+            return;
+        }
+
+        var firstSignature = signatureNames[0];
+        bool isLocallyValid = pdfSignature.VerifySignature(firstSignature);
         Console.WriteLine($"Local integrity check passed: {isLocallyValid}");
 
         // -------------------------------------------------
@@ -222,8 +261,26 @@ class Program
 
         try
         {
-            bool isSignatureValid = pdfSignature.ValidateSignatureAgainstCa(caUrl);
-            Console.WriteLine($"Signature validation result: {isSignatureValid}");
+            if (pdfSignature.TryExtractCertificate(firstSignature, out X509Certificate2 cert))
+            {
+                string certBase64 = Convert.ToBase64String(cert.Export(X509ContentType.Cert));
+                string jsonPayload = $"{{ \"certificate\": \"{certBase64}\" }}";
+
+                using var httpClient = new HttpClient();
+                var content = new StringContent(jsonPayload, Encoding.UTF8, "application/json");
+
+                var response = httpClient.PostAsync(caUrl, content).Result;
+                response.EnsureSuccessStatusCode();
+
+                string responseBody = response.Content.ReadAsStringAsync().Result;
+                bool isSignatureValid = responseBody.Contains("\"valid\":true");
+
+                Console.WriteLine($"Signature validation result from CA: {isSignatureValid}");
+            }
+            else
+            {
+                Console.WriteLine("Failed to extract the certificate from the signature.");
+            }
         }
         catch (Exception ex)
         {
@@ -247,7 +304,6 @@ We’ve just **validated PDF signature** in C# from start to finish, covering bo
 
 ### What’s Next?
 
-- **Explore revocation checks** (`VerifySignature(true)`) to ensure the certificate isn’t revoked.
 - **Integrate with Azure Key Vault** or another secure store for CA authentication.
 - **Automate batch validation** by looping over files in a directory and logging results to a CSV.
 
