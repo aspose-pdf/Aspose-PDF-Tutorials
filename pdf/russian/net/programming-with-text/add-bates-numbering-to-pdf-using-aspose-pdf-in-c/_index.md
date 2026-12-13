@@ -216,7 +216,6 @@ static void ApplyBatesNumbering(string src, string dst, string prefix, int start
 
 - [Создать PDF‑документ C# – Добавить нумерацию Бейтса](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
 - [Добавить нумерацию Бейтса в PDF – Пошаговое руководство по нумерации страниц PDF](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
-- [Aspose PDF Tutorial – Вставить пустую страницу и обновить нумерацию Бейтса](/pdf/english/net/programming-with-pdf-pages/aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

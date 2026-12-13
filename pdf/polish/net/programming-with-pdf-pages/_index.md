@@ -66,7 +66,6 @@ Samouczki obejmują instrukcje krok po kroku, szczegółowe przykłady kodu i ja
 | [Dodaj numerację Bates w pliku PDF przy użyciu Aspose – przewodnik krok po kroku](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Krok po kroku pokażemy, jak dodać numerację Bates do pliku PDF przy użyciu Aspose.PDF dla .NET. |
 | [Jak dodać numerację Batesa do pliku PDF przy użyciu Aspose.Pdf](./how-to-add-bates-numbering-to-a-pdf-with-aspose-pdf/) | Krok po kroku pokażemy, jak dodać numerację Batesa do pliku PDF przy użyciu Aspose.PDF dla .NET. |
 
-| [Samouczek Aspose PDF – Wstaw pustą stronę i zaktualizuj numerację Batesa](./aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/) | Krok po kroku pokażemy, jak wstawić pustą stronę i zaktualizować numerację Bates w pliku PDF przy użyciu Aspose.PDF dla .NET. |
 
 | [Utwórz pustą stronę PDF – Pełny samouczek rysowania PDF](./create-blank-pdf-page-full-pdf-drawing-tutorial/) | Krok po kroku pokażemy, jak utworzyć pustą stronę PDF i rysować na niej przy użyciu Aspose.PDF dla .NET. |  
 | [Utwórz dokument PDF w C# – Dodaj stronę i prostokąt](./create-pdf-document-in-c-add-page-to-pdf-rectangle/) | Krok po kroku pokażemy, jak utworzyć dokument PDF w C#, dodać stronę i rysować prostokąt przy użyciu Aspose.PDF dla .NET. |

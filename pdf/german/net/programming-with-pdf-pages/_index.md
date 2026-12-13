@@ -66,7 +66,6 @@ Die Tutorials enthalten Schritt‑für‑Schritt‑Anleitungen, detaillierte Cod
 | [Bates‑Nummerierung zu PDF hinzufügen mit Aspose – Schritt‑für‑Schritt‑Anleitung](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET eine Bates‑Nummerierung zu PDFs hinzufügen – detaillierte Schritt‑für‑Schritt‑Anleitung. |
 | [Bates‑Nummerierung zu PDF hinzufügen mit Aspose.Pdf – Schritt‑für‑Schritt‑Anleitung](./how-to-add-bates-numbering-to-a-pdf-with-aspose-pdf/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET die Bates‑Nummerierung zu einem PDF hinzufügen – detaillierte Schritt‑für‑Schritt‑Anleitung. |
 
-| [Aspose PDF Tutorial – Leere Seite einfügen und Bates-Nummerierung aktualisieren](./aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET eine leere Seite einfügen und die Bates-Nummerierung im PDF aktualisieren. |
 
 | [Leere PDF-Seite erstellen – Vollständiges PDF-Zeichnungstutorial](./create-blank-pdf-page-full-pdf-drawing-tutorial/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET eine leere PDF-Seite erstellen und vollständig zeichnen können – Schritt‑für‑Schritt‑Anleitung. |  
 | [PDF-Dokument in C# erstellen – Seite zu PDF hinzufügen & Rechteck](./create-pdf-document-in-c-add-page-to-pdf-rectangle/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET ein PDF‑Dokument in C# erstellen, eine Seite hinzufügen und ein Rechteck zeichnen. |

@@ -215,7 +215,6 @@ static void ApplyBatesNumbering(string src, string dst, string prefix, int start
 
 - [Δημιουργία PDF Εγγράφου C# – Προσθήκη Αρίθμησης Bates](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
 - [Προσθήκη Αρίθμησης Bates PDF – Οδηγός Βήμα‑Βήμα για Αρίθμηση Σελίδων PDF](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
-- [Aspose PDF Tutorial – Εισαγωγή Κενής Σελίδας και Ενημέρωση Αρίθμησης Bates](/pdf/english/net/programming-with-pdf-pages/aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

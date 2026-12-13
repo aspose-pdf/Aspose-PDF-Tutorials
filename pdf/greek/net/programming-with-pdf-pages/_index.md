@@ -66,7 +66,6 @@
 | [Προσθήκη αριθμού Bates σε PDF με Aspose.PDF – Πλήρης οδηγός](./add-bates-numbering-to-pdf-with-aspose-pdf-complete-guide/) | Μάθετε πώς να προσθέσετε αριθμούς Bates σε PDF χρησιμοποιώντας το Aspose.PDF με πλήρη βήμα‑βήμα οδηγίες. |
 | [Προσθήκη αρίθμησης Bates σε PDF με Aspose – οδηγός βήμα‑βήμα](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Μάθετε πώς να προσθέσετε αρίθμηση Bates σε αρχεία PDF χρησιμοποιώντας το Aspose.PDF για .NET με αναλυτικές οδηγίες βήμα‑βήμα. |
 
-| [Aspose PDF Tutorial – Εισαγωγή κενής σελίδας και ενημέρωση αριθμού Bates](./aspose-pdf-tutorial-insert-a-blank-page-and-update-bates-num/) | Μάθετε πώς να εισάγετε μια κενή σελίδα σε PDF και να ενημερώσετε τη αρίθμηση Bates χρησιμοποιώντας το Aspose.PDF για .NET. |  
 
 | [Δημιουργία Κενής Σελίδας PDF – Πλήρης Εκπαίδευση Σχεδίασης PDF](./create-blank-pdf-page-full-pdf-drawing-tutorial/) | Μάθετε πώς να δημιουργήσετε μια κενή σελίδα PDF χρησιμοποιώντας το Aspose.PDF για .NET σε αυτόν τον πλήρη οδηγό σχεδίασης. |
 | [Δημιουργία εγγράφου PDF σε C# – Προσθήκη σελίδας & Ορθογώνιο](./create-pdf-document-in-c-add-page-to-pdf-rectangle/) | Μάθετε πώς να δημιουργήσετε ένα PDF, να προσθέσετε σελίδα και να σχεδιάσετε ορθογώνιο σε C# με Aspose.PDF. |  
