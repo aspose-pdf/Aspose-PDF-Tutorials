@@ -57,7 +57,6 @@ Leer hoe u PDF's rendert naar PNG, HTML en stempelt met Aspose.PDF voor .NET in 
 Leer hoe u PDF-bestanden kunt converteren naar PNG-afbeeldingen met Aspose.PDF voor .NET in C# met voorbeeldcode.
 
 
-### [PDF converteren naar PDF/X‑1A en een aangepast ICC‑profiel toevoegen in C#](./convert-pdf-to-pdf-x-1a-and-add-a-custom-icc-profile-in-c/)
 
 ## Aanvullende bronnen
 

@@ -57,8 +57,6 @@
 学习使用 Aspose.PDF for .NET 在 C# 中将 PDF 渲染为 PNG、HTML，并添加水印的完整步骤。
 
 
-### [在 C# 中将 PDF 转换为 PDF/X‑1A 并添加自定义 ICC 配置文件](./convert-pdf-to-pdf-x-1a-and-add-a-custom-icc-profile-in-c/)
-学习如何使用 Aspose.PDF for .NET 在 C# 中将 PDF 转换为 PDF/X‑1A，并嵌入自定义 ICC 配置文件，以满足打印标准。
 
 ## 其他资源
 

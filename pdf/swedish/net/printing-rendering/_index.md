@@ -57,8 +57,6 @@ Lär dig hur du renderar PDF-filer till PNG, HTML och lägger till stämplar i C
 Lär dig hur du konverterar PDF‑sidor till PNG‑bilder i C# med Aspose.PDF genom en enkel steg‑för‑steg‑guide.
 
 
-### [Konvertera PDF till PDF/X‑1A och lägg till en anpassad ICC-profil i C#](./convert-pdf-to-pdf-x-1a-and-add-a-custom-icc-profile-in-c/)
-Lär dig konvertera PDF-filer till PDF/X‑1A och lägga till en anpassad ICC-profil med Aspose.PDF i C#.
 
 ## Ytterligare resurser
 

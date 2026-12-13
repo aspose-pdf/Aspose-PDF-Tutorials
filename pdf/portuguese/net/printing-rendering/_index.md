@@ -57,8 +57,6 @@ Aprenda a renderizar PDFs em C# usando Aspose.PDF, convertendo para PNG, gerando
 Aprenda a converter páginas PDF em imagens PNG usando Aspose.PDF para .NET com exemplos de código C# passo a passo.
 
 
-### [Converter PDF para PDF/X‑1A e adicionar um perfil ICC personalizado em C#](./convert-pdf-to-pdf-x-1a-and-add-a-custom-icc-profile-in-c/)
-Aprenda a converter documentos PDF para o padrão PDF/X‑1A e incorporar um perfil ICC personalizado usando Aspose.PDF para .NET em C#.
 
 ## Recursos adicionais
 
