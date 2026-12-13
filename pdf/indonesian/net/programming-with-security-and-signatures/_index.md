@@ -91,7 +91,6 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Verifikasi Tanda Tangan PDF di C# – Panduan Langkah-demi-Langkah](./verify-pdf-signature-in-c-step-by-step-guide/) | Pelajari cara memverifikasi tanda tangan digital pada file PDF menggunakan C# dengan Aspose.PDF untuk .NET secara detail. |  
 | [Verifikasi Tanda Tangan PDF dengan Aspose.Pdf – Panduan Langkah demi Langkah](./verify-pdf-signature-with-aspose-pdf-step-by-step-guide/) | Pelajari cara memverifikasi tanda tangan digital pada file PDF menggunakan Aspose.PDF untuk .NET. Panduan langkah demi langkah. |
 | [Cara Memverifikasi PDF – Panduan Lengkap C# untuk Tanda Tangan Digital](./how-to-verify-pdf-complete-c-guide-for-digital-signatures/) | Pelajari cara memverifikasi tanda tangan digital pada file PDF menggunakan Aspose.PDF untuk .NET dengan panduan langkah demi langkah lengkap. |
-| [Validasi Tanda Tangan Digital PDF di C# dengan Aspose.Pdf](./how-to-validate-pdf-digital-signature-in-c-with-aspose-pdf/) | Pelajari cara memvalidasi tanda tangan digital PDF menggunakan Aspose.PDF untuk .NET di C#. |
 | [Validasi Tanda Tangan PDF di C# – Panduan Lengkap](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) | Pelajari cara memvalidasi tanda tangan PDF secara lengkap menggunakan Aspose.Pdf di C#. |
 
 

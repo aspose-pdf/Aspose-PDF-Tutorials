@@ -22,7 +22,6 @@
 
 {{< tutorial-card link="./encrypt-pdf/" title="Aspose.PDF for .NET का उपयोग करके उपयोगकर्ता और मालिक पासवर्ड के साथ PDF एन्क्रिप्ट करें" imgSrc="./encrypt-pdf/images/thumb.png" >}}
 
-{{< tutorial-card link="./how-to-validate-pdf-digital-signature-in-c-with-aspose-pdf/" title="How to validate PDF digital signature in C# with Aspose.Pdf" imgSrc="./how-to-validate-pdf-digital-signature-in-c-with-aspose-pdf/images/thumb.png" >}}
 
 | शीर्षक | विवरण |
 | --- | --- | 
