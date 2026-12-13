@@ -164,7 +164,6 @@ using (var document = new Document(inputPath))
 
 - [Aspose.PDF के साथ PDF अपारदर्शिता बदलें – पूर्ण C# गाइड](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [C# में PDF अपारदर्शिता बदलें – पूर्ण Aspose गाइड](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-in-c-complete-aspose-guide/)
-- [Aspose का उपयोग करके PDF में पारदर्शिता जोड़ें – पूर्ण C# गाइड](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

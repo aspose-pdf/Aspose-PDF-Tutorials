@@ -285,7 +285,6 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [PDF átlátszóság módosítása Aspose.PDF‑vel – Teljes C# útmutató](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [PDF átlátszóság módosítása C#‑ban – Teljes Aspose útmutató](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-in-c-complete-aspose-guide/)
-- [Átlátszóság hozzáadása PDF‑hez Aspose használatával – Teljes C# útmutató](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

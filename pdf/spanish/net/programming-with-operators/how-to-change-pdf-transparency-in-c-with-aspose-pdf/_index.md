@@ -254,7 +254,6 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Cambiar la opacidad de PDF con Aspose.PDF – Guía completa en C#](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [Agregar transparencia a PDF con Aspose PDF en C# – Guía paso a paso](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Agregar transparencia a PDF usando Aspose – Guía completa en C#](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

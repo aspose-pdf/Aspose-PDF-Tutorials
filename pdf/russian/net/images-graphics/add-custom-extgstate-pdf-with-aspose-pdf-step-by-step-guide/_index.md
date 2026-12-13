@@ -293,7 +293,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Добавление прозрачности в PDF с помощью Aspose – Полное руководство C#](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 - [Как добавить штамп страницы в PDF с помощью Aspose.PDF для Java (руководство 2023)]( /pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [Как добавить текстовый штамп в PDF с помощью Aspose.PDF для Java: Полное руководство](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
 

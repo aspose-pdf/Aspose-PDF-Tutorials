@@ -167,7 +167,6 @@ using (var document = new Document(inputPath))
 
 - [Αλλαγή διαφάνειας PDF με Aspose.PDF – Πλήρης Οδηγός C#](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [Αλλαγή διαφάνειας PDF σε C# – Πλήρης Οδηγός Aspose](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-in-c-complete-aspose-guide/)
-- [Προσθήκη διαφάνειας σε PDF χρησιμοποιώντας Aspose – Πλήρης Οδηγός C#](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

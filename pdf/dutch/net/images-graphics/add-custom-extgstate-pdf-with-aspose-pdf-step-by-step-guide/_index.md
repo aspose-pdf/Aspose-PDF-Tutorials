@@ -290,7 +290,6 @@ Voel je vrij om te experimenteren met de waarden, de graphics state een andere n
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Transparantie toevoegen aan PDF met Aspose – Complete C# Gids](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 - [Hoe een paginastempel toe te voegen aan PDF's met Aspose.PDF voor Java (2023 Gids)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [Hoe een tekststempel toe te voegen aan PDF met Aspose.PDF voor Java: Een uitgebreide gids](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
 

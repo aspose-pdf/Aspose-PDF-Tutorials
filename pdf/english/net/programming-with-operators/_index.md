@@ -38,7 +38,6 @@ doc.Save("output.pdf");
 | [How to create empty graphics state in a PDF with C#]({{< relref "how-to-create-empty-graphics-state-in-a-pdf-with-c" >}}) | Learn how to create an empty graphics state in a PDF using Aspose.PDF for .NET with C# in this step-by-step guide. |
 | [PDF Operators]({{< relref "pdf-operators" >}}) | Step-by-step guide to using PDF operators with Aspose.PDF for .NET. Add an image to a PDF page and specify its position. |
 | [Remove Graphics Objects in PDF File]({{< relref "remove-graphics-objects" >}}) | Learn how to remove graphics objects from a PDF file using Aspose.PDF for .NET in this step-by-step guide. Simplify your PDF manipulation tasks. |
-| [Add Transparency to PDF using Aspose – Complete C# Guide]({{< relref "add-transparency-to-pdf-using-aspose-complete-c-guide" >}}) | Comprehensive C# guide to adding transparency effects to PDFs using Aspose.PDF for .NET. |
 | [Create Empty PDF Dictionary in C# – Complete Aspose.PDF Guide]({{< relref "create-empty-pdf-dictionary-in-c-complete-aspose-pdf-guide" >}}) | Step-by-step guide to creating an empty PDF dictionary in C# using Aspose.PDF for .NET. |
 | [How to change PDF transparency in C# using Aspose.PDF]({{< relref "how-to-change-pdf-transparency-in-c-using-aspose-pdf" >}}) | Step-by-step guide to changing PDF transparency using Aspose.PDF for .NET in C#. |
 | [Add rectangle PDF with Aspose.PDF – Complete C# Guide]({{< relref "add-rectangle-pdf-with-aspose-pdf-complete-c-guide" >}}) | Step-by-step guide to adding a rectangle to a PDF using Aspose.PDF for .NET in C#. |

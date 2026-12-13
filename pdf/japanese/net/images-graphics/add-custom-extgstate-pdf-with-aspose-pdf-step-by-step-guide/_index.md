@@ -289,7 +289,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能を習得したり、別の実装アプローチを探求したりする際に役立ちます。
 
-- [Aspose を使用した PDF の透明化 – 完全 C# ガイド](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 - [Aspose.PDF for Java を使用して PDF にページスタンプを追加する方法（2023 ガイド）](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [Aspose.PDF for Java を使用して PDF にテキストスタンプを追加する包括的ガイド](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
 

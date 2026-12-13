@@ -292,7 +292,6 @@ Känn dig fri att experimentera med värdena, byta namn på grafik‑tillstånde
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Lägg till transparens i PDF med Aspose – Komplett C#‑guide](/pdf/english/net/programming-with-operators/add-transparency-to-pdf-using-aspose-complete-c-guide/)
 - [Hur man lägger till en sidstämpel i PDF‑filer med Aspose.PDF för Java (2023‑guide)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [Hur man lägger till en textstämpel i PDF med Aspose.PDF för Java: En omfattande guide](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
 
