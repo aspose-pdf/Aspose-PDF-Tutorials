@@ -59,12 +59,10 @@ You’ll learn how to load a PDF, access the first page’s resource dictionary,
 
 Before you start, make sure you have:
 
-- .NET 6.0 or later (the code also works with .NET Framework 4.6+)
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - Visual Studio 2022 or any C# IDE you prefer
 - An Aspose.Pdf for .NET license (or a temporary evaluation key)
 - A sample PDF named **input.pdf** placed in a folder you control (the folder path will be used as `dataDir`)
-
-No additional NuGet packages are required beyond `Aspose.Pdf`.
 
 ## Step 1: Set up the project and reference Aspose.Pdf
 
@@ -72,7 +70,7 @@ No additional NuGet packages are required beyond `Aspose.Pdf`.
 2. Open the **NuGet Package Manager** and install `Aspose.Pdf`:
 
    ```bash
-   dotnet add package Aspose.Pdf
+   dotnet add package Aspose.PDF
    ```
 
 3. Add the following `using` directives at the top of `Program.cs`:
@@ -80,15 +78,10 @@ No additional NuGet packages are required beyond `Aspose.Pdf`.
    ```csharp
    using Aspose.Pdf;
    using Aspose.Pdf.Text;
-   using Aspose.Pdf.Operators;
-   using Aspose.Pdf.Facades;
-   using Aspose.Pdf.InteractiveFeatures;
-   using Aspose.Pdf.Xmp;
-   using Aspose.Pdf.Operators.Filters;
-   using Aspose.Pdf.Operators.Gfx;
+   using Aspose.Pdf.DataEditor;
    ```
 
-   *Why these namespaces?* `Aspose.Pdf` contains the core `Document` class, while `Aspose.Pdf.Operators.Gfx` provides `CosPdfDictionary`, `CosPdfNumber`, and related low‑level PDF objects needed to **create empty PDF dictionary** structures.
+   *Why these namespaces?* `Aspose.Pdf` contains the core `Document` class, while `Aspose.Pdf.DataEditor` provides `CosPdfDictionary`, `CosPdfNumber`, `CosPdfName`, and related low‑level PDF objects needed to **create empty PDF dictionary** structures.
 
 ## Step 2: Load the source PDF
 
@@ -112,11 +105,9 @@ Page firstPage = pdfDocument.Pages[1];                     // PDF pages are 1‑
 DictionaryEditor resourcesEditor = new DictionaryEditor(firstPage.Resources);
 ```
 
-`DictionaryEditor` is a helper class that lets you treat a PDF dictionary like a C# `Dictionary<string, object>`.
-
 ## Step 4: Retrieve (or create) the ExtGState collection
 
-`ExtGState` holds graphics state objects such as opacity, blend mode, and line width. If the source PDF already contains an `ExtGState` entry, we reuse it; otherwise we create a new empty dictionary.
+If the source PDF already contains an `ExtGState` entry, we reuse it; otherwise we create a new empty dictionary.
 
 ```csharp
 // Step 4: Ensure an ExtGState dictionary exists
@@ -127,7 +118,7 @@ if (resourcesEditor.ContainsKey("ExtGState"))
 }
 else
 {
-    // Create a brand‑new ExtGState dictionary and add it to Resources
+    // Create a new empty dictionary (attached to the document) and assign it to the page's Resources
     extGStateDict = CosPdfDictionary.CreateEmptyDictionary(pdfDocument);
     resourcesEditor["ExtGState"] = extGStateDict;
 }
@@ -165,7 +156,7 @@ Because we started with an **empty PDF dictionary**, we have full control over w
 
 ## Step 6: Insert the new graphics state into ExtGState
 
-The `ExtGState` dictionary works like a map where each entry is identified by a name (e.g., `GS0`, `GS1`). We add our freshly built dictionary under a unique key.
+We add our freshly built dictionary under a unique key.
 
 ```csharp
 // Step 6: Add the graphics state to the ExtGState collection
@@ -193,7 +184,7 @@ Putting all the pieces together, here is the full program you can copy‑paste i
 using System;
 using Aspose.Pdf;
 using Aspose.Pdf.Text;
-using Aspose.Pdf.Operators.Gfx;
+using Aspose.Pdf.DataEditor;
 
 class Program
 {
@@ -256,9 +247,6 @@ class Program
 |----------|--------|
 | *What if the PDF has multiple pages?* | The example targets the first page (`Pages[1]`). To affect all pages, loop through `pdfDocument.Pages` and repeat steps 3‑5 for each page’s resources. |
 | *Can I add the dictionary to a page that already has an ExtGState entry named “GS0”?* | Yes, but you must use a different key (`GS1`, `GS2`, …) to avoid overwriting the existing entry. |
-| *Is it safe to modify the dictionary after saving?* | Once you call `Save`, the in‑memory representation is detached from the file. You can continue editing the `Document` object and call `Save` again if needed. |
-| *Do I need a license for Aspose.Pdf to use `
-
 
 ## What Should You Learn Next?
 
