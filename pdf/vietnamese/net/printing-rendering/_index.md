@@ -57,7 +57,6 @@ Tìm hiểu cách chuyển đổi PDF sang PNG, HTML và áp dụng dấu (stamp
 Hướng dẫn chi tiết cách sử dụng Aspose.PDF cho .NET để chuyển đổi tệp PDF sang định dạng PNG trong C#.
 
 
-### [Chuyển đổi PDF sang PDF/X‑1A và thêm hồ sơ ICC tùy chỉnh trong C#](./convert-pdf-to-pdf-x-1a-and-add-a-custom-icc-profile-in-c/)
 
 ## Tài nguyên bổ sung
 

@@ -57,8 +57,6 @@ Pelajari cara merender dokumen PDF menjadi gambar PNG, HTML, dan menambahkan ste
 Pelajari cara mengonversi halaman PDF menjadi gambar PNG menggunakan Aspose.PDF untuk .NET dengan contoh kode C# yang mudah diikuti.
 
 
-### [Konversi PDF ke PDF/X‑1A dan tambahkan profil ICC khusus dalam C#](./convert-pdf-to-pdf-x-1a-and-add-a-custom-icc-profile-in-c/)
-Pelajari cara mengonversi PDF ke standar PDF/X‑1A dan menambahkan profil ICC khusus menggunakan Aspose.PDF untuk .NET dengan contoh kode C#.
 
 ## Sumber Daya Tambahan
 

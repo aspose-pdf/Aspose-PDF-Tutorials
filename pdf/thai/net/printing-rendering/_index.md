@@ -55,7 +55,6 @@
 ### [วิธีแปลง PDF เป็น PNG ด้วย C# – คู่มือทีละขั้นตอน](./how-to-render-pdf-as-png-in-c-step-by-step-guide/)
 เรียนรู้วิธีแปลงไฟล์ PDF เป็นรูปภาพ PNG ด้วย C# โดยใช้ Aspose.PDF พร้อมตัวอย่างโค้ดและขั้นตอนละเอียด
 
-### [แปลง PDF เป็น PDF/X‑1A และเพิ่มโปรไฟล์ ICC แบบกำหนดเองใน C#](./convert-pdf-to-pdf-x-1a-and-add-a-custom-icc-profile-in-c/)
 
 ## แหล่งข้อมูลเพิ่มเติม
 

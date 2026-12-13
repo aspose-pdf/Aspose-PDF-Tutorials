@@ -57,8 +57,6 @@
 了解如何使用 C# 透過 Aspose.PDF for .NET 將 PDF 渲染為 PNG 圖像，並提供完整程式碼範例。
 
 
-### [將 PDF 轉換為 PDF/X‑1A 並在 C# 中加入自訂 ICC 色彩設定檔](./convert-pdf-to-pdf-x-1a-and-add-a-custom-icc-profile-in-c/)
-了解如何在 C# 使用 Aspose.PDF 轉換 PDF 為 PDF/X‑1A 並加入自訂 ICC 色彩設定檔。
 
 ## 其他資源
 
