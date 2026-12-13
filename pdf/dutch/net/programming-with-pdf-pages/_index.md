@@ -54,7 +54,6 @@ Tutorials bevatten stapsgewijze instructies, gedetailleerde codevoorbeelden en d
 | [Bates-nummering toevoegen aan PDF met Aspose – Complete gids](./add-bates-numbering-pdf-with-aspose-complete-guide/) | Leer hoe u Bates-nummering aan PDF-bestanden kunt toevoegen met Aspose.PDF voor .NET in deze volledige stap‑voor‑stap handleiding. |
 | [Bates-nummers toevoegen in C# – Stapsgewijze handleiding](./add-bates-numbering-in-c-step-by-step-guide/) | Leer hoe u Bates‑nummers toevoegt aan een PDF met C# en Aspose.PDF voor .NET in deze stap‑voor‑stap handleiding. |
 | [PDF-pagina dupliceren met Aspose.PDF – Complete gids](./duplicate-pdf-page-with-aspose-pdf-complete-guide/) | Leer hoe u een PDF-pagina dupliceert met Aspose.PDF voor .NET in deze volledige stap‑voor‑stap handleiding. |
-| [Bates-nummers toevoegen aan PDF met Aspose.PDF – Complete gids](./add-bates-numbering-to-pdf-with-aspose-pdf-complete-guide/) | Leer hoe u Bates‑nummers aan een PDF toevoegt met Aspose.PDF voor .NET in deze volledige stap‑voor‑stap handleiding. |
 | [Lege pagina toevoegen aan PDF met Aspose.PDF – Complete gids](./add-blank-page-pdf-with-aspose-pdf-complete-guide/) | Leer hoe u een lege pagina aan een PDF toevoegt met Aspose.PDF in deze volledige stap‑voor‑stap handleiding. |
 | [Bates-nummers toevoegen aan PDF met Aspose – stapsgewijze handleiding](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Leer hoe u Bates‑nummering aan PDF‑bestanden toevoegt met Aspose.PDF voor .NET in deze stapsgewijze handleiding. |
 
