@@ -64,7 +64,6 @@
 | [C#에서 내장 서명 PDF 가져오기 – 완전 가이드](./get-embedded-signatures-pdf-in-c-complete-guide/) | Aspose.PDF for .NET을 사용하여 C#에서 PDF에 포함된 서명을 추출하는 방법을 단계별로 안내합니다. |  
 | [C#에서 Aspose.Pdf를 사용한 PDF 디지털 서명 검증](./validate-pdf-digital-signature-in-c-with-aspose-pdf/) | Aspose.PDF for .NET을 사용하여 C#에서 PDF 디지털 서명을 검증하는 방법을 단계별로 안내합니다. |  
 | [C#에서 Aspose.Pdf를 사용한 PDF 서명 검증 – 완전 가이드](./verify-pdf-signature-in-c-with-aspose-pdf-complete-guide/) | Aspose.PDF for .NET을 활용하여 C#에서 PDF 서명을 검증하는 방법을 단계별로 안내합니다. |  
-| [Aspose.PDF로 PDF 디지털 서명 검증](./pdf-signature-tutorial-validate-a-pdf-digital-signature-with/) | Aspose.PDF for .NET을 사용하여 PDF 디지털 서명을 검증하는 방법을 단계별로 안내합니다. |  
 | [C#에서 서명 옵션 만들기 – 디지털 서명 완전 가이드](./create-signature-options-in-c-full-guide-to-digital-signing/) | Aspose.PDF for .NET을 사용하여 C#에서 다양한 디지털 서명 옵션을 설정하고 적용하는 방법을 단계별로 안내합니다. |  
 | [C#에서 Aspose.PDF를 사용하여 PDF 서명을 검증하는 방법](./how-to-validate-pdf-signatures-with-aspose-pdf-in-c/) | C#에서 Aspose.PDF를 사용하여 PDF 서명을 검증합니다. 이 가이드는 PDF 디지털 서명을 확인하고 서명된 PDF 파일을 효율적으로 로드하는 방법을 보여줍니다. |
 | [C#에서 PDF 서명 확인 – 완전한 단계별 가이드](./how-to-verify-pdf-signature-in-c-complete-step-by-step-guide/) | Aspose.PDF for .NET을 사용하여 C#에서 PDF 서명을 검증하는 방법을 단계별로 안내합니다. |
