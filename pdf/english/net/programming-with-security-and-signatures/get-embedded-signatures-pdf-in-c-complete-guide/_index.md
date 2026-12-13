@@ -32,13 +32,9 @@ schemas:
       `PdfPasswordException`. You can supply the password like this:'
   - name: 2. Large Documents
     text: For PDFs with thousands of pages, loading the entire file may be memory‑intensive.
-      Aspose.Pdf supports **lazy loading** via `Document(pdfPath, new LoadOptions
-      { MemoryOptimization = true })`. This doesn’t affect `GetSignatureNames()` but
-      keeps your app responsive.
   - name: 3. Multiple Signature Types
-    text: Aspose.Pdf can handle both **certified** and **approval** signatures. The
-      names you retrieve don’t differentiate the type, but you can dig deeper with
-      `SignatureField` objects if you need to inspect the certificate details.
+    text: The names you retrieve don’t differentiate the type, but you can dig deeper with
+      `PdfFileSignature` to obtain signer details.
   - name: 4. License Restrictions
     text: 'The free trial of Aspose.Pdf adds a watermark to generated PDFs, but **reading
       signatures** remains fully functional. Remember to apply your license early
@@ -73,7 +69,7 @@ In this tutorial we'll walk through a straightforward, end‑to‑end solution t
 - Tips for handling empty signature collections and common pitfalls.  
 
 > **Prerequisites**  
-> - .NET 6.0 (or any recent .NET version) installed.  
+> - A .NET development environment (Visual Studio or the `dotnet` CLI).  
 > - Visual Studio 2022 or your favorite IDE.  
 > - An Aspose.Pdf for .NET license (the free trial works for testing).  
 
@@ -130,18 +126,27 @@ Now that the PDF is safely in memory, we can focus on the real goal: **get embed
 
 ## Step 2: Get Embedded Signatures PDF  
 
-Aspose.Pdf provides `GetSignatureNames()` which returns an array of all signature field names that live inside the document. This is the heart of the operation.
+Aspose.Pdf provides `PdfFileSignature.GetSignatureNames()` which returns a collection of all signature identifiers that live inside the document. This is the heart of the operation.
 
 Add the following to the `ExtractSignatures` method:
 
 ```csharp
+using System.Linq;
+using Aspose.Pdf.Facades;
+using Aspose.Pdf.Security;
+
 private static void ExtractSignatures(Document doc)
 {
     // Step 2: Get embedded signatures PDF
     string[] signatureNames;
     try
     {
-        signatureNames = doc.GetSignatureNames();
+        // Use PdfFileSignature to access signature information.
+        var pdfSignature = new PdfFileSignature(doc);
+        var names = pdfSignature.GetSignatureNames(); // IList<SignatureName>
+
+        // Convert the collection to a simple string array for later processing.
+        signatureNames = names.Select(n => n.Name).ToArray();
     }
     catch (Exception ex)
     {
@@ -162,7 +167,7 @@ private static void ExtractSignatures(Document doc)
 ```
 
 **Explanation:**  
-- `GetSignatureNames()` does the heavy lifting; it scans the PDF’s internal structure and extracts every digital signature identifier.  
+- The result is converted to a plain `string[]` so the rest of the tutorial can stay unchanged.  
 - The null/empty check is crucial—some PDFs simply don’t contain signatures, and you don’t want to print an empty list.  
 
 At this point you’ve successfully **get embedded signatures pdf**. The next logical question is: *how do I **list all signatures pdf** so a user can see them?*  
@@ -209,21 +214,24 @@ That little console dump is the complete answer to *how to **list all signatures
 If your source file is encrypted, `new Document(pdfPath)` will throw a `PdfPasswordException`. You can supply the password like this:
 
 ```csharp
-var loadOptions = new LoadOptions { Password = "yourPassword" };
-Document protectedDoc = new Document(pdfPath, loadOptions);
+Document protectedDoc = new Document(pdfPath, "yourPassword");
 ```
 
 ### 2. Large Documents  
 
-For PDFs with thousands of pages, loading the entire file may be memory‑intensive. Aspose.Pdf supports **lazy loading** via `Document(pdfPath, new LoadOptions { MemoryOptimization = true })`. This doesn’t affect `GetSignatureNames()` but keeps your app responsive.
+For PDFs with thousands of pages, loading the entire file may be memory‑intensive.
 
 ### 3. Multiple Signature Types  
 
-Aspose.Pdf can handle both **certified** and **approval** signatures. The names you retrieve don’t differentiate the type, but you can dig deeper with `SignatureField` objects if you need to inspect the certificate details.
+The names you retrieve don’t differentiate the type, but you can dig deeper with `PdfFileSignature` to obtain signer details:
 
 ```csharp
-SignatureField sigField = (SignatureField)doc.Form[signatureName];
-Console.WriteLine($"Signer: {sigField.Signature.SignatureInfo.SignatureName}");
+var pdfSignature = new PdfFileSignature(doc);
+foreach (var name in pdfSignature.GetSignatureNames())
+{
+    string signer = pdfSignature.GetSignerName(name);
+    Console.WriteLine($"Signature '{name.Name}' signed by: {signer}");
+}
 ```
 
 ### 4. License Restrictions  
@@ -243,8 +251,10 @@ Below is the complete, copy‑paste‑ready program that incorporates all the sn
 
 ```csharp
 using System;
+using System.Linq;
 using Aspose.Pdf;
-using Aspose.Pdf.Facades;   // Only needed if you work with advanced features.
+using Aspose.Pdf.Facades;
+using Aspose.Pdf.Security;
 
 class SignatureExtractor
 {
@@ -272,7 +282,9 @@ class SignatureExtractor
         string[] signatureNames;
         try
         {
-            signatureNames = pdfDocument.GetSignatureNames();
+            var pdfSignature = new PdfFileSignature(pdfDocument);
+            var names = pdfSignature.GetSignatureNames(); // IList<SignatureName>
+            signatureNames = names.Select(n => n.Name).ToArray();
         }
         catch (Exception ex)
         {
@@ -314,7 +326,6 @@ You now have a solid, production‑ready method to **get embedded signatures PDF
 **Next steps you might consider**
 
 - Export the signature list to a CSV for reporting.  
-- Validate each signature’s certificate chain with `SignatureField.Signature.Validate()`.  
 - Combine this logic with a file‑watcher to automatically process newly uploaded PDFs.  
 
 Feel free to experiment with the variations mentioned in the *Edge Cases* section—especially handling password‑protected files, which is a frequent real‑world scenario.
