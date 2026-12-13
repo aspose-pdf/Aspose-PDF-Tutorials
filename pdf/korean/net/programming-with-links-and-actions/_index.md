@@ -22,7 +22,6 @@ Aspose.PDF for .NET의 "링크 및 액션 프로그래밍" 튜토리얼 페이�
 | [PDF 파일에 하이퍼링크 추가](./add-hyperlink/) | Aspose.PDF for .NET을 사용하여 PDF에 하이퍼링크를 쉽게 추가하는 방법을 알아보세요. 문서의 상호 작용성과 사용자 참여도를 높여 보세요. |  
 | [PDF 파일로 애플리케이션 링크 만들기](./create-application-link/) Aspose.PDF for .NET을 사용하여 PDF 파일에 애플리케이션 링크를 만드는 방법을 알아보세요. PDF의 상호 작용성을 향상시키기 위한 단계별 가이드입니다. |  
 | [문서 링크 만들기](./create-document-link/) | Aspose.PDF for .NET을 사용하여 PDF에 문서 링크를 만드는 방법을 알아보세요. PDF 문서의 탐색 기능과 상호 작용성을 향상시켜 보세요. |  
-| [PDF 파일에 로컬 하이퍼링크 만들기](./create-local-hyperlink/) | Aspose.PDF for .NET을 사용하여 단계별 가이드를 통해 PDF 파일에 로컬 하이퍼링크를 쉽게 만드는 방법을 알아보세요. |  
 | [PDF 파일에서 링크 추출](./extract-links/) | 이 단계별 튜토리얼에서는 Aspose.PDF for .NET을 사용하여 PDF 파일에서 링크를 쉽게 추출하는 방법을 알아봅니다. |  
 | [PDF 파일에서 하이퍼링크 대상 가져오기](./get-hyperlink-destinations/) | Aspose.PDF for .NET을 사용하여 PDF 파일에서 하이퍼링크 대상을 쉽게 추출하는 방법을 알아보세요. 간단한 단계별 튜토리얼을 따라 해 보세요. |  
 | [PDF 파일에서 하이퍼링크 텍스트 가져오기](./get-hyperlink-text/) Aspose.PDF for .NET을 사용하여 PDF 파일에서 하이퍼링크 텍스트를 손쉽게 추출하는 방법을 알아보세요. 단계별 가이드와 코드가 포함되어 있습니다. |  

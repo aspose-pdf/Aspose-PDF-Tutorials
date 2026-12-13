@@ -22,7 +22,6 @@ Aspose.PDF for .NET 上的“使用链接和操作进行编程”教程页面为
 | [在 PDF 文件中添加超链接](./add-hyperlink/) 了解如何使用 Aspose.PDF for .NET 轻松地将超链接添加到您的 PDF。提升文档的交互性和用户参与度。|  
 | [在 PDF 文件中创建应用程序链接](./create-application-link/) 了解如何使用 Aspose.PDF for .NET 在 PDF 文件中创建应用程序链接。逐步指南，增强 PDF 的交互性。|  
 | [创建文档链接](./create-document-link/) 了解如何使用 Aspose.PDF for .NET 在 PDF 中创建文档链接。增强 PDF 文档的导航和交互性。|  
-| [在 PDF 文件中创建本地超链接](./create-local-hyperlink/) 通过我们的分步指南，了解如何使用 Aspose.PDF for .NET 轻松在 PDF 文件中创建本地超链接。|  
 | [提取PDF文件中的链接](./extract-links/) 在本分步教程中了解如何使用 Aspose.PDF for .NET 轻松地从 PDF 文件中提取链接。|  
 | [获取 PDF 文件中的超链接目标](./get-hyperlink-destinations/) 学习如何使用 Aspose.PDF for .NET 轻松从 PDF 文件中提取超链接目标。请遵循这个简单的分步教程。|  
 | [获取 PDF 文件中的超链接文本](./get-hyperlink-text/) 学习如何使用 Aspose.PDF for .NET 轻松从 PDF 文件中提取超链接文本。包含分步指南和代码。|  

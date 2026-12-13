@@ -22,7 +22,6 @@ página do tutorial "Programação com Links e Ações" no Aspose.PDF para .NET 
 | [Adicionar hiperlink em arquivo PDF](./add-hyperlink/) | Aprenda a adicionar hiperlinks aos seus PDFs facilmente usando o Aspose.PDF para .NET. Aumente a interatividade e o engajamento do usuário em seus documentos. |  
 | [Criar link de aplicativo em arquivo PDF](./create-application-link/) Aprenda a criar links de aplicativos em arquivos PDF usando o Aspose.PDF para .NET. Guia passo a passo para aumentar a interatividade em seus PDFs. |  
 | [Criar link de documento](./create-document-link/) | Descubra como criar links para documentos em PDFs usando o Aspose.PDF para .NET. Melhore a navegação e a interatividade em seus documentos PDF. |  
-| [Criar hiperlink local em arquivo PDF](./create-local-hyperlink/) | Aprenda como criar hiperlinks locais em arquivos PDF usando o Aspose.PDF para .NET sem esforço com nosso guia passo a passo. |  
 | [Extrair links em arquivo PDF](./extract-links/) | Aprenda como extrair facilmente links de arquivos PDF usando o Aspose.PDF para .NET neste tutorial passo a passo. |  
 | [Obter destinos de hiperlink em arquivo PDF](./get-hyperlink-destinations/) | Aprenda a extrair destinos de hiperlinks de arquivos PDF facilmente usando o Aspose.PDF para .NET. Siga este tutorial passo a passo simples. |  
 | [Obter texto de hiperlink em arquivo PDF](./get-hyperlink-text/) Aprenda a extrair facilmente o texto de um hiperlink de um arquivo PDF usando o Aspose.PDF para .NET. Guia passo a passo e código incluídos. |  
