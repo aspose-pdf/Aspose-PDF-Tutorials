@@ -24,7 +24,6 @@ página do tutorial "Programação com Links e Ações" no Aspose.PDF para .NET 
 | [Criar link de documento](./create-document-link/) | Descubra como criar links para documentos em PDFs usando o Aspose.PDF para .NET. Melhore a navegação e a interatividade em seus documentos PDF. |  
 | [Extrair links em arquivo PDF](./extract-links/) | Aprenda como extrair facilmente links de arquivos PDF usando o Aspose.PDF para .NET neste tutorial passo a passo. |  
 | [Obter destinos de hiperlink em arquivo PDF](./get-hyperlink-destinations/) | Aprenda a extrair destinos de hiperlinks de arquivos PDF facilmente usando o Aspose.PDF para .NET. Siga este tutorial passo a passo simples. |  
-| [Obter texto de hiperlink em arquivo PDF](./get-hyperlink-text/) Aprenda a extrair facilmente o texto de um hiperlink de um arquivo PDF usando o Aspose.PDF para .NET. Guia passo a passo e código incluídos. |  
 | [Remover ação aberta](./remove-open-action/) | Remova facilmente ações abertas de PDFs usando o Aspose.PDF para .NET! Um tutorial simples com orientações passo a passo para um gerenciamento eficaz de PDFs. |  
 | [Definir link de destino em arquivo PDF](./set-destination-link/) | Aprenda a definir links de destino em arquivos PDF com o Aspose.PDF para .NET. Um guia passo a passo para aumentar a interatividade do seu PDF. |  
 | [Definir link de destino no arquivo PDF](./set-target-link/) | Aprenda a definir links de destino com eficiência em arquivos PDF usando o Aspose.PDF para .NET com nosso guia passo a passo. Perfeito para aprimorar a navegação em documentos. |  
