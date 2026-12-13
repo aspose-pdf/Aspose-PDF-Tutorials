@@ -48,8 +48,7 @@ We’ll cover everything from pulling a blank document off disk, checking that o
 
 Before we start, make sure you have:
 
-- **.NET 6.0** (or any recent .NET version) installed.
-- **Aspose.Pdf for .NET** NuGet package (`Install-Package Aspose.Pdf`).
+- **Aspose.Pdf for .NET** NuGet package (`Install-Package Aspose.PDF`).
 - A PDF file to work with – we’ll assume `Blank.pdf` lives in `YOUR_DIRECTORY`.
 - A basic understanding of C# syntax (nothing fancy required).
 
@@ -62,7 +61,6 @@ The first thing you need to do is bring a PDF into memory. Aspose.Pdf’s `Docum
 ```csharp
 using Aspose.Pdf;
 using Aspose.Pdf.Drawing;
-using System.Drawing;   // For Color
 
 // Load the source PDF (replace the path with your actual location)
 Document pdfDocument = new Document("YOUR_DIRECTORY/Blank.pdf");
@@ -83,21 +81,21 @@ Page firstPage = pdfDocument.Pages[1];
 
 ## Step 3: Define the Rectangle Geometry
 
-A rectangle in PDF terms is just a `Rectangle` structure with four coordinates: `llx, lly, urx, ury` (lower‑left X/Y, upper‑right X/Y). Let’s create a rectangle that’s larger than a typical A4 page to illustrate boundary checking.
+A rectangle shape is represented by `Aspose.Pdf.Drawing.Rectangle`. It takes the lower‑left corner coordinates and the width/height of the shape.
 
 ```csharp
-// Rectangle larger than most pages (units are points; 72 points = 1 inch)
-Rectangle shapeRect = new Rectangle(0, 0, 1200, 1200);
+// Define a drawing rectangle shape (units are points; 72 points = 1 inch)
+var rectShape = new Aspose.Pdf.Drawing.Rectangle(0, 0, 1200, 1200);
 ```
 
 If you want a rectangle that fits nicely, use dimensions like `200, 200, 400, 400`. The coordinates are measured from the bottom‑left corner of the page.
 
 ## Step 4: Validate the Shape Against Page Bounds
 
-Adding a shape that spills outside the page can corrupt the layout. Aspose provides `IsShapeInsideBounds` to make this painless.
+Adding a shape that spills outside the page can corrupt the layout. Each drawing shape provides a `CheckBounds` method that you can use to verify that the shape fits within the page dimensions.
 
 ```csharp
-if (firstPage.IsShapeInsideBounds(shapeRect))
+if (rectShape.CheckBounds(firstPage.PageInfo.Width, firstPage.PageInfo.Height))
 {
     // Shape fits – we can safely add it
 }
@@ -111,34 +109,29 @@ else
 
 ## Step 5: Add a Colored Rectangle to the Page
 
-Now the fun part: creating a **colored rectangle** and attaching it to the page’s paragraph collection. We’ll use a green fill for visibility.
+Now the fun part: creating a **colored rectangle** and attaching it to the page. Drawing shapes are added to a `Graph`, which is then placed in the page’s paragraph collection.
 
 ```csharp
-if (firstPage.IsShapeInsideBounds(shapeRect))
+if (rectShape.CheckBounds(firstPage.PageInfo.Width, firstPage.PageInfo.Height))
 {
-    // Create the rectangle fragment with a green fill
-    RectangleFragment rectFragment = new RectangleFragment(shapeRect)
-    {
-        FillColor = Color.Green,      // Fill the shape with green
-        Border = new BorderInfo(BorderSide.All, 1) // Optional thin border
-    };
+    // Set fill and border appearance
+    rectShape.GraphInfo.FillColor = Color.Green;   // Fill the shape with green
+    rectShape.GraphInfo.Color = Color.Black;      // Border color
+    rectShape.GraphInfo.LineWidth = 1;             // Border thickness
 
-    // Add the rectangle to the page
-    firstPage.Paragraphs.Add(rectFragment);
+    // Create a graph that holds the shape
+    var graph = new Graph(firstPage.PageInfo.Width, firstPage.PageInfo.Height);
+    graph.Shapes.Add(rectShape);
+
+    // Add the graph to the page
+    firstPage.Paragraphs.Add(graph);
 }
 ```
-
-**Explanation:**  
-- `RectangleFragment` is a lightweight object representing a shape.  
-- `FillColor` sets the interior hue; you can use any `System.Drawing.Color`.  
-- Adding it to `Paragraphs` ensures the shape respects the page’s content flow.
 
 ### Edge Cases & Variations
 
 - **Different colors:** Swap `Color.Green` for `Color.FromArgb(255, 0, 0)` for red, or any ARGB value.  
-- **Transparency:** Use `rectFragment.FillColor = Color.FromArgb(128, 0, 255, 0)` for 50 % opacity.  
-- **Rounded corners:** Aspose doesn’t support rounded rectangles directly, but you can overlay a `EllipseFragment` to simulate the effect.  
-- **Multiple shapes:** Simply repeat the creation block with new coordinates and add each fragment to `firstPage.Paragraphs`.
+- **Multiple shapes:** Simply repeat the creation block with new coordinates and add each shape to the same `graph.Shapes` collection before adding the graph to the page.
 
 ## Step 6: Save the Modified PDF
 
@@ -160,7 +153,6 @@ Putting it all together, here’s the complete, ready‑to‑run program:
 using Aspose.Pdf;
 using Aspose.Pdf.Drawing;
 using System;
-using System.Drawing;   // For Color
 
 class Program
 {
@@ -172,19 +164,20 @@ class Program
         // 2️⃣ Get the first page
         Page firstPage = pdfDocument.Pages[1];
 
-        // 3️⃣ Define a rectangle (change dimensions as needed)
-        Rectangle shapeRect = new Rectangle(0, 0, 1200, 1200);
+        // 3️⃣ Define a drawing rectangle shape (change dimensions as needed)
+        var rectShape = new Aspose.Pdf.Drawing.Rectangle(0, 0, 1200, 1200);
 
         // 4️⃣ Verify bounds
-        if (firstPage.IsShapeInsideBounds(shapeRect))
+        if (rectShape.CheckBounds(firstPage.PageInfo.Width, firstPage.PageInfo.Height))
         {
-            // 5️⃣ Create and add a green rectangle
-            RectangleFragment rectFragment = new RectangleFragment(shapeRect)
-            {
-                FillColor = Color.Green,
-                Border = new BorderInfo(BorderSide.All, 1)
-            };
-            firstPage.Paragraphs.Add(rectFragment);
+            // 5️⃣ Set appearance and add the rectangle via a graph
+            rectShape.GraphInfo.FillColor = Color.Green;
+            rectShape.GraphInfo.Color = Color.Black;
+            rectShape.GraphInfo.LineWidth = 1;
+
+            var graph = new Graph(firstPage.PageInfo.Width, firstPage.PageInfo.Height);
+            graph.Shapes.Add(rectShape);
+            firstPage.Paragraphs.Add(graph);
         }
         else
         {
@@ -205,9 +198,6 @@ class Program
 - **“Why does my rectangle appear off‑center?”**  
   PDF coordinates start at the bottom‑left, not the top‑left. Adjust `llx` and `lly` to move the shape upward or rightward.
 
-- **“Can I add the rectangle to a specific layer?”**  
-  Yes. Use `pdfDocument.Pages[1].Resources.Layers.Add` to create a layer, then assign `rectFragment.Layer = yourLayer`.
-
 - **“My PDF is password‑protected—can I still add a shape?”**  
   Load it with `new Document(path, password)` and then follow the same steps. Remember to re‑apply security settings before saving if needed.
 
@@ -218,7 +208,7 @@ class Program
 
 You now have a solid grasp of **how to add rectangle PDF** content using Aspose.Pdf in C#. From **loading an existing PDF**, **validating shape bounds**, **creating a colored rectangle**, to **saving the modified PDF**, every step is covered with explanations and code you can copy straight into your project.
 
-Next, you might explore adding other shapes (`EllipseFragment`, `PolygonFragment`), embedding images, or even generating PDFs from scratch. All of those topics tie back to the secondary keywords **load existing pdf**, **save modified pdf**, **how to add shape pdf**, and **create colored rectangle**, so you’re well‑positioned to expand your PDF manipulation toolkit.
+Next, you might explore adding other shapes (`Ellipse`, `Line`), embedding images, or even generating PDFs from scratch. All of those topics tie back to the secondary keywords **load existing pdf**, **save modified pdf**, **how to add shape pdf**, and **create colored rectangle**, so you’re well‑positioned to expand your PDF manipulation toolkit.
 
 Got a twist you tried? Share your experience in the comments, or fire away with any lingering questions. Happy coding!
 
