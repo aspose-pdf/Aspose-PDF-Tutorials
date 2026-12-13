@@ -53,7 +53,6 @@ Dessa handledningar ger också detaljerade kodexempel, tydliga förklaringar och
 | [Textruta](./text-box/) | Upptäck hur du enkelt lägger till textrutor i PDF-filer med Aspose.PDF för .NET med den här steg-för-steg-guiden. Förbättra användarinteraktionen. |
 | [Lägg till textruta i PDF-formulär – Komplett C#-guide](./add-text-box-to-pdf-form-complete-c-guide/) | Lär dig hur du lägger till en textruta i ett PDF-formulär med Aspose.PDF för .NET i denna kompletta C#-guide. |
 | [Importera FDF till PDF med C# – Komplett steg‑för‑steg‑guide](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) | Lär dig hur du importerar FDF-filer till PDF med C# med Aspose.PDF för .NET i en komplett steg‑för‑steg‑guide. |
-| [Spara PDF-dokument med Aspose.PDF – komplett guide](./save-pdf-document-with-aspose-pdf-complete-guide/) | Lär dig hur du sparar PDF-dokument med Aspose.PDF i en komplett steg‑för‑steg‑guide. |
 | [Skapa PDF med Aspose – Lägg till fält i samling](./how-to-create-pdf-with-aspose-add-field-to-collection/) | Lär dig hur du lägger till ett fält i en samling när du skapar PDF med Aspose.PDF för .NET i denna steg‑för‑steg‑guide. |  
 | [Skapa PDF-dokument med flera TextBox‑widgets – steg‑för‑steg‑guide](./create-pdf-document-with-multiple-textbox-widgets-step-by-st/) | Lär dig hur du skapar ett PDF‑dokument med flera TextBox‑widgets med Aspose.PDF för .NET i den här steg‑för‑steg‑guiden. |
 
