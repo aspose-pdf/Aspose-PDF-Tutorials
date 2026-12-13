@@ -66,7 +66,6 @@
 | [Προσθήκη αρίθμησης Bates σε PDF με Aspose – οδηγός βήμα‑βήμα](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Μάθετε πώς να προσθέσετε αρίθμηση Bates σε αρχεία PDF χρησιμοποιώντας το Aspose.PDF για .NET με αναλυτικές οδηγίες βήμα‑βήμα. |
 
 
-| [Δημιουργία εγγράφου PDF σε C# – Προσθήκη σελίδας & Ορθογώνιο](./create-pdf-document-in-c-add-page-to-pdf-rectangle/) | Μάθετε πώς να δημιουργήσετε ένα PDF, να προσθέσετε σελίδα και να σχεδιάσετε ορθογώνιο σε C# με Aspose.PDF. |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

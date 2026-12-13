@@ -65,7 +65,6 @@ tutorial includono istruzioni dettagliate, esempi di codice dettagliati e spiega
 | [Aggiungi numerazione Bates al PDF con Aspose – guida passo‑passo](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Guida passo passo per aggiungere la numerazione Bates ai file PDF utilizzando Aspose.PDF per .NET. |
 | [Come aggiungere la numerazione Bates a un PDF con Aspose.Pdf](./how-to-add-bates-numbering-to-a-pdf-with-aspose-pdf/) | Guida passo passo per aggiungere la numerazione Bates a un PDF utilizzando Aspose.PDF per .NET. |
 
-| [Crea documento PDF in C# – Aggiungi pagina al PDF e rettangolo](./create-pdf-document-in-c-add-page-to-pdf-rectangle/) | Guida passo passo per creare un documento PDF in C#, aggiungere una pagina e disegnare un rettangolo usando Aspose.PDF per .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

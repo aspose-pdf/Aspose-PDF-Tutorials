@@ -65,7 +65,6 @@ Les tutoriels incluent des instructions étape par étape, des exemples de code 
 
 | [Comment modifier les ressources de page PDF avec Aspose.PDF en C#](./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/) | Guide étape par étape pour modifier les ressources d'une page PDF (polices, images, etc.) avec Aspose.PDF en C#. |
 
-| [Créer un document PDF en C# – Ajouter une page au PDF et un rectangle](./create-pdf-document-in-c-add-page-to-pdf-rectangle/) | Apprenez à créer un PDF, ajouter une page et dessiner un rectangle avec Aspose.PDF pour .NET en C#. |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -64,7 +64,6 @@
 | [Добавить пустую страницу PDF с Aspose.PDF – Полное руководство](./add-blank-page-pdf-with-aspose-pdf-complete-guide/) | Пошаговое руководство по добавлению пустой страницы в PDF с помощью Aspose.PDF для .NET. |  
 | [Добавить нумерацию Бейтса в PDF с Aspose – пошаговое руководство](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Пошаговое руководство по добавлению нумерации Бейтса в PDF-файлы с помощью Aspose.PDF для .NET. |  
 
-| [Создать PDF-документ на C# — Добавить страницу в PDF и прямоугольник](./create-pdf-document-in-c-add-page-to-pdf-rectangle/) | Пошаговое руководство по созданию PDF-документа на C# с добавлением страницы и прямоугольника с помощью Aspose.PDF для .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

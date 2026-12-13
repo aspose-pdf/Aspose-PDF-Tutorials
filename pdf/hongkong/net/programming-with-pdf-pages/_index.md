@@ -66,7 +66,6 @@ Aspose.PDF for .NET 的「使用 PDF 頁面進行編程」文件提供了逐步�
 | [使用 Aspose 為 PDF 添加 Bates 編號 – 完整逐步指南](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) |使用 Aspose.PDF for .NET 為 PDF 添加 Bates 編號的完整逐步指南，簡單易於實作。 |  
 
 
-| [在 C# 中建立 PDF 文件 – 向 PDF 添加頁面與矩形](./create-pdf-document-in-c-add-page-to-pdf-rectangle/) |使用 Aspose.PDF for .NET 在 C# 中建立 PDF，並向文件添加新頁面與矩形形狀的逐步指南。 |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
