@@ -42,8 +42,8 @@ In this tutorial we’ll walk through a real‑world scenario: you have a source
 
 ### Prerequisites
 
-- .NET 6.0 or later (the code also works on .NET Framework 4.7+).
-- Aspose.Pdf for .NET NuGet package (`Install-Package Aspose.Pdf`).
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
+- Aspose.Pdf for .NET NuGet package (`Install-Package Aspose.PDF`).
 - A source PDF file (`source.pdf`) placed in a known folder.
 
 No fancy configuration needed—just the library and a PDF to play with.
@@ -93,7 +93,8 @@ var batesStamp = new TextStamp("Bates: 001")
     VerticalAlignment   = VerticalAlignment.Bottom,
     
     // Margin values are in points (1 point = 1/72 inch)
-    Margin = new Margin(0, 0, 20, 20) // left, bottom, right, top
+    RightMargin = 20,
+    BottomMargin = 20
 };
 
 // Attach the stamp to the newly created page
@@ -116,16 +117,26 @@ At this point you’ve successfully **add bates numbering pdf** to a document, a
 
 ## Step 5 – (Optional) **Update bates numbering** Across All Pages
 
-What if you later decide to insert more stamps on other pages? Aspose offers a helper method that automatically increments the number on each page, saving you from manual string manipulation.
+What if you later decide to insert more stamps on other pages? Use the Bates numbering extension methods to (re)apply numbering to the whole document.
 
 ```csharp
-// This will renumber all pages using the same stamp format
-pdfDocument.Pages.UpdateBatesNumbering();
+// Remove existing Bates numbering if present
+pdfDocument.Pages.DeleteBatesNumbering();
+
+// Add Bates numbering to all pages
+pdfDocument.Pages.AddBatesNumbering(new BatesNArtifact
+{
+    StartNumber = 1,
+    NumberOfDigits = 6,
+    Prefix = "CASE-"
+    // You can also set alignment, margins, opacity, etc. here
+});
+
 pdfDocument.Save(@"C:\MyPdfs\output_renumbered.pdf");
 Console.WriteLine("All pages have been renumbered.");
 ```
 
-*When to use this:* Ideal for large batches where each page needs a unique identifier. The method respects the original `TextStamp` properties, so your alignment and margins stay consistent.
+*When to use this:* Ideal for large batches where each page needs a unique identifier.
 
 ## Full Working Example – From Start to Finish
 
@@ -134,6 +145,7 @@ Below is the complete program you can copy‑paste into a console app. It includ
 ```csharp
 using System;
 using Aspose.Pdf;
+using Aspose.Pdf.Text;
 
 class Program
 {
@@ -158,7 +170,8 @@ class Program
             {
                 HorizontalAlignment = HorizontalAlignment.Right,
                 VerticalAlignment   = VerticalAlignment.Bottom,
-                Margin = new Margin(0, 0, 20, 20) // left, bottom, right, top
+                RightMargin = 20,
+                BottomMargin = 20
             };
 
             // 4️⃣ Place the stamp on the newly added page
@@ -170,7 +183,8 @@ class Program
             Console.WriteLine($"PDF saved successfully at {resultPath}");
 
             // Optional: Renumber all pages if you add more stamps later
-            // pdfDocument.Pages.UpdateBatesNumbering();
+            // pdfDocument.Pages.DeleteBatesNumbering();
+            // pdfDocument.Pages.AddBatesNumbering(new BatesNArtifact { StartNumber = 1, NumberOfDigits = 6, Prefix = "CASE-" });
             // pdfDocument.Save(@"C:\MyPdfs\output_renumbered.pdf");
         }
         catch (Exception ex)
@@ -181,15 +195,15 @@ class Program
 }
 ```
 
-**Expected outcome:** Opening `output_with_bates.pdf` shows the original content unchanged, a fresh last page, and the text “Bates: 001” snug in the lower‑right corner. If you uncomment the `UpdateBatesNumbering` line, every page gets its own incremental number.
+**Expected outcome:** Opening `output_with_bates.pdf` shows the original content unchanged, a fresh last page, and the text “Bates: 001” snug in the lower‑right corner.
 
 ## Common Questions & Edge Cases
 
 - **Can I change the font or color?**  
-  Absolutely. `TextStamp` inherits from `Stamp`, so you can set `Font`, `FontSize`, `Color`, etc. Example: `batesStamp.Font = FontRepository.FindFont("Arial"); batesStamp.FontSize = 12; batesStamp.TextColor = Color.Red;`.
+  Yes. Font and size are set via the stamp’s `TextState`. Example: `batesStamp.TextState.Font = FontRepository.FindFont("Arial"); batesStamp.TextState.FontSize = 12; batesStamp.TextState.ForegroundColor = Color.Red;`.
 
 - **What if my PDF is password‑protected?**  
-  Load it with the password: `new Document(sourcePath, new LoadOptions { Password = "mySecret" })`.
+  Load it with the password: `new Document(sourcePath, "mySecret")`.
 
 - **Do I need to dispose the `Document`?**  
   Using the `using` statement (as shown) disposes it automatically, releasing file handles.
