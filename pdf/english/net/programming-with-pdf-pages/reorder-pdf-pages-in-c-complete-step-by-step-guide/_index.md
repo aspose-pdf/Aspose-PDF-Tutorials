@@ -35,11 +35,9 @@ In this tutorial we’ll walk through a real‑world scenario: taking an existin
 
 ## What You’ll Need
 
-- **Aspose.PDF for .NET** (any recent version; the API used here works with 23.10 and later).  
+- **Aspose.PDF for .NET** (any recent version; the API used here works with the latest version).  
 - A .NET development environment (Visual Studio, Rider, or the `dotnet` CLI).  
 - An existing PDF file (for the demo we’ll use `DocWithHeaders.pdf`).  
-
-No extra NuGet packages beyond Aspose.PDF are required, and the code works on .NET 6, .NET 7, or the classic .NET Framework.
 
 ## Step 1: Load the PDF Document (Reorder PDF Pages)
 
@@ -55,7 +53,7 @@ using (var pdfDocument = new Document("YOUR_DIRECTORY/DocWithHeaders.pdf"))
 }
 ```
 
-> **Why this matters:** Loading the document creates a manageable object graph. All subsequent operations—whether you’re inserting a page or updating pagination—operate on this in‑memory representation, which is much faster than disk I/O for each change.
+> **Why this matters:** Loading the document creates a manageable object graph.
 
 ## Step 2: Insert a PDF Page at a Specific Position
 
@@ -66,8 +64,6 @@ Now that the document is loaded, let’s **insert PDF page** 5 into position�
 // Insert a copy of page 5 at position 2 (pages are 1‑based)
 pdfDocument.Pages.Insert(2, pdfDocument.Pages[5]);
 ```
-
-> **Pro tip:** The `Insert` method copies the source page, leaving the original in place. If you actually want to *move* the page instead of copying, call `pdfDocument.Pages.RemoveAt(5)` after the insert.
 
 ## Step 3: Add a Blank PDF Page to the End (Add Blank PDF Page)
 
@@ -88,8 +84,6 @@ If your PDF contains page‑number fields (think of a report with “Page 1 of
 // Refresh all page‑number and date fields automatically
 pdfDocument.Pages.UpdatePagination();
 ```
-
-> **What happens under the hood:** `UpdatePagination` scans every page for field placeholders like `{PageNumber}` and `{PageCount}` and updates them based on the current page order. No manual looping required.
 
 ## Step 5: Save the Updated PDF (Save Updated PDF)
 
@@ -164,13 +158,12 @@ for (int i = 1; i <= pdfDocument.Pages.Count; i++)
 
 ### Adding a Custom Blank Page (Size, Orientation)
 
-The default `Add()` creates an A4‑sized portrait page. To control size:
+To control size:
 
 ```csharp
 var blank = pdfDocument.Pages.Add();
 blank.PageInfo.Width = 595;   // 8.27 in (A4 width in points)
 blank.PageInfo.Height = 842;  // 11.69 in (A4 height in points)
-blank.PageInfo.Orientation = PageOrientation.Landscape;
 ```
 
 ### Appending Pages from Another Document
@@ -179,7 +172,11 @@ Sometimes you want to **append PDF page** from a completely different file:
 
 ```csharp
 var extraDoc = new Document("ExtraSection.pdf");
-pdfDocument.Pages.Append(extraDoc.Pages);
+foreach (var page in extraDoc.Pages)
+{
+    // Insert each page at the end of the current document
+    pdfDocument.Pages.Insert(pdfDocument.Pages.Count + 1, page);
+}
 ```
 
 ### Saving to a Stream for Web APIs
@@ -196,8 +193,6 @@ return File(ms, "application/pdf", "Updated.pdf");
 ## Pro Tips & Pitfalls
 
 - **Avoid duplicate page numbers:** If you manually added text fields for page numbers, make sure they’re not hard‑coded. Use Aspose’s `{PageNumber}` placeholder so `UpdatePagination` can do its job.
-- **Performance tip:** For massive PDFs (hundreds of pages), consider disabling `pdfDocument.Compress` during manipulation and re‑enable it before saving to keep file size down.
-- **Thread safety:** The `Document` class isn’t thread‑safe. If you’re processing many PDFs in parallel, instantiate a separate `Document` per thread.
 
 ## Conclusion
 
