@@ -177,7 +177,6 @@ C# ve Aspose.PDF kullanarak PDF belgelerine şekil eklemeyi, konumlandırmayı v
 ### [PDF Üzerine Görüntü Yerleştirme Öğreticisi – Maske Ekleme ve Otomatik Tepsi Seçimini Etkinleştirme](./image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/)
 Aspose.PDF for .NET kullanarak PDF'lere görüntü bindirme, maske ekleme ve otomatik tepsi seçimini nasıl etkinleştireceğinizi öğrenin.
 
-### [.NET için Aspose.PDF ile Grafik Durumunu PDF'ye Ekleyin ve Şeffaflığı Kontrol Edin](./how-to-add-graphics-state-pdf-and-control-transparency-with/)
 
 ### [Aspose.PDF ile Özel ExtGState PDF Ekleme: Adım Adım Kılavuz](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Aspose.PDF for .NET kullanarak PDF'lerde özel ExtGState nesneleri ekleyerek şeffaflık ve karışım modlarını kontrol etmeyi öğrenin.
