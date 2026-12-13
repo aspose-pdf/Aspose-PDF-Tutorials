@@ -66,7 +66,6 @@ Tutorials bevatten stapsgewijze instructies, gedetailleerde codevoorbeelden en d
 
 | [Hoe PDF-paginaressources bewerken met Aspose.PDF in C#](./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/) | Leer hoe u PDF-paginaressources kunt aanpassen met Aspose.PDF voor .NET in C# via een stapsgewijze handleiding. |
 
-| [PDF-document maken in C# – Pagina toevoegen aan PDF & Rechthoek](./create-pdf-document-in-c-add-page-to-pdf-rectangle/) | Leer hoe u met Aspose.PDF voor .NET een PDF-document maakt, een pagina toevoegt en een rechthoek tekent in C#. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

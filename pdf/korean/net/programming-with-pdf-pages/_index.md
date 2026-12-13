@@ -66,7 +66,6 @@ Aspose.PDF for .NET의 "PDF 페이지 프로그래밍" 설명서는 PDF 파일�
 | [Aspose.Pdf를 사용하여 PDF에 베이츠 번호 매기기](./how-to-add-bates-numbering-to-a-pdf-with-aspose-pdf/) | Aspose.PDF for .NET을 사용하여 PDF에 베이츠 번호를 추가하는 단계별 가이드입니다. |
 
 
-| [C#에서 PDF 문서 만들기 – PDF에 페이지 및 사각형 추가](./create-pdf-document-in-c-add-page-to-pdf-rectangle/) | Aspose.PDF for .NET을 사용하여 C#에서 PDF 문서를 생성하고 페이지와 사각형을 추가하는 단계별 가이드입니다. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

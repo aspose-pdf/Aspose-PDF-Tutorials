@@ -66,7 +66,6 @@
 | [Aspose.Pdf के साथ PDF में बेट्स नंबरिंग कैसे जोड़ें](./how-to-add-bates-numbering-to-a-pdf-with-aspose-pdf/) | Aspose.Pdf का उपयोग करके PDF में बेट्स नंबरिंग जोड़ने की चरण‑दर‑श... |
 
 
-| [C# में PDF दस्तावेज़ बनाएं – PDF में पेज जोड़ें और आयत बनाएं](./create-pdf-document-in-c-add-page-to-pdf-rectangle/) | C# के साथ Aspose.PDF का उपयोग करके PDF बनाना, पेज जोड़ना और आयत बनाना सीखें। |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
