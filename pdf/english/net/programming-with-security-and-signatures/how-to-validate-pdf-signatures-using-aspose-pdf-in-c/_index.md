@@ -34,21 +34,39 @@ schemas:
   name: Validate PDF Signatures with Aspose.PDF for .NET in C#
   steps:
   - name: Load the PDF document
-    text: '```csharp using System; using Aspose.Pdf; using Aspose.Pdf.Signatures;'
+    text: '```csharp using System; using Aspose.Pdf; using Aspose.Pdf.Facades; using Aspose.Pdf.Security;'
   - name: Retrieve PDF signature from the document
-    text: '```csharp static Signature RetrieveSignature(Document doc, int index) {
-      // The Signatures collection holds all digital signatures in the file. // Indexing
-      starts at 0, so index 1 fetches the second signature. if (doc.Signatures.Count
-      <= index) throw new ArgumentOutOfRangeException( $"The PDF contain'
-  - name: Verify PDF digital signature using a hash algorithm
-    text: '```csharp static void SetHashAlgorithm(Signature signature, HashAlgorithm
-      algorithm) { // The hash algorithm determines how the signature''s digest is
-      computed. // SHA‑3‑256 offers stronger security than SHA‑1 or MD5. signature.HashAlgorithm
-      = algorithm; } ```'
+    text: '```csharp static SignatureName RetrieveSignature(PdfFileSignature sig, int index) {
+      // GetSignatureNames returns all digital signatures in the file.
+      // Indexing starts at 0, so index 1 fetches the second signature.
+      var names = sig.GetSignatureNames();
+      if (names.Count <= index)
+          throw new ArgumentOutOfRangeException(
+              $"The PDF contains only {names.Count} signature(s).");
+      return names[index];
+    }'
   - name: Validate the signature and extract PDF signature details
-    text: '```csharp static void ValidateSignature(Signature signature) { try { //
-      Perform the actual cryptographic check. // The method throws an exception if
-      validation fails. signature.Validate();'
+    text: '```csharp static void ValidateSignature(PdfFileSignature sig, SignatureName name) {
+      // Perform cryptographic verification.
+      // TryVerifySignature provides detailed verification results.
+      var options = new ValidationOptions
+      {
+          ValidationMode = ValidationMode.Strict,
+          CheckCertificateChain = true
+      };
+
+      if (sig.TryVerifySignature(name, options, out var validationResult, out var verificationResult))
+      {
+          Console.WriteLine($"✅ Signature \"{name.Name}\" is {verificationResult.State}.");
+          Console.WriteLine($"Signer: {sig.GetSignerName(name)}");
+          Console.WriteLine($"Signing time: {sig.GetDateTime(name):u}");
+          Console.WriteLine($"Reason: {sig.GetReason(name)}");
+      }
+      else
+      {
+          Console.WriteLine($"❌ Signature verification failed: {verificationResult.Message}");
+      }
+    }'
   type: HowTo
 tags:
 - PDF
@@ -67,13 +85,12 @@ url: /net/programming-with-security-and-signatures/how-to-validate-pdf-signature
 
 If you need to **validate PDF** files that contain digital signatures, this guide gives you a complete, ready‑to‑run solution. You’ll learn how to **verify PDF digital signature**, retrieve the specific signature object, and extract useful information after validation—all with the Aspose.PDF for .NET library.
 
-Document signing is common in legal, financial, and compliance workflows. Being able to programmatically confirm that a PDF’s signature is authentic saves time and reduces manual errors. By the end of this tutorial you will have a console application that loads a signed PDF, picks the second signature, validates it with a SHA‑3‑256 hash, and prints the validation result.
+Document signing is common in legal, financial, and compliance workflows. Being able to programmatically confirm that a PDF’s signature is authentic saves time and reduces manual errors. By the end of this tutorial you will have a console application that loads a signed PDF, picks the second signature, validates it, and prints the validation result.
 
 ## Prerequisites
 
 Before you start, make sure you have:
 
-- .NET 6.0 SDK or later installed ([download](https://dotnet.microsoft.com/download))
 - Visual Studio 2022 (or any IDE that supports .NET)
 - An Aspose.PDF for .NET license (the free evaluation works for testing)
 - A PDF file that contains at least two digital signatures (the sample uses `input.pdf`)
@@ -81,19 +98,20 @@ Before you start, make sure you have:
 Add the Aspose.PDF NuGet package to your project:
 
 ```bash
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
 ## How to validate PDF signatures with Aspose.PDF
 
-The validation process consists of four logical steps. Each step is wrapped in a dedicated method so you can reuse the code in larger projects.
+The validation process consists of three logical steps. Each step is wrapped in a dedicated method so you can reuse the code in larger projects.
 
 ### Step 1: Load the PDF document
 
 ```csharp
 using System;
 using Aspose.Pdf;
-using Aspose.Pdf.Signatures;
+using Aspose.Pdf.Facades;
+using Aspose.Pdf.Security;
 
 namespace PdfSignatureValidator
 {
@@ -107,14 +125,14 @@ namespace PdfSignatureValidator
             // Load the document into memory
             Document doc = LoadDocument(pdfPath);
 
-            // Retrieve the second signature (index 1)
-            Signature signature = RetrieveSignature(doc, 1);
+            // Bind the document to the signature handler
+            using var pdfSignature = new PdfFileSignature(doc);
 
-            // Choose SHA‑3‑256 as the hash algorithm
-            SetHashAlgorithm(signature, HashAlgorithm.Sha3_256);
+            // Retrieve the second signature (index 1)
+            var signatureName = RetrieveSignature(pdfSignature, 1);
 
             // Perform validation and display the result
-            ValidateSignature(signature);
+            ValidateSignature(pdfSignature, signatureName);
         }
 
         static Document LoadDocument(string path)
@@ -132,104 +150,90 @@ namespace PdfSignatureValidator
 ### Step 2: Retrieve PDF signature from the document
 
 ```csharp
-        static Signature RetrieveSignature(Document doc, int index)
+        static SignatureName RetrieveSignature(PdfFileSignature sig, int index)
         {
-            // The Signatures collection holds all digital signatures in the file.
+            // GetSignatureNames returns all digital signatures in the file.
             // Indexing starts at 0, so index 1 fetches the second signature.
-            if (doc.Signatures.Count <= index)
+            var names = sig.GetSignatureNames();
+            if (names.Count <= index)
                 throw new ArgumentOutOfRangeException(
-                    $"The PDF contains only {doc.Signatures.Count} signature(s).");
+                    $"The PDF contains only {names.Count} signature(s).");
 
-            return doc.Signatures[index];
+            return names[index];
         }
 ```
 
 **Why this matters:** PDFs can contain multiple signatures (e.g., one per reviewer). Accessing the correct one prevents false validation results. This step directly addresses the **retrieve pdf signature** keyword.
 
-### Step 3: Verify PDF digital signature using a hash algorithm
+### Step 3: Validate the signature and extract PDF signature details
 
 ```csharp
-        static void SetHashAlgorithm(Signature signature, HashAlgorithm algorithm)
+        static void ValidateSignature(PdfFileSignature sig, SignatureName name)
         {
-            // The hash algorithm determines how the signature's digest is computed.
-            // SHA‑3‑256 offers stronger security than SHA‑1 or MD5.
-            signature.HashAlgorithm = algorithm;
-        }
-```
-
-**Why this matters:** The hash algorithm must match the one used when the signature was created. Mismatched algorithms cause validation to fail even if the signature is otherwise valid. This step fulfills the **verify pdf digital signature** requirement.
-
-### Step 4: Validate the signature and extract PDF signature details
-
-```csharp
-        static void ValidateSignature(Signature signature)
-        {
-            try
+            // Perform cryptographic verification.
+            // TryVerifySignature provides detailed verification results.
+            var options = new ValidationOptions
             {
-                // Perform the actual cryptographic check.
-                // The method throws an exception if validation fails.
-                signature.Validate();
+                ValidationMode = ValidationMode.Strict,
+                CheckCertificateChain = true
+            };
 
-                // If we reach this line, the signature is valid.
-                Console.WriteLine("✅ Signature is valid.");
-
-                // Extract useful details for logging or audit trails.
-                Console.WriteLine($"Signer: {signature.Signer?.Name ?? "Unknown"}");
-                Console.WriteLine($"Signing time: {signature.SigningTime?.ToString("u") ?? "N/A"}");
-                Console.WriteLine($"Hash algorithm used: {signature.HashAlgorithm}");
+            if (sig.TryVerifySignature(name, options, out var validationResult, out var verificationResult))
+            {
+                Console.WriteLine($"✅ Signature \"{name.Name}\" is {verificationResult.State}.");
+                Console.WriteLine($"Signer: {sig.GetSignerName(name)}");
+                Console.WriteLine($"Signing time: {sig.GetDateTime(name):u}");
+                Console.WriteLine($"Reason: {sig.GetReason(name)}");
             }
-            catch (Exception ex)
+            else
             {
-                // Validation failed – provide a clear message.
-                Console.WriteLine($"❌ Signature validation failed: {ex.Message}");
+                Console.WriteLine($"❌ Signature verification failed: {verificationResult.Message}");
             }
         }
     }
 }
 ```
 
-**Why this matters:** `Validate()` performs the cryptographic verification against the embedded certificate chain. By wrapping it in a `try/catch` we can differentiate a genuine validation failure from runtime errors. The console output demonstrates **extract pdf signature** information such as signer name and signing time.
+**Why this matters:** `TryVerifySignature` performs the cryptographic check and returns a `VerificationResult` that indicates whether the signature is valid, compromised, or undefined. The additional calls (`GetSignerName`, `GetDateTime`, `GetReason`) extract useful details for logging or audit trails, fulfilling the **extract pdf signature** requirement.
 
 ## Expected output
 
-When the PDF contains a valid second signature, the console prints:
+When the PDF contains a valid second signature, the console prints something similar to:
 
 ```
-✅ Signature is valid.
+✅ Signature "Signature2" is Valid.
 Signer: John Doe
 Signing time: 2024-08-15 14:23:01Z
-Hash algorithm used: Sha3_256
+Reason: Approved
 ```
 
-If the signature is tampered with or the hash algorithm mismatches, you’ll see:
+If the signature is tampered with or the verification fails, you’ll see:
 
 ```
-❌ Signature validation failed: The signature is invalid.
+❌ Signature verification failed: The signature is invalid.
 ```
 
 ## Common pitfalls when validating PDF signatures
 
 | Pitfall | How to avoid it |
 |---------|-----------------|
-| **Missing certificate chain** | Ensure the signing certificate and any intermediate CA certificates are available on the machine or embed them in the PDF. |
-| **Using the wrong hash algorithm** | Always read the signature’s original `HashAlgorithm` property (`signature.HashAlgorithm`) before overriding it. |
-| **Assuming index 0 is the latest signature** | PDFs often add signatures chronologically; verify the correct index by inspecting `signature.SigningTime`. |
-| **Running on a platform without SHA‑3 support** | .NET 6+ includes SHA‑3; older runtimes require a third‑party library. |
+| **Missing certificate chain** | Ensure the signing certificate and any intermediate CA certificates are available on the machine or embedded in the PDF. |
+| **Using an incorrect signature index** | Verify the correct index by inspecting `sig.GetDateTime(name)` or by enumerating all names returned by `GetSignatureNames()`. |
 
 ## Extending the solution
 
 Once you have the basic validation flow, you can:
 
-- **Validate all signatures** by iterating `doc.Signatures`.
-- **Export the signer’s certificate** using `signature.Certificate.Export` for further audit.
-- **Integrate with a verification service** (e.g., OCSP or CRL) to check revocation status.
+- **Validate all signatures** by iterating `pdfSignature.GetSignatureNames()`.
+- **Export the signer’s certificate** using `pdfSignature.TryExtractCertificate(name, out var cert)` for further audit.
+- **Integrate with a revocation service** (e.g., OCSP or CRL) by configuring `ValidationOptions.ValidationMethod`.
 - **Log results to a database** for compliance reporting.
 
 All of these extensions continue to use the same core concepts of **validate pdf signature**, **extract pdf signature**, and **verify pdf digital signature**.
 
 ## Conclusion
 
-You now know **how to validate pdf** files with Aspose.PDF for .NET, how to **retrieve pdf signature**, set an appropriate hash algorithm, and **extract pdf signature** details after a successful check. This end‑to‑end example gives you a solid foundation for building automated document‑verification pipelines, ensuring the integrity of signed PDFs in any .NET application.
+You now know **how to validate pdf** files with Aspose.PDF for .NET, how to **retrieve pdf signature**, perform a strict cryptographic check, and **extract pdf signature** details after a successful verification. This end‑to‑end example gives you a solid foundation for building automated document‑verification pipelines, ensuring the integrity of signed PDFs in any .NET application.
 
 ## What should you learn next?
 
