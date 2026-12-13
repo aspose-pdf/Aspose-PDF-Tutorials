@@ -51,7 +51,6 @@ Los tutoriales de "Programación con imágenes" de Aspose.PDF para .NET te guía
 | [Almacenar imagen en la colección XImage](./store-image-in-ximage-collection/) | Aprenda a almacenar imágenes en la colección XImage usando Aspose.PDF para .NET en esta completa guía paso a paso. |  
 | [Crear página PDF en blanco – Guía completa para agregar, recortar y redimensionar imágenes](./create-blank-pdf-page-full-guide-to-adding-cropping-resizing/) | Aprenda a crear una página PDF en blanco y a añadir, recortar y redimensionar imágenes con Aspose.PDF para .NET en esta guía paso a paso. |
 | [Recortar imagen en PDF con Aspose.PDF – Guía completa](./crop-image-in-pdf-with-aspose-pdf-complete-guide/) | Aprenda a recortar imágenes en un PDF con Aspose.PDF para .NET mediante esta guía completa paso a paso. |
-| [Crear copiloto de IA para descripción de imágenes PDF – guía paso a paso](./create-ai-copilot-for-pdf-image-description-step-by-step-gui/) | Aprenda a crear un copiloto de IA que genere descripciones de imágenes en PDFs usando Aspose.PDF para .NET. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

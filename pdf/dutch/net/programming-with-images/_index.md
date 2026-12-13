@@ -51,7 +51,6 @@ De tutorials "Programmeren met afbeeldingen" van Aspose.PDF voor .NET begeleiden
 | [Afbeeldingen in PDF-bestand verkleinen](./shrink-images/) | Verklein eenvoudig afbeeldingen in PDF-bestanden met Aspose.PDF voor .NET aan de hand van deze stapsgewijze handleiding. Zo blijven de bestandsgroottes kleiner, terwijl de kwaliteit behouden blijft. |  
 | [Afbeelding opslaan in XImage-collectie](./store-image-in-ximage-collection/) | Leer hoe u afbeeldingen in de XImage-verzameling opslaat met Aspose.PDF voor .NET in deze complete stapsgewijze handleiding. |  
 | [Afbeelding bijsnijden in PDF met Aspose.PDF – Complete gids](./crop-image-in-pdf-with-aspose-pdf-complete-guide/) | Leer hoe u afbeeldingen in een PDF kunt bijsnijden met Aspose.PDF voor .NET via een stapsgewijze handleiding en voorbeeldcode. |
-| [Maak AI Copilot voor PDF‑afbeeldingsbeschrijving – stapsgewijze handleiding](./create-ai-copilot-for-pdf-image-description-step-by-step-gui/) | Leer hoe u een AI‑copilot maakt die automatisch PDF‑afbeeldingen beschrijft, stap voor stap met Aspose.PDF voor .NET. |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
