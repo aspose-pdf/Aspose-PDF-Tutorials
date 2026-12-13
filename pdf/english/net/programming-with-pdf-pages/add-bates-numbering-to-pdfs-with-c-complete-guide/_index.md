@@ -27,8 +27,8 @@ schemas:
   steps:
   - name: Load the Source PDF Document
     text: First we need a `Document` object that represents the file we want to modify.
-  - name: Configure Bates Numbering Options (custom page numbers)
-    text: Now we set up a `BatesNumberingOptions` object. This is where you define
+  - name: Configure Bates Numbering (custom page numbers)
+    text: Now we set up a `BatesNArtifact` object. This is where you define
       **custom page numbers**, the font, colors, and margins.
   - name: Apply the Bates Numbering to the Entire Document
     text: With the options prepared, the actual insertion is a single method call.
@@ -36,28 +36,16 @@ schemas:
     text: Finally, write the modified document back to disk.
   - name: Limiting the Page Range
     text: 'Sometimes you only want to number a subset, such as pages 3‑10 of a 25‑page
-      contract. Adjust `StartingPage` and `EndingPage` accordingly:'
+      contract. Adjust `StartPage` and `EndPage` accordingly:'
   - name: Changing the Placement to Footer
     text: 'If your workflow requires **header footer numbering** at the bottom left,
-      tweak the `Margin`:'
+      tweak the margins (`TopMargin`, `RightMargin`, `BottomMargin`, `LeftMargin`):'
   - name: Using a Different Format
     text: 'Legal teams sometimes use “2024‑A‑001”. Just change the format string:'
-  - name: Handling Transparent Backgrounds
-    text: The `BackgroundColor = Color.Transparent` ensures the number doesn’t obscure
-      existing content. If you need a light gray box behind the text for readability,
-      replace it with `Color.LightGray`.
   type: HowTo
 - questions:
-  - answer: Yes—load the document with the password first (`pdfDocument = new Document("file.pdf",
-      new LoadOptions { Password = "pwd" })`) then apply the same steps.
+  - answer: Yes—load the document with the password first (`pdfDocument = new Document("file.pdf", "pwd")`) then apply the same steps.
     question: Will this work with password‑protected PDFs?
-  - answer: You can run `AddBatesNumbering` twice with two separate `BatesNumberingOptions`,
-      each targeting either odd (`StartingPage = 1; EndingPage = pdfDocument.Pages.Count;
-      PageSequence = PageSequence.Odd`) or even pages.
-    question: Can I add different numbers to odd and even pages?
-  - answer: A trial works for evaluation, but the trial adds a watermark. For production
-      use you’ll need a valid license to get a clean **bates numbering pdf**.
-    question: Do I need a license for Aspose.PDF?
   type: FAQPage
 tags:
 - Aspose.PDF
@@ -81,8 +69,7 @@ In the next few minutes we’ll walk through everything you need to know: loadin
 
 Before we dive in, make sure you have the following prerequisites:
 
-- **.NET 6.0 or later** – the code targets .NET 6, but earlier versions of .NET Framework work as well.
-- **Aspose.PDF for .NET** – a commercial library (free trial available) that provides the `Document` and `BatesNumberingOptions` classes used in this guide.
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - A **C# IDE** (Visual Studio, Rider, or VS Code) – any editor that can compile .NET projects will do.
 - An input PDF named `input.pdf` placed in a folder you can reference from your code.
 
@@ -101,6 +88,7 @@ First we need a `Document` object that represents the file we want to modify.
 ```csharp
 using Aspose.Pdf;
 using Aspose.Pdf.Facades;
+using Aspose.Pdf.Text;
 using System.Drawing;
 
 // Load the source PDF (replace the path with your actual folder)
@@ -109,42 +97,54 @@ Document pdfDocument = new Document("YOUR_DIRECTORY/input.pdf");
 
 > **Why this matters:** The `Document` class is the entry point for all PDF operations. It loads the file into memory, giving you access to the `Pages` collection, which we’ll later iterate over when adding numbers.
 
-### Step 2: Configure Bates Numbering Options (custom page numbers)
+### Step 2: Configure Bates Numbering (custom page numbers)
 
-Now we set up a `BatesNumberingOptions` object. This is where you define **custom page numbers**, the font, colors, and margins.
+Now we set up a `BatesNArtifact` object. This is where you define **custom page numbers**, the font, colors, and margins.
 
 ```csharp
-BatesNumberingOptions batesOptions = new BatesNumberingOptions
+BatesNArtifact batesArtifact = new BatesNArtifact
 {
-    NumberingFormat = "DOC-{0:D3}",          // e.g., DOC-001, DOC-002 …
+    // Format: prefix + zero‑padded number (e.g., DOC-001)
+    Prefix = "DOC-",
+    NumberOfDigits = 3,               // {0:D3}
     StartNumber = 1,
-    StartingPage = 1,
-    EndingPage = pdfDocument.Pages.Count,
-    Font = new Font(FontFamily.Helvetica, 12, FontStyle.Bold),
-    ForegroundColor = Color.Black,
-    BackgroundColor = Color.Transparent,
-    Margin = new Margin(0, 20, 20, 0)        // top, right, bottom, left (points)
+    StartPage = 1,
+    EndPage = pdfDocument.Pages.Count,
+
+    // Visual style
+    TextState = {
+        Font = FontRepository.FindFont("Helvetica"),
+        FontSize = 12,
+        FontStyle = FontStyles.Bold,
+        ForegroundColor = Aspose.Pdf.Color.Black,
+        BackgroundColor = Aspose.Pdf.Color.Transparent
+    },
+
+    // Placement – top‑right corner
+    ArtifactHorizontalAlignment = HorizontalAlignment.Right,
+    ArtifactVerticalAlignment = VerticalAlignment.Top,
+    TopMargin = 0,
+    RightMargin = 20,
+    BottomMargin = 0,
+    LeftMargin = 0
 };
 ```
 
-- **NumberingFormat** – the `{0:D3}` placeholder tells Aspose to pad numbers with three digits.
-- **StartNumber** – where the sequence begins; change it if you’re appending to an existing bundle.
-- **StartingPage / EndingPage** – define the page range; you could limit it to 2‑5 for a subset, giving you **sequential page numbers** only where you need them.
-- **Font & Colors** – visual style for the **header footer numbering**; Helvetica works well for legal documents because it’s clean and readable.
-- **Margin** – positions the text 20 pts from the top and right edges; tweak these values to move the number to the bottom or left if desired.
-
-> **Pro tip:** If you need the numbers in the footer instead of the header, swap the `Margin` values to something like `new Margin(0, 0, 20, 20)` (bottom, left).
+- **Prefix** and **NumberOfDigits** – together they produce `DOC-001`, `DOC-002`, …  
+- **StartNumber** – where the sequence begins; change it if you’re appending to an existing bundle.  
+- **StartPage / EndPage** – define the page range; you could limit it to 2‑5 for a subset, giving you **sequential page numbers** only where you need them.  
+- **TextState** – visual style for the **header footer numbering**; Helvetica works well for legal documents because it’s clean and readable.  
 
 ### Step 3: Apply the Bates Numbering to the Entire Document
 
-With the options prepared, the actual insertion is a single method call.
+With the artifact prepared, the actual insertion is a single method call.
 
 ```csharp
 // Apply the numbering to every page in the defined range
-pdfDocument.AddBatesNumbering(batesOptions);
+pdfDocument.Pages.AddBatesNumbering(batesArtifact);
 ```
 
-Behind the scenes Aspose iterates over the selected pages, formats each number according to `NumberingFormat`, and draws the string onto the page canvas. This is the heart of **add bates numbering**—no manual looping required.
+This is the heart of **add bates numbering**—no manual looping required.
 
 ### Step 4: Save the PDF with Bates Numbers Applied
 
@@ -155,7 +155,7 @@ Finally, write the modified document back to disk.
 pdfDocument.Save("YOUR_DIRECTORY/BatesNumbered.pdf");
 ```
 
-When you open `BatesNumbered.pdf` you’ll see “DOC‑001”, “DOC‑002”, … printed in the top‑right corner of each page. That’s a fully functional **bates numbering pdf** ready for filing or e‑discovery.
+When you open `BatesNumbered.pdf` you’ll see “DOC‑001”, “DOC‑002”, … printed in the top‑right corner of each page.
 
 ## Expected Result
 
@@ -166,56 +166,49 @@ When you open `BatesNumbered.pdf` you’ll see “DOC‑001”, “DOC‑002”,
 | …    | … |
 | N    | DOC‑00N |
 
-The numbers appear exactly where the `Margin` placed them, using the Helvetica Bold 12‑pt font. If you opened the file in Adobe Acrobat, you’d notice the numbers are part of the page content—not a separate annotation—so they survive printing and flattening.
+The numbers appear exactly where the margins placed them, using the Helvetica Bold 12‑pt font.
 
 ## Edge Cases & Variations
 
 ### Limiting the Page Range
 
-Sometimes you only want to number a subset, such as pages 3‑10 of a 25‑page contract. Adjust `StartingPage` and `EndingPage` accordingly:
+Sometimes you only want to number a subset, such as pages 3‑10 of a 25‑page contract. Adjust `StartPage` and `EndPage` accordingly:
 
 ```csharp
-batesOptions.StartingPage = 3;
-batesOptions.EndingPage = 10;
-batesOptions.StartNumber = 1; // reset numbering for the subset
+batesArtifact.StartPage = 3;
+batesArtifact.EndPage = 10;
+batesArtifact.StartNumber = 1; // reset numbering for the subset
 ```
 
 ### Changing the Placement to Footer
 
-If your workflow requires **header footer numbering** at the bottom left, tweak the `Margin`:
+If your workflow requires **header footer numbering** at the bottom left, tweak the margins:
 
 ```csharp
-batesOptions.Margin = new Margin(20, 0, 0, 20); // top, right, bottom, left
+batesArtifact.BottomMargin = 20;
+batesArtifact.LeftMargin = 20;
 ```
 
 ### Using a Different Format
 
-Legal teams sometimes use “2024‑A‑001”. Just change the format string:
+Legal teams sometimes use “2024‑A‑001”.
 
 ```csharp
-batesOptions.NumberingFormat = "2024-A-{0:D3}";
+batesArtifact.Prefix = "2024-A-";
+batesArtifact.NumberOfDigits = 3;
 ```
-
-### Handling Transparent Backgrounds
-
-The `BackgroundColor = Color.Transparent` ensures the number doesn’t obscure existing content. If you need a light gray box behind the text for readability, replace it with `Color.LightGray`.
 
 ## Common Questions (Answered)
 
 - **Will this work with password‑protected PDFs?**  
-  Yes—load the document with the password first (`pdfDocument = new Document("file.pdf", new LoadOptions { Password = "pwd" })`) then apply the same steps.
-
-- **Can I add different numbers to odd and even pages?**  
-  You can run `AddBatesNumbering` twice with two separate `BatesNumberingOptions`, each targeting either odd (`StartingPage = 1; EndingPage = pdfDocument.Pages.Count; PageSequence = PageSequence.Odd`) or even pages.
-
-- **Do I need a license for Aspose.PDF?**  
-  A trial works for evaluation, but the trial adds a watermark. For production use you’ll need a valid license to get a clean **bates numbering pdf**.
+  Yes—load the document with the password first (`pdfDocument = new Document("file.pdf", "pwd")`) then apply the same steps.
 
 ## Full Working Example (Copy‑Paste Ready)
 
 ```csharp
 using Aspose.Pdf;
 using Aspose.Pdf.Facades;
+using Aspose.Pdf.Text;
 using System.Drawing;
 
 class Program
@@ -225,21 +218,31 @@ class Program
         // 1️⃣ Load the source PDF
         Document pdfDocument = new Document("YOUR_DIRECTORY/input.pdf");
 
-        // 2️⃣ Set up numbering options (custom page numbers, sequential page numbers)
-        BatesNumberingOptions batesOptions = new BatesNumberingOptions
+        // 2️⃣ Set up numbering artifact (custom page numbers, sequential page numbers)
+        BatesNArtifact batesArtifact = new BatesNArtifact
         {
-            NumberingFormat = "DOC-{0:D3}",
+            Prefix = "DOC-",
+            NumberOfDigits = 3,
             StartNumber = 1,
-            StartingPage = 1,
-            EndingPage = pdfDocument.Pages.Count,
-            Font = new Font(FontFamily.Helvetica, 12, FontStyle.Bold),
-            ForegroundColor = Color.Black,
-            BackgroundColor = Color.Transparent,
-            Margin = new Margin(0, 20, 20, 0) // top, right, bottom, left
+            StartPage = 1,
+            EndPage = pdfDocument.Pages.Count,
+            TextState = {
+                Font = FontRepository.FindFont("Helvetica"),
+                FontSize = 12,
+                FontStyle = FontStyles.Bold,
+                ForegroundColor = Aspose.Pdf.Color.Black,
+                BackgroundColor = Aspose.Pdf.Color.Transparent
+            },
+            ArtifactHorizontalAlignment = HorizontalAlignment.Right,
+            ArtifactVerticalAlignment = VerticalAlignment.Top,
+            TopMargin = 0,
+            RightMargin = 20,
+            BottomMargin = 0,
+            LeftMargin = 0
         };
 
         // 3️⃣ Apply the numbering (header footer numbering)
-        pdfDocument.AddBatesNumbering(batesOptions);
+        pdfDocument.Pages.AddBatesNumbering(batesArtifact);
 
         // 4️⃣ Save the result
         pdfDocument.Save("YOUR_DIRECTORY/BatesNumbered.pdf");
