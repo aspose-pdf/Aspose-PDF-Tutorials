@@ -256,7 +256,6 @@ C# で **PDF 署名を検証** できるようになったら、以下の拡張�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能習得や代替実装アプローチの探索に役立ちます。
 
-- [Validate PDF Digital Signature in C# with Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/validate-pdf-digital-signature-in-c-with-aspose-pdf/)
 - [pdf signature tutorial: validate a PDF digital signature with Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/pdf-signature-tutorial-validate-a-pdf-digital-signature-with/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
