@@ -48,7 +48,6 @@ Aspose.PDF for .NET の「タグ付き PDF を使ったプログラミング」�
 | [C# で PDF ドキュメントを作成 – テキストの位置指定と構造ツリーの追加](./create-pdf-document-c-position-text-and-add-structural-tree/) Aspose.PDF for .NET を使用して、C# でテキストを配置し、構造ツリーを追加して PDF を作成する方法をステップバイステップで解説します。 |  
 | [C# でタグ付き PDF を作成する – 完全ステップバイステップガイド](./create-tagged-pdf-in-c-complete-step-by-step-guide/) Aspose.PDF for .NET を使用して、C# でタグ付き PDF を最初から作成する方法をステップバイステップで解説します。 |  
 | [C# でタグ付き PDF を作成する – ステップバイステップガイド](./create-tagged-pdf-in-c-step-by-step-guide/) Aspose.PDF for .NET を使用して、C# でタグ付き PDF を作成する方法をステップバイステップで解説します。 |  
-| [PDF ドキュメントを作成 – タグ付きテキストの絶対位置を設定](./create-pdf-document-set-absolute-position-for-tagged-text/) Aspose.PDF for .NET を使用して、タグ付きテキストの絶対位置を設定した PDF ドキュメントを作成する方法を学びます。 |  
 | [Aspose を使用した C# 完全ガイド – PDF にアクセシブルなテキストスパンを作成](./create-accessible-text-span-in-pdf-with-aspose-full-c-guide/) Aspose.PDF for .NET を使用して、PDF にアクセシブルなテキストスパンを作成する方法をステップバイステップで解説します。 |  
 | [Aspose.Pdf でタグ付き PDF を編集する方法 – 完全ガイド](./how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/) Aspose.PDF for .NET を使用して、タグ付き PDF を編集する手順を完全に解説します。 |  
 | [C# でタグ付き PDF を作成する – フルステップバイステップガイド](./create-tagged-pdf-in-c-full-step-by-step-guide/) Aspose.PDF for .NET を使用して、C# でタグ付き PDF をフルステップで作成する方法を解説します。 |  

@@ -24,7 +24,6 @@ Aspose.PDF for .NET 的「使用標記 PDF 進行程式設計」教學課程將�
 | [建立註解結構元素](./create-note-structure-element/) |透過這個詳細的、循序漸進的教程，學習如何使用 Aspose.PDF for .NET 在 PDF 中建立註解結構元素。 |  
 | [建立帶有標記影像的 PDF](./create-pdf-with-tagged-image/) |學習使用 Aspose.PDF for .NET 建立帶有影像的標記 PDF。按照我們的逐步指南，建立易於理解且專業的文件。 |  
 | [建立帶有標記文字的 PDF](./create-pdf-with-tagged-text/) |透過本全面的逐步教學了解如何使用 Aspose.PDF for .NET 建立具有可存取內容的標記 PDF。 |  
-| [建立 PDF 文件 – 設定標記文字的絕對位置](./create-pdf-document-set-absolute-position-for-tagged-text/) |透過本逐步教學了解如何使用 Aspose.PDF for .NET 在標記 PDF 中建立文件並設定文字的絕對位置。 |  
 | [建立結構元素](./create-structure-elements/) |了解如何使用 Aspose.PDF for .NET 在 PDF 中建立結構元素。增強 PDF 可訪問性和組織性的逐步指南。 |  
 | [建立結構元素樹](./create-structure-elements-tree/) |了解如何使用 Aspose.PDF for .NET 在 PDF 文件中建立結構元素樹。請按照本逐步指南進行操作。 |  
 | [建立表元素](./create-table-element/) |使用 Aspose.PDF for .NET 建立陣列元素的逐步指南。輕鬆產生帶有表格的動態 PDF。 |  
