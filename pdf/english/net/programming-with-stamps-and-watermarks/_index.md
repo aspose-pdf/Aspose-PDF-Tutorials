@@ -74,7 +74,6 @@ pdf.Save("output.pdf");
 
 
 
-| [Create PDF Watermark – Add Stamp & Convert DOCX to PDF]({{< relref "create-pdf-watermark-add-stamp-convert-docx-to-pdf" >}}) | Learn how to create a PDF watermark, add a stamp, and convert a DOCX file to PDF using Aspose.PDF for .NET. |  
 | [Change PDF Opacity in C# – Complete Aspose Guide]({{< relref "change-pdf-opacity-in-c-complete-aspose-guide" >}}) | Learn how to change PDF opacity using Aspose.PDF for .NET in C# with step-by-step instructions and code examples. |
 | [Change PDF Opacity with Aspose.PDF – Complete C# Guide]({{< relref "change-pdf-opacity-with-aspose-pdf-complete-c-guide" >}}) | Learn how to change PDF opacity using Aspose.PDF for .NET with a complete C# guide. |
 | [Change PDF opacity with Aspose.Pdf and save the file]({{< relref "change-pdf-opacity-with-aspose-pdf-and-save-the-file" >}}) | Learn how to change PDF opacity and save the file using Aspose.PDF for .NET with step-by-step instructions. |
