@@ -67,7 +67,6 @@ Hướng dẫn bao gồm hướng dẫn từng bước, ví dụ mã chi tiết 
 
 | [Tạo tài liệu PDF trong C# – Thêm trang vào PDF & Hình chữ nhật](./create-pdf-document-in-c-add-page-to-pdf-rectangle/) | Hướng dẫn chi tiết cách tạo tài liệu PDF, thêm trang và vẽ hình chữ nhật bằng Aspose.PDF cho .NET trong C#. |  
 | [Thêm đánh số Bates vào PDF với Aspose – Hướng dẫn chi tiết](./add-bates-numbering-pdf-with-aspose-complete-guide/) | Hướng dẫn từng bước để thêm đánh số Bates vào tài liệu PDF bằng Aspose.PDF cho .NET, phù hợp cho các dự án quản lý tài liệu. |  
-| [Tạo tài liệu PDF C# – Thêm hình dạng & Trang trống](./create-pdf-document-c-add-shapes-blank-pages-guide/) | Hướng dẫn chi tiết cách tạo tài liệu PDF, thêm các hình dạng và chèn trang trống bằng Aspose.PDF cho .NET trong C#. |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
