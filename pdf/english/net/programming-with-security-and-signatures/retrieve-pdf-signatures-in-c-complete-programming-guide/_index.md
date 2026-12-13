@@ -26,19 +26,20 @@ schemas:
   name: Retrieve PDF Signatures in C# – Complete Programming Guide
   steps:
   - name: Prerequisites
-    text: '- .NET 6.0 or later (the code works on .NET Core and .NET Framework alike).
-      - A licensed copy of **Aspose.Pdf for .NET** (the free trial works for testing).
+    text: '- A licensed copy of **Aspose.Pdf for .NET** (the free trial works for testing).
       - Visual Studio 2022 (or any IDE you prefer).'
   - name: What if the PDF has no signatures?
-    text: The snippet above already checks `signatureNames.Length == 0`. In a production
+    text: The snippet above already checks `signatureNames.Count == 0`. In a production
       system you might want to log this condition or raise a custom exception so downstream
       processes know the document isn’t signed.
   - name: Verifying a specific signature
     text: 'Sometimes you need more than just the name—you might want to confirm that
-      a particular signature is valid. Use `pdfSignature.VerifySignature(name)`:'
+      a particular signature is valid. Use `pdfSignature.VerifySignature(sigName)`:'
   - name: Extracting signer details
     text: 'If you need to **read pdf digital signatures** deeper (e.g., get the signer''s
-      certificate), call `pdfSignature.GetSignatureDetails(name)`:'
+      name, signing date, location, reason, or contact info), use the corresponding
+      methods such as `pdfSignature.GetSignerName(sigName)`, `pdfSignature.GetDateTime(sigName)`,
+      `pdfSignature.GetLocation(sigName)`, etc.:'
   - name: Working with large batches
     text: When processing dozens of files, wrap the logic in a `try/catch` block and
       reuse the `PdfFileSignature` instance where possible to reduce memory churn.
@@ -71,7 +72,7 @@ In this guide we’ll walk through everything you need to list all PDF signature
 
 ### Prerequisites
 
-- .NET 6.0 or later (the code works on .NET Core and .NET Framework alike).  
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - A licensed copy of **Aspose.Pdf for .NET** (the free trial works for testing).  
 - Visual Studio 2022 (or any IDE you prefer).  
 
@@ -84,7 +85,7 @@ If you’ve got those, let’s jump in.
 Before you can **list all pdf signatures**, you need the Aspose.Pdf package installed. Open a terminal in your project folder and run:
 
 ```bash
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
 > **Pro tip:** When you add the package, Visual Studio automatically restores the NuGet dependencies, so you won’t have to hunt down DLLs manually.
@@ -115,11 +116,10 @@ using var document = new Document(pdfPath);
 
 > **Why this matters:** Loading the document validates the PDF structure early, so any later call to retrieve signatures won’t fail silently.
 
-If the PDF is password‑protected, you can supply the password like this:
+If the PDF is password‑protected, you can supply the password directly to the `Document` constructor:
 
 ```csharp
-var loadOptions = new DocumentLoadOptions { Password = "yourPassword" };
-using var document = new Document(pdfPath, loadOptions);
+using var document = new Document(pdfPath, "yourPassword");
 ```
 
 ---
@@ -133,10 +133,10 @@ With the document in memory, we can finally **retrieve PDF signatures**. The `Pd
 var pdfSignature = new PdfFileSignature(document);
 
 // Step 2: Grab every signature name stored in the PDF
-string[] signatureNames = pdfSignature.GetSignatureNames();
+var signatureNames = pdfSignature.GetSignatureNames();
 
 // Step 3: If there are none, let the user know
-if (signatureNames.Length == 0)
+if (signatureNames.Count == 0)
 {
     Console.WriteLine("No signatures found in the PDF.");
     return;
@@ -144,9 +144,9 @@ if (signatureNames.Length == 0)
 
 // Step 4: Display each signature name – this is where we actually list all pdf signatures
 Console.WriteLine("Signature names found:");
-foreach (var name in signatureNames)
+foreach (var sigName in signatureNames)
 {
-    Console.WriteLine($"- {name}");
+    Console.WriteLine($"- {sigName.Name}");
 }
 ```
 
@@ -166,31 +166,39 @@ That’s it—you’ve just **retrieved PDF signatures** and printed them to the
 
 ### What if the PDF has no signatures?
 
-The snippet above already checks `signatureNames.Length == 0`. In a production system you might want to log this condition or raise a custom exception so downstream processes know the document isn’t signed.
+The snippet above already checks `signatureNames.Count == 0`. In a production system you might want to log this condition or raise a custom exception so downstream processes know the document isn’t signed.
 
 ### Verifying a specific signature
 
-Sometimes you need more than just the name—you might want to confirm that a particular signature is valid. Use `pdfSignature.VerifySignature(name)`:
+Sometimes you need more than just the name—you might want to confirm that a particular signature is valid. Use `pdfSignature.VerifySignature(sigName)`:
 
 ```csharp
-foreach (var name in signatureNames)
+foreach (var sigName in signatureNames)
 {
-    var result = pdfSignature.VerifySignature(name);
-    Console.WriteLine($"{name} is {(result ? "valid" : "invalid")}");
+    var result = pdfSignature.VerifySignature(sigName);
+    Console.WriteLine($"{sigName.Name} is {(result ? "valid" : "invalid")}");
 }
 ```
 
 ### Extracting signer details
 
-If you need to **read pdf digital signatures** deeper (e.g., get the signer's certificate), call `pdfSignature.GetSignatureDetails(name)`:
+If you need to **read pdf digital signatures** deeper (e.g., get the signer’s name, signing date, location, reason, or contact info), use the corresponding methods:
 
 ```csharp
-foreach (var name in signatureNames)
+foreach (var sigName in signatureNames)
 {
-    var details = pdfSignature.GetSignatureDetails(name);
-    Console.WriteLine($"Signer: {details.SignerName}");
-    Console.WriteLine($"Signed on: {details.SignDate}");
-    // You can also access details.Certificate, details.Location, etc.
+    var signerName = pdfSignature.GetSignerName(sigName);
+    var signDate   = pdfSignature.GetDateTime(sigName);
+    var location   = pdfSignature.GetLocation(sigName);
+    var reason     = pdfSignature.GetReason(sigName);
+    var contact    = pdfSignature.GetContactInfo(sigName);
+
+    Console.WriteLine($"Signer: {signerName}");
+    Console.WriteLine($"Signed on: {signDate}");
+    Console.WriteLine($"Location: {location}");
+    Console.WriteLine($"Reason: {reason}");
+    Console.WriteLine($"Contact: {contact}");
+    Console.WriteLine();
 }
 ```
 
@@ -227,9 +235,8 @@ class Program
         // ---- 1️⃣ Load the signed PDF -------------------------------------------------
         string pdfPath = @"C:\Docs\signed.pdf";
 
-        // If the PDF is password‑protected, uncomment the next two lines:
-        // var loadOptions = new DocumentLoadOptions { Password = "yourPassword" };
-        // using var document = new Document(pdfPath, loadOptions);
+        // If the PDF is password‑protected, uncomment the next line:
+        // using var document = new Document(pdfPath, "yourPassword");
 
         using var document = new Document(pdfPath);
 
@@ -237,9 +244,9 @@ class Program
         var pdfSignature = new PdfFileSignature(document);
 
         // ---- 3️⃣ Retrieve all signature names -----------------------------------------
-        string[] signatureNames = pdfSignature.GetSignatureNames();
+        var signatureNames = pdfSignature.GetSignatureNames();
 
-        if (signatureNames.Length == 0)
+        if (signatureNames.Count == 0)
         {
             Console.WriteLine("No signatures found in the PDF.");
             return;
@@ -247,28 +254,35 @@ class Program
 
         // ---- 4️⃣ List all signatures -------------------------------------------------
         Console.WriteLine("Signature names found:");
-        foreach (var name in signatureNames)
+        foreach (var sigName in signatureNames)
         {
-            Console.WriteLine($"- {name}");
+            Console.WriteLine($"- {sigName.Name}");
         }
 
         // ---- 5️⃣ (Optional) Verify each signature ------------------------------------
         Console.WriteLine("\nVerification results:");
-        foreach (var name in signatureNames)
+        foreach (var sigName in signatureNames)
         {
-            bool isValid = pdfSignature.VerifySignature(name);
-            Console.WriteLine($"{name}: {(isValid ? "Valid" : "Invalid")}");
+            bool isValid = pdfSignature.VerifySignature(sigName);
+            Console.WriteLine($"{sigName.Name}: {(isValid ? "Valid" : "Invalid")}");
         }
 
         // ---- 6️⃣ (Optional) Show detailed signer info ---------------------------------
         Console.WriteLine("\nSignature details:");
-        foreach (var name in signatureNames)
+        foreach (var sigName in signatureNames)
         {
-            var details = pdfSignature.GetSignatureDetails(name);
-            Console.WriteLine($"Signature: {name}");
-            Console.WriteLine($"  Signer: {details.SignerName}");
-            Console.WriteLine($"  Date  : {details.SignDate}");
-            Console.WriteLine($"  Location: {details.Location}");
+            var signerName = pdfSignature.GetSignerName(sigName);
+            var signDate   = pdfSignature.GetDateTime(sigName);
+            var location   = pdfSignature.GetLocation(sigName);
+            var reason     = pdfSignature.GetReason(sigName);
+            var contact    = pdfSignature.GetContactInfo(sigName);
+
+            Console.WriteLine($"Signature: {sigName.Name}");
+            Console.WriteLine($"  Signer  : {signerName}");
+            Console.WriteLine($"  Date    : {signDate}");
+            Console.WriteLine($"  Location: {location}");
+            Console.WriteLine($"  Reason  : {reason}");
+            Console.WriteLine($"  Contact : {contact}");
             Console.WriteLine();
         }
     }
@@ -282,7 +296,7 @@ class Program
 3. **Retrieves** the list of signature names—this is the core of **retrieve pdf signatures**.  
 4. **Prints** each name, effectively **list all pdf signatures**.  
 5. (Optional) **Verifies** each signature’s integrity.  
-6. (Optional) **Shows** detailed information for each digital signature.
+6. (Optional) **Shows** detailed information for each digital signature using the real API methods.
 
 Run the program, and you’ll see the names, verification status, and signer details printed to the console.
 
