@@ -234,7 +234,6 @@ Hash algorithm used: Sha3_256
 以下教學與本指南所示技術緊密相關，提供完整的程式碼範例與逐步說明，協助您深入掌握更多 API 功能，或在自己的專案中探索其他實作方式。
 
 - [如何使用 Aspose.PDF .NET 提取 PDF 簽章資訊：逐步指南](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [如何在 C# 中使用 OCSP 驗證 PDF 數位簽章](/pdf/english/net/programming-with-security-and-signatures/how-to-use-ocsp-to-validate-pdf-digital-signature-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -245,7 +245,6 @@ Ezzel az útmutatóval most már tudod, hogyan **validáld a PDF digitális alá
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan használjunk OCSP-t a PDF digitális aláírás ellenőrzésére C#-ban](/pdf/english/net/programming-with-security-and-signatures/how-to-use-ocsp-to-validate-pdf-digital-signature-in-c/)
 - [PDF létrehozása és aláírása egy egyedi digitális aláírással C#‑ban az Aspose.PDF használatával](/pdf/english/net/programming-with-security-and-signatures/save-signed-pdf-with-a-custom-digital-signature-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
