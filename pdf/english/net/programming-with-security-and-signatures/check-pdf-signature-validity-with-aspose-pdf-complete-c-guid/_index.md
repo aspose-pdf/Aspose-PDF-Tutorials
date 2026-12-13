@@ -27,15 +27,15 @@ schemas:
   steps:
   - name: What if the PDF contains multiple signatures?
     text: '`PdfFileSignature` can enumerate all signatures via `GetSignatureNames()`.
-      You could loop through them and call `IsSignatureCompromised` for each. In our
-      focused example we’ll look at a single named signature, `"Sig1"`.'
+      You could loop through them and call `TryVerifySignature` for each to obtain a
+      `VerificationResult`. In our focused example we’ll look at a single named
+      signature, `"Sig1"`.'
   - name: Understanding the return value
     text: '- `false` → The signature is intact. No tampering detected. - `true` →
       The signature **has been compromised**—either the document was altered after
       signing, or the certificate used is no longer trustworthy.'
   - name: Expected output
-    text: 'Assuming the signature is intact and a timestamp exists, you’ll see something
-      like:'
+    text: 'Assuming the signature is intact you’ll see something like:'
   type: HowTo
 tags:
 - pdf
@@ -64,7 +64,7 @@ Before we can **check PDF signature validity**, we need a PDF that already conta
 
 - **Aspose.PDF for .NET** (latest version as of June 2026). You can grab it from NuGet with `Install-Package Aspose.PDF`.
 - A **signed PDF file** – let’s call it `signed.pdf`. It should reside in a folder you have read access to; for this guide we’ll use `YOUR_DIRECTORY`.
-- .NET 6.0 or later (the code works on .NET Core and .NET Framework as well).
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 
 Once the package is installed, start a new console project or add the snippet to an existing one. The first step is simply to **load signed pdf** into an `Aspose.Pdf.Document` object:
 
@@ -91,31 +91,45 @@ var validator = new Aspose.Pdf.Facades.PdfFileSignature(doc);
 
 ### What if the PDF contains multiple signatures?
 
-`PdfFileSignature` can enumerate all signatures via `GetSignatureNames()`. You could loop through them and call `IsSignatureCompromised` for each. In our focused example we’ll look at a single named signature, `"Sig1"`.
+`PdfFileSignature` can enumerate all signatures via `GetSignatureNames()`. You could loop through them and call `TryVerifySignature` for each to obtain a `VerificationResult`. In our focused example we’ll look at a single named signature, `"Sig1"`.
 
-## Check PDF Signature Validity – Using `IsSignatureCompromised`
+## Check PDF Signature Validity – Using `TryVerifySignature`
 
-The heart of the tutorial is the **check PDF signature validity** call. Aspose exposes a convenient method `IsSignatureCompromised(string signatureName)` that returns `true` if the signature’s cryptographic integrity has been broken.
+The heart of the tutorial is the **check PDF signature validity** call. Aspose provides `TryVerifySignature` which returns a `VerificationResult` containing detailed information about the signature’s state.
 
 ```csharp
 // Step 3: Check whether the signature named "Sig1" has been compromised
-bool isCompromised = validator.IsSignatureCompromised("Sig1");
-```
+using System.Linq;
+using Aspose.Pdf.Security;
 
-### Understanding the return value
+// Retrieve the signature name object
+var sigName = validator.GetSignatureNames()
+                       .FirstOrDefault(n => n.Name == "Sig1");
 
-- `false` → The signature is intact. No tampering detected.
-- `true`  → The signature **has been compromised**—either the document was altered after signing, or the certificate used is no longer trustworthy.
-
-If the signature name you provide doesn’t exist, Aspose throws a `PdfSignatureException`. You can guard against that with:
-
-```csharp
-if (!validator.GetSignatureNames().Contains("Sig1"))
+if (sigName == null)
 {
     Console.WriteLine("Signature 'Sig1' not found in the document.");
     return;
 }
+
+// Verify the signature and obtain detailed result
+if (validator.TryVerifySignature(sigName, out VerificationResult result))
+{
+    Console.WriteLine($"Signature 'Sig1' compromised: {result.IsCompromised}");
+    Console.WriteLine($"Verification message: {result.Message}");
+}
+else
+{
+    Console.WriteLine($"Verification failed: {result?.Message ?? "Unknown error"}");
+}
 ```
+
+### Understanding the return value
+
+- `result.IsCompromised = false` → The signature is intact. No tampering detected.
+- `result.IsCompromised = true`  → The signature **has been compromised**—either the document was altered after signing, or the certificate used is no longer trustworthy.
+
+If the signature name you provide doesn’t exist, the code above already handles that case.
 
 ## Validate PDF Signature – Interpreting Results and Edge Cases
 
@@ -123,7 +137,6 @@ So far we’ve **checked PDF signature validity** for a single signature. Real�
 
 1. **Multiple signatures:** A PDF can have an incremental signing chain. Validate each one, and remember that a later signature can invalidate earlier ones if the document is altered after the first sign.
 2. **Certificate revocation:** Even if the document hasn’t changed, the signing certificate might have been revoked. Aspose can be configured to check OCSP/CRL endpoints, but that typically needs network access and proper trust stores.
-3. **Timestamping:** Some signatures embed a trusted timestamp. If the timestamp is missing or expired, you might want to flag the signature as *potentially untrustworthy*.
 
 Below is a more defensive version that handles the most common edge cases:
 
@@ -131,42 +144,37 @@ Below is a more defensive version that handles the most common edge cases:
 // Step 4: Validate the signature with extra safety checks
 var signatureNames = validator.GetSignatureNames();
 
-if (!signatureNames.Contains("Sig1"))
+var targetSig = signatureNames.FirstOrDefault(n => n.Name == "Sig1");
+if (targetSig == null)
 {
     Console.WriteLine("Signature 'Sig1' not found.");
 }
 else
 {
-    bool compromised = validator.IsSignatureCompromised("Sig1");
-    Console.WriteLine($"Signature 'Sig1' compromised: {compromised}");
-
-    // Optional: check if the signature has a valid timestamp
-    var timestampInfo = validator.GetTimeStampInfo("Sig1");
-    if (timestampInfo != null && timestampInfo.IsValid)
+    if (validator.TryVerifySignature(targetSig, out VerificationResult vr))
     {
-        Console.WriteLine("Timestamp is valid.");
+        Console.WriteLine($"Signature 'Sig1' compromised: {vr.IsCompromised}");
+        Console.WriteLine($"Message: {vr.Message}");
     }
     else
     {
-        Console.WriteLine("No valid timestamp found – consider reviewing the certificate.");
+        Console.WriteLine($"Verification failed: {vr?.Message ?? "Unknown error"}");
     }
 }
 ```
 
 ### Expected output
 
-Assuming the signature is intact and a timestamp exists, you’ll see something like:
+Assuming the signature is intact you’ll see something like:
 
 ```
 Signature 'Sig1' compromised: False
-Timestamp is valid.
 ```
 
 If the signature was tampered with:
 
 ```
 Signature 'Sig1' compromised: True
-No valid timestamp found – consider reviewing the certificate.
 ```
 
 ## Full Working Example – Complete Code
@@ -175,8 +183,10 @@ Putting everything together, here’s a self‑contained console app you can com
 
 ```csharp
 using System;
+using System.Linq;
 using Aspose.Pdf;
 using Aspose.Pdf.Facades;
+using Aspose.Pdf.Security;
 
 class Program
 {
@@ -195,22 +205,23 @@ class Program
             // 3️⃣ Retrieve all signature names (useful for multi‑signature PDFs)
             var signatures = validator.GetSignatureNames();
 
-            if (!signatures.Contains("Sig1"))
+            var sig = signatures.FirstOrDefault(n => n.Name == "Sig1");
+            if (sig == null)
             {
                 Console.WriteLine("Signature 'Sig1' not found in the document.");
                 return;
             }
 
-            // 4️⃣ Check whether the signature named "Sig1" has been compromised
-            bool isCompromised = validator.IsSignatureCompromised("Sig1");
-            Console.WriteLine($"Signature 'Sig1' compromised: {isCompromised}");
-
-            // 5️⃣ (Optional) Examine timestamp information
-            var tsInfo = validator.GetTimeStampInfo("Sig1");
-            if (tsInfo != null && tsInfo.IsValid)
-                Console.WriteLine("Timestamp is valid.");
+            // 4️⃣ Verify the signature and obtain detailed result
+            if (validator.TryVerifySignature(sig, out VerificationResult result))
+            {
+                Console.WriteLine($"Signature 'Sig1' compromised: {result.IsCompromised}");
+                Console.WriteLine($"Verification message: {result.Message}");
+            }
             else
-                Console.WriteLine("No valid timestamp found – consider reviewing the certificate.");
+            {
+                Console.WriteLine($"Verification failed: {result?.Message ?? "Unknown error"}");
+            }
         }
         catch (Exception ex)
         {
@@ -223,8 +234,8 @@ class Program
 
 **Why this works:**  
 - The `Document` object reads the file once, satisfying the **load signed pdf** requirement.  
-- `PdfFileSignature` gives us both **verify digital signature pdf** capabilities and the **validate pdf signature** method `IsSignatureCompromised`.  
-- The optional timestamp check demonstrates a deeper level of **validate pdf signature** analysis without adding extra dependencies.
+- `PdfFileSignature` gives us both **verify digital signature pdf** capabilities and the **validate pdf signature** method via `TryVerifySignature`.  
+- The `VerificationResult` provides the `IsCompromised` flag and a descriptive `Message`, covering the core validation needs without relying on non‑existent APIs.
 
 ## Conclusion
 
