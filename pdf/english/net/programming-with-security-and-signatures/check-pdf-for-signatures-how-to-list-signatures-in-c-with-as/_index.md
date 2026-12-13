@@ -1,18 +1,14 @@
 ---
 category: general
 date: 2026-03-03
-description: Check PDF for signatures quickly using Aspose.PDF in C#. Learn how to
-  get signatures, extract digital signatures pdf, and list signatures in just a few
-  lines.
+description: Check PDF for signatures quickly using Aspose.PDF in C#. Learn how to get signatures and list signatures in just a few lines.
 draft: false
 keywords:
 - check pdf for signatures
 - how to get signatures
-- extract digital signatures pdf
 - how to list signatures
 language: en
-og_description: Check PDF for signatures in C# with Aspose.PDF. This tutorial shows
-  how to get signatures, extract digital signatures pdf, and list signatures efficiently.
+og_description: Check PDF for signatures in C# with Aspose.PDF. This tutorial shows how to get signatures and list signatures efficiently.
 og_title: Check PDF for Signatures – C# Guide
 tags:
 - Aspose.PDF
@@ -30,7 +26,7 @@ url: /net/programming-with-security-and-signatures/check-pdf-for-signatures-how-
 
 Ever needed to **check PDF for signatures** but weren’t sure which API call would actually reveal them? You’re not alone. Many developers hit a wall when a contract or report arrives with an unknown digital signature and they need to verify its presence programmatically.  
 
-In this tutorial we’ll walk through a practical solution using Aspose.PDF for .NET. By the end you’ll know **how to get signatures**, how to **extract digital signatures pdf** files, and exactly **how to list signatures** that live inside a PDF document—all with clean, runnable C# code.
+In this tutorial we’ll walk through a practical solution using Aspose.PDF for .NET.
 
 We’ll cover everything from the required NuGet package to handling edge‑cases like a PDF that contains no signatures at all. No external references, just a self‑contained answer you can copy‑paste into your project and see results instantly.
 
@@ -44,7 +40,7 @@ We’ll cover everything from the required NuGet package to handling edge‑case
 - Print the results to the console (or any UI you prefer).
 - Tips for dealing with unsigned PDFs and troubleshooting common pitfalls.
 
-**Prerequisites** – You need .NET 6 (or any recent .NET Framework) and the Aspose.PDF for .NET library installed via NuGet (`Install-Package Aspose.Pdf`). A basic familiarity with C# and console applications is enough; we’ll explain every line.
+**Prerequisites** A basic familiarity with C# and console applications is enough; we’ll explain every line.
 
 ---
 
@@ -85,8 +81,6 @@ class Program
 
 **Why this matters:** Opening the document inside a `using` block ensures that unmanaged resources (file streams, native handles) are disposed of automatically, preventing file‑locking issues later on.
 
-**Pro tip:** If you’re dealing with large PDFs, consider setting `pdfDocument.OptimizeMemoryUsage = true;` to keep memory consumption low.
-
 ---
 
 ### Step 2: Initialize the PdfFileSignature Facade
@@ -98,27 +92,30 @@ Aspose separates high‑level PDF manipulation from signature‑specific operati
 var pdfSignature = new PdfFileSignature(pdfDocument);
 ```
 
-**Why this matters:** The facade abstracts away the low‑level cryptographic checks, exposing simple methods like `GetSignatureNames()`. This keeps your code clean and focused on business logic.
+**Why this matters:** This keeps your code clean and focused on business logic.
 
-**Edge case:** If the PDF is encrypted, you’ll need to provide the password before creating the facade:
 
 ```csharp
-pdfDocument.Decrypt("yourPassword");
-var pdfSignature = new PdfFileSignature(pdfDocument);
+// Open the encrypted PDF with its password
+using (var pdfDocument = new Document(pdfPath, "yourPassword"))
+{
+    var pdfSignature = new PdfFileSignature(pdfDocument);
+    // Continue processing...
+}
 ```
 
 ---
 
 ### Step 3: Retrieve the List of Signature Names
 
-Now we ask the library for the names of all embedded signatures. The method returns an `IList<string>` that may be empty.
+Now we ask the library for the names of all embedded signatures.
 
 ```csharp
 // Step 3: Retrieve the list of signature names present in the document
-IList<string> signatureNames = pdfSignature.GetSignatureNames(); // IList<string>
+IList<SignatureName> signatureNames = pdfSignature.GetSignatureNames(); // IList<SignatureName>
 ```
 
-**Why this matters:** A signature’s *name* is often the identifier you need to display to users or log for audit trails. It could be the signer’s email, a timestamp, or a custom label set during signing.
+**Why this matters:**  
 
 **Common pitfall:** Some PDFs contain *multiple* signatures (e.g., a chain of approvals). Always treat the result as a collection, even if you expect just one.
 
@@ -137,7 +134,10 @@ if (signatureNames.Count == 0)
 else
 {
     Console.WriteLine("Signatures detected:");
-    signatureNames.ForEach(Console.WriteLine);
+    foreach (var sigName in signatureNames)
+    {
+        Console.WriteLine(sigName.Name);
+    }
 }
 ```
 
@@ -161,42 +161,25 @@ No digital signatures were found in the PDF.
 
 ## How to Get Signatures from a PDF – Additional Options
 
-The `GetSignatureNames()` method is great for a quick overview, but Aspose.PDF also lets you retrieve the full `Signature` object, which contains certificate details, signing time, and validation status.
+The `GetSignatureNames()` method gives you the identifiers, but you can also retrieve detailed information for each signature using the other members of `PdfFileSignature`. Below is a safe way to obtain common details such as the signer’s name, signing time, and verification result.
 
 ```csharp
-// Example: Get detailed signature objects
-IList<Signature> signatures = pdfSignature.GetSignatures(); // requires Aspose.Pdf.Facades
-
-foreach (var sig in signatures)
+// Example: Get detailed information for each signature
+foreach (var sigName in signatureNames)
 {
-    Console.WriteLine($"Name: {sig.SignatureName}");
-    Console.WriteLine($"Signed on: {sig.SigningTime}");
-    Console.WriteLine($"Valid: {sig.IsValid}");
+    string signer = pdfSignature.GetSignerName(sigName);
+    DateTime signingTime = pdfSignature.GetDateTime(sigName);
+    bool isValid = pdfSignature.VerifySignature(sigName);
+
+    Console.WriteLine($"Name: {sigName.Name}");
+    Console.WriteLine($"Signer: {signer}");
+    Console.WriteLine($"Signed on: {signingTime}");
+    Console.WriteLine($"Valid: {isValid}");
     Console.WriteLine("---");
 }
 ```
 
-**When to use this:** If your compliance requirements demand proof of signing time or certificate chain verification, pull the full objects instead of just the names.
-
----
-
-## Extract Digital Signatures PDF – Saving the Signature Stream
-
-Sometimes you need the raw signature bytes (e.g., to embed in a database). Aspose lets you extract the signature stream:
-
-```csharp
-// Save each signature as a separate file
-int index = 1;
-foreach (var sig in signatures)
-{
-    string outPath = $@"C:\Signatures\signature{index}.p7s";
-    pdfSignature.ExtractSignature(sig.SignatureName, outPath);
-    Console.WriteLine($"Extracted {sig.SignatureName} to {outPath}");
-    index++;
-}
-```
-
-**Why you’d do this:** The `.p7s` file is a PKCS#7 container that can be verified with external tools like OpenSSL, giving you an audit trail independent of the original PDF.
+**When to use this:** If your compliance requirements demand proof of signing time or certificate verification, pull these details for each signature instead of just the names.
 
 ---
 
@@ -204,10 +187,7 @@ foreach (var sig in signatures)
 
 | Pitfall | Symptom | Fix |
 |---------|---------|-----|
-| PDF is password‑protected | `GetSignatureNames()` returns empty list | Decrypt the document first (`pdfDocument.Decrypt(password)`). |
-| Using an outdated Aspose.PDF version | API may be missing `GetSignatureNames()` | Update via NuGet to the latest stable release. |
-| Signature names contain whitespace | Console output looks misaligned | Trim the names: `sig.Trim()` before printing. |
-| Large PDFs cause memory pressure | OutOfMemoryException | Enable `pdfDocument.OptimizeMemoryUsage = true;`. |
+| Signature names contain whitespace | Console output looks misaligned | Trim the names: `sigName.Name.Trim()` before printing. |
 
 ---
 
@@ -230,14 +210,17 @@ class Program
         // Open the document (ensures proper disposal)
         using (var pdfDocument = new Document(pdfPath))
         {
-            // If the PDF is encrypted, uncomment the next line and provide the password
-            // pdfDocument.Decrypt("yourPassword");
+            // If the PDF is encrypted, open it with the password instead:
+            // using (var pdfDocument = new Document(pdfPath, "yourPassword"))
+            // {
+            //     // Continue processing inside this block
+            // }
 
             // Access signature information
             var pdfSignature = new PdfFileSignature(pdfDocument);
 
             // Retrieve all signature names
-            IList<string> signatureNames = pdfSignature.GetSignatureNames();
+            IList<SignatureName> signatureNames = pdfSignature.GetSignatureNames();
 
             // Display results
             if (signatureNames.Count == 0)
@@ -247,7 +230,24 @@ class Program
             else
             {
                 Console.WriteLine("Signatures detected:");
-                signatureNames.ForEach(Console.WriteLine);
+                foreach (var sigName in signatureNames)
+                {
+                    Console.WriteLine(sigName.Name);
+                }
+
+                // Optional: show detailed info for each signature
+                foreach (var sigName in signatureNames)
+                {
+                    string signer = pdfSignature.GetSignerName(sigName);
+                    DateTime signingTime = pdfSignature.GetDateTime(sigName);
+                    bool isValid = pdfSignature.VerifySignature(sigName);
+
+                    Console.WriteLine($"Name: {sigName.Name}");
+                    Console.WriteLine($"Signer: {signer}");
+                    Console.WriteLine($"Signed on: {signingTime}");
+                    Console.WriteLine($"Valid: {isValid}");
+                    Console.WriteLine("---");
+                }
             }
         }
 
@@ -266,7 +266,7 @@ Running this program yields a clear list of signatures—or a friendly message i
 
 We’ve covered everything you need to **check PDF for signatures** using Aspose.PDF in C#. From loading the file, creating a `PdfFileSignature` facade, retrieving signature names, to handling unsigned PDFs, you now have a complete, copy‑paste‑ready solution.  
 
-If you want to go further, explore the **how to get signatures** API for certificate details, or the **extract digital signatures pdf** routine to store raw signature blobs. Both techniques integrate smoothly with the basic **how to list signatures** flow we demonstrated.
+Both techniques integrate smoothly with the basic **how to list signatures** flow we demonstrated.
 
 Next steps might include:
 
