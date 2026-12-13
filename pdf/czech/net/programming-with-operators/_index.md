@@ -29,7 +29,6 @@ Výukové programy „Programování s operátory“ v Aspose.PDF pro .NET vás 
 | [Jak změnit neprůhlednost PDF v C# pomocí Aspose.Pdf – krok za krokem](./how-to-change-pdf-opacity-in-c-with-aspose-pdf-step-by-step/) | Naučte se, jak nastavit neprůhlednost objektů v PDF pomocí Aspose.PDF pro .NET v jazyce C#. |
 | [Vytvoření vlastního grafického stavu v PDF pomocí Aspose.Pdf](./create-custom-graphics-state-in-pdf-using-aspose-pdf/) | Naučte se, jak vytvořit vlastní grafický stav v PDF pomocí Aspose.PDF pro .NET. |  
 | [Přidání obdélníku do PDF s Aspose.Pdf – Kompletní průvodce C#](./add-rectangle-pdf-with-aspose-pdf-complete-c-guide/) | Naučte se, jak pomocí Aspose.PDF přidat obdélník do PDF souboru v jazyce C#. |  
-| [Úprava slovníku zdrojů PDF pomocí Aspose.PDF – C# průvodce](./edit-pdf-resource-dictionary-with-aspose-pdf-c-guide/) | Naučte se, jak upravit slovník zdrojů PDF pomocí Aspose.PDF v jazyce C#. |  
 | [Vytvořit prázdný PDF slovník v C# pomocí Aspose.Pdf](./create-empty-pdf-dictionary-in-c-with-aspose-pdf/) | Naučte se, jak vytvořit prázdný PDF slovník v C# pomocí Aspose.Pdf. |  
 | [Jak vytvořit prázdný grafický stav v PDF pomocí C#](./how-to-create-empty-graphics-state-in-a-pdf-with-c/) | Naučte se, jak pomocí Aspose.PDF pro .NET vytvořit prázdný grafický stav v PDF pomocí C#. |  
 | [Jak změnit průhlednost PDF pomocí Aspose.Pdf v C#](./how-to-change-pdf-transparency-using-aspose-pdf-in-c/) | Naučte se, jak upravit průhlednost objektů v PDF pomocí Aspose.PDF pro .NET v jazyce C#. |  

@@ -274,7 +274,6 @@ Ora sai come **create empty PDF dictionary** oggetti e **edit PDF resources** us
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Modifica il dizionario delle risorse PDF con Aspose.PDF – Guida C#](/pdf/english/net/programming-with-operators/edit-pdf-resource-dictionary-with-aspose-pdf-c-guide/)
 - [Crea uno stato grafico personalizzato in PDF usando Aspose.Pdf](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
 - [Come creare uno stato grafico vuoto in un PDF con C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
 

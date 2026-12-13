@@ -29,7 +29,6 @@ Aspose.PDF for .NET의 "연산자를 사용한 프로그래밍" 튜토리얼은 
 | [C#에서 Aspose.Pdf를 사용하여 PDF 불투명도 변경하는 방법 – 단계별 가이드](./how-to-change-pdf-opacity-in-c-with-aspose-pdf-step-by-step/) |  |  
 | [Aspose.Pdf를 사용하여 PDF에서 사용자 정의 그래픽 상태 만들기](./create-custom-graphics-state-in-pdf-using-aspose-pdf/) |  |
 | [Aspose.Pdf를 사용하여 사각형 PDF 추가 – 완전 C# 가이드](./add-rectangle-pdf-with-aspose-pdf-complete-c-guide/) | Aspose.PDF for .NET을 사용하여 C#에서 사각형을 PDF에 그리는 방법을 단계별로 안내합니다. |  
-| [Aspose.PDF를 사용하여 PDF 리소스 사전 편집 – C# 가이드](./edit-pdf-resource-dictionary-with-aspose-pdf-c-guide/) | Aspose.PDF for .NET을 이용해 PDF 리소스 사전을 편집하고 맞춤형 PDF를 만드는 방법을 단계별로 안내합니다. |  
 | [Aspose.Pdf를 사용하여 C#에서 빈 PDF 사전 만들기](./create-empty-pdf-dictionary-in-c-with-aspose-pdf/) | Aspose.PDF for .NET을 이용해 C#에서 빈 PDF 사전을 생성하는 방법을 단계별로 안내합니다. |  
 | [C#로 PDF에서 빈 그래픽 상태 만들기](./how-to-create-empty-graphics-state-in-a-pdf-with-c/) | Aspose.PDF for .NET을 사용하여 C#에서 빈 그래픽 상태를 생성하는 방법을 단계별로 안내합니다. |  
 | [C#에서 Aspose.Pdf를 사용하여 PDF 투명도 변경하기](./how-to-change-pdf-transparency-using-aspose-pdf-in-c/) | Aspose.PDF for .NET을 이용해 PDF의 투명도를 조정하는 방법을 단계별로 안내합니다. |
