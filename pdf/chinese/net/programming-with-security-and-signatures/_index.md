@@ -43,7 +43,6 @@
 | [在 C# 中使用 Aspose.Pdf 验证 PDF 数字签名](./verify-pdf-digital-signature-in-c-with-aspose-pdf/) 了解如何使用 Aspose.PDF for .NET 在 C# 中验证 PDF 数字签名，分步指南帮助您确保文档的完整性和真实性。|  
 | [PDF 签名教程：在 C# 中验证 PDF 的数字签名](./pdf-signature-tutorial-verify-a-pdf-s-digital-signature-in-c/) 了解如何使用 Aspose.PDF for .NET 在 C# 中验证 PDF 的数字签名，确保文档完整性和真实性。|  
 | [在 C# 中验证 PDF 数字签名 – Aspose.PDF 完整指南](./validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/) 了解如何使用 Aspose.PDF for .NET 在 C# 中验证 PDF 的数字签名，确保文档完整性。|  
-| [验证 PDF 数字签名 – 完整 C# 指南](./validate-pdf-digital-signature-complete-c-guide/) 了解如何使用 Aspose.PDF for .NET 在 C# 中验证 PDF 数字签名并检查其完整性。分步指南帮助您确保文档安全。|  
 | [在 C# 中读取 PDF 签名 – 完整指南](./how-to-read-signatures-in-a-pdf-complete-c-guide/) 了解如何使用 Aspose.PDF for .NET 在 C# 中读取 PDF 签名并提取签名详情。|  
 | [在 C# 中验证 PDF 签名 – 完整指南](./how-to-verify-pdf-signatures-in-c-full-guide/) 了解如何使用 Aspose.PDF for .NET 在 C# 中验证 PDF 签名并检查其完整性，确保文档安全可靠。|  
 | [PDF 签名教程 – 在 C# 中验证和确认 PDF 签名](./pdf-signature-tutorial-verify-and-validate-pdf-signatures-in/) 了解如何使用 Aspose.PDF for .NET 在 C# 中验证 PDF 签名并检查其完整性，确保文档安全可靠。|  
