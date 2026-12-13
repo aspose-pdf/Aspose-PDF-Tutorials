@@ -185,8 +185,6 @@ Apprenez à compresser et optimiser les images de vos documents PDF avec Aspose.
 ### [Rendu LaTeX au format PDF avec Aspose.PDF .NET : guide étape par étape](./render-latex-aspose-pdf-net-guide/)
 Découvrez comment restituer des scripts LaTeX complexes dans des documents PDF à l'aide d'Aspose.PDF pour .NET, y compris des conseils de configuration, de mise en œuvre et d'optimisation.
 
-### [Comment ajouter l'état graphique PDF et contrôler la transparence avec Aspose.PDF](./how-to-add-graphics-state-pdf-and-control-transparency-with/)
-Apprenez à gérer l'état graphique PDF pour contrôler la transparence des éléments dans vos documents avec Aspose.PDF pour .NET.
 
 ### [Tutoriel de superposition d'image PDF – ajouter un masque et activer la sélection automatique du plateau](./image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/)
 Apprenez à superposer des images sur un PDF, ajouter un masque et activer la sélection automatique du plateau avec Aspose.PDF pour .NET.

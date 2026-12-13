@@ -45,8 +45,6 @@ Aprenda a agregar rectángulos a documentos PDF usando Aspose.PDF para .NET con 
 
 ### [Cómo añadir una forma a un PDF con Aspose.PDF en C#: guía paso a paso](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Aprenda a dibujar y personalizar formas en documentos PDF usando Aspose.PDF para .NET con C#. Siga esta guía paso a paso.
-### [Cómo añadir estado de gráficos PDF y controlar la transparencia con Aspose.PDF: guía paso a paso](./how-to-add-graphics-state-pdf-and-control-transparency-with/)
-Aprenda a manipular el estado de gráficos y controlar la transparencia en archivos PDF usando Aspose.PDF para .NET.
 
 ### [Agregar ExtGState personalizado a PDF con Aspose.PDF – guía paso a paso](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Aprenda a crear y aplicar un ExtGState personalizado en documentos PDF usando Aspose.PDF para .NET.
