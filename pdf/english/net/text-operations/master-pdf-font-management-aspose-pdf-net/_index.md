@@ -83,7 +83,7 @@ Load your target PDF, then apply a default font using Aspose.PDF's `PdfSaveOptio
 ##### 1. Load Your PDF Document
 Start by opening the PDF file where you need to set the default font.
 ```csharp
-string dataDir = RunExamples.GetDataDir_AsposePdf_WorkingDocuments();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 string documentName = dataDir + "input.pdf";
 ```
 
@@ -119,7 +119,6 @@ document.Save(dataDir + "output_out.pdf", pdfSaveOptions);
 ## Performance Considerations
 When handling large PDF files or batch processing:
 - **Memory Management**: Dispose of `Document` objects promptly to free up resources.
-- **Optimize Save Options**: Use appropriate save options to reduce file size without compromising quality.
 - **Asynchronous Processing**: For bulk operations, consider implementing asynchronous methods to improve performance.
 
 ## Conclusion
