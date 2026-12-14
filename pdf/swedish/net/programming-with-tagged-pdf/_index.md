@@ -51,7 +51,6 @@ Aspose.PDF för .NET:s handledningar "Programmering med taggade PDF-filer" guida
 | [Skapa taggad PDF i C# – Fullständig steg‑för‑steg‑guide](./create-tagged-pdf-in-c-full-step-by-step-guide/) | Lär dig att skapa en taggad PDF i C# med en komplett steg‑för‑steg‑guide. |  
 | [Hur man taggar PDF med Aspose.Pdf – Komplett programmeringsguide](./how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/) | Lär dig steg‑för‑steg hur du taggar PDF‑filer med Aspose.Pdf i en komplett programmeringsguide. |  
 | [Skapa Span-element PDF med Aspose – Ladda PDF med Aspose och tagga innehåll](./create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/) | Lär dig hur du skapar ett span‑element i en PDF, laddar PDF med Aspose och taggar innehållet för förbättrad tillgänglighet. |
-| [Skapa PDF-dokument C# – Placera text och lägg till strukturellt träd](./create-pdf-document-c-position-text-and-add-structural-tree/) | Lär dig hur du placerar text och bygger ett strukturellt träd i en PDF med Aspose.PDF för .NET i C#. |  
 | [Hur man lägger till tillgänglighetstaggar i PDF med Aspose.PDF](./how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/) | Lär dig hur du lägger till tillgänglighetstaggar i PDF-filer med Aspose.PDF för .NET i en steg‑för‑steg‑guide. |  
 
 | [Skapa taggad PDF i C# – Steg‑för‑steg‑guide](./create-tagged-pdf-in-c-step-by-step-guide/) | Lär dig hur du skapar en taggad PDF i C# med en detaljerad steg‑för‑steg‑guide. |  

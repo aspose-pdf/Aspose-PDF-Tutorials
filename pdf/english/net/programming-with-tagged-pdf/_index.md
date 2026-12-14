@@ -51,7 +51,6 @@ Aspose.PDF for .NET's "Programming with Tagged PDFs" tutorials walk you through 
 | [Create Tagged PDF in C# – Aspose PDF Complete Guide](./create-tagged-pdf-in-c-aspose-pdf-complete-guide/) | Learn how to create a fully tagged PDF using Aspose.PDF for .NET in C# with this comprehensive guide. |  
 | [How to Edit Tagged PDF with Aspose.Pdf – Complete Guide](./how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/) | Learn how to edit tagged PDFs using Aspose.PDF for .NET in this comprehensive step-by-step guide. |  
 | [How to Tag PDF with Aspose.Pdf – Complete Programming Guide](./how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/) | Learn how to tag PDFs using Aspose.PDF in this comprehensive programming guide. |  
-| [Create PDF Document C# – Position Text and Add Structural Tree](./create-pdf-document-c-position-text-and-add-structural-tree/) | Learn how to position text and add a structural tree in a PDF document using Aspose.PDF for .NET in C# with this step‑by‑step tutorial. |  
 
 | [Make PDF Accessible with Aspose: Insert Paragraph PDF Step‑by‑Step](./make-pdf-accessible-with-aspose-insert-paragraph-pdf-step-by/) | Learn how to insert a paragraph into a PDF to improve accessibility using Aspose.PDF for .NET – step‑by‑step guide. |
 | [How to Tag PDF with Aspose – Complete Guide to PDF Accessibility Tags](./how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/) | Learn how to add accessibility tags to PDFs using Aspose.PDF for .NET in this comprehensive step‑by‑step guide. |
