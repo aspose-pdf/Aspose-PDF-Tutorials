@@ -46,11 +46,13 @@ Before starting this tutorial, ensure you have:
 To start using Aspose.PDF, initialize the library in your project:
 
 ```csharp
+using Aspose.Pdf;
+using Aspose.Pdf.Tagged;
 // Initialize a new PDF Document
-document = new Document();
+Document document = new Document();
 
 // Access the TaggedContent of the document
-taggedContent = document.TaggedContent;
+ITaggedContent taggedContent = document.TaggedContent;
 taggedContent.SetTitle("Example Table");
 taggedContent.SetLanguage("en-US");
 ```
@@ -64,6 +66,9 @@ Creating a basic tagged table is the foundation for more complex operations. Let
 
 #### Step-by-Step Implementation:
 ```csharp
+using Aspose.Pdf;
+using Aspose.Pdf.LogicalStructure;
+using Aspose.Pdf.Tagged;
 Document document = new Document();
 ITaggedContent taggedContent = document.TaggedContent;
 taggedContent.SetTitle("Example Table");
@@ -76,11 +81,16 @@ TableElement tableElement = taggedContent.CreateTableElement();
 rootElement.AppendChild(tableElement);
 
 // Set border for entire table
-tableElement.Border = new BorderInfo(BorderSide.All, 1.2F, Color.DarkBlue);
+var borderInfo = new BorderInfo(BorderSide.All, Color.DarkBlue);
+borderInfo.Top = new GraphInfo { LineWidth = 1.2f };
+borderInfo.Bottom = new GraphInfo { LineWidth = 1.2f };
+borderInfo.Left = new GraphInfo { LineWidth = 1.2f };
+borderInfo.Right = new GraphInfo { LineWidth = 1.2f };
+tableElement.Border = borderInfo;
 ```
 **Explanation:**
 - We create an instance of `Document` and set up the `TaggedContent`.
-- A `TableElement` is created and appended to the root structure.
+- A `TableElement` is created via `CreateTableElement` and appended to the root structure.
 - The border configuration enhances visual clarity.
 
 ### Add Header to Tagged PDF Table
@@ -89,7 +99,21 @@ Headers are essential for identifying table columns. This feature shows how to c
 
 #### Step-by-Step Implementation:
 ```csharp
-TableElement tableElement = new TableElement();
+using Aspose.Pdf;
+using Aspose.Pdf.LogicalStructure;
+using Aspose.Pdf.Tagged;
+Document document = new Document();
+ITaggedContent taggedContent = document.TaggedContent;
+taggedContent.SetTitle("Example Table");
+taggedContent.SetLanguage("en-US");
+
+StructureElement rootElement = taggedContent.RootElement;
+
+// Create a table and add it to the root
+TableElement tableElement = taggedContent.CreateTableElement();
+rootElement.AppendChild(tableElement);
+
+// Create table header
 TableTHeadElement tableTHeadElement = tableElement.CreateTHead();
 
 // Create and style the header row
@@ -100,11 +124,16 @@ headTrElement.BackgroundColor = Color.LightGray;
 for (int colIndex = 0; colIndex < 4; colIndex++)
 {
     TableTHElement thElement = headTrElement.CreateTH();
-    thElement.SetText(String.Format("Head {0}", colIndex));
+    thElement.SetText(string.Format("Head {0}", colIndex));
     thElement.BackgroundColor = Color.GreenYellow;
-    thElement.Border = new BorderInfo(BorderSide.All, 4.0F, Color.Gray);
+    var thBorder = new BorderInfo(BorderSide.All, Color.Gray);
+    thBorder.Top = new GraphInfo { LineWidth = 4.0f };
+    thBorder.Bottom = new GraphInfo { LineWidth = 4.0f };
+    thBorder.Left = new GraphInfo { LineWidth = 4.0f };
+    thBorder.Right = new GraphInfo { LineWidth = 4.0f };
+    thElement.Border = thBorder;
     thElement.IsNoBorder = true; // No border for aesthetics
-    thElement.Margin = new MarginInfo(16.0, 2.0, 8.0, 2.0);
+    thElement.Margin = new MarginInfo { Left = 16.0, Bottom = 2.0, Right = 8.0, Top = 2.0 };
     thElement.Alignment = HorizontalAlignment.Right;
 }
 ```
@@ -118,13 +147,28 @@ Populating the body involves adding data rows, which can include complex configu
 
 #### Step-by-Step Implementation:
 ```csharp
-TableElement tableElement = new TableElement();
+using Aspose.Pdf;
+using Aspose.Pdf.LogicalStructure;
+using Aspose.Pdf.Tagged;
+using Aspose.Pdf.Text;
+Document document = new Document();
+ITaggedContent taggedContent = document.TaggedContent;
+taggedContent.SetTitle("Example Table");
+taggedContent.SetLanguage("en-US");
+
+StructureElement rootElement = taggedContent.RootElement;
+
+// Create a table and add it to the root
+TableElement tableElement = taggedContent.CreateTableElement();
+rootElement.AppendChild(tableElement);
+
+// Create table body
 TableTBodyElement tableTBodyElement = tableElement.CreateTBody();
 
 for (int rowIndex = 0; rowIndex < 50; rowIndex++)
 {
     TableTRElement trElement = tableTBodyElement.CreateTR();
-    trElement.AlternativeText = String.Format("Row {0}", rowIndex);
+    trElement.AlternativeText = string.Format("Row {0}", rowIndex);
 
     for (int colIndex = 0; colIndex < 4; colIndex++)
     {
@@ -135,23 +179,27 @@ for (int rowIndex = 0; rowIndex < 50; rowIndex++)
                  (rowIndex == 2 && (colIndex == 1 || colIndex == 2))) continue;
 
         TableTDElement tdElement = trElement.CreateTD();
-        tdElement.SetText(String.Format("Cell [{0}, {1}]", rowIndex, colIndex));
+        tdElement.SetText(string.Format("Cell [{0}, {1}]", rowIndex, colIndex));
         tdElement.BackgroundColor = Color.Yellow;
-        tdElement.Border = new BorderInfo(BorderSide.All, 4.0F, Color.Gray);
+        var tdBorder = new BorderInfo(BorderSide.All, Color.Gray);
+        tdBorder.Top = new GraphInfo { LineWidth = 4.0f };
+        tdBorder.Bottom = new GraphInfo { LineWidth = 4.0f };
+        tdBorder.Left = new GraphInfo { LineWidth = 4.0f };
+        tdBorder.Right = new GraphInfo { LineWidth = 4.0f };
+        tdElement.Border = tdBorder;
         tdElement.IsNoBorder = false;
-        tdElement.Margin = new MarginInfo(8.0, 2.0, 8.0, 2.0);
-        
+        tdElement.Margin = new MarginInfo { Left = 8.0, Bottom = 2.0, Right = 8.0, Top = 2.0 };
         tdElement.Alignment = HorizontalAlignment.Center;
 
         TextState cellTextState = new TextState
         {
             ForegroundColor = Color.DarkBlue,
-            FontSize = 7.5F,
+            FontSize = 7.5f,
             FontStyle = FontStyles.Bold,
             Font = FontRepository.FindFont("Arial")
         };
         tdElement.DefaultCellTextState = cellTextState;
-        
+
         tdElement.IsWordWrapped = true;
         tdElement.VerticalAlignment = VerticalAlignment.Center;
 
@@ -170,7 +218,22 @@ Footers summarize or provide additional information about table content, similar
 
 #### Step-by-Step Implementation:
 ```csharp
-TableElement tableElement = new TableElement();
+using Aspose.Pdf;
+using Aspose.Pdf.LogicalStructure;
+using Aspose.Pdf.Tagged;
+using Aspose.Pdf.Text;
+Document document = new Document();
+ITaggedContent taggedContent = document.TaggedContent;
+taggedContent.SetTitle("Example Table");
+taggedContent.SetLanguage("en-US");
+
+StructureElement rootElement = taggedContent.RootElement;
+
+// Create a table and add it to the root
+TableElement tableElement = taggedContent.CreateTableElement();
+rootElement.AppendChild(tableElement);
+
+// Create table footer
 TableTFootElement tableTFootElement = tableElement.CreateTFoot();
 
 // Create and style a footer row
@@ -181,11 +244,15 @@ footTrElement.BackgroundColor = Color.LightSeaGreen;
 for (int colIndex = 0; colIndex < 4; colIndex++)
 {
     TableTDElement tdElement = footTrElement.CreateTD();
-    tdElement.SetText(String.Format("Foot {0}", colIndex));
+    tdElement.SetText(string.Format("Foot {0}", colIndex));
     tdElement.Alignment = HorizontalAlignment.Center;
-    
-    tdElement.StructureTextState.FontSize = 7F;
-    tdElement.StructureTextState.FontStyle = FontStyles.Bold;
+
+    // Set text style for footer cells
+    tdElement.DefaultCellTextState = new TextState
+    {
+        FontSize = 7f,
+        FontStyle = FontStyles.Bold
+    };
 }
 ```
 **Explanation:**
@@ -198,12 +265,28 @@ The summary attribute enhances accessibility by providing a textual description 
 
 #### Step-by-Step Implementation:
 ```csharp
-TableElement tableElement = new TableElement();
-taggedContent.GetStructureRoot().AppendChild(tableElement);
-tableElement.Summary = "This table provides an overview of data across four columns.";
+using Aspose.Pdf;
+using Aspose.Pdf.LogicalStructure;
+using Aspose.Pdf.Tagged;
+// The summary attribute is not a direct property in Aspose.PDF's API.
+// To provide a description for accessibility, you can set the AlternativeText
+// of the table element, which serves a similar purpose.
+
+Document document = new Document();
+ITaggedContent taggedContent = document.TaggedContent;
+taggedContent.SetTitle("Example Table");
+taggedContent.SetLanguage("en-US");
+
+StructureElement rootElement = taggedContent.RootElement;
+
+// Create a table and add it to the root
+TableElement tableElement = taggedContent.CreateTableElement();
+rootElement.AppendChild(tableElement);
+
+// Provide a textual description of the table
+tableElement.AlternativeText = "This table provides an overview of data across four columns.";
 ```
 **Explanation:**
-- The `Summary` property is set to provide a description of the table's content, improving accessibility.
 
 ## Conclusion
 By following this guide, you've learned how to create tagged PDF tables using Aspose.PDF for .NET. These techniques ensure your documents are accessible and structured effectively. Continue exploring Aspose.PDF features to enhance your document processing capabilities.
