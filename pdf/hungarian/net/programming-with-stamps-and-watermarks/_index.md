@@ -63,7 +63,6 @@ Az Aspose.PDF „Bélyegzők és vízjelek programozása” című .NET oktatóa
 | [Bates-számozás hozzáadása PDF-hez az Aspose használatával – Lépésről‑lépésre útmutató](./how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/) | Tanulja meg, hogyan adhat hozzá Bates-számozást PDF-fájlokhoz az Aspose.PDF for .NET segítségével ebben a részletes útmutatóban. |
 | [Bates-számozás beállítási lehetőségek C#-ban – Teljes útmutató](./how-to-set-bates-numbering-options-in-c-complete-guide/) | Tanulja meg, hogyan állíthatja be a Bates-számozás opcióit C#-ban az Aspose.PDF for .NET segítségével, részletes útmutatóval. |
 
-| [Bates számozás oktatóanyag: Számok hozzáadása PDF-hez az Aspose használatával](./bates-numbering-tutorial-add-numbers-to-pdf-with-aspose/) Tanulja meg, hogyan adhat hozzá Bates számozást PDF-fájlokhoz az Aspose.PDF for .NET használatával lépésről lépésre útmutatóval. |  
 | [Hogyan adjunk hozzá vízjelet PDF-hez – Szöveges átfedés PDF-hez az Aspose használatával](./how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/) | Tanulja meg, hogyan adhat hozzá szöveges vízjelet PDF-fájlokhoz az Aspose.PDF for .NET segítségével lépésről lépésre útmutatóval. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
