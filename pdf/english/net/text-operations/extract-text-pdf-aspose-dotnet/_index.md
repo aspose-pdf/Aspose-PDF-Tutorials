@@ -32,7 +32,7 @@ Let's get started!
 
 ### Prerequisites
 Before diving into the code, ensure you have:
-- **.NET Core SDK**: Installed on your machine.
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - **Visual Studio** or any preferred .NET IDE.
 - Basic knowledge of C# and file handling in .NET.
 
@@ -119,7 +119,6 @@ Extracting text from PDFs can be used in various scenarios, such as:
 
 ### Performance Considerations
 When working with Aspose.PDF, consider these performance tips:
-- **Memory Management**: Dispose of `Document` objects properly to free up resources.
 - **Batch Processing**: Process documents in batches if dealing with large volumes.
 - **Optimize I/O Operations**: Minimize file read/write operations by buffering text when possible.
 
@@ -134,10 +133,10 @@ You've now learned how to extract text from PDF pages using Aspose.PDF for .NET.
 - Yes, loop through the `pdfDocument.Pages` collection and apply `TextAbsorber` to each page.
 
 **Q3: Is Aspose.PDF compatible with all .NET versions?**
-- It is compatible with most recent .NET Frameworks and .NET Core/5+/6+.
+- Refer to the product documentation for the list of supported .NET platforms.
 
 **Q4: How can I handle encrypted PDF files?**
-- Use the `Document.SetPassword(string)` method to unlock password-protected PDFs before extraction.
+- Use the `Document` constructor that accepts a password, e.g., `new Document(filePath, "password")`, to open password‑protected PDFs before extraction.
 
 **Q5: What should I do if the extracted text contains formatting issues?**
 - Ensure that `TextAbsorber` settings are configured correctly, and consider using other Aspose.PDF features for precise content handling.
