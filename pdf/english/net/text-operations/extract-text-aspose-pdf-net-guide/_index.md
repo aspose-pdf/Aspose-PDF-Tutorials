@@ -35,7 +35,7 @@ Ready to get started? Let's dive into the prerequisites first.
 ## Prerequisites
 
 Before we begin, ensure you have the following:
-- **.NET Framework 4.7.2 or higher**: This is necessary for running Aspose.PDF.
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - **Visual Studio 2019 or later**: Ideal IDE for developing .NET applications.
 - **Aspose.PDF for .NET library**: Essential to perform text extraction.
 
@@ -103,7 +103,7 @@ This feature allows you to search for and extract all instances of a specified p
    Open your PDF file using `Document` class.
    
    ```csharp
-   string dataDir = RunExamples.GetDataDir_AsposePdf_Text();
+   string dataDir = "YOUR DOCUMENT DIRECTORY";
    Document pdfDocument = new Document(dataDir + "SearchAndGetTextPage.pdf");
    ```
 
@@ -159,7 +159,6 @@ Extracting text from PDFs can be incredibly useful in several real-world scenari
 
 When working with large PDF files, consider the following:
 - Optimize memory usage by processing pages individually rather than loading entire documents into memory.
-- Use Aspose.PDF's `Document` class methods to selectively load necessary parts of a document.
 - Ensure efficient resource management and garbage collection in .NET applications.
 
 ## Conclusion
@@ -180,10 +179,10 @@ A2: Use the .NET CLI, Package Manager Console, or NuGet Package Manager to add t
 A3: Yes, Aspose.PDF supports extracting text from encrypted documents by providing the necessary decryption key.
 
 **Q4: Are there any limitations on the size of the PDF files I can process with Aspose.PDF?**
-A4: While Aspose.PDF is capable of handling large files, performance may vary based on system resources and document complexity.
+A4: Aspose.PDF can process PDF files.
 
 **Q5: How do I handle multiple languages in a PDF when extracting text?**
-A5: Aspose.PDF supports Unicode and can extract text from documents with various language encodings accurately.
+A5: Aspose.PDF extracts text from PDFs.
 
 ## Resources
 - **Documentation**: Explore comprehensive guides at [Aspose Documentation](https://reference.aspose.com/pdf/net/).
