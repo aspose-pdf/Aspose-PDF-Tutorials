@@ -59,8 +59,6 @@ Leer hoe u PDF-machtigingen instelt en beheert met Aspose.PDF voor .NET, zodat u
 ### [Een vervaldatum instellen voor PDF's met Aspose.PDF voor .NET (C#-zelfstudie)](./set-pdf-expiry-date-aspose-dotnet/)
 Leer hoe u een vervaldatum instelt voor een PDF met Aspose.PDF voor .NET in C#. Deze tutorial behandelt de installatie, configuratie en implementatie met gedetailleerde codevoorbeelden.
 
-### [Implementeer .NET-gebruikersimitatie met Aspose.PDF: een stapsgewijze handleiding](./implement-net-user-impersonation-aspose-pdf-guide/)
-Leer hoe u gebruikersimitatie implementeert in .NET-applicaties met Aspose.PDF. Deze handleiding behandelt alles, van het instellen van de bibliotheek tot het uitvoeren van taken in verschillende gebruikerscontexten.
 
 ### [PDF-ondertekening en -verificatie in .NET onder de knie krijgen met Aspose.PDF: een uitgebreide handleiding](./master-pdf-signing-verification-net-aspose-pdf/)
 Leer hoe u veilige digitale handtekeningen en verificatie voor PDF's in .NET implementeert met Aspose.PDF. Beheers het ondertekenen, verifiëren en optimaliseren van uw documentworkflows.

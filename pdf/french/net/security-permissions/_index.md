@@ -59,8 +59,6 @@ Découvrez comment définir et gérer les autorisations PDF avec Aspose.PDF pour
 ### [Comment définir une date d'expiration sur les fichiers PDF avec Aspose.PDF pour .NET (tutoriel C#)](./set-pdf-expiry-date-aspose-dotnet/)
 Apprenez à définir une date d'expiration sur un PDF avec Aspose.PDF pour .NET en C#. Ce tutoriel couvre l'installation, la configuration et l'implémentation avec des exemples de code détaillés.
 
-### [Implémenter l'emprunt d'identité utilisateur .NET avec Aspose.PDF : guide étape par étape](./implement-net-user-impersonation-aspose-pdf-guide/)
-Découvrez comment implémenter l'emprunt d'identité utilisateur dans les applications .NET avec Aspose.PDF. Ce guide couvre tous les aspects, de la configuration de la bibliothèque à l'exécution de tâches dans différents contextes utilisateur.
 
 ### [Maîtriser la signature et la vérification PDF dans .NET avec Aspose.PDF : un guide complet](./master-pdf-signing-verification-net-aspose-pdf/)
 Découvrez comment implémenter des signatures numériques sécurisées et la vérification de vos PDF dans .NET avec Aspose.PDF. Maîtrisez la signature, la vérification et l'optimisation de vos flux de travail documentaires.

@@ -59,8 +59,6 @@ Dowiedz się, jak ustawić i zarządzać uprawnieniami PDF za pomocą Aspose.PDF
 ### [Jak ustawić datę wygaśnięcia plików PDF za pomocą Aspose.PDF dla .NET (samouczek C#)](./set-pdf-expiry-date-aspose-dotnet/)
 Dowiedz się, jak ustawić datę wygaśnięcia pliku PDF za pomocą Aspose.PDF dla .NET w języku C#. Ten samouczek obejmuje instalację, konfigurację i implementację ze szczegółowymi przykładami kodu.
 
-### [Implementacja podszywania się pod użytkownika .NET za pomocą Aspose.PDF: przewodnik krok po kroku](./implement-net-user-impersonation-aspose-pdf-guide/)
-Dowiedz się, jak wdrożyć personifikację użytkownika w aplikacjach .NET za pomocą Aspose.PDF. Ten przewodnik obejmuje wszystko, od konfiguracji biblioteki po wykonywanie zadań w różnych kontekstach użytkownika.
 
 ### [Poznaj podpisywanie i weryfikację plików PDF w .NET przy użyciu Aspose.PDF: kompleksowy przewodnik](./master-pdf-signing-verification-net-aspose-pdf/)
 Dowiedz się, jak wdrożyć bezpieczne podpisy cyfrowe i weryfikację plików PDF w .NET za pomocą Aspose.PDF. Opanuj podpisywanie, weryfikowanie i optymalizowanie przepływów pracy dokumentów.

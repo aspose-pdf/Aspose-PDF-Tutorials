@@ -59,8 +59,6 @@ Naučte se, jak nastavit a spravovat oprávnění PDF pomocí Aspose.PDF pro .NE
 ### [Jak nastavit datum platnosti PDF souborů pomocí Aspose.PDF pro .NET (tutoriál v C#)](./set-pdf-expiry-date-aspose-dotnet/)
 Naučte se, jak nastavit datum platnosti PDF souboru pomocí Aspose.PDF pro .NET v C#. Tento tutoriál se zabývá instalací, konfigurací a implementací s podrobnými příklady kódu.
 
-### [Implementace zosobnění uživatele .NET pomocí Aspose.PDF: Podrobný návod](./implement-net-user-impersonation-aspose-pdf-guide/)
-Naučte se, jak implementovat zosobnění uživatele v aplikacích .NET pomocí souboru Aspose.PDF. Tato příručka pokrývá vše od nastavení knihovny až po spouštění úloh v různých kontextech uživatelů.
 
 ### [Zvládněte podepisování a ověřování PDF v .NET pomocí Aspose.PDF: Komplexní průvodce](./master-pdf-signing-verification-net-aspose-pdf/)
 Naučte se, jak implementovat zabezpečené digitální podpisy a ověřování PDF souborů v .NET s Aspose.PDF. Zvládněte podepisování, ověřování a optimalizaci pracovních postupů s dokumenty.

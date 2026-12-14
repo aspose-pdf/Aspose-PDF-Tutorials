@@ -59,8 +59,6 @@ Tìm hiểu cách thiết lập và quản lý quyền PDF bằng Aspose.PDF cho
 ### [Cách đặt ngày hết hạn cho tệp PDF bằng Aspose.PDF cho .NET (Hướng dẫn C#)](./set-pdf-expiry-date-aspose-dotnet/)
 Tìm hiểu cách đặt ngày hết hạn trên PDF bằng Aspose.PDF cho .NET trong C#. Hướng dẫn này bao gồm cài đặt, cấu hình và triển khai với các ví dụ mã chi tiết.
 
-### [Triển khai .NET User Impersonation với Aspose.PDF: Hướng dẫn từng bước](./implement-net-user-impersonation-aspose-pdf-guide/)
-Tìm hiểu cách triển khai giả mạo người dùng trong các ứng dụng .NET bằng Aspose.PDF. Hướng dẫn này bao gồm mọi thứ từ thiết lập thư viện đến thực hiện các tác vụ trong các bối cảnh người dùng khác nhau.
 
 ### [Làm chủ việc ký và xác minh PDF trong .NET bằng Aspose.PDF: Hướng dẫn toàn diện](./master-pdf-signing-verification-net-aspose-pdf/)
 Tìm hiểu cách triển khai chữ ký số an toàn và xác minh cho PDF trong .NET với Aspose.PDF. Làm chủ việc ký, xác minh và tối ưu hóa quy trình làm việc tài liệu của bạn.

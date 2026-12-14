@@ -59,8 +59,6 @@ Aspose.PDF for .NET kullanarak bir PDF'den kullanım haklarını etkili bir şek
 ### [Aspose.PDF for .NET Kullanılarak PDF'lere Son Kullanma Tarihi Nasıl Ayarlanır (C# Eğitimi)](./set-pdf-expiry-date-aspose-dotnet/)
 C# dilinde Aspose.PDF for .NET kullanarak bir PDF'e son kullanma tarihi ayarlamayı öğrenin. Bu eğitim, ayrıntılı kod örnekleriyle kurulum, yapılandırma ve uygulamayı kapsar.
 
-### [Aspose.PDF ile .NET Kullanıcı Taklidini Uygulama: Adım Adım Kılavuz](./implement-net-user-impersonation-aspose-pdf-guide/)
-Aspose.PDF kullanarak .NET uygulamalarında kullanıcı kimliğine bürünmenin nasıl uygulanacağını öğrenin. Bu kılavuz, kitaplığın kurulumundan farklı kullanıcı bağlamları altında görevlerin yürütülmesine kadar her şeyi kapsar.
 
 ### [Aspose.PDF kullanarak .NET'te PDF İmzalama ve Doğrulamada Ustalaşın: Kapsamlı Bir Kılavuz](./master-pdf-signing-verification-net-aspose-pdf/)
 Aspose.PDF ile .NET'te PDF'ler için güvenli dijital imzaların ve doğrulamanın nasıl uygulanacağını öğrenin. Belge iş akışlarınızı imzalama, doğrulama ve optimize etme konusunda uzmanlaşın.

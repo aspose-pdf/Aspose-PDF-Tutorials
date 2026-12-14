@@ -59,8 +59,6 @@ Pelajari cara mengatur dan mengelola izin PDF dengan Aspose.PDF untuk .NET, guna
 ### [Cara Menetapkan Tanggal Kedaluwarsa pada PDF Menggunakan Aspose.PDF untuk .NET (Tutorial C#)](./set-pdf-expiry-date-aspose-dotnet/)
 Pelajari cara menetapkan tanggal kedaluwarsa pada PDF menggunakan Aspose.PDF untuk .NET dalam C#. Tutorial ini mencakup instalasi, konfigurasi, dan implementasi dengan contoh kode terperinci.
 
-### [Menerapkan Peniruan Pengguna .NET dengan Aspose.PDF: Panduan Langkah demi Langkah](./implement-net-user-impersonation-aspose-pdf-guide/)
-Pelajari cara menerapkan peniruan identitas pengguna dalam aplikasi .NET menggunakan Aspose.PDF. Panduan ini mencakup semuanya mulai dari menyiapkan pustaka hingga menjalankan tugas dalam konteks pengguna yang berbeda.
 
 ### [Kuasai Penandatanganan & Verifikasi PDF di .NET menggunakan Aspose.PDF: Panduan Lengkap](./master-pdf-signing-verification-net-aspose-pdf/)
 Pelajari cara menerapkan tanda tangan digital yang aman dan verifikasi untuk PDF dalam .NET dengan Aspose.PDF. Kuasai penandatanganan, verifikasi, dan pengoptimalan alur kerja dokumen Anda.
