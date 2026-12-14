@@ -169,8 +169,6 @@ Aspose.PDF for .NET を使って、タグ付き PDF ドキュメント内のテ�
 
 ### [Aspose.PDF .NET を使用して PDF を編集（赤字消去）する: ステップバイステップガイド](./how-to-redact-pdf-with-aspose-step-by-step-guide/)
 Aspose.PDF for .NET を使用して PDF ドキュメントから機密情報を赤字消去する方法を、コード例と共にステップバイステップで学びます。
-### [Aspose.PDF .NET を使用して PDF を要約する方法 – 完全ガイド](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
-Aspose.PDF AI を活用し、PDF の内容を自動的に要約する手順とコード例をステップバイステップで解説します。
 
 ### [AIチャットPDF: Aspose AI CopilotでPDFに質問する](./ai-chat-pdf-ask-pdf-questions-with-aspose-ai-copilot/)
 Aspose AI Copilot を使用して、PDF の内容に自然言語で質問し、即座に回答を取得する方法を学びます。

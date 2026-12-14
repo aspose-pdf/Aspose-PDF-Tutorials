@@ -164,8 +164,6 @@ Tìm hiểu cách tối ưu hóa phông chữ PDF bằng Aspose.PDF .NET, sắp 
 ### [Thay thế phông chữ trong PDF bằng Aspose.PDF cho .NET](./replace-fonts-pdf-aspose-dotnet-guide/)
 Hướng dẫn mã cho Aspose.PDF Net
 
-### [Cách tóm tắt PDF với Aspose.Pdf.AI – hướng dẫn đầy đủ](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
-Tìm hiểu cách tóm tắt nội dung PDF một cách tự động bằng Aspose.Pdf.AI trong .NET.
 
 ### [AI chat PDF: Đặt câu hỏi về PDF với Aspose AI Copilot](./ai-chat-pdf-ask-pdf-questions-with-aspose-ai-copilot/)
 Khám phá cách hỏi đáp nội dung PDF bằng Aspose AI Copilot trong .NET.

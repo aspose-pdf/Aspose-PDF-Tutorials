@@ -168,8 +168,6 @@ Aspose.PDF Net için bir kod öğreticisi
 Aspose.PDF for .NET kullanarak PDF belgelerinde kırpma (redact) işlemini adım adım nasıl uygulayacağınızı öğrenin.
 ### [Aspose.Pdf ile PDF Arama – Tam C# Kılavuzu](./how-to-search-pdf-with-aspose-pdf-complete-c-guide/)
 Aspose.Pdf for .NET kullanarak PDF belgelerinde metin aramayı adım adım öğrenin; C# kod örnekleriyle kapsamlı bir rehber.
-### [Aspose.PDF .NET ile PDF Özetleme – Tam Kılavuz](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
-Aspose.PDF.AI kullanarak PDF belgelerini otomatik olarak özetlemenin adım adım rehberi.
 
 ### [AI Sohbet PDF: Aspose AI Copilot ile PDF Sorularını Sorun](./ai-chat-pdf-ask-pdf-questions-with-aspose-ai-copilot/)
 ### [Aspose.PDF .NET ile Aspose.Pdf.AI kullanarak PDF özetleme – kılavuz](./how-to-summarize-pdf-with-aspose-pdf-ai-guide/)

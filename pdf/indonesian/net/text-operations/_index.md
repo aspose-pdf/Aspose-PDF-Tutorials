@@ -171,7 +171,6 @@ Pelajari cara memberi gaya pada teks dalam dokumen PDF yang diberi tag dengan As
 
 ### [Cara Menyensor PDF dengan Aspose – Panduan Langkah demi Langkah](./how-to-redact-pdf-with-aspose-step-by-step-guide/)
 Pelajari cara mengaburkan informasi sensitif dalam file PDF menggunakan Aspose.PDF untuk .NET dengan panduan langkah demi langkah ini.
-### [Cara Meringkas PDF dengan Aspose.Pdf.AI – Panduan Lengkap](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 
 ### [AI Chat PDF: Ajukan Pertanyaan PDF dengan Aspose AI Copilot](./ai-chat-pdf-ask-pdf-questions-with-aspose-ai-copilot/)
 Gunakan Aspose AI Copilot untuk menanyakan pertanyaan tentang konten PDF secara interaktif.

@@ -169,7 +169,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET Text in getaggten PDF-Dokumenten 
 
 ### [Wie man PDFs mit Aspose schwärzt – Schritt‑für‑Schritt‑Anleitung](./how-to-redact-pdf-with-aspose-step-by-step-guide/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDFs schwärzen, vertrauliche Informationen entfernen und dabei die Dokumentintegrität wahren.
-### [Wie man PDFs mit Aspose.Pdf.AI zusammenfasst – vollständiger Leitfaden](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 
 ### [KI-Chat-PDF: PDF-Fragen mit Aspose AI Copilot stellen](./ai-chat-pdf-ask-pdf-questions-with-aspose-ai-copilot/)
 Erfahren Sie, wie Sie mit Aspose AI Copilot PDF-Dokumente per Chat befragen und interaktive Antworten erhalten.

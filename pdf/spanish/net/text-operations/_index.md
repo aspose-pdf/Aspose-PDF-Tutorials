@@ -167,8 +167,6 @@ Un tutorial de código para Aspose.PDF Net
 ### [Aplicar estilo a texto en PDF etiquetados con Aspose.PDF para .NET | Guía para la creación de PDF accesibles y estéticos](./style-text-tagged-pdfs-aspose-pdf-net/)
 Aprenda a aplicar estilo al texto en documentos PDF etiquetados con Aspose.PDF para .NET. Esta guía abarca la instalación, las técnicas y las aplicaciones prácticas para mejorar la accesibilidad.
 
-### [Cómo resumir PDF con Aspose.Pdf.AI – guía completa](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
-Aprenda a generar resúmenes automáticos de documentos PDF usando Aspose.Pdf.AI con ejemplos paso a paso en C#.
 
 ### [Chat IA PDF: haga preguntas a PDFs con Aspose AI Copilot](./ai-chat-pdf-ask-pdf-questions-with-aspose-ai-copilot/)
 Aprenda a interactuar con documentos PDF mediante preguntas usando el Copiloto de IA de Aspose.
