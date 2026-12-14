@@ -114,7 +114,6 @@ pdf.Save("encrypted.pdf");
 | [Check PDF Signatures with Aspose.Pdf – Complete Guide](./check-pdf-signatures-with-aspose-pdf-complete-guide/) | Learn how to verify PDF signatures using Aspose.PDF for .NET in a comprehensive step-by-step guide. |
 | [Create PKCS7 Detached Signer in C# – Complete Guide](./create-pkcs7-detached-signer-in-c-complete-guide/) | Learn how to create a PKCS#7 detached signer in C# with Aspose.PDF for .NET. A complete step-by-step guide. |
 | [Validate PDF Signature in C# – Complete Step‑by‑Step Guide](./validate-pdf-signature-in-c-complete-step-by-step-guide/) | Learn how to validate PDF signatures using Aspose.PDF for .NET in C#. Comprehensive step-by-step guide for developers. |
-| [How to validate PDF signatures with Aspose.Pdf in C#](./how-to-validate-pdf-signatures-with-aspose-pdf-in-c/) | Learn how to validate PDF signatures using Aspose.Pdf for .NET in C#. Step-by-step guide for developers. |
 
 | [Open Signed PDF – How to Read Its Digital Signatures](./open-signed-pdf-how-to-read-its-digital-signatures/) | Learn how to open signed PDFs and read their digital signatures using Aspose.PDF for .NET. Step-by-step guide. |  
 

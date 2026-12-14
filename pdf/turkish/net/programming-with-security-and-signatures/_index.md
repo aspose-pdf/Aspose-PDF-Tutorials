@@ -83,7 +83,6 @@ Eğitim, PDF dosyalarınızın gizliliğini ve gerçekliğini sağlamak için y�
 | [C# ile PDF imzasını doğrulama – Adım adım rehber](./verify-pdf-signature-in-c-step-by-step-guide/) | Aspose.PDF for .NET kullanarak C# ile PDF imzalarını nasıl doğrulayacağınızı adım adım öğrenin. |  
 | [Aspose.Pdf ile PDF İmzasını Doğrulama – Adım Adım Kılavuz](./verify-pdf-signature-with-aspose-pdf-step-by-step-guide/) | Aspose.PDF for .NET kullanarak PDF imzalarını nasıl doğrulayacağınızı adım adım öğrenin. |  
 | [PDF Doğrulama – Dijital İmzalar için Tam C# Kılavuzu](./how-to-verify-pdf-complete-c-guide-for-digital-signatures/) | Aspose.PDF for .NET kullanarak PDF'leri dijital imzalarla doğrulama sürecini adım adım öğrenin. |  
-| [Aspose.PDF ile C#'ta PDF imzalarını doğrulama](./how-to-validate-pdf-signatures-with-aspose-pdf-in-c/) | Aspose.PDF for .NET kullanarak C# ile PDF imzalarını nasıl doğrulayacağınızı öğrenin. |
 | [C# ile PDF İmzasını Doğrulama – Tam Programlama Rehberi](./verify-pdf-signature-in-c-complete-programming-guide/) | Aspose.PDF for .NET ile C# kullanarak PDF imzalarını nasıl doğrulayacağınızı öğrenin. Adım adım tam rehber. |
 | [C#'ta PDF imzasını doğrulama – tam Aspose.Pdf rehberi](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) | Aspose.PDF for .NET kullanarak C# ile PDF imzasını tam olarak doğrulama rehberi. |
 
