@@ -57,7 +57,6 @@ pdf.Save("output.pdf");
 | [How to Add Bates Numbering in PDF with C# – Complete Guide]({{< relref "how-to-add-bates-numbering-in-pdf-with-c-complete-guide" >}}) | Learn how to add Bates numbering to PDFs using C# and Aspose.PDF for .NET with a complete step-by-step guide. |  
 | [Add Bates Numbering PDF – Complete Guide with Aspose]({{< relref "add-bates-numbering-pdf-complete-guide-with-aspose" >}}) | Learn how to add Bates numbering to PDF files using Aspose.PDF for .NET with this complete step-by-step guide. |
 | [Add Bates Numbering to PDF in C# – Complete Step‑by‑Step Guide]({{< relref "add-bates-numbering-to-pdf-in-c-complete-step-by-step-guide" >}}) | Learn how to add Bates numbering to PDF files using Aspose.PDF for .NET with this step-by-step guide. |  
-| [Create Text Watermark in Word with Aspose.Words – Complete Guide]({{< relref "create-text-watermark-in-word-with-aspose-words-complete-gui" >}}) | Learn how to create a text watermark in Word documents using Aspose.Words with this comprehensive step-by-step guide. |  
 
 
 
