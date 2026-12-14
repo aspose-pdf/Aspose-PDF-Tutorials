@@ -42,7 +42,7 @@ In this tutorial you’ll see exactly how to **load pdf c#**, configure a **bate
 ## What You’ll Learn
 
 - How to open an existing PDF file using a popular .NET PDF library.  
-- How to set up **bates numbering options** (prefix, start number, padding).  
+- How to set up **bates numbering** (prefix, start number, padding).  
 - How to invoke the library’s `AddBatesNumbering` method to **add bates numbering** automatically.  
 - How to save the modified document without breaking existing content.  
 
@@ -52,8 +52,8 @@ No external tools, no command‑line hacks—just straight C# code you can drop 
 
 ## Prerequisites
 
-- .NET 6.0 or later (the code works with .NET Core and .NET Framework 4.6+).  
-- A PDF manipulation library that supports Bates numbering (e.g., **Aspose.PDF**, **iText7**, or **PdfSharp** with an extension). The example below uses a generic API that mirrors Aspose.PDF’s syntax, but you can adapt it to your favorite library.  
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
+- A PDF manipulation library that supports Bates numbering (e.g., **Aspose.PDF**, **iText7**, or **PdfSharp** with an extension). The example below uses Aspose.PDF’s API, but you can adapt it to your favorite library.  
 - Basic C# knowledge—if you can write a `Console.WriteLine`, you’re good to go.  
 
 Got those? Great—let’s dive in.
@@ -82,39 +82,43 @@ if (doc.Pages.Count == 0)
 
 *Why this step?* Loading the PDF gives us a manipulable object model. Without it, we can’t attach a **bates numbering prefix** or any other metadata.
 
-> **Pro tip:** If you’re processing many files, consider reusing a single `PdfLoadOptions` instance to improve performance.
 
-## Step 2: Configure Bates Numbering Prefix
+## Step 2: Configure Bates Numbering
 
-Next, we define how the numbering should look. The `BatesNumberingOptions` class lets you specify a prefix, a starting number, and even padding (how many digits to reserve).
+Next, we define how the numbering should look. The `BatesNArtifact` class lets you specify a prefix, a starting number, and padding (how many digits to reserve). It also provides alignment and margin properties for positioning.
 
 ```csharp
-// Step 2: Set up Bates numbering options
-BatesNumberingOptions batesOptions = new BatesNumberingOptions
+// Step 2: Set up Bates numbering
+var batesArtifact = new BatesNArtifact
 {
     // The prefix that will appear before every number.
     Prefix = "ABC",          // <-- this is the bates numbering prefix
     // The first number in the series.
-    Start = 1000,
-    // Optional: pad numbers to 5 digits (e.g., 01000, 01001)
-    Padding = 5
+    StartNumber = 1000,
+    // Pad numbers to 5 digits (e.g., 01000, 01001)
+    NumberOfDigits = 5,
+    // Optional: align to the right side of the page.
+    ArtifactHorizontalAlignment = HorizontalAlignment.Right,
+    // Optional: distance from the bottom edge.
+    BottomMargin = 20
+    // You can also set an absolute position:
+    // Position = new Point(500, 20);
 };
 ```
 
-*Why this matters:* The **bates numbering prefix** helps categorize documents (e.g., “ABC” for a specific case). Adjust `Start` and `Padding` to match your organization’s conventions.
+*Why this matters:* The **bates numbering prefix** helps categorize documents (e.g., “ABC” for a specific case). Adjust `StartNumber` and `NumberOfDigits` to match your organization’s conventions. Alignment and margin properties let you control where the numbers appear.
 
 ## Step 3: Apply Bates Numbering to the Document
 
-Now the core action: tell the library to embed the numbers on each page. The method name varies by library, but the concept stays the same.
+Now the core action: tell the library to embed the numbers on each page.
 
 ```csharp
 // Step 3: Apply the Bates numbering to every page
-doc.AddBatesNumbering(batesOptions);
+doc.Pages.AddBatesNumbering(batesArtifact);
 ```
 
-Behind the scenes the library iterates over `doc.Pages`, draws the text (usually in the footer), and respects any existing page margins. If you need the numbers in a different location, most APIs let you tweak `BatesNumberingOptions.Position`.
+If you need the numbers in a different location, you can tweak the `Position` or alignment properties of `BatesNArtifact`.
 
-> **What if the PDF already has page numbers?** Most libraries will overlay the new Bates number on top of existing content. If you want to replace them, you may need to clear the existing footer first—check your library’s documentation for `RemovePageNumbers()` or similar.
 
 ## Step 4: Save the Updated PDF
 
@@ -136,8 +140,7 @@ Putting it all together, here’s a self‑contained console app you can copy‑
 
 ```csharp
 using System;
-using Aspose.Pdf;               // Replace with your PDF library namespace
-using Aspose.Pdf.Facades;       // For Bates numbering support
+using Aspose.Pdf;
 
 class Program
 {
@@ -152,17 +155,19 @@ class Program
         }
 
         // 2️⃣ Configure Bates numbering
-        BatesNumberingOptions batesOptions = new BatesNumberingOptions
+        var batesArtifact = new BatesNArtifact
         {
             Prefix = "ABC",
-            Start = 1000,
-            Padding = 5,
+            StartNumber = 1000,
+            NumberOfDigits = 5,
+            ArtifactHorizontalAlignment = HorizontalAlignment.Right,
+            BottomMargin = 20
             // Optional: change position to top‑right
-            // Position = new Position(0, 0, 0, 0) // customize as needed
+            // Position = new Point(500, 20);
         };
 
         // 3️⃣ Apply the numbering
-        doc.AddBatesNumbering(batesOptions);
+        doc.Pages.AddBatesNumbering(batesArtifact);
 
         // 4️⃣ Save the result
         doc.Save("YOUR_DIRECTORY/output.pdf");
@@ -171,23 +176,17 @@ class Program
 }
 ```
 
-**Expected output:** Open `output.pdf` and you’ll see each page labeled something like `ABC-01000`, `ABC-01001`, … up to the last page. The numbers appear in the default footer location unless you changed the `Position`.
+**Expected output:** Open `output.pdf` and you’ll see each page labeled something like `ABC-01000`, `ABC-01001`, … up to the last page.
 
 ## Handling Edge Cases
 
 | Situation | Recommended Approach |
 |-----------|----------------------|
-| **Large documents (1000+ pages)** | Increase `Padding` to accommodate the highest number, e.g., `Padding = 7`. |
+| **Large documents (1000+ pages)** | Increase `NumberOfDigits` to accommodate the highest number, e.g., `NumberOfDigits = 7`. |
 | **Existing watermarks** | Apply Bates numbering *after* adding watermarks to avoid overlap. |
-| **Different prefixes per batch** | Loop through files and set `batesOptions.Prefix` dynamically based on folder name or metadata. |
-| **Unicode characters in prefix** | Ensure your PDF library supports UTF‑8; some older versions may require ASCII only. |
+| **Different prefixes per batch** | Loop through files and set `batesArtifact.Prefix` dynamically based on folder name or metadata. |
 
 ## Pro Tips & Common Pitfalls
-
-- **Pro tip:** Use `doc.Optimize()` (if available) after numbering to compress the file and keep size manageable.  
-- **Watch out for:** PDFs with encrypted pages—most libraries need the password before you can add numbers.  
-- **Typical mistake:** Forgetting to set `Padding`. Without it, numbers like `1000` will become `1000` (no leading zeros), which can break sorting in some systems.  
-- **Performance tip:** For batch processing, instantiate the `BatesNumberingOptions` once and reuse it across documents; only change `Start` if you need a continuous series.
 
 ## Conclusion
 
