@@ -36,7 +36,7 @@ Let's dive into setting up your environment before we start coding!
 To follow along, ensure you have the following in place:
 
 1. **Required Libraries:**
-   - Aspose.PDF for .NET (version 22.x or later)
+   - Aspose.PDF for .NET (the latest version)
    
 2. **Environment Setup:**
    - A development environment with .NET Core SDK installed
@@ -137,7 +137,7 @@ doc.OpenAction = javaScript;
 Finally, save your document with the defined expiry logic:
 
 ```csharp
-string dataDir = RunExamples.GetDataDir_AsposePdf_WorkingDocuments();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 dataDir += "SetExpiryDate_out.pdf";
 // Save PDF Document
 doc.Save(dataDir);
@@ -176,20 +176,12 @@ Ready to try it out? Start implementing this solution today!
 
 ## FAQ Section
 
-**Q1: Can I set multiple expiry dates on a single PDF?**
-- A1: No, the current implementation supports one expiry date per document. You would need custom logic for more complex scenarios.
-
 **Q2: How do I change the expiry message in the alert?**
 - A2: Modify the JavaScript string within `JavascriptAction` to customize the alert message.
 
 **Q3: Is it possible to set an expiry date based on a user's timezone?**
 - A3: Yes, but you'll need to adjust the JavaScript logic to consider time zone differences.
 
-**Q4: Can I use Aspose.PDF for .NET in non-.NET environments?**
-- A4: No, Aspose.PDF is specifically designed for .NET applications. However, similar features are available in other Aspose libraries like Java or C++.
-
-**Q5: What if the PDF viewer doesn't support JavaScript?**
-- A5: The expiry feature might not work as expected. Ensure users have compatible PDF viewers installed.
 
 ## Resources
 
