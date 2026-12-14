@@ -37,7 +37,7 @@ Ready to get started? Let's move on to the prerequisites you'll need!
 Before diving into implementation, ensure you have:
 
 - **Aspose.PDF for .NET**: A robust library offering extensive PDF manipulation capabilities.
-- **.NET Framework or .NET Core**: Ensure a compatible version is installed based on your project requirements.
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 
 ### Environment Setup Requirements
 1. **Installation of Aspose.PDF**
@@ -82,7 +82,7 @@ Once installed, initialize it in your project to start manipulating PDF files.
 using Aspose.Pdf;
 
 // Create a Document object
-document = new Document("input.pdf");
+Document document = new Document("input.pdf");
 ```
 
 ## Implementation Guide
@@ -97,12 +97,12 @@ First, load your existing PDF file into an `Aspose.Pdf.Document` object. This al
 1. **Load the Document**
    ```csharp
    // Specify the path where your PDF files are stored
-   string dataDir = RunExamples.GetDataDir_AsposePdf_Tables();
+   string dataDir = "YOUR DOCUMENT DIRECTORY";
 
    // Load existing PDF document
    Document pdfDocument = new Document(dataDir + "Table_input2.pdf");
    ```
-   - `RunExamples.GetDataDir_AsposePdf_Tables()` retrieves the path where your PDF files are stored.
+   - Replace `YOUR DOCUMENT DIRECTORY` with the folder that holds your files.
 
 2. **Identify Tables**
    Use `TableAbsorber` to find and list all tables on a specific page.
@@ -149,7 +149,6 @@ Aspose.PDF for .NET's ability to manipulate PDFs has several practical applicati
 
 ## Performance Considerations
 When working with large PDFs, consider the following for optimal performance:
-- **Resource Usage**: Monitor memory usage as Aspose.PDF loads entire pages into memory during operations.
 - **Optimization Tips**:
   - Process one page at a time if dealing with multi-page documents.
   - Use efficient data structures when handling collections of tables.
@@ -169,8 +168,6 @@ Ready to take the next step? Explore other features of Aspose.PDF, such as addin
 3. **What should I do if my PDF files are too large?**
    - Consider optimizing your workflow by processing smaller sections of the document at a time to conserve resources.
 
-4. **Is Aspose.PDF compatible with .NET Core?**
-   - Yes, Aspose.PDF supports both .NET Framework and .NET Core applications.
 
 5. **Where can I find more advanced examples?**
    - Explore [Aspose's Documentation](https://reference.aspose.com/pdf/net/) for detailed guides and code samples.
