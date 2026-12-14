@@ -43,7 +43,6 @@ Aspose.PDF for .NET の「タグ付き PDF を使ったプログラミング」�
 | [テキストブロック構造要素](./text-block-structure-elements/) Aspose.PDF for .NET を使用して、見出しやタグ付き段落などのテキスト ブロック構造要素を既存の PDF ドキュメントに追加する方法を学びます。 |  
 | [PDFファイル内のテキスト構造要素](./text-structure-elements/) Aspose.PDF for .NET を使って、PDF 内のテキスト構造要素を操作する方法を学びましょう。このステップバイステップガイドでは、構造化された PDF を作成するために必要なすべての手順を網羅しています。 |  
 | [PDFファイルの検証](./validate-pdf/) Aspose.PDF for .NET を使って PDF ファイルを検証する方法を学びましょう。標準規格への準拠を確認し、検証レポートを生成します。 |  
-| [C# でタグ付き PDF を作成 – Aspose PDF 完全ガイド](./create-tagged-pdf-in-c-aspose-pdf-complete-guide/) Aspose.PDF for .NET を使用して、C# でタグ付き PDF を最初から作成する手順をステップバイステップで解説します。 |  
 | [PDF ドキュメント作成 C# – タグ付きテキストと位置指定の完全ガイド](./create-pdf-document-c-full-guide-with-tagged-text-and-positi/) Aspose.PDF for .NET を使用して、タグ付きテキストと要素の位置指定を含む PDF ドキュメントを C# で作成する完全ステップバイステップガイドです。 |  
 | [C# で PDF ドキュメントを作成 – テキストの位置指定と構造ツリーの追加](./create-pdf-document-c-position-text-and-add-structural-tree/) Aspose.PDF for .NET を使用して、C# でテキストを配置し、構造ツリーを追加して PDF を作成する方法をステップバイステップで解説します。 |  
 | [C# でタグ付き PDF を作成する – 完全ステップバイステップガイド](./create-tagged-pdf-in-c-complete-step-by-step-guide/) Aspose.PDF for .NET を使用して、C# でタグ付き PDF を最初から作成する方法をステップバイステップで解説します。 |  
