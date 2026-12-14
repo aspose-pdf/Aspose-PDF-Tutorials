@@ -35,13 +35,12 @@ schemas:
   - name: Access the specific PDF page
     text: '```csharp // Step 2: Access the second page (index starts at 1) var page
       = document.Pages[1]; ```'
-  - name: Position text in PDF
-    text: '```csharp // Step 3: Create a tagged content element positioned at (100,
-      200) on the page var taggedContent = new Aspose.Pdf.TaggedContent(page) { X
-      = 100, Y = 200 }; ```'
-  - name: Insert text PDF page
-    text: '```csharp // Step 4: Add a text fragment to the tagged content taggedContent.Add(new
-      Aspose.Pdf.Text.TextFragment("Important")); ```'
+  - name: Create a text fragment with position
+    text: '```csharp // Step 3: Create a text fragment positioned at (100, 200) var textFragment = new Aspose.Pdf.Text.TextFragment("Important"); textFragment.Position = new Aspose.Pdf.Text.Position(100, 200);
+      ```'
+  - name: Add the text fragment to the page
+    text: '```csharp // Step 4: Append the text fragment to the page using TextBuilder var textBuilder = new Aspose.Pdf.Text.TextBuilder(page); textBuilder.AppendText(textFragment);
+      ```'
   - name: Save the modified PDF
     text: '```csharp // Step 5: Save the modified PDF document.Save("YOUR_DIRECTORY/output.pdf");
       ```'
@@ -70,9 +69,9 @@ The tutorial covers everything from installing the library to saving the final d
 
 Before you start, make sure you have:
 
-* .NET 6.0 (or later) installed.
+* A .NET development environment (Visual Studio or the `dotnet` CLI).
 * Visual Studio 2022 or any C#‑compatible IDE.
-* An Aspose.PDF for .NET NuGet package (`Aspose.Pdf`) added to your project.
+* An Aspose.PDF for .NET NuGet package (`Aspose.PDF`) added to your project.
 * A source PDF file (`input.pdf`) placed in a known directory.
 
 These requirements ensure the code compiles and the PDF manipulation works as expected.
@@ -99,23 +98,25 @@ var page = document.Pages[1];
 
 **Why this matters:** PDF pages are 1‑based in Aspose.PDF, so `Pages[1]` returns the second page. Using the correct index is essential when you need to **access specific PDF page** for editing.
 
-### Step 3: Position text in PDF
+### Step 3: Create a text fragment with position
 
 ```csharp
-// Step 3: Create a tagged content element positioned at (100, 200) on the page
-var taggedContent = new Aspose.Pdf.TaggedContent(page) { X = 100, Y = 200 };
+// Step 3: Create a text fragment positioned at (100, 200)
+var textFragment = new Aspose.Pdf.Text.TextFragment("Important");
+textFragment.Position = new Aspose.Pdf.Text.Position(100, 200);
 ```
 
-**Why this matters:** The `X` and `Y` properties define the lower‑left corner of the text in points (1 pt ≈ 1/72 in). Adjusting these values lets you **position text in PDF** precisely where you want it.
+**Why this matters:** Setting these values lets you **position text in PDF** precisely where you want it.
 
-### Step 4: Insert text PDF page
+### Step 4: Add the text fragment to the page
 
 ```csharp
-// Step 4: Add a text fragment to the tagged content
-taggedContent.Add(new Aspose.Pdf.Text.TextFragment("Important"));
+// Step 4: Append the text fragment to the page using TextBuilder
+var textBuilder = new Aspose.Pdf.Text.TextBuilder(page);
+textBuilder.AppendText(textFragment);
 ```
 
-**Why this matters:** `TextFragment` represents a string of characters. Adding it to the `TaggedContent` element actually **insert text PDF page** at the coordinates set in the previous step.
+**Why this matters:** `TextBuilder` appends the prepared `TextFragment` to the page at the coordinates you specified, effectively **inserting text PDF page**.
 
 ### Step 5: Save the modified PDF
 
@@ -147,11 +148,13 @@ namespace PdfTextAdder
             // Access the second page (index starts at 1)
             var page = document.Pages[1];
 
-            // Create a tagged content element at (100, 200)
-            var taggedContent = new TaggedContent(page) { X = 100, Y = 200 };
+            // Create a text fragment positioned at (100, 200)
+            var textFragment = new TextFragment("Important");
+            textFragment.Position = new Position(100, 200);
 
-            // Add the text fragment "Important"
-            taggedContent.Add(new TextFragment("Important"));
+            // Append the text fragment to the page
+            var textBuilder = new TextBuilder(page);
+            textBuilder.AppendText(textFragment);
 
             // Save the result
             document.Save("YOUR_DIRECTORY/output.pdf");
@@ -169,25 +172,20 @@ When you open `output.pdf`:
 * The second page contains the word **Important** positioned 100 pt from the left edge and 200 pt from the bottom edge.
 * All other pages remain unchanged.
 
-If the coordinates place the text outside the page bounds, the text will be clipped. Adjust `X` and `Y` accordingly.
+Adjust `X` and `Y` accordingly.
 
 ## Common variations and edge cases
 
 | Situation | How to handle |
 |-----------|---------------|
 | **Different page number** | Change `document.Pages[1]` to the desired 1‑based index. |
-| **Multiple text fragments** | Call `taggedContent.Add(new TextFragment("First"));` followed by additional `Add` calls. |
-| **Changing font style** | Create a `TextFragment`, set its `TextState.Font` and `TextState.FontSize`, then add it to `taggedContent`. |
-| **Rotated text** | Set `taggedContent.Rotation = 90;` before adding the fragment. |
-| **Large PDFs** | Load the document with `Document.LoadOptions` to enable memory‑efficient streaming. |
+| **Multiple text fragments** | Create additional `TextFragment` objects, set their positions, and call `textBuilder.AppendText` for each. |
+| **Changing font style** | Set `textFragment.TextState.Font` and `textFragment.TextState.FontSize` before appending. |
 
 These variations let you extend the basic **aspose pdf add text** pattern to meet more complex requirements.
 
 ## Pro tips
 
-* **Coordinate system:** PDF uses a bottom‑left origin. If you’re used to top‑left coordinates (e.g., in HTML), subtract the Y value from the page height.
-* **Performance:** Reuse a single `Document` instance when processing many pages to avoid repeated file I/O.
-* **Safety:** Always work on a copy of the original PDF to preserve the source file.
 
 ## Conclusion
 
