@@ -31,27 +31,56 @@ schemas:
   name: Add transparency to PDF with Aspose.PDF – Complete C# Guide
   steps:
   - name: – Load the source PDF
-    text: '```csharp using Aspose.Pdf; using Aspose.Pdf.Collections; using Aspose.Pdf.Devices;'
+    text: '```csharp
+using Aspose.Pdf;
+using Aspose.Pdf.Devices;
+using Aspose.Pdf.Operators;
+
+// Adjust these paths to point at your actual files
+string inputPath  = "YOUR_DIRECTORY/input.pdf";
+string outputPath = "YOUR_DIRECTORY/output.pdf";
+
+using (var pdfDocument = new Document(inputPath))
+{
+    // The rest of the steps go here
+}
+```'
   - name: – Grab the first page’s resource dictionary
-    text: '```csharp var firstPage = pdfDocument.Pages[1]; // PDF pages are 1‑based
-      var resourcesEditor = new DictionaryEditor(firstPage.Resources); var extGStateDict
-      = resourcesEditor["ExtGState"] .ToCosPdfDictionary(); ```'
+    text: '```csharp
+using Aspose.Pdf.DataEditor;
+var firstPage = pdfDocument.Pages[1];               // PDF pages are 1‑based
+var resourcesEditor = new DictionaryEditor(firstPage.Resources);
+var extGStateDict = resourcesEditor["ExtGState"]
+                    .ToCosPdfDictionary();
+```'
   - name: – Build a new graphics state dictionary
-    text: '```csharp // Create an empty dictionary that will hold our transparency
-      settings var graphicsStateDict = CosPdfDictionary.CreateEmptyDictionary(pdfDocument);'
+    text: '```csharp
+using Aspose.Pdf.DataEditor;
+// Create an empty dictionary that will hold our transparency settings
+var graphicsStateDict = CosPdfDictionary.CreateEmptyDictionary(pdfDocument);
+
+// Define the entries we care about
+var graphicsStateEntries = new[]
+{
+    new KeyValuePair<string, ICosPdfPrimitive>("CA", new CosPdfNumber(1)),    // Stroke opacity (fully opaque)
+    new KeyValuePair<string, ICosPdfPrimitive>("ca", new CosPdfNumber(0.5)), // Fill opacity (50 % transparent)
+    new KeyValuePair<string, ICosPdfPrimitive>("BM", new CosPdfName("Normal")) // Blend mode
+};
+
+foreach (var entry in graphicsStateEntries)
+    graphicsStateDict.Add(entry);
+```'
   - name: – Register the graphics state in the resource dictionary
-    text: '```csharp // "GS0" is an arbitrary name; you can choose any identifier
-      you like extGStateDict.Add("GS0", graphicsStateDict); ```'
+    text: '```csharp
+// "GS0" is an arbitrary name; you can choose any identifier you like
+extGStateDict.Add("GS0", graphicsStateDict);
+```'
   - name: – Apply the graphics state and save
     text: 'At this point the PDF knows about the new graphics state, but you still
-      need to tell the page’s content stream to use it. The simplest way is to prepend
-      a small snippet that sets the state before any drawing commands:'
+need to tell the page’s content stream to use it. The simplest way is to prepend
+a small snippet that sets the state before any drawing commands:'
   type: HowTo
 - questions:
-  - answer: Aspose.PDF automatically creates it when you access `resourcesEditor["ExtGState"]`.
-      If you encounter a `null`, instantiate a new `CosPdfDictionary` and assign it
-      back.
-    question: What if the page has no `ExtGState` dictionary yet?
   - answer: Yes. Define `GS1`, `GS2`, … with distinct `ca`/`CA` values and switch
       between them in the content stream (`/GS1 gs`, `/GS2 gs`).
     question: Can I set different opacities for multiple objects?
@@ -89,7 +118,7 @@ In this tutorial we'll walk through a practical, end‑to‑end solution that **
 - Saving the modified document so the transparency takes effect.
 - Common pitfalls when working with PDF resources and how to avoid them.
 
-*Prerequisites:* .NET 6+ (or .NET Framework 4.6+), a license or evaluation copy of Aspose.PDF, and a basic C# development environment (Visual Studio, Rider, or VS Code). No prior knowledge of PDF internals is required—just follow along.
+No prior knowledge of PDF internals is required—just follow along.
 
 ![Add transparency to PDF example](https://example.com/og-image.png){alt="Screenshot showing a PDF page with semi‑transparent shapes after applying Aspose.PDF code"}
 
@@ -113,8 +142,8 @@ Aspose.PDF abstracts the low‑level PDF structure behind a friendly API, but yo
 
 ```csharp
 using Aspose.Pdf;
-using Aspose.Pdf.Collections;
 using Aspose.Pdf.Devices;
+using Aspose.Pdf.Operators;
 
 // Adjust these paths to point at your actual files
 string inputPath  = "YOUR_DIRECTORY/input.pdf";
@@ -131,6 +160,7 @@ using (var pdfDocument = new Document(inputPath))
 ### Step 2 – Grab the first page’s resource dictionary
 
 ```csharp
+using Aspose.Pdf.DataEditor;
 var firstPage = pdfDocument.Pages[1];               // PDF pages are 1‑based
 var resourcesEditor = new DictionaryEditor(firstPage.Resources);
 var extGStateDict = resourcesEditor["ExtGState"]
@@ -142,6 +172,7 @@ var extGStateDict = resourcesEditor["ExtGState"]
 ### Step 3 – Build a new graphics state dictionary
 
 ```csharp
+using Aspose.Pdf.DataEditor;
 // Create an empty dictionary that will hold our transparency settings
 var graphicsStateDict = CosPdfDictionary.CreateEmptyDictionary(pdfDocument);
 
@@ -158,9 +189,6 @@ foreach (var entry in graphicsStateEntries)
 ```
 
 *Why we add these keys:*  
-- `CA = 1` keeps the outline of shapes solid, which is handy for borders.  
-- `ca = 0.5` makes the interior semi‑transparent, the classic “watermark” effect.  
-- `BM = Normal` is the default blend mode; you can swap it for `Multiply` or `Screen` if you need artistic effects.
 
 ### Step 4 – Register the graphics state in the resource dictionary
 
@@ -176,9 +204,9 @@ extGStateDict.Add("GS0", graphicsStateDict);
 At this point the PDF knows about the new graphics state, but you still need to tell the page’s content stream to use it. The simplest way is to prepend a small snippet that sets the state before any drawing commands:
 
 ```csharp
-// Insert a small content stream that selects our graphics state
-var content = "q\n/GS0 gs\n"; // 'q' saves graphics state, '/GS0 gs' sets it
-firstPage.Contents.Insert(0, new MemoryStream(System.Text.Encoding.ASCII.GetBytes(content)));
+// Insert operators that select our graphics state
+firstPage.Contents.Insert(0, new GSave());          // Save current graphics state
+firstPage.Contents.Insert(1, new GS("GS0"));        // Apply the ExtGState we created
 ```
 
 Now we can safely save the modified file:
@@ -190,9 +218,10 @@ pdfDocument.Save(outputPath);
 **Full Working Example**
 
 ```csharp
+using Aspose.Pdf.DataEditor;
 using Aspose.Pdf;
-using Aspose.Pdf.Collections;
 using Aspose.Pdf.Devices;
+using Aspose.Pdf.Operators;
 using System.Collections.Generic;
 using System.IO;
 
@@ -221,9 +250,9 @@ using (var pdfDocument = new Document(inputPath))
     // Add to ExtGState dictionary
     extGStateDict.Add("GS0", graphicsStateDict);
 
-    // Prepend content that selects the new graphics state
-    var prepend = "q\n/GS0 gs\n";
-    firstPage.Contents.Insert(0, new MemoryStream(System.Text.Encoding.ASCII.GetBytes(prepend)));
+    // Prepend operators that select the new graphics state
+    firstPage.Contents.Insert(0, new GSave());
+    firstPage.Contents.Insert(1, new GS("GS0"));
 
     // Save the result
     pdfDocument.Save(outputPath);
@@ -236,9 +265,6 @@ Open `output.pdf` in any viewer (Adobe Reader, Foxit, etc.). Any shape drawn aft
 
 ## Common Questions & Edge Cases
 
-- **What if the page has no `ExtGState` dictionary yet?**  
-  Aspose.PDF automatically creates it when you access `resourcesEditor["ExtGState"]`. If you encounter a `null`, instantiate a new `CosPdfDictionary` and assign it back.
-
 - **Can I set different opacities for multiple objects?**  
   Yes. Define `GS1`, `GS2`, … with distinct `ca`/`CA` values and switch between them in the content stream (`/GS1 gs`, `/GS2 gs`).
 
@@ -248,11 +274,7 @@ Open `output.pdf` in any viewer (Adobe Reader, Foxit, etc.). Any shape drawn aft
 - **Is the blend mode case‑sensitive?**  
   PDF names are case‑sensitive, so use the exact spelling (`Normal`, `Multiply`, `Screen`, etc.) as defined in the PDF spec.
 
-- **Performance tip:** If you’re processing hundreds of pages, edit the resource dictionary once per document and reuse the same graphics state across pages. It reduces memory churn and keeps the file size smaller.
-
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
