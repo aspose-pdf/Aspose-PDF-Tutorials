@@ -36,7 +36,6 @@ Let’s begin by ensuring your environment is properly configured!
 Before starting, make sure you have:
 
 - **Required Libraries and Dependencies:** Aspose.PDF for .NET must be installed in your project.
-- **Environment Setup Requirements:** Use a compatible version of the .NET framework (typically .NET Core 3.1 or later).
 - **Knowledge Prerequisites:** A basic understanding of C# and familiarity with handling files in .NET are necessary.
 
 ## Setting Up Aspose.PDF for .NET
@@ -80,7 +79,7 @@ Create a new C# project and install the Aspose.PDF package as described above.
 The `PdfFileSecurity` class allows you to manipulate PDF security settings. Here's how to initialize it:
 ```csharp
 // The path to your documents directory
-string dataDir = RunExamples.GetDataDir_AsposePdfFacades_SecuritySignatures();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 // Create a new instance of PdfFileSecurity
 PdfFileSecurity fileSecurity = new PdfFileSecurity();
@@ -152,8 +151,6 @@ Ready to unlock the full potential of your PDF management? Implement this soluti
 4. **How do I handle errors during decryption?**
    - Ensure your passwords are correct and check for file integrity issues.
 
-5. **Is there a limit on the size of PDFs I can decrypt?**
-   - Aspose.PDF supports large files, but performance may vary based on available system resources.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)
