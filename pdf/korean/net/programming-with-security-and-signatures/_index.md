@@ -53,7 +53,6 @@
 | [Aspose.PDF로 PDF 서명 유효성 검사 – 완전한 C# 가이드](./check-pdf-signature-validity-with-aspose-pdf-complete-c-guid/) | Aspose.PDF for .NET을 사용하여 C#에서 PDF 서명의 유효성을 확인하는 방법을 단계별로 안내합니다. |  
 | [Aspose.PDF를 사용한 PDF 서명 검증 – 완전한 C# 가이드](./verify-pdf-signature-with-aspose-pdf-complete-c-guide/) | Aspose.PDF for .NET을 사용하여 C#에서 PDF 서명을 검증하는 방법을 단계별로 안내합니다. |
 | [C#에서 Validator 사용 – 서명 유효성 검사 완전 가이드](./how-to-use-validator-in-c-complete-guide-to-checking-signatu/) | Aspose.PDF for .NET을 사용하여 C#에서 Validator로 디지털 서명의 유효성을 확인하는 방법을 단계별로 안내합니다. |
-| [C#에서 PDF 서명 확인 – 완전 Aspose.PDF 가이드](./verify-pdf-signature-in-c-complete-aspose-pdf-guide/) | Aspose.PDF for .NET을 사용하여 C#에서 PDF 서명을 확인하고 검증하는 방법을 단계별로 안내합니다. |
 | [C#에서 PDF 서명 검색 – 완전 프로그래밍 가이드](./retrieve-pdf-signatures-in-c-complete-programming-guide/) | Aspose.PDF for .NET을 사용하여 C#에서 PDF 서명을 검색하고 검증하는 방법을 단계별로 안내합니다. |
 | [C#에서 PDF 디지털 서명 확인 – 완전 가이드](./how-to-check-pdf-digital-signature-in-c-complete-guide/) | Aspose.PDF for .NET을 사용하여 C#에서 PDF 디지털 서명을 확인하는 방법을 단계별로 자세히 안내합니다. |  
 | [C#에서 PDF 디지털 서명 확인 – PDF 서명 검증](./verify-pdf-digital-signature-in-c-validate-pdf-signature/) | Aspose.PDF for .NET을 사용하여 C#에서 PDF 디지털 서명을 확인하고 검증하는 방법을 단계별로 안내합니다. |  

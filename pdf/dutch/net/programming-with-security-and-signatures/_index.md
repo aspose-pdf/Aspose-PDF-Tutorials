@@ -54,7 +54,6 @@ De tutorial geeft u een gedetailleerd overzicht van methoden en technieken om de
 | [PDF-handtekening geldigheid controleren met Aspose.PDF – Complete C#-gids](./check-pdf-signature-validity-with-aspose-pdf-complete-c-guid/) | Leer hoe u de geldigheid van PDF-handtekeningen verifieert met Aspose.PDF in C# via een stapsgewijze handleiding. |
 | [PDF-handtekening verifiëren met Aspose.PDF – Complete C#-gids](./verify-pdf-signature-with-aspose-pdf-complete-c-guide/) | Leer hoe u digitale handtekeningen in PDF's kunt verifiëren met Aspose.PDF voor .NET in een stapsgewijze C#-gids. |
 | [Validator gebruiken in C# – Complete gids voor het controleren van handtekeninggeldigheid](./how-to-use-validator-in-c-complete-guide-to-checking-signatu/) | Leer hoe u de validator gebruikt in C# om de geldigheid van digitale handtekeningen te controleren met Aspose.PDF voor .NET. |
-| [PDF-handtekening verifiëren in C# – Complete Aspose.PDF-gids](./verify-pdf-signature-in-c-complete-aspose-pdf-guide/) | Leer hoe u PDF-handtekeningen kunt verifiëren met Aspose.PDF voor .NET in C# – een volledige stap‑voor‑stap gids. |
 | [PDF-handtekeningen ophalen in C# – Complete programmeerguid
 
 | [PDF-handtekening valideren in C# – Complete Aspose.Pdf-gids](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) | Leer hoe u PDF-handtekeningen valideert met Aspose.PDF voor .NET in C# via een stapsgewijze gids. |
