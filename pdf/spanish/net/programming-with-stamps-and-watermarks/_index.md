@@ -48,7 +48,6 @@ Los tutoriales de Aspose.PDF "Programación con sellos y marcas de agua" para .N
 | [Cambiar la opacidad del PDF con Aspose.PDF – Guía completa en C#](./change-pdf-opacity-with-aspose-pdf-complete-c-guide/) | Aprenda a modificar la opacidad de un PDF usando Aspose.PDF en C# con esta guía paso a paso. |
 | [Agregar transparencia a PDF con Aspose.PDF – Guía completa en C#](./add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/) | Aprenda a aplicar transparencia a sus documentos PDF usando Aspose.PDF para .NET con esta guía completa en C#. |
 | [Cómo cambiar la opacidad en PDF con Aspose.PDF – Guía completa](./how-to-change-opacity-in-pdf-with-aspose-pdf-complete-guide/) | Aprenda a modificar la opacidad de elementos en un PDF usando Aspose.PDF para .NET con esta guía paso a paso. |
-| [Cambiar la opacidad del PDF con Aspose.Pdf y guardar el archivo](./change-pdf-opacity-with-aspose-pdf-and-save-the-file/) | Aprenda a cambiar la opacidad de un PDF y guardarlo usando Aspose.PDF para .NET con esta guía paso a paso. |
 | [Cómo establecer opciones de numeración Bates en C# – guía completa](./how-to-set-bates-numbering-options-in-c-complete-guide/) | Aprenda a configurar opciones de numeración Bates en PDFs usando Aspose.PDF para .NET con esta guía paso a paso. |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}

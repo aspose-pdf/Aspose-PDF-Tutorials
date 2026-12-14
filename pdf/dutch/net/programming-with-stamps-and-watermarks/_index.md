@@ -48,7 +48,6 @@ De tutorials "Programmeren met stempels en watermerken" van Aspose.PDF voor .NET
 | [Bates toevoegen – Stapsgewijze handleiding voor PDF's](./how-to-add-bates-step-by-step-guide-for-pdfs/) | Leer hoe u Bates‑nummers toevoegt aan PDF‑documenten met Aspose.PDF voor .NET, stap voor stap. |
 | [PDF-opaciteit wijzigen met Aspose.PDF – Complete C#-gids](./change-pdf-opacity-with-aspose-pdf-complete-c-guide/) | Leer hoe u de doorzichtigheid van PDF-pagina's aanpast met Aspose.PDF voor .NET in C# met deze stapsgewijze handleiding. |  
 | [Hoe de doorzichtigheid in PDF te wijzigen met Aspose.PDF – Complete gids](./how-to-change-opacity-in-pdf-with-aspose-pdf-complete-guide/) | Leer hoe u de doorzichtigheid van elementen in een PDF kunt aanpassen met Aspose.PDF voor .NET in .NET in deze stapsgewijze handleiding. |
-| [PDF-opaciteit wijzigen met Aspose.Pdf en bestand opslaan](./change-pdf-opacity-with-aspose-pdf-and-save-the-file/) | Leer hoe u de doorzichtigheid van een PDF aanpast en het bestand opslaat met Aspose.PDF voor .NET. |
 | [Batesnummering toevoegen aan PDF met Aspose – Stapsgewijze handleiding](./how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/) | Leer hoe u Bates-nummering toevoegt aan PDF's met Aspose.PDF voor .NET via een duidelijke stap‑voor‑stap gids. |
 | [Hoe batesnummering opties instellen in C# – volledige gids](./how-to-set-bates-numbering-options-in-c-complete-guide/) |  |
 

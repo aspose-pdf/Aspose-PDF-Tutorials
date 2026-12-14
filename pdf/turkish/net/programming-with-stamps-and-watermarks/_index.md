@@ -67,7 +67,6 @@ Aspose.PDF'nin .NET için "Pullar ve Filigranlarla Programlama" öğreticileri, 
 | [C# ile PDF'e Bates Numaralandırması Ekleme – Tam Kılavuz](./how-to-add-bates-numbering-in-pdf-with-c-complete-guide/) | Aspose.PDF for .NET kullanarak C# ile PDF dosyalarına Bates numaralandırması eklemeyi adım adım öğrenin. |
 | [C# ile PDF Şeffaflığını Değiştir – Tam Aspose Kılavuzu](./change-pdf-opacity-in-c-complete-aspose-guide/) | Aspose.PDF for .NET kullanarak C# ile PDF sayfalarının şeffaflığını nasıl ayarlayacağınızı adım adım öğrenin. |
 | [Aspose.PDF ile PDF Şeffaflığını Değiştir – Tam Kılavuz](./how-to-change-opacity-in-pdf-with-aspose-pdf-complete-guide/) | Aspose.PDF for .NET kullanarak PDF dosyalarınızda opaklık ayarlarını nasıl değiştireceğinizi adım adım öğrenin. |
-| [Aspose.Pdf ile PDF Şeffaflığını Değiştir ve Dosyayı Kaydet](./change-pdf-opacity-with-aspose-pdf-and-save-the-file/) | Aspose.PDF for .NET kullanarak PDF opaklığını değiştirip dosyayı kaydetmeyi adım adım öğrenin. |
 | [Aspose ile PDF'ye Bates Numaralandırması Ekleme – Adım Adım Kılavuz](./how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/) Aspose.PDF for .NET kullanarak PDF dosyalarına Bates numaralandırması eklemeyi adım adım öğrenin. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
