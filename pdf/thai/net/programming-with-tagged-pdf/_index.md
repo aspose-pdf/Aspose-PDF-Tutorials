@@ -51,7 +51,6 @@
 - [สร้าง PDF ที่มีแท็กใน C# – คู่มือเต็มขั้นตอนต่อขั้นตอน](./create-tagged-pdf-in-c-full-step-by-step-guide/) | เรียนรู้วิธีสร้าง PDF ที่มีแท็กใน C# ด้วย Aspose.PDF สำหรับ .NET อย่างละเอียดตามขั้นตอนครบถ้วน  
 - [วิธีทำแท็ก PDF ด้วย Aspose.Pdf – คู่มือการเขียนโปรแกรมเต็มรูปแบบ](./how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/) | เรียนรู้วิธีทำแท็ก PDF อย่างละเอียดด้วย Aspose.Pdf สำหรับ .NET ผ่านคู่มือการเขียนโปรแกรมเต็มรูปแบบ  
 - [สร้างเอกสาร PDF ด้วย C# – กำหนดตำแหน่งข้อความและเพิ่มโครงสร้างต้นไม้](./create-pdf-document-c-position-text-and-add-structural-tree/) | เรียนวิธีกำหนดตำแหน่งข้อความและเพิ่มโครงสร้างต้นไม้ใน PDF ด้วย C# และ Aspose.PDF สำหรับ .NET
-- [วิธีเพิ่มแท็กการเข้าถึงให้ PDF ด้วย Aspose.PDF](./how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/) | เรียนรู้วิธีการเพิ่มแท็กการเข้าถึงให้ไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET อย่างละเอียด
 
 - [วิธีการแท็ก PDF ด้วย Aspose – คู่มือฉบับสมบูรณ์สำหรับแท็กการเข้าถึง PDF](./how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/) | เรียนรู้ขั้นตอนการแท็ก PDF เพื่อเพิ่มการเข้าถึงด้วย Aspose.PDF สำหรับ .NET อย่างละเอียด  
 - [ทำให้ PDF เข้าถึงได้ด้วย Aspose: แทรกย่อหน้าลงใน PDF ทีละขั้นตอน](./make-pdf-accessible-with-aspose-insert-paragraph-pdf-step-by/) | เรียนรู้วิธีแทรกย่อหน้าใน PDF ที่เข้าถึงได้โดยใช้ Aspose.PDF สำหรับ .NET ผ่านขั้นตอนทีละขั้นตอน  

@@ -56,7 +56,6 @@ Aspose.PDF for .NET'in "Etiketli PDF'lerle Programlama" öğreticileri, bu kitap
 | [C# ile Etiketli PDF Oluşturma – Tam Adım Adım Kılavuz](./create-tagged-pdf-in-c-full-step-by-step-guide/) | C# ile Aspose.PDF for .NET kullanarak tam kapsamlı etiketli PDF oluşturma sürecini adım adım izleyin. |
 | [Aspose.Pdf ile PDF'yi Etiketleme – Tam Programlama Kılavuzu](./how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/) | Aspose.Pdf for .NET kullanarak PDF'leri etiketlemeyi adım adım öğrenin. |
 | [Aspose ile Span Elemanı PDF Oluştur – PDF'yi Yükle ve İçeriği Etiketle](./create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/) | Aspose.PDF for .NET kullanarak bir PDF'yi yükleyip span öğesi ekleyerek içeriği etiketlemeyi öğrenin. |
-| [Aspose.PDF kullanarak PDF'ye erişilebilirlik etiketleri ekleme](./how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/) | PDF'ye erişilebilirlik etiketleri ekleyerek erişilebilirliği artırın. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
