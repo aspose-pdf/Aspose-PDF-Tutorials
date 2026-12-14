@@ -33,7 +33,7 @@ Ever wondered **how to verify PDF** signatures programmatically? Maybe you’re 
 
 By the end of this guide you’ll be able to **check PDF signature validity**, handle multiple signatures, and understand what to do when a signature fails. No vague references—just a self‑contained, runnable example you can drop into any C# console app.
 
-> **Pro tip:** If you’re new to Aspose.PDF, make sure you have a recent version (23.x or later) installed via NuGet. The API shown here works with .NET 6+ but also back‑ports to .NET Framework 4.7.2.
+> **Pro tip:** If you’re new to Aspose.PDF, make sure you have a recent version (the latest version) installed via NuGet.
 
 ---
 
@@ -81,21 +81,18 @@ PdfFileSignature pdfSignature = new PdfFileSignature(pdfDocument);
 
 ---
 
-## Step 3 – Configure Verification Options (Digest Algorithm)
+## Step 3 – Configure Verification Options
 
-You can influence how the signature is checked by setting a `VerificationOptions` object. For modern security, we’ll use **SHA‑3‑256**.
+You can influence how the signature is checked by setting a `ValidationOptions` object.
 
 ```csharp
-// Set up verification preferences
-VerificationOptions verificationOptions = new VerificationOptions
-{
-    DigestAlgorithm = DigestHashAlgorithm.Sha3_256
-};
+using Aspose.Pdf.Security;
+
+// Set up verification preferences (default options)
+ValidationOptions validationOptions = new ValidationOptions();
 ```
 
-*Why this matters:* Different PDFs may have been signed with different hash algorithms. Specifying `Sha3_256` ensures we’re aligning with strong, contemporary standards.
-
-> **Note:** If you’re unsure which algorithm was used, you can omit this property—Aspose will attempt to auto‑detect. However, being explicit can improve performance and avoid false negatives.
+*Why this matters:* `ValidationOptions` lets you control aspects such as revocation checking and chain validation.
 
 ---
 
@@ -104,23 +101,34 @@ VerificationOptions verificationOptions = new VerificationOptions
 Most PDFs have a single signature, but some contain several. Let’s verify the one named **“Sig1”**.
 
 ```csharp
-// Verify the signature called "Sig1"
-bool isSignatureValid = pdfSignature.VerifySignature("Sig1", verificationOptions);
+using System.Linq;
+using Aspose.Pdf.Security;
 
-// Output the result
+// Get the signature name object for "Sig1"
+var signatureNames = pdfSignature.GetSignatureNames();
+SignatureName sigName = signatureNames.FirstOrDefault(n => n.Name == "Sig1");
+
+if (sigName == null)
+{
+    Console.WriteLine("Signature 'Sig1' not found.");
+    return;
+}
+
+// Verify the signature using the validation options
+bool isSignatureValid = pdfSignature.VerifySignature(sigName, validationOptions, out ValidationResult validationResult);
 Console.WriteLine($"Signature 'Sig1' valid: {isSignatureValid}");
 ```
 
-*Why this matters:* The `VerifySignature` method returns `true` only when the cryptographic hash matches, the certificate chain is trusted, and the document hasn’t been altered. This is the core of **digital signature verification pdf**.
+This is the core of **digital signature verification pdf**.
 
 ### What If the Signature Name Is Unknown?
 
 If you don’t know the name, you can enumerate all signatures:
 
 ```csharp
-foreach (var sigInfo in pdfSignature.GetSignatureInfo())
+foreach (var sig in pdfSignature.GetSignatureNames())
 {
-    Console.WriteLine($"Found signature: {sigInfo.SignatureName}");
+    Console.WriteLine($"Found signature: {sig.Name}");
 }
 ```
 
@@ -135,14 +143,10 @@ A boolean is handy, but in real‑world apps you often need more context—why a
 ```csharp
 if (!isSignatureValid)
 {
-    // Retrieve detailed verification info
-    var verificationResult = pdfSignature.VerifySignature("Sig1", verificationOptions, out var errors);
-    
-    Console.WriteLine("Verification failed. Errors:");
-    foreach (var err in errors)
-    {
-        Console.WriteLine($"- {err}");
-    }
+    // Detailed information is available in ValidationResult
+    Console.WriteLine("Verification failed.");
+    Console.WriteLine($"Status : {validationResult.Status}");
+    Console.WriteLine($"Message: {validationResult.Message}");
 }
 ```
 
@@ -156,8 +160,10 @@ Putting it all together, here’s a minimal console program you can copy‑paste
 
 ```csharp
 using System;
+using System.Linq;
 using Aspose.Pdf;
 using Aspose.Pdf.Facades;
+using Aspose.Pdf.Security;
 
 namespace PdfSignatureVerification
 {
@@ -172,25 +178,28 @@ namespace PdfSignatureVerification
             // 2️⃣ Prepare the signature helper
             PdfFileSignature pdfSignature = new PdfFileSignature(pdfDocument);
 
-            // 3️⃣ Set verification options (use SHA‑3‑256)
-            VerificationOptions verificationOptions = new VerificationOptions
-            {
-                DigestAlgorithm = DigestHashAlgorithm.Sha3_256
-            };
+            // 3️⃣ Set verification options (default)
+            ValidationOptions validationOptions = new ValidationOptions();
 
-            // 4️⃣ Verify the signature named "Sig1"
-            bool isValid = pdfSignature.VerifySignature("Sig1", verificationOptions);
+            // 4️⃣ Get the signature named "Sig1"
+            var signatureNames = pdfSignature.GetSignatureNames();
+            SignatureName sigName = signatureNames.FirstOrDefault(n => n.Name == "Sig1");
+
+            if (sigName == null)
+            {
+                Console.WriteLine("Signature 'Sig1' not found.");
+                return;
+            }
+
+            // 5️⃣ Verify the signature
+            bool isValid = pdfSignature.VerifySignature(sigName, validationOptions, out ValidationResult validationResult);
             Console.WriteLine($"Signature 'Sig1' valid: {isValid}");
 
-            // 5️⃣ If invalid, show detailed errors
+            // 6️⃣ If invalid, show detailed information
             if (!isValid)
             {
-                var result = pdfSignature.VerifySignature("Sig1", verificationOptions, out var errors);
-                Console.WriteLine("Detailed verification errors:");
-                foreach (var err in errors)
-                {
-                    Console.WriteLine($" • {err}");
-                }
+                Console.WriteLine($"Verification failed. Status: {validationResult.Status}");
+                Console.WriteLine($"Message: {validationResult.Message}");
             }
 
             // Keep console open
@@ -208,7 +217,7 @@ Signature 'Sig1' valid: True
 Press any key to exit...
 ```
 
-If the signature is broken, you’ll see a list of errors such as “Certificate is expired” or “Document has been modified after signing.”
+If the signature is broken, you’ll see the status and message explaining the problem.
 
 ---
 
@@ -216,10 +225,8 @@ If the signature is broken, you’ll see a list of errors such as “Certificate
 
 | Situation | Why It Happens | How to Address |
 |-----------|----------------|----------------|
-| **Multiple signatures** | PDF may contain signatures from different parties. | Loop through `GetSignatureInfo()` and verify each one individually. |
-| **Unknown digest algorithm** | Older PDFs might use MD5 or SHA‑1, which are now discouraged. | Omit `DigestAlgorithm` or set it to the algorithm reported by `SignatureInfo.DigestAlgorithm`. |
-| **Missing trust store** | Validation fails because the root CA isn’t in the local store. | Load a custom `X509Certificate2Collection` and assign it to `verificationOptions.CertificateStore`. |
-| **Timestamp validation** | Some signatures rely on a trusted timestamp server. | Use `verificationOptions.TimeStampServerUrl` if you need to validate timestamps. |
+| **Multiple signatures** | PDF may contain signatures from different parties. | Loop through `GetSignatureNames()` and verify each one individually. |
+| **Timestamp validation** | Some signatures rely on a trusted timestamp server. | Use `validationOptions.ValidationMethod = ValidationMethod.All` to include OCSP and CRL checks. |
 | **Signed PDF is password‑protected** | The document cannot be opened without a password. | Pass the password to the `Document` constructor: `new Document(path, password)`. |
 
 Understanding these scenarios helps you **validate PDF digital signature** reliably, even when the PDF isn’t perfectly clean.
@@ -249,7 +256,7 @@ Each of these builds on the concepts we covered while also sprinkling in seconda
 
 We’ve covered **how to verify PDF** signatures end‑to‑end with Aspose.PDF, from loading the file to interpreting detailed verification errors. You now have a solid, production‑ready pattern for **digital signature verification pdf**, can confidently **check PDF signature validity**, and know how to handle the most common edge cases.  
 
-Give it a try with your own signed documents, experiment with different hash algorithms, and soon you’ll be comfortable automating **validate PDF digital signature** checks across your entire workflow. Happy coding!
+Give it a try with your own signed documents, experiment with different verification options, and soon you’ll be comfortable automating **validate PDF digital signature** checks across your entire workflow. Happy coding!
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
