@@ -1,8 +1,7 @@
 ---
 category: general
 date: 2026-04-06
-description: Learn a step‑by‑step pdf signature extraction tutorial and list pdf signatures
-  using Aspose.PDF. Also discover how to extract signed pdf fields quickly.
+description: Learn a step‑by‑step pdf signature extraction tutorial and list pdf signatures using Aspose.PDF. Also discover how to extract signed pdf fields quickly.
 draft: false
 keywords:
 - pdf signature extraction tutorial
@@ -12,8 +11,7 @@ keywords:
 - digital signature handling
 - .NET PDF processing
 language: en
-og_description: Master a pdf signature extraction tutorial that shows you how to list
-  PDF signatures and extract signed PDF fields using Aspose.PDF in C#.
+og_description: Master a pdf signature extraction tutorial that shows you how to list PDF signatures and extract signed PDF fields using Aspose.PDF in C#.
 og_title: pdf signature extraction tutorial – List PDF Signatures with C#
 tags:
 - PDF
@@ -46,8 +44,8 @@ No external documentation required—everything you need is right here.
 
 Before we dive in, make sure you have:
 
-* .NET 6.0 SDK or later (the code uses `using var` syntax)  
-* Aspose.PDF for .NET 23.9 (or any recent version) installed via NuGet  
+* A .NET development environment (Visual Studio or the `dotnet` CLI).
+* Aspose.PDF for .NET installed via NuGet  
   ```bash
   dotnet add package Aspose.PDF
   ```
@@ -80,16 +78,15 @@ Aspose separates signature handling into the `PdfFileSignature` class. Think of 
 using var signatureFacade = new PdfFileSignature(pdfDocument);
 ```
 
-*Pro tip:*  
-You can also instantiate `PdfFileSignature` directly with a file path (`new PdfFileSignature(pdfPath)`), but passing the already‑loaded `Document` avoids a second file read, which can be a performance win for large PDFs.
+*Pro tip:* `PdfFileSignature` also has a parameterless constructor, but passing the already‑loaded `Document` avoids a second file read.
 
 ## Step 3 – List PDF Signatures
 
-Now we get to the heart of the **list pdf signatures** part. The `GetSignatureNames()` method returns an array of all signature field identifiers present in the document. If the PDF has no signatures, you’ll receive an empty array—perfect for a quick check.
+Now we get to the heart of the **list pdf signatures** part.
 
 ```csharp
 // Retrieve every signature field name
-string[] signatureNames = signatureFacade.GetSignatureNames(); // e.g. ["Signature1","Signature2"]
+IList<SignatureName> signatureNames = signatureFacade.GetSignatureNames(); // e.g. contains SignatureName objects with Name "Signature1", "Signature2"
 ```
 
 ### Display the Results
@@ -97,15 +94,15 @@ string[] signatureNames = signatureFacade.GetSignatureNames(); // e.g. ["Signatu
 Let’s print each name to the console so you can see what the PDF contains.
 
 ```csharp
-if (signatureNames.Length == 0)
+if (signatureNames.Count == 0)
 {
     Console.WriteLine("No signature fields were found in the document.");
 }
 else
 {
-    foreach (var name in signatureNames)
+    foreach (var sig in signatureNames)
     {
-        Console.WriteLine($"Signature field: {name}");
+        Console.WriteLine($"Signature field: {sig.Name}");
     }
 }
 ```
@@ -121,20 +118,27 @@ If the PDF is unsigned, you’ll see the friendly message from the `if` block.
 
 ## Step 4 – (Optional) Extract Signed PDF Fields Details
 
-The primary goal was to **list pdf signatures**, but many developers also want to know *who* signed and *when*. Aspose lets you pull that information with `GetSignatureInfo()`.
+The primary goal was to **list pdf signatures**, but many developers also want to know *who* signed and *when*. Aspose provides individual methods such as `GetSignerName`, `GetDateTime`, `GetReason`, `GetLocation`, and `GetContactInfo` to retrieve this metadata for each signature.
 
 ```csharp
-foreach (var name in signatureNames)
+foreach (var sig in signatureNames)
 {
-    var info = signatureFacade.GetSignatureInfo(name);
-    Console.WriteLine($"--- Details for {name} ---");
-    Console.WriteLine($"  Signer: {info.SignerName}");
-    Console.WriteLine($"  Signing Time: {info.SigningTime}");
-    Console.WriteLine($"  Reason: {info.Reason}");
+    string signer      = signatureFacade.GetSignerName(sig);
+    DateTime signTime  = signatureFacade.GetDateTime(sig);
+    string reason      = signatureFacade.GetReason(sig);
+    string location    = signatureFacade.GetLocation(sig);
+    string contactInfo = signatureFacade.GetContactInfo(sig);
+
+    Console.WriteLine($"--- Details for {sig.Name} ---");
+    Console.WriteLine($"  Signer       : {signer}");
+    Console.WriteLine($"  Signing Time : {signTime}");
+    Console.WriteLine($"  Reason       : {reason}");
+    Console.WriteLine($"  Location     : {location}");
+    Console.WriteLine($"  Contact Info : {contactInfo}");
 }
 ```
 
-> **Note:** Not every PDF stores all these properties; missing data will appear as empty strings. That’s why we check `signatureNames.Length` first—to avoid null reference surprises.
+> **Note:** That’s why we check `signatureNames.Count` first—to avoid null‑reference surprises.
 
 ## Full Working Example
 
@@ -143,6 +147,7 @@ Below is the complete program you can copy‑paste into `Program.cs`. It compile
 ```csharp
 // Program.cs
 using System;
+using System.Collections.Generic;
 using Aspose.Pdf;
 using Aspose.Pdf.Facades;
 
@@ -164,31 +169,38 @@ class Program
         // -------------------------------------------------
         // Step 3: Retrieve and list all signature fields
         // -------------------------------------------------
-        string[] signatureNames = signatureFacade.GetSignatureNames();
+        IList<SignatureName> signatureNames = signatureFacade.GetSignatureNames();
 
-        if (signatureNames.Length == 0)
+        if (signatureNames.Count == 0)
         {
             Console.WriteLine("No signature fields were found in the document.");
             return;
         }
 
         Console.WriteLine("Found the following signature fields:");
-        foreach (var name in signatureNames)
+        foreach (var sig in signatureNames)
         {
-            Console.WriteLine($"- {name}");
+            Console.WriteLine($"- {sig.Name}");
         }
 
         // -------------------------------------------------
         // Step 4: (Optional) Extract detailed info per signature
         // -------------------------------------------------
         Console.WriteLine("\nDetailed signature info:");
-        foreach (var name in signatureNames)
+        foreach (var sig in signatureNames)
         {
-            var info = signatureFacade.GetSignatureInfo(name);
-            Console.WriteLine($"\n--- {name} ---");
-            Console.WriteLine($"Signer       : {info.SignerName}");
-            Console.WriteLine($"Signing Time : {info.SigningTime}");
-            Console.WriteLine($"Reason       : {info.Reason}");
+            string signer      = signatureFacade.GetSignerName(sig);
+            DateTime signTime  = signatureFacade.GetDateTime(sig);
+            string reason      = signatureFacade.GetReason(sig);
+            string location    = signatureFacade.GetLocation(sig);
+            string contactInfo = signatureFacade.GetContactInfo(sig);
+
+            Console.WriteLine($"\n--- {sig.Name} ---");
+            Console.WriteLine($"Signer       : {signer}");
+            Console.WriteLine($"Signing Time : {signTime}");
+            Console.WriteLine($"Reason       : {reason}");
+            Console.WriteLine($"Location     : {location}");
+            Console.WriteLine($"Contact Info : {contactInfo}");
         }
     }
 }
@@ -200,17 +212,13 @@ Run it with `dotnet run`. If everything is set up correctly you’ll see the lis
 
 | Question | Answer |
 |----------|--------|
-| **What if the PDF is password‑protected?** | Pass the password to `PdfFileSignature` via `signatureFacade.BindPdf(pdfDocument, "password")` before calling `GetSignatureNames()`. |
-| **Can I filter only digital signatures (ignore visual stamps)?** | The method returns *signature fields*; visual stamps that aren’t signature fields won’t appear. If you need to differentiate, inspect `SignatureInfo.SignatureType`. |
-| **Is there a limit to the number of signatures?** | No practical limit—Aspose reads the PDF’s signature dictionary, which can hold many entries. Memory usage grows linearly with the number of fields. |
-| **How do I handle a PDF with no signatures gracefully?** | The `if (signatureNames.Length == 0)` guard shown above prints a friendly message and exits without throwing. |
+| **What if the PDF is password‑protected?** | Load the PDF with its password when creating the `Document`, e.g., `new Document(pdfPath, "password")`, then create the `PdfFileSignature` from that document. |
+| **How do I handle a PDF with no signatures gracefully?** | The `if (signatureNames.Count == 0)` guard shown above prints a friendly message and exits without throwing. |
 
 ## Pro Tips for Production Code
 
 1. **Wrap calls in try‑catch** – PDF parsing can throw `PdfException`. Logging the stack trace helps when a client sends a corrupted file.  
-2. **Validate the signer’s certificate** – `SignatureInfo.Certificate` gives you the X.509 certificate; you can verify its chain against a trusted root store.  
-3. **Cache the Document** – If you need to inspect the same file repeatedly (e.g., batch processing), keep the `Document` instance alive for the duration of the batch to avoid repeated I/O.  
-4. **Avoid hard‑coded paths** – Use `Path.Combine` and configuration settings so your code works across environments.
+3. **Avoid hard‑coded paths** – Use `Path.Combine` and configuration settings so your code works across environments.
 
 ## Conclusion
 
