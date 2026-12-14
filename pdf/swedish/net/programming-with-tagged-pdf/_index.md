@@ -54,7 +54,6 @@ Aspose.PDF för .NET:s handledningar "Programmering med taggade PDF-filer" guida
 | [Hur man lägger till tillgänglighetstaggar i PDF med Aspose.PDF](./how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/) | Lär dig hur du lägger till tillgänglighetstaggar i PDF-filer med Aspose.PDF för .NET i en steg‑för‑steg‑guide. |  
 
 | [Skapa taggad PDF i C# – Steg‑för‑steg‑guide](./create-tagged-pdf-in-c-step-by-step-guide/) | Lär dig hur du skapar en taggad PDF i C# med en detaljerad steg‑för‑steg‑guide. |  
-| [Gör PDF tillgänglig med Aspose: Infoga stycke PDF steg‑för‑steg](./make-pdf-accessible-with-aspose-insert-paragraph-pdf-step-by/) | Lär dig hur du gör en PDF tillgänglig genom att infoga ett stycke med Aspose.PDF för .NET i denna steg‑för‑steg‑guide. |  
 | [Hur man taggar PDF med Aspose – Komplett guide till PDF-tillgänglighetstaggar](./how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/) | Lär dig hur du taggar PDF-filer med Aspose för att förbättra tillgängligheten enligt PDF/UA-standarden. |  
 | [Skapa taggad PDF i C# – Lägg till rubrik och tillgänglig text](./create-tagged-pdf-in-c-add-heading-accessible-text/) | Lär dig hur du skapar en taggad PDF i C# med rubrik och tillgänglig text för förbättrad PDF/UA‑kompatibilitet. |  
 

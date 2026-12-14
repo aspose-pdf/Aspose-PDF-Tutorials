@@ -26,7 +26,6 @@ Aspose.PDF for .NET 的“使用标签 PDF 进行编程”教程将指导您如�
 | [创建注释结构元素](./create-note-structure-element/) 通过这个详细的分步教程学习如何使用 Aspose.PDF for .NET 在 PDF 中创建注释结构元素。|  
 | [创建带标记图像的 PDF](./create-pdf-with-tagged-image/) | 学习如何使用 Aspose.PDF for .NET 创建带图片的带标签 PDF。按照我们的分步指南，创建易于访问且专业的文档。|  
 | [创建带有标记文本的 PDF](./create-pdf-with-tagged-text/) | 在本全面的分步教程中了解如何使用 Aspose.PDF for .NET 创建具有可访问内容的标记 PDF。|  
-| [使用 Aspose 让 PDF 可访问：插入段落的逐步指南](./make-pdf-accessible-with-aspose-insert-paragraph-pdf-step-by/) 通过本分步教程，了解如何使用 Aspose.PDF for .NET 在 PDF 中插入段落，提升文档的可访问性。|  
 | [创建结构元素](./create-structure-elements/) 学习如何使用 Aspose.PDF for .NET 在 PDF 中创建结构元素。增强 PDF 可访问性和组织性的分步指南。|  
 | [创建结构元素树](./create-structure-elements-tree/) 了解如何使用 Aspose.PDF for .NET 在 PDF 文档中创建结构元素树。请遵循本分步指南。|  
 | [创建表元素](./create-table-element/) 使用 Aspose.PDF for .NET 创建数组元素的分步指南。轻松生成带有表格的动态 PDF。|  

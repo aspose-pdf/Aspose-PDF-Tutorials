@@ -63,5 +63,4 @@ Výukové programy „Programování s tagovanými PDF“ v knihovně Aspose.PDF
 
 {{< blocks/products/products-backtop-button >}}
 | [Jak označit PDF pomocí Aspose – Kompletní průvodce tagy přístupnosti PDF](./how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/) | Kompletní průvodce, jak pomocí Aspose.PDF pro .NET označit PDF soubory tagy pro zajištění přístupnosti. |  
-| [Zpřístupněte PDF pomocí Aspose: Vložení odstavce PDF krok za krokem](./make-pdf-accessible-with-aspose-insert-paragraph-pdf-step-by/) | Naučte se, jak pomocí Aspose.PDF pro .NET vložit odstavce do PDF a zlepšit přístupnost dokumentu. |  
 | [Vytvořit tagovaný PDF v C# – Přidat nadpis a přístupný text](./create-tagged-pdf-in-c-add-heading-accessible-text/) | Naučte se vytvořit tagovaný PDF v C# s nadpisem a přístupným textem pomocí Aspose.PDF pro .NET. |  
