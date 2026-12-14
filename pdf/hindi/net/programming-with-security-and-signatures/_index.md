@@ -99,7 +99,6 @@
 | [C# में PDF हस्ताक्षर सत्यापित करें – चरण‑दर‑शरण गाइड](./verify-pdf-signature-in-c-step-by-step-guide/) | .NET के लिए Aspose.PDF का उपयोग करके C# में PDF हस्ताक्षर कैसे सत्यापित करें, सीखें। |  
 | [Aspose.Pdf के साथ PDF हस्ताक्षर सत्यापित करें – चरण‑दर‑शरण गाइड](./verify-pdf-signature-with-aspose-pdf-step-by-step-guide/) | .NET के लिए Aspose.PDF का उपयोग करके PDF हस्ताक्षर कैसे सत्यापित करें, इस चरण‑दर‑शरण मार्गदर्शिका में सीखें। |  
 | [PDF कैसे सत्यापित करें – डिजिटल हस्ताक्षर के लिए पूर्ण C# गाइड](./how-to-verify-pdf-complete-c-guide-for-digital-signatures/) | .NET के लिए Aspose.PDF का उपयोग करके PDF हस्ताक्षर सत्यापन की पूरी प्रक्रिया सीखें। |
-| [Aspose.PDF के साथ C# में PDF हस्ताक्षर कैसे सत्यापित करें](./how-to-validate-pdf-signatures-with-aspose-pdf-in-c/) | .NET के लिए Aspose.PDF का उपयोग करके C# में PDF हस्ताक्षर की वैधता कैसे जांचें, इस चरण‑दर‑शरण गाइड में सीखें। |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
