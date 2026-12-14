@@ -53,7 +53,6 @@ Bu eğitimler ayrıca anlamanızı ve öğrenmenizi kolaylaştırmak için ayrı
 | [C# ile Aspose.Pdf Kullanarak Çok Sayfalı Form Oluşturma – Adım Adım Kılavuz](./create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/) | Aspose.PDF for .NET kullanarak C# dilinde çok sayfalı PDF formları oluşturmayı adım adım öğrenin. |
 | [PDF Formuna Metin Kutusu Ekle – Tam C# Rehberi](./add-text-box-to-pdf-form-complete-c-guide/) | Aspose.PDF for .NET kullanarak PDF formlarına metin kutusu eklemeyi adım adım öğrenin. |
 | [C# ile PDF'ye FDF İçe Aktarma – Tam Adım Adım Kılavuz](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) | Aspose.PDF for .NET kullanarak C# ile FDF dosyasını PDF'ye nasıl aktaracağınızı adım adım öğrenin. |  
-| [Aspose.PDF ile PDF Belgesini Kaydet – tam rehber](./save-pdf-document-with-aspose-pdf-complete-guide/) | Aspose.PDF for .NET kullanarak PDF belgelerini kaydetmenin tüm adımlarını öğrenin. |  
 
 | [Aspose ile PDF Oluşturma – Koleksiyona Alan Ekle](./how-to-create-pdf-with-aspose-add-field-to-collection/) | Aspose.PDF for .NET kullanarak bir PDF koleksiyonuna yeni bir alan eklemeyi adım adım öğrenin. |  
 
