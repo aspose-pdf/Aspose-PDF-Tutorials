@@ -35,7 +35,7 @@ To begin extracting text from PDFs, ensure you have:
 
 ### Required Libraries, Versions, and Dependencies
 - **Aspose.PDF for .NET**: Ensure your project includes Aspose.PDF as it is central to our implementation.
-- **.NET Framework/SDK**: Verify compatibility with your development environment.
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 
 ### Environment Setup Requirements
 - A supported IDE like Visual Studio or a compatible editor.
@@ -89,7 +89,7 @@ Begin by initializing a `PdfExtractor` instance and binding your target PDF to i
 
 ```csharp
 // The path to the documents directory.
-string dataDir = RunExamples.GetDataDir_AsposePdfFacades_Text();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 // Open input PDF
 PdfExtractor pdfExtractor = new PdfExtractor();
@@ -121,10 +121,8 @@ while (pdfExtractor.HasNextPageText())
 }
 ```
 #### Explanation
-- **`ExtractText()`**: Initiates the extraction process for all pages.
 - **`HasNextPageText()`**: Checks if more pages are available for processing.
 - **`GetNextPageText(MemoryStream)`**: Extracts text from the next page into a `MemoryStream`.
-- **Unicode Encoding**: Ensures accurate reading of extracted text, particularly important for special characters.
 
 ### Troubleshooting Tips
 - Ensure your PDF files have accessible text layers and are not image-based.
@@ -163,8 +161,6 @@ Ready to take it further? Implement these techniques in your next project and se
    - Verify that the page contains actual text and not just images or scanned content.
 3. **How can I optimize performance when processing large PDFs?**
    - Consider breaking down the document into smaller parts, optimizing memory usage, and utilizing asynchronous methods where applicable.
-4. **Is Aspose.PDF .NET suitable for high-volume data extraction tasks?**
-   - Absolutely! It's designed to handle extensive operations with efficiency and scalability.
 5. **Where can I find additional resources or support if needed?**
    - Visit the [Aspose Documentation](https://reference.aspose.com/pdf/net/) and the [Support Forum](https://forum.aspose.com/c/pdf/10) for guidance and community assistance.
 
