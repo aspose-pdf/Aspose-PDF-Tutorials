@@ -55,8 +55,8 @@ At the top of your program file, you’ll want to import the relevant namespaces
 using System.IO;
 using Aspose.Pdf;
 using Aspose.Pdf.Text;
+using Aspose.Pdf.Drawing;
 using System;
-using Aspose.Pdf.Facades;
 ```
 
 This makes it easier to access classes and methods within the Aspose.PDF library for your tasks.
@@ -94,14 +94,14 @@ The regular expression `@"[\S]+"` is designed to match any non-whitespace string
 
 ## Step 4: Configure Text Search Options
 
-Next, you should set up the text search options:
+Next, you should set up the text search options to enable regular‑expression searching:
 
 ```csharp
 TextSearchOptions textSearchOptions = new TextSearchOptions(true);
 textAbsorber.TextSearchOptions = textSearchOptions;
 ```
 
-Here, the `true` parameter means that the search will be case-sensitive. You can set it to `false` if you want a case-insensitive search.
+The `true` parameter indicates that a regular expression will be used for the search.
 
 ## Step 5: Accept the Text Absorber in the Document
 
@@ -113,53 +113,59 @@ document.Pages.Accept(textAbsorber);
 
 This method examines each page in your PDF to find text fragments that match the specified pattern.
 
-## Step 6: Create a PdfContentEditor
+## Step 6: Loop Through Found Text Fragments and Draw Rectangles
 
-To draw shapes on the document, you will need the `PdfContentEditor`:
-
-```csharp
-var editor = new PdfContentEditor(document);
-```
-
-This editor allows you to manipulate and edit the PDF content easily.
-
-## Step 7: Loop Through Found Text Fragments
-
-Now, you’ll want to loop through the found text fragments to draw rectangles around them:
+Now, you’ll want to loop through the found text fragments and draw rectangles around them using the drawing API:
 
 ```csharp
 foreach (TextFragment textFragment in textAbsorber.TextFragments)
 {
     foreach (TextSegment textSegment in textFragment.Segments)
     {
-        DrawBox(editor, textFragment.Page.Number, textSegment, System.Drawing.Color.Red);
+        DrawBox(document, textFragment.Page.Number, textSegment);
     }
 }
 ```
 
-This loop iterates over each text fragment and their segments, calling a `DrawBox` method for rectangle drawing.
+## Step 7: Define the DrawBox Method
 
-## Step 8: Define the DrawBox Method
-
-You need to define the `DrawBox` method, which will handle the rectangle drawing logic. Here’s a simple implementation:
+You need to define the `DrawBox` method, which will handle the rectangle drawing logic. Here’s an implementation that uses `Graph` and `Drawing.Rectangle`:
 
 ```csharp
-private static void DrawBox(PdfContentEditor editor, int pageNumber, TextSegment textSegment, System.Drawing.Color color)
+private static void DrawBox(Document doc, int pageNumber, TextSegment textSegment)
 {
-    // Calculate the rectangle dimensions based on the text segment
-    float x = textSegment.Rectangle.LLX;
-    float y = textSegment.Rectangle.LLY;
-    float width = textSegment.Rectangle.Width;
-    float height = textSegment.Rectangle.Height;
+    // Get the page to draw on
+    Page page = doc.Pages[pageNumber];
 
-    // Draw a rectangle using the calculated values
-    editor.DrawRectangle(pageNumber, x, y, width, height, color, 1);
+    // Calculate the rectangle dimensions based on the text segment
+    float x = (float)textSegment.Rectangle.LLX;
+    float y = (float)textSegment.Rectangle.LLY;
+    float width = (float)textSegment.Rectangle.Width;
+    float height = (float)textSegment.Rectangle.Height;
+
+    // Create a graph that covers the whole page
+    var graph = new Graph(page.PageInfo.Width, page.PageInfo.Height);
+
+    // Create a rectangle shape
+    var rect = new Aspose.Pdf.Drawing.Rectangle(x, y, width, height)
+    {
+        GraphInfo = new GraphInfo
+        {
+            Color = Aspose.Pdf.Color.Red,      // Stroke color
+            LineWidth = 1f,                    // Stroke thickness
+            FillColor = Aspose.Pdf.Color.Transparent // No fill
+        }
+    };
+
+    // Add the rectangle to the graph and the graph to the page
+    graph.Shapes.Add(rect);
+    page.Paragraphs.Add(graph);
 }
 ```
 
-This method determines the position and size of the rectangle based on the segment’s bounding rectangle and uses the editor to draw it.
+This method determines the position and size of the rectangle based on the segment’s bounding rectangle and uses the drawing API to render it on the page.
 
-## Step 9: Save the Modified Document
+## Step 8: Save the Modified Document
 
 After drawing the rectangles around the found text, you can save the modified document:
 
@@ -170,7 +176,7 @@ document.Save(dataDir);
 
 Make sure your new file is saved with a distinct name to avoid overwriting your original document.
 
-## Step 10: Confirmation Message
+## Step 9: Confirmation Message
 
 Finally, print a confirmation message to the console to let you know that the operation was successful:
 
