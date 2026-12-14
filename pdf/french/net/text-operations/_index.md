@@ -71,8 +71,6 @@ Apprenez à extraire du texte de PDF avec Aspose.PDF pour .NET grâce à ce guid
 ### [Extraire du texte de pages spécifiques dans des fichiers PDF à l'aide d'Aspose.PDF .NET : un guide complet](./extract-text-aspose-pdf-net-specific-pages/)
 Apprenez à extraire efficacement du texte de pages spécifiques d'un PDF avec Aspose.PDF .NET. Suivez ce guide détaillé pour obtenir des conseils de configuration, de mise en œuvre et d'optimisation.
 
-### [Extraire du texte des annotations de tampons à l'aide d'Aspose.PDF .NET : Guide complet pour les développeurs C#](./extract-text-aspose-pdf-net-stamp-annotations/)
-Apprenez à extraire efficacement du texte des annotations de tampons dans des documents PDF avec Aspose.PDF pour .NET. Ce tutoriel couvre la configuration, la mise en œuvre et les applications pratiques.
 
 ### [Extraction de texte à partir de colonnes PDF avec Aspose.PDF pour .NET : guide complet](./pdf-column-text-extraction-aspose-dotnet/)
 Découvrez comment extraire efficacement du texte de PDF multicolonnes dans vos applications .NET avec Aspose.PDF. Suivez ce guide complet pour configurer, implémenter et optimiser l'extraction de texte en colonnes.

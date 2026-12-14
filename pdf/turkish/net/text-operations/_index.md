@@ -71,8 +71,6 @@ Bu kapsamlı kılavuzla Aspose.PDF for .NET kullanarak PDF'lerden metin çıkarm
 ### [Aspose.PDF .NET Kullanarak PDF'lerdeki Belirli Sayfalardan Metin Çıkarma: Kapsamlı Bir Kılavuz](./extract-text-aspose-pdf-net-specific-pages/)
 Aspose.PDF .NET kullanarak bir PDF'in belirli sayfalarından metni nasıl verimli bir şekilde çıkaracağınızı öğrenin. Kurulum, uygulama ve optimizasyon ipuçları için bu ayrıntılı kılavuzu izleyin.
 
-### [Aspose.PDF .NET Kullanarak Damga Açıklamalarından Metin Çıkarma: C# Geliştiricileri İçin Kapsamlı Bir Kılavuz](./extract-text-aspose-pdf-net-stamp-annotations/)
-Aspose.PDF for .NET kullanarak PDF belgelerindeki damga açıklamalarından metni etkili bir şekilde nasıl çıkaracağınızı öğrenin. Bu eğitim, kurulum, uygulama ve pratik uygulamaları kapsar.
 
 ### [.NET için Aspose.PDF'yi kullanarak PDF Sütunlarından Metin Çıkarma: Kapsamlı Bir Kılavuz](./pdf-column-text-extraction-aspose-dotnet/)
 Aspose.PDF ile .NET uygulamalarınızda çok sütunlu PDF'lerden metni nasıl verimli bir şekilde çıkaracağınızı öğrenin. Sütun metin çıkarmayı kurmak, uygulamak ve optimize etmek için bu kapsamlı kılavuzu izleyin.

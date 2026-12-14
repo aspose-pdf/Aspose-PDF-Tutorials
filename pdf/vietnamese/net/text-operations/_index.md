@@ -71,8 +71,6 @@ Tìm hiểu cách trích xuất văn bản từ PDF bằng Aspose.PDF cho .NET v
 ### [Trích xuất văn bản từ các trang cụ thể trong PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện](./extract-text-aspose-pdf-net-specific-pages/)
 Tìm hiểu cách trích xuất văn bản hiệu quả từ các trang cụ thể của PDF bằng Aspose.PDF .NET. Làm theo hướng dẫn chi tiết này để biết mẹo thiết lập, triển khai và tối ưu hóa.
 
-### [Trích xuất văn bản từ PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện cho nhà phát triển C#](./extract-text-aspose-pdf-net-stamp-annotations/)
-Tìm hiểu cách trích xuất văn bản hiệu quả từ chú thích tem trong tài liệu PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế.
 
 ### [Trích xuất văn bản từ các cột PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện](./pdf-column-text-extraction-aspose-dotnet/)
 Tìm hiểu cách trích xuất văn bản hiệu quả từ các tệp PDF nhiều cột trong các ứng dụng .NET của bạn bằng Aspose.PDF. Thực hiện theo hướng dẫn toàn diện này để thiết lập, triển khai và tối ưu hóa trích xuất văn bản cột.

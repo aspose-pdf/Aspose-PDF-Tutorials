@@ -74,8 +74,6 @@ Aspose.PDF Net 程式碼教學
 ### [使用 Aspose.PDF .NET 從 PDF 中的特定頁面提取文字：綜合指南](./extract-text-aspose-pdf-net-specific-pages/)
 了解如何使用 Aspose.PDF .NET 從 PDF 的特定頁面有效地提取文字。請按照此詳細指南取得設定、實施和優化技巧。
 
-### [使用 Aspose.PDF .NET 從 Stamp 註解中擷取文字：面向 C# 開發人員的綜合指南](./extract-text-aspose-pdf-net-stamp-annotations/)
-了解如何使用 Aspose.PDF for .NET 從 PDF 文件中的印章註釋中有效地提取文字。本教程涵蓋設定、實作和實際應用。
 
 ### [使用 Aspose.PDF for .NET 從 PDF 列中擷取文字：綜合指南](./pdf-column-text-extraction-aspose-dotnet/)
 了解如何使用 Aspose.PDF 從 .NET 應用程式中的多列 PDF 中高效提取文字。請依照本綜合指南來設定、實作和最佳化列文字擷取。

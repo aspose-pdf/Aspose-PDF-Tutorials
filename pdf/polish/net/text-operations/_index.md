@@ -71,8 +71,6 @@ Dowiedz się, jak wyodrębnić tekst z plików PDF za pomocą Aspose.PDF dla .NE
 ### [Wyodrębnij tekst z określonych stron w plikach PDF za pomocą Aspose.PDF .NET: kompleksowy przewodnik](./extract-text-aspose-pdf-net-specific-pages/)
 Dowiedz się, jak wydajnie wyodrębniać tekst z określonych stron pliku PDF za pomocą Aspose.PDF .NET. Postępuj zgodnie z tym szczegółowym przewodnikiem, aby uzyskać wskazówki dotyczące konfiguracji, implementacji i optymalizacji.
 
-### [Wyodrębnij tekst z adnotacji stempli za pomocą Aspose.PDF .NET: kompleksowy przewodnik dla programistów C#](./extract-text-aspose-pdf-net-stamp-annotations/)
-Dowiedz się, jak wydajnie wyodrębniać tekst z adnotacji stempli w dokumentach PDF przy użyciu Aspose.PDF dla .NET. Ten samouczek obejmuje konfigurację, implementację i praktyczne zastosowania.
 
 ### [Wyodrębnianie tekstu z kolumn PDF przy użyciu Aspose.PDF dla .NET: kompleksowy przewodnik](./pdf-column-text-extraction-aspose-dotnet/)
 Dowiedz się, jak wydajnie wyodrębniać tekst z wielokolumnowych plików PDF w aplikacjach .NET za pomocą Aspose.PDF. Postępuj zgodnie z tym kompleksowym przewodnikiem, aby skonfigurować, wdrożyć i zoptymalizować wyodrębnianie tekstu kolumnowego.

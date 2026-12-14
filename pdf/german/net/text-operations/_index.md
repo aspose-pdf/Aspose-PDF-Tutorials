@@ -74,8 +74,6 @@ Erfahren Sie in diesem umfassenden Handbuch, wie Sie mit Aspose.PDF für .NET Te
 ### [Extrahieren Sie Text aus bestimmten Seiten in PDFs mit Aspose.PDF .NET: Ein umfassender Leitfaden](./extract-text-aspose-pdf-net-specific-pages/)
 Erfahren Sie, wie Sie mit Aspose.PDF .NET effizient Text aus bestimmten Seiten einer PDF-Datei extrahieren. Folgen Sie dieser ausführlichen Anleitung für Einrichtung, Implementierung und Optimierung.
 
-### [Text aus Stempelanmerkungen mit Aspose.PDF .NET extrahieren: Ein umfassender Leitfaden für C#-Entwickler](./extract-text-aspose-pdf-net-stamp-annotations/)
-Erfahren Sie, wie Sie mit Aspose.PDF für .NET effizient Text aus Stempelanmerkungen in PDF-Dokumenten extrahieren. Dieses Tutorial behandelt Einrichtung, Implementierung und praktische Anwendungen.
 
 ### [Extrahieren von Text aus PDF-Spalten mit Aspose.PDF für .NET: Ein umfassender Leitfaden](./pdf-column-text-extraction-aspose-dotnet/)
 Erfahren Sie, wie Sie mit Aspose.PDF effizient Text aus mehrspaltigen PDFs in Ihren .NET-Anwendungen extrahieren. Folgen Sie dieser umfassenden Anleitung, um die Spaltentextextraktion einzurichten, zu implementieren und zu optimieren.

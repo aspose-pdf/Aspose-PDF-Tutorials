@@ -71,8 +71,6 @@ Leer hoe u tekst uit PDF's kunt extraheren met Aspose.PDF voor .NET met deze uit
 ### [Tekst uit specifieke pagina's in PDF's extraheren met Aspose.PDF .NET: een uitgebreide handleiding](./extract-text-aspose-pdf-net-specific-pages/)
 Leer hoe u efficiënt tekst uit specifieke pagina's van een PDF kunt extraheren met Aspose.PDF .NET. Volg deze gedetailleerde handleiding voor tips over installatie, implementatie en optimalisatie.
 
-### [Tekst uit stempelannotaties extraheren met Aspose.PDF .NET: een uitgebreide handleiding voor C#-ontwikkelaars](./extract-text-aspose-pdf-net-stamp-annotations/)
-Leer hoe u efficiënt tekst uit stempelannotaties in PDF-documenten kunt extraheren met Aspose.PDF voor .NET. Deze tutorial behandelt de installatie, implementatie en praktische toepassingen.
 
 ### [Tekst uit PDF-kolommen extraheren met Aspose.PDF voor .NET: een uitgebreide handleiding](./pdf-column-text-extraction-aspose-dotnet/)
 Leer hoe u efficiënt tekst uit PDF's met meerdere kolommen in uw .NET-toepassingen kunt extraheren met Aspose.PDF. Volg deze uitgebreide handleiding om de extractie van kolomtekst in te stellen, te implementeren en te optimaliseren.

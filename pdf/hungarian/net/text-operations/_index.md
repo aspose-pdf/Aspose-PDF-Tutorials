@@ -71,8 +71,6 @@ Tanulja meg, hogyan kinyerhet szöveget PDF-ekből az Aspose.PDF for .NET segít
 ### [Szöveg kinyerése PDF-ek adott oldalairól az Aspose.PDF .NET használatával: Átfogó útmutató](./extract-text-aspose-pdf-net-specific-pages/)
 Ismerje meg, hogyan kinyerhet hatékonyan szöveget egy PDF adott oldalairól az Aspose.PDF .NET használatával. Kövesse ezt a részletes útmutatót a beállítási, megvalósítási és optimalizálási tippekért.
 
-### [Szöveg kinyerése bélyegzőjegyzetekből az Aspose.PDF .NET használatával: Átfogó útmutató C# fejlesztőknek](./extract-text-aspose-pdf-net-stamp-annotations/)
-Ismerje meg, hogyan lehet hatékonyan kinyerni szöveget a PDF dokumentumokban található bélyegzőjegyzetekből az Aspose.PDF for .NET segítségével. Ez az oktatóanyag a beállítást, a megvalósítást és a gyakorlati alkalmazásokat ismerteti.
 
 ### [Szöveg kinyerése PDF oszlopokból az Aspose.PDF for .NET használatával: Átfogó útmutató](./pdf-column-text-extraction-aspose-dotnet/)
 Ismerje meg, hogyan kinyerhet hatékonyan szöveget többoszlopos PDF-ekből .NET alkalmazásaiban az Aspose.PDF segítségével. Kövesse ezt az átfogó útmutatót az oszlopok szövegének kinyerésének beállításához, megvalósításához és optimalizálásához.

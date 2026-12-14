@@ -71,8 +71,6 @@ Aspose.PDF for .NET を使用して、PDF ドキュメントから段落を効�
 ### [Aspose.PDF .NET を使用して PDF の特定のページからテキストを抽出する: 包括的なガイド](./extract-text-aspose-pdf-net-specific-pages/)
 Aspose.PDF .NET を使用して、PDF の特定のページから効率的にテキストを抽出する方法を学びましょう。セットアップ、実装、最適化のヒントについては、この詳細なガイドをご覧ください。
 
-### [Aspose.PDF .NET を使用してスタンプ注釈からテキストを抽出する: C# 開発者向けの総合ガイド](./extract-text-aspose-pdf-net-stamp-annotations/)
-Aspose.PDF for .NET を使用して、PDF ドキュメント内のスタンプ注釈からテキストを効率的に抽出する方法を学びます。このチュートリアルでは、セットアップ、実装、そして実践的な応用例を解説します。
 
 ### [Aspose.PDF for .NET を使用して PDF 列からテキストを抽出する: 包括的なガイド](./pdf-column-text-extraction-aspose-dotnet/)
 Aspose.PDF を使って、.NET アプリケーションで複数列の PDF から効率的にテキストを抽出する方法を学びましょう。この包括的なガイドに従って、列テキスト抽出の設定、実装、最適化を行ってください。

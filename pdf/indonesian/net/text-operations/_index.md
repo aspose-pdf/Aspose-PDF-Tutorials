@@ -71,8 +71,6 @@ Pelajari cara mengekstrak teks dari PDF menggunakan Aspose.PDF untuk .NET dengan
 ### [Ekstrak Teks dari Halaman Tertentu dalam PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap](./extract-text-aspose-pdf-net-specific-pages/)
 Pelajari cara mengekstrak teks secara efisien dari halaman tertentu PDF menggunakan Aspose.PDF .NET. Ikuti panduan terperinci ini untuk kiat penyiapan, penerapan, dan pengoptimalan.
 
-### [Ekstrak Teks dari Anotasi Stamp Menggunakan Aspose.PDF .NET: Panduan Lengkap untuk Pengembang C#](./extract-text-aspose-pdf-net-stamp-annotations/)
-Pelajari cara mengekstrak teks dari anotasi stempel dalam dokumen PDF secara efisien menggunakan Aspose.PDF untuk .NET. Tutorial ini mencakup penyiapan, penerapan, dan aplikasi praktis.
 
 ### [Mengekstrak Teks dari Kolom PDF menggunakan Aspose.PDF untuk .NET: Panduan Lengkap](./pdf-column-text-extraction-aspose-dotnet/)
 Pelajari cara mengekstrak teks secara efisien dari PDF multi-kolom di aplikasi .NET Anda dengan Aspose.PDF. Ikuti panduan lengkap ini untuk menyiapkan, menerapkan, dan mengoptimalkan ekstraksi teks kolom.

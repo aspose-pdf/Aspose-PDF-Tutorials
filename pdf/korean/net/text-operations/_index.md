@@ -71,8 +71,6 @@ Aspose.PDF for .NET을 사용하여 PDF 페이지에서 텍스트를 추출하�
 ### [Aspose.PDF .NET을 사용하여 PDF의 특정 페이지에서 텍스트 추출: 포괄적인 가이드](./extract-text-aspose-pdf-net-specific-pages/)
 Aspose.PDF .NET을 사용하여 PDF의 특정 페이지에서 텍스트를 효율적으로 추출하는 방법을 알아보세요. 설정, 구현 및 최적화 팁을 담은 이 상세 가이드를 참조하세요.
 
-### [Aspose.PDF .NET을 사용하여 스탬프 주석에서 텍스트 추출: C# 개발자를 위한 종합 가이드](./extract-text-aspose-pdf-net-stamp-annotations/)
-Aspose.PDF for .NET을 사용하여 PDF 문서의 스탬프 주석에서 텍스트를 효율적으로 추출하는 방법을 알아보세요. 이 튜토리얼에서는 설정, 구현 및 실제 적용 사례를 다룹니다.
 
 ### [Aspose.PDF for .NET을 사용하여 PDF 열에서 텍스트 추출: 종합 가이드](./pdf-column-text-extraction-aspose-dotnet/)
 Aspose.PDF를 사용하여 .NET 애플리케이션에서 여러 열로 구성된 PDF에서 텍스트를 효율적으로 추출하는 방법을 알아보세요. 이 종합 가이드를 따라 열 텍스트 추출을 설정, 구현 및 최적화하세요.

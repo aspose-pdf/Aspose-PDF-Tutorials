@@ -71,8 +71,6 @@ Naučte se, jak extrahovat text z PDF souborů pomocí Aspose.PDF pro .NET s tí
 ### [Extrakce textu z konkrétních stránek v PDF pomocí Aspose.PDF .NET: Komplexní průvodce](./extract-text-aspose-pdf-net-specific-pages/)
 Naučte se, jak efektivně extrahovat text z konkrétních stránek PDF pomocí Aspose.PDF .NET. Postupujte podle tohoto podrobného návodu, kde najdete tipy pro nastavení, implementaci a optimalizaci.
 
-### [Extrakce textu z anotací razítek pomocí Aspose.PDF .NET: Komplexní průvodce pro vývojáře v C#](./extract-text-aspose-pdf-net-stamp-annotations/)
-Naučte se, jak efektivně extrahovat text z anotací razítek v dokumentech PDF pomocí Aspose.PDF pro .NET. Tento tutoriál se zabývá nastavením, implementací a praktickými aplikacemi.
 
 ### [Extrakce textu ze sloupců PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce](./pdf-column-text-extraction-aspose-dotnet/)
 Naučte se, jak efektivně extrahovat text z vícesloupcových PDF souborů ve vašich .NET aplikacích pomocí Aspose.PDF. Postupujte podle tohoto komplexního průvodce a nastavte, implementujte a optimalizujte extrakci textu ve sloupcích.
