@@ -134,8 +134,6 @@ Dowiedz się, jak wydajnie wyodrębniać tekst z plików PDF za pomocą Aspose.P
 ### [Opanuj manipulację tekstem PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik](./mastering-pdf-text-manipulation-aspose-dotnet/)
 Dowiedz się, jak dodawać i stylizować tekst w plikach PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, stylizację, hiperłącza i praktyczne zastosowania.
 
-### [Opanuj manipulację tekstem w plikach PDF: obracaj i dostosowuj tekst w plikach PDF za pomocą Aspose.PDF dla .NET](./aspose-pdf-net-create-rotate-text-pdfs/)
-Dowiedz się, jak skutecznie obracać i dostosowywać tekst w dokumentach PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, implementację i zaawansowane funkcje.
 
 ### [Opanuj wyszukiwanie tekstu PDF za pomocą Regex przy użyciu Aspose.PDF .NET](./aspose-pdf-net-regex-text-search/)
 Samouczek dotyczący kodu dla Aspose.PDF Net

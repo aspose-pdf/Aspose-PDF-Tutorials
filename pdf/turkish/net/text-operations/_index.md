@@ -134,8 +134,6 @@ Aspose.PDF for .NET kullanarak PDF'lerden metni etkili bir şekilde nasıl çık
 ### [.NET için Aspose.PDF ile PDF Metin İşlemede Ustalaşın: Kapsamlı Bir Kılavuz](./mastering-pdf-text-manipulation-aspose-dotnet/)
 .NET için Aspose.PDF kullanarak PDF'lere metin eklemeyi ve biçimlendirmeyi öğrenin. Bu kılavuz kurulum, biçimlendirme, köprü metinleri ve pratik uygulamaları kapsar.
 
-### [PDF Metin İşlemede Ustalaşın: Aspose.PDF for .NET Kullanarak PDF'lerdeki Metni Döndürün ve Özelleştirin](./aspose-pdf-net-create-rotate-text-pdfs/)
-Aspose.PDF for .NET kullanarak PDF belgelerindeki metni etkili bir şekilde nasıl döndüreceğinizi ve özelleştireceğinizi öğrenin. Bu kılavuz kurulum, uygulama ve gelişmiş özellikleri kapsar.
 
 ### [Aspose.PDF .NET kullanarak Regex ile PDF Metin Aramalarında Ustalaşın](./aspose-pdf-net-regex-text-search/)
 Aspose.PDF Net için bir kod öğreticisi

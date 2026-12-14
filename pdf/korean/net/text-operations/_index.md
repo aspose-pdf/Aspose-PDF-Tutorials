@@ -134,8 +134,6 @@ Aspose.PDF for .NET을 사용하여 PDF에서 텍스트를 효율적으로 추�
 ### [Aspose.PDF for .NET을 활용한 PDF 텍스트 조작 마스터하기: 종합 가이드](./mastering-pdf-text-manipulation-aspose-dotnet/)
 Aspose.PDF for .NET을 사용하여 PDF에 텍스트를 추가하고 스타일을 지정하는 방법을 알아보세요. 이 가이드에서는 설정, 스타일 지정, 하이퍼링크 및 실제 적용 방법을 다룹니다.
 
-### [PDF 텍스트 회전 및 사용자 지정](./aspose-pdf-net-create-rotate-text-pdfs/)
-Aspose.PDF for .NET을 사용하여 PDF 문서 내에서 텍스트를 효과적으로 회전하고 사용자 지정하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 고급 기능에 대해 설명합니다.
 
 ### [Aspose.Pdf.AI를 사용하여 PDF 요약하기 – 완전 가이드](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 Aspose.Pdf.AI를 활용해 PDF 내용을 자동으로 요약하는 방법을 단계별로 안내합니다.

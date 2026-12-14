@@ -134,8 +134,6 @@ Tìm hiểu cách trích xuất văn bản hiệu quả từ PDF bằng Aspose.P
 ### [Làm chủ việc xử lý văn bản PDF với Aspose.PDF cho .NET: Hướng dẫn toàn diện](./mastering-pdf-text-manipulation-aspose-dotnet/)
 Tìm hiểu cách thêm và định dạng văn bản trong PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, định dạng, siêu liên kết và ứng dụng thực tế.
 
-### [Làm chủ thao tác văn bản PDF: Xoay và tùy chỉnh văn bản trong PDF bằng Aspose.PDF cho .NET](./aspose-pdf-net-create-rotate-text-pdfs/)
-Tìm hiểu cách xoay và tùy chỉnh văn bản hiệu quả trong tài liệu PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và các tính năng nâng cao.
 
 ### [Làm chủ tìm kiếm văn bản PDF với Regex bằng Aspose.PDF .NET](./aspose-pdf-net-regex-text-search/)
 Hướng dẫn mã cho Aspose.PDF Net

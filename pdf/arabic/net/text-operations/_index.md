@@ -136,8 +136,6 @@
 ### [إتقان معالجة نصوص PDF باستخدام Aspose.PDF .NET: دليل شامل](./mastering-pdf-text-manipulation-aspose-dotnet/)
 تعرّف على كيفية إضافة النصوص وتنسيقها في ملفات PDF باستخدام Aspose.PDF .NET. يغطي هذا الدليل الإعداد والتنسيق والروابط التشعبية والتطبيقات العملية.
 
-### [إتقان معالجة نصوص PDF: تدوير النص وتخصيصه في ملفات PDF باستخدام Aspose.PDF .NET](./aspose-pdf-net-create-rotate-text-pdfs/)
-تعرّف على كيفية تدوير النصوص وتخصيصها بفعالية داخل مستندات PDF باستخدام Aspose.PDF .NET. يغطي هذا الدليل الإعداد والتنفيذ والميزات المتقدمة.
 
 ### [إتقان عمليات البحث عن نصوص PDF باستخدام Regex باستخدام Aspose.PDF .NET](./aspose-pdf-net-regex-text-search/)
 برنامج تعليمي لبرمجة Aspose.PDF Net

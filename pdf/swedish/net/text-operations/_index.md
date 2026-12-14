@@ -140,8 +140,6 @@ Lär dig hur du effektivt extraherar text från PDF-filer med Aspose.PDF för .N
 ### [Bemästra PDF-textmanipulation med Aspose.PDF för .NET: En omfattande guide](./mastering-pdf-text-manipulation-aspose-dotnet/)
 Lär dig hur du lägger till och formaterar text i PDF-filer med Aspose.PDF för .NET. Den här guiden behandlar installation, formatering, hyperlänkar och praktiska tillämpningar.
 
-### [Mästare i PDF-textmanipulation: Rotera och anpassa text i PDF-filer med Aspose.PDF för .NET](./aspose-pdf-net-create-rotate-text-pdfs/)
-Lär dig hur du effektivt roterar och anpassar text i PDF-dokument med Aspose.PDF för .NET. Den här guiden behandlar installation, implementering och avancerade funktioner.
 
 ### [Master PDF-textsökningar med Regex med Aspose.PDF .NET](./aspose-pdf-net-regex-text-search/)
 En kodhandledning för Aspose.PDF Net

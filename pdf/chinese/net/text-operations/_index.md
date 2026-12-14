@@ -137,8 +137,6 @@ Aspose.PDF Net 代码教程
 ### [掌握使用 Aspose.PDF for .NET 进行 PDF 文本处理：综合指南](./mastering-pdf-text-manipulation-aspose-dotnet/)
 学习如何使用 Aspose.PDF for .NET 在 PDF 中添加和设置文本样式。本指南涵盖设置、样式、超链接和实际应用。
 
-### [掌握 PDF 文本操作：使用 Aspose.PDF for .NET 旋转和自定义 PDF 中的文本](./aspose-pdf-net-create-rotate-text-pdfs/)
-了解如何使用 Aspose.PDF for .NET 高效地旋转和自定义 PDF 文档中的文本。本指南涵盖设置、实现和高级功能。
 
 ### [使用 Aspose.PDF .NET 掌握使用正则表达式进行 PDF 文本搜索](./aspose-pdf-net-regex-text-search/)
 Aspose.PDF Net 代码教程

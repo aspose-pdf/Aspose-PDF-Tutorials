@@ -134,8 +134,6 @@ Naučte se, jak efektivně extrahovat text z PDF souborů pomocí Aspose.PDF pro
 ### [Manipulace s textem v PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce](./mastering-pdf-text-manipulation-aspose-dotnet/)
 Naučte se, jak přidávat a upravovat text v PDF pomocí Aspose.PDF pro .NET. Tato příručka se zabývá nastavením, stylingem, hypertextovými odkazy a praktickými aplikacemi.
 
-### [Manipulace s textem v PDF: Otáčení a úprava textu v PDF pomocí Aspose.PDF pro .NET](./aspose-pdf-net-create-rotate-text-pdfs/)
-Naučte se, jak efektivně otáčet a upravovat text v PDF dokumentech pomocí Aspose.PDF pro .NET. Tato příručka se zabývá nastavením, implementací a pokročilými funkcemi.
 
 ### [Zvládněte vyhledávání textu v PDF pomocí regulárních výrazů pomocí Aspose.PDF .NET](./aspose-pdf-net-regex-text-search/)
 Výukový program pro kódování Aspose.PDF Net

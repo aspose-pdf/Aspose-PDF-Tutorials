@@ -134,8 +134,6 @@ Scopri come estrarre testo in modo efficiente dai PDF utilizzando Aspose.PDF per
 ### [Padroneggia la manipolazione del testo PDF con Aspose.PDF per .NET: una guida completa](./mastering-pdf-text-manipulation-aspose-dotnet/)
 Scopri come aggiungere e formattare il testo nei PDF utilizzando Aspose.PDF per .NET. Questa guida illustra la configurazione, lo stile, i collegamenti ipertestuali e le applicazioni pratiche.
 
-### [Padroneggia la manipolazione del testo PDF: ruota e personalizza il testo nei PDF utilizzando Aspose.PDF per .NET](./aspose-pdf-net-create-rotate-text-pdfs/)
-Scopri come ruotare e personalizzare efficacemente il testo nei documenti PDF utilizzando Aspose.PDF per .NET. Questa guida illustra la configurazione, l'implementazione e le funzionalità avanzate.
 
 ### [Padroneggia le ricerche di testo PDF con Regex utilizzando Aspose.PDF .NET](./aspose-pdf-net-regex-text-search/)
 Un tutorial sul codice per Aspose.PDF Net

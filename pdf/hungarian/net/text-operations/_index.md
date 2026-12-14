@@ -134,8 +134,6 @@ Ismerje meg, hogyan kinyerhet hatékonyan szöveget PDF-ekből az Aspose.PDF for
 ### [PDF szövegszerkesztés mesteri szintű elsajátítása az Aspose.PDF for .NET segítségével: Átfogó útmutató](./mastering-pdf-text-manipulation-aspose-dotnet/)
 Ismerje meg, hogyan adhat hozzá és formázhat szöveget PDF-fájlokban az Aspose.PDF for .NET segítségével. Ez az útmutató a beállítást, a formázást, a hiperhivatkozásokat és a gyakorlati alkalmazásokat ismerteti.
 
-### [PDF szövegszerkesztés mesterfokon: Szöveg forgatása és testreszabása PDF-ekben az Aspose.PDF for .NET használatával](./aspose-pdf-net-create-rotate-text-pdfs/)
-Ismerje meg, hogyan forgathatja és testreszabhatja hatékonyan a szöveget PDF dokumentumokban az Aspose.PDF for .NET segítségével. Ez az útmutató a beállítást, a megvalósítást és a speciális funkciókat ismerteti.
 
 ### [PDF szöveges keresések mestere reguláris kifejezésekkel az Aspose.PDF .NET használatával](./aspose-pdf-net-regex-text-search/)
 Kód oktatóanyag az Aspose.PDF Nethez

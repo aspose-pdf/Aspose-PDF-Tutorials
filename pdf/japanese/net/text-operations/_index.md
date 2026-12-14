@@ -137,8 +137,6 @@ Aspose.PDF for .NET を使用してPDFから効率的にテキストを抽出す
 ### [Aspose.PDF for .NET で PDF テキスト操作をマスターする: 総合ガイド](./mastering-pdf-text-manipulation-aspose-dotnet/)
 Aspose.PDF for .NET を使用してPDFにテキストを追加し、スタイルを設定する方法を学びます。このガイドでは、セットアップ、スタイル設定、ハイパーリンク、そして実用的な応用例を解説します。
 
-### [PDF テキスト操作をマスターする: Aspose.PDF for .NET を使用して PDF 内のテキストを回転およびカスタマイズする](./aspose-pdf-net-create-rotate-text-pdfs/)
-Aspose.PDF for .NET を使用して、PDF ドキュメント内のテキストを効果的に回転およびカスタマイズする方法を学びます。このガイドでは、セットアップ、実装、および高度な機能について説明します。
 
 ### [Aspose.PDF .NET で正規表現を使った PDF テキスト検索をマスターする](./aspose-pdf-net-regex-text-search/)
 Aspose.PDF Net のコードチュートリアル

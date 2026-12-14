@@ -139,8 +139,6 @@ Pelajari cara mengekstrak teks dari PDF secara efisien menggunakan Aspose.PDF un
 ### [Kuasai Manipulasi Teks PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap](./mastering-pdf-text-manipulation-aspose-dotnet/)
 Pelajari cara menambahkan dan menata teks dalam PDF menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup pengaturan, penataan, hyperlink, dan aplikasi praktis.
 
-### [Kuasai Manipulasi Teks PDF: Putar dan Kustomisasi Teks dalam PDF Menggunakan Aspose.PDF untuk .NET](./aspose-pdf-net-create-rotate-text-pdfs/)
-Pelajari cara memutar dan menyesuaikan teks secara efektif dalam dokumen PDF menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup pengaturan, penerapan, dan fitur lanjutan.
 
 ### [Kuasai Pencarian Teks PDF dengan Regex Menggunakan Aspose.PDF .NET](./aspose-pdf-net-regex-text-search/)
 Tutorial kode untuk Aspose.PDF Net
