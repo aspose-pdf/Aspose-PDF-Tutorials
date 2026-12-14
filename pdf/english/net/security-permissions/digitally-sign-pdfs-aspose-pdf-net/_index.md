@@ -39,7 +39,7 @@ Before you begin, ensure that you have:
 
 ### Required Libraries
 - **Aspose.PDF for .NET**: This library is essential for working with PDF documents.
-- **.NET Framework 4.5 or higher** (or .NET Core/5+): Ensure your development environment supports these versions.
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 
 ### Environment Setup Requirements
 - A text editor or IDE like Visual Studio, Visual Studio Code, etc.
@@ -86,7 +86,7 @@ We'll begin by loading the PDF document you wish to sign and initializing essent
 **1. Load the PDF Document**
 Create an instance of the `Document` class to load your PDF file:
 ```csharp
-string dataDir = RunExamples.GetDataDir_AsposePdf_SecuritySignatures();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 using (Document document = new Document(dataDir + "DigitallySign.pdf"))
 ```
 
