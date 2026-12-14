@@ -54,7 +54,6 @@
 | [إنشاء إشعار صفحة كاملة في PDF – دليل سريع C#](./create-pdf-full-page-notice-quick-c-guide/) |تعلم كيفية إنشاء إشعار يغطي صفحة كاملة في ملف PDF باستخدام C# و Aspose.PDF خطوة بخطوة. |
 | [إضافة علامة مائية PDF في C# – دليل كامل مع Aspose](./add-watermark-pdf-in-c-complete-guide-with-aspose/) تعرّف على كيفية إضافة علامة مائية إلى ملفات PDF باستخدام Aspose.PDF لـ .NET في C# من خلال دليل شامل خطوة بخطوة.  
 | [إضافة ترقيم بايتس إلى ملفات PDF باستخدام C# – دليل كامل](./add-bates-numbering-to-pdfs-with-c-complete-guide/) | تعرّف على كيفية إضافة ترقيم بايتس إلى ملفات PDF باستخدام Aspose.PDF لـ .NET مع مثال عملي خطوة بخطوة. |
-| [إضافة ترقيم Bates إلى ملفات PDF باستخدام Aspose – دليل كامل](./add-bates-numbering-to-pdfs-with-aspose-complete-guide/) | تعرّف على طريقة إضافة ترقيم Bates إلى ملفات PDF باستخدام Aspose.PDF لـ .NET مع شرح مفصل وأمثلة. |
 | [كيفية إضافة ترقيم بايتس في PDF باستخدام C# – دليل كامل](./how-to-add-bates-numbering-in-pdf-with-c-complete-guide/) | تعرّف على طريقة إضافة ترقيم بايتس إلى ملفات PDF باستخدام Aspose.PDF لـ .NET مع مثال كامل خطوة بخطوة. |
 | [إضافة ترقيم Bates إلى PDF – دليل كامل مع Aspose](./add-bates-numbering-pdf-complete-guide-with-aspose/) |تعرّف على طريقة إضافة ترقيم Bates إلى ملفات PDF باستخدام Aspose.PDF لـ .NET مع شرح مفصل وأمثلة عملية. |
 | [إضافة ترقيم ببيتس إلى PDF في C# – دليل خطوة بخطوة كامل](./add-bates-numbering-to-pdf-in-c-complete-step-by-step-guide/) |تعرف على كيفية إضافة ترقيم ببيتس إلى ملفات PDF باستخدام Aspose.PDF لـ .NET مع دليل شامل خطوة بخطوة. |  
