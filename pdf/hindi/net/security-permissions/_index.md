@@ -70,8 +70,6 @@ Aspose.PDF के साथ .NET में PDF के लिए सुरक्�
 
 ### [Aspose प्लगइन मैनेजर के साथ PDF पर रिडैक्शन लागू करें – पूर्ण गाइड](./apply-redaction-to-pdf-with-aspose-plugin-manager-complete-g/)
 Aspose प्लगइन मैनेजर का उपयोग करके PDF में संवेदनशील जानकारी को सुरक्षित रूप से हटाने और रिडैक्शन लागू करने की पूरी प्रक्रिया सीखें।
-### [C# में PDF को रिडैक्ट और संवेदनशील डेटा हटाना](./how-to-redact-pdf-and-remove-sensitive-data-pdf-in-c/)
-C# में Aspose.PDF का उपयोग करके PDF से संवेदनशील जानकारी को रिडैक्ट और हटाने का चरण-दर-चरण मार्गदर्शक।
 ### [Aspose.Pdf के साथ PDF को रिडक्ट कैसे करें – पूर्ण चरण‑दर‑चरण गाइड](./how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/)
 Aspose.Pdf का उपयोग करके PDF में संवेदनशील जानकारी को सुरक्षित रूप से हटाने के लिए चरण‑दर‑चरण निर्देश।
 

@@ -86,8 +86,6 @@ Learn how to securely redact PDFs using Aspose.PDF .NET. This guide covers annot
 ### [Apply Redaction to PDF with Aspose Plugin Manager – Complete Guide]({{< relref "apply-redaction-to-pdf-with-aspose-plugin-manager-complete-g" >}})
 Learn how to apply redaction to PDF files using Aspose Plugin Manager with step-by-step code examples and best practices.
 
-### [How to Redact PDF and Remove Sensitive Data PDF in C#]({{< relref "how-to-redact-pdf-and-remove-sensitive-data-pdf-in-c" >}})
-Learn how to redact PDFs and remove sensitive data using Aspose.PDF for .NET with clear C# code examples.
 
 ### [Unlock and Decrypt PDF Files with Aspose.PDF for .NET: A Complete Guide]({{< relref "unlock-decrypt-pdf-files-aspose-pdf-net" >}})
 ### [How to Redact PDF with Aspose.Pdf – Complete Step‑by‑Step Guide](./how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/)

@@ -70,8 +70,6 @@ Naučte se, jak bezpečně redigovat PDF soubory pomocí Aspose.PDF .NET. Tato p
 
 ### [Použití redakce PDF s Aspose Plugin Manager – Kompletní průvodce](./apply-redaction-to-pdf-with-aspose-plugin-manager-complete-g/)
 Naučte se, jak pomocí Aspose Plugin Manager aplikovat redakci na PDF soubory a zabezpečit citlivý obsah.
-### [Jak redigovat PDF a odstranit citlivá data v C#](./how-to-redact-pdf-and-remove-sensitive-data-pdf-in-c/)
-Naučte se, jak pomocí Aspose.PDF pro .NET redigovat PDF soubory a odstranit citlivé informace v C#.
 ### [Jak redigovat PDF pomocí Aspose.Pdf – Kompletní průvodce krok za krokem](./how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/)
 Naučte se, jak pomocí Aspose.PDF provést redakci PDF souborů pomocí podrobného krok‑za‑krokem návodu.
 
