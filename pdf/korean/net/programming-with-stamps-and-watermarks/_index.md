@@ -50,7 +50,6 @@ Aspose.PDF의 .NET용 "스탬프 및 워터마크 프로그래밍" 튜토리얼�
 | [C#에서 베이츠 번호 매기기 PDF 추가 – 완전 가이드](./add-bates-numbering-pdf-in-c-complete-guide/) | Aspose.PDF for .NET을 사용하여 C#에서 PDF에 베이츠 번호를 추가하는 방법을 단계별로 안내합니다. |  
 | [PDF에 Bates를 추가하는 단계별 가이드](./how-to-add-bates-step-by-step-guide-for-pdfs/) | Aspose.PDF for .NET을 사용하여 PDF 문서에 Bates 번호를 추가하는 방법을 단계별로 안내합니다. |  
 | [Aspose를 사용한 비밀 워터마크 PDF: 첫 페이지에 텍스트 스탬프 추가](./confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f/) | Aspose.PDF for .NET을 사용하여 PDF 첫 페이지에 비밀 텍스트 워터마크를 추가하는 방법을 단계별로 안내합니다. |  
-| [PDF 저장 방법 — Aspose.Pdf로 베이츠 번호 매기기 추가](./how-to-save-pdf-add-bates-numbering-with-aspose-pdf/) | Aspose.PDF for .NET을 사용하여 PDF 파일에 베이츠 번호를 추가하고 저장하는 방법을 단계별로 안내합니다. |  
 | [C#에서 베이츠 번호 매기기로 PDF 문서 만들기 – 전체 가이드](./create-pdf-document-with-bates-numbering-in-c-full-guide/) | Aspose.PDF for .NET을 사용하여 C#에서 베이츠 번호 매기기를 적용해 PDF 문서를 만드는 방법을 단계별 가이드로 확인하세요. |  
 | [Aspose.Pdf를 사용하여 PDF에 스탬프 추가하는 방법 – 단계별 가이드](./how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/) | Aspose.Pdf for .NET을 이용해 PDF 파일에 스탬프를 삽입하는 과정을 단계별로 안내합니다. |  
 | [PDF 전체 페이지 공지 만들기 – 빠른 C# 가이드](./create-pdf-full-page-notice-quick-c-guide/) | Aspose.PDF for .NET을 사용하여 전체 페이지에 공지를 추가하는 간단한 C# 예제와 단계별 가이드를 제공합니다. |
