@@ -36,8 +36,7 @@ Let's dive into setting up and utilizing Aspose.PDF for .NET!
 Before we begin, ensure you have the following in place:
 
 ### Required Libraries
-- **Aspose.PDF for .NET**: Ensure you have version 22.x or above installed.
-- **.NET Framework/SDK**: Version 4.6.1 or later is recommended.
+- **Aspose.PDF for .NET**: Ensure you have the latest version installed.
 
 ### Environment Setup Requirements
 - A code editor like Visual Studio or VS Code.
@@ -149,8 +148,7 @@ Access and modify page dimensions as needed:
 
 ```csharp
 Page page = doc.Pages[1];
-page.Box.Width = 500;
-page.Box.Height = 800;
+page.SetPageSize(500, 800);
 
 string outputDir = "YOUR_OUTPUT_DIRECTORY";
 doc.Save(outputDir + "/ModifiedSample.pdf");
@@ -191,7 +189,7 @@ A: Ensure you have the correct permissions or password to access and modify the 
 A: Optimize memory usage by processing one page at a time and releasing resources promptly.
 
 **Q: Can Aspose.PDF extract highlights from all PDF versions?**
-A: Yes, it supports a wide range of PDF specifications. Ensure compatibility with older formats if necessary.
+A: Aspose.PDF can extract highlighted text from PDFs that contain highlight annotations.
 
 **Q: What are the licensing options for Aspose.PDF?**
 A: Options include free trials, temporary licenses, and full purchase plans for long-term use.
