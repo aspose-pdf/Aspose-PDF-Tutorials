@@ -237,7 +237,6 @@ Happy coding!
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak zainicjować klienta API OpenAI w C# z Aspose.Pdf.AI i podsumować PDF przy użyciu AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [Generowanie podsumowania PDF przy użyciu Aspose.Pdf.AI i OpenAI](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 - [Jak przekonwertować PDF na podsumowanie przy użyciu Aspose.Pdf.AI w C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

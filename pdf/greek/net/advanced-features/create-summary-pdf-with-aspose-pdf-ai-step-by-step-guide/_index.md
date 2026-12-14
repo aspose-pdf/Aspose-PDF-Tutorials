@@ -273,7 +273,6 @@ Summary PDF saved to YOUR_DIRECTORY/Summary_out.pdf
 
 - [Πώς να δημιουργήσετε πελάτη OpenAI και να δημιουργήσετε PDF περίληψη σε C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [Πώς να μετατρέψετε PDF σε περίληψη με Aspose.Pdf.AI σε C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-- [Δημιουργία PDF περίληψης με Aspose.Pdf.AI και OpenAI](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

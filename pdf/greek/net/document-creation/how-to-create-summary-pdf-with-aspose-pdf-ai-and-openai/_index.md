@@ -257,7 +257,6 @@ class Program
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Πώς να δημιουργήσετε πελάτη OpenAI και να δημιουργήσετε PDF περίληψης σε C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [Δημιουργία PDF περίληψης με Aspose.Pdf.AI και OpenAI](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 - [Δημιουργία PDF περίληψης με το Aspose.Pdf.AI API σε C# – οδηγός βήμα‑βήμα](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

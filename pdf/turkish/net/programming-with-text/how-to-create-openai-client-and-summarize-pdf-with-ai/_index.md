@@ -237,7 +237,6 @@ Kodlamaktan keyif alın!
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [C# ile Aspose.Pdf.AI kullanarak OpenAI API istemcisini başlatma ve PDF'yi AI ile özetleme](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [Aspose.Pdf.AI ve OpenAI ile PDF özeti oluşturma](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 - [C# ile Aspose.Pdf.AI kullanarak PDF'yi özetle dönüştürme](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

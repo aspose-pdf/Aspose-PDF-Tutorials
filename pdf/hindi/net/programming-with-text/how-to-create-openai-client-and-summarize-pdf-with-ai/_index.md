@@ -234,7 +234,6 @@ catch (Exception ex)
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को खोजने में मदद करती हैं।
 
 - [C# में Aspose.Pdf.AI के साथ OpenAI API क्लाइंट को इनिशियलाइज़ करने और AI के साथ PDF का सारांश बनाने का तरीका](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [Aspose.Pdf.AI और OpenAI के साथ PDF सारांश उत्पन्न करें](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 - [C# में Aspose.Pdf.AI के साथ PDF को सारांश में बदलने का तरीका](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

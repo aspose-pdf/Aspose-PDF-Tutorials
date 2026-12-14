@@ -262,7 +262,6 @@ Summary PDF with page numbers saved to: C:\Path\To\Data\
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸。每個資源都提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
 - [如何在 C# 中建立 OpenAI 客戶端並產生 PDF 摘要](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [使用 Aspose.Pdf.AI 與 OpenAI 產生 PDF 摘要](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 - [在 C# 中使用 Aspose.Pdf.AI API 產生摘要 PDF – 步驟指南](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

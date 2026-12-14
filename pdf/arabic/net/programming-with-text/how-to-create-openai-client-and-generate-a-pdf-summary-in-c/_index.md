@@ -248,7 +248,6 @@ This document outlines the quarterly performance metrics, highlighting a 12% inc
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء ملخص PDF باستخدام Aspose.Pdf.AI و OpenAI](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 - [كيفية تحويل PDF إلى ملخص باستخدام Aspose.Pdf.AI في C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 - [كيفية إنشاء كتيب PDF باستخدام Aspose.PDF .NET: دليل شامل](/pdf/english/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)
 

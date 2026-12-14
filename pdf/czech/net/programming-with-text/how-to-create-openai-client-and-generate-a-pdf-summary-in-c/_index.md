@@ -251,7 +251,6 @@ Neváhejte experimentovat s teplotou, nastavením max‑token a OCR možnostmi, 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Vygenerovat PDF souhrn s Aspose.Pdf.AI a OpenAI](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 - [Jak převést PDF na souhrn s Aspose.Pdf.AI v C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 - [Jak vytvořit PDF brožuru pomocí Aspose.PDF .NET: Kompletní průvodce](/pdf/english/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)
 

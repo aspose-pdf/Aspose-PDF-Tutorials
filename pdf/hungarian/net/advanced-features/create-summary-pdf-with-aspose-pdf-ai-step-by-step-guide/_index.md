@@ -274,7 +274,6 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 - [Hogyan hozz létre OpenAI klienst és generálj PDF összefoglalót C#-ban](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [Hogyan konvertálj PDF-et összefoglalóvá az Aspose.Pdf.AI-val C#-ban](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-- [PDF összefoglaló generálása az Aspose.Pdf.AI és OpenAI segítségével](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

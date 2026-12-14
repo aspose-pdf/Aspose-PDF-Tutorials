@@ -198,7 +198,6 @@ class Program
 
 - [วิธีเริ่มต้น OpenAI API client ใน C# ด้วย Aspose.Pdf.AI และสรุป PDF ด้วย AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [วิธีแปลง PDF เป็นสรุปด้วย Aspose.Pdf.AI ใน C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-- [สร้างสรุป PDF ด้วย Aspose.Pdf.AI และ OpenAI](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

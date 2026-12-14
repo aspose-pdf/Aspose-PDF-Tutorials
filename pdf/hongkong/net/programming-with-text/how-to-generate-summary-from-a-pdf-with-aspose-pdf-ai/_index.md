@@ -239,7 +239,6 @@ class Program
 以下教學涵蓋與本指南緊密相關的主題，幫助您進一步掌握 API 功能並探索其他實作方式：
 
 - [如何在 C# 中使用 Aspose.Pdf.AI 將 PDF 轉換為摘要](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-- [使用 Aspose.Pdf.AI 與 OpenAI 產生 PDF 摘要](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -204,7 +204,6 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Wie man den OpenAI‑API‑Client in C# mit Aspose.Pdf.AI initialisiert und PDFs mit KI zusammenfasst](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [Wie man PDF in eine Zusammenfassung mit Aspose.Pdf.AI in C# konvertiert](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-- [PDF‑Zusammenfassung mit Aspose.Pdf.AI und OpenAI generieren](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

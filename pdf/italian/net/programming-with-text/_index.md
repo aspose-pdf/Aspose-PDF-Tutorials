@@ -75,7 +75,6 @@ tutorial "Programmazione con il testo" di Aspose.PDF per .NET offrono una gamma 
 | [Testo e immagine come paragrafo nel file PDF](./text-and-image-as-paragraph/) | Crea PDF con testo e immagini usando Aspose.PDF per .NET. Scopri come aggiungere testo e immagini in linea passo dopo passo. |
 | [Segmenti di testo nel file PDF](./text-segments/) | Scopri come cercare specifici segmenti di testo in un file PDF utilizzando espressioni regolari in Aspose.PDF per .NET. |
 | [Utilizzare lo script Latex nel file PDF](./use-latex-script/) | Scopri come usare lo script Latex per aggiungere espressioni matematiche o formule in un file PDF utilizzando Aspose.PDF per .NET. |
-| [Genera riepilogo PDF con Aspose.Pdf.AI e OpenAI](./generate-pdf-summary-with-aspose-pdf-ai-and-openai/) | Scopri come generare un riepilogo di un PDF usando Aspose.Pdf.AI e l'API di OpenAI in questo tutorial passo passo. |
 | [Come aggiungere testo PDF con Aspose.PDF in C#](./how-to-add-text-pdf-with-aspose-pdf-in-c/) | Impara ad aggiungere testo a un PDF usando Aspose.PDF in C# con esempi di codice passo passo. |
 | [Come creare un client OpenAI e generare un riepilogo PDF in C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/) | Scopri come configurare il client OpenAI e generare un riepilogo PDF usando Aspose.PDF per .NET con C#. |
 | [Come creare un client OpenAI e riassumere PDF con IA](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | Scopri come configurare un client OpenAI e generare un riepilogo di un PDF usando l'IA con Aspose.PDF per .NET. |

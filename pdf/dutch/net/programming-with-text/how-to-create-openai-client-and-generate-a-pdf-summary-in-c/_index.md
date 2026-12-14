@@ -251,7 +251,6 @@ Voel je vrij om te experimenteren met temperature, max‑token‑instellingen en
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Genereer PDF-samenvatting met Aspose.Pdf.AI en OpenAI](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 - [Hoe PDF naar samenvatting te converteren met Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 - [Hoe een PDF-boekje te maken met Aspose.PDF .NET: Een uitgebreide gids](/pdf/english/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)
 

@@ -196,7 +196,6 @@ class Program
 
 - [Aspose.Pdf.AI を使用して C# で OpenAI API クライアントを初期化し、AI で PDF を要約する方法](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [Aspose.Pdf.AI を使用して C# で PDF を要約に変換する方法](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-- [Aspose.Pdf.AI と OpenAI を使用して PDF 要約を生成する方法](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
