@@ -97,7 +97,7 @@ namespace AsposePdfExamples
         public static void Run()
         {
             // Path to the documents directory.
-            string dataDir = RunExamples.GetDataDir_AsposePdf_WorkingDocuments();
+            string dataDir = "YOUR DOCUMENT DIRECTORY";
 
             Document doc = new Document(dataDir + "input.pdf");
 
@@ -107,7 +107,7 @@ namespace AsposePdfExamples
 
         static void OnFontSubstitution(Font oldFont, Font newFont)
         {
-            Console.WriteLine($"Font '{oldFont.FontName}' was substituted with '{newFont.FontName}'.");
+            Console.WriteLine($"A font was substituted. Details: {oldFont} -> {newFont}");
         }
     }
 }
@@ -115,11 +115,9 @@ namespace AsposePdfExamples
 
 **Explanation:**
 - The `OnFontSubstitution` method logs font substitution events. This is crucial for tracking and debugging issues caused by missing fonts.
-- The event handler receives two parameters, `oldFont` and `newFont`, representing the original and substituted fonts respectively.
 
 ### Troubleshooting Tips
 - Ensure that your input PDF file path is correct and accessible.
-- If font substitution events are not triggering, verify that your document contains fonts requiring substitution.
 
 ## Practical Applications
 
@@ -147,17 +145,10 @@ Experiment with more features offered by Aspose.PDF to enhance your PDF processi
 1. **How do I handle font substitutions in batch processing?**
    - Use a loop to process multiple documents, applying the same event handler logic for each file.
 
-2. **Can I customize which fonts are substituted?**
-   - Yes, implement additional checks within your event handler to specify substitution criteria.
-
-3. **What should I do if the font substitution is not working as expected?**
+2. **What should I do if the font substitution is not working as expected?**
    - Ensure that Aspose.PDF is correctly installed and referenced in your project.
 
-4. **How does font substitution affect document appearance?**
-   - Substituted fonts may slightly alter the visual layout, so choose substitutes carefully.
 
-5. **Is there a way to revert substitutions once applied?**
-   - Font substitutions are irreversible within Aspose.PDF; plan accordingly and log changes for reference.
 
 ## Resources
 - **Documentation:** [Aspose PDF .NET Documentation](https://reference.aspose.com/pdf/net/)
