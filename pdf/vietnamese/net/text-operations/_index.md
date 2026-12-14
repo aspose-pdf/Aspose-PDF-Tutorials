@@ -167,8 +167,6 @@ Hướng dẫn mã cho Aspose.PDF Net
 ### [Cách tóm tắt PDF với Aspose.Pdf.AI – hướng dẫn đầy đủ](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 Tìm hiểu cách tóm tắt nội dung PDF một cách tự động bằng Aspose.Pdf.AI trong .NET.
 
-### [AI chat PDF: Đặt câu hỏi về PDF với Aspose AI Copilot](./ai-chat-pdf-ask-pdf-questions-with-aspose-ai-copilot/)
-Khám phá cách hỏi đáp nội dung PDF bằng Aspose AI Copilot trong .NET.
 
 ### [Cách xóa nhạy cảm PDF với Aspose – Hướng dẫn từng bước](./how-to-redact-pdf-with-aspose-step-by-step-guide/)
 Tìm hiểu cách xóa thông tin nhạy cảm khỏi tài liệu PDF một cách an toàn bằng Aspose.PDF cho .NET qua hướng dẫn chi tiết từng bước.
