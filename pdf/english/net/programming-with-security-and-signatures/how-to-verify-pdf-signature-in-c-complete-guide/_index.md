@@ -40,7 +40,7 @@ In this tutorial we’ll walk through a practical, end‑to‑end example that s
 - A complete, copy‑paste‑ready code sample that you can drop into any .NET 6+ project.
 
 **Prerequisites**  
-- .NET 6 SDK (or later).  
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - Basic familiarity with C# and the console.  
 - Aspose.PDF for .NET installed via NuGet (`Aspose.Pdf` package).  
 
@@ -53,10 +53,9 @@ First thing’s first. Open a terminal and create a new console app, then add th
 ```bash
 dotnet new console -n PdfSignatureDemo
 cd PdfSignatureDemo
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
-> **Pro tip:** Use the latest stable version of Aspose.PDF; as of April 2026 it’s 23.10, which includes several bug‑fixes around signature handling.
 
 ## Step 2 – Load the PDF Document
 
@@ -83,14 +82,40 @@ Why use `using var`? It guarantees that the underlying file stream is disposed e
 
 ## Step 3 – Scan for Embedded Signatures
 
-A PDF can contain zero, one, or many digital signatures. Aspose.PDF exposes them through the `Signatures` collection. To answer **how to verify pdf signature**, we simply iterate over this collection and ask each signature whether it’s compromised.
+A PDF can contain zero, one, or many digital signatures. Aspose.PDF exposes them through the `PdfFileSignature` facade, which provides methods to enumerate and verify signatures. To answer **how to verify pdf signature**, we enumerate the signatures and check each one for compromise.
 
 ```csharp
             // Step 3: Determine if any signature is compromised.
-            bool hasCompromisedSignature = pdfDocument.Signatures.Any(sig => sig.IsCompromised);
+            using var pdfSignature = new Aspose.Pdf.Facades.PdfFileSignature(pdfDocument);
+
+            // Get all signature names present in the document.
+            var signatureNames = pdfSignature.GetSignatureNames();
+
+            // If there are no signatures, inform the user.
+            if (signatureNames == null || signatureNames.Count == 0)
+            {
+                Console.WriteLine("No digital signatures found in the PDF.");
+                return;
+            }
+
+            // Check each signature for compromise.
+            bool hasCompromisedSignature = false;
+            foreach (var sigName in signatureNames)
+            {
+                if (pdfSignature.TryVerifySignature(sigName, out Aspose.Pdf.Security.VerificationResult result))
+                {
+                    if (result.IsCompromised)
+                        hasCompromisedSignature = true;
+                }
+                else
+                {
+                    // If verification could not be performed, treat as compromised.
+                    hasCompromisedSignature = true;
+                }
+            }
 ```
 
-`IsCompromised` is a Boolean property that encapsulates all the heavy lifting: it checks the certificate chain, revocation status, and whether the signed byte range matches the current document content. In other words, it’s the core of **how to validate pdf digital signature** in a single line.
+`TryVerifySignature` returns a `VerificationResult` that tells you whether the signature structure has been tampered with (`IsCompromised`), along with additional details such as `Message` and any exception that occurred.
 
 ## Step 4 – Report the Result to the User
 
@@ -101,9 +126,6 @@ With the boolean flag in hand, we can give immediate feedback. In a real‑world
             Console.WriteLine(hasCompromisedSignature
                 ? "Signature compromised! The document may have been altered."
                 : "All good – the PDF signature is valid.");
-        }
-    }
-}
 ```
 
 Running this program prints one of two clear messages. If you see “Signature compromised!”, you know the PDF’s integrity has been breached and you should reject the file.
@@ -112,36 +134,32 @@ Running this program prints one of two clear messages. If you see “Signature c
 
 ### 5.1 No Signatures Present
 
-If the PDF contains **no** signatures, `pdfDocument.Signatures` will be empty and `hasCompromisedSignature` will be `false`. You might still want to alert the caller:
-
-```csharp
-if (!pdfDocument.Signatures.Any())
-{
-    Console.WriteLine("No digital signatures found in the PDF.");
-    return;
-}
-```
+If the PDF contains **no** signatures, the `GetSignatureNames()` call will return an empty collection and the program will have already exited with the message “No digital signatures found in the PDF.”.
 
 ### 5.2 Multiple Signatures
 
-Some contracts require several parties to sign. The `Any` LINQ call we used checks *any* compromised signature, which is usually what you need. If you need a per‑signer report, iterate instead:
+Some contracts require several parties to sign. The loop above checks *any* compromised signature, which is usually what you need. If you need a per‑signer report, iterate again and output details for each signature:
 
 ```csharp
-foreach (var sig in pdfDocument.Signatures)
-{
-    Console.WriteLine($"Signer: {sig.SignerName} – Compromised: {sig.IsCompromised}");
+            // Detailed per‑signer report (useful for multi‑signature PDFs).
+            foreach (var sigName in signatureNames)
+            {
+                string signer = pdfSignature.GetSignerName(sigName);
+                bool compromised = false;
+                if (pdfSignature.TryVerifySignature(sigName, out Aspose.Pdf.Security.VerificationResult res))
+                {
+                    compromised = res.IsCompromised;
+                }
+                Console.WriteLine($"Signer: {signer} – Compromised: {compromised}");
+            }
+        }
+    }
 }
 ```
 
 ### 5.3 Certificate Validation Settings
 
-By default Aspose.PDF validates against the system’s trusted root store. In isolated environments you may need to supply a custom `CertificateValidator`. That’s an advanced topic, but the gist is:
-
-```csharp
-// Example: add a custom trusted root certificate.
-var validator = pdfDocument.Signatures.CertificateValidator;
-validator.TrustedCertificates.Add(new X509Certificate2("myRoot.cer"));
-```
+In isolated environments you may need to supply custom validation options via `ValidationOptions` when calling `TryVerifySignature`. This tutorial focuses on the basic verification flow, so custom validation is omitted.
 
 ## Expected Output
 
@@ -171,7 +189,8 @@ Below is the complete program you can copy‑paste into `Program.cs`. It include
 using System;
 using System.Linq;
 using Aspose.Pdf;
-using System.Security.Cryptography.X509Certificates;
+using Aspose.Pdf.Facades;
+using Aspose.Pdf.Security;
 
 namespace PdfSignatureDemo
 {
@@ -184,19 +203,34 @@ namespace PdfSignatureDemo
             // Load the PDF document.
             using var pdfDocument = new Document(pdfPath);
 
+            // Create a PdfFileSignature facade for the document.
+            using var pdfSignature = new PdfFileSignature(pdfDocument);
+
+            // Get all signature names.
+            var signatureNames = pdfSignature.GetSignatureNames();
+
             // If there are no signatures, inform the user.
-            if (!pdfDocument.Signatures.Any())
+            if (signatureNames == null || signatureNames.Count == 0)
             {
                 Console.WriteLine("No digital signatures found in the PDF.");
                 return;
             }
 
-            // OPTIONAL: Add a custom trusted root (uncomment if needed).
-            // var validator = pdfDocument.Signatures.CertificateValidator;
-            // validator.TrustedCertificates.Add(new X509Certificate2("myRoot.cer"));
-
             // Check each signature for compromise.
-            bool hasCompromisedSignature = pdfDocument.Signatures.Any(sig => sig.IsCompromised);
+            bool hasCompromisedSignature = false;
+            foreach (var sigName in signatureNames)
+            {
+                if (pdfSignature.TryVerifySignature(sigName, out VerificationResult result))
+                {
+                    if (result.IsCompromised)
+                        hasCompromisedSignature = true;
+                }
+                else
+                {
+                    // If verification could not be performed, treat as compromised.
+                    hasCompromisedSignature = true;
+                }
+            }
 
             // Output the verification result.
             Console.WriteLine(hasCompromisedSignature
@@ -204,9 +238,15 @@ namespace PdfSignatureDemo
                 : "All good – the PDF signature is valid.");
 
             // Detailed per‑signer report (useful for multi‑signature PDFs).
-            foreach (var sig in pdfDocument.Signatures)
+            foreach (var sigName in signatureNames)
             {
-                Console.WriteLine($"Signer: {sig.SignerName} – Compromised: {sig.IsCompromised}");
+                string signer = pdfSignature.GetSignerName(sigName);
+                bool compromised = false;
+                if (pdfSignature.TryVerifySignature(sigName, out VerificationResult res))
+                {
+                    compromised = res.IsCompromised;
+                }
+                Console.WriteLine($"Signer: {signer} – Compromised: {compromised}");
             }
         }
     }
@@ -223,18 +263,16 @@ You should see one of the messages described earlier.
 
 ## Common Questions Answered
 
-- **Does this work with PDFs signed using Adobe Reader?**  
-  Yes. Aspose.PDF supports the standard PKCS#7 signature format used by Adobe, so the `IsCompromised` check applies.
+  Yes.
 
-- **What if the signing certificate has expired?**  
-  An expired certificate will cause `IsCompromised` to return `true`. You can inspect `sig.SignatureInfo.SigningTime` to decide whether to accept it.
+  You can inspect the signing time via `pdfSignature.GetDateTime(sigName)` and related methods to decide whether to accept it.
 
 - **Can I verify a signature without loading the whole document into memory?**  
-  Aspose.PDF streams the file, so memory usage is modest even for large PDFs. However, the entire document must be opened to access the `Signatures` collection.
+  However, the entire document must be opened to access the signatures collection.
 
 ## Conclusion
 
-We’ve just covered **how to verify pdf signature** in a C# console app, demonstrated a clean way to **validate digital signature in pdf** files, and explored variations such as missing signatures and multiple signers. The key takeaway? A single property—`IsCompromised`—does the heavy lifting, letting you focus on business logic rather than cryptographic plumbing.
+We’ve just covered **how to verify pdf signature** in a C# console app, demonstrated a clean way to **validate digital signature in pdf** files, and explored variations such as missing signatures and multiple signers. The key takeaway? A single method—`TryVerifySignature` combined with `VerificationResult.IsCompromised`—does the heavy lifting, letting you focus on business logic rather than cryptographic plumbing.
 
 Ready for the next step? Try integrating this check into an ASP.NET Core API so uploaded PDFs are automatically vetted, or pair it with a document management system that flags compromised files for review. You might also explore **how to validate pdf digital signature** against a custom PKI, which is a natural extension for enterprises with internal certificate authorities.
 
