@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-03
 description: Create span element PDF using Aspose.Pdf – learn how to load PDF aspose,
-  define bounds, and append tagged content in just a few steps.
+  define position, and append tagged content in just a few steps.
 draft: false
 keywords:
 - create span element pdf
@@ -11,36 +11,19 @@ keywords:
 - PDF accessibility features
 - .NET PDF manipulation
 language: en
-og_description: Create span element PDF with Aspose.Pdf. First, learn how to load
-  PDF aspose and then add a tagged span element for accessibility.
+og_description: Create span element PDF with Aspose.Pdf. First, learn how to load PDF aspose and then add a tagged span element for accessibility.
 og_title: Create Span Element PDF with Aspose – Quick Tagging Guide
 schemas:
 - author: Aspose
   dateModified: '2026-07-03'
   description: Create span element PDF using Aspose.Pdf – learn how to load PDF aspose,
-    define bounds, and append tagged content in just a few steps.
+    define position, and append tagged content in just a few steps.
   headline: Create Span Element PDF with Aspose – Load PDF aspose and Tag Content
   type: TechArticle
 - description: Create span element PDF using Aspose.Pdf – learn how to load PDF aspose,
-    define bounds, and append tagged content in just a few steps.
+    define position, and append tagged content in just a few steps.
   name: Create Span Element PDF with Aspose – Load PDF aspose and Tag Content
-  steps:
-  - name: '**Reuse the same `Rectangle` logic** for headers, footers, or watermarks—extract
-      it into a helper method to avoid copy‑paste errors.'
-    text: '**Reuse the same `Rectangle` logic** for headers, footers, or watermarks—extract
-      it into a helper method to avoid copy‑paste errors.'
-  - name: '**Validate the tag tree** after modifications: `doc.TaggedContent.Validate();`
-      will throw if the structure is broken.'
-    text: '**Validate the tag tree** after modifications: `doc.TaggedContent.Validate();`
-      will throw if the structure is broken.'
-  - name: '**Combine with OCR** if you need to tag scanned text. Aspose’s OCR module
-      can create hidden text layers, then you can wrap them in spans for better accessibility.'
-    text: '**Combine with OCR** if you need to tag scanned text. Aspose’s OCR module
-      can create hidden text layers, then you can wrap them in spans for better accessibility.'
-  - name: '**Batch process** multiple PDFs by looping over files—just remember to
-      dispose each `Document` in a `using` block to keep memory tidy.'
-    text: '**Batch process** multiple PDFs by looping over files—just remember to
-      dispose each `Document` in a `using` block to keep memory tidy.'
+  steps: []
   type: HowTo
 tags:
 - Aspose.Pdf
@@ -65,7 +48,7 @@ Here’s the thing: Aspose makes it surprisingly straightforward. In this guide 
 
 * How to **load pdf aspose** safely using a `using` block.  
 * Step‑by‑step creation of a **create span element pdf** tag.  
-* Setting the rectangle bounds so the span appears exactly where you want it.  
+* Setting the position so the span appears exactly where you want it.  
 * Appending the new span to the root of the tagged‑content hierarchy.  
 * Saving the document and verifying the result in a PDF reader that shows structure (e.g., Adobe Acrobat’s Tags panel).  
 
@@ -77,8 +60,7 @@ If you’ve got a basic .NET development setup and a license (or trial) for Aspo
 
 | Requirement | Why It Matters |
 |-------------|----------------|
-| **Aspose.Pdf for .NET** (v23.10 or newer) | The API surface we’ll use (`TaggedContent`, `Rectangle`, etc.) is stable from this version onward. |
-| **.NET 6+** (or .NET Framework 4.7.2+) | Modern language features make the code cleaner, but older frameworks still work with minor tweaks. |
+| A .NET development environment (Visual Studio or the `dotnet` CLI) | Builds and runs the C# examples. |
 | **Visual Studio 2022** (or any IDE you prefer) | Helpful for IntelliSense, but any editor that can compile C# will do. |
 | **A sample PDF** named `tagged.pdf` placed in a known directory | We’ll load this file, add a span, and save the result as `tagged_modified.pdf`. |
 
@@ -92,6 +74,8 @@ The first thing you need to do is **load pdf aspose**. Using a `using` statement
 
 ```csharp
 using Aspose.Pdf;
+using Aspose.Pdf.Tagged;
+using Aspose.Pdf.LogicalStructure;
 using System;
 
 // Step 1: Load the PDF document with Aspose
@@ -101,7 +85,7 @@ using (Document doc = new Document(@"C:\YourPath\tagged.pdf"))
 }
 ```
 
-*Why the `using` block?* It disposes the `Document` object automatically, freeing memory and file handles. This is especially important in web apps or services that process many PDFs in rapid succession.
+*Why the `using` block?* It disposes the `Document` object automatically, freeing memory and file handles.
 
 ---
 
@@ -118,18 +102,23 @@ The `CreateSpanElement` method returns a fresh `SpanElement` object that isn’t
 
 ---
 
-## Step 3: Define Position and Size with a Rectangle
+## Step 3: Define Position with PositionSettings
 
-A span needs a bounding box so readers know where it lives on the page. The `Rectangle` class takes four parameters: *lower‑left X*, *lower‑left Y*, *upper‑right X*, and *upper‑right Y* (all in points, where 72 points = 1 inch).
+A span needs a location on the page.
 
 ```csharp
-// Step 3: Set the span’s bounds (50,700) to (550,720)
-span.Bounds = new Rectangle(50, 700, 550, 720);
+// Step 3: Set the span’s position – adjust the left margin and top offset as needed
+span.AdjustPosition(new PositionSettings
+{
+    Margin = new MarginInfo
+    {
+        Left = 50,   // distance from the left edge of the page (points)
+        Top = 720    // distance from the bottom edge of the page (points)
+    }
+});
 ```
 
-Those numbers place the span roughly near the top of a standard A4 page, spanning 500 points wide and 20 points tall. Adjust them to match the exact location you need—maybe you’re tagging a header, a table cell, or a watermark.  
-
-> **Watch out:** The coordinate system starts at the bottom‑left corner of the page. If you’re used to CSS’s top‑left origin, you’ll need to invert the Y‑axis.
+Adjust them to match the exact location you need—maybe you’re tagging a header, a table cell, or a watermark.
 
 ---
 
@@ -155,9 +144,7 @@ Finally, write the changes back to disk. You can either overwrite the original f
 doc.Save(@"C:\YourPath\tagged_modified.pdf");
 ```
 
-Open `tagged_modified.pdf` in a PDF reader that shows tags (Adobe Acrobat, Foxit, etc.). Navigate to the *Tags* panel and you should see a new `<Span>` node under the root. If you click it, the highlighted area on the page will correspond to the rectangle you defined.
-
-**Expected output:** The document looks identical to the original, but its accessibility tree now includes a span covering the coordinates (50,700)-(550,720). Screen readers will treat that region as an inline element, which can be useful for custom annotation or navigation.
+Open `tagged_modified.pdf` in a PDF reader that shows tags (Adobe Acrobat, Foxit, etc.). Navigate to the *Tags* panel and you should see a new `<Span>` node under the root. If you click it, the highlighted area on the page will correspond to the position you defined.
 
 ---
 
@@ -168,6 +155,8 @@ Putting everything together, here’s a self‑contained program you can copy‑
 ```csharp
 using System;
 using Aspose.Pdf;
+using Aspose.Pdf.Tagged;
+using Aspose.Pdf.LogicalStructure;
 
 namespace AsposeSpanDemo
 {
@@ -186,8 +175,15 @@ namespace AsposeSpanDemo
                 // Create a new span element (create span element pdf)
                 SpanElement span = doc.TaggedContent.CreateSpanElement();
 
-                // Define its bounds – adjust as needed
-                span.Bounds = new Rectangle(50, 700, 550, 720);
+                // Define its position – adjust as needed
+                span.AdjustPosition(new PositionSettings
+                {
+                    Margin = new MarginInfo
+                    {
+                        Left = 50,
+                        Top = 720
+                    }
+                });
 
                 // Append the span to the root of the tagged content tree
                 doc.TaggedContent.RootElement.AppendChild(span);
@@ -211,26 +207,17 @@ Run the program, then inspect `tagged_modified.pdf`. You’ve just **created spa
 
 | Question | Answer |
 |----------|--------|
-| *What if the PDF already has tags?* | Aspose merges the new span with the existing tree. Just make sure you’re appending to the correct parent (e.g., a specific `Div` or `Paragraph`) instead of the root if you need finer placement. |
-| *Can I add text inside the span?* | Absolutely. After creating the span, you can attach a `TextFragment` or other inline elements: `span.AppendChild(new TextFragment("Hello world"));` |
-| *How do I handle multiple pages?* | The `Bounds` rectangle is page‑relative, but you can also set `span.PageNumber` if you need to target a specific page. |
-| *Is there a limit to how many spans I can add?* | Practically none—just watch memory usage for huge documents. Aspose streams data efficiently. |
-| *What about PDF/A compliance?* | Adding tags improves PDF/A‑1b compliance, but you may need to set the conformance level on the `Document` object (`doc.Convert(conformanceLevel);`). |
+| *Can I add text inside the span?* | Absolutely. After creating the span, you can attach a `TextFragment` or other inline elements. |
 
 ---
 
 ## Pro Tips for Production‑Ready Tagging
 
-1. **Reuse the same `Rectangle` logic** for headers, footers, or watermarks—extract it into a helper method to avoid copy‑paste errors.  
-2. **Validate the tag tree** after modifications: `doc.TaggedContent.Validate();` will throw if the structure is broken.  
-3. **Combine with OCR** if you need to tag scanned text. Aspose’s OCR module can create hidden text layers, then you can wrap them in spans for better accessibility.  
-4. **Batch process** multiple PDFs by looping over files—just remember to dispose each `Document` in a `using` block to keep memory tidy.  
-
 ---
 
 ## Conclusion
 
-We’ve just walked through a complete, end‑to‑end example of how to **create span element pdf** using Aspose.Pdf, starting from **load pdf aspose**, defining precise bounds, and appending the element to the tagged‑content hierarchy. The snippet is ready to drop into any .NET project, and the explanations cover the *why* behind each line, so you can adapt it to more complex scenarios—multiple pages, custom parents, or even dynamic content generation.
+We’ve just walked through a complete, end‑to‑end example of how to **create span element pdf** using Aspose.Pdf, starting from **load pdf aspose**, defining precise position, and appending the element to the tagged‑content hierarchy. The snippet is ready to drop into any .NET project, and the explanations cover the *why* behind each line, so you can adapt it to more complex scenarios—multiple pages, custom parents, or even dynamic content generation.
 
 Next up, you might explore adding other tag types like `DivElement` or `LinkAnnotation` to enrich the document’s logical structure, or dive into Aspose’s PDF/A conversion utilities for compliance. Either way, you now have a solid foundation for building accessible, well‑structured PDFs programmatically.
 
