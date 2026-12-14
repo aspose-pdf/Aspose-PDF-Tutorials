@@ -72,7 +72,6 @@ pdf.Save("output.pdf");
 
 
 | [Change PDF Opacity with Aspose.PDF – Complete C# Guide]({{< relref "change-pdf-opacity-with-aspose-pdf-complete-c-guide" >}}) | Learn how to change PDF opacity using Aspose.PDF for .NET with a complete C# guide. |
-| [Change PDF opacity with Aspose.Pdf and save the file]({{< relref "change-pdf-opacity-with-aspose-pdf-and-save-the-file" >}}) | Learn how to change PDF opacity and save the file using Aspose.PDF for .NET with step-by-step instructions. |
 | [Confidential watermark PDF with Aspose: Add a Text Stamp to First Page]({{< relref "confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f" >}}) | Learn how to add a confidential text watermark to the first page of a PDF using Aspose.PDF for .NET. |
 | [bates numbering tutorial: Add Bates Numbers to PDFs with C#]({{< relref "bates-numbering-tutorial-add-bates-numbers-to-pdfs-with-c" >}}) | Learn how to add Bates numbers to PDF documents using Aspose.PDF for .NET with C# in this step-by-step tutorial. |
 | [Add Bates Numbering PDF in C# – Complete Guide]({{< relref "add-bates-numbering-pdf-in-c-complete-guide" >}}) | Learn how to add Bates numbering to PDF files using Aspose.PDF for .NET with a comprehensive C# guide. |
@@ -105,7 +104,6 @@ pdf.Save("output.pdf");
 | [Add transparency to PDF with Aspose.PDF – Complete C# Guide](./add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/) | Learn how to add transparency to PDF files using Aspose.PDF for .NET with a comprehensive C# guide. |
 | [Add Bates Numbering PDF in C# – Complete Guide](./add-bates-numbering-pdf-in-c-complete-guide/) | Learn how to add Bates numbering to PDF files using Aspose.PDF for .NET with a comprehensive C# guide. |
 | [How to set bates numbering options in C# – complete guide](./how-to-set-bates-numbering-options-in-c-complete-guide/) | Learn how to set Bates numbering options in PDF files using Aspose.PDF for .NET with this complete C# guide. |
-| [Change PDF opacity with Aspose.Pdf and save the file](./change-pdf-opacity-with-aspose-pdf-and-save-the-file/) | Learn how to change PDF opacity and save the file using Aspose.PDF for .NET with step-by-step instructions. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
