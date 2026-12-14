@@ -84,7 +84,6 @@
 | [使用 Aspose.Pdf 驗證 PDF 簽章 – 步驟說明指南](./verify-pdf-signature-with-aspose-pdf-step-by-step-guide/) |了解如何使用 Aspose.PDF for .NET 驗證 PDF 簽章的真實性與完整性。逐步指南確保您的文件安全。 |  
 | [PDF 簽章提取教學 – 如何在 C# 中列出 PDF 簽章](./pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/) |了解如何使用 Aspose.PDF for .NET 在 C# 中列出 PDF 檔案的所有簽章，提供逐步指導。 |
 | [PDF 簽章教學：在 C# 中驗證 PDF 的數位簽章](./pdf-signature-tutorial-verify-a-pdf-s-digital-signature-in-c/) |了解如何使用 Aspose.PDF for .NET 在 C# 中驗證 PDF 數位簽章的詳細步驟。 |
-| [如何在 C# 中驗證 PDF 簽章 – 完整步驟指南](./how-to-verify-pdf-signatures-in-c-complete-step-by-step-guid/) |了解如何使用 Aspose.PDF for .NET 在 C# 中驗證 PDF 簽章。逐步指南確保簽章完整性。 |  
 | [如何驗證 PDF – 完整的 C# 數位簽章指南](./how-to-verify-pdf-complete-c-guide-for-digital-signatures/) |了解如何使用 Aspose.PDF for .NET 以 C# 完整驗證 PDF 數位簽章，確保文件真實性與完整性。 |
 
 | [驗證 PDF 簽章（C#） – 完整 Aspose.Pdf 指南](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) |了解如何使用 Aspose.PDF for .NET 在 C# 中完整驗證 PDF 簽章的步驟與技巧。 |
