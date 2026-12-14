@@ -51,7 +51,6 @@ Aspose.PDF for .NET 的“使用标签 PDF 进行编程”教程将指导您如�
 | [在 C# 中创建带标签 PDF – Aspose PDF 完整指南](./create-tagged-pdf-in-c-aspose-pdf-complete-guide/) 本完整指南详细说明了如何使用 Aspose.PDF for .NET 在 C# 中创建符合 PDF/UA 标准的带标签 PDF。|  
 
 | [在 C# 中创建带标签的 PDF – 添加标题和可访问文本](./create-tagged-pdf-in-c-add-heading-accessible-text/) 通过本分步教程学习如何在 C# 中为 PDF 添加标题和可访问文本，以提升可访问性。|  
-| [在 C# 中创建带标签的 PDF – 分步指南](./create-tagged-pdf-in-c-step-by-step-guide/) 通过本分步指南，学习如何使用 Aspose.PDF for .NET 在 C# 中创建符合 PDF/UA 标准的带标签 PDF 文档。|  
 | [在 C# 中创建 PDF 文档 – 完整指南（带标签文本和定位）](./create-pdf-document-c-full-guide-with-tagged-text-and-positi/) 通过本完整分步指南，学习在 C# 使用 Aspose.PDF for .NET 创建带标签文本并进行精确定位的 PDF 文档。|  
 | [如何使用 Aspose.Pdf 编辑带标签的 PDF – 完整指南](./how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/) | 通过本完整分步指南，学习如何使用 Aspose.Pdf 在 .NET 中编辑带标签的 PDF，实现内容修改和合规性检查。|
 | [如何使用 Aspose.PDF 为 PDF 添加可访问性标签](./how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/) | 通过本教程学习使用 Aspose.PDF 为 PDF 文档添加可访问性标签，提升文档的可访问性和合规性。|
