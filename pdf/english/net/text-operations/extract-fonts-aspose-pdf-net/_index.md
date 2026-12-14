@@ -78,7 +78,7 @@ Start by loading your PDF document into an instance of the `Document` class.
 using Aspose.Pdf;
 
 // Initialize document object
-string dataDir = RunExamples.GetDataDir_AsposePdf_WorkingDocuments();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 Document doc = new Document(dataDir + "input.pdf");
 ```
 
@@ -95,11 +95,10 @@ foreach (Aspose.Pdf.Text.Font font in fonts)
 ```
 
 **Explanation:**
-- `FontUtilities.GetAllFonts()`: This method scans the PDF and returns an array of all unique fonts used.
 - The loop iterates over each font, outputting its name to the console.
 
 #### Key Configuration Options
-While this example focuses on basic extraction, Aspose.PDF offers various configuration options for more advanced use cases, such as specifying font subsets or optimizing for embedded fonts.
+While this example focuses on basic extraction, Aspose.PDF offers various configuration options for more advanced use cases, such as specifying font subsets.
 
 ### Troubleshooting Tips
 If you encounter issues:
@@ -120,7 +119,6 @@ When working with large PDFs or numerous files, consider these tips to enhance p
 
 **Best Practices:**
 - Regularly update Aspose.PDF to the latest version to benefit from performance improvements and bug fixes.
-- Dispose of `Document` objects properly to free up resources promptly.
 
 ## Conclusion
 Extracting fonts from PDFs using Aspose.PDF for .NET is a powerful capability that supports various document management tasks. By following this guide, you now have the tools to efficiently implement this functionality in your projects.
@@ -138,10 +136,6 @@ Extracting fonts from PDFs using Aspose.PDF for .NET is a powerful capability th
    - Ensure your document path is correct and check for any exceptions thrown by the `Document` constructor or methods.
 3. **Can I extract fonts from encrypted PDFs?**
    - Yes, but you'll need to decrypt the document first using Aspose.PDF's decryption features.
-4. **Is it possible to work with embedded fonts only?**
-   - While this tutorial focuses on extracting all fonts, Aspose.PDF allows filtering for specific font types through additional configurations.
-5. **How do I integrate Aspose.PDF with other systems?**
-   - Explore Aspose.PDF's APIs and consider using its connectors or REST API for integration with cloud services.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)
