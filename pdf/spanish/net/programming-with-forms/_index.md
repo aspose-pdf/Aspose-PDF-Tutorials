@@ -53,7 +53,6 @@ Estos tutoriales también ofrecen ejemplos de código detallados, explicaciones 
 | [Crear formulario multipágina en C# con Aspose.Pdf – Guía paso a paso](./create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/) Aprenda a crear un formulario PDF de varias páginas en C# usando Aspose.Pdf con esta guía paso a paso.  
 | [Agregar cuadro de texto a formulario PDF – Guía completa en C#](./add-text-box-to-pdf-form-complete-c-guide/) Aprenda a añadir y configurar cuadros de texto en formularios PDF usando Aspose.PDF para .NET con C#.  
 | [Importar FDF a PDF con C# – Guía completa paso a paso](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) Aprenda a importar archivos FDF a documentos PDF usando Aspose.PDF para .NET con C# en esta guía paso a paso.  
-| [Guardar documento PDF con Aspose.PDF – guía completa](./save-pdf-document-with-aspose-pdf-complete-guide/) | Aprenda a guardar documentos PDF usando Aspose.PDF para .NET con esta guía paso a paso. |
 
 | [Cómo crear PDF con Aspose – Agregar campo a la colección](./how-to-create-pdf-with-aspose-add-field-to-collection/) | Aprenda a agregar un campo a una colección en un PDF usando Aspose.PDF para .NET con esta guía paso a paso. |  
 

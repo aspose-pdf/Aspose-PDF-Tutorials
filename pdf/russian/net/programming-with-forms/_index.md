@@ -53,7 +53,6 @@
 | [Добавить текстовое поле в PDF-форму – Полное руководство C#](./add-text-box-to-pdf-form-complete-c-guide/) | Узнайте, как добавить текстовое поле в PDF-форму с помощью Aspose.PDF для .NET в полном руководстве на C#. |
 | [Создать многостраничную форму в C# с Aspose.Pdf – пошаговое руководство](./create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/) | Узнайте, как создать многостраничную форму PDF в C# с помощью Aspose.Pdf, следуя пошаговому руководству. |
 | [Импорт FDF в PDF с C# – Полное пошаговое руководство](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) | Узнайте, как импортировать файлы FDF в PDF с помощью C# и Aspose.PDF для .NET в этом полном пошаговом руководстве. |
-| [Сохранить PDF-документ с Aspose.PDF – полное руководство](./save-pdf-document-with-aspose-pdf-complete-guide/) | Узнайте, как полностью сохранить PDF-документ с помощью Aspose.PDF для .NET в этом подробном руководстве. |
 | [Как создать PDF с Aspose – Добавить поле в коллекцию](./how-to-create-pdf-with-aspose-add-field-to-collection/) | Узнайте, как добавить поле в коллекцию при создании PDF с помощью Aspose.PDF для .NET. |
 | [Создать PDF‑документ с несколькими виджетами TextBox – пошаговое руководство](./create-pdf-document-with-multiple-textbox-widgets-step-st/) | Узнайте, как создавать PDF‑документы с несколькими виджетами TextBox, используя Aspose.PDF для .NET в этом пошаговом руководстве. |
 
