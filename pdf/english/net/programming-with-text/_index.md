@@ -43,7 +43,6 @@ pdf.Save("output.pdf");
 | Title | Description |
 | --- | --- | 
 | [Add And Search Hidden Text In PDF File]({{< relref "add-and-search-hidden-text" >}}) | Learn to add and search for hidden text in PDF documents using Aspose.PDF for .NET. Step-by-step guide with code examples included. |
-| [Add Bates Numbers to PDF – bates numbering pdf]({{< relref "add-bates-numbers-to-pdf-bates-numbering-pdf" >}}) | Learn how to add Bates numbers to PDF files using Aspose.PDF for .NET with step-by-step instructions and code examples. |
 | [Add HTML Ordered List Into Documents]({{< relref "add-html-ordered-list-into-documents" >}}) | Learn to add HTML ordered lists in PDF documents using Aspose.PDF for .NET. Discover step-by-step instructions in this detailed tutorial. |
 | [Add HTML Using DOM]({{< relref "add-html-using-dom" >}}) | Learn how to add HTML content to PDF documents using Aspose.PDF for .NET in this step-by-step tutorial. Enhance your PDF files with dynamic HTML formatting easily. |
 | [Add HTML Using DOM And PDF Overwrite]({{< relref "add-html-using-dom-and-overwrite" >}}) | Learn how to add HTML content to PDF using Aspose.PDF for .NET. This step-by-step guide covers everything from setup to final saving. |
