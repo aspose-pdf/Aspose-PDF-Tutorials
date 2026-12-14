@@ -1,8 +1,7 @@
 ---
 category: general
 date: 2026-09-27
-description: Add bates numbering to PDF using Aspose.PDF in C#. Learn how to load
-  a PDF document, set Bates numbering options, and save the updated file.
+description: Add bates numbering to PDF using Aspose.PDF in C#. Learn how to load a PDF document, configure Bates numbering artifact, and save the updated file.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
@@ -14,15 +13,13 @@ keywords:
 - PDF Bates numbering example
 language: en
 lastmod: 2026-09-27
-og_description: Add bates numbering to PDF using Aspose.PDF in C#. This tutorial shows
-  you how to load a PDF document, configure Bates numbering, and save the result.
+og_description: Add bates numbering to PDF using Aspose.PDF in C#. This tutorial shows you how to load a PDF document, configure Bates numbering artifact, and save the result.
 og_image_alt: Screenshot of a PDF page displaying Bates numbers in the footer
 og_title: Add bates numbering to PDF with Aspose.PDF – C# guide
 schemas:
 - author: Aspose
   dateModified: '2026-09-27'
-  description: Add bates numbering to PDF using Aspose.PDF in C#. Learn how to load
-    a PDF document, set Bates numbering options, and save the updated file.
+  description: Add bates numbering to PDF using Aspose.PDF in C#. Learn how to load a PDF document, configure Bates numbering artifact, and save the updated file.
   headline: Add bates numbering to PDF using Aspose.PDF in C#
   type: TechArticle
 tags:
@@ -39,14 +36,14 @@ url: /net/programming-with-text/add-bates-numbering-to-pdf-using-aspose-pdf-in-c
 
 # Add bates numbering to PDF using Aspose.PDF in C#
 
-If you need to **add bates numbering** to a PDF file, this guide shows you a complete, ready‑to‑run solution. You’ll see how to **load a PDF document**, configure the Bates numbering options, and write the numbered file back to disk—all with Aspose.PDF for .NET.
+If you need to **add bates numbering** to a PDF file, this guide shows you a complete, ready‑to‑run solution. You’ll see how to **load a PDF document**, configure the Bates numbering artifact, and write the numbered file back to disk—all with Aspose.PDF for .NET.
 
 Applying Bates numbers is common in legal, law‑enforcement, and archival workflows. By the end of this tutorial you can embed a sequential identifier on every page, customize the prefix, and start the count at any number you choose.
 
 ## What you’ll learn
 
 * How to **load PDF document** content into an `Aspose.Pdf.Document` object.  
-* The exact steps **how to add bates numbering** with `BatesNumberingOptions`.  
+* The exact steps **how to add bates numbering** with `BatesNArtifact`.  
 * How to save the modified file while preserving original layout and quality.  
 
 No external tools are required—just the Aspose.PDF NuGet package and a .NET development environment (Visual Studio, VS Code, or Rider).  
@@ -81,16 +78,18 @@ Document doc = new Document(inputPath);
 
 **Why this matters:** The `Document` class parses the PDF structure, giving you access to pages, annotations, and metadata. Without loading the file first, you cannot apply any numbering.
 
-## Step 3: Configure Bates numbering options
+## Step 3: Configure Bates numbering artifact
 
-Create a `BatesNumberingOptions` object and set the desired prefix, start number, and optional formatting parameters.
+Create a `BatesNArtifact` object and set the desired prefix, start number, and optional formatting parameters.
 
 ```csharp
 using Aspose.Pdf;
+using Aspose.Pdf.Text;
 
 // ...
 
-BatesNumberingOptions batesOptions = new BatesNumberingOptions
+// Create a Bates numbering artifact with desired settings
+var batesArtifact = new BatesNArtifact
 {
     // Text that appears before the numeric part
     Prefix = "CASE01",
@@ -99,31 +98,32 @@ BatesNumberingOptions batesOptions = new BatesNumberingOptions
     StartNumber = 1,
 
     // Optional: customize the appearance
-    // The default places the number in the footer, centered.
-    // You can change Font, FontSize, Color, and Position if needed.
+    // You can change Font, FontSize, Color, and position if needed.
     // Example:
-    // Font = FontRepository.FindFont("Arial"),
-    // FontSize = 10,
-    // Color = Color.Black,
-    // Margin = new Margin(0, 0, 0, 20)
+    // TextState = { Font = FontRepository.FindFont("Arial"), FontSize = 10, ForegroundColor = Color.Black },
+    // BottomMargin = 20,
+    // ArtifactHorizontalAlignment = HorizontalAlignment.Right,
+    // Opacity = 0.5
 };
+
+// Add the artifact to all pages
+doc.Pages.AddBatesNumbering(batesArtifact);
 ```
 
-**Why this matters:** `BatesNumberingOptions` tells Aspose.PDF how to generate the label for each page. The `Prefix` helps you group related cases, while `StartNumber` lets you continue a sequence from a previous batch.
+**Why this matters:** `BatesNArtifact` tells Aspose.PDF how to generate the label for each page. The `Prefix` helps you group related cases, while `StartNumber` lets you continue a sequence from a previous batch. Additional properties such as `BottomMargin`, `ArtifactHorizontalAlignment`, and `TextState` let you control placement and styling.
 
 ## Step 4: Save the PDF with Bates numbers applied
 
-Pass the options object to the `Save` method. Aspose.PDF writes the numbers directly onto each page.
+After adding the artifact, simply save the document.
 
 ```csharp
 // Replace with the desired output path
 string outputPath = @"YOUR_DIRECTORY\output.pdf";
 
-// Save the document, applying the Bates numbering
-doc.Save(outputPath, batesOptions);
+// Save the document; the Bates numbers are already embedded
+doc.Save(outputPath);
 ```
 
-**Why this matters:** The overload `Save(string, BatesNumberingOptions)` combines the rendering step with the numbering process, ensuring that the output file contains the visible identifiers.
 
 ## Full example – everything together
 
@@ -132,6 +132,7 @@ Below is a single, self‑contained program you can copy, paste, and run. It dem
 ```csharp
 using System;
 using Aspose.Pdf;
+using Aspose.Pdf.Text;
 
 namespace BatesNumberingDemo
 {
@@ -143,21 +144,24 @@ namespace BatesNumberingDemo
             string inputPath = @"YOUR_DIRECTORY\input.pdf";
             Document doc = new Document(inputPath);
 
-            // 2️⃣ Set up Bates numbering options
-            BatesNumberingOptions batesOptions = new BatesNumberingOptions
+            // 2️⃣ Set up Bates numbering artifact
+            var batesArtifact = new BatesNArtifact
             {
                 Prefix = "CASE01",
                 StartNumber = 1,
                 // Optional appearance tweaks:
-                // Font = FontRepository.FindFont("Times New Roman"),
-                // FontSize = 9,
-                // Color = Color.DarkBlue,
-                // Margin = new Margin(0, 0, 0, 15)
+                // TextState = { Font = FontRepository.FindFont("Times New Roman"), FontSize = 9, ForegroundColor = Color.DarkBlue },
+                // BottomMargin = 15,
+                // ArtifactHorizontalAlignment = HorizontalAlignment.Right,
+                // Opacity = 0.8
             };
+
+            // Add the artifact to all pages
+            doc.Pages.AddBatesNumbering(batesArtifact);
 
             // 3️⃣ Save the document with Bates numbers
             string outputPath = @"YOUR_DIRECTORY\output.pdf";
-            doc.Save(outputPath, batesOptions);
+            doc.Save(outputPath);
 
             Console.WriteLine($"Bates numbering added. Output saved to: {outputPath}");
         }
@@ -176,17 +180,15 @@ CASE01-3
 ...
 ```
 
-The numbers appear in the footer by default, but you can move them by adjusting the `Margin` property in `BatesNumberingOptions`.
+You can move the numbers by adjusting properties such as `BottomMargin`, `ArtifactHorizontalAlignment`, or `Position` on the `BatesNArtifact`.
 
 ## Edge cases and common variations
 
 | Situation | What to adjust |
 |-----------|----------------|
-| **Different prefix per batch** | Change `Prefix` before calling `Save`. You can loop over multiple documents with distinct prefixes. |
+| **Different prefix per batch** | Change `Prefix` before adding the artifact. You can loop over multiple documents with distinct prefixes. |
 | **Continue numbering from a previous file** | Set `StartNumber` to the last used number + 1. |
-| **Place numbers in the header** | Use `batesOptions.Margin = new Margin(20, 0, 0, 0);` (top margin) or customize `batesOptions.Position`. |
-| **Custom font or color** | Assign `Font`, `FontSize`, and `Color` properties as shown in the commented section. |
-| **Large PDFs (1000+ pages)** | The operation is memory‑efficient; however, you may want to enable `doc.OptimizeResources()` before saving to reduce file size. |
+| **Custom font or color** | Use `batesArtifact.TextState.Font = FontRepository.FindFont("Arial"); batesArtifact.TextState.FontSize = 10; batesArtifact.TextState.ForegroundColor = Color.Black;` |
 
 **Pro tip:** If your workflow requires different numbering schemes per document, encapsulate the logic in a helper method:
 
@@ -194,14 +196,15 @@ The numbers appear in the footer by default, but you can move them by adjusting 
 static void ApplyBatesNumbering(string src, string dst, string prefix, int start)
 {
     var doc = new Document(src);
-    var opts = new BatesNumberingOptions { Prefix = prefix, StartNumber = start };
-    doc.Save(dst, opts);
+    var artifact = new BatesNArtifact { Prefix = prefix, StartNumber = start };
+    doc.Pages.AddBatesNumbering(artifact);
+    doc.Save(dst);
 }
 ```
 
 ## Conclusion
 
-You now know **how to add bates numbering** to any PDF using Aspose.PDF in C#. The tutorial covered loading the PDF document, configuring the numbering options, and saving the final file—all in a single, executable program.  
+You now know **how to add bates numbering** to any PDF using Aspose.PDF in C#. The tutorial covered loading the PDF document, configuring the numbering artifact, and saving the final file—all in a single, executable program.  
 
 From here you can explore related topics such as **adding watermarks**, **merging multiple PDFs**, or **extracting text** with Aspose.PDF. Experiment with different fonts, colors, and positions to match your organization’s formatting standards.
 
