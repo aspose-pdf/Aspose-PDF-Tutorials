@@ -43,7 +43,6 @@ Aspose.PDF の .NET 向けチュートリアル「スタンプと透かしを使
 | [PDFファイルのフッター内のテキスト](./text-in-footer/) Aspose.PDF for .NET を使用して PDF ファイルのフッターにテキストを追加する方法を学習します。 |  
 | [PDFファイルのヘッダー内のテキスト](./text-in-header/) Aspose.PDF for .NET を使用してPDFにテキストヘッダーを追加する方法をステップバイステップで学ぶチュートリアルです。ドキュメントを効率的かつ効果的に強化しましょう。 |  
 | [Bates番号付け PDF – 完全な C# ガイド](./add-bates-numbering-pdf-complete-c-guide/) Aspose.PDF for .NET を使用して PDF に Bates 番号付けを追加する方法を、ステップバイステップで解説します。 |  
-| [C# で PDF の不透明度を変更する – 完全な Aspose ガイド](./change-pdf-opacity-in-c-complete-aspose-guide/) Aspose.PDF for .NET を使用して C# で PDF の不透明度を変更する方法をステップバイステップで解説します。 |  
 | [Aspose.PDF を使用して PDF の不透明度を変更する方法 – 完全ガイド](./how-to-change-opacity-in-pdf-with-aspose-pdf-complete-guide/) Aspose.PDF for .NET を使用して PDF の不透明度を変更する手順を、ステップバイステップで詳しく解説します。 |  
 | [Aspose.Pdf を使用して PDF の不透明度を変更し、ファイルを保存する方法](./change-pdf-opacity-with-aspose-pdf-and-save-the-file/) Aspose.PDF for .NET を使用して PDF の不透明度を変更し、ファイルを保存する手順をステップバイステップで解説します。 |  
 | [Aspose を使用して PDF にベーツ番号を追加する方法 – ステップバイステップ ガイド](./how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/) Aspose.PDF for .NET を使用して PDF にベーツ番号を追加する手順を、ステップバイステップで解説します。 |  
