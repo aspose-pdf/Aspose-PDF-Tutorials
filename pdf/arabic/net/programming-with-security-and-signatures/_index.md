@@ -72,7 +72,6 @@
 | [كيفية التحقق من توقيعات PDF باستخدام سلطة شهادة في C#](./how-to-validate-pdf-signatures-with-a-certificate-authority/) | تعلم كيفية التحقق من توقيعات PDF باستخدام سلطة شهادة في C# خطوة بخطوة. |
 | [كيفية التحقق من صحة توقيعات PDF باستخدام Aspose.PDF في C#](./how-to-validate-pdf-signatures-using-aspose-pdf-in-c/) | تعلم خطوة بخطوة كيفية التحقق من صحة توقيعات ملفات PDF باستخدام Aspose.PDF و C#. |
 | [كيفية التحقق من التوقيعات في PDF باستخدام Aspose – C#](./how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/) | تعلّم كيفية التحقق من صحة التوقيعات الرقمية في ملفات PDF باستخدام Aspose.PDF لـ .NET. دليل خطوة بخطوة لضمان سلامة المستندات. |  
-| [التحقق من توقيع PDF في C# – دليل برمجة كامل](./verify-pdf-signature-in-c-complete-programming-guide/) | تعلم كيفية التحقق من صحة توقيع PDF باستخدام C# و Aspose.PDF في دليل شامل خطوة بخطوة. |
 | [التحقق من التوقيع الرقمي PDF في C# – دليل Aspose.PDF كامل](./validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/) | تعلم كيفية التحقق من صحة التوقيع الرقمي في ملفات PDF باستخدام C# و Aspose.PDF خطوة بخطوة. |
 | [التحقق من التوقيع الرقمي لملف PDF في C# باستخدام Aspose.Pdf](./verify-pdf-digital-signature-in-c-with-aspose-pdf/) | تعلم كيفية التحقق من صحة التوقيع الرقمي لملفات PDF باستخدام Aspose.PDF لـ .NET مع C# خطوة بخطوة. |
 | [دليل توقيع PDF: التحقق من التوقيع الرقمي لملف PDF في C#](./pdf-signature-tutorial-verify-a-pdf-s-digital-signature-in-c/) | تعلم كيفية التحقق من صحة التوقيع الرقمي لملف PDF باستخدام C# و Aspose.PDF خطوة بخطوة. |

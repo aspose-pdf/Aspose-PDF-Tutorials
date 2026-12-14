@@ -69,7 +69,6 @@
 | [開啟已簽署的 PDF – 讀取其數位簽章](./open-signed-pdf-how-to-read-its-digital-signatures/) |了解如何使用 Aspose.PDF for .NET 開啟已簽署的 PDF 並讀取其數位簽章。逐步指南協助您檢視簽章資訊。 |  
 
 | [如何使用 Aspose 驗證 PDF 中的簽章 – C# 教學](./how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/) |了解如何使用 Aspose.PDF for .NET 在 C# 中驗證 PDF 簽章，確保文件完整性與真實性。 |  
-| [在 C# 中驗證 PDF 簽章 – 完整程式設計指南](./verify-pdf-signature-in-c-complete-programming-guide/) |了解如何使用 Aspose.PDF for .NET 在 C# 中完整驗證 PDF 簽章的步驟與技巧。 |
 | [使用 Aspose.Pdf 檢查 PDF 簽章 – 完整指南](./check-pdf-signatures-with-aspose-pdf-complete-guide/) |了解如何使用 Aspose.PDF for .NET 在 C# 中檢查和驗證 PDF 簽章的完整步驟。 |  
 | [在 C# 中建立 PDF 簽章處理程式 – 列出簽章](./create-pdf-signature-handler-list-signatures-in-c/) |了解如何使用 Aspose.PDF for .NET 在 C# 中建立簽章處理程式，並列出 PDF 中的所有簽章。 |  
 | [在 C# 中建立 PKCS7 分離簽署者 – 完整指南](./create-pkcs7-detached-signer-in-c-complete-guide/) |了解如何使用 Aspose.PDF for .NET 在 C# 中建立 PKCS7 分離簽署，完整步驟指南。 |  
