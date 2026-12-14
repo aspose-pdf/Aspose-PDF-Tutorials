@@ -58,7 +58,6 @@
 | [استخراج توقيعات PDF في C# – دليل برمجة كامل](./retrieve-pdf-signatures-in-c-complete-programming-guide/) | تعلم كيفية استخراج توقيعات ملفات PDF باستخدام C# و Aspose.PDF خطوة بخطوة في دليل شامل. |
 | [كيفية التحقق من توقيع PDF الرقمي في C# – دليل كامل](./how-to-check-pdf-digital-signature-in-c-complete-guide/) | تعلم كيفية التحقق من التوقيع الرقمي لملفات PDF باستخدام C# و Aspose.PDF خطوة بخطوة. |
 | [التحقق من توقيع PDF الرقمي في C# – التحقق من توقيع PDF](./verify-pdf-digital-signature-in-c-validate-pdf-signature/) | تعلم كيفية التحقق من صحة التوقيع الرقمي لملفات PDF باستخدام C# و Aspose.PDF. |
-| [كيفية التحقق من صحة PDF باستخدام Aspose: التحقق من التوقيعات الرقمية](./how-to-validate-pdf-with-aspose-verify-digital-signatures/) | تعلم كيفية التحقق من صحة ملفات PDF والتأكد من صحة التوقيعات الرقمية باستخدام Aspose.PDF لـ .NET. |
 | [الحصول على توقيعات مدمجة في PDF باستخدام C# – دليل كامل](./get-embedded-signatures-pdf-in-c-complete-guide/) تعلم كيفية استخراج التوقيعات المدمجة في ملفات PDF باستخدام C# و Aspose.PDF في دليل شامل خطوة بخطوة. |
 | [التحقق من توقيع PDF في C# باستخدام Aspose.PDF – دليل كامل](./verify-pdf-signature-in-c-with-aspose-pdf-complete-guide/) | دليل شامل للتحقق من توقيعات PDF باستخدام C# و Aspose.PDF. |
 | [إنشاء خيارات التوقيع في C# – دليل كامل للتوقيع الرقمي](./create-signature-options-in-c-full-guide-to-digital-signing/) | تعلم كيفية إنشاء خيارات توقيع متقدمة في C# باستخدام Aspose.PDF لتوقيع رقمي موثوق. |
