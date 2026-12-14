@@ -62,6 +62,5 @@
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
-| [كيفية وضع علامة على ملف PDF باستخدام Aspose – دليل كامل لعلامات إمكانية الوصول إلى PDF](./how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/) | دليل شامل حول وضع علامات إمكانية الوصول على ملفات PDF باستخدام Aspose. |
 | [اجعل ملف PDF قابلاً للوصول باستخدام Aspose: إدراج فقرة PDF خطوة بخطوة](./make-pdf-accessible-with-aspose-insert-paragraph-pdf-step-by/) |تعلم كيفية جعل ملفات PDF قابلة للوصول بإضافة فقرات باستخدام Aspose.PDF لـ .NET خطوة بخطوة.|  
 | [إنشاء ملف PDF مُعلَّم في C# – إضافة عنوان ونص قابل للوصول](./create-tagged-pdf-in-c-add-heading-accessible-text/) | تعلم كيفية إنشاء ملف PDF مُعلَّم وإضافة عنوان ونص يمكن الوصول إليه باستخدام Aspose.PDF لـ .NET في C#. |  
