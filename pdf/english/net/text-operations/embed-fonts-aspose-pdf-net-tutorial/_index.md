@@ -75,7 +75,7 @@ With this setup, we're ready to explore embedding fonts into PDFs.
 In this section, we’ll break down the process of embedding custom fonts step-by-step.
 
 ### Overview
-Embedding a font ensures that your document maintains its intended look and feel across different viewers. This feature is crucial when dealing with documents containing brand-specific typography or stylistic elements.
+This feature is crucial when dealing with documents containing brand-specific typography or stylistic elements.
 
 #### Step 1: Create a New PDF Document
 
@@ -115,23 +115,21 @@ fragment.Segments.Add(segment);
 page.Paragraphs.Add(fragment);
 ```
 
-*Explanation:* We create a `TextFragment` and a `TextSegment`. The text state is configured to use "Arial" as the font, which we then set to be embedded into the PDF. This ensures that Arial will appear consistently across different viewers.
+*Explanation:* We create a `TextFragment` and a `TextSegment`. The text state is configured to use "Arial" as the font, which we then set to be embedded into the PDF.
 
 #### Step 4: Save the Document
 Finally, save your document with the embedded fonts:
 
 ```csharp
 // Define a path for saving the output file.
-string dataDir = RunExamples.GetDataDir_AsposePdf_WorkingDocuments();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 dataDir = dataDir + "EmbedFontWhileDocCreation_out.pdf";
 
 // Save PDF Document
 doc.Save(dataDir);
 ```
 
-*Explanation:* The document is saved to the specified location, preserving all embedded fonts.
-
-### Troubleshooting Tips
+## Troubleshooting Tips
 - **Missing Fonts:** If a font isn’t appearing as expected, ensure it’s installed on your system and correctly referenced in your code.
 - **License Issues:** Ensure you have set up a valid license file if you encounter any feature restrictions during development.
 
@@ -145,7 +143,6 @@ Integration possibilities include combining Aspose.PDF with other document proce
 
 ## Performance Considerations
 While embedding fonts enhances the appearance of your documents, consider performance implications:
-- **Resource Usage:** Embedding multiple custom fonts can increase file size. Optimize by including only necessary font variations.
 - **Memory Management:** Regularly dispose of large objects and use `using` statements where applicable to manage memory efficiently.
 
 ## Conclusion
@@ -154,17 +151,11 @@ This tutorial covered the essentials of embedding fonts in PDFs using Aspose.PDF
 Next, consider exploring additional features of Aspose.PDF, such as digital signatures or form filling, to further enhance your document processing capabilities.
 
 ## FAQ Section
-**1. Can I embed multiple fonts in a single PDF?**
-Yes, you can embed multiple fonts by configuring each text segment with its font settings.
-
 **2. What if the embedded font doesn't display correctly on another system?**
 Ensure you're using standard and widely supported fonts or include all necessary font variations when embedding.
 
 **3. How do I optimize file size when embedding fonts?**
 Include only required font styles (e.g., bold, italic) to minimize file size.
-
-**4. Is there a limit to the number of fonts I can embed in one document?**
-There's no strict limit, but consider performance and compatibility implications.
 
 **5. What are some good practices for using Aspose.PDF?**
 Always test your PDFs on multiple viewers to ensure consistent display across platforms.
