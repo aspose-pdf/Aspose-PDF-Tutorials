@@ -48,7 +48,6 @@ Aspose.PDF for .NET's "Programming with Tagged PDFs" tutorials walk you through 
 | [Text Structure Elements In PDF File](./text-structure-elements/) | Learn to manipulate text structure elements in PDFs with Aspose.PDF for .NET. This step-by-step guide covers everything you need to create structured PDFs. |  
 | [Validate PDF File](./validate-pdf/) | Learn how to validate a PDF file with Aspose.PDF for .NET. Check its compliance with standards and generate a validation report. |  
 | [Create Tagged PDF in C# – Aspose PDF Complete Guide](./create-tagged-pdf-in-c-aspose-pdf-complete-guide/) | Learn how to create a fully tagged PDF using Aspose.PDF for .NET in C# with this comprehensive guide. |  
-| [How to Edit Tagged PDF with Aspose.Pdf – Complete Guide](./how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/) | Learn how to edit tagged PDFs using Aspose.PDF for .NET in this comprehensive step-by-step guide. |  
 | [How to Tag PDF with Aspose.Pdf – Complete Programming Guide](./how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/) | Learn how to tag PDFs using Aspose.PDF in this comprehensive programming guide. |  
 | [Create PDF Document C# – Position Text and Add Structural Tree](./create-pdf-document-c-position-text-and-add-structural-tree/) | Learn how to position text and add a structural tree in a PDF document using Aspose.PDF for .NET in C# with this step‑by‑step tutorial. |  
 
