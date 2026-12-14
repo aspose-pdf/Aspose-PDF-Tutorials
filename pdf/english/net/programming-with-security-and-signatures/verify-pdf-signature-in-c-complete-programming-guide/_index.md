@@ -37,7 +37,7 @@ We'll cover everything from installing the library to handling edge‑cases like
 
 Before we dive in, make sure you have:
 
-- .NET 6.0 or later (the code also works on .NET Framework 4.7+)
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - Visual Studio 2022 (or any C# editor you prefer)
 - An **Aspose.Pdf for .NET** license or a temporary evaluation key
 - A signed PDF file you want to test (we’ll call it `Signed.pdf`)
@@ -51,16 +51,15 @@ No other third‑party packages are required.
 The first thing you need is the Aspose.Pdf library. You can grab it from NuGet:
 
 ```bash
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
 Or, if you’re using the Package Manager Console inside Visual Studio:
 
 ```powershell
-Install-Package Aspose.Pdf
+Install-Package Aspose.PDF
 ```
 
-> **Pro tip:** The free evaluation version adds a watermark to the output PDF, but it still lets you **check PDF signature** status perfectly.
 
 ## Step 2 – Prepare the Signed PDF Path
 
@@ -80,6 +79,7 @@ Aspose.Pdf provides two classes that work together: `Document` for general PDF o
 ```csharp
 using Aspose.Pdf;
 using Aspose.Pdf.Facades;
+using Aspose.Pdf.Security;
 
 // Load the PDF document
 using (var pdfDocument = new Document(inputPdfPath))
@@ -96,20 +96,25 @@ The `using` statements ensure that unmanaged resources are released promptly—s
 
 ## Step 4 – Verify Whether a Signature Is Compromised
 
-Aspose.Pdf’s `IsSignatureCompromised` method does the heavy lifting. It returns **true** if the signature fails any of these checks:
-
-1. Cryptographic integrity (the hash doesn’t match)
-2. Certificate validity (expired or revoked)
-3. Revocation list presence (the cert appears on a CRL or OCSP)
-
-You can target a specific page and signature index. In most cases the first signature on page 1 is what you care about:
+Aspose.Pdf does not expose a single `IsSignatureCompromised` method. Instead you obtain a detailed `VerificationResult` by calling `TryVerifySignature`.
 
 ```csharp
-// Checks the first signature on page 1
-bool isCompromised = pdfSignature.IsSignatureCompromised(1); // page 1, first signature
-```
+// Get the list of signatures
+var signatureNames = pdfSignature.GetSignatureNames();
 
-If you have multiple signatures, simply change the page number or call the overload that accepts a signature index.
+// Verify the first signature (if any)
+if (signatureNames.Count > 0)
+{
+    var firstSignature = signatureNames[0];
+    if (pdfSignature.TryVerifySignature(firstSignature, out VerificationResult result))
+    {
+        bool isCompromised = result.IsCompromised;
+        Console.WriteLine(isCompromised
+            ? "Signature is compromised!"
+            : "Signature looks OK.");
+    }
+}
+```
 
 ## Step 5 – Interpret the Result
 
@@ -125,20 +130,23 @@ When the result is `false`, you can be reasonably confident that the **validate 
 
 ## Step 6 – Handling Multiple Signatures (Edge Cases)
 
-Real‑world PDFs often contain several signatures—think of a contract that gets signed by multiple parties. To iterate over all signatures, you can use the `GetSignatureCount` method and loop:
+Real‑world PDFs often contain several signatures—think of a contract that gets signed by multiple parties. To iterate over all signatures, retrieve the collection returned by `GetSignatureNames()` and loop through it:
 
 ```csharp
-int totalSignatures = pdfSignature.GetSignatureCount();
+var signatureNames = pdfSignature.GetSignatureNames();
 
-for (int i = 1; i <= totalSignatures; i++)
+for (int i = 0; i < signatureNames.Count; i++)
 {
-    bool compromised = pdfSignature.IsSignatureCompromised(i);
-    Console.WriteLine($"Signature #{i} on page {pdfSignature.GetSignaturePageNumber(i)}: " +
-                      (compromised ? "Compromised" : "Valid"));
+    var sigName = signatureNames[i];
+    if (pdfSignature.TryVerifySignature(sigName, out VerificationResult result))
+    {
+        Console.WriteLine($"Signature \"{sigName.Name}\": " +
+                          (result.IsCompromised ? "Compromised" : "Valid"));
+    }
 }
 ```
 
-This snippet **checks PDF signature** status for every entry, giving you a full audit trail. Remember that page numbers are 1‑based in Aspose.Pdf.
+This snippet **checks PDF signature** status for every entry, giving you a full audit trail. Note that Aspose.Pdf does not expose a direct method to retrieve the page number of a signature, so the output focuses on the signature name and its validity.
 
 ## Step 7 – Full Working Example
 
@@ -148,6 +156,7 @@ Putting it all together, here’s a self‑contained program you can copy‑past
 using System;
 using Aspose.Pdf;
 using Aspose.Pdf.Facades;
+using Aspose.Pdf.Security;
 
 class Program
 {
@@ -160,22 +169,28 @@ class Program
         using (var pdfDocument = new Document(inputPdfPath))
         using (var pdfSignature = new PdfFileSignature(pdfDocument))
         {
-            // 3️⃣ Verify the first signature on page 1
-            bool isSignatureCompromised = pdfSignature.IsSignatureCompromised(1);
-
-            // 4️⃣ Output the verification result
-            Console.WriteLine(isSignatureCompromised
-                ? "Signature is compromised!"
-                : "Signature looks OK.");
-
-            // 5️⃣ (Optional) Loop through all signatures for a complete audit
-            int count = pdfSignature.GetSignatureCount();
-            for (int i = 1; i <= count; i++)
+            // 3️⃣ Verify the first signature (if any)
+            var signatureNames = pdfSignature.GetSignatureNames();
+            if (signatureNames.Count > 0)
             {
-                bool compromised = pdfSignature.IsSignatureCompromised(i);
-                int page = pdfSignature.GetSignaturePageNumber(i);
-                Console.WriteLine($"Signature #{i} on page {page}: " +
-                                  (compromised ? "Compromised" : "Valid"));
+                var firstSignature = signatureNames[0];
+                if (pdfSignature.TryVerifySignature(firstSignature, out VerificationResult result))
+                {
+                    Console.WriteLine(result.IsCompromised
+                        ? "Signature is compromised!"
+                        : "Signature looks OK.");
+                }
+            }
+
+            // 4️⃣ (Optional) Loop through all signatures for a complete audit
+            for (int i = 0; i < signatureNames.Count; i++)
+            {
+                var sigName = signatureNames[i];
+                if (pdfSignature.TryVerifySignature(sigName, out VerificationResult result))
+                {
+                    Console.WriteLine($"Signature \"{sigName.Name}\": " +
+                                      (result.IsCompromised ? "Compromised" : "Valid"));
+                }
             }
         }
 
@@ -190,29 +205,20 @@ class Program
 
 ```
 Signature looks OK.
-Signature #1 on page 1: Valid
+Signature "Signature1": Valid
 Press any key to exit...
 ```
 
-If the signature fails any of the integrity checks, the first line will read `Signature is compromised!` and the loop will flag the offending entry.
+If any signature fails the integrity checks, the corresponding lines will indicate **Compromised**.
 
 ## Common Questions & Gotchas
 
 - **What if the PDF has no signatures?**  
-  `GetSignatureCount` will return `0`, and calling `IsSignatureCompromised(1)` throws an `ArgumentOutOfRangeException`. Always check the count first.
-
-- **Do I need a license to use `IsSignatureCompromised`?**  
-  The evaluation version works fine for checking; you only need a full license if you plan to modify or sign PDFs later.
-
-- **Can I validate a signature against a custom trust store?**  
-  Yes. Aspose.Pdf lets you supply a `CertificateStore` object to the `PdfFileSignature` constructor. That’s a deeper dive, but the same **validate PDF digital signature** principle applies.
-
-- **Is the method thread‑safe?**  
-  Each `Document` instance should be confined to a single thread. If you need parallel processing, create a separate `Document` per thread.
+  `GetSignatureNames()` will return an empty collection, and the example safely skips verification.
 
 ## Conclusion
 
-You now know how to **verify PDF signature** in C# using Aspose.Pdf, how to **validate PDF digital signature**, and how to **check PDF signature** status across multiple pages. The complete, runnable example demonstrates the entire flow—from loading the document to interpreting the result and handling edge cases.
+You now know how to **verify PDF signature** in C# using Aspose.Pdf, how to **validate PDF digital signature**, and how to **check PDF signature** status across multiple signatures. The complete, runnable example demonstrates the entire flow—from loading the document to interpreting the result and handling edge cases.
 
 Ready for the next step? Try integrating this verification logic into a web API that rejects uploaded PDFs with compromised signatures, or explore how to extract signer details for audit logs. Both scenarios build on the same core concepts you just mastered.
 
