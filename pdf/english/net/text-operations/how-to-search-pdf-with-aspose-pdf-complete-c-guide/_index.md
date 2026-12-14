@@ -25,18 +25,8 @@ schemas:
     invoice data, use regex, read fragments, and filter PDF content efficiently.
   name: How to Search PDF with Aspose.Pdf – Complete C# Guide
   steps:
-  - name: What if the PDF is scanned (image‑only)?
-    text: Aspose.Pdf’s text extraction works on **text‑based** PDFs. For scanned documents
-      you’ll need an OCR add‑on (e.g., Aspose.OCR). The same regex logic applies once
-      the OCR layer converts images to searchable text.
-  - name: How to limit the search to a single page?
-    text: 'Replace the `Accept` call with:'
   - name: Can I extract the numeric value after “Total:”?
     text: 'Sure—just capture the digits using a group:'
-  - name: Does the search respect PDF’s hidden layers?
-    text: Aspose.Pdf reads the logical text order, ignoring hidden or invisible layers
-      by default. If you need to include those, explore the `TextAbsorber`’s `SearchHiddenText`
-      property.
   type: HowTo
 tags:
 - Aspose.Pdf
@@ -60,7 +50,7 @@ In this guide we’ll walk through a hands‑on solution that not only shows **h
 
 Before we dive in, make sure you have the following:
 
-- .NET 6.0 SDK or later (the code works on .NET Core as well)
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - An Aspose.Pdf for .NET license (or a free evaluation key)
 - A sample PDF named `invoice.pdf` placed in a folder you can reference
 - A basic understanding of C# and regular expressions
@@ -72,10 +62,8 @@ If any of those sound unfamiliar, don’t panic—each piece will be explained a
 Open your terminal or Package Manager Console and run:
 
 ```bash
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
-
-That single line pulls in the entire PDF processing engine, giving you access to `Document`, `TextFragmentAbsorber`, and a host of other utilities.
 
 ## Step 2: Define the Regex Patterns (How to Use Regex)
 
@@ -117,11 +105,11 @@ using Aspose.Pdf.Text;
 // Step 4: Create a TextFragmentAbsorber that uses the regex patterns
 var textAbsorber = new TextFragmentAbsorber(
     regexPatterns,
-    new TextSearchOptions(true)   // enable case‑insensitive search
+    new TextSearchOptions(true)   // enables regular‑expression mode
 );
 ```
 
-Notice the `true` flag inside `TextSearchOptions`. It tells the engine to treat the search as case‑insensitive, mirroring our earlier `RegexOptions`. This double‑layered safety nets any oddities in the PDF’s internal text encoding.
+Notice the `true` flag inside `TextSearchOptions`. It enables regular‑expression mode, which is required when using regex patterns. The case‑insensitivity is already handled by the `RegexOptions.IgnoreCase` flags set on the regular expressions.
 
 ## Step 5: Apply the Absorber to All Pages (How to Filter PDF)
 
@@ -182,7 +170,7 @@ class Program
         // 3️⃣ Create absorber (how to read fragments)
         var textAbsorber = new TextFragmentAbsorber(
             regexPatterns,
-            new TextSearchOptions(true)   // case‑insensitive
+            new TextSearchOptions(true)   // enables regular‑expression mode
         );
 
         // 4️⃣ Apply absorber to every page (how to filter pdf)
@@ -194,33 +182,11 @@ class Program
         {
             Console.WriteLine($"Found: {fragment.Text}");
         }
-
-        // Optional: Save a copy with highlighted matches
-        textAbsorber.TextSearchOptions.HighlightAll = true;
-        pdfDocument.Save("output_highlighted.pdf");
-        Console.WriteLine("Highlighted PDF saved as output_highlighted.pdf");
     }
 }
 ```
 
-**Explanation of the optional part:**  
-If you set `HighlightAll = true` before saving, Aspose will underline every matched fragment in the output PDF. This visual cue is handy when you need to verify the search results manually.
-
 ## Common Questions & Edge Cases
-
-### What if the PDF is scanned (image‑only)?
-
-Aspose.Pdf’s text extraction works on **text‑based** PDFs. For scanned documents you’ll need an OCR add‑on (e.g., Aspose.OCR). The same regex logic applies once the OCR layer converts images to searchable text.
-
-### How to limit the search to a single page?
-
-Replace the `Accept` call with:
-
-```csharp
-pdfDocument.Pages[2].Accept(textAbsorber); // search only page 2
-```
-
-That’s useful when you know invoices always appear on a specific page.
 
 ### Can I extract the numeric value after “Total:”?
 
@@ -240,16 +206,10 @@ if (match.Success)
 }
 ```
 
-### Does the search respect PDF’s hidden layers?
-
-Aspose.Pdf reads the logical text order, ignoring hidden or invisible layers by default. If you need to include those, explore the `TextAbsorber`’s `SearchHiddenText` property.
-
 ## Pro Tips (E‑E‑A‑T Signals)
 
 - **Cache the regex objects** if you’re processing many PDFs in a batch; recompiling each time hurts performance.
 - **Dispose of the `Document`** promptly (the `using` statement handles it) to free file handles on Windows.
-- **Log the page number** (`fragment.PageNumber`) for audit trails; many compliance scenarios require proof of where data was found.
-- **Combine multiple absorbers** if you have vastly different patterns (e.g., dates vs. amounts). Each absorber can target its own set of pages.
 
 ## Conclusion
 
