@@ -122,10 +122,15 @@ page.Annotations.Add(link);
 This creates a hyperlink directing to the specified URL.
 ##### Add Borders
 ```csharp
-textFragment.TextState.LineWidth = 2;
-textFragment.TextState.LineColor = Aspose.Pdf.Color.Red;
+using Aspose.Pdf.Annotations;
+// Create a square annotation that matches the text fragment's rectangle
+var border = new Aspose.Pdf.Annotations.SquareAnnotation(page, textFragment.Rectangle);
+border.Border = new Border(border) { Width = 2 };
+border.Color = Aspose.Pdf.Color.Red; // Border color
+page.Annotations.Add(border);
 ```
-These lines add a red border around your text fragment.
+These lines add a red border around the text fragment by using a square annotation.
+
 ## Practical Applications
 ### Real-World Use Cases
 1. **Invoices and Receipts**: Automatically generate styled invoices with dynamic data.
