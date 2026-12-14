@@ -53,7 +53,6 @@
 | [إنشاء مُوقّع PKCS7 منفصل في C# – دليل كامل](./create-pkcs7-detached-signer-in-c-complete-guide/) | تعلم كيفية إنشاء توقيع PKCS7 منفصل في C# باستخدام Aspose.PDF لـ .NET. دليل خطوة بخطوة شامل. |
 | [استرجاع أسماء توقيعات PDF باستخدام Aspose.PDF في C#](./retrieve-pdf-signature-names-with-aspose-pdf-in-c/) | تعلم كيفية استخراج أسماء التوقيعات الرقمية من ملفات PDF باستخدام Aspose.PDF في بيئة C#. |
 | [التحقق من صحة توقيع PDF باستخدام Aspose.PDF – دليل C# كامل](./check-pdf-signature-validity-with-aspose-pdf-complete-c-guid/) | تعلم كيفية التحقق من صحة توقيعات PDF باستخدام Aspose.PDF في دليل شامل خطوة بخطوة بلغة C#. |  
-| [التحقق من التوقيع الرقمي لملف PDF باستخدام Aspose.PDF – دليل C# كامل](./verify-digital-signature-pdf-with-aspose-pdf-complete-c-guid/) | تعلم كيفية التحقق من التوقيع الرقمي لملفات PDF باستخدام Aspose.PDF في دليل شامل خطوة بخطوة بلغة C#. |
 | [التحقق من توقيع PDF باستخدام Aspose.PDF – دليل C# كامل](./verify-pdf-signature-with-aspose-pdf-complete-c-guide/) | تعلم كيفية التحقق من توقيع PDF باستخدام Aspose.PDF في دليل شامل خطوة بخطوة بلغة C#. |
 | [كيفية استخدام أداة التحقق في C# – دليل كامل للتحقق من صحة التوقيع](./how-to-use-validator-in-c-complete-guide-to-checking-signatu/) | تعلم كيفية استخدام أداة التحقق في C# للتحقق من صحة التوقيعات الرقمية في ملفات PDF باستخدام Aspose.PDF لـ .NET. |
 | [التحقق من توقيع PDF في C# – دليل Aspose.PDF كامل](./verify-pdf-signature-in-c-complete-aspose-pdf-guide/) | تعلم كيفية التحقق من توقيع PDF باستخدام C# و Aspose.PDF في دليل شامل خطوة بخطوة. |
