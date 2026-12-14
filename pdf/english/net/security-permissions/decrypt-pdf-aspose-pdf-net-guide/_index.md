@@ -37,7 +37,6 @@ Ready to get started? Let’s begin with the prerequisites!
 Before we start, ensure you have the following:
 1. **Required Libraries and Dependencies**:
    - The latest version of Aspose.PDF for .NET library.
-   - .NET Core or .NET Framework installed on your machine.
 
 2. **Environment Setup**:
    - Set up your development environment with Visual Studio or another compatible IDE supporting C#.
@@ -80,13 +79,15 @@ In this section, we'll walk through decrypting a PDF using Aspose.PDF for .NET. 
 
 Begin by loading your encrypted PDF file. You'll need to provide both the path to the document and its password:
 ```csharp
+using System.IO;
+
 // Set up the directory path
-dataDir = RunExamples.GetDataDir_AsposePdf_SecuritySignatures();
+string dataDir = "YOUR DOCUMENT DIRECTORY/";
 
 // Load the encrypted document using a password
-Document document = new Document(dataDir + "Decrypt.pdf", "password");
+Document document = new Document(Path.Combine(dataDir, "Decrypt.pdf"), "password");
 ```
-**Explanation**: Here, we initialize an Aspose.Pdf.Document object by passing the file path and password. This step is crucial as it verifies your access to the PDF content.
+**Explanation**: Here, we initialize an `Aspose.Pdf.Document` object by passing the file path and password.
 
 ### Step 2: Decrypt the PDF
 
@@ -95,17 +96,16 @@ Once loaded, you can proceed with decrypting the document:
 // Perform decryption
 document.Decrypt();
 ```
-**Explanation**: The `Decrypt()` method removes any existing encryption from the PDF. This action is irreversible, so ensure this step aligns with your security policies.
 
 ### Step 3: Save the Decrypted Document
 
 After decryption, save the updated document to a specified location:
 ```csharp
 // Define output path for the decrypted file
-dataDir = dataDir + "Decrypt_out.pdf";
+string outputPath = Path.Combine(dataDir, "Decrypt_out.pdf");
 
 // Save the document
-document.Save(dataDir);
+document.Save(outputPath);
 ```
 **Explanation**: The `Save()` method writes the changes back to disk. Make sure your application has write permissions in the target directory.
 
@@ -123,7 +123,6 @@ Decrypting PDFs with Aspose.PDF for .NET can be useful in several scenarios:
 ## Performance Considerations
 
 When working with Aspose.PDF for .NET, consider the following performance tips:
-- **Optimize Memory Usage**: Dispose of Document objects when not needed using `using` statements or explicit calls to `Dispose()`.
 - **Batch Processing**: For multiple files, implement batch processing to enhance efficiency.
 - **Asynchronous Operations**: Utilize asynchronous methods where applicable to avoid blocking operations in your application.
 
@@ -139,15 +138,6 @@ To further enhance your skills, consider exploring other features of Aspose.PDF 
 
 1. **Can I use Aspose.PDF for .NET in commercial applications?**
    - Yes, after purchasing a license from [Aspose's purchase page](https://purchase.aspose.com/buy).
-
-2. **What are the system requirements for using Aspose.PDF for .NET?**
-   - .NET Framework 4.0 or later; Visual Studio 2015 or newer.
-
-3. **How do I handle large PDF files with Aspose.PDF?**
-   - Use streaming to process parts of the file, reducing memory usage.
-
-4. **Is there support for other languages besides C#?**
-   - Yes, Aspose.PDF supports multiple languages including Java and Python through respective APIs.
 
 5. **What if I encounter an error during decryption?**
    - Check your password validity and ensure proper file permissions.
