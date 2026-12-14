@@ -42,7 +42,6 @@ Os tutoriais "Programação com Carimbos e Marcas D'água" do Aspose.PDF para .N
 | [Texto no cabeçalho do arquivo PDF](./text-in-header/) | Aprenda a adicionar cabeçalhos de texto a PDFs usando o Aspose.PDF para .NET com este tutorial passo a passo. Aprimore seus documentos com eficiência e eficácia. |  
 | [Adicionar numeração Bates a PDFs com C#](./bates-numbering-tutorial-add-bates-numbers-to-pdfs-with-c/) | Aprenda a inserir numeração Bates em documentos PDF usando Aspose.PDF para .NET com C# em um guia passo a passo. |  
 | [Alterar Opacidade de PDF com Aspose.PDF – Guia Completo em C#](./change-pdf-opacity-with-aspose-pdf-complete-c-guide/) | Aprenda a alterar a opacidade de páginas PDF usando Aspose.PDF para .NET com este guia completo em C#. |
-| [Alterar opacidade do PDF com Aspose.Pdf e salvar o arquivo](./change-pdf-opacity-with-aspose-pdf-and-save-the-file/) | Aprenda a mudar a opacidade de um PDF e salvar o arquivo usando Aspose.PDF para .NET com este guia passo a passo. |
 | [Como adicionar numeração Bates em PDF com Aspose – Guia passo a passo](./how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/) | Aprenda a adicionar numeração Bates a arquivos PDF usando Aspose.PDF para .NET com este guia passo a passo. |
 | [Como definir opções de numeração Bates em C# – guia completo](./how-to-set-bates-numbering-options-in-c-complete-guide/) | Aprenda a configurar opções avançadas de numeração Bates em PDFs usando Aspose.PDF para .NET com este guia passo a passo. |
 

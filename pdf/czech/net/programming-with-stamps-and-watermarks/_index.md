@@ -43,7 +43,6 @@ Výukové programy „Programování s razítky a vodoznaky“ pro .NET od Aspos
 | [Text v zápatí PDF souboru](./text-in-footer/) | Naučte se, jak přidat text do zápatí PDF souboru pomocí Aspose.PDF pro .NET. |  
 | [Text v záhlaví PDF souboru](./text-in-header/) | Naučte se přidávat textové záhlaví do PDF souborů pomocí Aspose.PDF pro .NET s tímto podrobným návodem. Vylepšete své dokumenty efektivně a účinně. |  
 | [Tutoriál Bates číslování: Přidání Bates čísel do PDF pomocí C#](./bates-numbering-tutorial-add-bates-numbers-to-pdf-with-c/) | Naučte se, jak přidat Bates čísla do PDF souborů pomocí Aspose.PDF pro .NET a C# s podrobným návodem a ukázkovým kódem. |  
-| [Změna neprůhlednosti PDF pomocí Aspose.Pdf a uložení souboru](./change-pdf-opacity-with-aspose-pdf-and-save-the-file/) |  |
 | [Jak přidat Batesovo číslování do PDF s Aspose – krok za krokem](./how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/) | Naučte se, jak pomocí Aspose.PDF pro .NET přidat Batesovo číslování do PDF souborů v několika jednoduchých krocích. |  
 | [Jak nastavit možnosti Batesova číslování v C# – kompletní průvodce](./how-to-set-bates-numbering-options-in-c-complete-guide/) Naučte se nastavit možnosti Batesova číslování v PDF pomocí Aspose.PDF pro .NET v C#. |  
 

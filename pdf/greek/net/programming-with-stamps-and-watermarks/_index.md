@@ -56,7 +56,6 @@
 | [Πώς να προσθέσετε υδατογράφημα PDF – Προσθήκη κειμένου επικάλυψης PDF με το Aspose](./how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/) | Μάθετε πώς να προσθέσετε υδατογράφημα κειμένου σε PDF χρησιμοποιώντας το Aspose.PDF για .NET με βήμα-βήμα οδηγίες. |  
 | [Προσθήκη διαφάνειας σε PDF με Aspose.PDF – Πλήρης οδηγός C#](./add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/) | Μάθετε πώς να εφαρμόσετε διαφάνεια σε αρχεία PDF χρησιμοποιώντας το Aspose.PDF για .NET σε πλήρη οδηγό C#. |  
 | [Πώς να ορίσετε επιλογές αρίθμησης Bates σε C# – πλήρης οδηγός](./how-to-set-bates-numbering-options-in-c-complete-guide/) Μάθετε πώς να ρυθμίσετε τις επιλογές αρίθμησης Bates σε PDF χρησιμοποιώντας το Aspose.PDF για .NET με C#. |  
-| [Αλλαγή διαφάνειας PDF με Aspose.Pdf και αποθήκευση του αρχείου](./change-pdf-opacity-with-aspose-pdf-and-save-the-file/) Μάθετε πώς να ρυθμίσετε τη διαφάνεια ενός PDF και να αποθηκεύσετε το αρχείο χρησιμοποιώντας Aspose.Pdf για .NET. |  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
