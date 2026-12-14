@@ -35,7 +35,7 @@ In this guide we’ll walk through **how to add bates** to every page of a PDF, 
 
 ## What You’ll Need
 
-- **Aspose.Pdf for .NET** (version 23.10 or newer). The library is commercial, but a free evaluation works just fine for testing.
+- **Aspose.Pdf for .NET** (the latest version). The library is commercial, but a free evaluation works just fine for testing.
 - A .NET development environment (Visual Studio, Rider, or the `dotnet` CLI).
 - An input PDF (`input.pdf`) you want to tag.
 - A little patience for the occasional edge‑case (we’ll cover those).
@@ -51,7 +51,7 @@ To keep things tidy, start a fresh console app:
 ```bash
 dotnet new console -n BatesNumberingDemo
 cd BatesNumberingDemo
-dotnet add package Aspose.Pdf
+dotnet add package Aspose.PDF
 ```
 
 The `dotnet add package` command pulls the latest Aspose.Pdf assembly from NuGet, so you’re ready to code.
@@ -67,7 +67,6 @@ Opening the document is straightforward. We’ll use a `using` block so the file
 ```csharp
 using Aspose.Pdf;
 using Aspose.Pdf.Annotations;
-using System.Drawing;   // Required for Color
 
 class Program
 {
@@ -93,16 +92,15 @@ class Program
 Aspose.Pdf treats Bates numbers as *artifacts*—metadata that can be rendered on‑screen or printed, but doesn’t become a permanent content stream unless you flatten the PDF. Here’s the object we’ll attach to each page:
 
 ```csharp
-var batesArtifact = new BatesNumberArtifact
+var batesArtifact = new BatesNArtifact
 {
     Prefix = "CASE-",
     StartNumber = 1000,
-    Increment = 1,
-    X = 36,               // 0.5 inch from the left edge (points)
-    Y = 36,               // 0.5 inch from the bottom edge (points)
-    FontSize = 9,
-    FontColor = Color.Black
+    NumberOfDigits = 6,
+    Position = new Point(36, 36) // 0.5 inch from left and bottom (points)
 };
+batesArtifact.TextState.FontSize = 9;
+batesArtifact.TextState.ForegroundColor = Color.Black;
 ```
 
 ### Why use an artifact?
@@ -111,7 +109,7 @@ var batesArtifact = new BatesNumberArtifact
 - **Flexibility:** You can later flatten the PDF if you need a “hard‑coded” stamp for legal submission.
 - **Precision:** Positioning uses points (1/72 inch), giving you pixel‑perfect control.
 
-If you need a different prefix or a larger font, just tweak the properties. The `Increment` field determines how the number steps from page to page—perfect for the **add sequential page numbers** requirement.
+If you need a different prefix or a larger font, just tweak the properties.
 
 ## Step 4: Attach the Artifact to Every Page
 
@@ -131,7 +129,7 @@ If your PDF already contains Bates artifacts, you might end up with duplicates. 
 ```csharp
 foreach (Page page in pdfDocument.Pages)
 {
-    bool alreadyHasBates = page.Artifacts.Any(a => a is BatesNumberArtifact);
+    bool alreadyHasBates = page.Artifacts.Any(a => a is BatesNArtifact);
     if (!alreadyHasBates)
         page.Artifacts.Add(batesArtifact);
 }
@@ -155,7 +153,7 @@ When you open `output.pdf` in any viewer, you’ll see “CASE‑1000”, “CAS
 If the recipient requires a non‑editable PDF (common in court filings), flatten the pages:
 
 ```csharp
-pdfDocument.FlattenAllPages();   // Turns artifacts into permanent content
+pdfDocument.Flatten();   // Turns artifacts into permanent content
 pdfDocument.Save(outputPdfPath);
 ```
 
@@ -168,8 +166,8 @@ Below is the complete program you can copy‑paste into `Program.cs`. It include
 ```csharp
 using Aspose.Pdf;
 using Aspose.Pdf.Annotations;
+using Aspose.Pdf.Text;
 using System;
-using System.Drawing;
 using System.Linq;
 
 class Program
@@ -181,27 +179,26 @@ class Program
 
         using (var pdfDocument = new Document(sourcePdfPath))
         {
-            var batesArtifact = new BatesNumberArtifact
+            var batesArtifact = new BatesNArtifact
             {
                 Prefix = "CASE-",
                 StartNumber = 1000,
-                Increment = 1,
-                X = 36,
-                Y = 36,
-                FontSize = 9,
-                FontColor = Color.Black
+                NumberOfDigits = 6,
+                Position = new Point(36, 36)
             };
+            batesArtifact.TextState.FontSize = 9;
+            batesArtifact.TextState.ForegroundColor = Color.Black;
 
             foreach (Page page in pdfDocument.Pages)
             {
                 // Prevent duplicate artifacts if the PDF was processed before
-                bool alreadyHasBates = page.Artifacts.Any(a => a is BatesNumberArtifact);
+                bool alreadyHasBates = page.Artifacts.Any(a => a is BatesNArtifact);
                 if (!alreadyHasBates)
                     page.Artifacts.Add(batesArtifact);
             }
 
             // Uncomment the next line if you need a flattened PDF for legal submission
-            // pdfDocument.FlattenAllPages();
+            // pdfDocument.Flatten();
 
             pdfDocument.Save(outputPdfPath);
         }
@@ -217,11 +214,9 @@ Run it with `dotnet run` and watch the console confirm the operation.
 
 | Question | Answer |
 |----------|--------|
-| **Can I change the position per page?** | Yes. Instead of a single `batesArtifact`, create a new one inside the loop and set `X`/`Y` based on page size. |
-| **What if the PDF is password‑protected?** | Load it with `new Document(sourcePdfPath, new LoadOptions { Password = "mySecret" })`. The rest of the workflow stays unchanged. |
-| **Do I need to worry about performance on huge files?** | Adding artifacts is O(N) where N = page count, and memory usage stays low because Aspose streams pages. For PDFs >10 000 pages, consider processing in batches to avoid long GC pauses. |
-| **Is the numbering resettable per section?** | Absolutely. Set `StartNumber` to a new value before you hit the first page of the next section, or create a second `BatesNumberArtifact` with a different `Prefix`. |
-| **Will this work on .NET Core?** | Yes. Aspose.Pdf supports .NET Framework, .NET Core, and .NET 5/6+. Just target the appropriate runtime in your csproj. |
+| **Can I change the position per page?** | Yes. Instead of a single `batesArtifact`, create a new one inside the loop and set `Position` based on page size. |
+| **What if the PDF is password‑protected?** | Load it with `new Document(sourcePdfPath, "mySecret")`. The rest of the workflow stays unchanged. |
+| **Is the numbering resettable per section?** | Absolutely. Set `StartNumber` to a new value before you hit the first page of the next section, or create a second `BatesNArtifact` with a different `Prefix`. |
 
 ### Pro tip
 
@@ -246,7 +241,7 @@ We’ve just covered how to **add bates numbering pdf** using Aspose.Pdf, explor
 
 Next, you might want to explore:
 
-- Merging multiple PDFs while preserving Bates continuity (use `Document.AppendDocument` and adjust `StartNumber` on the fly).
+- Merging multiple PDFs while preserving Bates continuity (use `Document.Pages.Add(page)` and adjust `StartNumber` on the fly).
 - Adding a QR code alongside the Bates number for automated tracking.
 - Integrating this logic into an ASP.NET Core API so your web service can tag PDFs on demand.
 
