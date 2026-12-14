@@ -167,8 +167,6 @@ Aspose.PDF Net のコードチュートリアル
 ### [Aspose.PDF for .NET を使用してタグ付き PDF のテキストにスタイルを設定する | アクセシビリティと美観に優れた PDF 作成ガイド](./style-text-tagged-pdfs-aspose-pdf-net/)
 Aspose.PDF for .NET を使って、タグ付き PDF ドキュメント内のテキストにスタイルを設定する方法を学びましょう。このガイドでは、インストール、テクニック、そしてアクセシビリティを向上させるための実践的な応用例を解説します。
 
-### [Aspose.PDF .NET を使用して PDF を編集（赤字消去）する: ステップバイステップガイド](./how-to-redact-pdf-with-aspose-step-by-step-guide/)
-Aspose.PDF for .NET を使用して PDF ドキュメントから機密情報を赤字消去する方法を、コード例と共にステップバイステップで学びます。
 ### [Aspose.PDF .NET を使用して PDF を要約する方法 – 完全ガイド](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 Aspose.PDF AI を活用し、PDF の内容を自動的に要約する手順とコード例をステップバイステップで解説します。
 

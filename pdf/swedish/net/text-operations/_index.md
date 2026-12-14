@@ -169,8 +169,6 @@ En kodhandledning för Aspose.PDF Net
 
 ### [Stilisera text i taggade PDF-filer med Aspose.PDF för .NET | Guide för att skapa tillgängliga och estetiska PDF-filer](./style-text-tagged-pdfs-aspose-pdf-net/)
 
-### [Hur man maskar PDF med Aspose – steg‑för‑steg‑guide](./how-to-redact-pdf-with-aspose-step-by-step-guide/)
-Lär dig hur du maskar känslig information i PDF-filer med Aspose i en detaljerad steg‑för‑steg‑guide.
 
 ### [Hur du sammanfattar PDF med Aspose.Pdf.AI – en komplett guide](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 Lär dig hur du använder Aspose.Pdf.AI för att automatiskt generera sammanfattningar av PDF-dokument med en steg-för-steg-guide i .NET.
