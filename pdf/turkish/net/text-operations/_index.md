@@ -169,7 +169,6 @@ Aspose.Pdf for .NET kullanarak PDF belgelerinde metin aramayı adım adım öğr
 ### [Aspose.PDF .NET ile PDF Özetleme – Tam Kılavuz](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 Aspose.PDF.AI kullanarak PDF belgelerini otomatik olarak özetlemenin adım adım rehberi.
 
-### [Aspose.PDF .NET ile Aspose.Pdf.AI kullanarak PDF özetleme – kılavuz](./how-to-summarize-pdf-with-aspose-pdf-ai-guide/)
 ### [C#'ta Aspose.Pdf.AI ile PDF'yi Özetleme](./how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 Aspose.Pdf.AI kullanarak PDF dosyalarını özetleyip kısa bir metin elde etmeyi C# ile öğrenin.
 

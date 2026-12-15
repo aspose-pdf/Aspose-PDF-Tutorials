@@ -169,8 +169,6 @@ Naučte se, jak upravovat styl textu v tagovaných PDF dokumentech pomocí Aspos
 
 ### [Jak shrnout PDF pomocí Aspose.Pdf.AI – kompletní průvodce](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 
-### [Jak shrnout PDF pomocí Aspose.Pdf.AI – průvodce](./how-to-summarize-pdf-with-aspose-pdf-ai-guide/)
-Naučte se, jak pomocí Aspose.Pdf.AI automaticky vytvořit souhrn obsahu PDF dokumentu v .NET.
 ### [Jak převést PDF na souhrn pomocí Aspose.Pdf.AI v C#](./how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 Naučte se, jak pomocí Aspose.Pdf.AI v C# převést PDF dokument na stručný souhrn s ukázkovým kódem.
 

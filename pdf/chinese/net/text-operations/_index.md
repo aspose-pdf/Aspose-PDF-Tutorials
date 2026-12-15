@@ -170,8 +170,6 @@ Aspose.PDF Net 代码教程
 ### [使用 Aspose.PDF AI 对 PDF 进行摘要的完整指南](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 了解如何使用 Aspose.Pdf.AI 自动生成 PDF 内容摘要的完整步骤和代码示例。
 
-### [如何使用 Aspose.Pdf.AI 总结 PDF – 指南](./how-to-summarize-pdf-with-aspose-pdf-ai-guide/)
-了解如何使用 Aspose.Pdf.AI 对 PDF 文档进行自动摘要，提升信息提取效率。
 ### [使用 Aspose.PDF .NET 将 PDF 转换为摘要（Aspose.Pdf.AI）](./how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 了解如何使用 Aspose.Pdf.AI 在 C# 中将 PDF 文档转换为摘要，提升信息提取效率。
 

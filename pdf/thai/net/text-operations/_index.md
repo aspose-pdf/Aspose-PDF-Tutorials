@@ -173,8 +173,6 @@
 ### [วิธีสรุป PDF ด้วย Aspose.Pdf.AI – คู่มือฉบับสมบูรณ์](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 เรียนรู้วิธีสรุปเนื้อหา PDF อย่างรวดเร็วด้วย Aspose.Pdf.AI พร้อมขั้นตอนและตัวอย่างโค้ดครบถ้วน
 
-### [วิธีสรุป PDF ด้วย Aspose.Pdf.AI – คู่มือ](./how-to-summarize-pdf-with-aspose-pdf-ai-guide/)
-เรียนรู้วิธีสรุปเนื้อหา PDF อย่างรวดเร็วด้วย Aspose.Pdf.AI ด้วยคำแนะนำทีละขั้นตอน
 
 ## แหล่งข้อมูลเพิ่มเติม
 

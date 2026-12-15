@@ -173,7 +173,6 @@ Learn how to style text in tagged PDF documents with Aspose.PDF for .NET. This g
 ### [How to summarize PDF with Aspose.Pdf.AI – complete guide](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 Learn how to generate concise summaries of PDF documents using Aspose.Pdf.AI with a step-by-step guide.
 
-### [How to summarize PDF with Aspose.Pdf.AI – guide](./how-to-summarize-pdf-with-aspose-pdf-ai-guide/)
 
 ## Additional Resources
 

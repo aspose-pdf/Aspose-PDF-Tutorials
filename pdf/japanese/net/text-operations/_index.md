@@ -170,7 +170,6 @@ Aspose.PDF for .NET を使って、タグ付き PDF ドキュメント内のテ�
 ### [Aspose.PDF .NET を使用して PDF を要約する方法 – 完全ガイド](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 Aspose.PDF AI を活用し、PDF の内容を自動的に要約する手順とコード例をステップバイステップで解説します。
 
-### [Aspose.Pdf.AI を使用して PDF を要約する方法 – ガイド](./how-to-summarize-pdf-with-aspose-pdf-ai-guide/)
 ### [Aspose.PDF.AI を使用して C# で PDF を要約に変換する方法](./how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 
 ## 追加リソース

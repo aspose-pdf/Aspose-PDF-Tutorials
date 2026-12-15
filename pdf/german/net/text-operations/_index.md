@@ -169,8 +169,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET Text in getaggten PDF-Dokumenten 
 
 ### [Wie man PDFs mit Aspose.Pdf.AI zusammenfasst – vollständiger Leitfaden](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 
-### [Wie man PDFs mit Aspose.Pdf.AI zusammenfasst – Leitfaden](./how-to-summarize-pdf-with-aspose-pdf-ai-guide/)
-Erfahren Sie, wie Sie mit Aspose.Pdf.AI PDFs automatisch zusammenfassen und wichtige Inhalte extrahieren.
 ### [Wie man PDF mit Aspose.Pdf.AI in C# zu einer Zusammenfassung konvertiert](./how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 Erfahren Sie, wie Sie mit Aspose.Pdf.AI in C# PDFs automatisch in Zusammenfassungen konvertieren.
 

@@ -165,7 +165,6 @@ Aspose.PDF नेट के लिए एक कोड ट्यूटोरि�
 Aspose.Pdf का उपयोग करके C# में PDF फ़ाइलों में टेक्स्ट खोजने के लिए चरण-दर-चरण मार्गदर्शिका।
 ### [Aspose.Pdf.AI के साथ PDF का सारांश कैसे बनाएं – पूर्ण गाइड](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 
-### [Aspose.Pdf.AI के साथ PDF का सारांश कैसे बनाएं – गाइड](./how-to-summarize-pdf-with-aspose-pdf-ai-guide/)
 ### [C# में Aspose.Pdf.AI के साथ PDF को सारांश में बदलने का तरीका](./how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 Aspose.Pdf.AI का उपयोग करके PDF को सारांश में बदलने की प्रक्रिया सीखें।
 

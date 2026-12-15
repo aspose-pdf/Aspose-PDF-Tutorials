@@ -171,7 +171,6 @@ Aprenda a aplicar estilo al texto en documentos PDF etiquetados con Aspose.PDF p
 Aprenda a generar resúmenes automáticos de documentos PDF usando Aspose.Pdf.AI con ejemplos paso a paso en C#.
 
 
-### [Cómo resumir PDF con Aspose.Pdf.AI – guía](./how-to-summarize-pdf-with-aspose-pdf-ai-guide/)
 ### [Cómo convertir PDF a resumen con Aspose.Pdf.AI en C#](./how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 Aprenda a generar un resumen de un archivo PDF usando Aspose.Pdf.AI con código C# paso a paso.
 

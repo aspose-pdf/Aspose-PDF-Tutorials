@@ -168,7 +168,6 @@ Um tutorial de código para Aspose.PDF Net
 Um tutorial completo que demonstra como usar Aspose.Pdf.AI para gerar resumos de documentos PDF em C#.
 
 
-### [Como resumir PDF com Aspose.Pdf.AI – guia](./how-to-summarize-pdf-with-aspose-pdf-ai-guide/)
 
 ### [Estilizar texto em PDFs marcados usando Aspose.PDF para .NET | Guia para criação de PDFs acessíveis e estéticos](./style-text-tagged-pdfs-aspose-pdf-net/)
 Aprenda a estilizar texto em documentos PDF marcados com o Aspose.PDF para .NET. Este guia aborda instalação, técnicas e aplicações práticas para aprimorar a acessibilidade.

@@ -169,8 +169,6 @@ Leer hoe u tekst in gelabelde PDF-documenten kunt stylen met Aspose.PDF voor .NE
 ### [Hoe PDF samen te vatten met Aspose.Pdf.AI – een volledige handleiding](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 Leer hoe u met Aspose.Pdf.AI automatisch een samenvatting van PDF-documenten genereert en integreert in uw .NET-toepassing.
 
-### [Hoe PDF samen te vatten met Aspose.Pdf.AI – handleiding](./how-to-summarize-pdf-with-aspose-pdf-ai-guide/)
-Leer hoe u met Aspose.Pdf.AI automatisch samenvattingen van PDF-documenten genereert in .NET.
 ### [Hoe PDF te converteren naar een samenvatting met Aspose.Pdf.AI in C#](./how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 Leer hoe u met Aspose.Pdf.AI een PDF-bestand omzet naar een samenvatting met C#.
 
