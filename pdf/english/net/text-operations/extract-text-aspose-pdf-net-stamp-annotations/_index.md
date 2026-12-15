@@ -35,7 +35,7 @@ Ready to dive into the world of PDF manipulation with Aspose.PDF? Let's get star
 
 Before we begin, ensure you have the following:
 - **Required Libraries**: This tutorial uses Aspose.PDF for .NET. Make sure you have this library installed in your project.
-- **Environment Setup**: You need a development environment that supports C# and .NET (preferably .NET Core or .NET Framework).
+- **Environment Setup**: You need a development environment that supports C# and .NET.
 - **Knowledge Prerequisites**: A basic understanding of C# programming and familiarity with handling PDF documents will be beneficial.
 
 ## Setting Up Aspose.PDF for .NET
@@ -96,11 +96,17 @@ StampAnnotation annot = (StampAnnotation)doc.Pages[1].Annotations[3];
 
 #### Step 3: Extract Text Using TextAbsorber
 
-Initialize `TextAbsorber` to extract text from the stamp's appearance.
+Initialize `TextAbsorber` to extract text from the stamp's normal appearance.
 ```csharp
 TextAbsorber ta = new TextAbsorber();
-ta.Visit(annot.Appearance.Form);
-string extractedText = ta.Text;
+
+// Get the normal appearance XForm (key "N") from the annotation's appearance dictionary
+if (annot.Appearance.TryGetValue("N", out XForm normalAppearance))
+{
+    ta.Visit(normalAppearance);
+    string extractedText = ta.Text;
+    // Use extractedText as needed
+}
 ```
 
 ### Feature: Placeholder Directory Replacement
@@ -138,15 +144,11 @@ You’ve now learned how to extract text from stamp annotations in PDFs using As
 Explore more features of Aspose.PDF, such as watermarking or form filling, to enhance your PDF manipulation capabilities. Ready to put this into practice? Try implementing the solution in a real-world scenario today!
 
 ## FAQ Section
-1. **Can I extract text from any annotation type using Aspose.PDF?**
-   - Yes, you can extract text from various annotation types by accessing their specific properties and appearances.
-2. **What are some common issues when extracting text?**
+1. **What are some common issues when extracting text?**
    - Common issues include incorrect annotation indexing or improper initialization of the `TextAbsorber`.
-3. **How do I handle large PDF files efficiently?**
+2. **How do I handle large PDF files efficiently?**
    - Use memory-efficient techniques, such as disposing of objects promptly and processing documents in chunks.
-4. **Is Aspose.PDF suitable for enterprise applications?**
-   - Absolutely! It's designed to support robust, scalable document management solutions.
-5. **Can I use Aspose.PDF for free?**
+3. **Can I use Aspose.PDF for free?**
    - Yes, there is a free trial available, but consider obtaining a license for full functionality without limitations.
 
 ## Resources
