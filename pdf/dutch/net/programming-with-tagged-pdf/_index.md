@@ -49,7 +49,6 @@ De tutorials "Programmeren met getagde PDF's" van Aspose.PDF voor .NET begeleide
 | [Maak getagde PDF in C# – Stapsgewijze handleiding](./create-tagged-pdf-in-c-step-by-step-guide/) | Leer hoe u met Aspose.PDF voor .NET een getagde PDF in C# maakt, stap voor stap met voorbeeldcode. |
 | [PDF-document maken C# – Volledige gids met getagde tekst en positionering](./create-pdf-document-c-full-guide-with-tagged-text-and-positi/) | Leer hoe u met Aspose.PDF voor .NET een PDF-document in C# maakt, met getagde tekst en precieze positionering. |
 | [Hoe een getagde PDF bewerken met Aspose.Pdf – Complete gids](./how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/) | Leer stap voor stap hoe u een getagde PDF kunt bewerken met Aspose.Pdf voor .NET in deze volledige handleiding. |
-| [Maak getagde PDF in C# – Volledige stapsgewijze handleiding](./create-tagged-pdf-in-c-full-step-by-step-guide/) | Leer hoe u met Aspose.PDF voor .NET een getagde PDF in C# maakt, volledig stap‑voor‑stap uitgelegd. |  
 | [Hoe PDF taggen met Aspose.Pdf – Complete programmeergids](./how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/) | Leer stap voor stap hoe u PDF's tagt met Aspose.Pdf in C#, inclusief volledige codevoorbeelden en best practices. |
 | [Hoe toegankelijkheidstags aan PDF toevoegen met Aspose.PDF](./how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/) | Leer hoe u toegankelijkheidstags toevoegt aan een PDF met Aspose.PDF voor .NET. |
 
