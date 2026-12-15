@@ -68,8 +68,6 @@ Aprenda a implementar firmas digitales seguras y verificación para archivos PDF
 ### [Dominar la redacción de PDF con Aspose.PDF .NET: una guía completa para el manejo seguro de documentos](./mastering-pdf-redaction-aspose-pdf-net-guide/)
 Aprenda a redactar PDF de forma segura con Aspose.PDF .NET. Esta guía abarca enfoques basados en anotaciones y fachadas, garantizando así la conformidad de sus documentos.
 
-### [Cómo redactar PDF y eliminar datos sensibles en C#](./how-to-redact-pdf-and-remove-sensitive-data-pdf-in-c/)
-Aprenda a redactar PDFs y eliminar datos confidenciales usando Aspose.PDF para .NET en C#.
 ### [Cómo redactar PDF con Aspose.Pdf – Guía completa paso a paso](./how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/)
 Aprenda a redactar información confidencial en PDFs usando Aspose.Pdf con ejemplos de código paso a paso.
 

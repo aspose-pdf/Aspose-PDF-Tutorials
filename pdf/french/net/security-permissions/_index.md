@@ -68,8 +68,6 @@ Découvrez comment implémenter des signatures numériques sécurisées et la v�
 ### [Maîtriser la rédaction PDF avec Aspose.PDF .NET : un guide complet pour une gestion sécurisée des documents](./mastering-pdf-redaction-aspose-pdf-net-guide/)
 Apprenez à rédiger des PDF en toute sécurité avec Aspose.PDF .NET. Ce guide couvre les approches basées sur les annotations et les façades, garantissant la conformité de vos documents.
 
-### [Comment rédiger un PDF et supprimer les données sensibles d'un PDF en C#](./how-to-redact-pdf-and-remove-sensitive-data-pdf-in-c/)
-Apprenez à masquer les informations confidentielles et à supprimer les données sensibles d'un PDF avec Aspose.PDF pour .NET en C#.
 ### [Comment rédiger un PDF avec Aspose.Pdf – Guide complet étape par étape](./how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/)
 Apprenez à caviarder des PDF en toute sécurité avec Aspose.Pdf grâce à un guide détaillé pas à pas.
 

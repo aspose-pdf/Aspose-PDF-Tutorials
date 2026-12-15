@@ -68,8 +68,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF sichere digitale Signaturen und Verifizieru
 ### [PDF-Redaktion mit Aspose.PDF .NET meistern: Ein umfassender Leitfaden für die sichere Dokumentenverarbeitung](./mastering-pdf-redaction-aspose-pdf-net-guide/)
 Erfahren Sie, wie Sie PDFs mit Aspose.PDF .NET sicher redigieren. Dieser Leitfaden behandelt annotationsbasierte und Fassaden-Ansätze und stellt sicher, dass Ihre Dokumente konform bleiben.
 
-### [So redigieren Sie PDFs und entfernen sensible Daten in C#](./how-to-redact-pdf-and-remove-sensitive-data-pdf-in-c/)
-Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDFs redigieren und sensible Daten sicher entfernen.
 ### [Wie man PDFs mit Aspose.Pdf redigiert – Vollständige Schritt‑für‑Schritt‑Anleitung](./how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/)
 Erfahren Sie, wie Sie PDFs mit Aspose.Pdf redigieren – ein vollständiger Schritt‑für‑Schritt‑Leitfaden mit praktischen Codebeispielen.
 
