@@ -170,8 +170,6 @@ Aprenda a aplicar estilo al texto en documentos PDF etiquetados con Aspose.PDF p
 ### [Cómo resumir PDF con Aspose.Pdf.AI – guía completa](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 Aprenda a generar resúmenes automáticos de documentos PDF usando Aspose.Pdf.AI con ejemplos paso a paso en C#.
 
-### [Chat IA PDF: haga preguntas a PDFs con Aspose AI Copilot](./ai-chat-pdf-ask-pdf-questions-with-aspose-ai-copilot/)
-Aprenda a interactuar con documentos PDF mediante preguntas usando el Copiloto de IA de Aspose.
 
 ### [Cómo redactar PDF con Aspose – Guía paso a paso](./how-to-redact-pdf-with-aspose-step-by-step-guide/)
 Aprenda a redactar información confidencial en documentos PDF usando Aspose.PDF para .NET con esta guía paso a paso.
