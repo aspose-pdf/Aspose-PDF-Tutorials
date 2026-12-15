@@ -80,8 +80,6 @@ Aspose.Pdf를 사용하여 PDF 문서에서 민감한 정보를 마스킹하고 
 ### [Aspose.PDF .NET을 사용하여 PDF 비밀번호 확인: 보안 및 권한에 대한 단계별 가이드](./verify-pdf-passwords-aspose-dot-net-guide/)
 C#에서 Aspose.PDF for .NET을 사용하여 PDF 비밀번호를 확인하는 방법을 알아보세요. 이 포괄적인 가이드는 문서 보안 및 액세스 제어를 간소화합니다.
 
-### [Aspose 플러그인 관리자를 사용하여 PDF에 레드랙션 적용 – 완전 가이드](./apply-redaction-to-pdf-with-aspose-plugin-manager-complete-g/)
-Aspose Plugin Manager를 활용해 PDF 문서에 레드랙션을 적용하고 보호하는 방법을 단계별로 안내합니다.
 
 ## 추가 자료
 
