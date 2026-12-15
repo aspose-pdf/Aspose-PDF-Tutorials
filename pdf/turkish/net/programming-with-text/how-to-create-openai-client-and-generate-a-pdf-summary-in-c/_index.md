@@ -250,7 +250,6 @@ Projenizin özel ihtiyaçlarına göre sıcaklık, max‑token ayarları ve OCR 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Pdf.AI ve OpenAI ile PDF özeti oluşturma](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 - [Aspose.Pdf.AI ile C#'ta PDF'yi özetleme](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 - [Aspose.PDF .NET Kullanarak PDF Broşür Oluşturma: Kapsamlı Rehber](/pdf/english/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)
 

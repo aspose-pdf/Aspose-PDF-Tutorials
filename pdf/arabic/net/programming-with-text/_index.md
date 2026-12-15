@@ -72,7 +72,6 @@
 | [استخدام نص لاتكس في ملف PDF](./use-latex-script/) |تعرف على كيفية استخدام البرنامج النصي Latex لإضافة التعبيرات أو الصيغ الرياضية في ملف PDF باستخدام Aspose.PDF لـ .NET. |  
 | [إضافة أرقام بياتس إلى PDF – ترقيم بياتس PDF](./add-bates-numbers-to-pdf/) | تعلم كيفية إضافة أرقام بياتس إلى ملفات PDF باستخدام Aspose.PDF لـ .NET خطوة بخطوة. |
 | [إنشاء عنصر Span في Word باستخدام C# – دليل كامل](./create-span-element-in-word-with-c-complete-guide/) | تعلم كيفية إنشاء عنصر Span في مستندات Word باستخدام C# خطوة بخطوة مع أمثلة عملية. |  
-| [إنشاء ملخص PDF باستخدام Aspose.Pdf.AI و OpenAI](./generate-pdf-summary-with-aspose-pdf-ai-and-openai/) | تعلم كيفية توليد ملخص لمستند PDF باستخدام Aspose.Pdf.AI وتكامل OpenAI للذكاء الاصطناعي. |
 | [كيفية إنشاء ملخص PDF باستخدام Aspose.Pdf.AI في C#](./how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/) | تعلم كيفية إنشاء ملف PDF ملخص باستخدام Aspose.Pdf.AI في C# خطوة بخطوة. |
 | [كيفية إنشاء ملخص من ملف PDF باستخدام Aspose.Pdf.AI](./how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/) | تعلم كيفية توليد ملخص من ملف PDF باستخدام Aspose.Pdf.AI خطوة بخطوة. |
 | [إضافة ترقيم بياتس إلى PDF باستخدام Aspose.PDF في C#](./add-bates-numbering-to-pdf-using-aspose-pdf-in-c/) | تعلم كيفية إضافة ترقيم بياتس إلى ملفات PDF باستخدام Aspose.PDF مع C# خطوة بخطوة. |

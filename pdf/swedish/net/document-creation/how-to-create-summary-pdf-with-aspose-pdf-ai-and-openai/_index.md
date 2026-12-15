@@ -257,7 +257,6 @@ class Program
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
 - [Hur man skapar OpenAI‑klient och genererar en PDF‑sammanfattning i C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [Generera PDF‑sammanfattning med Aspose.Pdf.AI och OpenAI](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 - [Generera en sammanfattnings‑PDF med Aspose.Pdf.AI‑API i C# – steg‑för‑steg‑guide](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

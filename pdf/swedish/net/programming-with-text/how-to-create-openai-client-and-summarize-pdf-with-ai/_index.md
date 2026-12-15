@@ -235,7 +235,6 @@ Lycka till med kodandet!
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Hur man initierar OpenAI API‑klient i C# med Aspose.Pdf.AI och sammanfattar PDF med AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [Generera PDF‑sammanfattning med Aspose.Pdf.AI och OpenAI](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 - [Hur man konverterar PDF till sammanfattning med Aspose.Pdf.AI i C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

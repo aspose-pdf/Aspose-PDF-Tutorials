@@ -264,7 +264,6 @@ Summary PDF with page numbers saved to: C:\Path\To\Data\
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [C#'ta OpenAI istemcisi oluşturma ve PDF özeti üretme](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [Aspose.Pdf.AI ve OpenAI ile PDF özeti oluşturma](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 - [C#'ta Aspose.Pdf.AI API ile özet PDF oluşturma – adım adım kılavuz](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

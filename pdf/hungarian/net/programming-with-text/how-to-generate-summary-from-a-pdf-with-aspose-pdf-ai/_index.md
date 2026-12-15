@@ -241,7 +241,6 @@ Nyugodtan módosítsa a hőmérsékletet, a darabméretet vagy a kimeneti formá
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
 - [Hogyan konvertáljunk PDF-et összefoglalóvá Aspose.Pdf.AI-val C#-ban](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-- [PDF összefoglaló generálása Aspose.Pdf.AI és OpenAI segítségével](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

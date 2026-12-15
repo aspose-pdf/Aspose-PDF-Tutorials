@@ -235,7 +235,6 @@ Boldog kódolást!
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Hogyan inicializáljuk az OpenAI API klienst C#‑ban az Aspose.Pdf.AI‑val és összefoglaljuk a PDF‑et AI‑val](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [PDF összefoglaló generálása Aspose.Pdf.AI és OpenAI segítségével](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 - [Hogyan konvertáljuk a PDF‑et összefoglalóvá Aspose.Pdf.AI‑val C#‑ban](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

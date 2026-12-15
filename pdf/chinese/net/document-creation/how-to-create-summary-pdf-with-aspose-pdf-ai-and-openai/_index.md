@@ -255,7 +255,6 @@ class Program
 以下教程涵盖与本指南紧密相关的主题，帮助您在已有技术的基础上进一步掌握 API 功能并探索替代实现方案。
 
 - [如何创建 OpenAI 客户端并在 C# 中生成 PDF 摘要](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [使用 Aspose.Pdf.AI 和 OpenAI 生成 PDF 摘要](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 - [使用 Aspose.Pdf.AI API 在 C# 中生成摘要 PDF – 步骤指南](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

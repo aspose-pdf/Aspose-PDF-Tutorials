@@ -252,7 +252,6 @@ Nyugodtan kísérletezz a hőmérséklettel, a max‑token beállításokkal és
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [PDF összefoglaló generálása Aspose.Pdf.AI és OpenAI segítségével](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 - [Hogyan konvertáljunk PDF-et összefoglalóvá Aspose.Pdf.AI használatával C#-ban](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 - [PDF füzet létrehozása Aspose.PDF .NET használatával: Átfogó útmutató](/pdf/english/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)
 
