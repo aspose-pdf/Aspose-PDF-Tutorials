@@ -60,5 +60,4 @@ De tutorials "Programmeren met getagde PDF's" van Aspose.PDF voor .NET begeleide
 
 {{< blocks/products/products-backtop-button >}}
 | [Hoe PDF taggen met Aspose – Complete gids voor PDF-toegankelijkheidstags](./how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/) | Leer hoe u PDF's tagt met Aspose voor volledige toegankelijkheid en naleving van PDF/UA-standaarden. |  
-| [Maak PDF toegankelijk met Aspose: Paragraaf PDF invoegen stap‑voor‑stap](./make-pdf-accessible-with-aspose-insert-paragraph-pdf-step-by/) | Leer hoe u met Aspose.PDF voor .NET een paragraaf toevoegt aan een PDF om de toegankelijkheid te verbeteren, stap voor stap. |
 | [Maak getagde PDF in C# – Voeg koptekst en toegankelijke tekst toe](./create-tagged-pdf-in-c-add-heading-accessible-text/) | Leer hoe u een getagde PDF maakt in C# met een koptekst en toegankelijke tekst met Aspose.PDF voor .NET. |  

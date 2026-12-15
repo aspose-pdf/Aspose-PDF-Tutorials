@@ -51,7 +51,6 @@ Az Aspose.PDF for .NET „Címkézett PDF-ekkel való programozás” című okt
 | [Hogyan címkézzünk PDF-et az Aspose.PDF‑vel – Teljes programozási útmutató](./how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/) | Ismerje meg, hogyan címkézhet PDF-fájlokat az Aspose.PDF for .NET segítségével egy részletes, lépésről‑lépésre útmutatóban. |
 
 | [Hogyan címkézzük a PDF-et az Aspose-szal – Teljes útmutató a PDF hozzáférhetőségi címkékhez](./how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/) | Lépésről lépésre útmutató a PDF-ek hozzáférhetőségi címkéinek létrehozásához az Aspose.PDF for .NET segítségével. |
-| [PDF hozzáférhetővé tétele Aspose-szal: Bekezdés beszúrása PDF-be lépésről‑lépésre](./make-pdf-accessible-with-aspose-insert-paragraph-pdf-step-by/) | Ismerje meg, hogyan szúrhat be bekezdést egy PDF-be az Aspose.PDF for .NET segítségével, hogy javítsa a hozzáférhetőséget. |
 | [Címkézett PDF létrehozása C#-ban – Fejléc és akadálymentes szöveg hozzáadása](./create-tagged-pdf-in-c-add-heading-accessible-text/) | Tanulja meg, hogyan hozhat létre címkézett PDF-et C#-ban, fejléccel és akadálymentes szöveggel az Aspose.PDF for .NET segítségével. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
