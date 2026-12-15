@@ -68,8 +68,6 @@ Pelajari cara menerapkan tanda tangan digital yang aman dan verifikasi untuk PDF
 ### [Menguasai Redaksi PDF dengan Aspose.PDF .NET: Panduan Lengkap untuk Penanganan Dokumen yang Aman](./mastering-pdf-redaction-aspose-pdf-net-guide/)
 Pelajari cara menyunting PDF dengan aman menggunakan Aspose.PDF .NET. Panduan ini mencakup pendekatan berbasis anotasi dan fasad, yang memastikan dokumen Anda tetap patuh.
 
-### [Cara Menyunting PDF dan Menghapus Data Sensitif PDF dalam C#](./how-to-redact-pdf-and-remove-sensitive-data-pdf-in-c/)
-Pelajari cara men‑redact PDF dan menghapus data sensitif secara programatis menggunakan Aspose.PDF untuk .NET dengan contoh kode C#.
 ### [Cara Menyunting PDF dengan Aspose.PDF – Panduan Lengkap Langkah demi Langkah](./how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/)
 Pelajari cara menutup atau menyunting konten sensitif dalam PDF secara otomatis menggunakan Aspose.PDF dengan panduan langkah demi langkah.
 

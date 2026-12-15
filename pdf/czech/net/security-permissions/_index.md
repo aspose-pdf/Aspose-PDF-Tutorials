@@ -68,8 +68,6 @@ Naučte se, jak implementovat zabezpečené digitální podpisy a ověřování 
 ### [Zvládnutí redakce PDF s Aspose.PDF .NET: Komplexní průvodce pro bezpečnou manipulaci s dokumenty](./mastering-pdf-redaction-aspose-pdf-net-guide/)
 Naučte se, jak bezpečně redigovat PDF soubory pomocí Aspose.PDF .NET. Tato příručka se zabývá přístupy založenými na anotacích a fasádách, které zajišťují, aby vaše dokumenty zůstaly v souladu s předpisy.
 
-### [Jak redigovat PDF a odstranit citlivá data v C#](./how-to-redact-pdf-and-remove-sensitive-data-pdf-in-c/)
-Naučte se, jak pomocí Aspose.PDF pro .NET redigovat PDF soubory a odstranit citlivé informace v C#.
 ### [Jak redigovat PDF pomocí Aspose.Pdf – Kompletní průvodce krok za krokem](./how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/)
 Naučte se, jak pomocí Aspose.PDF provést redakci PDF souborů pomocí podrobného krok‑za‑krokem návodu.
 

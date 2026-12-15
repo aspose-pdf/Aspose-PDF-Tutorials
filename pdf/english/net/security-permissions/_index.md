@@ -84,8 +84,6 @@ Learn how to implement secure digital signatures and verification for PDFs in .N
 Learn how to securely redact PDFs using Aspose.PDF .NET. This guide covers annotation-based and facades approaches, ensuring your documents remain compliant.
 
 
-### [How to Redact PDF and Remove Sensitive Data PDF in C#]({{< relref "how-to-redact-pdf-and-remove-sensitive-data-pdf-in-c" >}})
-Learn how to redact PDFs and remove sensitive data using Aspose.PDF for .NET with clear C# code examples.
 
 ### [Unlock and Decrypt PDF Files with Aspose.PDF for .NET: A Complete Guide]({{< relref "unlock-decrypt-pdf-files-aspose-pdf-net" >}})
 ### [How to Redact PDF with Aspose.Pdf – Complete Step‑by‑Step Guide](./how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/)

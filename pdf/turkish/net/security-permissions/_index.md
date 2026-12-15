@@ -68,8 +68,6 @@ Aspose.PDF ile .NET'te PDF'ler için güvenli dijital imzaların ve doğrulaman�
 ### [Aspose.PDF .NET ile PDF Redaksiyonunda Ustalaşma: Güvenli Belge İşleme İçin Kapsamlı Bir Kılavuz](./mastering-pdf-redaction-aspose-pdf-net-guide/)
 Aspose.PDF .NET kullanarak PDF'leri güvenli bir şekilde nasıl düzenleyeceğinizi öğrenin. Bu kılavuz, belgelerinizin uyumlu kalmasını sağlayarak açıklama tabanlı ve cephe yaklaşımlarını kapsar.
 
-### [C# ile PDF'yi Redakte Etme ve Hassas Verileri Kaldırma](./how-to-redact-pdf-and-remove-sensitive-data-pdf-in-c/)
-C# ve Aspose.PDF for .NET kullanarak PDF'den hassas bilgileri nasıl redakte edip kaldıracağınızı öğrenin.
 
 ### [Aspose.PDF for .NET ile PDF Dosyalarının Kilidini Açın ve Şifresini Çözün: Eksiksiz Bir Kılavuz](./unlock-decrypt-pdf-files-aspose-pdf-net/)
 ### [Aspose.Pdf ile PDF Redaksiyonu Nasıl Yapılır – Tam Adım‑Adım Kılavuz](./how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/)
