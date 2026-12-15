@@ -47,7 +47,6 @@ Aspose.PDF for .NET の「タグ付き PDF を使ったプログラミング」�
 | [PDF ドキュメント作成 C# – タグ付きテキストと位置指定の完全ガイド](./create-pdf-document-c-full-guide-with-tagged-text-and-positi/) Aspose.PDF for .NET を使用して、タグ付きテキストと要素の位置指定を含む PDF ドキュメントを C# で作成する完全ステップバイステップガイドです。 |  
 | [C# でタグ付き PDF を作成する – ステップバイステップガイド](./create-tagged-pdf-in-c-step-by-step-guide/) Aspose.PDF for .NET を使用して、C# でタグ付き PDF を作成する方法をステップバイステップで解説します。 |  
 | [Aspose.Pdf でタグ付き PDF を編集する方法 – 完全ガイド](./how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/) Aspose.PDF for .NET を使用して、タグ付き PDF を編集する手順を完全に解説します。 |  
-| [C# でタグ付き PDF を作成する – フルステップバイステップガイド](./create-tagged-pdf-in-c-full-step-by-step-guide/) Aspose.PDF for .NET を使用して、C# でタグ付き PDF をフルステップで作成する方法を解説します。 |  
 | [Aspose.Pdf で PDF にタグ付けする方法 – 完全プログラミングガイド](./how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/) Aspose.PDF for .NET を使用して、PDF にタグを付ける完全なプログラミングガイドをステップバイステップで解説します。 |  
 | [Aspose でスパン要素 PDF を作成 – PDF を読み込みタグ付けする](./create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/) このステップバイステップのチュートリアルでは、Aspose.PDF for .NET を使用して、PDF を読み込み、スパン要素を作成し、コンテンツにタグ付けする方法を学びます。 |  
 | [Aspose.PDF を使用して PDF にアクセシビリティタグを追加する方法](./how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/) Aspose.PDF for .NET を使い、PDF にアクセシビリティタグを付与する手順をステップバイステップで解説します。 |  
