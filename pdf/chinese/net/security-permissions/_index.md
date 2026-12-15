@@ -59,8 +59,6 @@ Aspose.PDF Net 代码教程
 ### [如何使用 Aspose.PDF for .NET 设置 PDF 的到期日期（C# 教程）](./set-pdf-expiry-date-aspose-dotnet/)
 学习如何使用 C# 中的 Aspose.PDF for .NET 设置 PDF 的到期日期。本教程涵盖安装、配置和实现，并提供详细的代码示例。
 
-### [使用 Aspose.PDF 实现 .NET 用户模拟：分步指南](./implement-net-user-impersonation-aspose-pdf-guide/)
-学习如何使用 Aspose.PDF 在 .NET 应用程序中实现用户模拟。本指南涵盖从设置库到在不同用户上下文中执行任务的所有内容。
 
 ### [使用 Aspose.PDF 掌握 .NET 中的 PDF 签名和验证：综合指南](./master-pdf-signing-verification-net-aspose-pdf/)
 了解如何使用 Aspose.PDF 在 .NET 中为 PDF 实现安全的数字签名和验证。掌握文档签名、验证和优化的工作流程。

@@ -59,8 +59,6 @@ Aspose.PDF for .NET을 사용하여 PDF 권한을 설정하고 관리하고 안�
 ### [Aspose.PDF for .NET을 사용하여 PDF에 만료 날짜를 설정하는 방법(C# 튜토리얼)](./set-pdf-expiry-date-aspose-dotnet/)
 C#에서 Aspose.PDF for .NET을 사용하여 PDF에 만료일을 설정하는 방법을 알아보세요. 이 튜토리얼에서는 자세한 코드 예제를 통해 설치, 구성 및 구현 방법을 다룹니다.
 
-### [Aspose.PDF를 사용하여 .NET 사용자 가장 구현: 단계별 가이드](./implement-net-user-impersonation-aspose-pdf-guide/)
-Aspose.PDF를 사용하여 .NET 애플리케이션에서 사용자 가장을 구현하는 방법을 알아보세요. 이 가이드에서는 라이브러리 설정부터 다양한 사용자 컨텍스트에서 작업 실행까지 모든 것을 다룹니다.
 
 ### [Aspose.PDF를 사용하여 .NET에서 PDF 서명 및 검증 마스터하기: 포괄적인 가이드](./master-pdf-signing-verification-net-aspose-pdf/)
 Aspose.PDF를 사용하여 .NET에서 PDF에 대한 안전한 디지털 서명 및 검증을 구현하는 방법을 알아보세요. 문서 서명, 검증 및 워크플로 최적화를 완벽하게 익히세요.

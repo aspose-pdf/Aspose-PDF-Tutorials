@@ -59,8 +59,6 @@ Ismerje meg, hogyan állíthatja be és kezelheti a PDF-engedélyeket az Aspose.
 ### [Lejárati dátum beállítása PDF fájlokban az Aspose.PDF for .NET használatával (C# oktatóanyag)](./set-pdf-expiry-date-aspose-dotnet/)
 Tanuld meg, hogyan állíthatsz be lejárati dátumot egy PDF-ben az Aspose.PDF for .NET segítségével C#-ban. Ez az oktatóanyag részletes kódpéldákkal ismerteti a telepítést, a konfigurációt és a megvalósítást.
 
-### [.NET felhasználó-megszemélyesítés implementálása az Aspose.PDF segítségével: Lépésről lépésre útmutató](./implement-net-user-impersonation-aspose-pdf-guide/)
-Ismerje meg, hogyan valósíthatja meg a felhasználók megszemélyesítését .NET alkalmazásokban az Aspose.PDF segítségével. Ez az útmutató mindent lefed a könyvtár beállításától kezdve a feladatok különböző felhasználói környezetekben történő végrehajtásáig.
 
 ### [PDF aláírás és ellenőrzés mesterfokon .NET-ben az Aspose.PDF használatával: Átfogó útmutató](./master-pdf-signing-verification-net-aspose-pdf/)
 Ismerje meg, hogyan valósíthat meg biztonságos digitális aláírásokat és ellenőrzéseket PDF-ekhez .NET-ben az Aspose.PDF segítségével. Sajátítsa el a dokumentum-munkafolyamatok aláírását, ellenőrzését és optimalizálását.
