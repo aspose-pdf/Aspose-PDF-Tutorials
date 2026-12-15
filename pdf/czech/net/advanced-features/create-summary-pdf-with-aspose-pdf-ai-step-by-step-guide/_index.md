@@ -271,7 +271,6 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak vytvořit OpenAI klienta a vygenerovat PDF souhrn v C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [Jak převést PDF na souhrn s Aspose.Pdf.AI v C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-- [Generovat PDF souhrn s Aspose.Pdf.AI a OpenAI](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

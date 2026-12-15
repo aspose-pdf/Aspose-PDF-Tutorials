@@ -273,7 +273,6 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Come creare un client OpenAI e generare un riepilogo PDF in C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [Come convertire PDF in riepilogo con Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-- [Generare riepilogo PDF con Aspose.Pdf.AI e OpenAI](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -254,7 +254,6 @@ class Program
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [Как создать клиент OpenAI и сгенерировать PDF‑резюме на C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [Создать PDF‑резюме с Aspose.Pdf.AI и OpenAI](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 - [Создать PDF‑резюме с Aspose.Pdf.AI API на C# – пошаговое руководство](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

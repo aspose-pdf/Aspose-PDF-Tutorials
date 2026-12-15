@@ -256,7 +256,6 @@ class Program
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak utworzyć klienta OpenAI i wygenerować podsumowanie PDF w C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [Generowanie podsumowania PDF przy użyciu Aspose.Pdf.AI i OpenAI](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 - [Tworzenie podsumowania PDF przy użyciu Aspose.Pdf.AI API w C# – przewodnik krok po kroku](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

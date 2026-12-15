@@ -236,7 +236,6 @@ catch (Exception ex)
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذية بديلة في مشاريعك.
 
 - [كيفية تهيئة عميل OpenAI API في C# باستخدام Aspose.Pdf.AI وتلخيص PDF باستخدام الذكاء الاصطناعي](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [توليد ملخص PDF باستخدام Aspose.Pdf.AI وOpenAI](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 - [كيفية تحويل PDF إلى ملخص باستخدام Aspose.Pdf.AI في C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

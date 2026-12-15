@@ -203,7 +203,6 @@ class Program
 
 - [Πώς να αρχικοποιήσετε τον πελάτη OpenAI API σε C# με Aspose.Pdf.AI και να συνοψίσετε PDF με AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [Πώς να μετατρέψετε PDF σε σύνοψη με Aspose.Pdf.AI σε C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-- [Δημιουργία σύνοψης PDF με Aspose.Pdf.AI και OpenAI](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

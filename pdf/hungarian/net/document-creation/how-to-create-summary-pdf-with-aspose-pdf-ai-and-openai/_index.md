@@ -258,7 +258,6 @@ class Program
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Hogyan hozd létre az OpenAI klienst és generálj PDF‑összefoglalót C#‑ban](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [PDF‑összefoglaló generálása az Aspose.Pdf.AI és az OpenAI segítségével](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 - [Összefoglaló PDF készítése az Aspose.Pdf.AI API-val C#‑ban – lépésről‑lépésre útmutató](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}

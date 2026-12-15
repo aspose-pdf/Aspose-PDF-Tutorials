@@ -248,7 +248,6 @@ This document outlines the quarterly performance metrics, highlighting a 12% inc
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose.Pdf.AI 和 OpenAI 生成 PDF 摘要](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 - [如何在 C# 中使用 Aspose.Pdf.AI 将 PDF 转换为摘要](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 - [使用 Aspose.PDF .NET 创建 PDF 小册子：完整指南](/pdf/english/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)
 

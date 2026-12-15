@@ -272,7 +272,6 @@ Summary PDF saved to YOUR_DIRECTORY/Summary_out.pdf
 
 - [كيفية إنشاء عميل OpenAI وتوليد ملخص PDF في C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [كيفية تحويل PDF إلى ملخص باستخدام Aspose.Pdf.AI في C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-- [توليد ملخص PDF باستخدام Aspose.Pdf.AI و OpenAI](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -197,7 +197,6 @@ class Program
 
 - [如何在 C# 中使用 Aspose.Pdf.AI 初始化 OpenAI API 客戶端並使用 AI 摘要 PDF](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [如何在 C# 中使用 Aspose.Pdf.AI 將 PDF 轉換為摘要](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-- [使用 Aspose.Pdf.AI 與 OpenAI 產生 PDF 摘要](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

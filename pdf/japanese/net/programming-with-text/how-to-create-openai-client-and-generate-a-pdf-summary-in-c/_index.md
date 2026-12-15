@@ -250,7 +250,6 @@ temperature、max‑token 設定、OCR オプションなどをプロジェク�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには完全なコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Pdf.AI と OpenAI を使用した PDF 要約の生成](/pdf/english/net/programming-with-text/generate-pdf-summary-with-aspose-pdf-ai-and-openai/)
 - [C# で Aspose.Pdf.AI を使用して PDF を要約に変換する方法](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 - [Aspose.PDF .NET を使用して PDF ブックレットを作成する方法：包括的ガイド](/pdf/english/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)
 
