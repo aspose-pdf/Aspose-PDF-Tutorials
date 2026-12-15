@@ -34,8 +34,8 @@ In this tutorial you’ll learn how to **add paragraph to PDF**, attach a proper
 
 ## What You’ll Need
 
-- .NET 6.0 or later (the API works the same on .NET Framework 4.6+)
-- Aspose.Pdf for .NET (NuGet package `Aspose.Pdf`)
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
+- Aspose.Pdf for .NET (NuGet package `Aspose.PDF`)
 - A basic C# IDE (Visual Studio, Rider, or VS Code)
 
 That’s it. No external utilities, no obscure config files. Let’s dive in.
@@ -55,7 +55,7 @@ Create a new console app (or integrate into an existing one) and add the Aspose.
 ```csharp
 using System;
 using Aspose.Pdf;
-using Aspose.Pdf.Text;
+using Aspose.Pdf.Tagged;
 
 namespace TaggedPdfDemo
 {
@@ -104,22 +104,22 @@ Now we actually **add paragraph to PDF**. A paragraph element is a container tha
 // Step 4: Create a paragraph element
 var paragraph = taggedContent.CreateParagraphElement();
 
-// Define where the paragraph appears on the page (in points)
-paragraph.Bounds = new Rectangle(0, 700, 500, 720);
+paragraph.AdjustPosition(new PositionSettings
+{
+    Margin = new MarginInfo { Left = 0, Top = 720 }
+});
 ```
 
-The `Rectangle` uses the PDF coordinate system where (0,0) is the bottom‑left corner. Adjust the Y‑coordinates if you need the paragraph higher or lower on the page.
+Adjust the `Top` and `Left` values if you need the paragraph higher, lower, or indented.
 
 ### Step 5: Insert Text into the Paragraph
 
-Here’s the part where we **add text to paragraph**. The `Text` property is a convenience wrapper that creates a single `TextFragment` internally.
+Here’s the part where we **add text to paragraph**. Use the `SetText` method to assign the visible string.
 
 ```csharp
 // Step 5: Set the visible text of the paragraph
-paragraph.Text = "Chapter 1 – Introduction";
+paragraph.SetText("Chapter 1 – Introduction");
 ```
-
-If you need richer formatting (fonts, colors, links), you can create a `TextFragment` manually and add it to `paragraph.Segments`.
 
 ### Step 6: Attach the Paragraph to the Structure Tree
 
@@ -134,7 +134,7 @@ At this point the PDF has a logical paragraph node that points to the visual tex
 
 ### Step 7: Save the Document as an Accessible PDF
 
-Finally, we write the file to disk. The output will be a fully **create accessible pdf** ready for screen‑reader testing.
+Finally, we write the file to disk.
 
 ```csharp
 // Step 7: Save the tagged PDF to a file
@@ -150,7 +150,7 @@ Putting everything together, here’s the complete, copy‑and‑paste‑ready p
 ```csharp
 using System;
 using Aspose.Pdf;
-using Aspose.Pdf.Text;
+using Aspose.Pdf.Tagged;
 
 namespace TaggedPdfDemo
 {
@@ -168,10 +168,13 @@ namespace TaggedPdfDemo
                 var paragraph = taggedContent.CreateParagraphElement();
 
                 // Position the paragraph on the first page
-                paragraph.Bounds = new Rectangle(0, 700, 500, 720);
+                paragraph.AdjustPosition(new PositionSettings
+                {
+                    Margin = new MarginInfo { Left = 0, Top = 720 }
+                });
 
                 // Add visible text
-                paragraph.Text = "Chapter 1 – Introduction";
+                paragraph.SetText("Chapter 1 – Introduction");
 
                 // Append paragraph to the root of the structure tree
                 taggedContent.RootElement.AppendChild(paragraph);
@@ -192,30 +195,30 @@ namespace TaggedPdfDemo
 
 ### Multiple Paragraphs
 
-If you need to **add paragraph to PDF** more than once, simply repeat Steps 4‑6 with new bounds and text. Remember to keep the Y‑coordinate decreasing so paragraphs don’t overlap.
+If you need to **add paragraph to PDF** more than once, simply repeat Steps 4‑6 with new position settings and text. Remember to keep the `Top` value decreasing so paragraphs don’t overlap.
 
 ```csharp
 var secondParagraph = taggedContent.CreateParagraphElement();
-secondParagraph.Bounds = new Rectangle(0, 660, 500, 680);
-secondParagraph.Text = "This is the second paragraph.";
+secondParagraph.AdjustPosition(new PositionSettings
+{
+    Margin = new MarginInfo { Left = 0, Top = 660 }
+});
+secondParagraph.SetText("This is the second paragraph.");
 taggedContent.RootElement.AppendChild(secondParagraph);
 ```
 
 ### Styling Text
 
-For richer formatting, create a `TextFragment` and add it to the paragraph’s `Segments` collection:
-
 ```csharp
+using Aspose.Pdf.Text;
+
 var tf = new TextFragment("Bold heading")
 {
     TextState = { FontSize = 14, FontStyle = FontStyles.Bold }
 };
-paragraph.Segments.Add(tf);
 ```
 
 ### Handling Pages
-
-The example creates a single‑page PDF automatically. If you need more pages, add them via `pdfDocument.Pages.Add()` and set `paragraph.Bounds` to the appropriate page using `paragraph.PageNumber = 2;`.
 
 ## Testing Accessibility
 
@@ -228,10 +231,6 @@ A quick way to verify that you truly **create accessible pdf** is:
 If the check flags missing tags, double‑check that you called `taggedContent.RootElement.AppendChild(paragraph);` for every element you create.
 
 ## Common Pitfalls & How to Avoid Them
-
-- **Forgot to enable tagging:** Simply creating a `Document` does **not** add a structure tree. Always access `TaggedContent` before adding elements.
-- **Bounds outside page limits:** The rectangle must fit within the page size (default A4 ≈ 595 × 842 points). Out‑of‑bounds rectangles are silently ignored.
-- **Saving before appending:** If you call `Save` before `AppendChild`, the PDF will be untagged.
 
 ## Conclusion
 
