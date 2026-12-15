@@ -40,7 +40,6 @@ Before implementing page stamps using Aspose.PDF for .NET, ensure you have:
 - **Aspose.PDF for .NET**: The core library needed to manipulate PDFs.
   
 ### Environment Setup Requirements
-- A development environment with .NET (preferably .NET Core 3.1 or later).
 
 ### Knowledge Prerequisites
 - Basic understanding of C# programming and .NET project setup.
@@ -81,45 +80,38 @@ Now that we've set up our environment, let's implement the page stamp feature.
 
 ### Creating a Stamp Object
 
-1. **Initialize PdfFileStamp**: This object manages file operations like adding stamps.
+1. **Load the PDF Document**: Open the document you want to stamp.
    ```csharp
-   PdfFileStamp fileStamp = new PdfFileStamp();
+   string dataDir = "YOUR DOCUMENT DIRECTORY";
+   var document = new Aspose.Pdf.Document(dataDir + "AddPageStamp-Page.pdf");
    ```
 
-2. **Bind Your PDF Document**: Open the document you want to stamp.
+2. **Create and Configure a Stamp**: In this example we use an `ImageStamp`, but you can also use `TextStamp` or `PdfPageStamp` depending on your needs.
    ```csharp
-   string dataDir = RunExamples.GetDataDir_AsposePdfFacades_StampsWatermarks();
-   fileStamp.BindPdf(dataDir + "AddPageStamp-Page.pdf");
+   var stamp = new Aspose.Pdf.ImageStamp(dataDir + "temp.pdf")
+   {
+       Background = true,          // Place the stamp behind page content
+       RotateAngle = 90,           // Rotate the stamp by 90 degrees
+       XIndent = 200,              // Horizontal position (from the left)
+       YIndent = 200               // Vertical position (from the bottom)
+   };
    ```
 
-3. **Create and Configure a Stamp**: Initialize a new `Stamp` object and bind the PDF template for the stamp.
+3. **Apply the Stamp to Specific Pages**: Use the `Pages` collection of the `Document` to target individual pages. Page numbers are 1‑based.
    ```csharp
-   Aspose.Pdf.Facades.Stamp stamp = new Aspose.Pdf.Facades.Stamp();
-   stamp.BindPdf(dataDir + "temp.pdf", 1);
-   ```
-   Set properties such as position, rotation, and background status:
-   ```csharp
-   stamp.SetOrigin(200, 200); // Position the stamp at coordinates (200, 200)
-   stamp.Rotation = 90.0F;    // Rotate the stamp by 90 degrees
-   stamp.IsBackground = true; // Make the stamp appear in the background
+   // Apply the stamp only to page 2
+   document.Pages[2].AddStamp(stamp);
    ```
 
-4. **Specify Pages for Stamp Application**: Define which pages will receive the stamp.
+4. **Save the Modified PDF**:
    ```csharp
-   stamp.Pages = new int[] { 2 }; // Apply stamp only to page 2
-   ```
-
-5. **Add and Save the Stamp**: Use `AddStamp` to apply the stamp, then save your changes with `Save`.
-   ```csharp
-   fileStamp.AddStamp(stamp);
-   fileStamp.Save(dataDir + "AddPageStamp-Page_out.pdf");
-   fileStamp.Close(); // Always close the PdfFileStamp object when done
+   document.Save(dataDir + "AddPageStamp-Page_out.pdf");
    ```
 
 ### Troubleshooting Tips
 - **License Issues**: Ensure your license is correctly applied to avoid evaluation limitations.
 - **Path Errors**: Double-check paths for both the source PDF and stamp template files.
-- **Performance**: For large documents, consider optimizing memory usage by managing resources carefully.
+- **Performance**: For large documents, consider optimizing memory usage by releasing resources promptly.
 
 ## Practical Applications
 
@@ -132,7 +124,7 @@ Integrating Aspose.PDF with other systems allows for automated stamping in batch
 
 ## Performance Considerations
 To ensure smooth performance when using Aspose.PDF:
-- **Optimize Memory Usage**: Release resources promptly by closing objects like `PdfFileStamp`.
+- **Optimize Memory Usage**: Release resources promptly by disposing objects when they are no longer needed.
 - **Batch Processing**: Process multiple files asynchronously to prevent blocking operations.
 - **Use Latest Version**: Keep your Aspose.PDF library updated for the latest features and improvements.
 
@@ -143,9 +135,9 @@ In this guide, we've explored how to add page stamps using Aspose.PDF for .NET. 
 1. **What is the primary use of Aspose.PDF for .NET?**
    - It's used for creating, editing, and converting PDF documents in a .NET environment.
 2. **How do I ensure my stamp appears correctly on the page?**
-   - Adjust the `SetOrigin` coordinates to position your stamp precisely.
+   - Adjust the `XIndent` and `YIndent` properties to position your stamp precisely.
 3. **Can I apply stamps to all pages of a document?**
-   - Yes, by setting `stamp.Pages = new int[] { 1, 2, 3, ... };`.
+   - Yes, iterate through `document.Pages` and call `AddStamp` on each page.
 4. **What should I do if my application runs slowly when processing PDFs?**
    - Check resource management and consider asynchronous processing for large batch operations.
 5. **How can I get help with Aspose.PDF issues?**
