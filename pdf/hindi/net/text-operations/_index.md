@@ -161,8 +161,6 @@ Aspose.PDF नेट के लिए एक कोड ट्यूटोरि�
 ### [.NET के लिए Aspose.PDF का उपयोग करके PDF में फ़ॉन्ट बदलें](./replace-fonts-pdf-aspose-dotnet-guide/)
 
 ### [.NET के लिए Aspose.PDF का उपयोग करके टैग किए गए PDF में टेक्स्ट को स्टाइल करें | सुलभ और सुंदर PDF निर्माण के लिए गाइड](./style-text-tagged-pdfs-aspose-pdf-net/)
-### [Aspose के साथ PDF को रीडैक्ट करने का तरीका – चरण‑दर‑चरण गाइड](./how-to-redact-pdf-with-aspose-step-by-step-guide/)
-Aspose का उपयोग करके PDF दस्तावेज़ों में संवेदनशील जानकारी को हटाने या ब्लैकआउट करने का तरीका जानें।
 ### [Aspose.Pdf के साथ PDF कैसे खोजें – पूर्ण C# गाइड](./how-to-search-pdf-with-aspose-pdf-complete-c-guide/)
 Aspose.Pdf का उपयोग करके C# में PDF फ़ाइलों में टेक्स्ट खोजने के लिए चरण-दर-चरण मार्गदर्शिका।
 ### [Aspose.Pdf.AI के साथ PDF का सारांश कैसे बनाएं – पूर्ण गाइड](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)

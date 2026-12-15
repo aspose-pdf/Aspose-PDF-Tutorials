@@ -167,8 +167,6 @@ Výukový program pro kódování Aspose.PDF Net
 ### [Stylizace textu v tagovaných PDF souborech pomocí Aspose.PDF pro .NET | Průvodce pro tvorbu přístupných a estetických PDF souborů](./style-text-tagged-pdfs-aspose-pdf-net/)
 Naučte se, jak upravovat styl textu v tagovaných PDF dokumentech pomocí Aspose.PDF pro .NET. Tato příručka se zabývá instalací, technikami a praktickými aplikacemi pro zlepšení přístupnosti.
 
-### [Jak redigovat PDF pomocí Aspose – krok za krokem průvodce](./how-to-redact-pdf-with-aspose-step-by-step-guide/)
-Naučte se, jak efektivně redigovat PDF dokumenty pomocí Aspose.PDF pro .NET s podrobným návodem a ukázkami kódu.
 ### [Jak shrnout PDF pomocí Aspose.Pdf.AI – kompletní průvodce](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 
 ### [Jak shrnout PDF pomocí Aspose.Pdf.AI – průvodce](./how-to-summarize-pdf-with-aspose-pdf-ai-guide/)
