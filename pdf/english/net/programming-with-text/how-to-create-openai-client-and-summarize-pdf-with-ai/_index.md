@@ -48,7 +48,7 @@ The tutorial covers every required step, from installing the Aspose.Pdf.AI packa
 
 Before you start, ensure you have:
 
-* .NET 6.0 or later installed  
+* A .NET development environment (Visual Studio or the `dotnet` CLI).
 * An Aspose.Pdf.AI license (or a free trial)  
 * An OpenAI API key with access to the chat/completion endpoint  
 * Visual Studio 2022 (or any IDE that supports C#)  
@@ -75,11 +75,9 @@ using var openAiClient = Aspose.Pdf.AI.OpenAIClient
     .Build();
 ```
 
-*Why this matters*: The `OpenAIClient` object maintains the HTTP connection, authentication headers, and retry logic. Instantiating it once and reusing it across calls reduces latency and avoids redundant token exchanges.
-
 ## Step 3: Configure summary copilot options
 
-You must tell the copilot which PDF to read and how deterministic you want the output. The temperature controls randomness; a value of `0.5` balances creativity and reproducibility.
+You must tell the copilot which PDF to read and how deterministic you want the output.
 
 ```csharp
 var summaryOptions = Aspose.Pdf.AI.OpenAISummaryCopilotOptions
@@ -88,22 +86,16 @@ var summaryOptions = Aspose.Pdf.AI.OpenAISummaryCopilotOptions
     .WithDocument("YOUR_DIRECTORY/SampleDocument.pdf");
 ```
 
-*Why this matters*: The `WithDocument` method uploads the source PDF to the AI engine, allowing the model to extract context. Adjusting temperature influences the phrasing of the generated summary.
-
 ## Step 4: Build the summary copilot
 
 The copilot object orchestrates the interaction between the OpenAI client and the summarization engine.
 
 ```csharp
 Aspose.Pdf.AI.ISummaryCopilot summaryCopilot =
-    Aspose.Pdf.AI.AICopilotFactory.CreateSummaryCopilot(openAiClient, summaryOptions);
+    openAiClient.GetSummaryCopilot(summaryOptions);
 ```
 
-*Why this matters*: The factory pattern encapsulates complex initialization steps, ensuring the copilot is correctly wired to both the client and the PDF source.
-
 ## Step 5: Generate a plain‑text summary (how to summarize PDF)
-
-The asynchronous call returns a string that contains the condensed content of the source PDF.
 
 ```csharp
 string summaryText = await summaryCopilot.GetSummaryAsync();
@@ -111,7 +103,7 @@ Console.WriteLine("Summary:");
 Console.WriteLine(summaryText);
 ```
 
-**Expected output** – a paragraph (or several) that captures the main ideas of `SampleDocument.pdf`. The length depends on the original document and the temperature setting.
+**Expected output** – a paragraph (or several) that captures the main ideas of `SampleDocument.pdf`.
 
 ## Step 6: Obtain a PDF document that contains the summary (generate PDF summary)
 
@@ -131,8 +123,6 @@ Finally, write the summary PDF to a location of your choice.
 await summaryCopilot.SaveSummaryAsync("YOUR_DIRECTORY/Summary_out.pdf");
 Console.WriteLine("Summary PDF saved to YOUR_DIRECTORY/Summary_out.pdf");
 ```
-
-The `SaveSummaryAsync` method handles file creation, compression, and metadata injection automatically.
 
 ## Full, runnable example
 
@@ -168,7 +158,7 @@ class Program
 
         // Step 3: Build the summary copilot
         ISummaryCopilot summaryCopilot =
-            AICopilotFactory.CreateSummaryCopilot(openAiClient, summaryOptions);
+            openAiClient.GetSummaryCopilot(summaryOptions);
 
         // Step 4: Generate plain‑text summary
         string summaryText = await summaryCopilot.GetSummaryAsync();
@@ -192,16 +182,12 @@ class Program
 |------|--------|--------|
 | 1 | Instantiates `OpenAIClient` with your API key | Provides authenticated access to OpenAI services |
 | 2 | Configures temperature and source PDF | Controls output variability and tells the engine which file to read |
-| 3 | Creates `ISummaryCopilot` via factory | Guarantees correct wiring of client and options |
 | 4 | Calls `GetSummaryAsync` | Retrieves a concise textual summary |
 | 5 | Calls `GetSummaryDocumentAsync` | Produces a PDF that contains the same summary |
 | 6 | Calls `SaveSummaryAsync` | Persists the PDF to disk for downstream use |
 
 ## Common variations and edge cases
 
-* **Different temperature values** – Lower values (`0.0 – 0.3`) yield more deterministic summaries; higher values (`0.7 – 1.0`) introduce creative phrasing. Choose based on the tone you need.
-* **Large PDFs** – For documents larger than 10 MB, consider splitting them into sections and summarizing each part individually. The API accepts a single file per request, so chunking avoids size limits.
-* **Custom prompt** – If you need a summary that follows a specific structure (e.g., bullet points), use the `WithPrompt(string)` method on `OpenAISummaryCopilotOptions` to prepend instructions.
 * **Error handling** – Wrap asynchronous calls in `try … catch` blocks to handle network timeouts or authentication failures gracefully.
 
 ```csharp
@@ -218,8 +204,6 @@ catch (Exception ex)
 
 ## Pro tips
 
-* **Reuse the OpenAI client** across multiple summarizations within the same application to reduce connection overhead.
-* **Cache the generated PDF** if you anticipate repeated requests for the same source document; this avoids unnecessary API calls and saves credits.
 * **Inspect the generated PDF metadata** (`summaryDoc.Info`) to embed source file references, which helps with audit trails.
 
 ## Conclusion
