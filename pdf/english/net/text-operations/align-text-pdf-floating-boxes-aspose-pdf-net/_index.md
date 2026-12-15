@@ -35,7 +35,7 @@ Before diving into the implementation, let's ensure you have everything set up p
 ## Prerequisites
 
 To follow this tutorial, you'll need:
-- .NET Core SDK or .NET Framework installed on your machine.
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - A basic understanding of C# programming.
 - Visual Studio or any preferred IDE for .NET development.
 
@@ -143,7 +143,7 @@ floatBox2.Border = new Aspose.Pdf.BorderInfo(Aspose.Pdf.BorderSide.All, Aspose.P
 
 ```csharp
 // Define output directory and save the document
-string dataDir = RunExamples.GetDataDir_AsposePdf_Text();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 doc.Save(dataDir + "FloatingBox_alignment_review_out.pdf");
 ```
 
