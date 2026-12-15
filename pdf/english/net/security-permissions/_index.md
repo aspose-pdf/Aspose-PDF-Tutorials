@@ -19,12 +19,11 @@ using Aspose.Pdf;
 using Aspose.Pdf.Security;
 
 Document pdfDoc = new Document("input.pdf");
-pdfDoc.Encrypt(new PdfEncryptionOptions
-{
-    UserPassword = "user123",
-    OwnerPassword = "owner123",
-    EncryptionAlgorithm = EncryptionAlgorithm.AES256
-});
+pdfDoc.Encrypt(
+    userPassword: "user123",
+    ownerPassword: "owner123",
+    permissions: Permissions.PrintDocument,
+    cryptoAlgorithm: CryptoAlgorithm.AESx256);
 pdfDoc.Save("encrypted.pdf");
 ```
 
