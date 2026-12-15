@@ -171,7 +171,6 @@ Pelajari cara memberi gaya pada teks dalam dokumen PDF yang diberi tag dengan As
 
 ### [Cara Meringkas PDF dengan Aspose.Pdf.AI – Panduan Lengkap](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 
-### [Cara Meringkas PDF dengan Aspose.Pdf.AI – Panduan](./how-to-summarize-pdf-with-aspose-pdf-ai-guide/)
 
 ## Sumber Daya Tambahan
 

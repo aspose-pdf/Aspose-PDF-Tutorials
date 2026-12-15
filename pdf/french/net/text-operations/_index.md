@@ -166,8 +166,6 @@ Un tutoriel de code pour Aspose.PDF Net
 
 ### [Styliser le texte dans les PDF balisés avec Aspose.PDF pour .NET | Guide pour la création de PDF accessibles et esthétiques](./style-text-tagged-pdfs-aspose-pdf-net/)
 
-### [Comment résumer un PDF avec Aspose.Pdf.AI – guide](./how-to-summarize-pdf-with-aspose-pdf-ai-guide/)
-Apprenez à résumer automatiquement le contenu d'un PDF en utilisant Aspose.Pdf.AI avec un guide étape par étape en C#.
 
 ### [Comment résumer un PDF avec Aspose.Pdf.AI – guide complet](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 Apprenez à résumer automatiquement le contenu d'un PDF à l'aide d'Aspose.Pdf.AI grâce à ce guide complet.

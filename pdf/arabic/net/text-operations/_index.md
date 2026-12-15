@@ -166,8 +166,6 @@
 ### [تنسيق النصوص في ملفات PDF المُعلَّمة باستخدام Aspose.PDF .NET | دليل لإنشاء ملفات PDF سهلة الوصول وذات مظهر جمالي](./style-text-tagged-pdfs-aspose-pdf-net/)
 تعرّف على كيفية تنسيق النصوص في مستندات PDF المُعلَّمة باستخدام Aspose.PDF .NET. يغطي هذا الدليل التثبيت والتقنيات والتطبيقات العملية لتحسين إمكانية الوصول.
 
-### [كيفية تلخيص ملفات PDF باستخدام Aspose.Pdf.AI – دليل](./how-to-summarize-pdf-with-aspose-pdf-ai-guide/)
-تعلم كيفية تلخيص محتوى ملفات PDF باستخدام تقنية Aspose.Pdf.AI خطوة بخطوة.
 
 ### [كيفية تلخيص ملفات PDF باستخدام Aspose.Pdf.AI – دليل شامل](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 

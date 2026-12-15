@@ -169,7 +169,6 @@ Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF 문서의 텍스트 
 
 ### [Aspose.Pdf를 사용하여 PDF 검색하기 – 완전 C# 가이드](./how-to-search-pdf-with-aspose-pdf-complete-c-guide/)
 Aspose.Pdf for .NET을 사용하여 PDF 문서에서 텍스트 검색을 수행하는 방법을 단계별로 안내합니다.
-### [Aspose.Pdf.AI를 사용하여 PDF 요약하기 – 가이드](./how-to-summarize-pdf-with-aspose-pdf-ai-guide/)
 ### [C#에서 Aspose.Pdf.AI를 사용하여 PDF를 요약으로 변환하는 방법](./how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 
 ## 추가 자료

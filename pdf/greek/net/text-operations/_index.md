@@ -167,8 +167,6 @@
 ### [Πώς να Αναζητήσετε PDF με το Aspose.Pdf – Πλήρης Οδηγός C#](./how-to-search-pdf-with-aspose-pdf-complete-c-guide/)
 ### [Πώς να συνοψίσετε PDF με το Aspose.Pdf.AI – πλήρης οδηγός](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 
-### [Πώς να συνοψίσετε PDF με το Aspose.Pdf.AI – οδηγός](./how-to-summarize-pdf-with-aspose-pdf-ai-guide/)
-Μάθετε πώς να δημιουργείτε περιλήψεις PDF χρησιμοποιώντας το Aspose.Pdf.AI με αυτόν τον βήμα-βήμα οδηγό.
 ### [Πώς να μετατρέψετε PDF σε σύνοψη με το Aspose.Pdf.AI σε C#](./how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 Μάθετε πώς να χρησιμοποιήσετε το Aspose.Pdf.AI για να δημιουργήσετε σύνοψη PDF σε C#.
 

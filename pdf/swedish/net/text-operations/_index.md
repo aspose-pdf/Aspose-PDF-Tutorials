@@ -173,8 +173,6 @@ En kodhandledning för Aspose.PDF Net
 ### [Hur du sammanfattar PDF med Aspose.Pdf.AI – en komplett guide](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 Lär dig hur du använder Aspose.Pdf.AI för att automatiskt generera sammanfattningar av PDF-dokument med en steg-för-steg-guide i .NET.
 
-### [Hur du sammanfattar PDF med Aspose.Pdf.AI – guide](./how-to-summarize-pdf-with-aspose-pdf-ai-guide/)
-Lär dig hur du använder Aspose.Pdf.AI för att automatiskt skapa sammanfattningar av PDF-dokument med .NET.
 
 ## Ytterligare resurser
 
