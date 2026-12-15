@@ -34,9 +34,7 @@ schemas:
     text: The client encapsulates authentication and HTTP handling for the OpenAI
       service. Using the fluent builder pattern keeps the code concise.
   - name: Configure summary copilot options
-    text: '`OpenAISummaryCopilotOptions` lets you tune the AI behavior. The temperature
-      controls creativity, while the document path tells the copilot which PDF to
-      read.'
+    text: '`OpenAISummaryCopilotOptions` lets you tune the AI behavior. The temperature sets the sampling temperature for the model, and the document path specifies which PDF to summarize.'
   - name: Instantiate the summary copilot
     text: The factory method binds the client and the options together, producing
       a ready‑to‑use copilot instance.
@@ -50,12 +48,7 @@ schemas:
     text: Below is a complete console application that incorporates all steps. Replace
       `YOUR_API_KEY` and the file paths with your own values.
   - name: 'Pro tip: reuse the client across multiple summaries'
-    text: If your application processes many PDFs in a batch, instantiate the `OpenAIClient`
-      once and reuse it for each `CreateSummaryCopilot` call. This reduces connection
-      overhead and improves throughput.
-  - name: 'Edge case: summarizing password‑protected PDFs'
-    text: 'Aspose.Pdf.AI can open encrypted files when you provide the password in
-      the options:'
+    text: If your application processes many PDFs in a batch, you can instantiate the `OpenAIClient` once and reuse it for each summary operation.
   type: HowTo
 tags:
 - Aspose.Pdf.AI
@@ -89,7 +82,7 @@ Prerequisites:
 
 | Requirement | Reason |
 |-------------|--------|
-| .NET 6.0 or later | Required for `await` in `Main`. |
+| A .NET development environment (Visual Studio or the `dotnet` CLI) | Builds and runs the C# examples. |
 | Aspose.Pdf.AI NuGet package | Provides the `OpenAIClient` and copilot helpers. |
 | Valid OpenAI API key | Enables the AI model to generate text. |
 | A sample PDF (e.g., `SampleDocument.pdf`) | The source document to summarize. |
@@ -117,11 +110,11 @@ using var client = OpenAIClient
     .Build();
 ```
 
-*Why this step matters:* The client holds the API key securely and reuses the underlying `HttpClient`. Without it the summarization request cannot be sent.
+*Why this step matters:* The client authenticates requests to the OpenAI service.
 
 ### Step 2: Configure summary copilot options
 
-`OpenAISummaryCopilotOptions` lets you tune the AI behavior. The temperature controls creativity, while the document path tells the copilot which PDF to read.
+`OpenAISummaryCopilotOptions` lets you tune the AI behavior. The temperature sets the sampling temperature for the model, and the document path specifies which PDF to summarize.
 
 ```csharp
 // Step 2 – set up options for the summary copilot
@@ -226,33 +219,17 @@ After execution you will also find `Summary_out.pdf` containing the same text in
 | Issue | Why it occurs | How to avoid it |
 |-------|---------------|-----------------|
 | Invalid API key | OpenAI returns 401 | Verify the key and store it securely (e.g., environment variable). |
-| Large PDF (> 10 MB) | The service imposes size limits | Split the document into smaller sections or use the `WithPageRange` option if available. |
-| Low temperature (0.0) | Output may become overly terse | Keep temperature around 0.5–0.7 for balanced summaries. |
 | Missing `await` in `Main` | Program exits before the async call completes | Use `static async Task Main` as shown above. |
 | File path errors | `FileNotFoundException` | Use `Path.Combine` and `Directory.CreateDirectory` for output folders. |
 
 ### Pro tip: reuse the client across multiple summaries
 
-If your application processes many PDFs in a batch, instantiate the `OpenAIClient` once and reuse it for each `CreateSummaryCopilot` call. This reduces connection overhead and improves throughput.
-
-### Edge case: summarizing password‑protected PDFs
-
-Aspose.Pdf.AI can open encrypted files when you provide the password in the options:
-
-```csharp
-var options = OpenAISummaryCopilotOptions.Create()
-    .WithTemperature(0.5)
-    .WithDocument("protected.pdf")
-    .WithPassword("mySecretPassword");
-```
-
-The same workflow then produces a summary without additional code changes.
+If your application processes many PDFs in a batch, you can instantiate the `OpenAIClient` once and reuse it for each summary operation.
 
 ## Next steps
 
 Now that you know **how to summarize PDF** with AI, you can explore related topics:
 
-* **Summarize PDF with AI** for multi‑language documents – adjust the `WithLanguage` option.  
 * **Convert PDF to summary** in batch mode – loop over a directory of PDFs and store each summary in a database.  
 * **Generate PDF summary** reports that combine several source files – merge summaries before calling `SaveSummaryAsync`.  
 * **Extract summary from PDF** and feed it to downstream analytics pipelines (e.g., sentiment analysis).  
