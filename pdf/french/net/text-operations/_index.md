@@ -174,8 +174,6 @@ Apprenez à masquer ou supprimer des informations sensibles d'un PDF en utilisan
 ### [Comment résumer un PDF avec Aspose.Pdf.AI – guide complet](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 Apprenez à résumer automatiquement le contenu d'un PDF à l'aide d'Aspose.Pdf.AI grâce à ce guide complet.
 
-### [IA Chat PDF : poser des questions sur le PDF avec Aspose AI Copilot](./ai-chat-pdf-ask-pdf-questions-with-aspose-ai-copilot/)
-Utilisez le copilote IA d'Aspose pour interroger vos documents PDF et obtenir des réponses précises via une interface de chat.
 ### [Comment convertir un PDF en résumé avec Aspose.Pdf.AI en C#](./how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 
 ## Ressources supplémentaires

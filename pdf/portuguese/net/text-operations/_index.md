@@ -167,8 +167,6 @@ Um tutorial de código para Aspose.PDF Net
 ### [Como resumir PDF com Aspose.Pdf.AI – guia completo](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 Um tutorial completo que demonstra como usar Aspose.Pdf.AI para gerar resumos de documentos PDF em C#.
 
-### [Chat de IA com PDF: faça perguntas ao PDF usando o Aspose AI Copilot](./ai-chat-pdf-ask-pdf-questions-with-aspose-ai-copilot/)
-Aprenda a usar o Aspose AI Copilot para fazer perguntas a PDFs e obter respostas precisas.
 
 ### [Como censurar PDF com Aspose – Guia passo a passo](./how-to-redact-pdf-with-aspose-step-by-step-guide/)
 Aprenda a remover informações confidenciais de PDFs usando Aspose.PDF para .NET com este tutorial detalhado passo a passo.
