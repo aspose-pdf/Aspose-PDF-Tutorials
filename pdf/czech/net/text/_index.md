@@ -29,7 +29,6 @@ této série tutoriálů prozkoumáme různé aspekty manipulace s textem pomoc�
 
 {{< tutorial-card link="./multicolumn-paragraphs/" title="Vícesloupcové odstavce v PDF pomocí Aspose.PDF" imgSrc="./multicolumn-paragraphs/images/thumb.png" >}}
 
-{{< tutorial-card link="./how-to-use-aspose-to-extract-text-from-a-scanned-pdf-step-by/" title="Jak použít Aspose k extrakci textu ze skenovaného PDF – krok za krokem" imgSrc="./how-to-use-aspose-to-extract-text-from-a-scanned-pdf-step-by/images/thumb.png" >}}
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
