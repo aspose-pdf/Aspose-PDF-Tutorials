@@ -59,8 +59,6 @@ Lär dig hur du ställer in och hanterar PDF-behörigheter med Aspose.PDF för .
 ### [Hur man ställer in ett utgångsdatum på PDF-filer med Aspose.PDF för .NET (C# handledning)](./set-pdf-expiry-date-aspose-dotnet/)
 Lär dig hur du anger ett utgångsdatum på en PDF med Aspose.PDF för .NET i C#. Den här handledningen täcker installation, konfiguration och implementering med detaljerade kodexempel.
 
-### [Implementera .NET-användarimitation med Aspose.PDF: En steg-för-steg-guide](./implement-net-user-impersonation-aspose-pdf-guide/)
-Lär dig hur du implementerar användarimitation i .NET-applikationer med Aspose.PDF. Den här guiden täcker allt från att konfigurera biblioteket till att köra uppgifter under olika användarkontexter.
 
 ### [Master PDF-signering och verifiering i .NET med Aspose.PDF: En omfattande guide](./master-pdf-signing-verification-net-aspose-pdf/)
 Lär dig hur du implementerar säkra digitala signaturer och verifiering för PDF-filer i .NET med Aspose.PDF. Bemästra signering, verifiering och optimering av dina dokumentarbetsflöden.

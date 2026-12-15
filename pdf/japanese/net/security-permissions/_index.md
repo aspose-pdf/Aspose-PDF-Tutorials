@@ -59,8 +59,6 @@ Aspose.PDF for .NET を使って PDF の権限を設定・管理し、安全な�
 ### [Aspose.PDF for .NET を使用して PDF に有効期限を設定する方法 (C# チュートリアル)](./set-pdf-expiry-date-aspose-dotnet/)
 C#でAspose.PDF for .NETを使用してPDFに有効期限を設定する方法を学びましょう。このチュートリアルでは、インストール、設定、実装について、詳細なコード例とともに解説します。
 
-### [Aspose.PDF を使用した .NET ユーザー偽装の実装: ステップバイステップ ガイド](./implement-net-user-impersonation-aspose-pdf-guide/)
-Aspose.PDF を使用して .NET アプリケーションにユーザー偽装を実装する方法を学びます。このガイドでは、ライブラリの設定から、異なるユーザーコンテキストでのタスク実行まで、あらゆる手順を網羅しています。
 
 ### [Aspose.PDF を使用した .NET での PDF 署名と検証のマスター: 包括的なガイド](./master-pdf-signing-verification-net-aspose-pdf/)
 Aspose.PDF を使用して、.NET で PDF に安全なデジタル署名と検証を実装する方法を学びます。署名、検証、そしてドキュメントワークフローの最適化をマスターしましょう。
