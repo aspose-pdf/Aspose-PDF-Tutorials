@@ -37,7 +37,7 @@ Before we begin, ensure that you have the following prerequisites covered:
 
 ### Required Libraries, Versions, and Dependencies
 - **Aspose.PDF for .NET**: This is the core library we will use to manipulate PDFs.
-- **.NET Framework or .NET Core**: Ensure your environment supports at least .NET 4.7.2 or later.
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 
 ### Environment Setup Requirements
 - A development environment like Visual Studio.
@@ -80,6 +80,7 @@ using Aspose.Pdf;
 Document pdfDocument = new Document();
 Page pdfPage = (Page)pdfDocument.Pages.Add();
 ```
+
 With this setup, you're ready to dive into creating and manipulating text fragments!
 
 ## Implementation Guide
@@ -117,28 +118,32 @@ Customizing your text's appearance is crucial for readability and branding. Let�
 
 #### Customize Font Size, Type, and Rotation
 ```csharp
-TextState textState = textFragment1.TextState;
-textState.FontSize = 12; // Setting the font size to 12 points
-textState.Font = FontRepository.FindFont("TimesNewRoman"); // Using Times New Roman font
-textState.Rotation = 45; // Rotating the text by 45 degrees
-```
-The `TextState` object allows you to modify various properties of your text, including its style and appearance.
+// Set font size
+textFragment1.TextState.FontSize = 12; // 12 points
 
-### Create Rotated Text Fragment
+// Set font family
+textFragment1.TextState.Font = FontRepository.FindFont("TimesNewRoman");
+
+// Rotate the text fragment
+textFragment1.TextState.Rotation = 45; // Rotates the text by 45 degrees
+```
+The `TextState` associated with a `TextFragment` allows you to modify various properties of the text, including its style, appearance, and rotation.
+
+### Create Rotated Text Fragments
 Rotating text can be particularly useful for emphasizing certain parts of your document or fitting design requirements.
 
 #### Rotate a Text Fragment
 ```csharp
 TextFragment textFragment2 = new TextFragment("rotated text");
 textFragment2.Position = new Position(200, 600);
-textState.Rotation = 45; // Rotating the text by 45 degrees
+textFragment2.TextState.Rotation = 45; // Rotates the text by 45 degrees
 
-// Another example with different rotation angle
+// Another example with a different rotation angle
 TextFragment textFragment3 = new TextFragment("rotated text");
 textFragment3.Position = new Position(300, 600);
-textState.Rotation = 90; // Rotating the text by 90 degrees
+textFragment3.TextState.Rotation = 90; // Rotates the text by 90 degrees
 ```
-By setting `Rotation` in `TextState`, you can easily rotate text fragments to any desired angle.
+By setting the `Rotation` property on a text fragment’s `TextState`, you can rotate each fragment to the desired angle.
 
 ### Append Text Fragments to PDF Page
 Once your text is ready, it’s time to append these fragments onto our page.
@@ -152,7 +157,6 @@ textBuilder.AppendText(textFragment1);
 textBuilder.AppendText(textFragment2);
 textBuilder.AppendText(textFragment3);
 ```
-`TextBuilder` is a utility class that simplifies adding text to specific locations on your PDF page.
 
 ### Save PDF Document
 Finally, save your document to persist the changes. 
@@ -189,19 +193,13 @@ Explore more advanced features of Aspose.PDF like adding images or tables. Consi
 Ready to put your new skills to work? Start experimenting and pushing the boundaries of what you can do with PDFs today!
 
 ## FAQ Section
-**Q: Can I rotate text by any angle using Aspose.PDF for .NET?**
-A: Yes, you can set any degree of rotation in the `TextState.Rotation` property.
-
-**Q: How can I ensure my rotated text remains legible?**
+**Q: How can I ensure my rotated text remains legible?**  
 A: Adjust font size and background contrast to maintain readability.
 
-**Q: Is there a limit to how many pages I can add using Aspose.PDF for .NET?**
-A: There's no inherent limit, but performance may vary based on system resources.
-
-**Q: Can I integrate this PDF functionality into an existing .NET application?**
+**Q: Can I integrate this PDF functionality into an existing .NET application?**  
 A: Absolutely. Aspose.PDF for .NET is designed to be easily integrated into various types of applications.
 
-**Q: What should I do if my text isn't appearing at the specified position?**
+**Q: What should I do if my text isn’t appearing at the specified position?**  
 A: Double-check your `Position` coordinates and ensure they fall within the page boundaries.
 
 ## Resources
