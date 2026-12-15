@@ -135,7 +135,7 @@ stamper.Close();
 
 ### Troubleshooting Tips
 - **Image Not Visible**: Ensure your image path is correct and the format is supported.
-- **Rotation Issues**: Verify that `aStamp.Rotation` is set correctly; rotation is around the center by default.
+- **Rotation Issues**: Verify that `aStamp.Rotation` holds the angle you want, in degrees.
 
 ## Practical Applications
 Adding a rotating watermark can be valuable in various scenarios:
@@ -165,7 +165,7 @@ To further explore Aspose.PDF's capabilities, consider experimenting with additi
 - Absolutely, Aspose.PDF supports both .NET Framework and .NET Core environments.
 
 **Q4: What file formats are supported as watermarks?**
-- JPEG, PNG, BMP, GIF, TIFF, and others. Ensure the image format is compatible with your use case.
+- Bind a common raster image such as a JPEG or PNG file with `BindImage`; test any other format with your own files first.
 
 **Q5: How do I resolve licensing issues?**
 - Apply for a temporary license or purchase one from Aspose to remove trial limitations.

@@ -83,12 +83,14 @@ Now that we've set up our environment, let's implement the page stamp feature.
 
 1. **Initialize PdfFileStamp**: This object manages file operations like adding stamps.
    ```csharp
+   using Aspose.Pdf.Facades;
+
    PdfFileStamp fileStamp = new PdfFileStamp();
    ```
 
 2. **Bind Your PDF Document**: Open the document you want to stamp.
    ```csharp
-   string dataDir = RunExamples.GetDataDir_AsposePdfFacades_StampsWatermarks();
+   string dataDir = "YOUR_DOCUMENT_DIRECTORY/";
    fileStamp.BindPdf(dataDir + "AddPageStamp-Page.pdf");
    ```
 
@@ -145,7 +147,7 @@ In this guide, we've explored how to add page stamps using Aspose.PDF for .NET. 
 2. **How do I ensure my stamp appears correctly on the page?**
    - Adjust the `SetOrigin` coordinates to position your stamp precisely.
 3. **Can I apply stamps to all pages of a document?**
-   - Yes, by setting `stamp.Pages = new int[] { 1, 2, 3, ... };`.
+   - Yes. List every page number you want in `stamp.Pages`, for example `stamp.Pages = new int[] { 1, 2, 3 };`.
 4. **What should I do if my application runs slowly when processing PDFs?**
    - Check resource management and consider asynchronous processing for large batch operations.
 5. **How can I get help with Aspose.PDF issues?**

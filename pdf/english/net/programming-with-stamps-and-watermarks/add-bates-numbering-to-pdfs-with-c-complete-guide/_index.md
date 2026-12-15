@@ -55,7 +55,6 @@ Or use the NuGet Package Manager UI. Once installed, include the namespace at th
 using Aspose.Pdf;
 ```
 
-> **Pro tip:** Keep your packages up‑to‑date; the latest version (as of April 2026) adds several performance improvements for large documents.
 
 ## Step 2: Open the Source PDF Document
 
@@ -80,9 +79,10 @@ Now comes the heart of the matter—configuring **add bates numbering** settings
 var batesArtifact = new BatesNArtifact
 {
     StartNumber = 1,                 // First number in the sequence
+    NumberOfDigits = 6,              // Zero-padded to 6 digits: 000001
     Prefix = "ABC-",                 // Text before the number
     Suffix = "-2024",                // Text after the number
-    BottomMargin = 10,               // Distance from the page edge (points)
+    BottomMargin = 10,               // Distance from the bottom edge (points)
     ArtifactHorizontalAlignment = HorizontalAlignment.Right // Position on the page
 };
 batesArtifact.TextState.FontSize = 12;
@@ -119,9 +119,9 @@ sourceDocument.Save("YOUR_DIRECTORY/bates.pdf");
 You now have `bates.pdf` containing the stamped pages. Open it in any PDF viewer and you’ll see something like:
 
 ```
-ABC-1-2024   (on page 1, top‑right)
-ABC-2-2024   (on page 2, top‑right)
-ABC-3-2024   (on page 3, top‑right)
+ABC-000001-2024   (on page 1, bottom‑right)
+ABC-000002-2024   (on page 2, bottom‑right)
+ABC-000003-2024   (on page 3, bottom‑right)
 ```
 
 ### Verifying the Result
@@ -136,7 +136,7 @@ using (var doc = new Document("YOUR_DIRECTORY/bates.pdf"))
     var absorber = new TextAbsorber();
     doc.Pages[1].Accept(absorber);
     var text = absorber.Text;
-    Console.WriteLine(text.Contains("ABC-1-2024") ? "Bates number applied!" : "Oops, something went wrong.");
+    Console.WriteLine(text.Contains("ABC-000001-2024") ? "Bates number applied!" : "Oops, something went wrong.");
 }
 ```
 
@@ -147,8 +147,7 @@ If the console prints *Bates number applied!*, you’re golden.
 | Situation | What to Change | Reason |
 |-----------|----------------|--------|
 | **Need a different font** | Set `batesArtifact.TextState.Font = FontRepository.FindFont("Arial")` | Some legal firms require a specific typeface. |
-
-Always validate the range if you build the list dynamically.
+| **Different number width** | Change `NumberOfDigits` | Controls the zero-padding; `6` prints `000001`. Check the output if you go below 3 digits. |
 
 ## Full Working Example
 
@@ -174,6 +173,7 @@ class Program
             var batesArtifact = new BatesNArtifact
             {
                 StartNumber = 1,
+                NumberOfDigits = 6,
                 Prefix = "ABC-",
                 Suffix = "-2024",
                 BottomMargin = 10,
@@ -195,7 +195,7 @@ class Program
             var absorber = new TextAbsorber();
             doc.Pages[1].Accept(absorber);
             string extracted = absorber.Text;
-            bool success = extracted.Contains("ABC-1-2024");
+            bool success = extracted.Contains("ABC-000001-2024");
             Console.WriteLine(success
                 ? "Bates numbering added successfully!"
                 : "Numbering failed – check your options.");
@@ -204,7 +204,7 @@ class Program
 }
 ```
 
-Running this code will generate `bates.pdf` with the three stamped pages shown earlier. Open the file, and you’ll see the numbers right‑aligned, 10 points from the edge, in 12‑point font.
+Running this code will generate `bates.pdf` with the three stamped pages shown earlier. Open the file, and you’ll see the numbers at the bottom right, 10 points from the bottom edge, in 12‑point font.
 
 ## Visual Preview
 
@@ -218,7 +218,7 @@ We’ve just covered how to **add bates numbering** to a PDF using C#. By config
 
 Next steps? Try combining this with a batch processor that walks through a folder of PDFs, or experiment with different prefixes for each case type. You might also explore merging multiple PDFs after numbering them—useful for building comprehensive case bundles.
 
-Got questions about edge cases, or want to see how to embed the numbers in the footer instead of the header? Drop a comment, and happy coding!
+Got questions about edge cases? Drop a comment, and happy coding!
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

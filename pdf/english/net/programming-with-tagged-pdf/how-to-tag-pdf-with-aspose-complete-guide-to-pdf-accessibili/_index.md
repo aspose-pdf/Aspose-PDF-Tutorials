@@ -53,14 +53,16 @@ We’ll also sprinkle in a few extra tips about **pdf accessibility tags**, how 
 
 ## Step 1 – Initialize a New PDF Document (Enable Tagging)
 
-The first thing you must do is create a fresh `Document` instance. Aspose automatically creates an un‑tagged PDF, so we’ll grab the `TaggedContent` property right after construction.
+The first thing you must do is create a fresh `Document` instance and add a page for the content. We’ll grab the `TaggedContent` property right after that.
 
 ```csharp
 using Aspose.Pdf;
-using Aspose.Pdf.Tagged;   // logical‑structure namespace
+using Aspose.Pdf.LogicalStructure;   // HeaderElement, ParagraphElement
+using Aspose.Pdf.Tagged;             // ITaggedContent, PositionSettings
 
-// Step 1: Create a new PDF document
+// Step 1: Create a new PDF document with one page
 using var pdfDocument = new Document();   // using‑statement ensures disposal
+pdfDocument.Pages.Add();
 ```
 
 **Why this matters:**  
@@ -74,11 +76,13 @@ Now we fetch the `TaggedContent` object. This is the gateway to creating heading
 
 ```csharp
 // Step 2: Access the document's tagged (logical) content
-var taggedContent = pdfDocument.TaggedContent;
+ITaggedContent taggedContent = pdfDocument.TaggedContent;
+taggedContent.SetTitle("Chapter 1");
+taggedContent.SetLanguage("en-US");
 ```
 
 **Pro tip:**  
-If you’re converting an existing PDF, call `pdfDocument.TaggedContent` after loading the file; Aspose will try to preserve any existing tags.
+If you’re working on an existing PDF, load it with `new Document("source.pdf")` and use `pdfDocument.TaggedContent` the same way. `SetTitle` and `SetLanguage` set the document title and language that assistive technologies announce.
 
 ---
 
@@ -88,28 +92,31 @@ A heading is the cornerstone of **pdf accessibility tags**. Here we create a lev
 
 ```csharp
 // Step 3: Create a level‑1 heading element with the desired title
-var headingElement = taggedContent.CreateHeadingElement(level: 1, "Chapter 1");
+HeaderElement headingElement = taggedContent.CreateHeaderElement(1);
+headingElement.SetText("Chapter 1");
 ```
+
+`CreateHeaderElement(1)` creates an `H1` element (pass 2 for `H2`, and so on), and `SetText` gives it its text.
 
 **Why a level‑1 heading?**  
 Assistive technologies use heading levels to build a document outline. A level‑1 tag signals the start of a new chapter or major section, which is exactly what we need for a well‑structured PDF.
 
 ---
 
-## Step 4 – Set the Heading’s Position (Set Element Order)
+## Step 4 – Set Element Order and Placement
 
-The **set element order** step tells the PDF where the heading lives on the page and in what sequence relative to other tags.
+Tagged elements have no order number. The reading order is the order of the elements in the structure tree, so you **set element order** by appending elements in the sequence they should be read. To control where an element’s text is drawn on the page, pass a `PositionSettings` object (namespace `Aspose.Pdf.Tagged`) to `AdjustPosition`:
 
 ```csharp
-// Step 4: Set the heading's position (page 1, order 5)
-headingElement.Position = new ElementPosition(page: 1, order: 5);
+// Step 4: Place the heading with a margin from the top-left corner
+headingElement.AdjustPosition(new PositionSettings
+{
+    Margin = new MarginInfo { Left = 50, Top = 40 }
+});
 ```
 
-- `page: 1` – places the heading on the first page.
-- `order: 5` – determines the reading order; lower numbers appear earlier.
-
 **Edge case:**  
-If you add more elements later, make sure their `order` values don’t clash. Aspose will automatically renumber if you omit the order, but explicit values give you precise control.
+To move an element earlier in the reading order, insert it at a given index with `InsertChild(element, index, true)` instead of `AppendChild`.
 
 ---
 
@@ -132,10 +139,10 @@ Create additional heading elements (level 2, level 3, etc.) and append them 
 To make the PDF useful, let’s throw in a simple paragraph beneath the heading. This demonstrates how other tags coexist with headings.
 
 ```csharp
-// Optional: Add a paragraph under the heading
-var paragraph = taggedContent.CreateParagraphElement("This is the first paragraph of Chapter 1.");
-paragraph.Position = new ElementPosition(page: 1, order: 6);
-taggedContent.RootElement.AppendChild(paragraph);
+// Optional: Add a paragraph after the heading
+ParagraphElement paragraph = taggedContent.CreateParagraphElement();
+paragraph.SetText("This is the first paragraph of Chapter 1.");
+taggedContent.RootElement.AppendChild(paragraph);   // appended after the heading, so read after it
 ```
 
 **Why add a paragraph?**  
@@ -149,7 +156,7 @@ Finally, write the document to disk. The file now contains the logical structure
 
 ```csharp
 // Step 7: Save the tagged PDF to a file
-pdfDocument.Save("output/tagged.pdf");
+pdfDocument.Save("tagged.pdf");
 ```
 
 **Verification tip:**  
@@ -164,7 +171,8 @@ Below is the entire program, ready to compile. Paste it into a new console proje
 ```csharp
 using System;
 using Aspose.Pdf;
-using Aspose.Pdf.Tagged;   // logical‑structure namespace
+using Aspose.Pdf.LogicalStructure;   // HeaderElement, ParagraphElement
+using Aspose.Pdf.Tagged;             // ITaggedContent, PositionSettings
 
 namespace AsposeTagPdfDemo
 {
@@ -172,40 +180,46 @@ namespace AsposeTagPdfDemo
     {
         static void Main()
         {
-            // 1️⃣ Create a new PDF document
+            // 1️⃣ Create a new PDF document with one page
             using var pdfDocument = new Document();
+            pdfDocument.Pages.Add();
 
             // 2️⃣ Access the tagged (logical) content
-            var taggedContent = pdfDocument.TaggedContent;
+            ITaggedContent taggedContent = pdfDocument.TaggedContent;
+            taggedContent.SetTitle("Chapter 1");
+            taggedContent.SetLanguage("en-US");
 
             // 3️⃣ Create a level‑1 heading element
-            var heading = taggedContent.CreateHeadingElement(level: 1, "Chapter 1");
+            HeaderElement heading = taggedContent.CreateHeaderElement(1);
+            heading.SetText("Chapter 1");
 
-            // 4️⃣ Set the heading's position (page 1, order 5)
-            heading.Position = new ElementPosition(page: 1, order: 5);
+            // 4️⃣ Place the heading on the page
+            heading.AdjustPosition(new PositionSettings
+            {
+                Margin = new MarginInfo { Left = 50, Top = 40 }
+            });
 
-            // 5️⃣ Append the heading to the root element
+            // 5️⃣ Append the heading to the root element (read first)
             taggedContent.RootElement.AppendChild(heading);
 
-            // 6️⃣ Optional: add a paragraph under the heading
-            var paragraph = taggedContent.CreateParagraphElement(
+            // 6️⃣ Optional: add a paragraph after the heading (read second)
+            ParagraphElement paragraph = taggedContent.CreateParagraphElement();
+            paragraph.SetText(
                 "This is the first paragraph of Chapter 1. " +
-                "It demonstrates how to add regular text alongside headings."
-            );
-            paragraph.Position = new ElementPosition(page: 1, order: 6);
+                "It demonstrates how to add regular text alongside headings.");
             taggedContent.RootElement.AppendChild(paragraph);
 
             // 7️⃣ Save the PDF
-            pdfDocument.Save("output/tagged.pdf");
+            pdfDocument.Save("tagged.pdf");
 
-            Console.WriteLine("Tagged PDF created successfully at output/tagged.pdf");
+            Console.WriteLine("Tagged PDF created successfully at tagged.pdf");
         }
     }
 }
 ```
 
 **Expected outcome:**  
-- A file named `tagged.pdf` appears under the `output` folder.
+- A file named `tagged.pdf` appears in the program’s working folder.
 - Opening the PDF in a viewer that supports tags (e.g., Adobe Acrobat) shows a proper outline with “Chapter 1” as a heading.
 - Screen readers will announce “Chapter 1” before reading the paragraph, confirming that the **pdf accessibility tags** are functional.
 
@@ -215,20 +229,19 @@ namespace AsposeTagPdfDemo
 
 | Question | Answer |
 |----------|--------|
-| *Do I need to call any method to “enable” tagging?* | No separate call is required; accessing `TaggedContent` automatically prepares the document for tagging. |
-| *What if I need tags on an existing PDF?* | Load the PDF with `new Document("source.pdf")` then work with `TaggedContent`. Aspose will preserve existing tags and let you add new ones. |
-| *Can I tag images or tables?* | Absolutely—use `CreateFigureElement` for images and `CreateTableElement` for tables. The same `Position` logic applies. |
-| *Is the order property mandatory?* | Not strictly. If omitted, Aspose assigns a sequential order based on insertion. Explicit ordering gives you fine‑grained control, especially for multi‑page docs. |
+| *Do I need to call any method to “enable” tagging?* | No. There is no `Tagged` switch; you work through `pdfDocument.TaggedContent`. |
+| *What if I need tags on an existing PDF?* | Load the PDF with `new Document("source.pdf")`, then work with `TaggedContent` to add new elements. |
+| *Can I tag images or tables?* | Yes—`CreateFigureElement` creates a figure element and `CreateTableElement` a table element. Append them where they belong in the reading order. |
+| *Is there an order property?* | No. Reading order is the order of the elements in the structure tree: use `AppendChild`, or `InsertChild` to put an element at a specific index. |
 | *Will this work on .NET Core?* | Yes. Aspose.Pdf for .NET is cross‑platform; just ensure the NuGet package version matches your runtime. |
 
 ---
 
 ## Pro Tips for Real‑World Projects
 
-- **Batch tagging:** When processing hundreds of PDFs, loop over pages and assign headings based on a naming convention. Keep a running `order` counter to avoid collisions.
-- **Custom tag names:** If your accessibility guidelines require specific tag names (e.g., `H1`, `H2`), you can rename elements via `headingElement.Tag` property.
+- **Batch tagging:** When processing hundreds of PDFs, loop over the files and create the headings and paragraphs in reading order for each one.
+- **Custom tag names:** If your guidelines require a custom tag name, set it with `headingElement.SetTag("MyTag")`.
 - **Validation:** Run Adobe Acrobat’s “Accessibility Check” as part of your CI pipeline. It catches missing tags, incorrect order, and other compliance issues early.
-- **Performance:** Tagging adds a slight overhead. For large documents, consider creating the logical structure first, then adding heavy content (images, large tables) afterwards.
 
 ---
 
