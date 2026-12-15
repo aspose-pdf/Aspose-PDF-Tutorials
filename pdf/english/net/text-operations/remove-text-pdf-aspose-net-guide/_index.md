@@ -91,7 +91,7 @@ The `TextFragmentAbsorber` class is your key tool here. It scans through the doc
     
    ```csharp
    // The path to the documents directory.
-   string dataDir = RunExamples.GetDataDir_AsposePdf_Text();
+   string dataDir = "YOUR DOCUMENT DIRECTORY";
    
    // Open document
    Document pdfDocument = new Document(dataDir + "RemoveAllText.pdf");
@@ -105,12 +105,18 @@ The `TextFragmentAbsorber` class is your key tool here. It scans through the doc
    TextFragmentAbsorber absorber = new TextFragmentAbsorber();
    ```
 
-3. **Remove All Absorbed Text:**
-   Use the `RemoveAllText` method on the document to delete all text fragments identified by the absorber.
+3. **Extract and Clear Text Fragments:**
+   Use the absorber to collect all text fragments, then clear the text of each fragment.
     
    ```csharp
-   // Remove all absorbed text
-   absorber.RemoveAllText(pdfDocument);
+   // Extract text fragments from all pages
+   pdfDocument.Pages.Accept(absorber);
+   
+   // Remove text from each fragment
+   foreach (var fragment in absorber.TextFragments)
+   {
+       fragment.Text = "";
+   }
    ```
 
 4. **Save the Document:**
@@ -124,7 +130,6 @@ The `TextFragmentAbsorber` class is your key tool here. It scans through the doc
 ### Parameters and Method Purposes
 
 - `TextFragmentAbsorber`: Initiates a search for text fragments.
-- `RemoveAllText(Document)`: Removes all identified text from the provided document.
 
 ### Troubleshooting Tips
 
@@ -145,7 +150,6 @@ Integration possibilities include automating document processing in enterprise s
 
 When dealing with large PDFs, performance optimization is key:
 
-- **Memory Management:** Utilize Aspose.PDF's efficient memory handling to manage resource usage.
 - **Batch Processing:** Process documents in batches to avoid overwhelming system resources.
 - **Asynchronous Operations:** Implement asynchronous processing where possible to improve application responsiveness.
 
@@ -161,17 +165,11 @@ Ready to try it out? Start implementing the solution today!
 
 ## FAQ Section
 
-**Q1: Can I remove text from PDFs with images using Aspose.PDF for .NET?**
-A1: Yes, `TextFragmentAbsorber` targets only text content, leaving images intact.
-
 **Q2: Is there a cost associated with using Aspose.PDF for .NET?**
 A2: While there's a free trial available, continued use requires purchasing a license. 
 
-**Q3: How do I handle large PDF files efficiently?**
-A3: Use batch processing and leverage Aspose.PDF’s memory management features.
-
 **Q4: Can this method be integrated into an existing .NET application?**
-A4: Absolutely! The library is designed for seamless integration with various .NET applications.
+A4: Absolutely!
 
 **Q5: Where can I get help if I encounter issues?**
 A5: Visit the [Aspose Support Forum](https://forum.aspose.com/c/pdf/10) for assistance and community support.
