@@ -87,7 +87,7 @@ This section guides you through extracting watermarks from PDF documents using A
 
 ### Overview
 
-Aspose.PDF allows extraction of various elements, including text and image artifacts like watermarks. This feature is invaluable for document verification processes and content management systems.
+This feature is invaluable for document verification processes and content management systems.
 
 #### Step 1: Load the PDF Document
 
@@ -95,7 +95,7 @@ Load your PDF file into a `Document` object:
 ```csharp
 using Aspose.Pdf;
 // Path to the documents directory.
-string dataDir = RunExamples.GetDataDir_AsposePdf_StampsWatermarks();
+string dataDir = "YOUR DOCUMENT DIRECTORY";
 // Open document
 Document pdfDocument = new Document(dataDir + "watermark.pdf");
 ```
@@ -115,7 +115,6 @@ foreach (Artifact artifact in pdfDocument.Pages[1].Artifacts)
 
 ### Troubleshooting Tips
 - Ensure your PDF file path is correct to avoid `FileNotFoundException`.
-- Validate that artifacts are indeed watermarks by checking their subtype (e.g., "Text", "Image").
 
 ## Practical Applications
 
@@ -131,7 +130,6 @@ Integrating Aspose.PDF’s watermark extraction into these systems can enhance d
 When working with large PDF files or multiple documents:
 - Process only necessary pages to optimize performance.
 - Use efficient memory management practices for handling large data volumes.
-- Leverage Aspose's features for batch processing and parallel execution where applicable.
 
 ## Conclusion
 
@@ -144,14 +142,8 @@ Explore further capabilities of Aspose.PDF by experimenting with other features 
 
 1. **How do I get started with Aspose.PDF for .NET?**
    - Install the package via NuGet and initialize it in your project as shown above.
-2. **Can Aspose.PDF handle large PDF files efficiently?**
-   - Yes, with proper memory management and batch processing techniques, it can manage large documents effectively.
-3. **Is there support for extracting image watermarks specifically?**
-   - Yes, you can identify image artifacts by their subtype during the extraction process.
-4. **What are some common issues when setting up Aspose.PDF?**
+3. **What are some common issues when setting up Aspose.PDF?**
    - Common issues include incorrect file paths and missing license setups; ensure your environment is configured correctly.
-5. **Can I extract watermarks from multiple PDFs at once?**
-   - Absolutely, use batch processing methods provided by Aspose.PDF to handle multiple files simultaneously.
 
 ## Resources
 - **Documentation**: [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net/)
