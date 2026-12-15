@@ -169,8 +169,6 @@ Un tutoriel de code pour Aspose.PDF Net
 ### [Comment résumer un PDF avec Aspose.Pdf.AI – guide](./how-to-summarize-pdf-with-aspose-pdf-ai-guide/)
 Apprenez à résumer automatiquement le contenu d'un PDF en utilisant Aspose.Pdf.AI avec un guide étape par étape en C#.
 
-### [Comment censurer un PDF avec Aspose – Guide étape par étape](./how-to-redact-pdf-with-aspose-step-by-step-guide/)
-Apprenez à masquer ou supprimer des informations sensibles d'un PDF en utilisant Aspose.PDF pour .NET, avec un guide complet pas à pas.
 ### [Comment résumer un PDF avec Aspose.Pdf.AI – guide complet](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 Apprenez à résumer automatiquement le contenu d'un PDF à l'aide d'Aspose.Pdf.AI grâce à ce guide complet.
 
