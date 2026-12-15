@@ -38,7 +38,7 @@ Before diving into the implementation, let's cover some prerequisites.
 To follow this tutorial, you'll need:
 
 ### Required Libraries, Versions, and Dependencies:
-- **Aspose.PDF for .NET**: Ensure you have version 21.3 or later to access the latest features.
+- **Aspose.PDF for .NET**: Ensure you have the latest version to access the latest features.
 
 ### Environment Setup Requirements:
 - A development environment with .NET Framework 4.6.1 or later, or .NET Core 2.0 or later.
@@ -94,48 +94,45 @@ string outFile = Path.Combine("YOUR_OUTPUT_DIRECTORY", "RotatingStamp_out.pdf");
 PdfFileInfo fileInfo = new PdfFileInfo(inFile);
 ```
 
-#### 2. Create and Configure the Stamp Object
-Next, initialize the `Stamp` object and bind your image.
+#### 2. Create and Configure the ImageStamp Object
+Next, initialize an `ImageStamp` and set its properties.
 
 ```csharp
-// Initialize the Stamp object
-Aspose.Pdf.Facades.Stamp aStamp = new Aspose.Pdf.Facades.Stamp();
+// Initialize the ImageStamp object
+ImageStamp stamp = new ImageStamp(imageFile)
+{
+    // Place the stamp in the foreground
+    Background = false,
 
-// Bind the image to the stamp
-aStamp.BindImage(imageFile);
+    // Rotate the stamp by 90 degrees
+    RotateAngle = 90,
 
-// Set properties of the watermark
-aStamp.IsBackground = false; // Watermark as foreground element
-aStamp.Pages = new int[] { 1 }; // Specify pages to apply the watermark
-aStamp.Rotation = 90; // Rotate at 90 degrees
+    // Set the size of the watermark
+    Width = 100,
+    Height = 100,
 
-// Position the stamp on the page
-aStamp.SetOrigin(fileInfo.GetPageWidth(1) / 2, fileInfo.GetPageHeight(1) / 2);
-
-// Define the size of the watermark
-aStamp.SetImageSize(100, 100);
+    // Center the stamp on the first page
+    XIndent = (fileInfo.GetPageWidth(1) - 100) / 2,
+    YIndent = (fileInfo.GetPageHeight(1) - 100) / 2
+};
 ```
 
-#### 3. Apply and Save the Watermark
-Finally, use `PdfFileStamp` to apply the stamp and save the output file.
+#### 3. Apply the Watermark to the Desired Page(s) and Save
+Finally, add the stamp to the target page(s) and save the document.
 
 ```csharp
+// Load the PDF document
 Document doc = new Document(inFile);
-PdfFileStamp stamper = new PdfFileStamp(doc);
 
-// Add the watermark to the PDF
-stamper.AddStamp(aStamp);
+// Apply the stamp to page 1 (add more pages as needed)
+doc.Pages[1].AddStamp(stamp);
 
-// Save changes to a new file
-stamper.Save(outFile);
-
-// Clean up resources
-stamper.Close();
+// Save the updated PDF
+doc.Save(outFile);
 ```
 
 ### Troubleshooting Tips
 - **Image Not Visible**: Ensure your image path is correct and the format is supported.
-- **Rotation Issues**: Verify that `aStamp.Rotation` is set correctly; rotation is around the center by default.
 
 ## Practical Applications
 Adding a rotating watermark can be valuable in various scenarios:
@@ -155,20 +152,11 @@ You've learned how to add a rotating image watermark to specific pages of a PDF 
 To further explore Aspose.PDF's capabilities, consider experimenting with additional features like text watermarks or multi-page documents.
 
 ## FAQ Section
-**Q1: Can I add watermarks to all pages?**
-- Yes, set `aStamp.Pages` to an array containing all page numbers you wish to watermark.
+**Q1: Can I add watermarks to all pages?**  
+- Yes, iterate over `doc.Pages` and call `page.AddStamp(stamp)` for each page.
 
-**Q2: How do I rotate the watermark by a different angle?**
-- Change `aStamp.Rotation` to your desired degree (e.g., 45 for a diagonal effect).
-
-**Q3: Can I use this method in a .NET Core application?**
-- Absolutely, Aspose.PDF supports both .NET Framework and .NET Core environments.
-
-**Q4: What file formats are supported as watermarks?**
-- JPEG, PNG, BMP, GIF, TIFF, and others. Ensure the image format is compatible with your use case.
-
-**Q5: How do I resolve licensing issues?**
-- Apply for a temporary license or purchase one from Aspose to remove trial limitations.
+**Q2: How do I rotate the watermark by a different angle?**  
+- Change `stamp.RotateAngle` to your desired degree (e.g., `45` for a diagonal effect).
 
 ## Resources
 To deepen your understanding, refer to these resources:
