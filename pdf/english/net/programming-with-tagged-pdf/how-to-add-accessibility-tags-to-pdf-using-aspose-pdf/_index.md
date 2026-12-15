@@ -40,12 +40,8 @@ schemas:
   - name: Create a tagged content element (C# PDF tagging)
     text: A tagged content element describes the logical role of the text (e.g., paragraph,
       heading). Here we create a paragraph tag.
-  - name: Define the tag’s location on the page
-    text: Accessibility tags also need a geometric location so that the visual layout
-      matches the logical structure.
-  - name: Add the tag to the first page (tagged PDF creation)
-    text: Now attach the tag to a specific page. In this example we use the first
-      page, but you can iterate over `pdfDocument.Pages` for multi‑page documents.
+  - name: Add the tag to the document structure
+    text: Now attach the tag to the document's logical structure. In this example we add it to the root element, but you can iterate over `pdfDocument.Pages` for multi‑page documents.
   - name: Save the modified PDF
     text: Finally, write the updated document to disk. The saved file now contains
       the accessibility tag.
@@ -53,7 +49,7 @@ schemas:
     text: You can confirm that the tag was added by opening the PDF in a viewer that
       supports structure inspection (e.g., Adobe Acrobat Pro > Tools > Accessibility
       > Read Order). The paragraph should appear in the logical structure tree.
-  type: HowTo
+    type: HowTo
 tags:
 - PDF
 - C#
@@ -76,7 +72,7 @@ The tutorial covers the required development setup, the creation of a tagged con
 
 Before you start, make sure you have:
 
-- .NET 6.0 or later (the code also works with .NET Framework 4.6+)
+- A .NET development environment (Visual Studio or the `dotnet` CLI).
 - An active Aspose.PDF for .NET license (or a temporary evaluation key)
 - Visual Studio 2022 or any C# editor you prefer
 - A source PDF file located on disk (the example uses `source.pdf`)
@@ -111,6 +107,7 @@ The first operation opens the existing PDF that you want to tag.
 ```csharp
 using Aspose.Pdf;
 using Aspose.Pdf.Tagged;
+using Aspose.Pdf.LogicalStructure;
 
 // Step 1: Load the PDF document
 var pdfDocument = new Document(@"YOUR_DIRECTORY\source.pdf");
@@ -120,44 +117,42 @@ var pdfDocument = new Document(@"YOUR_DIRECTORY\source.pdf");
 
 ### Create a tagged content element (C# PDF tagging)
 
-A tagged content element describes the logical role of the text (e.g., paragraph, heading). Here we create a paragraph tag.
+A tagged content element describes the logical role of the text (e.g., paragraph, heading). Here we create a paragraph element.
 
 ```csharp
-// Step 2: Create a tagged content element
-var paragraphTag = new TaggedContent
-{
-    Role = TaggedRoles.Paragraph, // defines the logical role
-    Text = "Hello, tagged world!" // visible text that screen readers will announce
-};
+// Step 2: Access the tagged content API
+ITaggedContent taggedContent = pdfDocument.TaggedContent;
+
+// Step 3: Create a paragraph element and set its text
+var paragraphElement = taggedContent.CreateParagraphElement();
+paragraphElement.SetText("Hello, tagged world!");
 ```
 
-**Why this matters:** The `TaggedRoles` enumeration maps directly to PDF/UA roles. Using the correct role is essential for PDF accessibility best practices because it tells assistive technologies how to interpret the content.
+**Why this matters:** The type of the element (`ParagraphElement`) defines the logical role in the PDF/UA structure.
 
 ### Define the tag’s location on the page
 
-Accessibility tags also need a geometric location so that the visual layout matches the logical structure.
-
 ```csharp
-// Step 3: Define the location on the page (in points)
-// Rectangle(left, bottom, right, top)
-var tagLocation = new Rectangle(100, 500, 400, 550);
+// Step 4: Position the paragraph on the page using margin settings
+paragraphElement.AdjustPosition(new PositionSettings
+{
+    Margin = new MarginInfo
+    {
+        Left = 100,   // distance from the left edge of the page (points)
+        Top = 500     // distance from the top edge of the page (points)
+    }
+});
 ```
 
-**Why this matters:** The rectangle defines where the paragraph appears on the page. If the location does not match the visual text, screen readers may convey incorrect information, violating PDF accessibility best practices.
+### Add the tag to the document structure
 
-### Add the tag to the first page (tagged PDF creation)
-
-Now attach the tag to a specific page. In this example we use the first page, but you can iterate over `pdfDocument.Pages` for multi‑page documents.
+Now attach the element to the logical structure of the document.
 
 ```csharp
-// Step 4: Access the first page
-var firstPage = pdfDocument.Pages[1];
-
-// Step 5: Add the tagged content to the page at the specified position
-firstPage.AddTag(paragraphTag, tagLocation);
+// Step 5: Append the paragraph element to the root of the structure tree
+taggedContent.RootElement.AppendChild(paragraphElement);
 ```
 
-> **Watch out:** `Pages` is 1‑based in Aspose.PDF. Attempting to use index 0 will throw an `ArgumentOutOfRangeException`.
 
 ### Save the modified PDF
 
@@ -168,8 +163,6 @@ Finally, write the updated document to disk. The saved file now contains the acc
 pdfDocument.Save(@"YOUR_DIRECTORY\tagged_out.pdf");
 ```
 
-**Why this matters:** Saving persists the tag information into the PDF’s structure stream (`/StructTreeRoot`). The resulting file can be validated with PDF/UA checkers such as the PAC (PDF Accessibility Checker).
-
 ### Verify the accessibility tags
 
 You can confirm that the tag was added by opening the PDF in a viewer that supports structure inspection (e.g., Adobe Acrobat Pro > Tools > Accessibility > Read Order). The paragraph should appear in the logical structure tree.
@@ -178,19 +171,21 @@ Alternatively, use Aspose.PDF’s API to read back the tag:
 
 ```csharp
 var savedDoc = new Document(@"YOUR_DIRECTORY\tagged_out.pdf");
-var savedPage = savedDoc.Pages[1];
-var tags = savedPage.Tags; // collection of TaggedContent objects
+var savedTagged = savedDoc.TaggedContent;
 
-foreach (var tag in tags)
+// Find all paragraph elements in the structure tree
+var paragraphs = savedTagged.RootElement.FindElements<Aspose.Pdf.LogicalStructure.ParagraphElement>(true);
+
+foreach (var p in paragraphs)
 {
-    Console.WriteLine($"Role: {tag.Role}, Text: {tag.Text}");
+    Console.WriteLine($"Text: {p.ActualText}");
 }
 ```
 
 **Expected output:**
 
 ```
-Role: Paragraph, Text: Hello, tagged world!
+Text: Hello, tagged world!
 ```
 
 If the output matches the code above, the accessibility tag was successfully added.
@@ -203,6 +198,7 @@ Below is the full program that incorporates every step. Copy the code into `Prog
 using System;
 using Aspose.Pdf;
 using Aspose.Pdf.Tagged;
+using Aspose.Pdf.LogicalStructure;
 
 namespace PdfTagger
 {
@@ -213,19 +209,25 @@ namespace PdfTagger
             // Load the source PDF
             var pdfDocument = new Document(@"YOUR_DIRECTORY\source.pdf");
 
-            // Create a paragraph tag
-            var paragraphTag = new TaggedContent
+            // Access the tagged content API
+            ITaggedContent taggedContent = pdfDocument.TaggedContent;
+
+            // Create a paragraph element and set its text
+            var paragraphElement = taggedContent.CreateParagraphElement();
+            paragraphElement.SetText("Hello, tagged world!");
+
+            // Position the paragraph on the page
+            paragraphElement.AdjustPosition(new PositionSettings
             {
-                Role = TaggedRoles.Paragraph,
-                Text = "Hello, tagged world!"
-            };
+                Margin = new MarginInfo
+                {
+                    Left = 100,
+                    Top = 500
+                }
+            });
 
-            // Define where the tag should appear
-            var tagLocation = new Rectangle(100, 500, 400, 550);
-
-            // Attach the tag to the first page
-            var firstPage = pdfDocument.Pages[1];
-            firstPage.AddTag(paragraphTag, tagLocation);
+            // Append the paragraph element to the structure tree
+            taggedContent.RootElement.AppendChild(paragraphElement);
 
             // Save the tagged PDF
             var outputPath = @"YOUR_DIRECTORY\tagged_out.pdf";
@@ -233,10 +235,11 @@ namespace PdfTagger
 
             // Verify the tag was added
             var savedDoc = new Document(outputPath);
-            var savedPage = savedDoc.Pages[1];
-            foreach (var tag in savedPage.Tags)
+            var savedTagged = savedDoc.TaggedContent;
+            var paragraphs = savedTagged.RootElement.FindElements<Aspose.Pdf.LogicalStructure.ParagraphElement>(true);
+            foreach (var p in paragraphs)
             {
-                Console.WriteLine($"Role: {tag.Role}, Text: {tag.Text}");
+                Console.WriteLine($"Text: {p.ActualText}");
             }
 
             Console.WriteLine("Accessibility tag added successfully.");
@@ -245,15 +248,15 @@ namespace PdfTagger
 }
 ```
 
-Running the program produces `tagged_out.pdf`, a PDF that now contains a paragraph tag. Screen readers such as NVDA or JAWS will read “Hello, tagged world!” when they encounter that region.
+Running the program produces `tagged_out.pdf`, a PDF that now contains a paragraph element.
 
 ## Common variations and edge cases
 
 | Situation | How to adapt the code | Reason |
 |-----------|----------------------|--------|
-| **Multiple pages** | Loop through `pdfDocument.Pages` and apply tags to each page as needed. | Ensures every page receives the appropriate accessibility information. |
-| **Different tag roles** | Use `TaggedRoles.Heading`, `TaggedRoles.ListItem`, etc., depending on content semantics. | Provides richer structure for assistive technologies. |
-| **Dynamic content** | Generate tag text programmatically based on data sources. | Keeps the PDF content synchronized with underlying data. |
+| **Multiple pages** | Loop through `pdfDocument.Pages` and create separate elements for each page as needed. | Ensures every page receives the appropriate accessibility information. |
+| **Different tag roles** | Use `CreateHeaderElement`, `CreateListElement`, `CreateFigureElement`, etc., depending on content semantics. | Provides richer structure for assistive technologies. |
+| **Dynamic content** | Generate element text programmatically based on data sources. | Keeps the PDF content synchronized with underlying data. |
 
 ## What should you learn next?
 
