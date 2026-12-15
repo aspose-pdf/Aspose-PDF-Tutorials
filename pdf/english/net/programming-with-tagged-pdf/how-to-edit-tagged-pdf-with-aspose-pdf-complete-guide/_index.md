@@ -43,7 +43,7 @@ We'll cover everything from loading an existing PDF to creating a **PDF span ele
 
 Before we dive in, make sure you have:
 
-* .NET 6.0 or later (the code works with .NET Framework 4.6+ as well)
+* A .NET development environment (Visual Studio or the `dotnet` CLI).
 * A licensed copy of **Aspose.Pdf for .NET** (the free trial works for testing)
 * An input PDF that already contains tagged content (you can generate one with Microsoft Word → Save As PDF with “Document structure tags for accessibility” enabled)
 
@@ -57,29 +57,21 @@ The first thing you need to do is open the PDF you want to modify. Using **Aspos
 
 ```csharp
 using Aspose.Pdf;
+using Aspose.Pdf.Tagged;
 
 // Load an existing PDF that already contains tags
 var doc = new Document(@"C:\PDFs\input.pdf");
-
-// Verify that the document is indeed tagged
-if (!doc.TaggedContent.IsTagged)
-{
-    throw new InvalidOperationException("The PDF is not tagged. Enable tagging before proceeding.");
-}
 ```
 
-*Why this matters*: Loading the document gives you access to the `TaggedContent` collection, which is the backbone of *tagged PDF editing*. If the PDF isn’t tagged, any span you add would be orphaned, breaking accessibility tools.
+*Why this matters*: Loading the document gives you access to the `TaggedContent` collection, which is the backbone of *tagged PDF editing*. 
 
 ## Step 2 – Create a PDF Span Element
 
-A **PDF span element** is a lightweight container for text or other inline objects. Think of it as a sticky note you can place anywhere on the page without disturbing surrounding tags.
+Think of it as a sticky note you can place anywhere on the page without disturbing surrounding tags.
 
 ```csharp
 // Create a new span element within the document's tagged content
 var span = doc.TaggedContent.CreateSpanElement();
-
-// Optional: give the span an ID for later reference (useful in large documents)
-span.Id = "customNoteSpan";
 ```
 
 *Why you need a span*: The span acts as a building block you can position precisely. It’s especially handy when you want to inject additional accessibility information, like a hidden description for screen readers.
@@ -91,42 +83,45 @@ Positioning is handled via a `Rectangle` that defines the lower‑left (llx, lly
 ```csharp
 // Define the rectangle where the span will appear (50,700) to (550,750)
 var rect = new Rectangle(50, 700, 550, 750);
-span.SetPosition(rect);
+
+// Adjust the span's position using PositionSettings
+span.AdjustPosition(new PositionSettings
+{
+    Margin = new MarginInfo { Left = rect.LLX, Top = rect.LLY }
+});
 ```
 
 *Why rectangle positioning*: By explicitly setting the coordinates, you avoid the guesswork of automatic layout engines. This is crucial for *PDF rectangle positioning* when you need pixel‑perfect placement—say, aligning a note with a form field.
 
 ### Edge‑Case Tip
 
-If your PDF uses a rotated page (e.g., landscape orientation), you may need to transform the rectangle coordinates accordingly. Aspose.Pdf provides a `Page.Rotate` property you can query to adjust `rect` before calling `SetPosition`.
+If your PDF uses a rotated page (e.g., landscape orientation), you may need to transform the rectangle coordinates accordingly.
 
 ## Step 4 – Add Content to the Span
 
-Now that the span exists and is positioned, you can populate it with text, images, or even nested tags. For this example, we’ll insert a simple accessibility note.
+Now that the span exists and is positioned, we can populate it with a paragraph containing our accessibility note.
 
 ```csharp
-// Create a text fragment for the span
-var text = new TextFragment("Accessibility note: This section was reviewed on 2026-06-18.")
-{
-    // Optional styling – keep it invisible for screen readers only
-    TextState = { FontSize = 0.1, Font = FontRepository.FindFont("Arial") }
-};
+// Create a paragraph element and set its text
+var paragraph = doc.TaggedContent.CreateParagraphElement();
+paragraph.SetText("Accessibility note: This section was reviewed on 2026-06-18.");
 
-span.Paragraphs.Add(text);
+// Append the paragraph to the span
+span.AppendChild(paragraph);
 ```
 
-*Why style it tiny*: Setting the font size near zero makes the text invisible on the page but still readable by assistive technologies—a common trick in *tagged PDF editing*.
+For simplicity, this example keeps the text visible.
 
-## Step 5 – Attach the Span to a Page’s Tagged Content
+## Step 5 – Attach the Span to the Document’s Tag Hierarchy
 
-With the span ready, we need to insert it into the page’s tag hierarchy. Usually you’ll add it to the first page, but you can target any page via `doc.Pages[index]`.
+With the span ready, we need to insert it into the document’s logical structure. Adding it to the root element makes it part of the page’s tag hierarchy.
 
 ```csharp
-// Add the span to the first page's tagged content collection
-doc.Pages[1].TaggedContent.Elements.Add(span);
+// Append the span to the document’s root element
+doc.TaggedContent.RootElement.AppendChild(span);
 ```
 
-*Why this step is essential*: Adding the span to the page’s `TaggedContent.Elements` ensures that the PDF’s logical structure reflects the visual changes. Skipping this would mean the span exists in memory but never appears in the final file.
+Skipping this would mean the span exists in memory but never appears in the final file.
 
 ## Step 6 – Save the Updated PDF
 
@@ -137,8 +132,6 @@ Finally, write the changes back to disk. You can overwrite the original or creat
 doc.Save(@"C:\PDFs\output.pdf");
 ```
 
-*Pro tip*: Use `SaveOptions` to compress the output or embed a custom PDF/A compliance level if you’re generating archival documents.
-
 ## Full Working Example
 
 Putting it all together, here’s a self‑contained program you can compile and run:
@@ -146,6 +139,7 @@ Putting it all together, here’s a self‑contained program you can compile and
 ```csharp
 using System;
 using Aspose.Pdf;
+using Aspose.Pdf.Tagged;
 
 class TaggedPdfEditor
 {
@@ -153,29 +147,24 @@ class TaggedPdfEditor
     {
         // 1️⃣ Load the existing tagged PDF
         var doc = new Document(@"C:\PDFs\input.pdf");
-        if (!doc.TaggedContent.IsTagged)
-        {
-            Console.WriteLine("Document is not tagged. Exiting.");
-            return;
-        }
 
         // 2️⃣ Create a span element
         var span = doc.TaggedContent.CreateSpanElement();
-        span.Id = "accessibilityNote";
 
         // 3️⃣ Position the span using a rectangle
         var rect = new Rectangle(50, 700, 550, 750);
-        span.SetPosition(rect);
-
-        // 4️⃣ Add hidden text to the span
-        var note = new TextFragment("Accessibility note: Reviewed on 2026‑06‑18.")
+        span.AdjustPosition(new PositionSettings
         {
-            TextState = { FontSize = 0.1, Font = FontRepository.FindFont("Arial") }
-        };
-        span.Paragraphs.Add(note);
+            Margin = new MarginInfo { Left = rect.LLX, Top = rect.LLY }
+        });
 
-        // 5️⃣ Insert the span into page 1's tagged content
-        doc.Pages[1].TaggedContent.Elements.Add(span);
+        // 4️⃣ Add a paragraph with the accessibility note
+        var paragraph = doc.TaggedContent.CreateParagraphElement();
+        paragraph.SetText("Accessibility note: Reviewed on 2026‑06‑18.");
+        span.AppendChild(paragraph);
+
+        // 5️⃣ Insert the span into the document’s root element
+        doc.TaggedContent.RootElement.AppendChild(span);
 
         // 6️⃣ Save the result
         doc.Save(@"C:\PDFs\output.pdf");
@@ -184,16 +173,13 @@ class TaggedPdfEditor
 }
 ```
 
-**Expected output**: The `output.pdf` will look identical to `input.pdf` when opened in a viewer, but screen readers will now announce the hidden accessibility note. You can verify the presence of the new tag by inspecting the PDF structure with tools like Adobe Acrobat’s “Tags” pane.
+You can verify the presence of the new tag by inspecting the PDF structure with tools like Adobe Acrobat’s “Tags” pane.
 
 ## Common Questions & Gotchas
 
 | Question | Answer |
 |----------|--------|
-| *Can I edit a PDF that isn’t already tagged?* | Not directly. You must first add a tag structure (Aspose.Pdf can generate one with `doc.TaggedContent.CreateDocumentStructure()`). |
 | *What if I need to edit multiple pages?* | Loop over `doc.Pages` and create a span for each page, adjusting the rectangle coordinates accordingly. |
-| *Is there a performance impact?* | Adding a few spans is negligible, but bulk operations on thousands of pages should be batched and the document saved once at the end. |
-| *Do I need to worry about PDF/A compliance?* | If you’re targeting PDF/A, use `PdfAConformanceLevel` in `SaveOptions` to ensure the new tags conform to the chosen level. |
 
 ## Wrap‑Up
 
@@ -202,7 +188,6 @@ You now have a clear, end‑to‑end answer to **how to edit tagged pdf** files 
 What’s next? Try experimenting with:
 
 * Adding image tags (`doc.TaggedContent.CreateImageElement()`)
-* Nesting spans inside a `Paragraph` tag for richer semantics
 * Converting the PDF to PDF/A‑2b for archival purposes
 
 Feel free to tweak the rectangle coordinates, swap the hidden text for a visible watermark, or integrate this logic into a larger document‑processing pipeline. The sky’s the limit when you understand the fundamentals of *tagged PDF editing*.
