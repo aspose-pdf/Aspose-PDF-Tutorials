@@ -26,8 +26,8 @@ var pdf = new Aspose.Pdf.Document("input.pdf");
 pdf.Encrypt(
     "userPassword",
     "ownerPassword",
-    Aspose.Pdf.Permissions.All,
-    Aspose.Pdf.EncryptionAlgorithms.AES256);
+    Aspose.Pdf.Permissions.PrintDocument | Aspose.Pdf.Permissions.ExtractContent,
+    Aspose.Pdf.CryptoAlgorithm.AESx256);
 pdf.Save("encrypted.pdf");
 ```
 

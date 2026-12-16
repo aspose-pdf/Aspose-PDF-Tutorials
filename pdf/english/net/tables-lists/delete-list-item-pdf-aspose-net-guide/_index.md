@@ -104,7 +104,7 @@ namespace Aspose.Pdf.Examples.CSharp.AsposePDFFacades.Forms
         public static void Run()
         {
             // Define the path to your documents directory
-            string dataDir = RunExamples.GetDataDir_AsposePdfFacades_Forms();
+            string dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 
             // Create a FormEditor object and bind the PDF document
             FormEditor form = new FormEditor();
@@ -156,17 +156,14 @@ Ready to take your skills further? Implement the solution in your projects and s
 **Q1: What is Aspose.PDF for .NET?**
 A1: It's a comprehensive library that allows developers to create, edit, and manipulate PDF documents programmatically.
 
-**Q2: Can I use Aspose.PDF with any version of .NET?**
-A2: Yes, it supports multiple versions including .NET Framework and .NET Core/5+/6+.
+**Q2: How do I delete more than one item?**
+A2: Call `form.DelListItem("listbox", "...")` once for each item, then save once.
 
-**Q3: Is there a limit on the number of list items I can delete?**
-A3: The library does not impose specific limits; however, performance may vary with document size.
+**Q3: How do I get started with a free trial of Aspose.PDF?**
+A3: Visit [Aspose's Free Trial page](https://releases.aspose.com/pdf/net/) to download the package and start experimenting.
 
-**Q4: How do I get started with a free trial of Aspose.PDF?**
-A4: Visit [Aspose's Free Trial page](https://releases.aspose.com/pdf/net/) to download the package and start experimenting.
-
-**Q5: What should I do if my license file is not recognized?**
-A5: Ensure that your license path is correct and that you've properly initialized it in your code as shown above.
+**Q4: What should I do if my license file is not recognized?**
+A4: Ensure that your license path is correct and that you've properly initialized it in your code as shown above.
 
 ## Resources
 - **Documentation**: [Aspose.PDF for .NET Documentation](https://reference.aspose.com/pdf/net/)

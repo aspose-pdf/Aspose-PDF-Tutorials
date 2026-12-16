@@ -27,7 +27,6 @@ In today’s digital landscape, PDFs are a ubiquitous format containing valuable
 This comprehensive guide will take you through extracting text and images from PDF files using Aspose.PDF for .NET. By following this tutorial, you'll learn how to:
 - Extract text from entire documents or specific pages.
 - Retrieve and save images embedded within PDFs.
-- Handle attachments in PDF files effectively.
 
 Let’s dive into setting up your environment and mastering these functionalities step-by-step.
 
@@ -127,6 +126,7 @@ namespace PdfTextExtraction
 For extracting text from specific pages, iterate through each page:
 
 ```csharp
+using System;
 using Aspose.Pdf.Facades;
 
 namespace PdfPageTextExtraction
@@ -203,9 +203,8 @@ Aspose.PDF's text and image extraction features can be applied in various real-w
 
 For optimal performance when using Aspose.PDF:
 
-- Manage memory efficiently by disposing of objects after use.
-- Use streams for handling large documents instead of loading entire files into memory.
-- Optimize PDFs before processing to reduce load times and resource usage.
+- Call `extractor.Close()` (or wrap the extractor in a `using` block) when you are done, so the bound document is released.
+- `BindPdf` also accepts a `Stream`, and `GetNextImage` can write to a `Stream`, if you'd rather not work with file paths.
 
 ## Conclusion
 
@@ -213,7 +212,6 @@ You've now mastered extracting text and images from PDFs using Aspose.PDF for .N
 
 ### Next Steps
 
-- Experiment with other functionalities like attachment handling.
 - Consider integrating Aspose.PDF into larger systems for comprehensive document management solutions.
 
 ## FAQ Section
@@ -227,11 +225,8 @@ You've now mastered extracting text and images from PDFs using Aspose.PDF for .N
 3. **What formats can images be saved in?**
    - Use different image formats like PNG or BMP by changing the parameter in `GetNextImage`.
 
-4. **How do I manage large files efficiently?**
-   - Utilize streams and optimize PDFs before processing.
-
-5. **Is Aspose.PDF compatible with all .NET versions?**
-   - Yes, it supports a wide range of .NET frameworks.
+4. **Can I read from a stream instead of a file?**
+   - Yes, `BindPdf` has an overload that takes a `Stream`.
 
 ## Resources
 

@@ -63,7 +63,7 @@ To use Aspose.PDF, you'll need a license. Start with a free trial to test its ca
 Once installed and licensed, initialize the library in your project:
 ```csharp
 using Aspose.Pdf;
-// Your code for using Aspose.PDF goes here
+using Aspose.Pdf.Facades; // PdfFileStamp and the Facades Stamp class
 ```
 
 Now that everything is set up, let's add page stamps.
@@ -78,7 +78,7 @@ Page stamps are perfect for adding watermarks or logos across all pages in your 
 Create an instance of `PdfFileStamp` used to stamp a PDF file.
 ```csharp
 // Path to your documents directory
-string dataDir = RunExamples.GetDataDir_AsposePdfFacades_StampsWatermarks();
+string dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 
 // Create PdfFileStamp object
 PdfFileStamp fileStamp = new PdfFileStamp();
@@ -145,11 +145,7 @@ Explore additional features of Aspose.PDF for .NET like merging PDFs or extracti
    - Install it via NuGet using the command `dotnet add package Aspose.PDF`.
 2. **Can I rotate stamps at any angle?**
    - Yes, set the rotation property of a stamp to any desired angle.
-3. **What file formats does Aspose.PDF support?**
-   - Besides PDFs, it supports DOCX, XLSX, and images for conversion tasks.
-4. **Is there a limit to how many stamps I can add per page?**
-   - There is no hard limit, but consider performance implications with very large numbers of stamps.
-5. **How do I handle errors during the stamping process?**
+3. **How do I handle errors during the stamping process?**
    - Implement try-catch blocks around your code to manage exceptions effectively.
 
 ### Resources
