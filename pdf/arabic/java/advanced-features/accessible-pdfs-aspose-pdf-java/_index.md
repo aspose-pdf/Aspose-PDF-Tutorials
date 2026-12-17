@@ -1,19 +1,18 @@
 ---
-date: '2026-06-17'
-description: تعلم كيفية إنشاء PDF قابل للوصول في Java باستخدام Aspose.PDF، بما في
-  ذلك إضافة alt text pdf وإضافة paragraph pdf java لتحقيق إمكانية وصول كاملة.
+date: '2026-12-17'
+description: تعلم كيفية إضافة وسوم إلى PDF في Java باستخدام Aspose.PDF، وإضافة alt
+  text، headings، و paragraphs لتلبية معايير إمكانية الوصول إلى PDF وفقًا لـ WCAG.
 keywords:
-- create accessible pdf
+- how to tag pdf
+- wcag pdf accessibility
 - add alt text pdf
+- pdf accessibility tutorial
 - aspose pdf accessibility
-- generate accessible pdf
-- pdf accessibility java
-schemas:
 - author: Aspose
-  dateModified: '2026-06-17'
-  description: Learn how to create accessible PDF in Java using Aspose.PDF, including
-    add alt text pdf and add paragraph pdf java for full accessibility.
-  headline: How to Create Accessible PDF in Java with Aspose.PDF – Full Guide
+  dateModified: '2026-12-17'
+  description: Learn how to tag PDF in Java using Aspose.PDF, adding alt text, headings,
+    and paragraphs to meet WCAG PDF accessibility standards.
+  headline: How to tag PDF in Java with Aspose.PDF – full guide
   type: TechArticle
 - questions:
   - answer: A regular PDF contains only visual information, while a tagged PDF includes
@@ -34,44 +33,78 @@ schemas:
       on newer Java versions.
     question: Is this approach compatible with Java 11 and newer?
   type: FAQPage
-title: كيفية إنشاء PDF قابل للوصول في Java باستخدام Aspose.PDF – دليل كامل
+lastmod: '2026-12-17'
+og_description: تعلم كيفية إضافة وسوم إلى PDF في Java باستخدام Aspose.PDF، وإضافة
+  alt text، headings، و paragraphs لتلبية معايير إمكانية الوصول إلى PDF وفقًا لـ WCAG.
+og_image_alt: Guide showing how to tag PDF documents in Java with Aspose.PDF for accessibility
+og_title: كيفية إضافة وسوم إلى PDF في Java باستخدام Aspose.PDF – دليل كامل
+schemas:
+- author: Aspose
+  dateModified: '2026-12-17'
+  description: Learn how to tag PDF in Java using Aspose.PDF, adding alt text, headings,
+    and paragraphs to meet WCAG PDF accessibility standards.
+  headline: How to tag PDF in Java with Aspose.PDF – full guide
+  type: TechArticle
+- questions:
+  - answer: A regular PDF contains only visual information, while a tagged PDF includes
+      hidden structure tags (headings, paragraphs, tables) that assistive technologies
+      use to read the document logically.
+    question: What is the difference between a regular PDF and a tagged PDF?
+  - answer: Use `taggedContent.setLanguage("en-US")` (or another BCP‑47 language code)
+      after obtaining the `ITaggedContent` instance.
+    question: How do I set the PDF language for accessibility?
+  - answer: You can evaluate the library with a temporary license, but a full license
+      is required for production use to remove evaluation limits.
+    question: Can I generate a tagged PDF without a license?
+  - answer: Yes, you can **add alt text pdf** to images using the `Image` object's
+      `alternativeText` property within the tagged content structure.
+    question: Does Aspose.PDF support other accessibility features like alt text for
+      images?
+  - answer: Absolutely. The API is backward compatible with JDK 8 and works seamlessly
+      on newer Java versions.
+    question: Is this approach compatible with Java 11 and newer?
+  type: FAQPage
+tags:
+- pdf accessibility
+- aspose pdf
+- java pdf generation
+- wcag compliance
+- tagged pdf
+title: كيفية إضافة وسوم إلى PDF في Java باستخدام Aspose.PDF – دليل كامل
 url: /ar/java/advanced-features/accessible-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
-# كيفية إنشاء PDF قابل للوصول في Java باستخدام Aspose.PDF – دليل كامل
 
-في هذا الدرس الشامل ستقوم **بإنشاء PDF قابل للوصول** باستخدام Aspose.PDF for Java. سنستعرض كيفية تعيين عنوان PDF، وتحديد لغة المستند، وبناء **PDF موسوم** مع رؤوس (H1‑H6) وفقرات منظمة بحيث يمكن لقارئات الشاشة التنقل في ملفاتك بسهولة. في النهاية ستعرف أيضًا كيفية **إضافة نص بديل pdf** للصور و**إضافة فقرة pdf java** لإنتاج مستندات قابلة للوصول بالكامل وتلبي معايير WCAG 2.1 AA.
+# كيفية وضع علامات PDF في Java باستخدام Aspose.PDF – دليل كامل
+
+في هذا الدرس الشامل ستتعلم **كيفية وضع علامات PDF** باستخدام Aspose.PDF للـ Java، لإنشاء ملفات قابلة للوصول بالكامل وتلبي متطلبات إمكانية الوصول إلى PDF وفقًا لمعايير WCAG. سنستعرض كيفية تعيين عنوان PDF، وتحديد لغة المستند، وبناء **PDF مع علامات** بهيكلية صحيحة للعناوين (H1‑H6) والفقرات بحيث يمكن لقارئات الشاشة التنقل في ملفاتك بسهولة. في النهاية ستعرف أيضًا كيفية **إضافة نص بديل pdf** للصور و**إضافة فقرة pdf java** لإنتاج محتوى غني وقابل للوصول.
 
 **ما ستتعلمه**
-- كيفية إعداد Aspose.PDF for Java باستخدام Maven أو Gradle.
+- كيفية إعداد Aspose.PDF للـ Java باستخدام Maven أو Gradle.
 - كيفية **تعيين عنوان PDF** و**تعيين لغة PDF** لتحسين إمكانية الوصول.
-- كيفية **إنشاء PDF موسوم** مع عناوين وفقرات منظمة.
+- كيفية **إنشاء PDF مع علامات** بهيكلية عناوين وفقرات.
 - كيفية **إضافة نص بديل pdf** للصور و**إضافة فقرة pdf java** لنص غني وقابل للوصول.
-- كيفية حفظ المستند مع الحفاظ على جميع علامات الوصول.
-
-هيا نبدأ!
+- كيفية حفظ المستند مع الحفاظ على جميع علامات إمكانية الوصول.
 
 ## إجابات سريعة
-- **ما هي الفائدة الأساسية من PDF الموسوم؟** يوفر بنية منطقية يمكن لتقنيات المساعدة قراءتها.
-- **أي مكتبة تساعدك على إنشاء PDFs قابلة للوصول في Java؟** Aspose.PDF for Java.
+- **ما هي الفائدة الأساسية من PDF مع علامات؟** يوفر هيكلًا منطقيًا يمكن لتقنيات المساعدة قراءته.
+- **أي مكتبة تساعدك على إنشاء PDFs قابلة للوصول في Java؟** Aspose.PDF للـ Java.
 - **هل أحتاج إلى ترخيص للتطوير؟** الترخيص المؤقت يزيل حدود التقييم؛ الترخيص الكامل مطلوب للإنتاج.
-- **هل يمكنني تعيين لغة PDF؟** نعم، باستخدام طريقة `setLanguage` على المحتوى الموسوم.
+- **هل يمكنني تعيين لغة PDF؟** نعم، باستخدام طريقة `setLanguage` على المحتوى المعلم.
 - **هل هذا الدليل متوافق مع Java 8+؟** بالتأكيد – الكود يعمل مع JDK 8 والإصدارات الأحدث.
 
-## ما هو PDF الموسوم ولماذا إنشاء PDF قابل للوصول؟
-يحتوي PDF الموسوم على بنية منطقية مخفية تحدد ترتيب القراءة، والعناوين، والفقرات، والجداول، والعناصر الأخرى، مما يتيح لقارئات الشاشة عرض المحتوى بطريقة ذات معنى. هذه البنية ضرورية للامتثال للوائح الوصول وتحسين تجربة المستخدم للقراء ضعاف البصر.
+## ما هو PDF مع علامات ولماذا إنشاء PDF قابل للوصول؟
+PDF مع علامات يحتوي على بنية منطقية مخفية تحدد ترتيب القراءة، العناوين، الفقرات، الجداول، وعناصر أخرى، مما يمكّن قارئات الشاشة من تقديم المحتوى بطريقة ذات معنى. هذه البنية ضرورية للامتثال للأنظمة المتعلقة بإمكانية الوصول وتحسين تجربة المستخدم للقراء ضعاف البصر.
 
-## لماذا نستخدم Aspose.PDF for Java؟
-يدعم Aspose.PDF **أكثر من 50 صيغة إدخال وإخراج** — بما في ذلك DOCX و XLSX و PPTX و HTML وأنواع الصور الشائعة — ويمكنه معالجة مستندات مئات الصفحات دون تحميل الملف بالكامل في الذاكرة. تتيح لك واجهة برمجة التطبيقات المدمجة للوصول إضافة العلامات، وتعيين اللغة، وإدراج النص البديل ببضع أسطر من كود Java فقط، مما يجعلها الخيار الأكثر كفاءة للمطورين الذين يحتاجون إلى **إنشاء ملفات PDF قابلة للوصول** على نطاق واسع.
+## لماذا تستخدم Aspose.PDF للـ Java؟
+Aspose.PDF يدعم **أكثر من 50 تنسيقًا للإدخال والإخراج** — بما في ذلك DOCX و XLSX و PPTX و HTML وأنواع الصور الشائعة — ويمكنه معالجة مستندات مئات الصفحات دون تحميل الملف بالكامل في الذاكرة. واجهة برمجة التطبيقات المدمجة لإمكانية الوصول تسمح لك بإضافة العلامات، تعيين اللغة، وإدراج نص بديل ببضع أسطر من كود Java فقط، مما يجعلها الخيار الأكثر كفاءة للمطورين الذين يحتاجون إلى إنشاء ملفات PDF قابلة للوصول على نطاق واسع.
 
 ## المتطلبات المسبقة
-- **مجموعة تطوير Java (JDK)** – الإصدار 8 أو أعلى.
+- **مجموعة تطوير جافا (JDK)** – الإصدار 8 أو أعلى.
 - **Maven** أو **Gradle** – لإدارة التبعيات.
 - بيئة تطوير متكاملة مثل IntelliJ IDEA أو Eclipse.
 - ترخيص مؤقت أو كامل لـ Aspose.PDF (اختياري للتقييم).
@@ -94,12 +127,12 @@ implementation 'com.aspose:aspose-pdf:25.3'
 للاطلاع على تفاصيل استخدام API، راجع [توثيق Aspose PDF Java](https://reference.aspose.com/pdf/java/).
 
 ### الحصول على الترخيص
-يمكنك الحصول على ترخيص مؤقت من Aspose لاستكشاف جميع الميزات دون قيود التقييم. زر صفحة [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/) للحصول على التفاصيل.
+يمكنك الحصول على ترخيص مؤقت من Aspose لاستكشاف جميع الميزات دون قيود التقييم. زر [صفحة الترخيص المؤقت لـ Aspose](https://purchase.aspose.com/temporary-license/) للحصول على التفاصيل.
 
-## إعداد Aspose.PDF for Java
+## إعداد Aspose.PDF للـ Java
 
 ### 1. تثبيت المكتبة
-إذا كنت تستخدم Maven أو Gradle، فستقوم التبعية بتنزيل ملفات JAR تلقائيًا. وإلا، قم بتنزيل أحدث JAR من [صفحة تنزيل Aspose PDF Java](https://releases.aspose.com/pdf/java/) وأضفه إلى مسار الفئة (classpath) في مشروعك.
+إذا كنت تستخدم Maven أو Gradle، فستقوم التبعية تلقائيًا بتنزيل ملفات JAR. وإلا، قم بتنزيل أحدث JAR من [صفحة تنزيل Aspose PDF Java](https://releases.aspose.com/pdf/java/) وأضفه إلى مسار الفئة (classpath) لمشروعك.
 
 ### 2. تطبيق الترخيص الخاص بك
 تطبيق الترخيص يزيل علامة التقييم المائية ويفتح جميع الميزات.
@@ -109,8 +142,8 @@ com.aspose.pdf.License license = new com.aspose.pdf.License();
 license.setLicense("path/to/your/license/file");
 ```
 
-### 3. تهيئة كائن المستند
-تمثل فئة `Document` ملف PDF في الذاكرة وتعمل كنقطة الدخول لجميع عمليات PDF.
+### 3. تهيئة كائن Document
+فئة `Document` تمثل ملف PDF في الذاكرة وتعمل كنقطة الدخول لجميع عمليات PDF.
 
 ```java
 import com.aspose.pdf.Document;
@@ -120,10 +153,10 @@ import com.aspose.pdf.tagged.ITaggedContent;
 Document document = new Document();
 ```
 
-## تكوين ميزات الوصول
+## تكوين ميزات إمكانية الوصول
 
 ### تعيين عنوان PDF واللغة
-توفر واجهة `ITaggedContent` طرقًا لتعيين خصائص الوصول على مستوى المستند مثل العنوان واللغة.
+واجهة `ITaggedContent` توفر طرقًا لتعيين خصائص إمكانية الوصول على مستوى المستند مثل العنوان واللغة.
 
 ```java
 ITaggedContent taggedContent = document.getTaggedContent();
@@ -131,10 +164,10 @@ taggedContent.setTitle("Tagged Pdf Document");
 taggedContent.setLanguage("en-US");
 ```
 
-## بناء بنية المستند
+## بناء هيكل المستند
 
-### الوصول إلى العنصر الجذري
-`RootElement` هو الحاوية لجميع عناصر البنية المنطقية (العناوين، الفقرات، إلخ) في PDF الموسوم.
+### الوصول إلى العنصر الجذر
+`RootElement` هو الحاوية لجميع عناصر الهيكل المنطقي (العناوين، الفقرات، إلخ) في PDF مع علامات.
 
 ```java
 import com.aspose.pdf.tagged.logicalstructure.elements.StructureElement;
@@ -143,10 +176,10 @@ import com.aspose.pdf.tagged.logicalstructure.elements.bls.HeaderElement;
 StructureElement rootElement = taggedContent.getRootElement();
 ```
 
-### إضافة عناصر العناوين (H1‑H6)
-توفر العناوين هيكلًا واضحًا يستخدمه قارئو الشاشة للتنقل بين الأقسام. أدناه نقوم بإنشاء عنوان H1؛ كرر النمط لـ H2‑H6 حسب الحاجة.
+### إضافة عناصر العنوان (H1‑H6)
+العناوين توفر هيكلًا واضحًا يستخدمه قارئات الشاشة للتنقل بين الأقسام. أدناه نقوم بإنشاء عنوان H1؛ كرر النمط لـ H2‑H6 حسب الحاجة.
 
-فئة `HeaderElement` تمثل علامة عنوان واحدة (H1‑H6) والنص المرتبط بها.
+فئة `HeaderElement` تمثل علامة عنوان (H1‑H6) داخل الهيكل المنطقي للـ PDF.
 
 ```java
 HeaderElement h1 = taggedContent.createHeaderElement(1);
@@ -171,8 +204,8 @@ public void headerElements(StructureElement parent, HeaderElement header, String
 }
 ```
 
-### إضافة عناصر الفقرات مع عناصر Span
-تجمع الفقرات الجمل ذات الصلة. يتيح لك استخدام `SpanElement` تطبيق تنسيق نص غني مع الحفاظ على إمكانية الوصول.
+### إضافة عناصر الفقرة مع عناصر span
+الفقرات تجمع الجمل ذات الصلة. استخدام `SpanElement` يتيح لك تطبيق تنسيق نص غني مع الحفاظ على إمكانية الوصول.
 
 فئة `ParagraphElement` تحتوي على قائمة من كائنات `SpanElement` التي تشكل فقرة منسقة.
 
@@ -185,7 +218,7 @@ rootElement.appendChild(p);
 ```
 
 #### طريقة مساعدة للفقرات ذات النص الغني
-تحمل فئة `ParagraphElement` مجموعة من كائنات `SpanElement`، مما يتيح لك بناء كتل نصية منسقة وقابلة للوصول.
+فئة `ParagraphElement` تحتفظ بمجموعة من كائنات `SpanElement`، مما يتيح لك بناء كتل نصية منسقة وقابلة للوصول.
 
 ```java
 public void taggedTextElements(ParagraphElement paragraph, String prefix, String[] texts) {
@@ -207,8 +240,8 @@ taggedTextElements(p, "P. ", new String[] {
 });
 ```
 
-## حفظ مستند PDF مع المحتوى الموسوم
-يكتب استدعاء `document.save` ملف PDF إلى القرص مع الحفاظ على كل علامة وصول قمت بإضافتها.
+## حفظ مستند PDF مع المحتوى المعلم
+استدعاء `document.save` يكتب ملف PDF إلى القرص مع الحفاظ على كل علامة إمكانية وصول قمت بإضافتها.
 
 ```java
 import com.aspose.pdf.Document;
@@ -217,67 +250,69 @@ import com.aspose.pdf.Document;
 document.save(outputDir + "/InlineStructureElements.pdf");
 ```
 
-## تطبيقات عملية
-إنشاء **PDFs قابلة للوصول** مع علامات صحيحة ذو قيمة في العديد من الصناعات:
+## كيفية وضع علامات PDF باستخدام Aspose.PDF في Java؟
+حمّل `Document` جديدًا، احصل على `ITaggedContent` عبر `document.getTaggedContent()`، عيّن اللغة، أضف عنوانًا، ثم أنشئ هيكلًا هرميًا من كائنات `HeaderElement` و `ParagraphElement` قبل الحفظ. هذه العملية المختصرة تنشئ PDF مع علامات بالكامل في أقل من عشر أسطر من كود Java، مما يضمن توافق PDF مع معايير WCAG دون معالجة يدوية لاحقة.
 
+## كيفية إضافة نص بديل PDF إلى الصور؟
+حمّل صورتك إلى المحتوى المعلم، عيّن خاصية `alternativeText`، ثم اربط عنصر الصورة بالعنصر الجذر – هذا يدمج نصًا بديلًا وصفيًا سيعلن عنه قارئ الشاشة. العملية تتطلب ثلاث استدعاءات API فقط وتضمن الامتثال لمعايير PDF/UA.
+
+## كيفية إضافة فقرة PDF في Java؟
+استخدم طريقة المساعدة `addRichParagraph` المقدمة لإنشاء `ParagraphElement` وتعبئتها بكائنات `SpanElement`. هذه الطريقة تُجرد استدعاءات API منخفضة المستوى، مما يتيح لك إدخال نص منسق وقابل للوصول بسطر واحد من الكود. إنها تضمن أن كل فقرة مُعلمة بشكل صحيح ومربوطة بالعنصر الجذر للمستند.
+
+## التطبيقات العملية
+إنشاء **PDFs قابلة للوصول** مع علامات صحيحة ذو قيمة عبر العديد من الصناعات:
 - **التعليم** – توفير مواد قراءة قابلة للوصول للطلاب باستخدام قارئات الشاشة.
-- **الحكومة** – تلبية المتطلبات القانونية للوصول للوثائق العامة.
+- **الحكومة** – تلبية المتطلبات القانونية لإمكانية الوصول للوثائق العامة.
 - **التقارير المؤسسية** – تحسين التنقل في التقارير المالية الطويلة.
 
-يمكنك دمج هذه العملية في تطبيقات الويب، أو سكريبتات المعالجة الدفعية، أو أدوات التقارير الآلية لضمان أن كل PDF تقوم بإنشائه شامل.
+يمكنك دمج هذه العملية في تطبيقات الويب، أو سكريبتات المعالجة الدفعية، أو أدوات التقارير الآلية لضمان أن كل PDF تنشئه شامل.
 
 ## اعتبارات الأداء
 على الرغم من كفاءة Aspose.PDF، احرص على مراعاة هذه النصائح للوثائق الكبيرة:
-
 - أعد استخدام كائن `Document` عند إنشاء عدة PDFs في تشغيل واحد.
 - استدعِ `document.optimizeResources()` قبل الحفظ لتقليل حجم الملف.
 - راقب استهلاك الذاكرة (heap) في Java وفعل الحفظ التدريجي للملفات الضخمة.
 
 ## المشكلات الشائعة والحلول
+
 | المشكلة | الحل |
 |-------|----------|
-| **العناوين لا تظهر في مخطط PDF** | تحقق من أنك استدعيت `headerElements` لكل مستوى عنوان وأن العنصر الجذري مُشار إليه بشكل صحيح. |
-| **قارئات الشاشة تتجاهل نص الفقرة** | تأكد من أن كل فقرة وعناصر الـ span الخاصة بها مضافة إلى العنصر الجذري كما هو موضح في طرق المساعدة. |
-| **الترخيص غير مطبق** | تحقق مرة أخرى من مسار الملف في `license.setLicense()` وتأكد من أن ملف الترخيص صالح للإصدار الذي تستخدمه. |
-
-## كيف تضيف نص بديل PDF للصور؟
-حمّل صورتك إلى المحتوى الموسوم، عيّن خاصية `alternativeText`، ثم أرفق عنصر الصورة إلى العنصر الجذري – هذا يدمج نصًا بديلًا وصفيًا سيعلن عنه قارئ الشاشة. العملية تتطلب ثلاث نداءات فقط لواجهة البرمجة وتضمن الامتثال لمعايير PDF/UA.
-
-## كيف تضيف فقرة PDF في Java؟
-استخدم طريقة المساعدة `addRichParagraph` المقدمة لإنشاء `ParagraphElement` وتعبئتها بكائنات `SpanElement`. هذه الطريقة تُجرد نداءات واجهة البرمجة منخفضة المستوى، مما يتيح لك إدخال نص منسق وقابل للوصول بسطر واحد من الكود. تضمن أن كل فقرة موسومة بشكل صحيح ومربوطة بالعنصر الجذري للمستند.
+| **العناوين لا تظهر في مخطط PDF** | تحقق من أنك استدعيت `headerElements` لكل مستوى عنوان وأن العنصر الجذر مُشار إليه بشكل صحيح. |
+| **قارئات الشاشة تتجاهل نص الفقرة** | تأكد من أن كل فقرة و`SpanElement` الخاصة بها مضافة إلى العنصر الجذر كما هو موضح في طرق المساعدة. |
+| **الترخيص غير مُطبق** | تحقق مرة أخرى من مسار الملف في `license.setLicense()` وتأكد من أن ملف الترخيص صالح للإصدار الذي تستخدمه. |
 
 ## الأسئلة المتكررة
 
-**س: ما الفرق بين PDF عادي وPDF موسوم؟**  
-ج: يحتوي PDF العادي على معلومات بصرية فقط، بينما يحتوي PDF الموسوم على علامات بنية مخفية (عناوين، فقرات، جداول) تستخدمها تقنيات المساعدة لقراءة المستند بشكل منطقي.
+**س: ما الفرق بين PDF عادي وPDF مع علامات؟**  
+ج: PDF العادي يحتوي فقط على معلومات بصرية، بينما PDF مع علامات يتضمن علامات هيكلية مخفية (عناوين، فقرات، جداول) تستخدمها تقنيات المساعدة لقراءة المستند بشكل منطقي.
 
-**س: كيف أعيّن لغة PDF للوصول؟**  
-ج: استخدم `taggedContent.setLanguage("en-US")` (أو أي رمز لغة BCP‑47 آخر) بعد الحصول على مثيل `ITaggedContent`.
+**س: كيف أعيّن لغة PDF لإمكانية الوصول؟**  
+ج: استخدم `taggedContent.setLanguage("en-US")` (أو أي رمز لغة BCP‑47 آخر) بعد الحصول على نسخة `ITaggedContent`.
 
-**س: هل يمكنني إنشاء PDF موسوم بدون ترخيص؟**  
-ج: يمكنك تجربة المكتبة باستخدام ترخيص مؤقت، لكن الترخيص الكامل مطلوب للاستخدام في الإنتاج لإزالة حدود التقييم.
+**س: هل يمكنني إنشاء PDF مع علامات بدون ترخيص؟**  
+ج: يمكنك تقييم المكتبة باستخدام ترخيص مؤقت، لكن الترخيص الكامل مطلوب للاستخدام في الإنتاج لإزالة حدود التقييم.
 
-**س: هل يدعم Aspose.PDF ميزات وصول أخرى مثل النص البديل للصور؟**  
-ج: نعم، يمكنك **إضافة نص بديل pdf** للصور باستخدام خاصية `alternativeText` لكائن `Image` داخل هيكل المحتوى الموسوم.
+**س: هل يدعم Aspose.PDF ميزات إمكانية وصول أخرى مثل النص البديل للصور؟**  
+ج: نعم، يمكنك **إضافة نص بديل pdf** للصور باستخدام خاصية `alternativeText` لكائن `Image` داخل هيكل المحتوى المعلم.
 
-**س: هل هذا النهج متوافق مع Java 11 والإصدارات الأحدث؟**  
-ج: بالتأكيد. واجهة البرمجة متوافقة مع JDK 8 وتعمل بسلاسة على إصدارات Java الأحدث.
+**س: هل هذا النهج متوافق مع Java 11 وما بعدها؟**  
+ج: بالتأكيد. الـ API متوافق مع الإصدارات السابقة من JDK 8 ويعمل بسلاسة على إصدارات Java الأحدث.
 
-**آخر تحديث:** 2026-06-17  
+---
+
+**آخر تحديث:** 2026-12-17  
 **تم الاختبار مع:** Aspose.PDF for Java 25.3  
-**المؤلف:** Aspose
+**المؤلف:** Aspose  
 
 ## دروس ذات صلة
 
-- [إنشاء PDFs موسومة قابلة للوصول باستخدام Aspose.PDF for Java: دليل خطوة بخطوة](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
-- [إنشاء PDFs قابلة للوصول مع الصور باستخدام Aspose.PDF for Java: دليل كامل لإنشاء PDF موسوم](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
-- [إنشاء وإدارة PDFs موسومة باستخدام Aspose.PDF for Java: تحسين الوصول في مستنداتك](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
+- [إنشاء PDFs مع علامات قابلة للوصول باستخدام Aspose.PDF للـ Java: دليل خطوة بخطوة](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
+- [إنشاء PDFs قابلة للوصول مع الصور باستخدام Aspose.PDF للـ Java: دليل كامل لإنشاء PDF مع علامات](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
+- [إنشاء وإدارة PDFs مع علامات باستخدام Aspose.PDF للـ Java: تحسين إمكانية الوصول في مستنداتك](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
+{{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

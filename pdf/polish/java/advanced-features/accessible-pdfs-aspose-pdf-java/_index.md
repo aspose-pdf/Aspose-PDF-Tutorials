@@ -1,19 +1,18 @@
 ---
-date: '2026-06-17'
-description: Dowiedz się, jak tworzyć dostępny PDF w Javie przy użyciu Aspose.PDF,
-  w tym add alt text pdf i add paragraph pdf java dla pełnej dostępności.
+date: '2026-12-17'
+description: Dowiedz się, jak oznaczyć PDF w Javie przy użyciu Aspose.PDF, dodając
+  alt text, headings i paragraphs, aby spełnić standardy dostępności PDF WCAG.
 keywords:
-- create accessible pdf
+- how to tag pdf
+- wcag pdf accessibility
 - add alt text pdf
+- pdf accessibility tutorial
 - aspose pdf accessibility
-- generate accessible pdf
-- pdf accessibility java
-schemas:
 - author: Aspose
-  dateModified: '2026-06-17'
-  description: Learn how to create accessible PDF in Java using Aspose.PDF, including
-    add alt text pdf and add paragraph pdf java for full accessibility.
-  headline: How to Create Accessible PDF in Java with Aspose.PDF – Full Guide
+  dateModified: '2026-12-17'
+  description: Learn how to tag PDF in Java using Aspose.PDF, adding alt text, headings,
+    and paragraphs to meet WCAG PDF accessibility standards.
+  headline: How to tag PDF in Java with Aspose.PDF – full guide
   type: TechArticle
 - questions:
   - answer: A regular PDF contains only visual information, while a tagged PDF includes
@@ -34,50 +33,84 @@ schemas:
       on newer Java versions.
     question: Is this approach compatible with Java 11 and newer?
   type: FAQPage
-title: Jak tworzyć dostępny PDF w Javie z Aspose.PDF – Pełny przewodnik
+lastmod: '2026-12-17'
+og_description: Dowiedz się, jak oznaczyć PDF w Javie przy użyciu Aspose.PDF, dodając
+  alt text, headings i paragraphs, aby spełnić standardy dostępności PDF WCAG.
+og_image_alt: Guide showing how to tag PDF documents in Java with Aspose.PDF for accessibility
+og_title: Jak oznaczyć PDF w Javie przy użyciu Aspose.PDF – pełny przewodnik
+schemas:
+- author: Aspose
+  dateModified: '2026-12-17'
+  description: Learn how to tag PDF in Java using Aspose.PDF, adding alt text, headings,
+    and paragraphs to meet WCAG PDF accessibility standards.
+  headline: How to tag PDF in Java with Aspose.PDF – full guide
+  type: TechArticle
+- questions:
+  - answer: A regular PDF contains only visual information, while a tagged PDF includes
+      hidden structure tags (headings, paragraphs, tables) that assistive technologies
+      use to read the document logically.
+    question: What is the difference between a regular PDF and a tagged PDF?
+  - answer: Use `taggedContent.setLanguage("en-US")` (or another BCP‑47 language code)
+      after obtaining the `ITaggedContent` instance.
+    question: How do I set the PDF language for accessibility?
+  - answer: You can evaluate the library with a temporary license, but a full license
+      is required for production use to remove evaluation limits.
+    question: Can I generate a tagged PDF without a license?
+  - answer: Yes, you can **add alt text pdf** to images using the `Image` object's
+      `alternativeText` property within the tagged content structure.
+    question: Does Aspose.PDF support other accessibility features like alt text for
+      images?
+  - answer: Absolutely. The API is backward compatible with JDK 8 and works seamlessly
+      on newer Java versions.
+    question: Is this approach compatible with Java 11 and newer?
+  type: FAQPage
+tags:
+- pdf accessibility
+- aspose pdf
+- java pdf generation
+- wcag compliance
+- tagged pdf
+title: Jak oznaczyć PDF w Javie przy użyciu Aspose.PDF – pełny przewodnik
 url: /pl/java/advanced-features/accessible-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
-# Jak tworzyć dostępne PDF w Javie z Aspose.PDF – Pełny przewodnik
 
-W tym obszernej poradniku **utworzysz dostępne PDF** dokumenty przy użyciu Aspose.PDF for Java. Przejdziemy przez ustawianie tytułu PDF, definiowanie języka dokumentu oraz budowanie **tagowanego PDF** z odpowiednimi nagłówkami (H1‑H6) i strukturą akapitów, aby czytniki ekranu mogły łatwo nawigować po Twoich plikach. Na końcu dowiesz się również, jak **add alt text pdf** dla obrazów i **add paragraph pdf java**, aby tworzyć w pełni dostępne dokumenty spełniające standardy WCAG 2.1 AA.
+# Jak otagować PDF w Javie przy użyciu Aspose.PDF – pełny przewodnik
 
-**Czego się nauczysz**
-- Jak skonfigurować Aspose.PDF for Java przy użyciu Maven lub Gradle.
-- Jak **set PDF title** i **set PDF language** dla lepszej dostępności.
-- Jak **generate a tagged PDF** z ustrukturyzowanymi nagłówkami i akapitami.
-- Jak **add alt text pdf** do obrazów i **add paragraph pdf java** dla bogatego, dostępnego tekstu.
+W tym kompleksowym samouczku nauczysz się **jak otagować PDF** dokumenty przy użyciu Aspose.PDF dla Javy, tworząc w pełni dostępne pliki spełniające wymagania dostępności PDF wg WCAG. Przejdziemy przez ustawianie tytułu PDF, definiowanie języka dokumentu oraz budowanie **otagowanego PDF** z odpowiednimi nagłówkami (H1‑H6) i strukturą akapitów, aby czytniki ekranu mogły łatwo nawigować po Twoich plikach. Na koniec dowiesz się także, jak **dodać tekst alternatywny pdf** do obrazów i **dodać akapit pdf java**, aby uzyskać bogatą, dostępną treść.
+
+**Co się nauczysz**
+- Jak skonfigurować Aspose.PDF dla Javy przy użyciu Maven lub Gradle.
+- Jak **ustawić tytuł PDF** i **ustawić język PDF** dla lepszej dostępności.
+- Jak **wygenerować otagowany PDF** ze strukturalnymi nagłówkami i akapitami.
+- Jak **dodać tekst alternatywny pdf** do obrazów i **dodać akapit pdf java** dla bogatego, dostępnego tekstu.
 - Jak zapisać dokument, zachowując wszystkie tagi dostępności.
 
-Zaczynajmy!
-
 ## Szybkie odpowiedzi
-- **Jaka jest główna korzyść z tagowanego PDF?** Zapewnia logiczną strukturę, którą mogą odczytywać technologie wspomagające.  
-- **Która biblioteka pomaga tworzyć dostępne PDF w Javie?** Aspose.PDF for Java.  
-- **Czy potrzebuję licencji do rozwoju?** Tymczasowa licencja usuwa ograniczenia wersji próbnej; pełna licencja jest wymagana w produkcji.  
-- **Czy mogę ustawić język PDF?** Tak, używając metody `setLanguage` na tagowanej treści.  
-- **Czy ten przewodnik jest kompatybilny z Java 8+?** Zdecydowanie – kod działa z JDK 8 i nowszymi.
+- **Jaka jest główna korzyść z otagowanego PDF?** Zapewnia logiczną strukturę, którą mogą odczytywać technologie wspomagające.
+- **Która biblioteka pomaga tworzyć dostępne PDF w Javie?** Aspose.PDF for Java.
+- **Czy potrzebuję licencji do rozwoju?** Tymczasowa licencja usuwa ograniczenia wersji ewaluacyjnej; pełna licencja jest wymagana w produkcji.
+- **Czy mogę ustawić język PDF?** Tak, używając metody `setLanguage` na otagowanej treści.
+- **Czy ten przewodnik jest kompatybilny z Java 8+?** Absolutnie – kod działa z JDK 8 i nowszymi.
 
-## Czym jest tagowany PDF i dlaczego tworzyć dostępny PDF?
-Tagowany PDF zawiera ukrytą logiczną strukturę, która definiuje kolejność czytania, nagłówki, akapity, tabele i inne elementy, umożliwiając czytnikom ekranu prezentację treści w sensowny sposób. Struktura ta jest niezbędna do spełnienia wymogów regulacji dostępności i poprawia doświadczenia użytkowników z wadami wzroku.
+## Czym jest otagowany PDF i dlaczego tworzyć dostępny PDF?
+A otagowany PDF zawiera ukrytą logiczną strukturę, która definiuje kolejność czytania, nagłówki, akapity, tabele i inne elementy, umożliwiając czytnikom ekranu prezentowanie treści w sensowny sposób. Struktura ta jest niezbędna do spełnienia wymogów regulacji dostępności i poprawia doświadczenia użytkowników z wadami wzroku.
 
-## Dlaczego warto używać Aspose.PDF for Java?
-Aspose.PDF obsługuje **ponad 50 formatów wejściowych i wyjściowych** — w tym DOCX, XLSX, PPTX, HTML oraz popularne typy obrazów — i może przetwarzać dokumenty liczące setki stron bez ładowania całego pliku do pamięci. Wbudowane API dostępności pozwala dodawać tagi, ustawiać język i osadzać tekst alternatywny za pomocą kilku linii kodu Java, co czyni je najwydajniejszym wyborem dla programistów, którzy muszą **generate accessible PDF** w dużej skali.
+## Dlaczego warto używać Aspose.PDF dla Javy?
+Aspose.PDF obsługuje **ponad 50 formatów wejściowych i wyjściowych** — w tym DOCX, XLSX, PPTX, HTML i popularne typy obrazów — i może przetwarzać dokumenty liczące setki stron bez ładowania całego pliku do pamięci. Wbudowane API dostępności pozwala dodawać tagi, ustawiać język i osadzać tekst alternatywny za pomocą kilku linii kodu Java, co czyni go najefektywniejszym wyborem dla programistów, którzy muszą generować dostępne pliki PDF w dużej skali.
 
 ## Wymagania wstępne
 - **Java Development Kit (JDK)** – wersja 8 lub wyższa.
 - **Maven** lub **Gradle** – do zarządzania zależnościami.
-- IDE, np. IntelliJ IDEA lub Eclipse.
+- IDE, takie jak IntelliJ IDEA lub Eclipse.
 - Tymczasowa lub pełna licencja Aspose.PDF (opcjonalnie do oceny).
 
 ### Wymagane biblioteki
-Dodaj zależność Aspose.PDF do swojego pliku budowania.
+Dodaj zależność Aspose.PDF do pliku budowania.
 
 ```xml
 <dependency>
@@ -91,26 +124,26 @@ Dodaj zależność Aspose.PDF do swojego pliku budowania.
 implementation 'com.aspose:aspose-pdf:25.3'
 ```
 
-Aby uzyskać szczegółowe informacje o użyciu API, zobacz [Aspose PDF Java documentation](https://reference.aspose.com/pdf/java/).
+Aby uzyskać szczegółowe informacje o API, zobacz [dokumentację Aspose PDF Java](https://reference.aspose.com/pdf/java/).
 
 ### Uzyskanie licencji
-Możesz uzyskać tymczasową licencję od Aspose, aby wypróbować pełne funkcje bez ograniczeń wersji próbnej. Odwiedź [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/) po szczegóły.
+Możesz uzyskać tymczasową licencję od Aspose, aby wypróbować pełne funkcje bez ograniczeń wersji ewaluacyjnej. Odwiedź [Stronę tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) po szczegóły.
 
-## Konfigurowanie Aspose.PDF for Java
+## Konfiguracja Aspose.PDF dla Javy
 
 ### 1. Zainstaluj bibliotekę
-Jeśli używasz Maven lub Gradle, zależność automatycznie pobierze pliki JAR. W przeciwnym razie pobierz najnowszy JAR ze [Aspose PDF Java download page](https://releases.aspose.com/pdf/java/) i dodaj go do classpathu swojego projektu.
+Jeśli używasz Maven lub Gradle, zależność automatycznie pobierze pliki JAR. W przeciwnym razie pobierz najnowszy JAR ze [strony pobierania Aspose PDF Java](https://releases.aspose.com/pdf/java/) i dodaj go do classpath projektu.
 
 ### 2. Zastosuj swoją licencję
-Zastosowanie licencji usuwa znak wodny wersji próbnej i odblokowuje wszystkie funkcje.
+Zastosowanie licencji usuwa znak wodny wersji ewaluacyjnej i odblokowuje wszystkie funkcje.
 
 ```java
 com.aspose.pdf.License license = new com.aspose.pdf.License();
 license.setLicense("path/to/your/license/file");
 ```
 
-### 3. Zainicjuj obiekt Document
-Klasa `Document` reprezentuje plik PDF w pamięci i służy jako punkt wejścia dla wszystkich operacji PDF.
+### 3. Zainicjalizuj obiekt Document
+Klasa `Document` reprezentuje plik PDF w pamięci i jest punktem wejścia dla wszystkich operacji na PDF.
 
 ```java
 import com.aspose.pdf.Document;
@@ -134,7 +167,7 @@ taggedContent.setLanguage("en-US");
 ## Budowanie struktury dokumentu
 
 ### Dostęp do elementu root
-`RootElement` jest kontenerem dla wszystkich elementów logicznej struktury (nagłówki, akapity itp.) w tagowanym PDF.
+`RootElement` jest kontenerem dla wszystkich elementów struktury logicznej (nagłówki, akapity itp.) w otagowanym PDF.
 
 ```java
 import com.aspose.pdf.tagged.logicalstructure.elements.StructureElement;
@@ -144,9 +177,9 @@ StructureElement rootElement = taggedContent.getRootElement();
 ```
 
 ### Dodawanie elementów nagłówka (H1‑H6)
-Nagłówki zapewniają klarowną hierarchię, której czytniki ekranu używają do nawigacji po sekcjach. Poniżej tworzymy nagłówek H1; powtarzaj wzorzec dla H2‑H6 w razie potrzeby.
+Nagłówki zapewniają wyraźną hierarchię, której czytniki ekranu używają do nawigacji po sekcjach. Poniżej tworzymy nagłówek H1; powtórz wzorzec dla H2‑H6 w razie potrzeby.
 
-Klasa `HeaderElement` reprezentuje znacznik nagłówka (H1‑H6) w logicznej strukturze PDF.
+Klasa `HeaderElement` reprezentuje tag nagłówka (H1‑H6) w logicznej strukturze PDF.
 
 ```java
 HeaderElement h1 = taggedContent.createHeaderElement(1);
@@ -155,8 +188,8 @@ headerElements(rootElement, h1, "Level 1 Header");
 // Repeat for other levels H2-H6...
 ```
 
-#### Metoda pomocnicza do dołączania nagłówków
-Klasa `HeaderElement` definiuje pojedynczy znacznik nagłówka (H1‑H6) oraz powiązany z nim tekst.
+#### Metoda pomocnicza do dodawania nagłówków
+Klasa `HeaderElement` definiuje pojedynczy tag nagłówka (H1‑H6) oraz powiązany z nim tekst.
 
 ```java
 public void headerElements(StructureElement parent, HeaderElement header, String text) {
@@ -171,8 +204,8 @@ public void headerElements(StructureElement parent, HeaderElement header, String
 }
 ```
 
-### Dodawanie elementów akapitu z elementami Span
-Akapity grupują powiązane zdania. Użycie `SpanElement` pozwala zastosować formatowanie tekstu bogatego przy zachowaniu dostępności.
+### Dodawanie elementów akapitu z elementami span
+Akapity grupują powiązane zdania. Użycie `SpanElement` pozwala stosować formatowanie tekstu przy zachowaniu dostępności.
 
 Klasa `ParagraphElement` zawiera listę obiektów `SpanElement`, które tworzą sformatowany akapit.
 
@@ -184,8 +217,8 @@ ParagraphElement p = taggedContent.createParagraphElement();
 rootElement.appendChild(p);
 ```
 
-#### Metoda pomocnicza dla akapitów tekstu bogatego
-Klasa `ParagraphElement` przechowuje kolekcję obiektów `SpanElement`, umożliwiając budowanie stylizowanych, dostępnych bloków tekstowych.
+#### Metoda pomocnicza dla akapitów z formatowaniem
+Klasa `ParagraphElement` przechowuje kolekcję obiektów `SpanElement`, umożliwiając budowanie stylizowanych, dostępnych bloków tekstu.
 
 ```java
 public void taggedTextElements(ParagraphElement paragraph, String prefix, String[] texts) {
@@ -207,7 +240,7 @@ taggedTextElements(p, "P. ", new String[] {
 });
 ```
 
-## Zapisywanie dokumentu PDF z tagowaną zawartością
+## Zapisywanie dokumentu PDF z otagowaną zawartością
 Wywołanie `document.save` zapisuje plik PDF na dysku, zachowując wszystkie dodane tagi dostępności.
 
 ```java
@@ -217,17 +250,26 @@ import com.aspose.pdf.Document;
 document.save(outputDir + "/InlineStructureElements.pdf");
 ```
 
-## Praktyczne zastosowania
-Tworzenie **accessible PDFs** z odpowiednimi tagami jest cenne w wielu branżach:
+## Jak otagować PDF przy użyciu Aspose.PDF w Javie?
+Załaduj nowy `Document`, uzyskaj jego `ITaggedContent` poprzez `document.getTaggedContent()`, ustaw język, dodaj tytuł, a następnie zbuduj hierarchię obiektów `HeaderElement` i `ParagraphElement` przed zapisaniem. Ten zwięzły przepływ pracy tworzy w pełni otagowany PDF w mniej niż dziesięciu liniach kodu Java, zapewniając zgodność z WCAG PDF bez ręcznego przetwarzania.
 
-- **Education** – Dostarcz dostępny materiał do czytania dla studentów korzystających z czytników ekranu.
-- **Government** – Spełnij prawne wymogi dostępności dla dokumentów publicznych.
-- **Corporate Reporting** – Ulepsz nawigację w obszernych raportach finansowych.
+## Jak dodać tekst alternatywny PDF do obrazów?
+Załaduj swój obraz do otagowanej zawartości, ustaw właściwość `alternativeText`, a następnie dołącz element obrazu do elementu root – to osadza opisowy tekst alternatywny, który zostanie odczytany przez czytniki ekranu. Proces wymaga tylko trzech wywołań API i zapewnia zgodność ze standardami PDF/UA.
+
+## Jak dodać akapit PDF w Javie?
+Użyj dostarczonej metody pomocniczej `addRichParagraph`, aby utworzyć `ParagraphElement` i wypełnić go obiektami `SpanElement`. Metoda ta abstrahuje niskopoziomowe wywołania API, pozwalając wstrzyknąć stylizowany, dostępny tekst jedną linią kodu. Zapewnia, że każdy akapit jest prawidłowo otagowany i powiązany z elementem root dokumentu.
+
+## Praktyczne zastosowania
+Tworzenie **dostępnych PDF** z odpowiednimi tagami jest wartościowe w wielu branżach:
+
+- **Edukacja** – Dostarczanie dostępnych materiałów do czytania dla studentów korzystających z czytników ekranu.
+- **Rząd** – Spełnianie wymogów prawnych dotyczących dostępności dokumentów publicznych.
+- **Raportowanie korporacyjne** – Ulepszanie nawigacji w obszernych raportach finansowych.
 
 Możesz zintegrować ten przepływ pracy z aplikacjami webowymi, skryptami przetwarzania wsadowego lub narzędziami automatycznego raportowania, aby zapewnić, że każdy generowany PDF jest inkluzywny.
 
-## Rozważania dotyczące wydajności
-Choć Aspose.PDF jest wydajny, pamiętaj o poniższych wskazówkach przy dużych dokumentach:
+## Wskazówki dotyczące wydajności
+Choć Aspose.PDF jest wydajny, pamiętaj o następujących wskazówkach przy dużych dokumentach:
 
 - Ponownie używaj obiektu `Document` przy generowaniu wielu PDF w jednym uruchomieniu.
 - Wywołaj `document.optimizeResources()` przed zapisem, aby zmniejszyć rozmiar pliku.
@@ -237,48 +279,40 @@ Choć Aspose.PDF jest wydajny, pamiętaj o poniższych wskazówkach przy dużych
 
 | Problem | Rozwiązanie |
 |-------|----------|
-| **Nagłówki nie pojawiają się w konspekcie PDF** | Sprawdź, czy wywołałeś `headerElements` dla każdego poziomu nagłówka i czy element root jest poprawnie odwołany. |
-| **Czytniki ekranu ignorują tekst akapitu** | Upewnij się, że każdy akapit i jego span są dołączane do elementu root, jak pokazano w metodach pomocniczych. |
-| **Licencja nie została zastosowana** | Sprawdź dokładnie ścieżkę pliku w `license.setLicense()` i potwierdź, że plik licencji jest ważny dla używanej wersji. |
-
-## Jak dodać alt text PDF do obrazów?
-Wczytaj swój obraz do tagowanej treści, ustaw właściwość `alternativeText`, a następnie dołącz element obrazu do elementu root – to osadza opisowy alt text, który zostanie odczytany przez czytniki ekranu. Proces wymaga tylko trzech wywołań API i zapewnia zgodność ze standardami PDF/UA.
-
-## Jak dodać paragraf PDF Java?
-Użyj dostarczonej metody pomocniczej `addRichParagraph`, aby utworzyć `ParagraphElement` i wypełnić go obiektami `SpanElement`. Metoda ta abstrahuje niskopoziomowe wywołania API, pozwalając wstrzyknąć stylizowany, dostępny tekst jedną linią kodu. Zapewnia, że każdy akapit jest poprawnie otagowany i połączony z elementem root dokumentu.
+| **Nagłówki nie pojawiają się w konspekcie PDF** | Sprawdź, czy wywołałeś `headerElements` dla każdego poziomu nagłówka i czy element root jest prawidłowo odwołany. |
+| **Czytniki ekranu ignorują tekst akapitu** | Upewnij się, że każdy akapit i jego elementy span są dołączone do elementu root, jak pokazano w metodach pomocniczych. |
+| **Licencja nie została zastosowana** | Sprawdź ponownie ścieżkę pliku w `license.setLicense()` i potwierdź, że plik licencji jest ważny dla używanej wersji. |
 
 ## Najczęściej zadawane pytania
 
-**Q: Jaka jest różnica między zwykłym PDF a tagowanym PDF?**  
-A: Zwykły PDF zawiera tylko informacje wizualne, podczas gdy tagowany PDF zawiera ukryte tagi strukturalne (nagłówki, akapity, tabele), które technologie wspomagające używają do logicznego odczytu dokumentu.
+**P: Jaka jest różnica między zwykłym PDF a otagowanym PDF?**  
+O: Zwykły PDF zawiera tylko informacje wizualne, podczas gdy otagowany PDF zawiera ukryte tagi strukturalne (nagłówki, akapity, tabele), które technologie wspomagające używają do logicznego odczytu dokumentu.
 
-**Q: Jak ustawić język PDF dla dostępności?**  
-A: Użyj `taggedContent.setLanguage("en-US")` (lub inny kod języka BCP‑47) po uzyskaniu instancji `ITaggedContent`.
+**P: Jak ustawić język PDF dla dostępności?**  
+O: Użyj `taggedContent.setLanguage("en-US")` (lub inny kod języka BCP‑47) po uzyskaniu instancji `ITaggedContent`.
 
-**Q: Czy mogę wygenerować tagowany PDF bez licencji?**  
-A: Możesz ocenić bibliotekę przy użyciu tymczasowej licencji, ale pełna licencja jest wymagana w produkcji, aby usunąć ograniczenia wersji próbnej.
+**P: Czy mogę wygenerować otagowany PDF bez licencji?**  
+O: Możesz ocenić bibliotekę przy użyciu tymczasowej licencji, ale pełna licencja jest wymagana w środowisku produkcyjnym, aby usunąć ograniczenia wersji ewaluacyjnej.
 
-**Q: Czy Aspose.PDF obsługuje inne funkcje dostępności, takie jak alt text dla obrazów?**  
-A: Tak, możesz **add alt text pdf** do obrazów używając właściwości `alternativeText` obiektu `Image` w strukturze tagowanej treści.
+**P: Czy Aspose.PDF obsługuje inne funkcje dostępności, takie jak tekst alternatywny dla obrazów?**  
+O: Tak, możesz **dodać tekst alternatywny pdf** do obrazów, używając właściwości `alternativeText` obiektu `Image` w strukturze otagowanej zawartości.
 
-**Q: Czy to podejście jest kompatybilne z Java 11 i nowszymi?**  
-A: Zdecydowanie. API jest kompatybilne wstecz z JDK 8 i działa płynnie na nowszych wersjach Java.
+**P: Czy to podejście jest kompatybilne z Java 11 i nowszymi?**  
+O: Absolutnie. API jest kompatybilne wstecz z JDK 8 i działa bezproblemowo na nowszych wersjach Javy.
 
-**Ostatnia aktualizacja:** 2026-06-17  
+**Ostatnia aktualizacja:** 2026-12-17  
 **Testowano z:** Aspose.PDF for Java 25.3  
-**Autor:** Aspose
+**Autor:** Aspose  
 
-## Powiązane tutoriale
+## Powiązane samouczki
 
-- [Utwórz dostępne tagowane PDF przy użyciu Aspose.PDF for Java: Przewodnik krok po kroku](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
-- [Utwórz dostępne PDF z obrazami przy użyciu Aspose.PDF for Java: Kompletny przewodnik tworzenia tagowanych PDF](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
-- [Tworzenie i zarządzanie tagowanymi PDF przy użyciu Aspose.PDF for Java: Zwiększ dostępność w swoich dokumentach](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
+- [Utwórz dostępne otagowane PDF przy użyciu Aspose.PDF dla Javy: Przewodnik krok po kroku](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
+- [Utwórz dostępne PDF z obrazami przy użyciu Aspose.PDF dla Javy: Kompletny przewodnik tworzenia otagowanego PDF](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
+- [Tworzenie i zarządzanie otagowanymi PDF przy użyciu Aspose.PDF dla Javy: Zwiększ dostępność w dokumentach](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
+{{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
