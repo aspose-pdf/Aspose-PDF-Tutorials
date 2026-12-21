@@ -1,0 +1,7 @@
+Title: draw rectangle on pdf and add transparency – complete guide
+Slug: draw-rectangle-on-pdf-and-add-transparency-complete-guide
+Category: images-graphics
+ProcessedDate: 2026-12-21T07:03:22.856964
+SourceRepo: AI Search API
+Keywords: draw rectangle on pdf, add transparency to pdf
+PRNumber: 1128
