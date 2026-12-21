@@ -1,0 +1,7 @@
+Title: How to summarize PDF with Aspose.Pdf.AI and OpenAI – step‑by‑step guide
+Slug: how-to-summarize-pdf-with-aspose-pdf-ai-and-openai-step-by-s
+Category: programming-with-text
+ProcessedDate: 2026-12-21T07:03:28.368495
+SourceRepo: AI Search API
+Keywords: how to summarize pdf, summarize pdf with ai, generate pdf summary, convert pdf to summary, initialize openai client
+PRNumber: 1128
