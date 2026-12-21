@@ -1,0 +1,7 @@
+Title: How to read signatures from a PDF using Aspose.PDF in C#
+Slug: how-to-read-signatures-from-a-pdf-using-aspose-pdf-in-c
+Category: programming-with-security-and-signatures
+ProcessedDate: 2026-12-21T07:03:25.983065
+SourceRepo: AI Search API
+Keywords: how to read signatures, how to extract signatures
+PRNumber: 1128
