@@ -87,7 +87,7 @@ Aspose.PDF for .NET を使用して、PDF署名に埋め込まれた画像を抽
 ### [Aspose.PDF for .NET で PDF から画像を抽出する](./extract-images-pdfs-aspose-pdf-net/)
 Aspose.PDF Net のコードチュートリアル
 
-### [Aspose.PDF .NET で PDF 画像を高速に縮小: 画像を効率的に最適化・圧縮](./optimize-pdf-images-aspose-net-fast-compression/)
+### [Aspose.PDF .NET を使用して PDF 画像を高速に縮小: 画像を効率的に最適化・圧縮](./optimize-pdf-images-aspose-net-fast-compression/)
 Aspose.PDF for .NET を使用してPDFファイル内の画像を縮小する方法を学びましょう。画質を維持しながらファイルサイズを縮小できます。読み込み速度の向上と効率的な保存に最適です。
 
 ### [C# で Aspose.PDF .NET を使用して PDF に画像フッターを追加する方法](./aspose-pdf-net-add-image-footers-pdfs/)
@@ -126,6 +126,9 @@ Aspose.PDF for .NET を使用して、画像が埋め込まれたアクセシブ
 
 ### [Aspose.PDF for .NET を使用して PDF に透明な四角形を作成する方法](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Aspose.PDF for .NET を使って、アルファ透過の四角形を作成し、PDF ドキュメントの魅力を高める方法を学びましょう。このステップバイステップのガイドに従ってください。
+
+### [PDF に矩形を描画し透明度を追加する – 完全ガイド](./draw-rectangle-on-pdf-and-add-transparency-complete-guide/)
+Aspose.PDF for .NET を使用し、PDF に矩形を描画し透明度を設定する完全ガイドです。コード例とベストプラクティスを紹介します。
 
 ### [Aspose.PDF を使用して C# で PDF に図形を追加する方法 – ステップバイステップ ガイド](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Aspose.PDF for .NET を使い、C# で PDF に矩形や円、ポリラインなどの図形を追加する手順をステップバイステップで解説します。

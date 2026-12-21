@@ -27,6 +27,9 @@ pdfDocument.Save("output.pdf");
 ```
 
 ## Available Tutorials
+### [draw rectangle on pdf and add transparency – complete guide](./draw-rectangle-on-pdf-and-add-transparency-complete-guide/)
+
+
 
 
 

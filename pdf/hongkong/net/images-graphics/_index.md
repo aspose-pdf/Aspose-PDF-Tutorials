@@ -53,6 +53,9 @@ Aspose.PDF Net 程式碼教學
 ### [使用 Aspose.PDF .NET 在 PDF 中繪製透明形狀](./draw-transparent-shapes-aspose-pdf-net/)
 Aspose.PDF Net 程式碼教學
 
+### [在 PDF 中繪製矩形並添加透明度 – 完整指南](./draw-rectangle-on-pdf-and-add-transparency-complete-guide/)
+本完整指南說明如何在 PDF 中繪製矩形並設定透明度，提供完整的 C# 程式碼範例。
+
 ### [使用 Aspose.PDF 為 PDF 添加自訂 ExtGState – 逐步指南](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 了解如何使用 Aspose.PDF 為 PDF 添加自訂 ExtGState，以控制圖形狀態。
 
@@ -96,10 +99,10 @@ Aspose.PDF Net 程式碼教學
 ### [如何使用 Aspose.PDF .NET 將影像新增至 PDF：綜合指南](./aspose-pdf-net-add-images-pdfs/)
 了解如何使用 Aspose.PDF for .NET 將影像無縫地新增至您的 PDF 文件。本逐步指南涵蓋設定、實施和實際應用。
 
-### [如何使用 Aspose.PDF for .NET 將影像新增至 PDF：完整指南](./add-images-to-pdfs-using-aspose-pdf-net/)
+### [如何使用 Aspose.PDF .NET 將影像新增至 PDF：完整指南](./add-images-to-pdfs-using-aspose-pdf-net/)
 了解如何使用 Aspose.PDF for .NET 將影像無縫地新增至您的 PDF 文件。本逐步指南涵蓋設定、實施和實際應用。
 
-### [如何使用 Aspose.PDF for .NET 將影像新增至 PDF：逐步指南](./add-images-to-pdfs-aspose-pdf-net/)
+### [如何使用 Aspose.PDF .NET 將影像新增至 PDF：逐步指南](./add-images-to-pdfs-aspose-pdf-net/)
 了解如何使用 Aspose.PDF for .NET 將影像無縫地新增至 PDF。本指南介紹如何為現有 PDF 新增影像以及如何從 DICOM 檔案建立新影像。
 
 ### [如何使用 Aspose.PDF for .NET 為 PDF 新增影像頁首：逐步指南](./add-image-header-pdf-aspose-dotnet/)

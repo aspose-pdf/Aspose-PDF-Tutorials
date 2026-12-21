@@ -79,6 +79,7 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Cara Menambahkan Teks PDF dengan Aspose.PDF di C#](./how-to-add-text-pdf-with-aspose-pdf-in-c/) | Pelajari cara menambahkan teks ke file PDF menggunakan Aspose.PDF dengan bahasa C#. |
 | [Cara Membuat Klien OpenAI dan Menghasilkan Ringkasan PDF dalam C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/) | Pelajari cara membuat klien OpenAI dan menghasilkan ringkasan PDF menggunakan Aspose.PDF untuk .NET dengan C#. |
 | [Cara Membuat Klien OpenAI dan Meringkas PDF dengan AI](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | Pelajari cara membuat klien OpenAI dan menghasilkan ringkasan PDF secara otomatis menggunakan Aspose.PDF dengan AI. |
+| [Cara Meringkas PDF dengan Aspose.Pdf.AI dan OpenAI – panduan langkah demi langkah](./how-to-summarize-pdf-with-aspose-pdf-ai-and-openai-step-by-s/) | Pelajari cara meringkas file PDF menggunakan Aspose.Pdf.AI dan OpenAI dengan panduan langkah demi langkah. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

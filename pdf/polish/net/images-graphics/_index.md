@@ -188,7 +188,8 @@ Dowiedz się, jak dodać przezroczystość do plików PDF w C# przy użyciu Aspo
 ### [Jak ustawić przezroczystość w pliku PDF przy użyciu Aspose.Pdf w C#](./how-to-set-transparency-in-a-pdf-using-aspose-pdf-in-c/)
 Dowiedz się, jak w C# ustawić przezroczystość w pliku PDF przy użyciu Aspose.Pdf.
 
-
+### [Rysowanie prostokąta w PDF i dodawanie przezroczystości – kompletny przewodnik](./draw-rectangle-on-pdf-and-add-transparency-complete-guide/)
+Dowiedz się, jak rysować prostokąty w plikach PDF i stosować efekty przezroczystości przy użyciu Aspose.PDF dla .NET.
 
 ### [Samouczek nakładania obrazu w PDF – dodaj maskę i włącz automatyczny wybór tacki](./image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/)
 Dowiedz się, jak nakładać obrazy na pliki PDF, dodawać maski i automatycznie wybierać tacki przy użyciu Aspose.PDF dla .NET.

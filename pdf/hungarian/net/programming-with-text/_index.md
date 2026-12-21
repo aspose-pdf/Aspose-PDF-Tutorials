@@ -102,8 +102,7 @@ Az Aspose.PDF „Szöveggel programozás” című .NET-es oktatóanyagai átfog
 | [OpenAI kliens létrehozása és PDF összegzése AI-val](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | Tanulja meg, hogyan hozhat létre OpenAI klienst és generálhat PDF összegzést AI segítségével C#-ban. |
 | [OpenAI kliens létrehozása és PDF összegzése AI-val](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | Tanulja meg, hogyan hozhat létre OpenAI klienst és generálhat PDF összegzést AI segítségével C#-ban. |
 | [OpenAI kliens létrehozása és PDF összegzése AI-val](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | Tanulja meg, hogyan hozhat létre OpenAI klienst és generálhat PDF összegzést AI segítségével C#-ban. |
-| [OpenAI kliens létrehozása és PDF összegzése AI-val](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | Tanulja meg, hogyan hozhat létre OpenAI klienst és generálhat PDF összegzést AI segítségével C#-ban. |
-| [OpenAI kliens létrehozása és PDF összegzése AI-val](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | Tanulja meg, hogyan hozhat létre OpenAI klienst és generálhat PDF összegzést AI segítségével C#-ban. |
+| [Hogyan összefoglaljunk PDF-et az Aspose.Pdf.AI és az OpenAI segítségével – lépésről‑lépésre útmutató](./how-to-summarize-pdf-with-aspose-pdf-ai-and-openai-step-by-s/) | Ismerje meg, hogyan használhatja az Aspose.Pdf.AI-t és az OpenAI-t PDF-ek összefoglalásához lépésről‑lépésre. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

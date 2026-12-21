@@ -57,12 +57,8 @@ Hướng dẫn mã cho Aspose.PDF Net
 ### [Cách Thêm Hình Dạng vào PDF bằng Aspose.PDF trong C# – Hướng Dẫn Từng Bước](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Tìm hiểu cách thêm hình dạng vào PDF bằng Aspose.PDF trong C# qua hướng dẫn chi tiết từng bước, giúp bạn tạo đồ họa tùy chỉnh trong tài liệu.
 
-
 ### [Cách thay đổi độ trong suốt trong PDF bằng Aspose.PDF cho .NET](./how-to-change-opacity-in-a-pdf-withaspose-pdf-for-net/)
 Tìm hiểu cách thay đổi độ trong suốt của các phần tử trong tài liệu PDF bằng Aspose.PDF cho .NET.
-
-
-
 
 ### [Nhận dạng hình ảnh PDF hiệu quả với Aspose.PDF cho .NET](./master-image-identification-aspose-pdf-net/)
 Tìm hiểu cách xác định hình ảnh thang độ xám và RGB trong PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm các mẹo cài đặt, trích xuất hình ảnh và hiệu suất.
@@ -106,7 +102,6 @@ Tìm hiểu cách thêm tiêu đề hình ảnh vào tài liệu PDF của bạn
 ### [Cách thêm tem hình ảnh vào tiêu đề PDF bằng Aspose.PDF cho .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Tìm hiểu cách thêm tem hình ảnh vào tiêu đề PDF của bạn bằng Aspose.PDF cho .NET, nâng cao thương hiệu và tính chuyên nghiệp.
 
-
 ### [Cách thêm tem hình ảnh vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện](./add-image-stamp-pdf-aspose-dotnet/)
 Tìm hiểu cách thêm tem hình ảnh, chẳng hạn như logo hoặc hình mờ, vào PDF của bạn bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế.
 
@@ -125,23 +120,19 @@ Tìm hiểu cách cải thiện tài liệu PDF của bạn bằng cách tạo h
 ### [Cách Vẽ Hình Chữ Nhật trong PDF bằng C# – Hướng Dẫn Từng Bước](./how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/)
 Tìm hiểu cách vẽ hình chữ nhật trong tài liệu PDF bằng C# sử dụng Aspose.PDF cho .NET qua hướng dẫn chi tiết từng bước.
 
-
 ### [Cách thêm hình chữ nhật vào PDF bằng C# và Aspose.Pdf](./how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/)
 Hướng dẫn chi tiết cách chèn hình chữ nhật vào tệp PDF bằng C# và Aspose.Pdf.
 
 ### [Thêm Độ Trong Suốt vào PDF với Aspose PDF trong C# – Hướng Dẫn Từng Bước](./add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Tìm hiểu cách áp dụng độ trong suốt cho các đối tượng trong PDF bằng Aspose PDF và C# qua hướng dẫn chi tiết từng bước.
 
-
 ### [Cách thêm độ trong suốt vào PDF bằng Aspose.PDF trong C#](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
-
-
 
 ### [Cách xóa hình ảnh khỏi tệp PDF bằng Aspose.PDF cho .NET - Hướng dẫn đầy đủ](./delete-images-aspose-pdf-net/)
 Tìm hiểu cách xóa hình ảnh khỏi tệp PDF hiệu quả bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, ví dụ về mã và các biện pháp thực hành tốt nhất.
 
 ### [Cách xóa hình ảnh khỏi PDF bằng Aspose.PDF .NET: Hướng dẫn từng bước](./delete-images-aspose-pdf-net-guide/)
-Tìm hiểu cách xóa hình ảnh khỏi tệp PDF bằng Aspose.PDF cho .NET. Hướng dẫn toàn diện này bao gồm thiết lập, triển khai và ứng dụng thực tế.
+Tìm hiểu cách xóa hình ảnh khỏi PDF bằng Aspose.PDF cho .NET. Hướng dẫn toàn diện này bao gồm thiết lập, triển khai và ứng dụng thực tế.
 
 ### [Cách xóa hình ảnh khỏi PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện](./delete-images-from-pdf-aspose-dotnet/)
 Tìm hiểu cách xóa hiệu quả tất cả hình ảnh khỏi PDF bằng Aspose.PDF cho .NET, tăng cường quyền riêng tư của tệp và giảm kích thước. Làm theo hướng dẫn từng bước này.
@@ -197,12 +188,13 @@ Tìm hiểu cách nén và tối ưu hóa hình ảnh trong tài liệu PDF bằ
 ### [Kết xuất LaTeX trong PDF với Aspose.PDF .NET: Hướng dẫn từng bước](./render-latex-aspose-pdf-net-guide/)
 Tìm hiểu cách chuyển các tập lệnh LaTeX phức tạp thành tài liệu PDF bằng Aspose.PDF cho .NET, bao gồm các mẹo thiết lập, triển khai và tối ưu hóa.
 
-
 ### [Đặt hình nền ảnh trong PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện](./aspose-pdf-net-set-image-backgrounds/)
 Tìm hiểu cách cải thiện tài liệu PDF của bạn bằng cách thiết lập hình nền bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm các mẹo thiết lập, triển khai và tối ưu hóa.
 
 ### [Hướng dẫn chồng lớp ảnh PDF – Thêm mặt nạ và bật lựa chọn khay tự động](./image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/)
-Hướng dẫn cách chồng lớp ảnh lên PDF, thêm mặt nạ và kích hoạt lựa chọn khay tự động bằng Aspose.PDF cho .NET.
+
+### [Vẽ hình chữ nhật trên PDF và thêm độ trong suốt – hướng dẫn toàn diện](./draw-rectangle-on-pdf-and-add-transparency-complete-guide/)
+Hướng dẫn chi tiết cách vẽ hình chữ nhật trong PDF và áp dụng độ trong suốt bằng Aspose.PDF cho .NET.
 
 ## Tài nguyên bổ sung
 

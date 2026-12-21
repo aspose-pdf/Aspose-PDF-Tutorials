@@ -82,6 +82,7 @@
 | [使用 Aspose.Pdf 验证 PDF 签名 – 分步指南](./verify-pdf-signature-with-aspose-pdf-step-by-step-guide/) 了解如何使用 Aspose.PDF for .NET 验证 PDF 签名，确保文档完整性和真实性。|  
 | [如何验证 PDF – 完整的 C# 数字签名指南](./how-to-verify-pdf-complete-c-guide-for-digital-signatures/) 了解如何使用 Aspose.PDF for .NET 在 C# 中验证 PDF 的数字签名，确保文档完整性和真实性的完整分步指南。|  
 | [在 C# 中验证 PDF 签名 – 完整 Aspose.Pdf 指南](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) 了解如何使用 Aspose.PDF for .NET 在 C# 中完整验证 PDF 签名的指南。|  
+| [如何使用 Aspose.PDF 在 C# 中读取 PDF 签名](./how-to-read-signatures-from-a-pdf-using-aspose-pdf-in-c/) 了解如何使用 Aspose.PDF for .NET 在 C# 中读取 PDF 文档的签名信息。|  
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

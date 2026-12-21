@@ -79,6 +79,7 @@
 | 
 | [Πώς να δημιουργήσετε πελάτη OpenAI και να δημιουργήσετε περίληψη PDF σε C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/) | Μάθετε πώς να δημιουργήσετε πελάτη OpenAI και να παράγετε περίληψη PDF με C# χρησιμοποιώντας Aspose.PDF. |
 | [Πώς να δημιουργήσετε πελάτη OpenAI και να συνοψίσετε PDF με AI](./how-to-create-openai-client-and-summarize-pdf-with-ai/) |  |
+| [Πώς να συνοψίσετε PDF με Aspose.Pdf.AI και OpenAI – βήμα‑βήμα οδηγός](./how-to-summarize-pdf-with-aspose-pdf-ai-and-openai-step-by-s/) |  |
 | [Δημιουργία στοιχείου Span σε Word με C# – Πλήρης οδηγός](./create-span-element-in-word-with-c-complete-guide/) | Μάθετε πώς να δημιουργήσετε στοιχείο Span σε έγγραφα Word χρησιμοποιώντας C# με αυτόν τον πλήρη οδηγό βήμα προς βήμα. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 

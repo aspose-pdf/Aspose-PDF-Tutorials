@@ -59,6 +59,9 @@ Aprenda a criar documentos PDF visualmente atraentes extraindo e destacando par�
 ### [Desenhe formas transparentes em PDFs com Aspose.PDF .NET](./draw-transparent-shapes-aspose-pdf-net/)
 Um tutorial de código para Aspose.PDF Net
 
+### [Desenhar retângulo em PDF e adicionar transparência – guia completo](./draw-rectangle-on-pdf-and-add-transparency-complete-guide/)
+Aprenda a desenhar retângulos em PDFs e aplicar transparência usando Aspose.PDF para .NET com este guia completo.
+
 ### [Adicionar transparência a PDFs usando Aspose PDF em C# – um guia passo a passo](./add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Aprenda a aplicar transparência a elementos de PDF com Aspose PDF em C#, seguindo este tutorial passo a passo com exemplos de código.
 

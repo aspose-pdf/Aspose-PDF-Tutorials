@@ -78,6 +78,7 @@ Các hướng dẫn "Lập trình với Văn bản" của Aspose.PDF dành cho .
 | [Sử dụng Latex Script trong tệp PDF](./use-latex-script/) | Tìm hiểu cách sử dụng tập lệnh Latex để thêm biểu thức toán học hoặc công thức vào tệp PDF bằng Aspose.PDF cho .NET. |  
 | [Tạo phần tử Span trong Word bằng C# – Hướng dẫn đầy đủ](./create-span-element-in-word-with-c-complete-guide/) | Học cách tạo phần tử Span trong tài liệu Word bằng C# với hướng dẫn chi tiết và ví dụ mã. |  
 | [Cách tạo PDF tóm tắt với Aspose.Pdf.AI trong C#](./how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/) | Học cách tạo PDF tóm tắt bằng Aspose.Pdf.AI trong C# với hướng dẫn chi tiết. |
+| [Cách tóm tắt PDF bằng Aspose.Pdf.AI và OpenAI – hướng dẫn từng bước](./how-to-summarize-pdf-with-aspose-pdf-ai-and-openai-step-by-s/) | Hướng dẫn chi tiết cách tóm tắt PDF bằng Aspose.Pdf.AI và OpenAI từng bước. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

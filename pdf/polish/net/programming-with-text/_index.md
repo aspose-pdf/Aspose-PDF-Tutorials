@@ -78,6 +78,7 @@ Samouczki „Programowanie z tekstem” dla .NET w Aspose.PDF oferują komplekso
 | [Jak utworzyć klienta OpenAI i podsumować PDF przy użyciu AI](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | Dowiedz się, jak utworzyć klienta OpenAI i podsumować plik PDF przy użyciu sztucznej inteligencji w .NET. |
 | [Jak utworzyć podsumowanie PDF przy użyciu Aspose.Pdf.AI w C#](./how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/) | Dowiedz się, jak generować podsumowanie dokumentu PDF przy użyciu Aspose.Pdf.AI w C# w kilku prostych krokach. |
 | [Jak wygenerować podsumowanie z pliku PDF przy użyciu Aspose.Pdf.AI](./how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/) | Dowiedz się, jak wygenerować podsumowanie dokumentu PDF przy użyciu Aspose.Pdf.AI w .NET. |
+| [Jak podsumować PDF przy użyciu Aspose.Pdf.AI i OpenAI – przewodnik krok po kroku](./how-to-summarize-pdf-with-aspose-pdf-ai-and-openai-step-by-s/) | Dowiedz się, jak podsumować plik PDF przy użyciu Aspose.Pdf.AI i OpenAI w przewodniku krok po kroku. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

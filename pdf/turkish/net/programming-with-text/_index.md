@@ -73,6 +73,7 @@ Aspose.PDF'nin .NET için "Metinle Programlama" eğitimleri, PDF belgelerinizdek
 | [C# ile Word'de Span Elemanı Oluşturma – Tam Kılavuz](./create-span-element-in-word-with-c-complete-guide/) | Aspose.Words for .NET kullanarak C# ile Word belgelerinde span öğesi eklemeyi öğrenin. |  
 | [PDF'ye Bates Numaraları Ekle – bates numbering pdf](./add-bates-numbers-to-pdf-bates-numbering-pdf/) | Aspose.PDF for .NET kullanarak PDF dosyalarına Bates numaraları eklemeyi öğrenin. |
 | [Aspose.Pdf.AI ve OpenAI ile PDF özeti oluşturma](./generate-pdf-summary-with-aspose-pdf-ai/) | Aspose.PDF for .NET ve OpenAI kullanarak PDF belgelerinin özetini otomatik olarak oluşturmayı öğrenin. |
+| [Aspose.Pdf.AI ve OpenAI ile PDF özetleme – adım adım kılavuz](./how-to-summarize-pdf-with-aspose-pdf-ai-and-openai-step-by-s/) | Aspose.PDF for .NET ve OpenAI kullanarak PDF dosyalarını otomatik özetlemeyi adım adım öğrenin. |
 | [Aspose.Pdf.AI ile PDF'ten özet oluşturma](./how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/) | Aspose.PDF for .NET kullanarak bir PDF dosyasından özet oluşturmayı öğrenin. |
 | [C#'ta Aspose.Pdf.AI ile Özet PDF Oluşturma](./how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/) | Aspose.Pdf.AI kullanarak C# ile PDF özetleri oluşturmayı adım adım öğrenin. |
 | [C# ile Aspose.PDF kullanarak PDF'ye Bates numaraları ekleme](./add-bates-numbering-to-pdf-using-aspose-pdf-in-c/) | Aspose.PDF for .NET ile C# kullanarak PDF dosyalarına Bates numaraları eklemeyi öğrenin. |

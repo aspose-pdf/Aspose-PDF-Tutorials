@@ -79,6 +79,7 @@ Os tutoriais "Programação com Texto" do Aspose.PDF para .NET oferecem uma gama
 | [Como gerar resumo a partir de um PDF com Aspose.Pdf.AI](./how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/) | Aprenda a gerar um resumo de um PDF usando Aspose.Pdf.AI neste tutorial passo a passo. |
 | [Adicionar números Bates ao PDF – numeração Bates](./add-bates-numbering-to-pdf-bates-numbering-pdf/) | Aprenda a adicionar numeração Bates a documentos PDF usando o Aspose.PDF para .NET. Guia passo a passo com exemplos de código. |
 | [Adicionar numeração Bates ao PDF usando Aspose.PDF em C#](./add-bates-numbering-to-pdf-using-aspose-pdf-in-c/) | Aprenda a adicionar numeração Bates a documentos PDF usando Aspose.PDF para .NET em C# com este guia passo a passo. |
+| [Como resumir PDF com Aspose.Pdf.AI e OpenAI – guia passo a passo](./how-to-summarize-pdf-with-aspose-pdf-ai-and-openai-step-by-s/) | Aprenda a resumir PDFs usando Aspose.Pdf.AI e OpenAI com este tutorial passo a passo. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

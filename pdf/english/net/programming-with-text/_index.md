@@ -33,6 +33,9 @@ pdf.Save("output.pdf");
 
 ### [How to create summary PDF with Aspose.PDF.AI in C#](./how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/)
 ### [How to generate summary from a PDF with Aspose.PDF.AI](./how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/)
+
+### [How to summarize PDF with Aspose.Pdf.AI and OpenAI – step‑by‑step guide](./how-to-summarize-pdf-with-aspose-pdf-ai-and-openai-step-by-s/)
+
 ### [How to add text PDF with Aspose.PDF in C#](./how-to-add-text-pdf-with-aspose-pdf-in-c/)
 
 

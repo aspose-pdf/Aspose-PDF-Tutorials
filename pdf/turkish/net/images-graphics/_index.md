@@ -193,6 +193,8 @@ Aspose.PDF for .NET kullanarak PDF belgelerine grafik durumu eklemeyi öğrenin.
 ### [C# ile Aspose.Pdf kullanarak PDF'ye dikdörtgen ekleme: Adım Adım Kılavuz](./how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/)
 C# ve Aspose.PDF for .NET ile PDF belgelerine dikdörtgen eklemeyi adım adım öğrenin.
 
+### [PDF'de Dikdörtgen Çizme ve Şeffaflık Ekleme – Tam Kılavuz](./draw-rectangle-on-pdf-and-add-transparency-complete-guide/)
+
 ## Ek Kaynaklar
 
 - [Net Belgeleme için Aspose.PDF](https://docs.aspose.com/pdf/net/)

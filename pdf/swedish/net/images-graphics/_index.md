@@ -43,7 +43,8 @@ Lär dig hur du ritar en enkel rektangel i en PDF med C# och Aspose.PDF för .NE
 Lär dig steg för steg hur du skapar och anpassar rektanglar i PDF-dokument med Aspose.PDF för .NET.
 ### [Hur man lägger till en rektangel i PDF med C# – En steg‑för‑steg‑guide](./how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/)
 Lär dig hur du lägger till en rektangel i PDF-dokument med C# och Aspose.Pdf i denna detaljerade guide.
-
+### [Rita rektangel i PDF och lägg till transparens – komplett guide](./draw-rectangle-on-pdf-and-add-transparency-complete-guide/)
+Lär dig hur du ritar en rektangel i en PDF och lägger till transparens med Aspose.PDF för .NET i C#.
 
 ### [Skapa anpassade PDF-stämplar med Aspose.PDF i .NET](./create-custom-pdf-stamps-aspose-pdf-net/)
 En kodhandledning för Aspose.PDF Net
@@ -156,85 +157,6 @@ Lär dig hur du extraherar bilder inbäddade i PDF-signaturer med Aspose.PDF fö
 En kodhandledning för Aspose.PDF Net
 
 ### [Snabb bildförminskning i PDF-filer med Aspose.PDF .NET: Optimera och komprimera bilder effektivt](./optimize-pdf-images-aspose-net-fast-compression/)
-Lär dig hur du krymper bilder i PDF-filer med Aspose.PDF för .NET, vilket minskar filstorleken samtidigt som kvaliteten bibehålls. Perfekt för snabbare inläsning och effektiv lagring.
-
-### [Hur du lägger till bildfot till PDF-filer med Aspose.PDF .NET i C#](./aspose-pdf-net-add-image-footers-pdfs/)
-Lär dig hur du lägger till bildfötter i dina PDF-dokument med Aspose.PDF för .NET i C#. Perfekt för varumärkesbyggande och anpassning.
-
-### [Hur du lägger till bilder och text i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./adding-images-text-pdfs-aspose-pdf-dotnet/)
-Lär dig hur du lägger till bilder och text i PDF-filer med Aspose.PDF för .NET. Den här omfattande guiden täcker allt från installation till implementering, perfekt för att förbättra dina dokumentredigeringsfärdigheter.
-
-### [Hur du lägger till bilder i PDF-filer med Aspose.PDF .NET: En omfattande guide](./aspose-pdf-net-add-images-pdfs/)
-Lär dig hur du smidigt lägger till bilder i dina PDF-dokument med Aspose.PDF för .NET. Den här steg-för-steg-guiden täcker installation, implementering och praktiska tillämpningar.
-
-### [Hur du lägger till bilder i PDF-filer med Aspose.PDF för .NET: En komplett guide](./add-images-to-pdfs-using-aspose-pdf-net/)
-Lär dig hur du smidigt lägger till bilder i dina PDF-dokument med Aspose.PDF för .NET. Den här steg-för-steg-guiden täcker installation, implementering och praktiska tillämpningar.
-
-### [Så här lägger du till bilder i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./add-images-to-pdfs-aspose-pdf-net/)
-Lär dig hur du smidigt lägger till bilder i dina PDF-filer med Aspose.PDF för .NET. Den här guiden beskriver hur du lägger till bilder i befintliga PDF-filer och skapar nya från DICOM-filer.
-
-### [Så här lägger du till en bildrubrik till PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./add-image-header-pdf-aspose-dotnet/)
-Lär dig hur du lägger till bildrubriker i dina PDF-dokument med Aspose.PDF för .NET med den här omfattande steg-för-steg-guiden.
-
-### [Hur du lägger till en bildstämpel i PDF-rubriker med Aspose.PDF för .NET](./add-image-stamp-pdf-header-aspose-pdf/)
-Lär dig hur du lägger till bildstämplar i dina PDF-rubriker med Aspose.PDF för .NET, vilket förbättrar varumärkesbyggande och professionalism.
-
-
-### [Så här lägger du till en bildstämpel i en PDF med Aspose.PDF för .NET: En omfattande guide](./add-image-stamp-pdf-aspose-dotnet/)
-Lär dig hur du lägger till bildstämplar, till exempel logotyper, på dina PDF-filer med Aspose.PDF för .NET. Den här guiden behandlar installation, implementering och praktiska tillämpningar.
-
-### [Hur man konverterar PDF-sidor till PNG-bilder med Aspose.PDF för .NET](./convert-pdf-page-to-png-aspose-dotnet/)
-Lär dig hur du konverterar PDF-sidor till högkvalitativa PNG-bilder med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden med kodexempel och bästa praxis.
-
-### [Hur man skapar streckade linjer i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./create-dashed-lines-aspose-pdf-net/)
-Lär dig hur du förbättrar dina PDF-dokument genom att lägga till streckade linjer med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden för ett polerat och professionellt utseende.
-
-### [Hur man skapar taggade PDF-filer med bilder i .NET med hjälp av Aspose.PDF](./create-tagged-pdf-image-dotnet/)
-Lär dig hur du skapar tillgängliga taggade PDF-filer inbäddade med bilder med Aspose.PDF för .NET. Förbättra dokumenttillgänglighet och presentation för alla användare.
-
-### [Hur man skapar transparenta rektanglar i PDF-filer med Aspose.PDF för .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
-Lär dig hur du förbättrar dina PDF-dokument genom att skapa rektanglar med alfatransparens med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden.
-
-### [Lägg till transparens i PDF med Aspose PDF i C# – En steg‑för‑steg‑guide](./add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET i C#. Följ den här guiden för att skapa genomskinliga element.
-
-### [Lägg till transparens i PDF med Aspose PDF i C# – En steg‑för‑steg‑guide (ny version)](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
-Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET i C#. Följ den här guiden för att skapa genomskinliga element.
-
-### [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
-Lär dig hur du använder anpassade ExtGState‑inställningar för att kontrollera grafik‑ och transparenseffekter i PDF‑dokument med Aspose.PDF för .NET.
-
-
-
-### [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
-Lär dig hur du använder anpassade ExtGState‑inställningar för att kontrollera grafik‑ och transparenseffekter i PDF‑dokument med Aspose.PDF för .NET.
-
-
-### [Lägg till grafikstatus i PDF med Aspose.PDF i C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
-En guide för att hantera grafikstatus i PDF med Aspose.PDF i C#.
-
-### [Hur du tar bort bilder från PDF-filer med Aspose.PDF för .NET - Komplett guide](./delete-images-aspose-pdf-net/)
-Lär dig hur du effektivt tar bort bilder från PDF-filer med Aspose.PDF för .NET. Den här guiden beskriver installation, kodexempel och bästa praxis.
-
-### [Effektiv PDF-bildidentifiering med Aspose.PDF för .NET](./master-image-identification-aspose-pdf-net/)
-Lär dig hur du identifierar gråskale- och RGB-bilder i PDF-filer med Aspose.PDF för .NET. Den här handledningen täcker installation, bildextrahering och prestandatips.
-
-### [Konvertera effektivt bildströmmar till PDF-filer med Aspose.PDF för .NET](./convert-image-stream-to-pdf-aspose-dotnet/)
-Lär dig hur du konverterar bildströmmar till PDF-dokument av professionell kvalitet med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden för att förbättra dina dokumentarbetsflöden.
-
-### [Extrahera och konvertera PDF-regioner till bilder med Aspose.PDF](./extract-convert-pdf-regions-aspose-net/)
-En kodhandledning för Aspose.PDF Net
-
-### [Extrahera bildstämplar från PDF-filer med Aspose.PDF .NET](./extract-image-stamps-pdfs-aspose-pdf-net/)
-En kodhandledning för Aspose.PDF Net
-
-### [Extrahera bilder från PDF-signaturer med Aspose.PDF .NET: En omfattande guide](./extract-images-pdf-signatures-aspose-pdf-dotnet/)
-Lär dig hur du extraherar bilder inbäddade i PDF-signaturer med Aspose.PDF för .NET. Den här guiden ger steg-för-steg-instruktioner och praktiska tillämpningar.
-
-### [Extrahera bilder från PDF med Aspose.PDF för .NET](./extract-images-pdfs-aspose-pdf-net/)
-En kodhandledning för Aspose.PDF Net
-
-### [Snabb bildförminskning i PDF-filer med Aspose.PDF .NET: Optimera och komprimera bilder effektivt](./optimize-pdf-images-aspose-net-fast-compression/)
 Lär dig hur du krymper bilder i PDF-filer med Aspose.PDF för .NET, vilket minskar filstorleken samtidigt med kvaliteten bibehålls. Perfekt för snabbare inläsning och effektiv lagring.
 
 ### [Hur du lägger till bildfot till PDF-filer med Aspose.PDF .NET i C#](./aspose-pdf-net-add-image-footers-pdfs/)
@@ -359,6 +281,21 @@ Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET
 ### [Lägg till transparens i PDF med Aspose PDF i C# – En steg‑för‑steg‑guide (ny version)](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET i C#. Följ den här guiden för att skapa genomskinliga element.
 
+### [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
+Lär dig hur du använder anpassade ExtGState‑inställningar för att kontrollera grafik‑ och transparenseffekter i PDF‑dokument med Aspose.PDF för .NET.
+
+
+
+### [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
+Lär dig hur du använder anpassade ExtGState‑inställningar för att kontrollera grafik‑ och transparenseffekter i PDF‑dokument med Aspose.PDF för .NET.
+
+
+### [Lägg till grafikstatus i PDF med Aspose.PDF i C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
+En guide för att hantera grafikstatus i PDF med Aspose.PDF i C#.
+
+### [Hur du tar bort bilder från PDF-filer med Aspose.PDF för .NET - Komplett guide](./delete-images-aspose-pdf-net/)
+Lär dig hur du effektivt tar bort bilder från PDF-filer med Aspose.PDF för .NET. Den här guiden beskriver installation, kodexempel och bästa praxis.
+
 ### [Effektiv PDF-bildidentifiering med Aspose.PDF för .NET](./master-image-identification-aspose-pdf-net/)
 Lär dig hur du identifierar gråskale- och RGB-bilder i PDF-filer med Aspose.PDF för .NET. Den här handledningen täcker installation, bildextrahering och prestandatips.
 
@@ -423,6 +360,500 @@ Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET
 ### [Lägg till transparens i PDF med Aspose PDF i C# – En steg‑för‑steg‑guide (ny version)](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET i C#. Följ den här guiden för att skapa genomskinliga element.
 
+### [Effektiv PDF-bildidentifiering med Aspose.PDF för .NET](./master-image-identification-aspose-pdf-net/)
+Lär dig hur du identifierar gråskale- och RGB-bilder i PDF-filer med Aspose.PDF för .NET. Den här handledningen täcker installation, bildextrahering och prestandatips.
+
+### [Konvertera effektivt bildströmmar till PDF-filer med Aspose.PDF för .NET](./convert-image-stream-to-pdf-aspose-dotnet/)
+Lär dig hur du konverterar bildströmmar till PDF-dokument av professionell kvalitet med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden för att förbättra dina dokumentarbetsflöden.
+
+### [Extrahera och konvertera PDF-regioner till bilder med Aspose.PDF](./extract-convert-pdf-regions-aspose-net/)
+En kodhandledning för Aspose.PDF Net
+
+### [Extrahera bildstämplar från PDF-filer med Aspose.PDF .NET](./extract-image-stamps-pdfs-aspose-pdf-net/)
+En kodhandledning för Aspose.PDF Net
+
+### [Extrahera bilder från PDF-signaturer med Aspose.PDF .NET: En omfattande guide](./extract-images-pdf-signatures-aspose-pdf-dotnet/)
+Lär dig hur du extraherar bilder inbäddade i PDF-signaturer med Aspose.PDF för .NET. Den här guiden ger steg-för-steg-instruktioner och praktiska tillämpningar.
+
+### [Extrahera bilder från PDF med Aspose.PDF för .NET](./extract-images-pdfs-aspose-pdf-net/)
+En kodhandledning för Aspose.PDF Net
+
+### [Snabb bildförminskning i PDF-filer med Aspose.PDF .NET: Optimera och komprimera bilder effektivt](./optimize-pdf-images-aspose-net-fast-compression/)
+Lär dig hur du krymper bilder i PDF-filer med Aspose.PDF för .NET, vilket minskar filstorleken samtidigt med kvaliteten bibehålls. Perfekt för snabbare inläsning och effektiv lagring.
+
+### [Hur du lägger till bildfot till PDF-filer med Aspose.PDF .NET i C#](./aspose-pdf-net-add-image-footers-pdfs/)
+Lär dig hur du lägger till bildfötter i dina PDF-dokument med Aspose.PDF för .NET i C#. Perfekt för varumärkesbyggande och anpassning.
+
+### [Hur du lägger till bilder och text i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./adding-images-text-pdfs-aspose-pdf-dotnet/)
+Lär dig hur du lägger till bilder och text i PDF-filer med Aspose.PDF för .NET. Den här omfattande guiden täcker allt från installation till implementering, perfekt för att förbättra dina dokumentredigeringsfärdigheter.
+
+### [Hur du lägger till bilder i PDF-filer med Aspose.PDF .NET: En omfattande guide](./aspose-pdf-net-add-images-pdfs/)
+Lär dig hur du smidigt lägger till bilder i dina PDF-dokument med Aspose.PDF för .NET. Den här steg-för-steg-guiden täcker installation, implementering och praktiska tillämpningar.
+
+### [Hur du lägger till bilder i PDF-filer med Aspose.PDF för .NET: En komplett guide](./add-images-to-pdfs-using-aspose-pdf-net/)
+Lär dig hur du smidigt lägger till bilder i dina PDF-dokument med Aspose.PDF för .NET. Den här steg-för-steg-guiden täcker installation, implementering och praktiska tillämpningar.
+
+### [Så här lägger du till bilder i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./add-images-to-pdfs-aspose-pdf-net/)
+Lär dig hur du smidigt lägger till bilder i dina PDF-filer med Aspose.PDF för .NET. Den här guiden beskriver hur du lägger till bilder i befintliga PDF-filer och skapar nya från DICOM-filer.
+
+### [Så här lägger du till en bildrubrik till PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./add-image-header-pdf-aspose-dotnet/)
+Lär dig hur du lägger till bildrubriker i dina PDF-dokument med Aspose.PDF för .NET med den här omfattande steg-för-steg-guiden.
+
+### [Hur du lägger till en bildstämpel i PDF-rubriker med Aspose.PDF för .NET](./add-image-stamp-pdf-header-aspose-pdf/)
+Lär dig hur du lägger till bildstämplar i dina PDF-rubriker med Aspose.PDF för .NET, vilket förbättrar varumärkesbyggande och professionalism.
+
+
+### [Så här lägger du till en bildstämpel i en PDF med Aspose.PDF för .NET: En omfattande guide](./add-image-stamp-pdf-aspose-dotnet/)
+Lär dig hur du lägger till bildstämplar, till exempel logotyper, på dina PDF-filer med Aspose.PDF för .NET. Den här guiden behandlar installation, implementering och praktiska tillämpningar.
+
+### [Hur man konverterar PDF-sidor till PNG-bilder med Aspose.PDF för .NET](./convert-pdf-page-to-png-aspose-dotnet/)
+Lär dig hur du konverterar PDF-sidor till högkvalitativa PNG-bilder med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden med kodexempel och bästa praxis.
+
+### [Hur man skapar streckade linjer i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./create-dashed-lines-aspose-pdf-net/)
+Lär dig hur du förbättrar dina PDF-dokument genom att lägga till streckade linjer med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden för ett polerat och professionellt utseende.
+
+### [Hur man skapar taggade PDF-filer med bilder i .NET med hjälp av Aspose.PDF](./create-tagged-pdf-image-dotnet/)
+Lär dig hur du skapar tillgängliga taggade PDF-filer inbäddade med bilder med Aspose.PDF för .NET. Förbättra dokumenttillgänglighet och presentation för alla användare.
+
+### [Hur man skapar transparenta rektanglar i PDF-filer med Aspose.PDF för .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
+Lär dig hur du förbättrar dina PDF-dokument genom att skapa rektanglar med alfatransparens med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden.
+
+### [Lägg till transparens i PDF med Aspose PDF i C# – En steg‑för‑steg‑guide](./add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET i C#. Följ den här guiden för att skapa genomskinliga element.
+
+### [Lägg till transparens i PDF med Aspose PDF i C# – En steg‑för‑steg‑guide (ny version)](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
+Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET i C#. Följ den här guiden för att skapa genomskinliga element.
+
+### [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
+Lär dig hur du använder anpassade ExtGState‑inställningar för att kontrollera grafik‑ och transparenseffekter i PDF‑dokument med Aspose.PDF för .NET.
+
+
+
+### [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
+Lär dig hur du använder anpassade ExtGState‑inställningar för att kontrollera grafik‑ och transparenseffekter i PDF‑dokument med Aspose.PDF för .NET.
+
+
+### [Lägg till grafikstatus i PDF med Aspose.PDF i C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
+En guide för att hantera grafikstatus i PDF med Aspose.PDF i C#.
+
+### [Hur du tar bort bilder från PDF-filer med Aspose.PDF för .NET - Komplett guide](./delete-images-aspose-pdf-net/)
+Lär dig hur du effektivt tar bort bilder från PDF-filer med Aspose.PDF för .NET. Den här guiden beskriver installation, kodexempel och bästa praxis.
+
+### [Effektiv PDF-bildidentifiering med Aspose.PDF för .NET](./master-image-identification-aspose-pdf-net/)
+Lär dig hur du identifierar gråskale- och RGB-bilder i PDF-filer med Aspose.PDF för .NET. Den här handledningen täcker installation, bildextrahering och prestandatips.
+
+### [Konvertera effektivt bildströmmar till PDF-filer med Aspose.PDF för .NET](./convert-image-stream-to-pdf-aspose-dotnet/)
+Lär dig hur du konverterar bildströmmar till PDF-dokument av professionell kvalitet med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden för att förbättra dina dokumentarbetsflöden.
+
+### [Extrahera och konvertera PDF-regioner till bilder med Aspose.PDF](./extract-convert-pdf-regions-aspose-net/)
+En kodhandledning för Aspose.PDF Net
+
+### [Extrahera bildstämplar från PDF-filer med Aspose.PDF .NET](./extract-image-stamps-pdfs-aspose-pdf-net/)
+En kodhandledning för Aspose.PDF Net
+
+### [Extrahera bilder från PDF-signaturer med Aspose.PDF .NET: En omfattande guide](./extract-images-pdf-signatures-aspose-pdf-dotnet/)
+Lär dig hur du extraherar bilder inbäddade i PDF-signaturer med Aspose.PDF för .NET. Den här guiden ger steg-för-steg-instruktioner och praktiska tillämpningar.
+
+### [Extrahera bilder från PDF med Aspose.PDF för .NET](./extract-images-pdfs-aspose-pdf-net/)
+En kodhandledning för Aspose.PDF Net
+
+### [Snabb bildförminskning i PDF-filer med Aspose.PDF .NET: Optimera och komprimera bilder effektivt](./optimize-pdf-images-aspose-net-fast-compression/)
+Lär dig hur du krymper bilder i PDF-filer med Aspose.PDF för .NET, vilket minskar filstorleken samtidigt med kvaliteten bibehålls. Perfekt för snabbare inläsning och effektiv lagring.
+
+### [Hur du lägger till bildfot till PDF-filer med Aspose.PDF .NET i C#](./aspose-pdf-net-add-image-footers-pdfs/)
+Lär dig hur du lägger till bildfötter i dina PDF-dokument med Aspose.PDF för .NET i C#. Perfekt för varumärkesbyggande och anpassning.
+
+### [Hur du lägger till bilder och text i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./adding-images-text-pdfs-aspose-pdf-dotnet/)
+Lär dig hur du lägger till bilder och text i PDF-filer med Aspose.PDF för .NET. Den här omfattande guiden täcker allt från installation till implementering, perfekt för att förbättra dina dokumentredigeringsfärdigheter.
+
+### [Hur du lägger till bilder i PDF-filer med Aspose.PDF .NET: En omfattande guide](./aspose-pdf-net-add-images-pdfs/)
+Lär dig hur du smidigt lägger till bilder i dina PDF-dokument med Aspose.PDF för .NET. Den här steg-för-steg-guiden täcker installation, implementering och praktiska tillämpningar.
+
+### [Hur du lägger till bilder i PDF-filer med Aspose.PDF för .NET: En komplett guide](./add-images-to-pdfs-using-aspose-pdf-net/)
+Lär dig hur du smidigt lägger till bilder i dina PDF-dokument med Aspose.PDF för .NET. Den här steg-för-steg-guiden täcker installation, implementering och praktiska tillämpningar.
+
+### [Så här lägger du till bilder i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./add-images-to-pdfs-aspose-pdf-net/)
+Lär dig hur du smidigt lägger till bilder i dina PDF-filer med Aspose.PDF för .NET. Den här guiden beskriver hur du lägger till bilder i befintliga PDF-filer och skapar nya från DICOM-filer.
+
+### [Så här lägger du till en bildrubrik till PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./add-image-header-pdf-aspose-dotnet/)
+Lär dig hur du lägger till bildrubriker i dina PDF-dokument med Aspose.PDF för .NET med den här omfattande steg-för-steg-guiden.
+
+### [Hur du lägger till en bildstämpel i PDF-rubriker med Aspose.PDF för .NET](./add-image-stamp-pdf-header-aspose-pdf/)
+Lär dig hur du lägger till bildstämplar i dina PDF-rubriker med Aspose.PDF för .NET, vilket förbättrar varumärkesbyggande och professionalism.
+
+
+### [Så här lägger du till en bildstämpel i en PDF med Aspose.PDF för .NET: En omfattande guide](./add-image-stamp-pdf-aspose-dotnet/)
+Lär dig hur du lägger till bildstämplar, till exempel logotyper, på dina PDF-filer med Aspose.PDF för .NET. Den här guiden behandlar installation, implementering och praktiska tillämpningar.
+
+### [Hur man konverterar PDF-sidor till PNG-bilder med Aspose.PDF för .NET](./convert-pdf-page-to-png-aspose-dotnet/)
+Lär dig hur du konverterar PDF-sidor till högkvalitativa PNG-bilder med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden med kodexempel och bästa praxis.
+
+### [Hur man skapar streckade linjer i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./create-dashed-lines-aspose-pdf-net/)
+Lär dig hur du förbättrar dina PDF-dokument genom att lägga till streckade linjer med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden för ett polerat och professionellt utseende.
+
+### [Hur man skapar taggade PDF-filer med bilder i .NET med hjälp av Aspose.PDF](./create-tagged-pdf-image-dotnet/)
+Lär dig hur du skapar tillgängliga taggade PDF-filer inbäddade med bilder med Aspose.PDF för .NET. Förbättra dokumenttillgänglighet och presentation för alla användare.
+
+### [Hur man skapar transparenta rektanglar i PDF-filer med Aspose.PDF för .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
+Lär dig hur du förbättrar dina PDF-dokument genom att skapa rektanglar med alfatransparens med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden.
+
+### [Lägg till transparens i PDF med Aspose PDF i C# – En steg‑för‑steg‑guide](./add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET i C#. Följ den här guiden för att skapa genomskinliga element.
+
+### [Lägg till transparens i PDF med Aspose PDF i C# – En steg‑för‑steg‑guide (ny version)](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
+Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET i C#. Följ den här guiden för att skapa genomskinliga element.
+
+
+### [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
+Lär dig hur du använder anpassade ExtGState‑inställningar för att kontrollera grafik‑ och transparenseffekter i PDF‑dokument med Aspose.PDF för .NET.
+
+
+
+### [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
+Lär dig hur du använder anpassade ExtGState‑inställningar för att kontrollera grafik‑ och transparenseffekter i PDF‑dokument med Aspose.PDF för .NET.
+
+
+### [Lägg till grafikstatus i PDF med Aspose.PDF i C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
+En guide för att hantera grafikstatus i PDF med Aspose.PDF i C#.
+
+### [Hur du tar bort bilder från PDF-filer med Aspose.PDF för .NET - Komplett guide](./delete-images-aspose-pdf-net/)
+Lär dig hur du effektivt tar bort bilder från PDF-filer med Aspose.PDF för .NET. Den här guiden beskriver installation, kodexempel och bästa praxis.
+
+### [Effektiv PDF-bildidentifiering med Aspose.PDF för .NET](./master-image-identification-aspose-pdf-net/)
+Lär dig hur du identifierar gråskale- och RGB-bilder i PDF-filer med Aspose.PDF för .NET. Den här handledningen täcker installation, bildextrahering och prestandatips.
+
+### [Konvertera effektivt bildströmmar till PDF-filer med Aspose.PDF för .NET](./convert-image-stream-to-pdf-aspose-dotnet/)
+Lär dig hur du konverterar bildströmmar till PDF-dokument av professionell kvalitet med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden för att förbättra dina dokumentarbetsflöden.
+
+### [Extrahera och konvertera PDF-regioner till bilder med Aspose.PDF](./extract-convert-pdf-regions-aspose-net/)
+En kodhandledning för Aspose.PDF Net
+
+### [Extrahera bildstämplar från PDF-filer med Aspose.PDF .NET](./extract-image-stamps-pdfs-aspose-pdf-net/)
+En kodhandledning för Aspose.PDF Net
+
+### [Extrahera bilder från PDF-signaturer med Aspose.PDF .NET: En omfattande guide](./extract-images-pdf-signatures-aspose-pdf-dotnet/)
+Lär dig hur du extraherar bilder inbäddade i PDF-signaturer med Aspose.PDF för .NET. Den här guiden ger steg-för-steg-instruktioner och praktiska tillämpningar.
+
+### [Extrahera bilder från PDF med Aspose.PDF för .NET](./extract-images-pdfs-aspose-pdf-net/)
+En kodhandledning för Aspose.PDF Net
+
+### [Snabb bildförminskning i PDF-filer med Aspose.PDF .NET: Optimera och komprimera bilder effektivt](./optimize-pdf-images-aspose-net-fast-compression/)
+Lär dig hur du krymper bilder i PDF-filer med Aspose.PDF för .NET, vilket minskar filstorleken samtidigt med kvaliteten bibehålls. Perfekt för snabbare inläsning och effektiv lagring.
+
+### [Hur du lägger till bildfot till PDF-filer med Aspose.PDF .NET i C#](./aspose-pdf-net-add-image-footers-pdfs/)
+Lär dig hur du lägger till bildfötter i dina PDF-dokument med Aspose.PDF för .NET i C#. Perfekt för varumärkesbyggande och anpassning.
+
+### [Hur du lägger till bilder och text i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./adding-images-text-pdfs-aspose-pdf-dotnet/)
+Lär dig hur du lägger till bilder och text i PDF-filer med Aspose.PDF för .NET. Den här omfattande guiden täcker allt från installation till implementering, perfekt för att förbättra dina dokumentredigeringsfärdigheter.
+
+### [Hur du lägger till bilder i PDF-filer med Aspose.PDF .NET: En omfattande guide](./aspose-pdf-net-add-images-pdfs/)
+Lär dig hur du smidigt lägger till bilder i dina PDF-dokument med Aspose.PDF för .NET. Den här steg-för-steg-guiden täcker installation, implementering och praktiska tillämpningar.
+
+### [Hur du lägger till bilder i PDF-filer med Aspose.PDF för .NET: En komplett guide](./add-images-to-pdfs-using-aspose-pdf-net/)
+Lär dig hur du smidigt lägger till bilder i dina PDF-dokument med Aspose.PDF för .NET. Den här steg-för-steg-guiden täcker installation, implementering och praktiska tillämpningar.
+
+### [Så här lägger du till bilder i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./add-images-to-pdfs-aspose-pdf-net/)
+Lär dig hur du smidigt lägger till bilder i dina PDF-filer med Aspose.PDF för .NET. Den här guiden beskriver hur du lägger till bilder i befintliga PDF-filer och skapar nya från DICOM-filer.
+
+### [Så här lägger du till en bildrubrik till PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./add-image-header-pdf-aspose-dotnet/)
+Lär dig hur du lägger till bildrubriker i dina PDF-dokument med Aspose.PDF för .NET med den här omfattande steg-för-steg-guiden.
+
+### [Hur du lägger till en bildstämpel i PDF-rubriker med Aspose.PDF för .NET](./add-image-stamp-pdf-header-aspose-pdf/)
+Lär dig hur du lägger till bildstämplar i dina PDF-rubriker med Aspose.PDF för .NET, vilket förbättrar varumärkesbyggande och professionalism.
+
+
+### [Så här lägger du till en bildstämpel i en PDF med Aspose.PDF för .NET: En omfattande guide](./add-image-stamp-pdf-aspose-dotnet/)
+Lär dig hur du lägger till bildstämplar, till exempel logotyper, på dina PDF-filer med Aspose.PDF för .NET. Den här guiden behandlar installation, implementering och praktiska tillämpningar.
+
+### [Hur man konverterar PDF-sidor till PNG-bilder med Aspose.PDF för .NET](./convert-pdf-page-to-png-aspose-dotnet/)
+Lär dig hur du konverterar PDF-sidor till högkvalitativa PNG-bilder med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden med kodexempel och bästa praxis.
+
+### [Hur man skapar streckade linjer i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./create-dashed-lines-aspose-pdf-net/)
+Lär dig hur du förbättrar dina PDF-dokument genom att lägga till streckade linjer med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden för ett polerat och professionellt utseende.
+
+### [Hur man skapar taggade PDF-filer med bilder i .NET med hjälp av Aspose.PDF](./create-tagged-pdf-image-dotnet/)
+Lär dig hur du skapar tillgängliga taggade PDF-filer inbäddade med bilder med Aspose.PDF för .NET. Förbättra dokumenttillgänglighet och presentation för alla användare.
+
+### [Hur man skapar transparenta rektanglar i PDF-filer med Aspose.PDF för .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
+Lär dig hur du förbättrar dina PDF-dokument genom att skapa rektanglar med alfatransparens med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden.
+
+### [Lägg till transparens i PDF med Aspose PDF i C# – En steg‑för‑steg‑guide](./add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET i C#. Följ den här guiden för att skapa genomskinliga element.
+
+### [Lägg till transparens i PDF med Aspose PDF i C# – En steg‑för‑steg‑guide (ny version)](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
+Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET i C#. Följ den här guiden för att skapa genomskinliga element.
+
+### [Effektiv PDF-bildidentifiering med Aspose.PDF för .NET](./master-image-identification-aspose-pdf-net/)
+Lär dig hur du identifierar gråskale- och RGB-bilder i PDF-filer med Aspose.PDF för .NET. Den här handledningen täcker installation, bildextrahering och prestandatips.
+
+### [Konvertera effektivt bildströmmar till PDF-filer med Aspose.PDF för .NET](./convert-image-stream-to-pdf-aspose-dotnet/)
+Lär dig hur du konverterar bildströmmar till PDF-dokument av professionell kvalitet med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden för att förbättra dina dokumentarbetsflöden.
+
+### [Extrahera och konvertera PDF-regioner till bilder med Aspose.PDF](./extract-convert-pdf-regions-aspose-net/)
+En kodhandledning för Aspose.PDF Net
+
+### [Extrahera bildstämplar från PDF-filer med Aspose.PDF .NET](./extract-image-stamps-pdfs-aspose-pdf-net/)
+En kodhandledning för Aspose.PDF Net
+
+### [Extrahera bilder från PDF-signaturer med Aspose.PDF .NET: En omfattande guide](./extract-images-pdf-signatures-aspose-pdf-dotnet/)
+Lär dig hur du extraherar bilder inbäddade i PDF-signaturer med Aspose.PDF för .NET. Den här guiden ger steg-för-steg-instruktioner och praktiska tillämpningar.
+
+### [Extrahera bilder från PDF med Aspose.PDF för .NET](./extract-images-pdfs-aspose-pdf-net/)
+En kodhandledning för Aspose.PDF Net
+
+### [Snabb bildförminskning i PDF-filer med Aspose.PDF .NET: Optimera och komprimera bilder effektivt](./optimize-pdf-images-aspose-net-fast-compression/)
+Lär dig hur du krymper bilder i PDF-filer med Aspose.PDF för .NET, vilket minskar filstorleken samtidigt med kvaliteten bibehålls. Perfekt för snabbare inläsning och effektiv lagring.
+
+### [Hur du lägger till bildfot till PDF-filer med Aspose.PDF .NET i C#](./aspose-pdf-net-add-image-footers-pdfs/)
+Lär dig hur du lägger till bildfötter i dina PDF-dokument med Aspose.PDF för .NET i C#. Perfekt för varumärkesbyggande och anpassning.
+
+### [Hur du lägger till bilder och text i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./adding-images-text-pdfs-aspose-pdf-dotnet/)
+Lär dig hur du lägger till bilder och text i PDF-filer med Aspose.PDF för .NET. Den här omfattande guiden täcker allt från installation till implementering, perfekt för att förbättra dina dokumentredigeringsfärdigheter.
+
+### [Hur du lägger till bilder i PDF-filer med Aspose.PDF .NET: En omfattande guide](./aspose-pdf-net-add-images-pdfs/)
+Lär dig hur du smidigt lägger till bilder i dina PDF-dokument med Aspose.PDF för .NET. Den här steg-för-steg-guiden täcker installation, implementering och praktiska tillämpningar.
+
+### [Hur du lägger till bilder i PDF-filer med Aspose.PDF för .NET: En komplett guide](./add-images-to-pdfs-using-aspose-pdf-net/)
+Lär dig hur du smidigt lägger till bilder i dina PDF-dokument med Aspose.PDF för .NET. Den här steg-för-steg-guiden täcker installation, implementering och praktiska tillämpningar.
+
+### [Så här lägger du till bilder i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./add-images-to-pdfs-aspose-pdf-net/)
+Lär dig hur du smidigt lägger till bilder i dina PDF-filer med Aspose.PDF för .NET. Den här guiden beskriver hur du lägger till bilder i befintliga PDF-filer och skapar nya från DICOM-filer.
+
+### [Så här lägger du till en bildrubrik till PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./add-image-header-pdf-aspose-dotnet/)
+Lär dig hur du lägger till bildrubriker i dina PDF-dokument med Aspose.PDF för .NET med den här omfattande steg-för-steg-guiden.
+
+### [Hur du lägger till en bildstämpel i PDF-rubriker med Aspose.PDF för .NET](./add-image-stamp-pdf-header-aspose-pdf/)
+Lär dig hur du lägger till bildstämplar i dina PDF-rubriker med Aspose.PDF för .NET, vilket förbättrar varumärkesbyggande och professionalism.
+
+
+### [Så här lägger du till en bildstämpel i en PDF med Aspose.PDF för .NET: En omfattande guide](./add-image-stamp-pdf-aspose-dotnet/)
+Lär dig hur du lägger till bildstämplar, till exempel logotyper, på dina PDF-filer med Aspose.PDF för .NET. Den här guiden behandlar installation, implementering och praktiska tillämpningar.
+
+### [Hur man konverterar PDF-sidor till PNG-bilder med Aspose.PDF för .NET](./convert-pdf-page-to-png-aspose-dotnet/)
+Lär dig hur du konverterar PDF-sidor till högkvalitativa PNG-bilder med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden med kodexempel och bästa praxis.
+
+### [Hur man skapar streckade linjer i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./create-dashed-lines-aspose-pdf-net/)
+Lär dig hur du förbättrar dina PDF-dokument genom att lägga till streckade linjer med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden för ett polerat och professionellt utseende.
+
+### [Hur man skapar taggade PDF-filer med bilder i .NET med hjälp av Aspose.PDF](./create-tagged-pdf-image-dotnet/)
+Lär dig hur du skapar tillgängliga taggade PDF-filer inbäddade med bilder med Aspose.PDF för .NET. Förbättra dokumenttillgänglighet och presentation för alla användare.
+
+### [Hur man skapar transparenta rektanglar i PDF-filer med Aspose.PDF för .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
+Lär dig hur du förbättrar dina PDF-dokument genom att skapa rektanglar med alfatransparens med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden.
+
+### [Lägg till transparens i PDF med Aspose PDF i C# – En steg‑för‑steg‑guide](./add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET i C#. Följ den här guiden för att skapa genomskinliga element.
+
+### [Lägg till transparens i PDF med Aspose PDF i C# – En steg‑för‑steg‑guide (ny version)](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
+Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET i C#. Följ den här guiden för att skapa genomskinliga element.
+
+
+### [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
+Lär dig hur du använder anpassade ExtGState‑inställningar för att kontrollera grafik‑ och transparenseffekter i PDF‑dokument med Aspose.PDF för .NET.
+
+
+
+### [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
+Lär dig hur du använder anpassade ExtGState‑inställningar för att kontrollera grafik‑ och transparenseffekter i PDF‑dokument med Aspose.PDF för .NET.
+
+
+### [Lägg till grafikstatus i PDF med Aspose.PDF i C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
+En guide för att hantera grafikstatus i PDF med Aspose.PDF i C#.
+
+### [Hur du tar bort bilder från PDF-filer med Aspose.PDF för .NET - Komplett guide](./delete-images-aspose-pdf-net/)
+Lär dig hur du effektivt tar bort bilder från PDF-filer med Aspose.PDF för .NET. Den här guiden beskriver installation, kodexempel och bästa praxis.
+
+### [Effektiv PDF-bildidentifiering med Aspose.PDF för .NET](./master-image-identification-aspose-pdf-net/)
+Lär dig hur du identifierar gråskale- och RGB-bilder i PDF-filer med Aspose.PDF för .NET. Den här handledningen täcker installation, bildextrahering och prestandatips.
+
+### [Konvertera effektivt bildströmmar till PDF-filer med Aspose.PDF för .NET](./convert-image-stream-to-pdf-aspose-dotnet/)
+Lär dig hur du konverterar bildströmmar till PDF-dokument av professionell kvalitet med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden för att förbättra dina dokumentarbetsflöden.
+
+### [Extrahera och konvertera PDF-regioner till bilder med Aspose.PDF](./extract-convert-pdf-regions-aspose-net/)
+En kodhandledning för Aspose.PDF Net
+
+### [Extrahera bildstämplar från PDF-filer med Aspose.PDF .NET](./extract-image-stamps-pdfs-aspose-pdf-net/)
+En kodhandledning för Aspose.PDF Net
+
+### [Extrahera bilder från PDF-signaturer med Aspose.PDF .NET: En omfattande guide](./extract-images-pdf-signatures-aspose-pdf-dotnet/)
+Lär dig hur du extraherar bilder inbäddade i PDF-signaturer med Aspose.PDF för .NET. Den här guiden ger steg-för-steg-instruktioner och praktiska tillämpningar.
+
+### [Extrahera bilder från PDF med Aspose.PDF för .NET](./extract-images-pdfs-aspose-pdf-net/)
+En kodhandledning för Aspose.PDF Net
+
+### [Snabb bildförminskning i PDF-filer med Aspose.PDF .NET: Optimera och komprimera bilder effektivt](./optimize-pdf-images-aspose-net-fast-compression/)
+Lär dig hur du krymper bilder i PDF-filer med Aspose.PDF för .NET, vilket minskar filstorleken samtidigt med kvaliteten bibehålls. Perfekt för snabbare inläsning och effektiv lagring.
+
+### [Hur du lägger till bildfot till PDF-filer med Aspose.PDF .NET i C#](./aspose-pdf-net-add-image-footers-pdfs/)
+Lär dig hur du lägger till bildfötter i dina PDF-dokument med Aspose.PDF för .NET i C#. Perfekt för varumärkesbyggande och anpassning.
+
+### [Hur du lägger till bilder och text i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./adding-images-text-pdfs-aspose-pdf-dotnet/)
+Lär dig hur du lägger till bilder och text i PDF-filer med Aspose.PDF för .NET. Den här omfattande guiden täcker allt från installation till implementering, perfekt för att förbättra dina dokumentredigeringsfärdigheter.
+
+### [Hur du lägger till bilder i PDF-filer med Aspose.PDF .NET: En omfattande guide](./aspose-pdf-net-add-images-pdfs/)
+Lär dig hur du smidigt lägger till bilder i dina PDF-dokument med Aspose.PDF för .NET. Den här steg-för-steg-guiden täcker installation, implementering och praktiska tillämpningar.
+
+### [Hur du lägger till bilder i PDF-filer med Aspose.PDF för .NET: En komplett guide](./add-images-to-pdfs-using-aspose-pdf-net/)
+Lär dig hur du smidigt lägger till bilder i dina PDF-dokument med Aspose.PDF för .NET. Den här steg-för-steg-guiden täcker installation, implementering och praktiska tillämpningar.
+
+### [Så här lägger du till bilder i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./add-images-to-pdfs-aspose-pdf-net/)
+Lär dig hur du smidigt lägger till bilder i dina PDF-filer med Aspose.PDF för .NET. Den här guiden beskriver hur du lägger till bilder i befintliga PDF-filer och skapar nya från DICOM-filer.
+
+### [Så här lägger du till en bildrubrik till PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./add-image-header-pdf-aspose-dotnet/)
+Lär dig hur du lägger till bildrubriker i dina PDF-dokument med Aspose.PDF för .NET med den här omfattande steg-för-steg-guiden.
+
+### [Hur du lägger till en bildstämpel i PDF-rubriker med Aspose.PDF för .NET](./add-image-stamp-pdf-header-aspose-pdf/)
+Lär dig hur du lägger till bildstämplar i dina PDF-rubriker med Aspose.PDF för .NET, vilket förbättrar varumärkesbyggande och professionalism.
+
+
+### [Så här lägger du till en bildstämpel i en PDF med Aspose.PDF för .NET: En omfattande guide](./add-image-stamp-pdf-aspose-dotnet/)
+Lär dig hur du lägger till bildstämplar, till exempel logotyper, på dina PDF-filer med Aspose.PDF för .NET. Den här guiden behandlar installation, implementering och praktiska tillämpningar.
+
+### [Hur man konverterar PDF-sidor till PNG-bilder med Aspose.PDF för .NET](./convert-pdf-page-to-png-aspose-dotnet/)
+Lär dig hur du konverterar PDF-sidor till högkvalitativa PNG-bilder med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden med kodexempel och bästa praxis.
+
+### [Hur man skapar streckade linjer i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./create-dashed-lines-aspose-pdf-net/)
+Lär dig hur du förbättrar dina PDF-dokument genom att lägga till streckade linjer med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden för ett polerat och professionellt utseende.
+
+### [Hur man skapar taggade PDF-filer med bilder i .NET med hjälp av Aspose.PDF](./create-tagged-pdf-image-dotnet/)
+Lär dig hur du skapar tillgängliga taggade PDF-filer inbäddade med bilder med Aspose.PDF för .NET. Förbättra dokumenttillgänglighet och presentation för alla användare.
+
+### [Hur man skapar transparenta rektanglar i PDF-filer med Aspose.PDF för .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
+Lär dig hur du förbättrar dina PDF-dokument genom att skapa rektanglar med alfatransparens med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden.
+
+### [Lägg till transparens i PDF med Aspose PDF i C# – En steg‑för‑steg‑guide](./add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET i C#. Följ den här guiden för att skapa genomskinliga element.
+
+### [Lägg till transparens i PDF med Aspose PDF i C# – En steg‑för‑steg‑guide (ny version)](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
+Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET i C#. Följ den här guiden för att skapa genomskinliga element.
+
+### [Effektiv PDF-bildidentifiering med Aspose.PDF för .NET](./master-image-identification-aspose-pdf-net/)
+Lär dig hur du identifierar gråskale- och RGB-bilder i PDF-filer med Aspose.PDF för .NET. Den här handledningen täcker installation, bildextrahering och prestandatips.
+
+### [Konvertera effektivt bildströmmar till PDF-filer med Aspose.PDF för .NET](./convert-image-stream-to-pdf-aspose-dotnet/)
+Lär dig hur du konverterar bildströmmar till PDF-dokument av professionell kvalitet med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden för att förbättra dina dokumentarbetsflöden.
+
+### [Extrahera och konvertera PDF-regioner till bilder med Aspose.PDF](./extract-convert-pdf-regions-aspose-net/)
+En kodhandledning för Aspose.PDF Net
+
+### [Extrahera bildstämplar från PDF-filer med Aspose.PDF .NET](./extract-image-stamps-pdfs-aspose-pdf-net/)
+En kodhandledning för Aspose.PDF Net
+
+### [Extrahera bilder från PDF-signaturer med Aspose.PDF .NET: En omfattande guide](./extract-images-pdf-signatures-aspose-pdf-dotnet/)
+Lär dig hur du extraherar bilder inbäddade i PDF-signaturer med Aspose.PDF för .NET. Den här guiden ger steg-för-steg-instruktioner och praktiska tillämpningar.
+
+### [Extrahera bilder från PDF med Aspose.PDF för .NET](./extract-images-pdfs-aspose-pdf-net/)
+En kodhandledning för Aspose.PDF Net
+
+### [Snabb bildförminskning i PDF-filer med Aspose.PDF .NET: Optimera och komprimera bilder effektivt](./optimize-pdf-images-aspose-net-fast-compression/)
+Lär dig hur du krymper bilder i PDF-filer med Aspose.PDF för .NET, vilket minskar filstorleken samtidigt med kvaliteten bibehålls. Perfekt för snabbare inläsning och effektiv lagring.
+
+### [Hur du lägger till bildfot till PDF-filer med Aspose.PDF .NET i C#](./aspose-pdf-net-add-image-footers-pdfs/)
+Lär dig hur du lägger till bildfötter i dina PDF-dokument med Aspose.PDF för .NET i C#. Perfekt för varumärkesbyggande och anpassning.
+
+### [Hur du lägger till bilder och text i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./adding-images-text-pdfs-aspose-pdf-dotnet/)
+Lär dig hur du lägger till bilder och text i PDF-filer med Aspose.PDF för .NET. Den här omfattande guiden täcker allt från installation till implementering, perfekt för att förbättra dina dokumentredigeringsfärdigheter.
+
+### [Hur du lägger till bilder i PDF-filer med Aspose.PDF .NET: En omfattande guide](./aspose-pdf-net-add-images-pdfs/)
+Lär dig hur du smidigt lägger till bilder i dina PDF-dokument med Aspose.PDF för .NET. Den här steg-för-steg-guiden täcker installation, implementering och praktiska tillämpningar.
+
+### [Hur du lägger till bilder i PDF-filer med Aspose.PDF för .NET: En komplett guide](./add-images-to-pdfs-using-aspose-pdf-net/)
+Lär dig hur du smidigt lägger till bilder i dina PDF-dokument med Aspose.PDF för .NET. Den här steg-för-steg-guiden täcker installation, implementering och praktiska tillämpningar.
+
+### [Så här lägger du till bilder i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./add-images-to-pdfs-aspose-pdf-net/)
+Lär dig hur du smidigt lägger till bilder i dina PDF-filer med Aspose.PDF för .NET. Den här guiden beskriver hur du lägger till bilder i befintliga PDF-filer och skapar nya från DICOM-filer.
+
+### [Så här lägger du till en bildrubrik till PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./add-image-header-pdf-aspose-dotnet/)
+Lär dig hur du lägger till bildrubriker i dina PDF-dokument med Aspose.PDF för .NET med den här omfattande steg-för-steg-guiden.
+
+### [Hur du lägger till en bildstämpel i PDF-rubriker med Aspose.PDF för .NET](./add-image-stamp-pdf-header-aspose-pdf/)
+Lär dig hur du lägger till bildstämplar i dina PDF-rubriker med Aspose.PDF för .NET, vilket förbättrar varumärkesbyggande och professionalism.
+
+
+### [Så här lägger du till en bildstämpel i en PDF med Aspose.PDF för .NET: En omfattande guide](./add-image-stamp-pdf-aspose-dotnet/)
+Lär dig hur du lägger till bildstämplar, till exempel logotyper, på dina PDF-filer med Aspose.PDF för .NET. Den här guiden behandlar installation, implementering och praktiska tillämpningar.
+
+### [Hur man konverterar PDF-sidor till PNG-bilder med Aspose.PDF för .NET](./convert-pdf-page-to-png-aspose-dotnet/)
+Lär dig hur du konverterar PDF-sidor till högkvalitativa PNG-bilder med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden med kodexempel och bästa praxis.
+
+### [Hur man skapar streckade linjer i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./create-dashed-lines-aspose-pdf-net/)
+Lär dig hur du förbättrar dina PDF-dokument genom att lägga till streckade linjer med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden för ett polerat och professionellt utseende.
+
+### [Hur man skapar taggade PDF-filer med bilder i .NET med hjälp av Aspose.PDF](./create-tagged-pdf-image-dotnet/)
+Lär dig hur du skapar tillgängliga taggade PDF-filer inbäddade med bilder med Aspose.PDF för .NET. Förbättra dokumenttillgänglighet och presentation för alla användare.
+
+### [Hur man skapar transparenta rektanglar i PDF-filer med Aspose.PDF för .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
+Lär dig hur du förbättrar dina PDF-dokument genom att skapa rektanglar med alfatransparens med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden.
+
+### [Lägg till transparens i PDF med Aspose PDF i C# – En steg‑för‑steg‑guide](./add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET i C#. Följ den här guiden för att skapa genomskinliga element.
+
+### [Lägg till transparens i PDF med Aspose PDF i C# – En steg‑för‑steg‑guide (ny version)](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
+Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET i C#. Följ den här guiden för att skapa genomskinliga element.
+
+### [Effektiv PDF-bildidentifiering med Aspose.PDF för .NET](./master-image-identification-aspose-pdf-net/)
+Lär dig hur du identifierar gråskale- och RGB-bilder i PDF-filer med Aspose.PDF för .NET. Den här handledningen täcker installation, bildextrahering och prestandatips.
+
+### [Konvertera effektivt bildströmmar till PDF-filer med Aspose.PDF för .NET](./convert-image-stream-to-pdf-aspose-dotnet/)
+Lär dig hur du konverterar bildströmmar till PDF-dokument av professionell kvalitet med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden för att förbättra dina dokumentarbetsflöden.
+
+### [Extrahera och konvertera PDF-regioner till bilder med Aspose.PDF](./extract-convert-pdf-regions-aspose-net/)
+En kodhandledning för Aspose.PDF Net
+
+### [Extrahera bildstämplar från PDF-filer med Aspose.PDF .NET](./extract-image-stamps-pdfs-aspose-pdf-net/)
+En kodhandledning för Aspose.PDF Net
+
+### [Extrahera bilder från PDF-signaturer med Aspose.PDF .NET: En omfattande guide](./extract-images-pdf-signatures-aspose-pdf-dotnet/)
+Lär dig hur du extraherar bilder inbäddade i PDF-signaturer med Aspose.PDF för .NET. Den här guiden ger steg-för-steg-instruktioner och praktiska tillämpningar.
+
+### [Extrahera bilder från PDF med Aspose.PDF för .NET](./extract-images-pdfs-aspose-pdf-net/)
+En kodhandledning för Aspose.PDF Net
+
+### [Snabb bildförminskning i PDF-filer med Aspose.PDF .NET: Optimera och komprimera bilder effektivt](./optimize-pdf-images-aspose-net-fast-compression/)
+Lär dig hur du krymper bilder i PDF-filer med Aspose.PDF för .NET, vilket minskar filstorleken samtidigt med kvaliteten bibehålls. Perfekt för snabbare inläsning och effektiv lagring.
+
+### [Hur du lägger till bildfot till PDF-filer med Aspose.PDF .NET i C#](./aspose-pdf-net-add-image-footers-pdfs/)
+Lär dig hur du lägger till bildfötter i dina PDF-dokument med Aspose.PDF för .NET i C#. Perfekt för varumärkesbyggande och anpassning.
+
+### [Hur du lägger till bilder och text i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./adding-images-text-pdfs-aspose-pdf-dotnet/)
+Lär dig hur du lägger till bilder och text i PDF-filer med Aspose.PDF för .NET. Den här omfattande guiden täcker allt från installation till implementering, perfekt för att förbättra dina dokumentredigeringsfärdigheter.
+
+### [Hur du lägger till bilder i PDF-filer med Aspose.PDF .NET: En omfattande guide](./aspose-pdf-net-add-images-pdfs/)
+Lär dig hur du smidigt lägger till bilder i dina PDF-dokument med Aspose.PDF för .NET. Den här steg-för-steg-guiden täcker installation, implementering och praktiska tillämpningar.
+
+### [Hur du lägger till bilder i PDF-filer med Aspose.PDF för .NET: En komplett guide](./add-images-to-pdfs-using-aspose-pdf-net/)
+Lär dig hur du smidigt lägger till bilder i dina PDF-dokument med Aspose.PDF för .NET. Den här steg-för-steg-guiden täcker installation, implementering och praktiska tillämpningar.
+
+### [Så här lägger du till bilder i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./add-images-to-pdfs-aspose-pdf-net/)
+Lär dig hur du smidigt lägger till bilder i dina PDF-filer med Aspose.PDF för .NET. Den här guiden beskriver hur du lägger till bilder i befintliga PDF-filer och skapar nya från DICOM-filer.
+
+### [Så här lägger du till en bildrubrik till PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./add-image-header-pdf-aspose-dotnet/)
+Lär dig hur du lägger till bildrubriker i dina PDF-dokument med Aspose.PDF för .NET med den här omfattande steg-för-steg-guiden.
+
+### [Hur du lägger till en bildstämpel i PDF-rubriker med Aspose.PDF för .NET](./add-image-stamp-pdf-header-aspose-pdf/)
+Lär dig hur du lägger till bildstämplar i dina PDF-rubriker med Aspose.PDF för .NET, vilket förbättrar varumärkesbyggande och professionalism.
+
+
+### [Så här lägger du till en bildstämpel i en PDF med Aspose.PDF för .NET: En omfattande guide](./add-image-stamp-pdf-aspose-dotnet/)
+Lär dig hur du lägger till bildstämplar, till exempel logotyper, på dina PDF-filer med Aspose.PDF för .NET. Den här guiden behandlar installation, implementering och praktiska tillämpningar.
+
+### [Hur man konverterar PDF-sidor till PNG-bilder med Aspose.PDF för .NET](./convert-pdf-page-to-png-aspose-dotnet/)
+Lär dig hur du konverterar PDF-sidor till högkvalitativa PNG-bilder med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden med kodexempel och bästa praxis.
+
+### [Hur man skapar streckade linjer i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide](./create-dashed-lines-aspose-pdf-net/)
+Lär dig hur du förbättrar dina PDF-dokument genom att lägga till streckade linjer med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden för ett polerat och professionellt utseende.
+
+### [Hur man skapar taggade PDF-filer med bilder i .NET med hjälp av Aspose.PDF](./create-tagged-pdf-image-dotnet/)
+Lär dig hur du skapar tillgängliga taggade PDF-filer inbäddade med bilder med Aspose.PDF för .NET. Förbättra dokumenttillgänglighet och presentation för alla användare.
+
+### [Hur man skapar transparenta rektanglar i PDF-filer med Aspose.PDF för .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
+Lär dig hur du förbättrar dina PDF-dokument genom att skapa rektanglar med alfatransparens med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden.
+
+### [Lägg till transparens i PDF med Aspose PDF i C# – En steg‑för‑steg‑guide](./add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET i C#. Följ den här guiden för att skapa genomskinliga element.
+
+### [Lägg till transparens i PDF med Aspose PDF i C# – En steg‑för‑steg‑guide (ny version)](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
+Lär dig hur du lägger till transparens i PDF-dokument med Aspose PDF för .NET i C#. Följ den här guiden för att skapa genomskinliga element.
 
 ### [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Lär dig hur du använder anpassade ExtGState‑inställningar för att kontrollera grafik‑ och transparenseffekter i PDF‑dokument med Aspose.PDF för .NET.

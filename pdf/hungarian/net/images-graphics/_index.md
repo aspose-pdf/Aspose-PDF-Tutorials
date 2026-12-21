@@ -41,7 +41,6 @@ Ismerje meg, hogyan hozhat létre és helyezhet el téglalapokat PDF dokumentumo
 ### [Hogyan rajzoljunk téglalapot PDF-ben C#‑ban – Lépésről lépésre útmutató](./how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/)
 Tanuld meg, hogyan rajzolj téglalapokat PDF dokumentumokba C#‑ban az Aspose.PDF for .NET segítségével.
 
-
 ### [Hogyan adjunk hozzá téglalapot PDF-hez C#-ban az Aspose.Pdf használatával](./how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/)
 Tanuld meg, hogyan hozhatsz létre téglalapokat PDF dokumentumokban C#-ban az Aspose.Pdf segítségével.
 
@@ -56,6 +55,9 @@ Tanulja meg, hogyan hozhat létre vizuálisan vonzó PDF dokumentumokat bekezdé
 
 ### [Átlátszó alakzatok rajzolása PDF fájlokban az Aspose.PDF .NET segítségével](./draw-transparent-shapes-aspose-pdf-net/)
 Kód oktatóanyag az Aspose.PDF Nethez
+
+### [Téglalap rajzolása PDF-re és átlátszóság hozzáadása – teljes útmutató](./draw-rectangle-on-pdf-and-add-transparency-complete-guide/)
+Tanulja meg, hogyan rajzoljon téglalapot PDF-re, és adjon hozzá átlátszóságot a részletes C# útmutatóban.
 
 ### [Alakzat hozzáadása PDF-hez Aspose.PDF használatával C#-ban – Lépésről lépésre útmutató](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Tanuld meg, hogyan adhatsz hozzá alakzatot PDF dokumentumokhoz Aspose.PDF for .NET segítségével C#-ban.
@@ -95,7 +97,7 @@ Tanuld meg, hogyan kinyerhetsz hatékonyan képeket PDF fájlokból az Aspose.PD
 Tanulja meg, hogyan kinyerhet képeket PDF dokumentumokból az Aspose.PDF for .NET segítségével ebből az átfogó útmutatóból. Tökéletes azoknak a fejlesztőknek, akik szeretnék bővíteni a dokumentumfeldolgozási képességeiket.
 
 ### [Hogyan lehet képeket kinyerni egy PDF adott oldalairól az Aspose.PDF for .NET használatával](./extract-images-pdfs-specific-pages-aspose-dotnet/)
-Ismerje meg, hogyan kinyerhet hatékonyan képeket adott oldalakról egy PDF-ben az Aspose.PDF for .NET segítségével. Ez az útmutató a beállítással, a megvalósítással és a teljesítménnyel kapcsolatos tippeket tartalmazza.
+Ismerje meg, hogyan kinyerhet hatékonyan képeket adott oldalakról egy PDF-ben az Aspose.PDF for .NET segítségével. Ez az útmutató a beállítással, a megvalósítással és a teljesítménnyel kapcsolatos tippeket tartalmaz.
 
 ### [PDF oldalinformációk kinyerése és képek renderelése az Aspose.PDF for .NET segítségével (2023-as útmutató)](./extract-pdf-info-render-images-aspose-dotnet/)
 Ismerje meg, hogyan lehet oldalméreteket kinyerni és képeket renderelni PDF-ekből a Aspose.PDF for .NET használatával. Ez az útmutató a beállítást, a megvalósítást és a gyakorlati alkalmazásokat ismerteti.

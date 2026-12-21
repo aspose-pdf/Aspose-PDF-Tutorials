@@ -44,6 +44,7 @@ Aspose.PDFs handledningar "Programmering med text" för .NET erbjuder ett omfatt
 | [Hur man skapar OpenAI-klient och genererar en PDF‑sammanfattning i C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/) | Lär dig skapa en OpenAI‑klient och generera en PDF‑sammanfattning med Aspose.PDF för .NET i C#. |
 | [Hur man skapar OpenAI-klient och sammanfattar PDF med AI](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | Lär dig skapa en OpenAI-klient och sammanfatta en PDF med AI i C# med Aspose.PDF. |
 | [Hur man genererar sammanfattning från en PDF med Aspose.Pdf.AI](./how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/) | Lär dig skapa en PDF‑sammanfattning med Aspose.Pdf.AI i .NET. |
+| [Hur man sammanfattar PDF med Aspose.Pdf.AI och OpenAI – steg‑för‑steg‑guide](./how-to-summarize-pdf-with-aspose-pdf-ai-and-openai-step-by-s/) | Lär dig att sammanfatta PDF-dokument med Aspose.Pdf.AI och OpenAI i en detaljerad steg‑för‑steg‑guide. |
 | [Dolt textblock i PDF-fil](./hidden-text-block/) | Skapa interaktiva PDF-filer med dolda textblock med Aspose.PDF för .NET. Den här handledningen ger en steg-för-steg-guide för att förbättra dina dokument. |
 | [Markera tecken i PDF-fil](./highlight-character-in-pdf/) | Lär dig att markera tecken i en PDF med Aspose.PDF för .NET i den här omfattande steg-för-steg-guiden. |
 | [Flerkolumnsstycken i PDF-fil](./multicolumn-paragraphs/) | Lär dig hur du skapar och hanterar flerkolumnsstycken i PDF-filer med Aspose.PDF för .NET med vår steg-för-steg-guide. |

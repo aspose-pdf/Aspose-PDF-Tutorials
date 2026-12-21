@@ -78,6 +78,7 @@
 | [كيفية إضافة نص إلى PDF باستخدام Aspose.PDF في C#](./how-to-add-text-pdf-with-aspose-pdf-in-c/) | تعلم كيفية إضافة نص إلى ملفات PDF باستخدام Aspose.PDF في C# خطوة بخطوة. |
 | [كيفية إنشاء عميل OpenAI وتوليد ملخص PDF باستخدام C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/) | تعلم كيفية إنشاء عميل OpenAI وتوليد ملخص لمستند PDF باستخدام C# خطوة بخطوة. |
 | [كيفية إنشاء عميل OpenAI وتلخيص PDF باستخدام الذكاء الاصطناعي](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | تعلم كيفية إنشاء عميل OpenAI وتلخيص ملف PDF باستخدام الذكاء الاصطناعي في C#. دليل خطوة بخطوة. |
+| [كيفية تلخيص PDF باستخدام Aspose.Pdf.AI و OpenAI – دليل خطوة بخطوة](./how-to-summarize-pdf-with-aspose-pdf-ai-and-openai-step-by-s/) | تعلم كيفية تلخيص ملفات PDF باستخدام Aspose.Pdf.AI و OpenAI خطوة بخطوة. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

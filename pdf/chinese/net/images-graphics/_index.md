@@ -45,9 +45,8 @@
 
 
 ### [使用 Aspose.PDF for .NET 向 PDF 添加矩形：完整编程指南](./add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/)
+### [在 PDF 上绘制矩形并添加透明度 – 完整指南](./draw-rectangle-on-pdf-and-add-transparency-complete-guide/)
 ### [如何使用 Aspose.PDF for .NET 在 C# 中向 PDF 添加矩形](./how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/)
-学习使用 Aspose.PDF for .NET 在 C# 中向 PDF 文档添加矩形的步骤。
-
 
 ### [使用 .NET 中的 Aspose.PDF 创建自定义 PDF 图章](./create-custom-pdf-stamps-aspose-pdf-net/)
 Aspose.PDF Net 代码教程

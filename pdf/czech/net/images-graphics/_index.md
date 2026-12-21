@@ -113,7 +113,8 @@ Naučte se, jak vytvářet přístupné tagované PDF soubory s vloženými obr�
 ### [Jak vytvořit průhledné obdélníky v PDF pomocí Aspose.PDF pro .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Naučte se, jak vylepšit své PDF dokumenty vytvořením obdélníků s alfa průhledností pomocí Aspose.PDF pro .NET. Postupujte podle tohoto podrobného návodu.
 
-
+### [Kreslení obdélníku v PDF a přidání průhlednosti – kompletní průvodce](./draw-rectangle-on-pdf-and-add-transparency-complete-guide/)
+Naučte se, jak pomocí Aspose.PDF pro .NET nakreslit obdélník a aplikovat průhlednost v PDF dokumentech v tomto kompletním průvodci.
 
 ### [Jak odstranit obrázky ze souborů PDF pomocí Aspose.PDF pro .NET - Kompletní průvodce](./delete-images-aspose-pdf-net/)
 Naučte se, jak efektivně mazat obrázky ze souborů PDF pomocí Aspose.PDF pro .NET. Tato příručka se zabývá nastavením, příklady kódu a osvědčenými postupy.

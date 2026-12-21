@@ -58,6 +58,9 @@ Aspose.PDF for .NET을 사용해 PDF에 투명 효과를 적용하는 방법을 
 ### [C#에서 Aspose.PDF를 사용하여 PDF에 도형 추가하기 – 단계별 가이드](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 C#에서 Aspose.PDF를 사용하여 PDF에 도형을 추가하는 방법을 단계별로 안내합니다.
 
+### [Aspose.PDF for .NET을 사용하여 PDF에 사각형을 그리고 투명도 추가 – 완전 가이드](./draw-rectangle-on-pdf-and-add-transparency-complete-guide/)
+Aspose.PDF Net에 대한 코드 튜토리얼
+
 ### [.NET용 Aspose.PDF를 사용한 효율적인 PDF 이미지 식별](./master-image-identification-aspose-pdf-net/)
 Aspose.PDF for .NET을 사용하여 PDF에서 회색조 및 RGB 이미지를 식별하는 방법을 알아보세요. 이 튜토리얼에서는 설치, 이미지 추출 및 성능 향상 팁을 다룹니다.
 

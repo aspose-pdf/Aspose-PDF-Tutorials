@@ -32,6 +32,9 @@ pdf.Save("encrypted.pdf");
 ```
 
 ## Tutorials
+### [How to read signatures from a PDF using Aspose.PDF in C#](./how-to-read-signatures-from-a-pdf-using-aspose-pdf-in-c/)
+
+
 ### [Validate PDF signature in C# – complete Aspose.Pdf guide](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/)
 
 

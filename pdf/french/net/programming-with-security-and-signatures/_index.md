@@ -50,7 +50,7 @@ Ce tutoriel vous offre un aperçu détaillé des méthodes et techniques permett
 | [Comment vérifier les signatures PDF en C# – Guide complet](./how-to-verify-pdf-signatures-in-c-full-guide/) | Apprenez à vérifier les signatures numériques des PDF en C# avec Aspose.PDF pour .NET, étape par étape. |
 | [Tutoriel de signature PDF – Vérifier et valider les signatures PDF en C#](./pdf-signature-tutorial-verify-and-validate-pdf-signatures-in/) | Apprenez à vérifier et valider les signatures numériques des PDF en C# avec Aspose.PDF, étape par étape. |
 | [Comment lire les signatures dans un PDF – Guide complet C#](./how-to-read-signatures-in-a-pdf-complete-c-guide/) | Apprenez à lire les signatures numériques d’un PDF avec Aspose.PDF pour .NET en C#, étape par étape. |
-| [Comment vérifier la signature PDF en C# – Guide complet](./how-to-verify-pdf-signature-in-c-complete-guide/) | Apprenez à vérifier les signatures PDF en C# avec Aspose.PDF pour .NET, guide complet étape par étape. |
+| [Comment vérifier la signature PDF en C# – Guide complet](./how-to-verify-pdf-signature-in-c-complete-guide/) | Apprenez à vérifier les signatures numériques des PDF en C# avec Aspose.PDF pour .NET, guide complet étape par étape. |
 | [Comment réparer les fichiers PDF – Guide complet C# avec Aspose.Pdf](./how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/) | Apprenez à réparer les fichiers PDF corrompus avec Aspose.PDF pour .NET en suivant ce guide complet étape par étape en C#. |  
 | [Valider la signature PDF en C# – Guide complet](./validate-pdf-signature-in-c-complete-guide/) | Apprenez à valider les signatures PDF en C# avec Aspose.PDF, étape par étape, pour garantir l'authenticité des documents. |
 | [Vérifier les signatures PDF avec Aspose.Pdf – Guide complet](./check-pdf-signatures-with-aspose-pdf-complete-guide/) | Apprenez à vérifier et analyser les signatures numériques des PDF avec Aspose.PDF pour .NET, étape par étape. |
@@ -74,7 +74,7 @@ Ce tutoriel vous offre un aperçu détaillé des méthodes et techniques permett
 | [Vérifier la signature PDF en C# – Guide étape par étape](./verify-pdf-signature-in-c-step-by-step-guide/) | Apprenez à vérifier les signatures PDF en C# avec Aspose.PDF pour .NET. Guide complet étape par étape. |
 | [Vérifier la signature PDF avec Aspose.Pdf – Guide étape par étape](./verify-pdf-signature-with-aspose-pdf-step-by-step-guide/) | Apprenez à vérifier la signature d'un PDF avec Aspose.PDF pour .NET. Guide étape par étape pour assurer l'authenticité du document. |  
 | [Comment vérifier un PDF – Guide complet C# pour les signatures numériques](./how-to-verify-pdf-complete-c-guide-for-digital-signatures/) | Apprenez à vérifier les signatures numériques d'un PDF avec Aspose.PDF pour .NET en suivant ce guide complet en C#. |
-
+| [Comment lire les signatures d'un PDF en C# avec Aspose.PDF](./how-to-read-signatures-from-a-pdf-using-aspose-pdf-in-c/) | Apprenez à extraire et lire les signatures numériques d'un PDF avec Aspose.PDF en C#. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

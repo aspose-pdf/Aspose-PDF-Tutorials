@@ -72,10 +72,9 @@
 | [ใช้สคริปต์ Latex ในไฟล์ PDF](./use-latex-script/) | เรียนรู้วิธีใช้สคริปต์ Latex เพื่อเพิ่มนิพจน์ทางคณิตศาสตร์หรือสูตรในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET |  
 | [เพิ่มหมายเลข Bates ลงใน PDF – การกำหนดหมายเลข Bates](./add-bates-numbers-to-pdf-bates-numbering-pdf/) | เรียนรู้วิธีเพิ่มหมายเลข Bates ลงในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET ด้วยคำแนะนำทีละขั้นตอนและตัวอย่างโค้ด |  
 | [วิธีสร้างสรุป PDF ด้วย Aspose.Pdf.AI ใน C#](./how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/) | เรียนรู้วิธีใช้ Aspose.Pdf.AI เพื่อสร้างไฟล์สรุป PDF จากเอกสารหลายไฟล์ด้วย C# อย่างง่ายดาย -  
-| [วิธีสร้างสรุปจากไฟล์ PDF ด้วย Aspose.Pdf.AI](./how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/) | เรียนรู้วิธีสร้างสรุปจากไฟล์ PDF ด้วย Aspose.Pdf.AI อย่างง่ายดายในบทช่วยสอนขั้นตอนเดียว -  
-| [เพิ่มหมายเลข Bates ลงใน PDF โดยใช้ Aspose.PDF ใน C#](./add-bates-numbering-to-pdf-using-aspose-pdf-in-c/) | เรียนรู้วิธีเพิ่มหมายเลข Bates ลงในไฟล์ PDF ด้วย C# และ Aspose.PDF สำหรับ .NET |
-| [วิธีเพิ่มข้อความใน PDF ด้วย Aspose.PDF ใน C#](./how-to-add-text-pdf-with-aspose-pdf-in-c/) | เรียนรู้วิธีเพิ่มข้อความลงในไฟล์ PDF ด้วย Aspose.PDF ใน C# |
+| [วิธีสร้างสรุปจากไฟล์ PDFด้วย Aspose.Pdf.AI](./how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/) | เรียนรู้วิธีสร้างสรุปจากไฟล์ PDF ด้วย Aspose.Pdf.AI อย่างง่ายดายในบทช่วยสอนขั้นตอนเดียว -  
 | [วิธีสร้างไคลเอนต์ OpenAI และสรุป PDF ด้วย AI](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | เรียนรู้วิธีสร้างไคลเอนต์ OpenAI และสรุปเนื้อหา PDF ด้วย AI โดยใช้ Aspose.PDF สำหรับ .NET |
+- [วิธีสรุป PDF ด้วย Aspose.Pdf.AI และ OpenAI – คู่มือขั้นตอนโดยละเอียด](./how-to-summarize-pdf-with-aspose-pdf-ai-and-openai-step-by-s/) | เรียนรู้วิธีสรุปไฟล์ PDF ด้วย Aspose.Pdf.AI และ OpenAI อย่างละเอียดในขั้นตอนต่อขั้นตอน
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -79,6 +79,7 @@ tutorial "Programmazione con il testo" di Aspose.PDF per .NET offrono una gamma 
 | [Come creare un client OpenAI e generare un riepilogo PDF in C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/) | Scopri come configurare il client OpenAI e generare un riepilogo PDF usando Aspose.PDF per .NET con C#. |
 | [Come creare un client OpenAI e riassumere PDF con IA](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | Scopri come configurare un client OpenAI e generare un riepilogo di un PDF usando l'IA con Aspose.PDF per .NET. |
 | [Come creare un client OpenAI e generare un riepilogo PDF in C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/) | Scopri come configurare il client OpenAI e generare un riepilogo PDF usando Aspose.PDF per .NET con C#. |
+| [Come riassumere PDF con Aspose.Pdf.AI e OpenAI – guida passo‑passo](./how-to-summarize-pdf-with-aspose-pdf-ai-and-openai-step-by-s/) | Scopri come riassumere un PDF usando Aspose.Pdf.AI e OpenAI con una guida dettagliata passo‑passo. |
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

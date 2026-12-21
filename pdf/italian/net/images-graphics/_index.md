@@ -59,7 +59,8 @@ Scopri come applicare effetti di trasparenza ai PDF usando Aspose.PDF per .NET c
 ### [Come aggiungere trasparenza a PDF utilizzando Aspose.PDF in C#](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 Scopri come applicare effetti di trasparenza ai PDF con Aspose.PDF per .NET usando C#.
 
-
+### [Disegnare un rettangolo su PDF e aggiungere trasparenza – guida completa](./draw-rectangle-on-pdf-and-add-transparency-complete-guide/)
+Scopri come disegnare un rettangolo su PDF e applicare la trasparenza con Aspose.PDF per .NET in una guida completa passo passo.
 
 ### [Come aggiungere una forma a PDF con Aspose.PDF in C# – Guida passo passo](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Scopri come inserire forme personalizzate nei PDF usando Aspose.PDF per .NET con esempi di codice C# passo passo.

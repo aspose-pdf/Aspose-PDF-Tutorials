@@ -61,7 +61,7 @@ Das Tutorial gibt Ihnen einen detaillierten Überblick über Methoden und Techni
 | [PDF-Signaturen in C# abrufen – Vollständiger Programmierleitfaden](./retrieve-pdf-signatures-in-c-complete-programming-guide/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDF‑Signaturen in C# auslesen und verarbeiten – umfassender Leitfaden. |
 | [Wie man PDF‑Digitale Signatur in C# prüft – Vollständiger Leitfaden](./how-to-check-pdf-digital-signature-in-c-complete-guide/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET digitale Signaturen in PDF-Dateien in C# prüfen und validieren. |  
 | [Wie man Signaturen aus einer PDF in C# extrahiert – Schritt‑für‑Schritt‑Anleitung](./how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET digitale Signaturen aus PDF‑Dateien in C# extrahieren. |
-| [Eingebettete Signaturen in PDF mit C# – Vollständige Anleitung](./get-embedded-signatures-pdf-in-c-complete-guide/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET eingebettete Signaturen aus PDF-Dateien in C# auslesen und verarbeiten. |
+| [Eingebettete Signaturen in PDF mit C# – Vollständige Anleitung](./get-embedded-signatures-pdf-in-c-complete-guide/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET eingebettete Signaturen aus PDF‑Dateien in C# auslesen und verarbeiten. |
 | [PDF-Signatur in C# mit Aspose.PDF überprüfen – vollständiger Leitfaden](./verify-pdf-signature-in-c-with-aspose-pdf-complete-guide/) | Erfahren Sie, wie Sie PDF-Signaturen in C# mit Aspose.PDF vollständig prüfen. |
 | [Signaturoptionen in C# erstellen – vollständiger Leitfaden zum digitalen Signieren](./create-signature-options-in-c-full-guide-to-digital-signing/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET umfassende Signaturoptionen in C# implementieren und digitale Signaturen erstellen. |
 | [Wie man PDF‑Signaturen in C# überprüft und Manipulation erkennt](./how-to-verify-pdf-signatures-and-detect-tampering-in-c/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDF‑Signaturen prüfen und Manipulationen erkennen. |
@@ -81,6 +81,8 @@ Das Tutorial gibt Ihnen einen detaillierten Überblick über Methoden und Techni
 | [PDF‑Signatur mit Aspose.Pdf überprüfen – Schritt‑für‑Schritt‑Anleitung](./verify-pdf-signature-with-aspose-pdf-step-by-step-guide/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET die Signatur einer PDF‑Datei überprüfen. |
 | [Wie man PDF überprüft – Vollständiger C#‑Leitfaden für digitale Signaturen](./how-to-verify-pdf-complete-c-guide-for-digital-signatures/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDF‑Dateien vollständig prüfen und digitale Signaturen validieren – Schritt‑für‑Schritt‑Anleitung. |
 | [PDF‑Signatur in C# validieren – vollständiger Aspose.Pdf Leitfaden](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDF‑Signaturen in C# vollständig prüfen und validieren. |
+| [Wie man PDF‑Signaturen in C# ausliest – Vollständiger C#‑Leitfaden](./how-to-read-signatures-in-a-pdf-complete-c-guide/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET Signaturen in PDFs auslesen – vollständige Schritt‑für‑Schritt‑Anleitung in C#. |
+| [Wie man Signaturen aus einer PDF‑Datei mit Aspose.PDF in C# liest](./how-to-read-signatures-from-a-pdf-using-aspose-pdf-in-c/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET Signaturen aus PDF‑Dateien in C# auslesen. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

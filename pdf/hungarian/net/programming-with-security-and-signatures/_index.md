@@ -42,7 +42,7 @@ Az oktatóanyag részletes áttekintést nyújt a PDF-fájlok titkosságának é
 | [Aláírás intelligens kártyával az aláírásmező használatával](./sign-with-smart-card-using-signature-field/) | Ismerje meg, hogyan írhat alá biztonságosan PDF-fájlokat intelligens kártya használatával az Aspose.PDF for .NET segítségével. Kövesse lépésről lépésre szóló útmutatónkat az egyszerű megvalósítás érdekében. |  
 | [PDF aláírások ellenőrzése C#-ban – Hogyan olvassuk be az aláírt PDF fájlokat](./check-pdf-signatures-in-c-how-to-read-signed-pdf-files/) | Ismerje meg, hogyan ellenőrizheti és olvashatja a PDF dokumentumok digitális aláírásait C#-ban az Aspose.PDF for .NET segítségével. |
 | [PDF ellenőrzése aláírásokért – Hogyan listázzuk az aláírásokat C#-ban az Aspose.PDF használatával](./check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/) | Ismerje meg, hogyan listáhatja a PDF aláírásait C#-ban az Aspose.PDF for .NET segítségével. |
-| [PDF aláírás ellenőrzése C#-ban – Teljes Aspose útmutató](./how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/) | Ismerje meg, hogyan ellenőrizze a PDF aláírásokat C#-ban az Aspose.PDF for .NET segítségével, lépésről lépésre útmutató. |
+| [PDF aláírás ellenőrzése C#-ban – Teljes Aspose útmutató](./how-to-verify-signature-in-pdf-using-c-complete-aspose-pdf-guide/) | Ismerje meg, hogyan ellenőrizze a PDF aláírásokat C#-ban az Aspose.PDF for .NET segítségével, lépésről lépésre útmutató. |
 | [PDF aláírások ellenőrzése C#-ban – Gyors útmutató a digitális aláírások ellenőrzéséhez](./check-pdf-signatures-in-c-quick-guide-to-verify-digital-sign/) | Gyors útmutató a PDF digitális aláírásainak C#-ban történő ellenőrzéséhez az Aspose.PDF for .NET használatával. |
 | [PDF aláírás ellenőrzése C#-ban – Teljes útmutató](./how-to-verify-pdf-signature-in-c-complete-guide/) | Ismerje meg, hogyan ellenőrizheti a PDF aláírásokat C#-ban az Aspose.PDF for .NET segítségével, lépésről lépésre útmutató. |
 | [PDF aláírás érvényességének ellenőrzése Aspose.PDF segítségével – Teljes C# útmutató](./check-pdf-signature-validity-with-aspose-pdf-complete-c-guid/) | Ismerje meg, hogyan ellenőrizheti a PDF aláírások érvényességét C#-ban az Aspose.PDF használatával. |
@@ -66,14 +66,11 @@ Az oktatóanyag részletes áttekintést nyújt a PDF-fájlok titkosságának é
 | [Beágyazott aláírások lekérése PDF-ben C#-ban – Teljes útmutató](./get-embedded-signatures-pdf-in-c-complete-guide/) | Ismerje meg, hogyan kérheti le a beágyazott aláírásokat PDF-fájlokból C#-ban az Aspose.PDF for .NET segítségével. |
 | [PDF aláírás ellenőrzése C#-ban – teljes útmutató](./verify-pdf-signature-in-c-with-aspose-pdf-complete-guide/) | Ismerje meg, hogyan ellenőrizheti a PDF aláírásokat C#-ban az Aspose.PDF használatával, részletes lépésről-lépésre útmutató. |
 | [Aláírási beállítások létrehozása C#-ban – teljes útmutató a digitális aláíráshoz](./create-signature-options-in-c-full-guide-to-digital-signing/) | Ismerje meg, hogyan hozhat létre aláírási beállításokat C#-ban a digitális aláíráshoz. |
-
 | [Hogyan ellenőrizze a PDF aláírásokat és észlelje a manipulációt C#-ban](./how-to-verify-pdf-signatures-and-detect-tampering-in-c/) | Ismerje meg, hogyan ellenőrizheti a PDF aláírásokat és észlelheti a manipulációt C#-ban az Aspose.PDF for .NET segítségével. |
 | [Aláírt PDF mentése egyedi digitális aláírással C#-ban](./save-signed-pdf-with-a-custom-digital-signature-in-c/) | Mentse el az aláírt PDF-et egyedi digitális aláírással C#-ban. |
 | [PDF aláírások ellenőrzése tanúsítványhatósággal C#-ban](./how-to-validate-pdf-signatures-with-a-certificate-authority/) | Ismerje meg, hogyan ellenőrizheti a PDF aláírásokat tanúsítványhatóság segítségével C#-ban az Aspose.PDF for .NET használatával. |
 | [PDF aláírások ellenőrzése Aspose.PDF használatával C#-ban](./how-to-validate-pdf-signatures-using-aspose-pdf-in-c/) | Ismerje meg, hogyan ellenőrizheti a PDF aláírásokat az Aspose.PDF for .NET segítségével C#-ban. |
-
 | [Aláírt PDF megnyitása – Digitális aláírások olvasása](./open-signed-pdf-how-to-read-its-digital-signatures/) | Ismerje meg, hogyan nyithat meg aláírt PDF fájlokat és olvashatja ki digitális aláírásaikat az Aspose.PDF for .NET segítségével. |  
-
 | [PDF aláírás ellenőrzése az Aspose.Pdf segítségével – Lépésről lépésre útmutató](./verify-pdf-signature-with-aspose-pdf-step-by-step-guide/) | Ismerje meg, hogyan ellenőrizheti a PDF aláírások hitelességét az Aspose.PDF for .NET használatával, részletes lépésről lépésről útmutató. |  
 | [Aláírások ellenőrzése PDF-ben az Aspose segítségével – C# oktatóanyag](./how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/) | Ismerje meg, hogyan ellenőrizheti a PDF aláírásokat az Aspose.PDF for .NET segítségével. Lépésről lépésre útmutató C# fejlesztőknek. |  
 | [PDF aláírás ellenőrzése C#-ban – Teljes programozási útmutató](./verify-pdf-signature-in-c-complete-programming-guide/) | Ismerje meg, hogyan ellenőrizheti a PDF aláírásokat C#-ban az Aspose.PDF for .NET segítségével, lépésről lépésre útmutató. |
@@ -85,7 +82,7 @@ Az oktatóanyag részletes áttekintést nyújt a PDF-fájlok titkosságának é
 | [Aláírt PDF létrehozása C#‑ban – Lépésről‑lépésre útmutató](./create-signed-pdf-in-c-step-by-step-guide/) | Ismerje meg, hogyan hozhat létre aláírt PDF-fájlokat C#‑ban az Aspose.PDF for .NET segítségével. Lépésről‑lépésre útmutató. |  
 | [PDF aláírás ellenőrzése C#‑ban – Lépésről‑lépésre útmutató](./verify-pdf-signature-in-c-step-by-step-guide/) | Ismerje meg, hogyan ellenőrizheti a PDF-dokumentumok digitális aláírását C#‑ban az Aspose.PDF for .NET segítségével. |  
 | [PDF ellenőrzése – Teljes C# útmutató digitális aláírásokhoz](./how-to-verify-pdf-complete-c-guide-for-digital-signatures/) | Ismerje meg, hogyan ellenőrizheti a PDF aláírások hitelességét C#-ban, részletes, lépésről‑lépésre útmutató. |  
-
+| [PDF aláírások olvasása C#-ban az Aspose.PDF használatával](./how-to-read-signatures-from-a-pdf-using-aspose-pdf-in-c/) | Ismerje meg, hogyan olvashatja ki a PDF aláírásait C#-ban az Aspose.PDF segítségével. |
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
