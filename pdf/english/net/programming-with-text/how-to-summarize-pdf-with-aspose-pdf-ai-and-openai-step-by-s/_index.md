@@ -18,13 +18,13 @@ og_description: How to summarize PDF using Aspose.Pdf.AI and OpenAI. Follow this
   to generate a concise PDF summary, retrieve plain‑text output, and save the result
   as a new PDF.
 og_image_alt: Diagram showing PDF summarization flow with Aspose.Pdf.AI and OpenAI
-og_title: How to summarize PDF with Aspose.Pdf.AI and OpenAI – full code example
+og_title: How to generate a concise PDF summary with AI – full code example
 schemas:
 - author: Aspose
   dateModified: '2026-12-20'
   description: How to summarize PDF using Aspose.Pdf.AI and OpenAI – a complete, runnable
     example that generates a concise summary quickly.
-  headline: How to summarize PDF with Aspose.Pdf.AI and OpenAI – step‑by‑step guide
+  headline: How to generate a concise PDF summary with AI – step‑by‑step guide
   type: TechArticle
 tags:
 - Aspose.Pdf.AI
@@ -32,7 +32,7 @@ tags:
 - PDF processing
 - C#
 - .NET
-title: How to summarize PDF with Aspose.Pdf.AI and OpenAI – step‑by‑step guide
+title: How to generate a concise PDF summary with AI – step‑by‑step guide
 url: /net/programming-with-text/how-to-summarize-pdf-with-aspose-pdf-ai-and-openai-step-by-s/
 ---
 
@@ -40,7 +40,7 @@ url: /net/programming-with-text/how-to-summarize-pdf-with-aspose-pdf-ai-and-open
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# How to summarize PDF with Aspose.Pdf.AI and OpenAI – step‑by‑step guide
+# How to generate a concise PDF summary with AI – step‑by‑step guide
 
 If you need to **how to summarize pdf**, this guide walks you through a complete solution that uses Aspose.Pdf.AI together with OpenAI. You’ll see exactly how to generate a concise summary, retrieve the result as plain text, and save it as a new PDF document.
 
@@ -230,11 +230,11 @@ var summaryOptions = new SummaryOptions
 {
     Temperature = 0.5,
     Document = sourceDocument,
-    Password = "mySecret
+    Password = "mySecret"
+};
+```
 
-
-## What Should You Learn Next?
-
+## What should you learn next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
