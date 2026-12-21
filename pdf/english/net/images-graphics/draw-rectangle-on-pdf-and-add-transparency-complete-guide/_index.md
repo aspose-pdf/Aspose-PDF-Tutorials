@@ -12,15 +12,15 @@ language: en
 lastmod: 2026-12-20
 og_description: Use Aspose.Pdf for .NET to draw a rectangle on PDF with 50 % opacity. This tutorial shows the exact code and explains why each call matters.
 og_image_alt: Screenshot of a PDF page showing a yellow rectangle with 50% opacity
-og_title: Use Aspose.Pdf for .NET to draw rectangle on PDF and add transparency – step‑by‑step guide
+og_title: Learn how to use Aspose.Pdf for .NET to draw a rectangle on PDF and add transparency – step‑by‑step guide
 schemas:
 - author: Aspose
   dateModified: '2026-12-20'
   description: Use Aspose.Pdf for .NET to draw a rectangle on PDF and add transparency. Learn the exact steps, code and tips to render a semi‑transparent yellow rectangle.
-  headline: Use Aspose.Pdf for .NET to draw rectangle on PDF and add transparency – complete guide
+  headline: Learn how to use Aspose.Pdf for .NET to draw a rectangle on PDF and add transparency – complete guide
   type: TechArticle
 - description: Use Aspose.Pdf for .NET to draw a rectangle on PDF and add transparency. Learn the exact steps, code and tips to render a semi‑transparent yellow rectangle.
-  name: Use Aspose.Pdf for .NET to draw rectangle on PDF and add transparency – complete guide
+  name: Learn how to use Aspose.Pdf for .NET to draw a rectangle on PDF and add transparency – complete guide
   steps:
   - name: Load the document.
     text: Load the document.
@@ -37,7 +37,7 @@ tags:
 - PDF manipulation
 - C#
 - Aspose.Pdf
-title: Use Aspose.Pdf for .NET to draw a rectangle on PDF and add transparency – complete guide
+title: Learn how to use Aspose.Pdf for .NET to draw a rectangle on PDF and add transparency – complete guide
 url: /net/images-graphics/draw-rectangle-on-pdf-and-add-transparency-complete-guide/
 ---
 
@@ -45,7 +45,7 @@ url: /net/images-graphics/draw-rectangle-on-pdf-and-add-transparency-complete-gu
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Use Aspose.Pdf for .NET to draw a rectangle on PDF and add transparency – complete guide
+# Learn how to use Aspose.Pdf for .NET to draw a rectangle on PDF and add transparency – complete guide
 
 If you need to **draw rectangle on pdf** while **add transparency to pdf**, this guide provides a ready‑to‑run solution. You’ll learn how to load an existing PDF, create an `ExtGState` object that defines opacity, and render a yellow rectangle with 50 % fill transparency using Aspose.Pdf for .NET.
 

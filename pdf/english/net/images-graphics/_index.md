@@ -1,5 +1,5 @@
 ---
-title: "Create, Insert, and Manipulate PDF Images and Graphics with Aspose.PDF for .NET"
+title: "Create, Insert, and Manipulate PDF Images and Graphics Using Aspose.PDF for .NET API"
 description: "Explore how to create, edit, and optimize images, vector graphics, and visual elements in PDF documents using Aspose.PDF for .NET tutorials."
 weight: 5
 url: "/net/images-graphics/"
@@ -53,7 +53,7 @@ Learn how to create and fill rectangles in PDF documents using Aspose-PDF for .N
 ### [How to Draw Rectangle in PDF with C# – Step‑by‑Step Guide]({{< relref "how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide" >}})
 Learn how to draw a rectangle in a PDF using Aspose.PDF for .NET with C#. Follow this step‑by‑step guide.
 
-### [Add Rectangle to PDF with Aspose.PDF – Complete Programming Guide]({{< relref "add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu" >}})
+### [Add Rectangle to PDF with Aspose.PDF – Complete Programming Guide]({{< relref "add-rectangle-to-pdf-with-aspose-pdf-complete-programming-guide" >}})
 Learn how to add rectangles to PDF documents using Aspose.PDF for .NET with a complete programming guide and practical C# examples.
 
 ### [Create Custom PDF Stamps with Aspose.PDF in .NET]({{< relref "create-custom-pdf-stamps-aspose-pdf-net" >}})
@@ -93,7 +93,7 @@ Learn how to shrink images within PDF files using Aspose-PDF for .NET, reducing 
 Learn how to add image footers to your PDF documents using Aspose-PDF for .NET with this step-by-step guide. Perfect for branding and customization.
 
 ### [How to Add Images and Text to PDFs with Aspose.PDF for .NET: A Step‑By‑Step Guide]({{< relref "adding-images-text-pdfs-aspose-pdf-dotnet" >}})
-Learn how to add images and text to PDFs using Aspose-PDF for .NET. This comprehensive guide covers everything from setup to implementation, perfect for enhancing your document editing skills.
+Learn how to add images and text to PDFs using Aspose.PDF for .NET. This comprehensive guide covers everything from setup to implementation, perfect for enhancing your document editing skills.
 
 ### [How to Add Images to PDFs Using Aspose.PDF .NET: A Comprehensive Guide]({{< relref "aspose-pdf-net-add-images-pdfs" >}})
 Learn how to seamlessly add images to your PDF documents using Aspose-PDF for .NET. This step-by-step guide covers setup, implementation, and practical applications.
@@ -106,9 +106,6 @@ Learn how to seamlessly add images to your PDFs using Aspose.PDF for .NET. This 
 
 ### [How to Add an Image Header to PDFs Using Aspose.PDF for .NET: A Step‑By‑Step Guide]({{< relref "add-image-header-pdf-aspose-dotnet" >}})
 Learn how to add image headers to your PDF documents using Aspose.PDF for .NET with this comprehensive step-by-step guide.
-
-### [How to Add Image Footers to PDFs Using Aspose.PDF .NET in C#]({{< relref "aspose-pdf-net-add-image-footers-pdfs" >}})
-Learn how to add image footers to your PDF documents using Aspose.PDF .NET with this step‑by‑step guide. Perfect for branding and customization.
 
 ### [How to Add an Image Stamp to PDF Headers Using Aspose.PDF for .NET]({{< relref "add-image-stamp-pdf-header-aspose-pdf" >}})
 Learn how to add image stamps to your PDF headers with Aspose.PDF for .NET, enhancing branding and professionalism.

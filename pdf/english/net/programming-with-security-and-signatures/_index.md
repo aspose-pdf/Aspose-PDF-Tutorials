@@ -1,6 +1,6 @@
 ---
-title: Secure and Sign PDFs using Aspose.PDF for .NET
-linktitle: Secure and Sign PDFs using Aspose.PDF for .NET
+title: Learn to Secure and Sign PDFs with Aspose.PDF for .NET
+linktitle: Learn to Secure and Sign PDFs with Aspose.PDF for .NET
 weight: 17
 url: /net/programming-with-security-and-signatures/
 description: Programming with Security and Signatures tutorial teaches you how to secure and sign your PDF documents, ensuring confidentiality and authenticity.
