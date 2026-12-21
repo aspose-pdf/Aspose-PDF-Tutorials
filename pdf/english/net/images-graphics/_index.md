@@ -1,5 +1,5 @@
 ---
-title: "Create, Insert, and Manipulate PDF Images and Graphics Using Aspose.PDF for .NET API"
+title: "Manipulate PDF Images and Graphics with Aspose.PDF for .NET"
 description: "Explore how to create, edit, and optimize images, vector graphics, and visual elements in PDF documents using Aspose.PDF for .NET tutorials."
 weight: 5
 url: "/net/images-graphics/"
@@ -140,7 +140,7 @@ Learn how to manipulate the graphics state of PDF documents using Aspose.PDF for
 ### [How to Delete Images from PDF Files Using Aspose.PDF for .NET - Complete Guide]({{< relref "delete-images-aspose-pdf-net" >}})
 Learn how to efficiently delete images from PDF files using Aspose.PDF for .NET. This guide covers setup, code examples, and best practices.
 
-### [How to Delete Images from PDF Using Aspose.PDF .NET: A Step‑By‑Step Guide]({{< relref "delete-images-aspose-pdf-net-guide" >}})
+### [How to Delete Images from PDF Using Aspose.PDF for .NET: A Step‑By‑Step Guide]({{< relref "delete-images-aspose-pdf-net-guide" >}})
 Learn how to delete images from PDF files using Aspose.PDF for .NET. This comprehensive guide covers setup, implementation, and practical applications.
 
 ### [How to Delete Images from PDF Using Aspose.PDF for .NET: A Comprehensive Guide]({{< relref "delete-images-from-pdf-aspose-dotnet" >}})

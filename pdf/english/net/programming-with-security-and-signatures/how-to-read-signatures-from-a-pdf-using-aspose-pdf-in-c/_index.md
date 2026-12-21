@@ -32,7 +32,7 @@ tags:
 - C#
 - Digital signatures
 - PDF
-title: Read PDF signatures with Aspose.PDF for .NET in C#
+title: How to read PDF signatures using Aspose.PDF for .NET in C#
 url: /net/programming-with-security-and-signatures/how-to-read-signatures-from-a-pdf-using-aspose-pdf-in-c/
 ---
 

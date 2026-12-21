@@ -18,13 +18,13 @@ og_description: How to summarize PDF using Aspose.Pdf.AI and OpenAI. Follow this
   to generate a concise PDF summary, retrieve plain‑text output, and save the result
   as a new PDF.
 og_image_alt: Diagram showing PDF summarization flow with Aspose.Pdf.AI and OpenAI
-og_title: How to generate a concise PDF summary with Aspose.Pdf.AI and OpenAI – full code example
+og_title: Summarize a PDF with Aspose.Pdf.AI and OpenAI – generate concise summaries in .NET
 schemas:
 - author: Aspose
   dateModified: '2026-12-20'
   description: How to summarize PDF using Aspose.Pdf.AI and OpenAI – a complete, runnable
     example that generates a concise summary quickly.
-  headline: How to generate a concise PDF summary with Aspose.Pdf.AI and OpenAI – step‑by‑step guide
+  headline: Summarize a PDF with Aspose.Pdf.AI and OpenAI – generate concise summaries in .NET
   type: TechArticle
 tags:
 - Aspose.Pdf.AI
@@ -32,7 +32,7 @@ tags:
 - PDF processing
 - C#
 - .NET
-title: How to generate a concise PDF summary with Aspose.Pdf.AI and OpenAI – step‑by‑step guide
+title: Summarize a PDF with Aspose.Pdf.AI and OpenAI – generate concise summaries in .NET
 url: /net/programming-with-text/how-to-summarize-pdf-with-aspose-pdf-ai-and-openai-step-by-s/
 ---
 
@@ -40,7 +40,7 @@ url: /net/programming-with-text/how-to-summarize-pdf-with-aspose-pdf-ai-and-open
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# How to generate a concise PDF summary with Aspose.Pdf.AI and OpenAI – step‑by‑step guide
+# Summarize a PDF with Aspose.Pdf.AI and OpenAI – generate concise summaries in .NET
 
 If you need to **how to summarize pdf**, this guide walks you through a complete solution that uses Aspose.Pdf.AI together with OpenAI. You’ll see exactly how to generate a concise summary, retrieve the result as plain text, and save it as a new PDF document.
 
