@@ -1,32 +1,32 @@
 ---
-date: '2026-07-27'
-description: เรียนรู้วิธีบันทึก PDF เป็น HTML พร้อมการเรนเดอร์เลเยอร์โดยใช้ Aspose.PDF
-  for Java ซึ่งเป็นไลบรารีการแปลง PDF สำหรับ Java ชั้นนำ รวมถึงขั้นตอนการตั้งค่า การโหลด
-  PDF และตัวเลือก HTML
+date: '2026-12-22'
+description: 'Pdf to html java guide: แปลง PDF เป็น HTML ด้วยการเรนเดอร์แบบชั้นโดยใช้
+  Aspose.PDF for Java, ไลบรารีการแปลง pdf สำหรับ java ชั้นนำ รวมถึงการ setup, loading
+  PDF, และ HTML options.'
+images:
+- /java/advanced-features/aspose-pdf-java-layer-rendering-guide/og-image.png
 keywords:
+- pdf to html java
 - save pdf as html
-- convert pdf to html java
+- aspose pdf conversion
+- aspose pdf java
 - load pdf document java
-- java pdf conversion library
-- aspose pdf java tutorial
-lastmod: '2026-07-27'
-og_description: บันทึก PDF เป็น HTML ด้วย Aspose.PDF for Java ซึ่งเป็นไลบรารีการแปลง
-  PDF สำหรับ Java ชั้นนำ และรักษาแต่ละเลเยอร์ของ PDF ให้เป็นองค์ประกอบ HTML แยกต่างหาก
-  ทำตามขั้นตอนการตั้งค่า การโหลด และการกำหนดค่าทีละขั้นตอน
-og_image_alt: 'Guide: Save PDF as HTML and render layers using Aspose.PDF for Java'
-og_title: บันทึก PDF เป็น HTML พร้อมการเรนเดอร์เลเยอร์ – Aspose.PDF for Java
+lastmod: '2026-12-22'
+og_description: Pdf to html java tutorial แสดงวิธีแปลง PDFs เป็น HTML ด้วยการเรนเดอร์แบบชั้นโดยใช้
+  Aspose.PDF for Java. ทำตาม step‑by‑step setup, loading, และ configuration.
+og_image_alt: 'Guide: Convert PDF to HTML with layer rendering using Aspose.PDF for
+  Java'
+og_title: 'Pdf to html java: บันทึก pdf เป็น html ด้วยการเรนเดอร์แบบชั้น'
 schemas:
 - author: Aspose
-  dateModified: '2026-07-27'
-  description: Learn how to save PDF as HTML with layer rendering using Aspose.PDF
-    for Java, the leading java pdf conversion library. Includes setup, loading PDF,
-    and HTML options.
-  headline: Save PDF as HTML and Render Layers with Aspose.PDF for Java
+  dateModified: '2026-12-22'
+  description: 'Pdf to html java tutorial: convert PDF to HTML with layer rendering
+    using Aspose.PDF for Java.'
+  headline: Pdf to html java – save pdf as html with layer rendering
   type: TechArticle
-- description: Learn how to save PDF as HTML with layer rendering using Aspose.PDF
-    for Java, the leading java pdf conversion library. Includes setup, loading PDF,
-    and HTML options.
-  name: Save PDF as HTML and Render Layers with Aspose.PDF for Java
+- description: 'Pdf to html java tutorial: convert PDF to HTML with layer rendering
+    using Aspose.PDF for Java.'
+  name: Pdf to html java – save pdf as html with layer rendering
   steps:
   - name: Specify Your Document Directory
     text: '*Why this step?*: Defining a directory helps streamline file access and
@@ -48,10 +48,10 @@ schemas:
     text: '*Why this step?*: Specifying an output directory helps organize and retrieve
       your converted files efficiently.'
   - name: Save Document with Layer Configuration
-    text: The `save` method writes the PDF to HTML using the previously defined `HtmlSaveOptions`.
-      *Explanation:* This command saves the PDF as HTML, applying the configured layer
-      settings from `htmlOptions`. **Troubleshooting Tips:** Ensure that your directory
-      paths are correctly set and accessible. If error
+    text: The `save` method writes the PDF to HTML using the previously defined `HtmlSaveOptions`.  *Explanation:*
+      This command saves the PDF as HTML, applying the configured layer settings from
+      `htmlOptions`. **Troubleshooting Tips:** Ensure that your directory paths are
+      correctly set and accessible. If error
   type: HowTo
 - questions:
   - answer: Render each PDF layer as a separate HTML element while you **save pdf
@@ -81,48 +81,47 @@ schemas:
     question: What output format does it produce?
   type: FAQPage
 tags:
-- save pdf as html
+- pdf to html java
 - Aspose.PDF Java
 - PDF layer rendering
 - java pdf conversion
 - HTML conversion
-title: บันทึก PDF เป็น HTML และเรนเดอร์เลเยอร์ด้วย Aspose.PDF for Java
+title: 'Pdf to html java: บันทึก pdf เป็น html ด้วยการเรนเดอร์แบบชั้น'
 url: /th/java/advanced-features/aspose-pdf-java-layer-rendering-guide/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
+
 # บันทึก PDF เป็น HTML และเรนเดอร์เลเยอร์ PDF ด้วย Aspose.PDF Java
 ## คุณลักษณะขั้นสูง
 
 ### บทนำ
-ในยุคดิจิทัลปัจจุบัน การจัดการเอกสารอย่างมีประสิทธิภาพเป็นสิ่งสำคัญ และ **save pdf as html** เป็นความต้องการทั่วไปสำหรับแอปพลิเคชันที่เน้นเว็บ คู่มือฉบับนี้จะแสดงวิธีใช้ Aspose.PDF for Java—**java pdf conversion library** ชั้นนำ—to load a PDF, configure HTML options, and **save pdf as html** พร้อมรักษาแต่ละเลเยอร์ของ PDF เป็นองค์ประกอบ HTML ที่แยกจากกัน คุณจะได้เห็นว่าทำไมวิธีนี้จึงสำคัญ วิธีการตั้งค่า และสถานการณ์จริงที่การแปลงแบบหลายเลเยอร์โดดเด่น
+ในยุคดิจิทัลปัจจุบัน การจัดการเอกสารอย่างมีประสิทธิภาพเป็นสิ่งสำคัญ และ **pdf to html java** เป็นความต้องการทั่วไปสำหรับแอปพลิเคชันที่เน้นเว็บ คู่มือนี้จะแสดงวิธีใช้ Aspose.PDF for Java—**java pdf conversion library** ชั้นนำ เพื่อโหลด PDF, กำหนดค่าตัวเลือก HTML, และ **save pdf as html** while keeping each PDF layer as a distinct HTML element. คุณจะเห็นว่าทำไมวิธีนี้สำคัญ วิธีการตั้งค่า และสถานการณ์จริงที่การแปลงแบบหลายเลเยอร์โดดเด่น.
 
 **สิ่งที่คุณจะได้เรียนรู้:**
-- การตั้งค่าไลบรารี Aspose.PDF ในโครงการ Java ของคุณ
+- ตั้งค่าไลบรารี Aspose.PDF ในโปรเจกต์ Java ของคุณ
 - **Load pdf document java** – การเปิดไฟล์ PDF ด้วย Aspose.PDF
-- การกำหนดค่า HTML save options เพื่อเรนเดอร์เลเยอร์แยกกัน
-- การบันทึก PDF เป็นไฟล์ HTML พร้อมการกำหนดค่าเลเยอร์เฉพาะ
+- กำหนดค่าตัวเลือกการบันทึก HTML เพื่อเรนเดอร์เลเยอร์แยกกัน
+- บันทึก PDF เป็นไฟล์ HTML พร้อมการกำหนดค่าเลเยอร์เฉพาะ
 - กรณีการใช้งานจริงสำหรับ **java pdf conversion library**
 
-มาดูข้อกำหนดเบื้องต้นกันเถอะ
+มาเริ่มต้นด้วยการสรุปข้อกำหนดเบื้องต้นกันเถอะ.
 
 ## คำตอบอย่างรวดเร็ว
-- **วัตถุประสงค์หลักคืออะไร?** เรนเดอร์แต่ละเลเยอร์ของ PDF เป็นองค์ประกอบ HTML แยกจากกันขณะคุณ **save pdf as html**  
-- **ใช้ไลบรารีใด?** Aspose.PDF for Java, ไลบรารี **java pdf conversion library** ชั้นนำ  
-- **ต้องมีลิขสิทธิ์หรือไม่?** เวอร์ชันทดลองทำงานได้สำหรับการทดสอบ; ต้องมีลิขสิทธิ์เต็มสำหรับการใช้งานจริง  
-- **สามารถแปลง PDF ขนาดใหญ่ได้หรือไม่?** ได้ – ประมวลผลเป็นชิ้นส่วนและตรวจสอบการใช้หน่วยความจำ  
-- **รูปแบบผลลัพธ์ที่สร้างคืออะไร?** ไฟล์ HTML ที่คงเลเยอร์แต่ละเลเยอร์ของ PDF ไว้
+- **วัตถุประสงค์หลักคืออะไร?** เรนเดอร์แต่ละเลเยอร์ของ PDF เป็นองค์ประกอบ HTML แยกกันขณะคุณ **save pdf as html**.  
+- **ไลบรารีที่ใช้คืออะไร?** Aspose.PDF for Java, ไลบรารี **java pdf conversion library** ชั้นนำ.  
+- **ฉันต้องการไลเซนส์หรือไม่?** เวอร์ชันทดลองทำงานได้สำหรับการทดสอบ; จำเป็นต้องมีไลเซนส์เต็มสำหรับการใช้งานจริง.  
+- **ฉันสามารถแปลง PDF ขนาดใหญ่ได้หรือไม่?** ได้ — ประมวลผลเป็นส่วนย่อยและตรวจสอบการใช้หน่วยความจำ.  
+- **รูปแบบผลลัพธ์ที่สร้างคืออะไร?** ไฟล์ HTML ที่รักษาแต่ละเลเยอร์ของ PDF ไว้.
 
-## “save pdf as html” คืออะไร?
-**Save pdf as html** หมายถึงการแปลงเอกสาร PDF เป็นไฟล์ HTML พร้อมคงความเหมือนเดิมทั้งด้านภาพและโครงสร้างของไฟล์ต้นฉบับ Aspose.PDF for Java ทำการแปลงนี้ในขั้นตอนเดียวโดยจัดการฟอนต์, รูปภาพ, และเนื้อหาแบบหลายเลเยอร์โดยอัตโนมัติ
+## “save pdf as html” คืออะไร
+การบันทึก PDF เป็น HTML หมายถึงการแปลงไฟล์ PDF เป็นเอกสาร HTML พร้อมคงรูปแบบการแสดงผล, ฟอนต์, รูปภาพ, และเนื้อหาแบบหลายเลเยอร์ไว้ Aspose.PDF for Java ทำขั้นตอนนี้ในขั้นตอนเดียวโดยสร้างองค์ประกอบ HTML ที่สะท้อนโครงสร้าง PDF ดั้งเดิม การแปลงนี้รักษาลักษณะของเอกสารและทำให้พร้อมสำหรับการแสดงบนเว็บโดยไม่ต้องใช้โปรแกรมดู PDF.
 
 ## ทำไมต้องใช้ Aspose.PDF for Java?
-Aspose.PDF รองรับ **50+** รูปแบบการเข้าและออก, สามารถประมวลผล PDF ขนาดถึง **2 GB** โดยไม่ต้องโหลดไฟล์ทั้งหมดเข้าสู่หน่วยความจำ, และให้การเรนเดอร์เลเยอร์ที่กำหนดได้อย่างแม่นยำผ่าน `setConvertMarkedContentToLayers` ความสามารถที่วัดผลได้นี้ทำให้ผลลัพธ์คาดการณ์ได้สำหรับการแปลงระดับองค์กร
+Aspose.PDF รองรับรูปแบบการนำเข้าและส่งออกกว่า **50+** รูปแบบและสามารถประมวลผล PDF ขนาดสูงสุด **2 GB** โดยไม่ต้องโหลดไฟล์ทั้งหมดเข้าสู่หน่วยความจำ การเรนเดอร์เลเยอร์แบบกำหนดได้ของไลบรารีผ่าน `setConvertMarkedContentToLayers` รับประกันว่าแต่ละเลเยอร์ที่ทำเครื่องหมายจะถูกส่งออกเป็นองค์ประกอบ HTML แยกจากกัน ทำให้คุณควบคุมการจัดรูปแบบและการโต้ตอบได้อย่างละเอียด ความสามารถที่วัดผลได้เหล่านี้ทำให้เป็นตัวเลือกที่เชื่อถือได้สำหรับสายงานเอกสารระดับองค์กร.
 
 ## ข้อกำหนดเบื้องต้น
 ### ไลบรารีที่จำเป็น, เวอร์ชัน, และการพึ่งพา
@@ -131,10 +130,10 @@ Aspose.PDF รองรับ **50+** รูปแบบการเข้าแ
 - IDE เช่น IntelliJ IDEA หรือ Eclipse
 - ความรู้พื้นฐานการเขียนโปรแกรม Java
 
-### ความต้องการการตั้งค่าสภาพแวดล้อม
-เพิ่ม Aspose.PDF ในโครงการของคุณโดยใช้ Maven หรือ Gradle:
+### ข้อกำหนดการตั้งค่าสภาพแวดล้อม
+รวม Aspose.PDF ในโปรเจกต์ของคุณโดยใช้ Maven หรือ Gradle:
 
-**Maven:**
+**Maven:**  
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -143,162 +142,156 @@ Aspose.PDF รองรับ **50+** รูปแบบการเข้าแ
 </dependency>
 ```
 
-สำหรับอ้างอิง API รายละเอียดเพิ่มเติม ดูที่ [Aspose's documentation](https://reference.aspose.com/pdf/java/).  
-คุณสามารถดาวน์โหลดได้จาก [here](https://releases.aspose.com/pdf/java/).
+สำหรับอ้างอิง API รายละเอียด ดูที่ [Aspose's documentation](https://reference.aspose.com/pdf/java/).  
+คุณสามารถดาวน์โหลดไลบรารีจาก [Aspose's download page](https://releases.aspose.com/pdf/java/).
 
-**Gradle:**
+**Gradle:**  
 ```gradle
 implementation 'com.aspose:aspose-pdf:25.3'
 ```
 
-### ขั้นตอนการรับใบอนุญาต
-- **ทดลองใช้ฟรี:** ดาวน์โหลดเวอร์ชันทดลองจาก [Aspose's download page](https://releases.aspose.com/pdf/java/).  
-- **ใบอนุญาตชั่วคราว:** รับใบอนุญาตชั่วคราวเพื่อเข้าถึงฟีเจอร์เต็มผ่าน [this link](https://purchase.aspose.com/temporary-license/).  
-- **ซื้อ:** สำหรับการใช้งานระยะยาว พิจารณาซื้อใบอนุญาตที่ [Aspose Purchase Page](https://purchase.aspose.com/buy).
+### ขั้นตอนการรับไลเซนส์
+- **Free trial:** ดาวน์โหลดเวอร์ชันทดลองจาก [Aspose PDF Java download page](https://releases.aspose.com/pdf/java/).  
+- **Temporary license:** รับไลเซนส์ชั่วคราวเพื่อเข้าถึงฟีเจอร์เต็มผ่าน [temporary license page](https://purchase.aspose.com/temporary-license/).  
+- **Purchase:** สำหรับการใช้งานระยะยาว พิจารณาซื้อไลเซนส์ที่ [Aspose Purchase Page](https://purchase.aspose.com/buy).
 
 ## การตั้งค่า Aspose.PDF for Java
-เมื่อคุณติดตั้งเครื่องมือที่จำเป็นและเพิ่ม Aspose.PDF เข้าในโครงการแล้ว ให้ดำเนินการตั้งค่าไลบรารีต่อไป
+เมื่อคุณได้ติดตั้งเครื่องมือที่จำเป็นและรวม Aspose.PDF เข้าในโปรเจกต์แล้ว ให้ดำเนินการตั้งค่าไลบรารีต่อไป.
 
 ### การเริ่มต้นและตั้งค่าเบื้องต้น
-คลาส `Document` เป็นอ็อบเจ็กต์หลักของ Aspose.PDF ที่แทนไฟล์ PDF หนึ่งไฟล์ในหน่วยความจำ  
-แรกสุด ให้นำเข้าคลาสที่จำเป็น:
+`Document` class คือวัตถุหลักของ Aspose.PDF ที่แทนไฟล์ PDF เดียวในหน่วยความจำ  
+ขั้นแรก ให้นำเข้าคลาสที่จำเป็น:  
 ```java
 import com.aspose.pdf.Document;
 import com.aspose.pdf.HtmlSaveOptions;
-```
-เพื่อเริ่มต้น Aspose.PDF ให้สร้างอินสแตนซ์ `Document` ใหม่ที่ชี้ไปยังตำแหน่งไฟล์ PDF ของคุณ ขั้นตอนนี้จำเป็นสำหรับการโหลดและจัดการ PDF
+```  
+เพื่อเริ่มต้น Aspose.PDF ให้สร้างอินสแตนซ์ `Document` ใหม่ที่ชี้ไปยังตำแหน่งไฟล์ PDF ของคุณ ขั้นตอนนี้สำคัญสำหรับการโหลดและจัดการ PDF.
 
-## วิธีบันทึก PDF เป็น HTML ด้วย Aspose.PDF Java
-โหลด PDF ของคุณด้วย `new Document("input.pdf")` และกำหนดค่า `HtmlSaveOptions` เพื่อเรนเดอร์เลเยอร์—จากนั้นเรียก `doc.save("output.html", htmlOptions)` รูปแบบสองขั้นตอนนี้จะแปลงไฟล์พร้อมคงแต่ละเลเยอร์ที่ทำเครื่องหมายเป็น `<div>` แยกใน HTML ที่ได้ ทำให้คุณควบคุมสไตล์และการโต้ตอบได้เต็มที่
+## วิธีการ pdf to html java ด้วย Aspose.PDF Java
+โหลด PDF ของคุณด้วย `new Document("input.pdf")`, สร้างอินสแตนซ์ `HtmlSaveOptions`, เปิดใช้งาน `setConvertMarkedContentToLayers(true)`, แล้วเรียก `document.save("output.html", htmlOptions)`. กระบวนการนี้สร้าง HTML ที่แต่ละเลเยอร์ของ PDF กลายเป็น `<div>` แยกกัน, รักษาโครงสร้างลำดับชั้นของเอกสาร รูปแบบสองขั้นตอนนี้รับประกันการแปลงที่แม่นยำสูงพร้อมให้คุณควบคุมผลลัพธ์ด้วยโปรแกรม.
 
 ### เปิดและโหลดเอกสาร PDF
-**ภาพรวม:** เรียนรู้วิธีเปิด PDF ที่มีอยู่โดยใช้ Aspose.PDF ใน Java
+**Overview:** เรียนรู้วิธีเปิด PDF ที่มีอยู่โดยใช้ Aspose.PDF ใน Java.
 
 #### ขั้นตอนที่ 1: ระบุไดเรกทอรีเอกสารของคุณ
 ```java
 // Define the path where your PDF files are stored.
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 ```
-*ทำไมต้องทำขั้นตอนนี้?*: การกำหนดไดเรกทอรีช่วยให้การเข้าถึงและการจัดการไฟล์ในโครงการเป็นระเบียบ
+*Why this step?*: การกำหนดไดเรกทอรีช่วยทำให้การเข้าถึงและจัดการไฟล์ในโปรเจกต์เป็นระเบียบ
 
 #### ขั้นตอนที่ 2: สร้างอินสแตนซ์ใหม่ของคลาส Document
-คลาส `Document` เป็นตัวแทนระดับบนของไฟล์ PDF  
+`Document` class คือการแสดงระดับบนสุดของไฟล์ PDF ใน Aspose.PDF.  
 ```java
 // Load an existing PDF document into the Aspose.PDF Document object.
 Document doc = new Document(dataDir + "/input2.pdf");
-```
-*คำอธิบาย:* โค้ดนี้เปิด `input2.pdf` จากไดเรกทอรีที่คุณระบุ ทำให้คุณสามารถทำงานกับเนื้อหาของไฟล์ได้
+```  
+*Explanation:* โค้ดสแนปนี้เปิดไฟล์ `input2.pdf` จากไดเรกทอรีที่คุณระบุ ทำให้คุณสามารถทำงานกับเนื้อหาของมันได้.
 
-### กำหนดค่า HTML Save Options เพื่อเรนเดอร์เลเยอร์แยกกัน
-**ภาพรวม:** เรียนรู้วิธีกำหนดค่า save options ให้ถือเลเยอร์ PDF เป็นองค์ประกอบ HTML แยก
+### กำหนดค่าตัวเลือกการบันทึก HTML เพื่อเรนเดอร์เลเยอร์แยกกัน
+**Overview:** เรียนรู้วิธีกำหนดค่าตัวเลือกการบันทึกเพื่อจัดการเลเยอร์ PDF เป็นองค์ประกอบ HTML แยกกัน.
 
 #### ขั้นตอนที่ 1: สร้างอ็อบเจ็กต์ HtmlSaveOptions
-`HtmlSaveOptions` ควบคุมวิธีการแปลงเนื้อหา PDF ไปเป็น HTML รวมถึงการจัดการ CSS และการแปลงเลเยอร์  
+`HtmlSaveOptions` ควบคุมวิธีการแปลงเนื้อหา PDF เป็น HTML รวมถึงการจัดการ CSS และการแปลงเลเยอร์.  
 ```java
 HtmlSaveOptions htmlOptions = new HtmlSaveOptions();
-```
-*ทำไมต้องทำขั้นตอนนี้?*: `HtmlSaveOptions` มีการตั้งค่าต่าง ๆ เพื่อควบคุมกระบวนการแปลงจาก PDF ไปเป็น HTML
+```  
+*Why this step?*: `HtmlSaveOptions` มีการตั้งค่าต่าง ๆ เพื่อควบคุมกระบวนการแปลงจาก PDF ไปยัง HTML.
 
-#### ขั้นตอนที่ 2: ตั้งค่าการเรนเดอร์เลเยอร์แยกกัน
-ตัวเลือก `setConvertMarkedContentToLayers(true)` ทำให้เนื้อหาที่ทำเครื่องหมายใน PDF ถูกเรนเดอร์เป็นเลเยอร์แยกใน HTML ที่ได้  
+#### ขั้นตอนที่ 2: ตั้งค่าตัวเลือกสำหรับการเรนเดอร์เลเยอร์แยกกัน
+`setConvertMarkedContentToLayers(true)` ทำให้เนื้อหาที่ทำเครื่องหมายใน PDF ของคุณถูกเรนเดอร์เป็นเลเยอร์แยกใน HTML ที่ได้, รักษาความถูกต้องของโครงสร้าง.  
 ```java
 htmlOptions.setConvertMarkedContentToLayers(true);
-```
-*คำอธิบาย:* ตัวเลือกนี้ทำให้เนื้อหาที่ทำเครื่องหมายใน PDF ถูกเรนเดอร์เป็นเลเยอร์แยกใน HTML ที่ได้ คงความแม่นยำของโครงสร้างไว้
+```  
+*Explanation:* ตัวเลือกนี้ทำให้เนื้อหาที่ทำเครื่องหมายใน PDF ของคุณถูกเรนเดอร์เป็นเลเยอร์แยกใน HTML ที่ได้, รักษาความถูกต้องของโครงสร้าง.
 
 ### บันทึกเอกสาร PDF เป็น HTML พร้อมการกำหนดค่าเลเยอร์
-**ภาพรวม:** ขั้นตอนนี้ครอบคลุมการบันทึกเอกสารที่กำหนดค่าแล้วเป็นไฟล์ HTML โดยใช้ Aspose.PDF
+**Overview:** ขั้นตอนนี้ครอบคลุมการบันทึกเอกสารที่กำหนดค่าเป็นไฟล์ HTML โดยใช้ Aspose.PDF.
 
-#### ขั้นตอนที่ 1: ระบุไดเรกทอรีผลลัพธ์ของคุณ
+#### ขั้นตอนที่ 1: ระบุไดเรกทอรีเอาต์พุตของคุณ
 ```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY";
 ```
-*ทำไมต้องทำขั้นตอนนี้?*: การระบุไดเรกทอรีผลลัพธ์ช่วยจัดระเบียบและดึงไฟล์ที่แปลงแล้วได้อย่างมีประสิทธิภาพ
+*Why this step?*: การระบุไดเรกทอรีเอาต์พุตช่วยจัดระเบียบและดึงไฟล์ที่แปลงได้อย่างมีประสิทธิภาพ.
 
-#### ขั้นตอนที่ 2: บันทึกเอกสารด้วยการกำหนดค่าเลเยอร์
-เมธอด `save` จะเขียน PDF ไปเป็น HTML โดยใช้ `HtmlSaveOptions` ที่กำหนดไว้ก่อนหน้า  
+#### ขั้นตอนที่ 2: บันทึกเอกสารพร้อมการกำหนดค่าเลเยอร์
+`save` method เขียน PDF ไปเป็น HTML โดยใช้ `HtmlSaveOptions` ที่กำหนดไว้ก่อนหน้า.  
 ```java
 doc.save(outputDir + "/renderPDFDataLayersAsSeparateHTMLLayerElement.html", htmlOptions);
-```
-*คำอธิบาย:* คำสั่งนี้บันทึก PDF เป็น HTML โดยใช้การตั้งค่าเลเยอร์จาก `htmlOptions`
-
-**เคล็ดลับการแก้ไขปัญหา:** ตรวจสอบให้แน่ใจว่าเส้นทางไดเรกทอรีของคุณตั้งค่าอย่างถูกต้องและเข้าถึงได้ หากเกิดข้อผิดพลาดขณะบันทึก ให้ตรวจสอบสิทธิ์ของไฟล์
+```  
+*Explanation:* คำสั่งนี้บันทึก PDF เป็น HTML โดยใช้การตั้งค่าเลเยอร์จาก `htmlOptions`. **Troubleshooting Tips:** ตรวจสอบให้แน่ใจว่าเส้นทางไดเรกทอรีของคุณตั้งค่าอย่างถูกต้องและเข้าถึงได้ หากเกิดข้อผิดพลาดขณะบันทึก ให้ตรวจสอบสิทธิ์ไฟล์.
 
 ## การประยุกต์ใช้งานจริง
-- **การแปลงเนื้อหาเว็บ:** แปลง PDF แบบหลายเลเยอร์เป็นเนื้อหาเว็บแบบโต้ตอบพร้อมคงโครงสร้าง  
-- **การสกัดข้อมูล:** สกัดเลเยอร์ข้อมูลเฉพาะสำหรับการวิเคราะห์หรือผสานกับระบบอื่น  
-- **การดูเอกสารที่ปรับปรุง:** ให้ผู้ใช้ได้รับประสบการณ์การดูที่ดีกว่าโดยคงเลเยอร์เดิมของเอกสารบนแพลตฟอร์มเว็บ
+- **Web content conversion:** แปลง PDF แบบหลายเลเยอร์เป็นหน้าเว็บเชิงโต้ตอบพร้อมคงโครงสร้างเดิม.
+- **Data extraction:** ดึงเลเยอร์ข้อมูลเฉพาะสำหรับการวิเคราะห์หรือการรวมกับระบบอื่น.
+- **Enhanced document viewing:** มอบประสบการณ์การดูที่ดีกว่าให้ผู้ใช้โดยคงเลเยอร์เดิมของเอกสารบนแพลตฟอร์มเว็บ.
 
-## พิจารณาด้านประสิทธิภาพ
-- **การเพิ่มประสิทธิภาพ:** ใช้การตั้งค่า Aspose.PDF เพื่อสมดุลความเร็วและความแม่นยำ ปรับ `HtmlSaveOptions` ตามต้องการ  
-- **แนวทางการใช้ทรัพยากร:** ตรวจสอบการใช้หน่วยความจำของ Java เพื่อป้องกันการรั่วไหล ประมวลผลเอกสารขนาดใหญ่เป็นชิ้นส่วนที่จัดการได้  
-- **แนวปฏิบัติที่ดีที่สุดสำหรับการจัดการหน่วยความจำ:** ทำการ profiling แอปพลิเคชันเป็นประจำเพื่อระบุจุดที่อาจทำให้ประสิทธิภาพลดลงจากการทำงานของ Aspose.PDF
+## ข้อควรพิจารณาด้านประสิทธิภาพ
+- **Optimizing performance:** ใช้การตั้งค่า Aspose.PDF เพื่อปรับสมดุลระหว่างความเร็วและความแม่นยำ, ปรับตัวเลือกเช่น `HtmlSaveOptions` ตามความต้องการ.
+- **Resource usage guidelines:** ตรวจสอบการใช้หน่วยความจำของ Java เพื่อป้องกันการรั่วไหล. ประมวลผลเอกสารขนาดใหญ่เป็นส่วนย่อยที่จัดการได้เมื่อจำเป็น.
+- **Best practices for memory management:** ทำการโปรไฟล์แอปพลิเคชันอย่างสม่ำเสมอเพื่อระบุประสิทธิภาพที่อาจไม่ดีในการทำงานของ Aspose.PDF.
 
 ## สรุป
-โดยทำตามคู่มือนี้ คุณได้เรียนรู้วิธีเปิดและจัดการไฟล์ PDF ด้วย Aspose.PDF Java พร้อมกำหนดค่า HTML save options เฉพาะ คุณสามารถ **save pdf as html** และเรนเดอร์เลเยอร์ PDF เป็น HTML ที่มีโครงสร้างได้อย่างมีประสิทธิภาพ
+โดยทำตามคู่มือนี้ คุณได้เรียนรู้วิธีเปิดและจัดการไฟล์ PDF ด้วย Aspose.PDF Java พร้อมกำหนดตัวเลือกการบันทึก HTML เฉพาะ คุณสามารถ **save pdf as html** และเรนเดอร์เลเยอร์ PDF ไปเป็น HTML ที่มีโครงสร้างได้อย่างมีประสิทธิภาพ.
 
-**ขั้นตอนต่อไป:** ทดลองใช้ฟีเจอร์เพิ่มเติมของ Aspose.PDF เช่น การแก้ไขหรือการรวมเอกสาร สำรวจ [Aspose PDF Java Documentation](https://reference.aspose.com/pdf/java/) เพื่อเรียนรู้ต่อ
+**Next steps:** ทดลองใช้คุณลักษณะเพิ่มเติมของ Aspose.PDF เช่น การแก้ไขหรือการรวมเอกสาร. สำรวจ [Aspose PDF Java Documentation](https://reference.aspose.com/pdf/java/) เพื่อการเรียนรู้ต่อไป.
 
-## FAQ
-**ถาม:** Aspose.PDF Java ใช้ทำอะไร?  
-**ตอบ:** เป็น **java pdf conversion library** ที่ช่วยให้คุณสร้าง, แก้ไข, และแปลงไฟล์ PDF ในแอปพลิเคชัน Java
+## คำถามที่พบบ่อย
+**Q:** Aspose.PDF Java ใช้ทำอะไร?  
+**A:** เป็น **java pdf conversion library** ที่ให้คุณสร้าง, แก้ไข, และแปลงไฟล์ PDF ในแอปพลิเคชัน Java.
 
-**ถาม:** จะจัดการกับ PDF ขนาดใหญ่ด้วย Aspose.PDF อย่างไร?  
-**ตอบ:** แบ่งงานเป็นชิ้นเล็ก ๆ หรือปรับการตั้งค่าหน่วยความจำ เช่น ประมวลผลหน้าเป็นหน้า
+**Q:** ฉันจะจัดการกับ PDF ขนาดใหญ่ด้วย Aspose.PDF อย่างไร?  
+**A:** แบ่งงานเป็นส่วนย่อยหรือปรับการตั้งค่าการใช้หน่วยความจำ เช่น ประมวลผลหน้าแยกกัน.
 
-**ถาม:** สามารถปรับรูปแบบ HTML ที่ได้ได้หรือไม่?  
-**ตอบ:** ได้, โดยใช้ `HtmlSaveOptions` คุณสามารถปรับแต่งหลายด้านของการแปลง รวมถึงการเรนเดอร์เลเยอร์
+**Q:** ฉันสามารถปรับแต่งรูปแบบ HTML ที่ได้หรือไม่?  
+**A:** ได้, โดยใช้ `HtmlSaveOptions` คุณสามารถปรับแต่งหลายด้านของการแปลง รวมถึงการเรนเดอร์เลเยอร์.
 
-**ถาม:** มีเวอร์ชันฟรีของ Aspose.PDF Java หรือไม่?  
-**ตอบ:** มีเวอร์ชันทดลองสำหรับการประเมินผลที่ [here](https://releases.aspose.com/pdf/java/)
+**Q:** มีเวอร์ชันฟรีของ Aspose.PDF Java หรือไม่?  
+**A:** มีเวอร์ชันทดลองสำหรับการประเมินผล [Download Trial Version](https://releases.aspose.com/pdf/java/).
 
-**ถาม:** จะหาการสนับสนุนเมื่อเจอปัญหากับ Aspose.PDF ได้จากที่ไหน?  
-**ตอบ:** เยี่ยมชม [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10) เพื่อรับการสนับสนุนจากชุมชนและทีมงาน
+**Q:** ฉันจะหาแหล่งสนับสนุนเมื่อพบปัญหากับ Aspose.PDF ได้จากที่ไหน?  
+**A:** เยี่ยมชม [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10) เพื่อรับการสนับสนุนจากชุมชนและทีมงานอย่างเป็นทางการ.
 
-## Frequently Asked Questions
+## คำถามที่พบบ่อย
+**Q:** ฉันสามารถใช้วิธีนี้เพื่อเรนเดอร์เลเยอร์ PDF ในแอปพลิเคชัน Spring Boot ได้หรือไม่?  
+**A:** แน่นอน. คลาส Aspose.PDF เดียวกันทำงานในสภาพแวดล้อม Java ใด ๆ รวมถึง Spring Boot ตราบใดที่ไลบรารีอยู่ใน classpath.
 
-**ถาม:** สามารถใช้วิธีนี้เพื่อเรนเดอร์เลเยอร์ PDF ในแอปพลิเคชัน Spring Boot ได้หรือไม่?  
-**ตอบ:** แน่นอน. คลาส Aspose.PDF เดียวกันทำงานได้ในสภาพแวดล้อม Java ใด ๆ รวมถึง Spring Boot หากไลบรารีอยู่ใน classpath
+**Q:** ตัวเลือก `setConvertMarkedContentToLayers` มีผลต่อการสกัดข้อความหรือไม่?  
+**A:** มันมีผลต่อกระบวนการแปลงเป็น HTML เท่านั้น API การสกัดข้อความไม่ได้รับผลกระทบ.
 
-**ถาม:** ตัวเลือก `setConvertMarkedContentToLayers` มีผลต่อการสกัดข้อความหรือไม่?  
-**ตอบ:** ตัวเลือกนี้มีผลเฉพาะกระบวนการแปลงเป็น HTML เท่านั้น API การสกัดข้อความยังคงทำงานตามปกติ
+**Q:** หาก PDF ของฉันมีเลเยอร์ที่เข้ารหัสไว้จะทำอย่างไร?  
+**A:** โหลดเอกสารด้วยรหัสผ่านที่เหมาะสมโดยใช้ `new Document(path, password)`, แล้วใช้ตัวเลือก HTML เดียวกันต่อไป.
 
-**ถาม:** ถ้า PDF ของฉันมีเลเยอร์ที่เข้ารหัสลับจะทำอย่างไร?  
-**ตอบ:** โหลดเอกสารพร้อมรหัสผ่านที่เหมาะสมโดยใช้ `new Document(path, password)` แล้วจึงใช้ตัวเลือก HTML เดิม
+**Q:** มีวิธีการจัดรูปแบบแต่ละเลเยอร์ HTML แยกกันหรือไม่?  
+**A:** หลังการแปลงแต่ละเลเยอร์จะถูกห่อใน `<div>` แยกที่มี ID เฉพาะ ทำให้คุณสามารถกำหนดเป้าหมายด้วย CSS หรือ JavaScript.
 
-**ถาม:** มีวิธีสไตล์แต่ละเลเยอร์ HTML แยกกันได้หรือไม่?  
-**ตอบ:** หลังการแปลงแต่ละเลเยอร์จะถูกห่อใน `<div>` ที่มี ID เฉพาะ ทำให้คุณสามารถกำหนดสไตล์ด้วย CSS หรือ JavaScript ได้
-
-**ถาม:** ต้องใช้ Aspose.PDF เวอร์ชันใดจึงรองรับการเรนเดอร์เลเยอร์?  
-**ตอบ:** ฟีเจอร์ `setConvertMarkedContentToLayers` มีตั้งแต่เวอร์ชัน 20.9; บทแนะนำนี้ใช้เวอร์ชัน 25.3
+**Q:** ต้องใช้เวอร์ชันของ Aspose.PDF ใดสำหรับการเรนเดอร์เลเยอร์?  
+**A:** ฟีเจอร์ `setConvertMarkedContentToLayers` มีตั้งแต่เวอร์ชัน 20.9; คู่มือนี้ใช้เวอร์ชัน 25.3.
 
 ## แหล่งข้อมูล
 - เอกสาร: [Aspose PDF Java Documentation](https://reference.aspose.com/pdf/java/)  
-- ดาวน์โหลด: [Aspose PDF Downloads](https://releases.aspose.com/pdf/java/)  
+- ดาวน์โหลด: [Aspose PDF Java download page](https://releases.aspose.com/pdf/java/)  
 - ซื้อ: [Purchase Aspose Products](https://purchase.aspose.com/buy)  
 - ทดลองใช้ฟรี: [Download Trial Version](https://releases.aspose.com/pdf/java/)  
-- ใบอนุญาตชั่วคราว: [Obtain Temporary License](https://purchase.aspose.com/temporary-license/)  
+- ไลเซนส์ชั่วคราว: [Obtain Temporary License](https://purchase.aspose.com/temporary-license/)  
 - สนับสนุน: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
-เริ่มสำรวจความสามารถของ Aspose.PDF Java วันนี้และเพิ่มประสิทธิภาพการประมวลผลเอกสารของคุณ!
+เริ่มสำรวจความสามารถของ Aspose.PDF Java วันนี้และเพิ่มประสิทธิภาพการทำงานของกระบวนการเอกสารของคุณ!
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-12-22  
+**ทดสอบด้วย:** Aspose.PDF 25.3 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
-
-- [How to create pdf layers with Aspose.PDF for Java – Step-by-Step Guide](/pdf/java/advanced-features/create-pdf-layers-aspose-java/)
-- [Convert PDF to Multipage HTML Using Aspose.PDF for Java: A Complete Guide](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
-- [pdf to html java – Convert PDF to HTML with Embedded Resources Using Aspose.PDF for Java](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
-
+- [วิธีสร้างเลเยอร์ PDF ด้วย Aspose.PDF for Java – คู่มือขั้นตอน](/pdf/java/advanced-features/create-pdf-layers-aspose-java/)
+- [แปลง PDF เป็น HTML หลายหน้าโดยใช้ Aspose.PDF for Java: คู่มือครบถ้วน](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
+- [pdf to html java – แปลง PDF เป็น HTML พร้อมทรัพยากรฝังด้วย Aspose.PDF for Java](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
-{{< blocks/products/products-backtop-button >}}
-
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
