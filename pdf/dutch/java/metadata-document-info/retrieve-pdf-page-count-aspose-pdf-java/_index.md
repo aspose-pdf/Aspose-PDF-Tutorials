@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u efficiënt het aantal pagina's van een PDF-document kunt ophalen met Aspose.PDF voor Java. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Hoe u het aantal pagina's in een PDF kunt ophalen met Aspose.PDF Java&#58; een stapsgewijze handleiding"
+"title": "Hoe u het aantal pagina's in een PDF kunt ophalen met Aspose.PDF Java: een stapsgewijze handleiding"
 "url": "/nl/java/metadata-document-info/retrieve-pdf-page-count-aspose-pdf-java/"
 "weight": 1
 ---

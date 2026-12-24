@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Kuasai seni mengonversi dokumen PDF ke XML dengan Aspose.PDF untuk .NET. Ikuti panduan lengkap ini dan tingkatkan pengelolaan dokumen Anda."
-"title": "Cara Mengonversi PDF ke XML Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengonversi PDF ke XML Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menyempurnakan dokumen PDF Anda dengan menambahkan JavaScript interaktif ke kolom tombol tekan menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Tambahkan JavaScript ke Tombol PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Tambahkan JavaScript ke Tombol PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/document-manipulation/add-javascript-to-pdf-buttons-aspose-pdf-net/"
 "weight": 1
 ---

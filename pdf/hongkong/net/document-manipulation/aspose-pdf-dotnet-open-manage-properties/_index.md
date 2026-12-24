@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "學習使用 Aspose.PDF for .NET 開啟、檢索和顯示 PDF 文件屬性。增強您在各個應用程式中查看 PDF 的體驗。"
-"title": "掌握 PDF 管理&#58;使用 Aspose.PDF for .NET 開啟和管理文件屬性"
+"title": "掌握 PDF 管理:使用 Aspose.PDF for .NET 開啟和管理文件屬性"
 "url": "/zh-hant/net/document-manipulation/aspose-pdf-dotnet-open-manage-properties/"
 "weight": 1
 ---

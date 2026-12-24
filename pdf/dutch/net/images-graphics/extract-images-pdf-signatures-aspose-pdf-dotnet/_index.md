@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u afbeeldingen die in PDF-handtekeningen zijn ingesloten, kunt extraheren met Aspose.PDF voor .NET. Deze handleiding biedt stapsgewijze instructies en praktische toepassingen."
-"title": "Afbeeldingen uit PDF-handtekeningen extraheren met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "Afbeeldingen uit PDF-handtekeningen extraheren met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/images-graphics/extract-images-pdf-signatures-aspose-pdf-dotnet/"
 "weight": 1
 ---

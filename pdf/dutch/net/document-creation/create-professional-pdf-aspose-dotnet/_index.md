@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u professionele PDF-documenten met nauwkeurige lay-outs maakt met Aspose.PDF voor .NET. Ontdek pagina-indeling, zwevende vakken en genummerde koppen."
-"title": "Maak professionele PDF's met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Maak professionele PDF's met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/document-creation/create-professional-pdf-aspose-dotnet/"
 "weight": 1
 ---

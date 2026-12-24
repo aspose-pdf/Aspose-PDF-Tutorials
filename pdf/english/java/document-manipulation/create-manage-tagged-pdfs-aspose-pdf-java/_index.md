@@ -1,5 +1,5 @@
 ---
-title: "Create and Manage Tagged PDFs Using Aspose.PDF for Java&#58; Enhance Accessibility in Your Documents"
+title: "Create and Manage Tagged PDFs Using Aspose.PDF for Java: Enhance Accessibility in Your Documents"
 description: "Learn how to create accessible, tagged PDF documents with Aspose.PDF for Java. Boost document accessibility for screen readers by configuring titles, paragraphs, notes, and language settings."
 date: "2025-04-14"
 weight: 1

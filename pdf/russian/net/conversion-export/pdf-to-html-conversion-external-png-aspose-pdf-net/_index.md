@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Узнайте, как преобразовать PDF-документы в HTML с внешними изображениями PNG с помощью Aspose.PDF для .NET. Это руководство гарантирует сохранение макета и оптимизацию производительности веб-сайта."
-"title": "Преобразование PDF в HTML с помощью Aspose.PDF .NET&#58; Сохранение изображений как внешних PNG-файлов"
+"title": "Преобразование PDF в HTML с помощью Aspose.PDF .NET: Сохранение изображений как внешних PNG-файлов"
 "url": "/ru/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/"
 "weight": 1
 ---

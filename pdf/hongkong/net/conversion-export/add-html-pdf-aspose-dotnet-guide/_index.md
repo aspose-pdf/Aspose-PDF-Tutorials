@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF .NET 將 HTML 內容無縫新增至 PDF 文件。本指南涵蓋動態文件產生的設定、實作和實際應用。"
-"title": "如何使用 Aspose.PDF .NET&#58; 將 HTML 內容新增至 PDF完整指南"
+"title": "如何使用 Aspose.PDF .NET: 將 HTML 內容新增至 PDF完整指南"
 "url": "/zh-hant/net/conversion-export/add-html-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

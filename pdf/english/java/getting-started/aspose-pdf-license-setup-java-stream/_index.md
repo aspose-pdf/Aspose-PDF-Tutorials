@@ -1,5 +1,5 @@
 ---
-title: "How to Set Up Aspose.PDF License Using a Stream in Java&#58; A Comprehensive Guide"
+title: "How to Set Up Aspose.PDF License Using a Stream in Java: A Comprehensive Guide"
 description: "Learn how to set up an Aspose.PDF license using a stream for your Java applications, ensuring seamless PDF management and integration."
 date: "2025-04-14"
 weight: 1

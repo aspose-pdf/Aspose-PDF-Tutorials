@@ -1,5 +1,5 @@
 ---
-title: "How to Convert HTML to PDF with Aspose.PDF .NET&#58; A Complete Guide"
+title: "How to Convert HTML to PDF with Aspose.PDF .NET: A Complete Guide"
 description: "Learn how to efficiently convert HTML documents into professional-looking PDFs using Aspose.PDF .NET. Discover techniques for handling external resources and rendering complex content."
 date: "2025-04-10"
 weight: 1

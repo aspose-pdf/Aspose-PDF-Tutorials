@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuat PDF bertag yang mudah diakses dan ramah SEO menggunakan Aspose.PDF for .NET. Tingkatkan aksesibilitas dokumen, tingkatkan pengindeksan mesin pencari, dan tingkatkan kemampuan penemuan."
-"title": "Buat PDF Bertag yang Dioptimalkan SEO dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Buat PDF Bertag yang Dioptimalkan SEO dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/metadata-document-info/create-seo-rich-tagged-pdfs-aspose-net/"
 "weight": 1
 ---

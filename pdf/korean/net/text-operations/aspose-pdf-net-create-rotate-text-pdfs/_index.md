@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 문서 내에서 텍스트를 효과적으로 회전하고 사용자 지정하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 고급 기능에 대해 설명합니다."
-"title": "PDF 텍스트 조작 마스터하기&#58; Aspose.PDF for .NET을 사용하여 PDF의 텍스트 회전 및 사용자 지정"
+"title": "PDF 텍스트 조작 마스터하기: Aspose.PDF for .NET을 사용하여 PDF의 텍스트 회전 및 사용자 지정"
 "url": "/ko/net/text-operations/aspose-pdf-net-create-rotate-text-pdfs/"
 "weight": 1
 ---

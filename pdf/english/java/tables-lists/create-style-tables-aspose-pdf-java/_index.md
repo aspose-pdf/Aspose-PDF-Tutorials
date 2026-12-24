@@ -1,5 +1,5 @@
 ---
-title: "Creating and Styling PDF Tables with Aspose.PDF for Java&#58; A Comprehensive Guide"
+title: "Creating and Styling PDF Tables with Aspose.PDF for Java: A Comprehensive Guide"
 description: "Learn how to effortlessly create and style tables in PDFs using Aspose.PDF for Java. This guide covers setup, vertical breaks, header styling, and more."
 date: "2025-04-14"
 weight: 1

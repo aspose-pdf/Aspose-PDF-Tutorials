@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 문서에 이미지를 원활하게 추가하는 방법을 알아보세요. 이 단계별 가이드에서는 설정, 구현 및 실제 적용 방법을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에 이미지를 추가하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에 이미지를 추가하는 방법: 완벽한 가이드"
 "url": "/ko/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/"
 "weight": 1
 ---

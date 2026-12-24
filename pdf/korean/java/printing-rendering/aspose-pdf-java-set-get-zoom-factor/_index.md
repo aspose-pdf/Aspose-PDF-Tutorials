@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF Java를 사용하여 PDF 문서의 확대/축소 비율을 설정하고 가져오는 방법을 알아보세요. 자동화된 문서 표시 설정으로 사용자 경험을 향상시켜 보세요."
-"title": "Aspose.PDF Java&#58; 향상된 문서 프레젠테이션을 위한 PDF 확대/축소 수준 설정 및 가져오기"
+"title": "Aspose.PDF Java: 향상된 문서 프레젠테이션을 위한 PDF 확대/축소 수준 설정 및 가져오기"
 "url": "/ko/java/printing-rendering/aspose-pdf-java-set-get-zoom-factor/"
 "weight": 1
 ---

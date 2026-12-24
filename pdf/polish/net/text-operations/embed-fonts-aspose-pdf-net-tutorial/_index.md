@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak bezproblemowo osadzać niestandardowe czcionki w dokumentach PDF za pomocą Aspose.PDF dla .NET. Skorzystaj z tego kompleksowego samouczka, aby zapewnić spójność marki na różnych platformach."
-"title": "Osadzanie niestandardowych czcionek w plikach PDF za pomocą Aspose.PDF dla .NET&#58; Kompletny przewodnik"
+"title": "Osadzanie niestandardowych czcionek w plikach PDF za pomocą Aspose.PDF dla .NET: Kompletny przewodnik"
 "url": "/pl/net/text-operations/embed-fonts-aspose-pdf-net-tutorial/"
 "weight": 1
 ---

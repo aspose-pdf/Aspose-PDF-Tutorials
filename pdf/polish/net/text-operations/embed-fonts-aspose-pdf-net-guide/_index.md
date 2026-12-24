@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak osadzać czcionki w dokumentach PDF za pomocą Aspose.PDF dla .NET. Zapewnij spójną typografię na różnych platformach dzięki temu kompleksowemu samouczkowi."
-"title": "Osadzanie czcionek w plikach PDF za pomocą Aspose.PDF dla .NET&#58; Przewodnik krok po kroku"
+"title": "Osadzanie czcionek w plikach PDF za pomocą Aspose.PDF dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/text-operations/embed-fonts-aspose-pdf-net-guide/"
 "weight": 1
 ---

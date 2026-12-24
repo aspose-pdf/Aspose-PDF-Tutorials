@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 縮小 PDF 文件中的圖像，從而減小文件大小並保持品質。非常適合更快的加載和高效的存儲。"
-"title": "使用 Aspose.PDF .NET&#58; 快速縮小 PDF 中的影像高效優化和壓縮影像"
+"title": "使用 Aspose.PDF .NET: 快速縮小 PDF 中的影像高效優化和壓縮影像"
 "url": "/zh-hant/net/images-graphics/optimize-pdf-images-aspose-net-fast-compression/"
 "weight": 1
 ---

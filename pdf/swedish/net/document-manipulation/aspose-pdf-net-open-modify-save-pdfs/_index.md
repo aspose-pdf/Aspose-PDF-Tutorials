@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "En kodhandledning för Aspose.PDF Net"
-"title": "Bemästra Aspose.PDF för .NET &#50; Ändra PDF-filer utan ansträngning"
+"title": "Bemästra Aspose.PDF för .NET: Ändra PDF-filer utan ansträngning"
 "url": "/sv/net/document-manipulation/aspose-pdf-net-open-modify-save-pdfs/"
 "weight": 1
 ---

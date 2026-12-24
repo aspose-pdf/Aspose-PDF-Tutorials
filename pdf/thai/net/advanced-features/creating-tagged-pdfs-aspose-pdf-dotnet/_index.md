@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "เรียนรู้วิธีสร้างเอกสาร PDF ที่แท็กและสามารถเข้าถึงได้โดยใช้ Aspose.PDF สำหรับ .NET ปรับปรุงโครงสร้างเอกสารและการเข้าถึงได้ด้วยคู่มือที่ครอบคลุมนี้"
-"title": "วิธีการสร้าง PDF แบบมีแท็กด้วย Aspose.PDF สำหรับ .NET&#58; คำแนะนำขั้นสูง"
+"title": "วิธีการสร้าง PDF แบบมีแท็กด้วย Aspose.PDF สำหรับ .NET: คำแนะนำขั้นสูง"
 "url": "/th/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

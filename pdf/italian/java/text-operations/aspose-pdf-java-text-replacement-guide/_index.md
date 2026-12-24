@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come sostituire il testo nei PDF utilizzando Aspose.PDF per Java, incluse ricerche regex e personalizzazione dei font. Ideale per gli sviluppatori che automatizzano l'elaborazione dei documenti."
-"title": "Aspose.PDF per Java&#58; guida completa alla sostituzione del testo PDF"
+"title": "Aspose.PDF per Java: guida completa alla sostituzione del testo PDF"
 "url": "/it/java/text-operations/aspose-pdf-java-text-replacement-guide/"
 "weight": 1
 ---

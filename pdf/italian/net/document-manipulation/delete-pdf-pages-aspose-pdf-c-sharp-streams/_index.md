@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come eliminare in modo efficiente pagine specifiche da un PDF utilizzando Aspose.PDF per .NET con questo tutorial passo passo in C#."
-"title": "Eliminare pagine PDF utilizzando Aspose.PDF e C# Streams&#58; una guida completa"
+"title": "Eliminare pagine PDF utilizzando Aspose.PDF e C# Streams: una guida completa"
 "url": "/it/net/document-manipulation/delete-pdf-pages-aspose-pdf-c-sharp-streams/"
 "weight": 1
 ---

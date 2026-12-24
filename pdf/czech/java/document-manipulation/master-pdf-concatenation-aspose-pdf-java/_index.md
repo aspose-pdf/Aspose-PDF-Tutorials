@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Naučte se efektivně spojovat PDF soubory pomocí Aspose.PDF pro Javu. Tato příručka se zabývá nastavením, implementací kódu a praktickými aplikacemi."
-"title": "Efektivní zřetězení PDF pomocí Aspose.PDF v Javě&#58; Komplexní průvodce"
+"title": "Efektivní zřetězení PDF pomocí Aspose.PDF v Javě: Komplexní průvodce"
 "url": "/cs/java/document-manipulation/master-pdf-concatenation-aspose-pdf-java/"
 "weight": 1
 ---

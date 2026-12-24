@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Erfahren Sie, wie Sie mit Aspose.PDF .NET den Status von Druckaufträgen prüfen und sicheres Drucken mit Identitätswechsel durchführen. Diese Anleitung behandelt Einrichtung, Implementierung und praktische Anwendungen."
-"title": "Master Aspose.PDF .NET&#58; Überprüfen Sie den Druckauftragsstatus und verwenden Sie Identitätswechsel für sicheres Drucken"
+"title": "Master Aspose.PDF .NET: Überprüfen Sie den Druckauftragsstatus und verwenden Sie Identitätswechsel für sicheres Drucken"
 "url": "/de/net/printing-rendering/aspose-pdf-net-check-print-job-status-impersonation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET を使用して PDF ファイルのデジタル署名を検証する方法を学びましょう。ステップバイステップのガイドで、ドキュメントの整合性と信頼性を確保しましょう。"
-"title": "Aspose.PDF .NET をマスターする&#58; PDF ファイルのデジタル署名を検証する方法"
+"title": "Aspose.PDF .NET をマスターする: PDF ファイルのデジタル署名を検証する方法"
 "url": "/ja/net/digital-signatures/aspose-pdf-net-verify-digital-signature/"
 "weight": 1
 ---

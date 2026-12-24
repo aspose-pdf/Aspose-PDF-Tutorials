@@ -1,5 +1,5 @@
 ---
-title: "Generate LaTeX-Powered PDFs Using Aspose.PDF for Java&#58; A Comprehensive Guide"
+title: "Generate LaTeX-Powered PDFs Using Aspose.PDF for Java: A Comprehensive Guide"
 description: "Learn how to create dynamic, mathematically-rich PDF documents using Aspose.PDF for Java. This guide covers everything from setup to embedding LaTeX scripts."
 date: "2025-04-14"
 weight: 1

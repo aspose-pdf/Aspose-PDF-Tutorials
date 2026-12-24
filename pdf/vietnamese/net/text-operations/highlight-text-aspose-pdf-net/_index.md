@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách làm nổi bật văn bản hiệu quả trong tài liệu PDF bằng Aspose.PDF .NET, với hướng dẫn từng bước và ví dụ mã."
-"title": "Cách làm nổi bật văn bản trong tệp PDF bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách làm nổi bật văn bản trong tệp PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/text-operations/highlight-text-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u afbeeldingenstempels aan uw PDF's toevoegt met Aspose.PDF voor Java. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen met codevoorbeelden."
-"title": "Aspose.PDF Java&#58; Afbeeldingsstempel toevoegen aan PDF - Handleiding voor documentmanipulatie"
+"title": "Aspose.PDF Java: Afbeeldingsstempel toevoegen aan PDF - Handleiding voor documentmanipulatie"
 "url": "/nl/java/document-manipulation/aspose-pdf-java-add-image-stamp-pdf/"
 "weight": 1
 ---

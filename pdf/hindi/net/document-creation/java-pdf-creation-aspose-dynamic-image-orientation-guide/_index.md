@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": ".NET के लिए Aspose.PDF का उपयोग करके जावा-आधारित पीडीएफ निर्माण को स्वचालित करने का तरीका जानें, आयामों के आधार पर छवि अभिविन्यास को गतिशील रूप से समायोजित करना।"
-"title": ".NET डेवलपर्स के लिए Aspose&#58; डायनेमिक इमेज ओरिएंटेशन गाइड के साथ Java PDF निर्माण"
+"title": ".NET डेवलपर्स के लिए Aspose: डायनेमिक इमेज ओरिएंटेशन गाइड के साथ Java PDF निर्माण"
 "url": "/hi/net/document-creation/java-pdf-creation-aspose-dynamic-image-orientation-guide/"
 "weight": 1
 ---

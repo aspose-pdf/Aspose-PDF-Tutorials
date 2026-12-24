@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách cải thiện biểu mẫu PDF của bạn bằng JavaScript và Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, áp dụng hành động và khắc phục sự cố để làm cho tài liệu của bạn có tính tương tác."
-"title": "Cải thiện biểu mẫu PDF bằng JavaScript bằng cách sử dụng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cải thiện biểu mẫu PDF bằng JavaScript bằng cách sử dụng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/forms-annotations/enhancing-pdf-forms-javascript-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Add Stamp & Configure PDF Properties with Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Add Stamp & Configure PDF Properties with Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to add stamps and configure document properties in PDFs using Aspose.PDF for .NET. This guide covers installation, setup, and practical applications."
 date: "2025-04-11"
 weight: 1

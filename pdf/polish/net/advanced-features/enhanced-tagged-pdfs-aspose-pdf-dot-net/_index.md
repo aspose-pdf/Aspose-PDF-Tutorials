@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak tworzyć dostępne, oznaczone pliki PDF za pomocą Aspose.PDF dla .NET. Ustaw tytuły, tekst alternatywny i atrybuty układu, takie jak BBox, za pomocą C#. Popraw dostępność dokumentu."
-"title": "Utwórz dostępne pliki PDF z tagami przy użyciu Aspose.PDF dla platformy .NET&#58; Ulepsz tytuły, tekst alternatywny i układ"
+"title": "Utwórz dostępne pliki PDF z tagami przy użyciu Aspose.PDF dla platformy .NET: Ulepsz tytuły, tekst alternatywny i układ"
 "url": "/pl/net/advanced-features/enhanced-tagged-pdfs-aspose-pdf-dot-net/"
 "weight": 1
 ---

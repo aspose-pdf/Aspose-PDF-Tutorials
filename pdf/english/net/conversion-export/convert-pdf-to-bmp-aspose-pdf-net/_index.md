@@ -1,5 +1,5 @@
 ---
-title: "Convert PDF to BMP Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "Convert PDF to BMP Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to convert PDF pages into high-quality BMP images using Aspose.PDF for .NET with this comprehensive guide."
 date: "2025-04-11"
 weight: 1

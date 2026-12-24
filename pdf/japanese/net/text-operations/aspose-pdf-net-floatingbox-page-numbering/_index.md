@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET を使用してページ番号を追加する方法と、FloatingBox 機能の実装方法をステップバイステップで解説します。ドキュメントのナビゲーションとプロフェッショナリズムを向上させましょう。"
-"title": "Aspose.PDF .NET&#58; FloatingBox を使用して PDF にページ番号を追加する"
+"title": "Aspose.PDF .NET: FloatingBox を使用して PDF にページ番号を追加する"
 "url": "/ja/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 PDF에 이미지와 텍스트를 추가하는 방법을 알아보세요. 이 포괄적인 가이드는 설정부터 구현까지 모든 것을 다루며, 문서 편집 실력 향상에 도움이 됩니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에 이미지와 텍스트를 추가하는 방법&#58; 단계별 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에 이미지와 텍스트를 추가하는 방법: 단계별 가이드"
 "url": "/ko/net/images-graphics/adding-images-text-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

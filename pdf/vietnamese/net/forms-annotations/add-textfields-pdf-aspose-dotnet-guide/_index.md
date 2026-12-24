@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Tìm hiểu cách thêm trường văn bản động vào biểu mẫu PDF hiện có bằng Aspose.PDF cho .NET, giúp bạn quản lý tài liệu dễ dàng và chính xác hơn."
-"title": "Thêm TextFields vào biểu mẫu PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Thêm TextFields vào biểu mẫu PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/forms-annotations/add-textfields-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

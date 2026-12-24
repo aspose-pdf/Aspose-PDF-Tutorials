@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF Net에 대한 코드 튜토리얼"
-"title": "Aspose.PDF .NET을 사용한 PDF 주석 마스터링&#58; 자유 텍스트"
+"title": "Aspose.PDF .NET을 사용한 PDF 주석 마스터링: 자유 텍스트"
 "url": "/ko/net/forms-annotations/aspose-pdf-net-free-text-annotations/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Extract PDF Form Fields Using Aspose.PDF for Java&#58; A Comprehensive Guide"
+title: "How to Extract PDF Form Fields Using Aspose.PDF for Java: A Comprehensive Guide"
 description: "Learn how to extract form fields from PDFs using Aspose.PDF for Java. This guide covers setup, implementation, and practical applications."
 date: "2025-04-14"
 weight: 1

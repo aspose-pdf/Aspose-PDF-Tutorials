@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF kullanarak Java PDF'lerinde metin düzenlemeyi nasıl yapacağınızı öğrenin. Bu kılavuz, metni etkili bir şekilde yüklemeyi, aramayı, çıkarmayı ve değiştirmeyi kapsar."
-"title": "Aspose.PDF&#58; ile Java PDF Metin İşleme Tam Bir Kılavuz"
+"title": "Aspose.PDF: ile Java PDF Metin İşleme Tam Bir Kılavuz"
 "url": "/tr/java/text-operations/java-aspose-pdf-text-manipulation/"
 "weight": 1
 ---

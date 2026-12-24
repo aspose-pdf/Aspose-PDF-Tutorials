@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak dynamicznie aktualizować łącza PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, implementację i rozwiązywanie problemów w celu modyfikowania hiperłączy w C#."
-"title": "Ustawianie miejsc docelowych łączy PDF za pomocą Aspose.PDF dla .NET&#58; Kompletny przewodnik po aktualizowaniu hiperłączy w plikach PDF"
+"title": "Ustawianie miejsc docelowych łączy PDF za pomocą Aspose.PDF dla .NET: Kompletny przewodnik po aktualizowaniu hiperłączy w plikach PDF"
 "url": "/pl/net/bookmarks-navigation/set-pdf-link-destinations-aspose-pdf-net/"
 "weight": 1
 ---

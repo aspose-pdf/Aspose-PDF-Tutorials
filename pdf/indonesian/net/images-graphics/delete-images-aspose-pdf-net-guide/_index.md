@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menghapus gambar dari file PDF menggunakan Aspose.PDF untuk .NET. Panduan lengkap ini mencakup pengaturan, penerapan, dan aplikasi praktis."
-"title": "Cara Menghapus Gambar dari PDF Menggunakan Aspose.PDF .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menghapus Gambar dari PDF Menggunakan Aspose.PDF .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/images-graphics/delete-images-aspose-pdf-net-guide/"
 "weight": 1
 ---

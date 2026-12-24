@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何套用 Aspose.PDF 授權並使用 C# 將 PDF 轉換為具有自訂 CSS 的 HTML。立即解鎖全部文件處理功能。"
-"title": "掌握 Aspose.PDF .NET&#58;使用自訂 CSS 將 PDF 轉換為 HTML"
+"title": "掌握 Aspose.PDF .NET:使用自訂 CSS 將 PDF 轉換為 HTML"
 "url": "/zh-hant/net/conversion-export/aspose-pdf-net-license-html-conversion-custom-css/"
 "weight": 1
 ---

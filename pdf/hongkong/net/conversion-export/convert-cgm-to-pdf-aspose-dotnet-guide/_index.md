@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 將電腦圖形元檔案 (CGM) 影像轉換為 PDF 格式。本指南涵蓋設定、轉換步驟和故障排除提示。"
-"title": "如何使用 Aspose.PDF for .NET&#58; 將 CGM 檔案轉換為 PDF開發者指南"
+"title": "如何使用 Aspose.PDF for .NET: 將 CGM 檔案轉換為 PDF開發者指南"
 "url": "/zh-hant/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

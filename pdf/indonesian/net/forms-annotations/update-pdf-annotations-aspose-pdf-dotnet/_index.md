@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara memperbarui anotasi PDF secara terprogram menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup kiat penyiapan, penerapan, dan performa."
-"title": "Memperbarui Anotasi PDF dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Memperbarui Anotasi PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/forms-annotations/update-pdf-annotations-aspose-pdf-dotnet/"
 "weight": 1
 ---

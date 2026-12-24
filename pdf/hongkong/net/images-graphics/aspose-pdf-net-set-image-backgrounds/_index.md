@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 設定影像背景來增強您的 PDF 文件。本指南涵蓋設定、實作和優化技巧。"
-"title": "使用 Aspose.PDF for .NET&#58; 在 PDF 中設定影像背景綜合指南"
+"title": "使用 Aspose.PDF for .NET: 在 PDF 中設定影像背景綜合指南"
 "url": "/zh-hant/net/images-graphics/aspose-pdf-net-set-image-backgrounds/"
 "weight": 1
 ---

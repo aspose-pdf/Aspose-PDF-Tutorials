@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u lege pagina's in een PDF-document kunt invoegen en toevoegen met Aspose.PDF voor Java. Deze handleiding behandelt de installatie, implementatie en aanbevolen procedures."
-"title": "Lege pagina's invoegen of toevoegen in een PDF met Aspose.PDF Java&#58; een uitgebreide handleiding"
+"title": "Lege pagina's invoegen of toevoegen in een PDF met Aspose.PDF Java: een uitgebreide handleiding"
 "url": "/nl/java/document-manipulation/insert-append-empty-pages-aspose-pdf-java/"
 "weight": 1
 ---

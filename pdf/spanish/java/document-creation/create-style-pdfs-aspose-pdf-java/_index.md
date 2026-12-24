@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a crear, aplicar estilo y manipular documentos PDF con Aspose.PDF para Java. Esta guía abarca todo, desde la configuración hasta la adición de páginas y el dibujo de líneas."
-"title": "Guía completa&#58; Cómo crear y aplicar estilo a archivos PDF con Aspose.PDF para Java"
+"title": "Guía completa: Cómo crear y aplicar estilo a archivos PDF con Aspose.PDF para Java"
 "url": "/es/java/document-creation/create-style-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

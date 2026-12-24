@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 접근 가능한 다국어 태그가 지정된 PDF 문서를 만드는 방법을 알아보고, 사용자 경험과 접근성을 향상시켜 보세요."
-"title": "Aspose.PDF for .NET을 사용하여 다국어 태그가 지정된 PDF 만들기&#58; 포괄적인 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 다국어 태그가 지정된 PDF 만들기: 포괄적인 가이드"
 "url": "/ko/net/advanced-features/create-multilingual-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

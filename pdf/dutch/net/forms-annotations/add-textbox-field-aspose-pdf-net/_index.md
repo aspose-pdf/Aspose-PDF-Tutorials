@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u tekstvakvelden kunt toevoegen en aanpassen in PDF-documenten met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Hoe u tekstvakvelden toevoegt aan PDF's met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u tekstvakvelden toevoegt aan PDF's met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/forms-annotations/add-textbox-field-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come aggiungere oggetti linea nei PDF utilizzando Aspose.PDF per .NET. Questa guida illustra la configurazione, esempi di codice e applicazioni pratiche."
-"title": "Come aggiungere un oggetto linea in un PDF utilizzando Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Come aggiungere un oggetto linea in un PDF utilizzando Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/"
 "weight": 1
 ---

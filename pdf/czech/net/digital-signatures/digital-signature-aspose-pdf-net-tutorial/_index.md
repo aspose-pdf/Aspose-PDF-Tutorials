@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Naučte se, jak implementovat digitální podpisy do PDF pomocí Aspose.PDF pro .NET. Tato příručka se zabývá nastavením, procesy podepisování a správou vzhledu podpisů."
-"title": "Digitální podpisy v PDF souborech s Aspose.PDF pro .NET&#58; Komplexní průvodce"
+"title": "Digitální podpisy v PDF souborech s Aspose.PDF pro .NET: Komplexní průvodce"
 "url": "/cs/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/"
 "weight": 1
 ---

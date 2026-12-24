@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF 속성에 접근하고 수정하는 방법을 알아보세요. 이 가이드에서는 문서 메타데이터, 창 설정, 읽기 순서 등에 대해 다룹니다."
-"title": "Aspose.PDF for Java를 사용하여 PDF 속성에 액세스하고 수정하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF 속성에 액세스하고 수정하는 방법: 포괄적인 가이드"
 "url": "/ko/java/metadata-document-info/aspose-pdf-java-access-modify-properties/"
 "weight": 1
 ---

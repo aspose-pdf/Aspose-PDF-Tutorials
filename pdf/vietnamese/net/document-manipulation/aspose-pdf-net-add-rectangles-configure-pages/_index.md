@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Làm chủ việc thêm hình chữ nhật và cấu hình các trang trong PDF bằng Aspose.PDF cho .NET. Thực hiện theo hướng dẫn này để tìm hiểu các kỹ thuật thao tác tài liệu hiệu quả."
-"title": "Thêm hình chữ nhật và định cấu hình trang PDF bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Thêm hình chữ nhật và định cấu hình trang PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/document-manipulation/aspose-pdf-net-add-rectangles-configure-pages/"
 "weight": 1
 ---

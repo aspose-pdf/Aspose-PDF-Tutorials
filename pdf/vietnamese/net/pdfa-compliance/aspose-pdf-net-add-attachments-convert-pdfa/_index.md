@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Hướng dẫn mã cho Aspose.PDF Net"
-"title": "Aspose.PDF .NET&#58; Thêm tệp đính kèm & chuyển đổi sang PDF/A"
+"title": "Aspose.PDF .NET: Thêm tệp đính kèm & chuyển đổi sang PDF/A"
 "url": "/vi/net/pdfa-compliance/aspose-pdf-net-add-attachments-convert-pdfa/"
 "weight": 1
 ---

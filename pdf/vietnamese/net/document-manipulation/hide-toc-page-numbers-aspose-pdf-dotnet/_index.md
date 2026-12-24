@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách xóa số trang khỏi Mục lục trong tệp PDF của bạn bằng Aspose.PDF cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước và các tùy chọn cấu hình chính."
-"title": "Ẩn số trang TOC trong PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Ẩn số trang TOC trong PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/document-manipulation/hide-toc-page-numbers-aspose-pdf-dotnet/"
 "weight": 1
 ---

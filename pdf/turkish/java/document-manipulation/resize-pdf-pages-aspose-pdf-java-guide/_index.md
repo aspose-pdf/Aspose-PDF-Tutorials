@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "PDF sayfalarının yeniden boyutlandırılmasını kolaylıkla otomatikleştirmek için Aspose.PDF for Java'yı nasıl kullanacağınızı öğrenin. Bu kılavuz, kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.PDF Java&#58;yı Kullanarak PDF Sayfalarını Yeniden Boyutlandırma Otomatik Düzen Yönetimine Yönelik Bir Geliştirici Kılavuzu"
+"title": "Aspose.PDF Java:yı Kullanarak PDF Sayfalarını Yeniden Boyutlandırma Otomatik Düzen Yönetimine Yönelik Bir Geliştirici Kılavuzu"
 "url": "/tr/java/document-manipulation/resize-pdf-pages-aspose-pdf-java-guide/"
 "weight": 1
 ---

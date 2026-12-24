@@ -1,5 +1,5 @@
 ---
-title: "How to Add HTML Content to PDFs Using Aspose.PDF .NET&#58; A Complete Guide"
+title: "How to Add HTML Content to PDFs Using Aspose.PDF .NET: A Complete Guide"
 description: "Learn how to seamlessly add HTML content to PDF documents using Aspose.PDF .NET. This guide covers setup, implementation, and practical applications for dynamic document generation."
 date: "2025-04-11"
 weight: 1

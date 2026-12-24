@@ -1,5 +1,5 @@
 ---
-title: "Create PDFs with Text Borders Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Create PDFs with Text Borders Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to create and customize PDF documents with text borders using Aspose.PDF for .NET, enhancing your reports, invoices, and brochures."
 date: "2025-04-11"
 weight: 1

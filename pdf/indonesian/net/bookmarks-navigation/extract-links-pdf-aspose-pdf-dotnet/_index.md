@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengekstrak hyperlink dari dokumen PDF secara efisien menggunakan Aspose.PDF for .NET dengan panduan terperinci ini. Temukan alat dan langkah yang diperlukan untuk penerapan yang lancar."
-"title": "Cara Mengekstrak Hyperlink dari PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengekstrak Hyperlink dari PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/"
 "weight": 1
 ---

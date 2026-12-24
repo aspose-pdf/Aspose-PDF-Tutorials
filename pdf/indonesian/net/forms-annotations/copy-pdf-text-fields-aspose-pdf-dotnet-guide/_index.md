@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menyalin kolom teks secara efisien di antara dokumen PDF menggunakan Aspose.PDF untuk .NET. Ikuti panduan lengkap ini dengan petunjuk langkah demi langkah dan praktik terbaik."
-"title": "Cara Menyalin Kolom Teks PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menyalin Kolom Teks PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/forms-annotations/copy-pdf-text-fields-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

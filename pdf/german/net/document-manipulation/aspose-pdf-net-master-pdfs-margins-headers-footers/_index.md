@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Meistern Sie das Festlegen von Seitenrändern und Anpassen von Kopf- und Fußzeilen in Ihren PDFs mit Aspose.PDF für .NET. Folgen Sie dieser ausführlichen Anleitung, um die Konsistenz des Dokumentlayouts zu verbessern."
-"title": "Aspose.PDF .NET&#58; PDF-Ränder festlegen und Kopf-/Fußzeilen anpassen"
+"title": "Aspose.PDF .NET: PDF-Ränder festlegen und Kopf-/Fußzeilen anpassen"
 "url": "/de/net/document-manipulation/aspose-pdf-net-master-pdfs-margins-headers-footers/"
 "weight": 1
 ---

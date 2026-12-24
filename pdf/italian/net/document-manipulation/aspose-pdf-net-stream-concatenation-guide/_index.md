@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come concatenare flussi PDF utilizzando Aspose.PDF per .NET con questa guida completa. Esplora istruzioni dettagliate, prerequisiti e applicazioni pratiche."
-"title": "Come concatenare flussi PDF utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Come concatenare flussi PDF utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/document-manipulation/aspose-pdf-net-stream-concatenation-guide/"
 "weight": 1
 ---

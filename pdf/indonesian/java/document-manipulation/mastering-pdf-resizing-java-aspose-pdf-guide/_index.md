@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara mengubah ukuran konten PDF secara efisien dengan Aspose.PDF untuk Java. Panduan ini mencakup pemuatan, manipulasi, dan penyimpanan dokumen PDF."
-"title": "Cara Mengubah Ukuran Konten PDF di Java Menggunakan Aspose.PDF&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengubah Ukuran Konten PDF di Java Menggunakan Aspose.PDF: Panduan Langkah demi Langkah"
 "url": "/id/java/document-manipulation/mastering-pdf-resizing-java-aspose-pdf-guide/"
 "weight": 1
 ---

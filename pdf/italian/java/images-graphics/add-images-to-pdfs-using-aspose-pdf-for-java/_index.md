@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come aggiungere immagini ai documenti PDF senza problemi utilizzando Aspose.PDF per Java. Migliora i tuoi contenuti digitali con questa guida completa."
-"title": "Padroneggiare l'integrazione delle immagini nei PDF&#58; una guida passo passo all'utilizzo di Aspose.PDF per Java"
+"title": "Padroneggiare l'integrazione delle immagini nei PDF: una guida passo passo all'utilizzo di Aspose.PDF per Java"
 "url": "/it/java/images-graphics/add-images-to-pdfs-using-aspose-pdf-for-java/"
 "weight": 1
 ---

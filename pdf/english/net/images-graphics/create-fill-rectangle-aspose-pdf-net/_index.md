@@ -1,5 +1,5 @@
 ---
-title: "Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to create and fill rectangles in PDF documents using Aspose.PDF for .NET. This step-by-step guide covers everything from setup to implementation with C#."
 date: "2025-04-11"
 weight: 1

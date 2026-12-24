@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a usar Aspose.PDF .NET para etiquetado accesible en archivos PDF. Configure títulos, idiomas y estructuras lógicas fácilmente."
-"title": "Aspose.PDF .NET&#58; Mejora de la accesibilidad de PDF mediante etiquetado"
+"title": "Aspose.PDF .NET: Mejora de la accesibilidad de PDF mediante etiquetado"
 "url": "/es/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/"
 "weight": 1
 ---

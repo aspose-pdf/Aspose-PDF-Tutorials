@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u efficiënt gegevens importeert in PDF-formulieren met C# en Aspose.PDF voor .NET. Stroomlijn uw workflows en verbeter uw gegevensbeheer."
-"title": "PDF-formuliergegevens importeren met C# en Aspose.PDF voor .NET&#58; een complete handleiding"
+"title": "PDF-formuliergegevens importeren met C# en Aspose.PDF voor .NET: een complete handleiding"
 "url": "/nl/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/"
 "weight": 1
 ---

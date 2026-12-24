@@ -1,5 +1,5 @@
 ---
-title: "Master PDF Annotations with Aspose.PDF .NET&#58; A Comprehensive Guide"
+title: "Master PDF Annotations with Aspose.PDF .NET: A Comprehensive Guide"
 description: "Learn how to efficiently load, access, and manipulate PDF annotations using Aspose.PDF for .NET. Ideal for developers working on document management systems."
 date: "2025-04-10"
 weight: 1

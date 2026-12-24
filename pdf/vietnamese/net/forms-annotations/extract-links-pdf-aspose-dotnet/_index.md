@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách trích xuất liên kết từ PDF bằng Aspose.PDF cho .NET với hướng dẫn từng bước này. Nâng cao kỹ năng xử lý tài liệu của bạn."
-"title": "Cách trích xuất liên kết từ PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách trích xuất liên kết từ PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/forms-annotations/extract-links-pdf-aspose-dotnet/"
 "weight": 1
 ---

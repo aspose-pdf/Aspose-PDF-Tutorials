@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "掌握使用 Aspose.PDF for .NET 處理 PDF 註解。學習有效地載入、存取和操作 PDF 註釋。"
-"title": "使用 Aspose.PDF .NET&#58; 高效處理 PDF 註解開發者指南"
+"title": "使用 Aspose.PDF .NET: 高效處理 PDF 註解開發者指南"
 "url": "/zh-hant/net/forms-annotations/master-aspose-pdf-dotnet-annotation-handling/"
 "weight": 1
 ---

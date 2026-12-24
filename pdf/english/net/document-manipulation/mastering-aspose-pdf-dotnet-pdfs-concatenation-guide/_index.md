@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.PDF for .NET&#58; Efficient PDF Concatenation Guide"
+title: "Master Aspose.PDF for .NET: Efficient PDF Concatenation Guide"
 description: "Learn how to concatenate PDFs using Aspose.PDF for .NET with this comprehensive guide. Streamline your document processing tasks easily."
 date: "2025-04-13"
 weight: 1

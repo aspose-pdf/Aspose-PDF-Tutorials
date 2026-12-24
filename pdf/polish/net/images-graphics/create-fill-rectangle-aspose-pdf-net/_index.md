@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak tworzyć i wypełniać prostokąty w dokumentach PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik krok po kroku obejmuje wszystko, od konfiguracji po implementację za pomocą C#."
-"title": "Tworzenie i wypełnianie prostokątów w plikach PDF za pomocą Aspose.PDF dla .NET&#58; Przewodnik krok po kroku"
+"title": "Tworzenie i wypełnianie prostokątów w plikach PDF za pomocą Aspose.PDF dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/images-graphics/create-fill-rectangle-aspose-pdf-net/"
 "weight": 1
 ---

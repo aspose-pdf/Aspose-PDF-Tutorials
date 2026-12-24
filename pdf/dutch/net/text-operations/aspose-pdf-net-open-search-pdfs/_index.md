@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u Aspose.PDF voor .NET gebruikt om PDF-documenten te openen en te doorzoeken. Deze handleiding behandelt de installatie, het zoeken naar tekst op specifieke pagina's en praktische toepassingen."
-"title": "Master Aspose.PDF voor .NET&#58; PDF-documenten efficiënt openen en doorzoeken"
+"title": "Master Aspose.PDF voor .NET: PDF-documenten efficiënt openen en doorzoeken"
 "url": "/nl/net/text-operations/aspose-pdf-net-open-search-pdfs/"
 "weight": 1
 ---

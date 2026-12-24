@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Узнайте, как добавлять и стилизовать текст в PDF-файлах с помощью Aspose.PDF для .NET. Это руководство охватывает настройку, стили, гиперссылки и практические приложения."
-"title": "Мастер обработки текста PDF с помощью Aspose.PDF для .NET&#58; Подробное руководство"
+"title": "Мастер обработки текста PDF с помощью Aspose.PDF для .NET: Подробное руководство"
 "url": "/ru/net/text-operations/mastering-pdf-text-manipulation-aspose-dotnet/"
 "weight": 1
 ---

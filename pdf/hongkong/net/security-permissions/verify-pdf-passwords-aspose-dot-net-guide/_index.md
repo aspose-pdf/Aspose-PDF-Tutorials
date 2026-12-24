@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 C# 中的 Aspose.PDF for .NET 驗證 PDF 密碼。本綜合指南簡化了文件安全和存取控制。"
-"title": "使用 Aspose.PDF .NET&#58; 驗證 PDF 密碼安全與權限逐步指南"
+"title": "使用 Aspose.PDF .NET: 驗證 PDF 密碼安全與權限逐步指南"
 "url": "/zh-hant/net/security-permissions/verify-pdf-passwords-aspose-dot-net-guide/"
 "weight": 1
 ---

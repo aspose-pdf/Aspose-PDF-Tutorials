@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuat PDF bertag yang dapat diakses dengan Aspose.PDF untuk .NET. Tetapkan judul, teks alt, dan atribut tata letak seperti BBox menggunakan C#. Tingkatkan aksesibilitas dokumen."
-"title": "Buat PDF Bertag yang Dapat Diakses Menggunakan Aspose.PDF untuk .NET&#58; Tingkatkan Judul, Teks Alt, dan Tata Letak"
+"title": "Buat PDF Bertag yang Dapat Diakses Menggunakan Aspose.PDF untuk .NET: Tingkatkan Judul, Teks Alt, dan Tata Letak"
 "url": "/id/net/advanced-features/enhanced-tagged-pdfs-aspose-pdf-dot-net/"
 "weight": 1
 ---

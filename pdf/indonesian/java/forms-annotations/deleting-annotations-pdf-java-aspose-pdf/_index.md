@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara menghapus anotasi dari PDF menggunakan Aspose.PDF untuk Java dengan panduan lengkap ini. Sempurna untuk pengembang yang mengerjakan otomatisasi dokumen."
-"title": "Cara Menghapus Anotasi PDF di Java Menggunakan Aspose.PDF&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menghapus Anotasi PDF di Java Menggunakan Aspose.PDF: Panduan Langkah demi Langkah"
 "url": "/id/java/forms-annotations/deleting-annotations-pdf-java-aspose-pdf/"
 "weight": 1
 ---

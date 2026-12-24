@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a administrar y optimizar el orden de las pestañas en formularios PDF con Aspose.PDF para .NET. Optimice sus flujos de trabajo con nuestra guía paso a paso."
-"title": "Optimice el orden de las pestañas de los formularios PDF con Aspose.PDF .NET&#58; una guía completa"
+"title": "Optimice el orden de las pestañas de los formularios PDF con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/forms-annotations/mastering-pdf-form-tab-order-management-aspose-pdf-net/"
 "weight": 1
 ---

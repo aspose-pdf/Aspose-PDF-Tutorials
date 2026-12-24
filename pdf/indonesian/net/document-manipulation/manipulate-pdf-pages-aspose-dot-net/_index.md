@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara memanipulasi halaman PDF secara efisien menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup cara memutar, memperbesar, dan mengatur titik asal tanpa Adobe Acrobat."
-"title": "Manipulasi Halaman PDF yang Efisien dengan Aspose.PDF untuk .NET&#58; Panduan Pengembang"
+"title": "Manipulasi Halaman PDF yang Efisien dengan Aspose.PDF untuk .NET: Panduan Pengembang"
 "url": "/id/net/document-manipulation/manipulate-pdf-pages-aspose-dot-net/"
 "weight": 1
 ---

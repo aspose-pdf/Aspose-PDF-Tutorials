@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Naučte se, jak efektivně extrahovat text z PDF dokumentů pomocí Aspose.PDF pro Javu. Tato příručka se zabývá nastavením, příklady kódu a osvědčenými postupy."
-"title": "Extrakce textu z PDF pomocí Aspose.PDF v Javě&#58; Komplexní průvodce pro vývojáře"
+"title": "Extrakce textu z PDF pomocí Aspose.PDF v Javě: Komplexní průvodce pro vývojáře"
 "url": "/cs/java/text-operations/aspose-pdf-java-extract-text-pdfs/"
 "weight": 1
 ---

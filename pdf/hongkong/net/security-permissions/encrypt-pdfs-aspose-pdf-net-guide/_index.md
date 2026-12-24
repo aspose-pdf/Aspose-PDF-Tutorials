@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 透過使用者和擁有者密碼加密 PDF 檔案。請按照此詳細的逐步指南，使用 AES 256 位元加密保護您的文件。"
-"title": "使用 Aspose.PDF .NET&#58; 加密 PDF 檔案安全與權限綜合指南"
+"title": "使用 Aspose.PDF .NET: 加密 PDF 檔案安全與權限綜合指南"
 "url": "/zh-hant/net/security-permissions/encrypt-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

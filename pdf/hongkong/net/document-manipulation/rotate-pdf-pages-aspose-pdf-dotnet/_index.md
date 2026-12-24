@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "了解如何使用 Aspose.PDF for .NET 旋轉 PDF 頁面。本指南介紹了按度旋轉特定頁面，並包含高效文件操作的程式碼範例。"
-"title": "使用 .NET 中的 Aspose.PDF 旋轉 PDF 頁面&#58;開發者指南"
+"title": "使用 .NET 中的 Aspose.PDF 旋轉 PDF 頁面:開發者指南"
 "url": "/zh-hant/net/document-manipulation/rotate-pdf-pages-aspose-pdf-dotnet/"
 "weight": 1
 ---

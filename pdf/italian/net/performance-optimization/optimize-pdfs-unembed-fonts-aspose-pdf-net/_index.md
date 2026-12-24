@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come estrarre i font dai tuoi file PDF utilizzando Aspose.PDF per .NET. Ottimizza le prestazioni dei PDF, riduci le dimensioni dei file e migliora i tempi di caricamento con questa guida passo passo."
-"title": "Come rimuovere i font dai PDF utilizzando Aspose.PDF per .NET&#58; riduzione delle dimensioni dei file e miglioramento delle prestazioni"
+"title": "Come rimuovere i font dai PDF utilizzando Aspose.PDF per .NET: riduzione delle dimensioni dei file e miglioramento delle prestazioni"
 "url": "/it/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/"
 "weight": 1
 ---

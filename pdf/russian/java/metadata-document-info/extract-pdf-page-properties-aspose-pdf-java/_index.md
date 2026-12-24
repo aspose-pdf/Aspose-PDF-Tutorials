@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Узнайте, как извлечь свойства страницы из документа PDF с помощью Aspose.PDF для Java. Это руководство охватывает настройку, примеры кода и практические приложения."
-"title": "Извлечение свойств страницы PDF с помощью Aspose.PDF для Java&#58; Полное руководство"
+"title": "Извлечение свойств страницы PDF с помощью Aspose.PDF для Java: Полное руководство"
 "url": "/ru/java/metadata-document-info/extract-pdf-page-properties-aspose-pdf-java/"
 "weight": 1
 ---

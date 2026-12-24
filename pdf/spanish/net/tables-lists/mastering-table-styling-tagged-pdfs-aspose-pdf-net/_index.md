@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a aplicar estilos a tablas en archivos PDF etiquetados con Aspose.PDF para .NET. Mejore la accesibilidad y la estética, garantizando al mismo tiempo el cumplimiento de los estándares PDF/UA."
-"title": "Cómo dominar el estilo de tablas en archivos PDF etiquetados con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo dominar el estilo de tablas en archivos PDF etiquetados con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/tables-lists/mastering-table-styling-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

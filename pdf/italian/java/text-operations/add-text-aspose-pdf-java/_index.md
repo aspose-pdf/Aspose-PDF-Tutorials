@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come aggiungere testo formattato a un PDF utilizzando Aspose.PDF per Java. Questa guida illustra la configurazione, l'implementazione e le best practice."
-"title": "Aggiungere testo a PDF con Aspose.PDF per Java&#58; una guida passo passo"
+"title": "Aggiungere testo a PDF con Aspose.PDF per Java: una guida passo passo"
 "url": "/it/java/text-operations/add-text-aspose-pdf-java/"
 "weight": 1
 ---

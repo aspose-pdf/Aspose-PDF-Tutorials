@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u efficiënt afbeeldingen uit PDF-bestanden kunt extraheren met Aspose.PDF voor .NET met deze uitgebreide gids, vol codevoorbeelden en aanbevolen procedures."
-"title": "Afbeeldingen uit PDF's extraheren met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Afbeeldingen uit PDF's extraheren met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/images-graphics/extract-images-aspose-pdf-dot-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thêm chân trang đóng dấu văn bản vào mọi trang tài liệu PDF của bạn bằng Aspose.PDF cho .NET với hướng dẫn từng bước của chúng tôi. Tối ưu hóa quá trình xử lý tài liệu một cách hiệu quả."
-"title": "Cách thêm chân trang đóng dấu văn bản vào tệp PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách thêm chân trang đóng dấu văn bản vào tệp PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/"
 "weight": 1
 ---

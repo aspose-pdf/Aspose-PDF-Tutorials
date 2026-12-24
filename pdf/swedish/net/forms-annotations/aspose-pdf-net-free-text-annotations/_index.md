@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "En kodhandledning för Aspose.PDF Net"
-"title": "Bemästra PDF-annoteringar &#50; fritext med Aspose.PDF .NET"
+"title": "Bemästra PDF-annoteringar: fritext med Aspose.PDF .NET"
 "url": "/sv/net/forms-annotations/aspose-pdf-net-free-text-annotations/"
 "weight": 1
 ---

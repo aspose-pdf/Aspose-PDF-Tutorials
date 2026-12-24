@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Naučte se, jak zmenšit obrázky v PDF souborech pomocí Aspose.PDF pro .NET, zmenšit velikost souborů a zároveň zachovat kvalitu. Ideální pro rychlejší načítání a efektivní ukládání."
-"title": "Rychlé zmenšování obrázků v PDF pomocí Aspose.PDF .NET&#58; Efektivní optimalizace a komprese obrázků"
+"title": "Rychlé zmenšování obrázků v PDF pomocí Aspose.PDF .NET: Efektivní optimalizace a komprese obrázků"
 "url": "/cs/net/images-graphics/optimize-pdf-images-aspose-net-fast-compression/"
 "weight": 1
 ---

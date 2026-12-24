@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Pelajari cara mengelola properti kustom dalam dokumen PDF menggunakan Aspose.PDF untuk .NET, menyempurnakan aplikasi berbasis metadata seperti pengarsipan digital dan manajemen dokumen."
-"title": "Menguasai Properti Kustom dalam PDF dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Menguasai Properti Kustom dalam PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/metadata-document-info/aspose-pdf-master-custom-properties/"
 "weight": 1
 ---

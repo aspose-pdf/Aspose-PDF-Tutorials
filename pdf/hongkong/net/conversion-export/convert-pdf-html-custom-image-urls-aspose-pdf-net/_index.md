@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 將 PDF 文件轉換為 HTML 格式，包括自訂圖片 URL 和實施自訂的資源節省策略。"
-"title": "使用 Aspose.PDF .NET&#58; 透過自訂圖像 URL 將 PDF 轉換為 HTML綜合指南"
+"title": "使用 Aspose.PDF .NET: 透過自訂圖像 URL 將 PDF 轉換為 HTML綜合指南"
 "url": "/zh-hant/net/conversion-export/convert-pdf-html-custom-image-urls-aspose-pdf-net/"
 "weight": 1
 ---

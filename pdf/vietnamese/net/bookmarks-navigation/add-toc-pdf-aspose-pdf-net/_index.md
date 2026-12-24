@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thêm mục lục (TOC) vào tài liệu PDF một cách dễ dàng bằng Aspose.PDF .NET, giúp cải thiện tính chuyên nghiệp và khả năng điều hướng tài liệu."
-"title": "Cách thêm mục lục vào tệp PDF bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách thêm mục lục vào tệp PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/bookmarks-navigation/add-toc-pdf-aspose-pdf-net/"
 "weight": 1
 ---

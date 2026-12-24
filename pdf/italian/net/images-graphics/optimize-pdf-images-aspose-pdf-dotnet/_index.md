@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come comprimere e ottimizzare le immagini nei documenti PDF utilizzando Aspose.PDF per .NET, riducendo le dimensioni dei file senza compromettere la qualità. Ideale per sviluppatori e responsabili della gestione dei documenti."
-"title": "Ottimizza le immagini PDF con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Ottimizza le immagini PDF con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/images-graphics/optimize-pdf-images-aspose-pdf-dotnet/"
 "weight": 1
 ---

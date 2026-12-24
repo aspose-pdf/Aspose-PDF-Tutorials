@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDF-Berechtigungen festlegen und verwalten und so eine sichere Dokumentenfreigabe gewährleisten. Folgen Sie unserer Schritt-für-Schritt-Anleitung für eine effiziente Implementierung."
-"title": "So legen Sie PDF-Berechtigungen mit Aspose.PDF für .NET fest&#58; Ein umfassender Leitfaden"
+"title": "So legen Sie PDF-Berechtigungen mit Aspose.PDF für .NET fest: Ein umfassender Leitfaden"
 "url": "/de/net/security-permissions/set-pdf-privileges-aspose-pdf-dotnet/"
 "weight": 1
 ---

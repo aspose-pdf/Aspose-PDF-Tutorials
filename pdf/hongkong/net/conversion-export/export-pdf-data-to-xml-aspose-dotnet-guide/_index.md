@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET（專為 PDF 操作而設計的強大函式庫）將 PDF 表單資料有效率地匯出為結構化 XML。"
-"title": "使用 Aspose.PDF for .NET&#58; 將 PDF 資料匯出為 XML逐步指南"
+"title": "使用 Aspose.PDF for .NET: 將 PDF 資料匯出為 XML逐步指南"
 "url": "/zh-hant/net/conversion-export/export-pdf-data-to-xml-aspose-dotnet-guide/"
 "weight": 1
 ---

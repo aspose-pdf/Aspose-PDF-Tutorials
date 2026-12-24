@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF를 이미지로 변환하고 텍스트를 강조 표시하는 방법을 알아보세요. 이 가이드에서는 설치, 코드 예제, 그리고 모범 사례를 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 변환 및 주석 달기&#58; 포괄적인 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 변환 및 주석 달기: 포괄적인 가이드"
 "url": "/ko/net/conversion-export/convert-annotate-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

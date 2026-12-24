@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menyempurnakan formulir PDF Anda menggunakan Aspose.PDF for .NET dengan menyesuaikan tampilan dan font bidang formulir. Ikuti panduan kami untuk membuat dokumen profesional."
-"title": "Cara Menyesuaikan Bidang Formulir PDF dengan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menyesuaikan Bidang Formulir PDF dengan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/forms-annotations/customize-pdf-form-fields-aspose-dotnet/"
 "weight": 1
 ---

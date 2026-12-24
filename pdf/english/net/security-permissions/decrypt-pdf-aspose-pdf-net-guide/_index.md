@@ -1,5 +1,5 @@
 ---
-title: "How to Decrypt PDFs Using Aspose.PDF for .NET&#58; A Complete Guide"
+title: "How to Decrypt PDFs Using Aspose.PDF for .NET: A Complete Guide"
 description: "Learn how to decrypt PDF files in your .NET applications using Aspose.PDF. This guide covers setup, implementation, and practical applications."
 date: "2025-04-11"
 weight: 1

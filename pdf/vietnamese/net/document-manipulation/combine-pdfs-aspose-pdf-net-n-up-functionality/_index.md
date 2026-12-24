@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách sử dụng Aspose.PDF cho .NET để kết hợp hiệu quả nhiều tệp PDF bằng chức năng N-Up. Lý tưởng cho các nhà phát triển muốn hợp lý hóa thao tác tài liệu."
-"title": "Master Aspose.PDF cho .NET&#58; Kết hợp PDF liền mạch bằng chức năng N-Up"
+"title": "Master Aspose.PDF cho .NET: Kết hợp PDF liền mạch bằng chức năng N-Up"
 "url": "/vi/net/document-manipulation/combine-pdfs-aspose-pdf-net-n-up-functionality/"
 "weight": 1
 ---

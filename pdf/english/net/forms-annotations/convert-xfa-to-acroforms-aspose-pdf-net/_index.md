@@ -1,5 +1,5 @@
 ---
-title: "Convert XFA Forms to AcroForms Using Aspose.PDF for .NET&#58; A Complete Guide"
+title: "Convert XFA Forms to AcroForms Using Aspose.PDF for .NET: A Complete Guide"
 description: "Learn how to convert dynamic XFA forms into standard AcroForms using Aspose.PDF for .NET. This step-by-step guide covers setup, conversion process, and troubleshooting tips."
 date: "2025-04-10"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak skutecznie manipulować formularzami XFA za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje łatwe ładowanie, edytowanie i zapisywanie plików PDF."
-"title": "Opanowanie manipulacji formularzami XFA za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik"
+"title": "Opanowanie manipulacji formularzami XFA za pomocą Aspose.PDF .NET: Kompleksowy przewodnik"
 "url": "/pl/net/forms-annotations/aspose-pdf-net-xfa-form-manipulation/"
 "weight": 1
 ---

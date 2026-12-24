@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u PDF-documenten met tekstranden kunt maken en aanpassen met Aspose.PDF voor .NET, waarmee u uw rapporten, facturen en brochures kunt verbeteren."
-"title": "PDF's met tekstranden maken met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "PDF's met tekstranden maken met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/text-operations/pdf-creation-aspose-net-text-borders/"
 "weight": 1
 ---

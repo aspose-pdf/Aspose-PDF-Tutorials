@@ -1,5 +1,5 @@
 ---
-title: "Enhance PDF Fields with Aspose.PDF Facades in .NET&#58; A Step-by-Step Guide"
+title: "Enhance PDF Fields with Aspose.PDF Facades in .NET: A Step-by-Step Guide"
 description: "Learn how to streamline PDF field customization using Aspose.PDF for .NET. This guide covers setup, editing, and decoration techniques."
 date: "2025-04-12"
 weight: 1

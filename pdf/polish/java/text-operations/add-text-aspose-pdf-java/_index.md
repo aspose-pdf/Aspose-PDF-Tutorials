@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak dodać sformatowany tekst do pliku PDF za pomocą Aspose.PDF dla Java. Ten przewodnik obejmuje konfigurację, implementację i najlepsze praktyki."
-"title": "Dodaj tekst do pliku PDF za pomocą Aspose.PDF dla Java&#58; Przewodnik krok po kroku"
+"title": "Dodaj tekst do pliku PDF za pomocą Aspose.PDF dla Java: Przewodnik krok po kroku"
 "url": "/pl/java/text-operations/add-text-aspose-pdf-java/"
 "weight": 1
 ---

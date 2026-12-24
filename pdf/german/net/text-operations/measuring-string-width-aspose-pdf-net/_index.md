@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Erfahren Sie, wie Sie Zeichenfolgenbreiten mit Aspose.PDF für .NET mit Font- und TextState-Objekten präzise messen. Dieser Leitfaden enthält detaillierte Implementierungsschritte, praktische Anwendungen und Performance-Tipps."
-"title": "So messen Sie die Zeichenfolgenbreite in Aspose.PDF für .NET&#58; Ein Leitfaden zur Verwendung von Schriftarten und TextState"
+"title": "So messen Sie die Zeichenfolgenbreite in Aspose.PDF für .NET: Ein Leitfaden zur Verwendung von Schriftarten und TextState"
 "url": "/de/net/text-operations/measuring-string-width-aspose-pdf-net/"
 "weight": 1
 ---

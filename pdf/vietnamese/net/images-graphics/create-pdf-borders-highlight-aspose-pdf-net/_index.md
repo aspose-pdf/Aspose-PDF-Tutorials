@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tạo tài liệu PDF hấp dẫn về mặt hình ảnh bằng cách trích xuất và tô sáng các đoạn văn bằng Aspose.PDF .NET. Tăng khả năng đọc tài liệu của bạn bằng đường viền tùy chỉnh."
-"title": "Tạo PDF với Border Highlights Sử dụng Aspose.PDF .NET&#58; Hướng dẫn toàn diện dành cho nhà phát triển"
+"title": "Tạo PDF với Border Highlights Sử dụng Aspose.PDF .NET: Hướng dẫn toàn diện dành cho nhà phát triển"
 "url": "/vi/net/images-graphics/create-pdf-borders-highlight-aspose-pdf-net/"
 "weight": 1
 ---

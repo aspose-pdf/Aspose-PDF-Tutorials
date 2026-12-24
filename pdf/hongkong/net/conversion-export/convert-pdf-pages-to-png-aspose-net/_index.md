@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 將 PDF 頁面轉換為高品質的 PNG 圖片。按照本逐步指南可以有效地自動化轉換過程。"
-"title": "使用 Aspose.PDF .NET&#58; 將 PDF 頁面轉換為 PNG綜合指南"
+"title": "使用 Aspose.PDF .NET: 將 PDF 頁面轉換為 PNG綜合指南"
 "url": "/zh-hant/net/conversion-export/convert-pdf-pages-to-png-aspose-net/"
 "weight": 1
 ---

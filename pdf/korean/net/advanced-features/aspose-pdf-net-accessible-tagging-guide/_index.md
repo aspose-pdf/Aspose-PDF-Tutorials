@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF .NET을 사용하여 PDF에 접근 가능한 태그를 지정하는 방법을 알아보세요. 제목, 언어 및 논리적 구조를 쉽게 설정할 수 있습니다."
-"title": "Aspose.PDF .NET&#58; 태그 지정을 통한 PDF 접근성 향상"
+"title": "Aspose.PDF .NET: 태그 지정을 통한 PDF 접근성 향상"
 "url": "/ko/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/"
 "weight": 1
 ---

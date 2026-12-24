@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách xóa hiệu quả tất cả hình ảnh khỏi PDF bằng Aspose.PDF cho .NET, tăng cường quyền riêng tư của tệp và giảm kích thước. Làm theo hướng dẫn từng bước này."
-"title": "Cách xóa hình ảnh khỏi PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách xóa hình ảnh khỏi PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/images-graphics/delete-images-from-pdf-aspose-dotnet/"
 "weight": 1
 ---

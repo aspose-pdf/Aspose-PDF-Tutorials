@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u efficiënt tekst uit afzonderlijke pagina's van een PDF kunt extraheren met Aspose.PDF voor Java. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Tekst uit PDF-pagina's extraheren met Aspose.PDF Java&#58; een uitgebreide handleiding"
+"title": "Tekst uit PDF-pagina's extraheren met Aspose.PDF Java: een uitgebreide handleiding"
 "url": "/nl/java/text-operations/aspose-pdf-java-extract-text-from-pages/"
 "weight": 1
 ---

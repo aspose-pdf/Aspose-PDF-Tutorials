@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak programowo zastępować tekst w plikach PDF za pomocą Aspose.PDF dla Java. Ten przewodnik krok po kroku obejmuje konfigurację, implementację i najlepsze praktyki."
-"title": "Programowa zamiana tekstu w plikach PDF za pomocą Aspose.PDF Java&#58; Kompletny przewodnik"
+"title": "Programowa zamiana tekstu w plikach PDF za pomocą Aspose.PDF Java: Kompletny przewodnik"
 "url": "/pl/java/text-operations/replace-text-aspose-pdf-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak bezproblemowo konwertować dokumenty PDF/A do standardowych plików PDF za pomocą Aspose.PDF dla .NET, korzystając z tego przewodnika krok po kroku."
-"title": "Konwersja PDF/A do standardowego PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik"
+"title": "Konwersja PDF/A do standardowego PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik"
 "url": "/pl/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/"
 "weight": 1
 ---

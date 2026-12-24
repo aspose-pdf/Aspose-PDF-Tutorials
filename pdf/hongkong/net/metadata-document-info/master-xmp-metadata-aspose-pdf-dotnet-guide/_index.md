@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "學習使用 Aspose.PDF for .NET 管理 PDF 元資料。本指南說明如何有效地新增、修改和刪除 XMP 元資料。"
-"title": "使用 Aspose.PDF for .NET&#58; 掌握 XMP 元資料操作綜合指南"
+"title": "使用 Aspose.PDF for .NET: 掌握 XMP 元資料操作綜合指南"
 "url": "/zh-hant/net/metadata-document-info/master-xmp-metadata-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

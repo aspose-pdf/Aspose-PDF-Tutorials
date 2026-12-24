@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u specifieke pagina's uit een PDF-document verwijdert met Aspose.PDF voor Java. Deze handleiding behandelt de installatie, codevoorbeelden en tips voor probleemoplossing."
-"title": "Een pagina uit een PDF verwijderen met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "Een pagina uit een PDF verwijderen met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/document-manipulation/delete-page-from-pdf-aspose-java/"
 "weight": 1
 ---

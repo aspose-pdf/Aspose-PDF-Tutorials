@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u interactieve PDF-documenten met ComboBox-velden maakt met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en probleemoplossing."
-"title": "Een PDF-comboboxveld maken met Aspose.PDF voor .NET&#58; een handleiding voor ontwikkelaars"
+"title": "Een PDF-comboboxveld maken met Aspose.PDF voor .NET: een handleiding voor ontwikkelaars"
 "url": "/nl/net/forms-annotations/create-pdf-combobox-aspose-pdf-net/"
 "weight": 1
 ---

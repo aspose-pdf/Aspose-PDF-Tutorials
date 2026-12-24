@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u Aspose.PDF .NET gebruikt voor toegankelijke tagging in PDF's. Stel eenvoudig titels, talen en logische structuren in."
-"title": "Aspose.PDF .NET&#58; Verbetering van PDF-toegankelijkheid door middel van tagging"
+"title": "Aspose.PDF .NET: Verbetering van PDF-toegankelijkheid door middel van tagging"
 "url": "/nl/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/"
 "weight": 1
 ---

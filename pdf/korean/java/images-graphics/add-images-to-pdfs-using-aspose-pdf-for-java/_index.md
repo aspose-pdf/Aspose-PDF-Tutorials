@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF 문서에 이미지를 원활하게 추가하는 방법을 알아보세요. 이 포괄적인 가이드로 디지털 콘텐츠를 더욱 풍부하게 만들어 보세요."
-"title": "PDF에서 이미지 통합 마스터하기&#58; Java용 Aspose.PDF를 사용한 단계별 가이드"
+"title": "PDF에서 이미지 통합 마스터하기: Java용 Aspose.PDF를 사용한 단계별 가이드"
 "url": "/ko/java/images-graphics/add-images-to-pdfs-using-aspose-pdf-for-java/"
 "weight": 1
 ---

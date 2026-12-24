@@ -1,5 +1,5 @@
 ---
-title: "Create & Rotate Text in PDFs Using Aspose.PDF .NET&#58; A Comprehensive Guide for Developers"
+title: "Create & Rotate Text in PDFs Using Aspose.PDF .NET: A Comprehensive Guide for Developers"
 description: "Learn how to create and rotate text in PDF documents using Aspose.PDF for .NET. This guide covers initialization, text configuration, and creative layouts with C#."
 date: "2025-04-11"
 weight: 1

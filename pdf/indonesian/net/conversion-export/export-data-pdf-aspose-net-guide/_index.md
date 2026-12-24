@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Pelajari cara mengekspor data dari aplikasi ke PDF secara efisien menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup pengaturan, contoh kode dalam C#, dan fitur-fitur utama."
-"title": "Mengekspor Data ke PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Mengekspor Data ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/conversion-export/export-data-pdf-aspose-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách cắt khoảng trắng hiệu quả khỏi tài liệu PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, kỹ thuật và mẹo tối ưu hóa."
-"title": "Cách cắt khoảng trắng khỏi tệp PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách cắt khoảng trắng khỏi tệp PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/document-manipulation/trim-white-space-aspose-pdf-net/"
 "weight": 1
 ---

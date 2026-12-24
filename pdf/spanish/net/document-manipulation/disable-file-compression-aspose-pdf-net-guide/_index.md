@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a deshabilitar la compresión de archivos PDF con Aspose.PDF para .NET con esta guía completa. Mejore sus habilidades de gestión de documentos hoy mismo."
-"title": "Cómo deshabilitar la compresión de archivos en Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Cómo deshabilitar la compresión de archivos en Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/document-manipulation/disable-file-compression-aspose-pdf-net-guide/"
 "weight": 1
 ---

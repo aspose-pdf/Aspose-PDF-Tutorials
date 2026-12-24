@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara menonaktifkan kompresi file dalam PDF menggunakan Aspose.PDF untuk .NET dengan panduan lengkap ini. Tingkatkan keterampilan penanganan dokumen Anda hari ini."
-"title": "Cara Menonaktifkan Kompresi File di Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menonaktifkan Kompresi File di Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/document-manipulation/disable-file-compression-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u efficiënt tekstsegmenten uit PDF's kunt zoeken en extraheren met Aspose.PDF voor Java. Verbeter uw dataverwerkingsworkflows met deze uitgebreide handleiding."
-"title": "Tekstsegmenten uit PDF's extraheren met Aspose.PDF voor Java&#58; een stapsgewijze handleiding"
+"title": "Tekstsegmenten uit PDF's extraheren met Aspose.PDF voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/text-operations/aspose-pdf-java-extract-text-segments-guide/"
 "weight": 1
 ---

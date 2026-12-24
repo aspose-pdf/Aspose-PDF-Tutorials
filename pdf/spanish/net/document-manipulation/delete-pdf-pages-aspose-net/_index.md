@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a eliminar fácilmente páginas específicas de un documento PDF con Aspose.PDF para .NET. Esta guía paso a paso explica la configuración, la implementación y las prácticas recomendadas."
-"title": "Cómo eliminar páginas de un PDF con Aspose.PDF .NET&#58; una guía completa"
+"title": "Cómo eliminar páginas de un PDF con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/document-manipulation/delete-pdf-pages-aspose-net/"
 "weight": 1
 ---

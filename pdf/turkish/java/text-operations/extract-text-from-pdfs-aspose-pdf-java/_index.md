@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF kullanarak PDF'lerden metin çıkarmayı öğrenin. Veri işlemeyi kolaylıkla otomatikleştirmek için bu geliştirici kılavuzunu izleyin."
-"title": "Java için Aspose.PDF Kullanarak PDF'lerden Metin Çıkarma&#58; Bir Geliştiricinin Kılavuzu"
+"title": "Java için Aspose.PDF Kullanarak PDF'lerden Metin Çıkarma: Bir Geliştiricinin Kılavuzu"
 "url": "/tr/java/text-operations/extract-text-from-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

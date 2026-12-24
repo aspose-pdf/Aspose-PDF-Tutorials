@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何透過載入授權檔案在 .NET 中無縫切換 Aspose.PDF 的試用模式和授權模式，確保應用程式功能順暢。"
-"title": "從 .NET&#58; 中的文件載入 Aspose.PDF 許可證綜合指南"
+"title": "從 .NET: 中的文件載入 Aspose.PDF 許可證綜合指南"
 "url": "/zh-hant/net/getting-started/load-aspose-pdf-license-file-net/"
 "weight": 1
 ---

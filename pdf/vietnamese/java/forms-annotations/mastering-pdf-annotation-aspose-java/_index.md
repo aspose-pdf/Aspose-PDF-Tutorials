@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách quản lý chú thích PDF hiệu quả bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm mở, lặp lại và thao tác chú thích PDF một cách liền mạch."
-"title": "Làm chủ việc xử lý chú thích PDF với Aspose.PDF Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc xử lý chú thích PDF với Aspose.PDF Java: Hướng dẫn toàn diện"
 "url": "/vi/java/forms-annotations/mastering-pdf-annotation-aspose-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer complexe PDF-documenten maken met Aspose.PDF voor .NET. Deze handleiding behandelt het maken van geneste tabellen, het toevoegen van herhalende kolommen en meer."
-"title": "Word een expert in het maken en bewerken van PDF's met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Word een expert in het maken en bewerken van PDF's met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/document-creation/master-pdf-creation-aspose-pdf-net/"
 "weight": 1
 ---

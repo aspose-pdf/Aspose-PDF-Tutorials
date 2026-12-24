@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a editar y guardar formularios PDF con Aspose.PDF para Java. Esta guía explica cómo cargar, modificar campos y guardar cambios de forma eficiente."
-"title": "Domine la edición de formularios PDF con Aspose.PDF para Java&#58; una guía completa"
+"title": "Domine la edición de formularios PDF con Aspose.PDF para Java: una guía completa"
 "url": "/es/java/forms-annotations/tutorial-mastering-pdf-form-editing-aspose-pdf-java/"
 "weight": 1
 ---

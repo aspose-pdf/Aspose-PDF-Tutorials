@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u een beeldmerk, zoals een logo of watermerk, aan de voettekst van uw PDF-documenten toevoegt met Aspose.PDF voor .NET met behulp van deze uitgebreide handleiding."
-"title": "Voeg een afbeeldingstempel toe aan de voettekst van een PDF met Aspose.PDF .NET&#58; een stapsgewijze handleiding"
+"title": "Voeg een afbeeldingstempel toe aan de voettekst van een PDF met Aspose.PDF .NET: een stapsgewijze handleiding"
 "url": "/nl/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/"
 "weight": 1
 ---

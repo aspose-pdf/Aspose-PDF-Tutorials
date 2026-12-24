@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara mengontrol kualitas gambar dalam PDF menggunakan Aspose.PDF untuk Java. Panduan ini mencakup pendekatan DOM dan Facades, yang memastikan konten visual berkualitas tinggi."
-"title": "Menguasai Kontrol Kualitas Gambar dalam PDF dengan Aspose.PDF Java&#58; Panduan Lengkap"
+"title": "Menguasai Kontrol Kualitas Gambar dalam PDF dengan Aspose.PDF Java: Panduan Lengkap"
 "url": "/id/java/images-graphics/aspose-pdf-java-image-quality-control/"
 "weight": 1
 ---

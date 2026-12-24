@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a modificar marcadores PDF de forma eficiente con Aspose.PDF para .NET usando C#. Siga esta guía para desarrolladores para obtener instrucciones paso a paso, consejos de configuración y aplicaciones prácticas."
-"title": "Cómo modificar marcadores PDF con Aspose.PDF para .NET&#58; Guía para desarrolladores"
+"title": "Cómo modificar marcadores PDF con Aspose.PDF para .NET: Guía para desarrolladores"
 "url": "/es/net/bookmarks-navigation/modify-pdf-bookmarks-aspose-pdf-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u efficiënt bladwijzers in PDF's kunt importeren en exporteren met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en aanbevolen procedures voor naadloos bladwijzerbeheer."
-"title": "Beheer PDF-bladwijzers met Aspose.PDF .NET&#58; XML-bladwijzers importeren en exporteren"
+"title": "Beheer PDF-bladwijzers met Aspose.PDF .NET: XML-bladwijzers importeren en exporteren"
 "url": "/nl/net/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-dot-net-import-export-xml/"
 "weight": 1
 ---

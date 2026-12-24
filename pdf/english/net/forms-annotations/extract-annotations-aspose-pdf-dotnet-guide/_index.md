@@ -1,5 +1,5 @@
 ---
-title: "Extract PDF Annotations Using Aspose.PDF for .NET&#58; A Developer's Guide"
+title: "Extract PDF Annotations Using Aspose.PDF for .NET: A Developer's Guide"
 description: "Learn how to efficiently extract annotations from PDF files using Aspose.PDF for .NET. This guide covers setup, implementation, and best practices."
 date: "2025-04-11"
 weight: 1

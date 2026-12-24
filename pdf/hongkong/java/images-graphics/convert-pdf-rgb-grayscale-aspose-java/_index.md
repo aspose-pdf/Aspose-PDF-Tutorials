@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 將彩色 PDF 文件轉換為灰階。請按照本逐步指南來減小檔案大小並優化您的文件。"
-"title": "使用 Aspose.PDF for Java&#58; 將 PDF RGB 轉換為灰階逐步指南"
+"title": "使用 Aspose.PDF for Java: 將 PDF RGB 轉換為灰階逐步指南"
 "url": "/zh-hant/java/images-graphics/convert-pdf-rgb-grayscale-aspose-java/"
 "weight": 1
 ---

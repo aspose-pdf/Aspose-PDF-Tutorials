@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách sử dụng Aspose.PDF cho .NET để làm phẳng các trường biểu mẫu PDF, đảm bảo tính toàn vẹn và bảo mật của dữ liệu. Thực hiện theo hướng dẫn từng bước này với các ví dụ về mã."
-"title": "Cách làm phẳng các trường biểu mẫu PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Cách làm phẳng các trường biểu mẫu PDF bằng Aspose.PDF cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/forms-annotations/flatten-pdf-form-fields-aspose-pdf-net-guide/"
 "weight": 1
 ---

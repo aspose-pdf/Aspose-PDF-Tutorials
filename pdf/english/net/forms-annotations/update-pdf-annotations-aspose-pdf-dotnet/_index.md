@@ -1,5 +1,5 @@
 ---
-title: "Update PDF Annotations with Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Update PDF Annotations with Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to programmatically update PDF annotations using Aspose.PDF for .NET. This guide covers setup, implementation, and performance tips."
 date: "2025-04-11"
 weight: 1

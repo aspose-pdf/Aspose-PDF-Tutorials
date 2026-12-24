@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 將格式化文字新增至 PDF。本指南涵蓋設定、實施和最佳實務。"
-"title": "使用 Aspose.PDF for Java 為 PDF 新增文字&#58;逐步指南"
+"title": "使用 Aspose.PDF for Java 為 PDF 新增文字:逐步指南"
 "url": "/zh-hant/java/text-operations/add-text-aspose-pdf-java/"
 "weight": 1
 ---

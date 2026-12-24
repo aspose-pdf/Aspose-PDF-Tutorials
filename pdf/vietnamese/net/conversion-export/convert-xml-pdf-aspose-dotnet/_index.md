@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách chuyển đổi dữ liệu XML của bạn thành PDF có kiểu bằng Aspose.PDF và XSLT trong .NET. Hướng dẫn này bao gồm thiết lập, các bước chuyển đổi và các ứng dụng thực tế."
-"title": "Chuyển đổi XML sang PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi XML sang PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/conversion-export/convert-xml-pdf-aspose-dotnet/"
 "weight": 1
 ---

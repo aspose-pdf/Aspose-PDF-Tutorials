@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u specifieke metadatagegevens zoals 'pdfaid' (part) en 'dc' (format) uit PDF-bestanden verwijdert met Aspose.PDF voor Java. Volg deze stapsgewijze handleiding voor efficiënt PDF-beheer."
-"title": "Specifieke metagegevens uit PDF's verwijderen met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "Specifieke metagegevens uit PDF's verwijderen met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/"
 "weight": 1
 ---

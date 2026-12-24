@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 遍歷 PDF 書籤。透過本逐步指南增強文件管理。"
-"title": "使用 Aspose.PDF 在 .NET 中迭代 PDF 書籤&#58;綜合指南"
+"title": "使用 Aspose.PDF 在 .NET 中迭代 PDF 書籤:綜合指南"
 "url": "/zh-hant/net/bookmarks-navigation/iterate-pdf-bookmarks-aspose-pdf-dotnet/"
 "weight": 1
 ---

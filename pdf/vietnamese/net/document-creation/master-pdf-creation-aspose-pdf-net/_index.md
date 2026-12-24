@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Học cách tạo tài liệu PDF phức tạp bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm cách tạo bảng lồng nhau, thêm cột lặp lại và nhiều hơn nữa."
-"title": "Làm chủ việc tạo và chỉnh sửa PDF với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc tạo và chỉnh sửa PDF với Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/document-creation/master-pdf-creation-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a extraer propiedades de página, como dimensiones y medidas de caja, de archivos PDF con Aspose.PDF para .NET. Mejore sus flujos de trabajo de procesamiento de documentos con esta guía completa."
-"title": "Cómo extraer propiedades de página PDF con Aspose.PDF .NET&#58; guía paso a paso"
+"title": "Cómo extraer propiedades de página PDF con Aspose.PDF .NET: guía paso a paso"
 "url": "/es/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/"
 "weight": 1
 ---

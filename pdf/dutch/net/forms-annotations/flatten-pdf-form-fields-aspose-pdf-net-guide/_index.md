@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u Aspose.PDF voor .NET kunt gebruiken om PDF-formuliervelden te vereenvoudigen en zo de gegevensintegriteit en -beveiliging te waarborgen. Volg deze stapsgewijze handleiding met codevoorbeelden."
-"title": "PDF-formuliervelden afvlakken met Aspose.PDF voor .NET&#58; een handleiding voor ontwikkelaars"
+"title": "PDF-formuliervelden afvlakken met Aspose.PDF voor .NET: een handleiding voor ontwikkelaars"
 "url": "/nl/net/forms-annotations/flatten-pdf-form-fields-aspose-pdf-net-guide/"
 "weight": 1
 ---

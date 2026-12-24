@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 從 PDF 表單中高效提取資料。本指南涵蓋設定、欄位檢索和實際應用。"
-"title": "使用 Aspose.PDF .NET&#58; 提取 PDF 表單欄位綜合指南"
+"title": "使用 Aspose.PDF .NET: 提取 PDF 表單欄位綜合指南"
 "url": "/zh-hant/net/forms-annotations/extract-pdf-form-fields-aspose-dotnet/"
 "weight": 1
 ---

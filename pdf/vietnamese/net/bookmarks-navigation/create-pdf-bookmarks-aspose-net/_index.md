@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách tạo trang đánh dấu trong tài liệu PDF của bạn bằng Aspose.PDF cho .NET. Nâng cao khả năng điều hướng và khả năng sử dụng với các ví dụ mã hóa từng bước."
-"title": "Cách tạo trang đánh dấu trong PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách tạo trang đánh dấu trong PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/bookmarks-navigation/create-pdf-bookmarks-aspose-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "C#과 Aspose.PDF for .NET을 사용하여 PDF 양식으로 데이터를 효율적으로 가져오는 방법을 알아보세요. 워크플로를 간소화하고 데이터 관리를 개선하세요."
-"title": "C# 및 Aspose.PDF for .NET을 사용하여 PDF 양식 데이터를 가져오는 방법&#58; 완벽한 가이드"
+"title": "C# 및 Aspose.PDF for .NET을 사용하여 PDF 양식 데이터를 가져오는 방법: 완벽한 가이드"
 "url": "/ko/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/"
 "weight": 1
 ---

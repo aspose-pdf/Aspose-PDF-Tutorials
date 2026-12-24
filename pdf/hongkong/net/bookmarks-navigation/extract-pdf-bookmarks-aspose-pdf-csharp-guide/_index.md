@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 從 PDF 檔案中擷取和管理書籤。本指南提供了包含程式碼範例和實際應用的綜合教學。"
-"title": "使用 C# 中的 Aspose.PDF 提取 PDF 書籤&#58;逐步指南"
+"title": "使用 C# 中的 Aspose.PDF 提取 PDF 書籤:逐步指南"
 "url": "/zh-hant/net/bookmarks-navigation/extract-pdf-bookmarks-aspose-pdf-csharp-guide/"
 "weight": 1
 ---

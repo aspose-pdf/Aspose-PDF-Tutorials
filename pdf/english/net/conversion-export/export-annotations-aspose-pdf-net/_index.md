@@ -1,5 +1,5 @@
 ---
-title: "Export PDF Annotations with Aspose.PDF .NET&#58; A Comprehensive Guide"
+title: "Export PDF Annotations with Aspose.PDF .NET: A Comprehensive Guide"
 description: "Learn how to efficiently export annotations from PDFs using Aspose.PDF for .NET. This guide covers setup, implementation, and best practices."
 date: "2025-04-11"
 weight: 1

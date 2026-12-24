@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a agregar y personalizar campos de cuadro de texto en documentos PDF con Aspose.PDF para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo agregar campos de cuadro de texto en archivos PDF con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Cómo agregar campos de cuadro de texto en archivos PDF con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/forms-annotations/add-textbox-field-aspose-pdf-net/"
 "weight": 1
 ---

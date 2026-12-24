@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF'yi kullanarak PDF'lerden metin bölümlerini nasıl etkili bir şekilde arayacağınızı ve çıkaracağınızı öğrenin. Bu kapsamlı kılavuzla veri işleme iş akışlarınızı geliştirin."
-"title": "Java için Aspose.PDF Kullanarak PDF'lerden Metin Bölümlerini Çıkarın&#58; Adım Adım Kılavuz"
+"title": "Java için Aspose.PDF Kullanarak PDF'lerden Metin Bölümlerini Çıkarın: Adım Adım Kılavuz"
 "url": "/tr/java/text-operations/aspose-pdf-java-extract-text-segments-guide/"
 "weight": 1
 ---

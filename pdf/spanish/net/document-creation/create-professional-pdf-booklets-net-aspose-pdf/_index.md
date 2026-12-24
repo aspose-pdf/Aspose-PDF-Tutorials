@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a automatizar la creación de folletos PDF profesionales utilizando Aspose.PDF para .NET con nuestra guía paso a paso."
-"title": "Cree folletos PDF profesionales en .NET con Aspose.PDF&#58; una guía completa"
+"title": "Cree folletos PDF profesionales en .NET con Aspose.PDF: una guía completa"
 "url": "/es/net/document-creation/create-professional-pdf-booklets-net-aspose-pdf/"
 "weight": 1
 ---

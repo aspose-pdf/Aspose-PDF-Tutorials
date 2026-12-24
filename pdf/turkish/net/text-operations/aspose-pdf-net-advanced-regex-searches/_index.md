@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak PDF belgelerinde gelişmiş regex aramalarının nasıl gerçekleştirileceğini öğrenin; tam eşleşmeleri, büyük/küçük harf duyarlılığını ve köprü metni çıkarmayı öğrenin."
-"title": "Aspose.PDF .NET&#58; ile PDF'lerde Gelişmiş Regex Aramaları Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF .NET: ile PDF'lerde Gelişmiş Regex Aramaları Kapsamlı Bir Kılavuz"
 "url": "/tr/net/text-operations/aspose-pdf-net-advanced-regex-searches/"
 "weight": 1
 ---

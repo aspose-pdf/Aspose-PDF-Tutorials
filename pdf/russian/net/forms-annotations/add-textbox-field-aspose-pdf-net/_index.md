@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Узнайте, как добавлять и настраивать поля TextBox в документах PDF с помощью Aspose.PDF для .NET. Это руководство охватывает настройку, реализацию и практическое применение."
-"title": "Как добавлять поля TextBox в PDF-файлы с помощью Aspose.PDF для .NET&#58; Пошаговое руководство"
+"title": "Как добавлять поля TextBox в PDF-файлы с помощью Aspose.PDF для .NET: Пошаговое руководство"
 "url": "/ru/net/forms-annotations/add-textbox-field-aspose-pdf-net/"
 "weight": 1
 ---

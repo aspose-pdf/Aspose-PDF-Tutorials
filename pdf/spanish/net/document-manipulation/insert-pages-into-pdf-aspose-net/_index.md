@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a insertar páginas específicas de un PDF en otro con Aspose.PDF para .NET. Siga esta guía paso a paso para mejorar sus habilidades de manipulación de documentos."
-"title": "Cómo insertar páginas en un PDF con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Cómo insertar páginas en un PDF con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/document-manipulation/insert-pages-into-pdf-aspose-net/"
 "weight": 1
 ---

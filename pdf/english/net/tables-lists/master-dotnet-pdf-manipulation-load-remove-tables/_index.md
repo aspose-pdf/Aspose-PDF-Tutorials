@@ -1,5 +1,5 @@
 ---
-title: "Master .NET PDF Manipulation&#58; Load & Remove Tables"
+title: "Master .NET PDF Manipulation: Load & Remove Tables"
 description: "A code tutorial for Aspose.PDF Net"
 date: "2025-04-11"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 將標準 PDF 轉換為相容的 PDF/A 格式，以確保長期可訪問性和合規性。"
-"title": "如何使用 Aspose.PDF for Java 將 PDF 轉換為 PDF/A&#58;逐步指南"
+"title": "如何使用 Aspose.PDF for Java 將 PDF 轉換為 PDF/A:逐步指南"
 "url": "/zh-hant/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/"
 "weight": 1
 ---

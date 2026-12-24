@@ -1,5 +1,5 @@
 ---
-title: "How to Set PDF Privileges Using Aspose.PDF Java&#58; A Secure Guide for Document Management"
+title: "How to Set PDF Privileges Using Aspose.PDF Java: A Secure Guide for Document Management"
 description: "Learn how to set PDF document privileges using Aspose.PDF for Java. This guide covers setting permissions, encrypting files, and best practices for secure document sharing."
 date: "2025-04-14"
 weight: 1

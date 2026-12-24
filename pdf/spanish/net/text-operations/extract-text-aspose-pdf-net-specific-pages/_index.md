@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aprenda a extraer texto de páginas específicas de un PDF de forma eficiente con Aspose.PDF .NET. Siga esta guía detallada para obtener consejos de configuración, implementación y optimización."
-"title": "Extraer texto de páginas específicas en archivos PDF con Aspose.PDF .NET&#58; una guía completa"
+"title": "Extraer texto de páginas específicas en archivos PDF con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/text-operations/extract-text-aspose-pdf-net-specific-pages/"
 "weight": 1
 ---

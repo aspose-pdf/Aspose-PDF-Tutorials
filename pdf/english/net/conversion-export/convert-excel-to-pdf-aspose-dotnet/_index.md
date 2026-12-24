@@ -1,5 +1,5 @@
 ---
-title: "Convert Excel to PDF Tables with Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "Convert Excel to PDF Tables with Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently convert Excel worksheets into PDF tables using Aspose.PDF for .NET. This guide provides step-by-step instructions and essential tips."
 date: "2025-04-11"
 weight: 1

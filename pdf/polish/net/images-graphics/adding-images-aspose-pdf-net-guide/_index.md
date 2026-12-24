@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak dodawać obrazy do dokumentów PDF za pomocą Aspose.PDF dla .NET dzięki temu szczegółowemu przewodnikowi. Ulepsz swoje raporty i broszury, opanowując kolekcje XImage i transformacje macierzy."
-"title": "Dodawanie obrazów do plików PDF za pomocą Aspose.PDF dla .NET&#58; Przewodnik krok po kroku"
+"title": "Dodawanie obrazów do plików PDF za pomocą Aspose.PDF dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/images-graphics/adding-images-aspose-pdf-net-guide/"
 "weight": 1
 ---

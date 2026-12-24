@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 在 PDF 中新增線條物件。本指南涵蓋設定、編碼範例和實際應用。"
-"title": "如何使用 Aspose.PDF for .NET 在 PDF 中新增線條物件&#58;逐步指南"
+"title": "如何使用 Aspose.PDF for .NET 在 PDF 中新增線條物件:逐步指南"
 "url": "/zh-hant/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/"
 "weight": 1
 ---

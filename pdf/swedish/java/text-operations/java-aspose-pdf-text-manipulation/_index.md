@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Lär dig hur du manipulerar text i Java PDF-filer med Aspose.PDF. Den här guiden behandlar hur du laddar, söker, extraherar och ersätter text effektivt."
-"title": "Java PDF-textmanipulation med Aspose.PDF &#55; En komplett guide"
+"title": "Java PDF-textmanipulation med Aspose.PDF: En komplett guide"
 "url": "/sv/java/text-operations/java-aspose-pdf-text-manipulation/"
 "weight": 1
 ---

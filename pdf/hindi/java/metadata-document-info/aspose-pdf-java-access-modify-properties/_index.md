@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java के लिए Aspose.PDF का उपयोग करके PDF प्रॉपर्टी तक पहुँचने और उसे संशोधित करने का तरीका जानें। यह गाइड दस्तावेज़ मेटाडेटा, विंडो सेटिंग, रीडिंग ऑर्डर और बहुत कुछ को कवर करती है।"
-"title": "Aspose.PDF for Java के साथ PDF प्रॉपर्टीज को कैसे एक्सेस और संशोधित करें&#58; एक व्यापक गाइड"
+"title": "Aspose.PDF for Java के साथ PDF प्रॉपर्टीज को कैसे एक्सेस और संशोधित करें: एक व्यापक गाइड"
 "url": "/hi/java/metadata-document-info/aspose-pdf-java-access-modify-properties/"
 "weight": 1
 ---

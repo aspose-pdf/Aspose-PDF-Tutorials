@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách tối ưu hóa quản lý PDF trong .NET với Aspose.PDF. Hướng dẫn này bao gồm chèn trang, xử lý luồng và các kỹ thuật tối ưu hóa hiệu suất để thao tác tài liệu liền mạch."
-"title": "Quản lý PDF hiệu quả trong .NET bằng Aspose.PDF&#58; Chèn và Luồng trang"
+"title": "Quản lý PDF hiệu quả trong .NET bằng Aspose.PDF: Chèn và Luồng trang"
 "url": "/vi/net/performance-optimization/aspose-pdf-net-optimized-pdfs-insert-stream-pages/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengompres dan mengoptimalkan gambar dalam dokumen PDF menggunakan Aspose.PDF for .NET, mengurangi ukuran file sambil mempertahankan kualitas. Ideal untuk pengembang dan pengelola dokumen."
-"title": "Optimalkan Gambar PDF dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Optimalkan Gambar PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/images-graphics/optimize-pdf-images-aspose-pdf-dotnet/"
 "weight": 1
 ---

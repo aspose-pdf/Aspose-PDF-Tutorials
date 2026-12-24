@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come aggiungere e personalizzare diverse intestazioni su ogni pagina di un documento PDF utilizzando Aspose.PDF per .NET con questo tutorial dettagliato in C#."
-"title": "Come aggiungere intestazioni diverse in un PDF utilizzando Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Come aggiungere intestazioni diverse in un PDF utilizzando Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/document-manipulation/add-different-headers-aspose-pdf-net/"
 "weight": 1
 ---

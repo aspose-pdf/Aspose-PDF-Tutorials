@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengekstrak tautan dari PDF menggunakan Aspose.PDF for .NET dengan panduan langkah demi langkah ini. Tingkatkan keterampilan pemrosesan dokumen Anda."
-"title": "Cara Mengekstrak Tautan dari PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengekstrak Tautan dari PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/forms-annotations/extract-links-pdf-aspose-dotnet/"
 "weight": 1
 ---

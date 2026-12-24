@@ -1,5 +1,5 @@
 ---
-title: "How to Measure String Width in Aspose.PDF for .NET&#58; A Guide on Font and TextState Usage"
+title: "How to Measure String Width in Aspose.PDF for .NET: A Guide on Font and TextState Usage"
 description: "Learn how to accurately measure string widths using Aspose.PDF for .NET with Font and TextState objects. This guide covers detailed implementation steps, practical applications, and performance tips."
 date: "2025-04-11"
 weight: 1

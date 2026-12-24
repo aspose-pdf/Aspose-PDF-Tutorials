@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a convertir sin problemas documentos PDF/A en PDF estándar utilizando Aspose.PDF para .NET con esta guía paso a paso."
-"title": "Convertir PDF/A a PDF estándar con Aspose.PDF .NET&#58; una guía completa"
+"title": "Convertir PDF/A a PDF estándar con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/"
 "weight": 1
 ---

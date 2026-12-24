@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách thêm tiêu đề hình ảnh vào tài liệu PDF của bạn bằng Aspose.PDF cho .NET với hướng dẫn từng bước toàn diện này."
-"title": "Cách Thêm Tiêu đề Hình ảnh vào PDF Sử dụng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách Thêm Tiêu đề Hình ảnh vào PDF Sử dụng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/images-graphics/add-image-header-pdf-aspose-dotnet/"
 "weight": 1
 ---

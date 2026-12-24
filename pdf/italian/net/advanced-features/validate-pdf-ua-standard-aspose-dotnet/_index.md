@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come garantire che i tuoi documenti PDF soddisfino gli standard di accessibilità con Aspose.PDF per .NET. Questa guida illustra le fasi di convalida, la configurazione e le applicazioni pratiche."
-"title": "Come convalidare i PDF rispetto allo standard PDF/UA utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Come convalidare i PDF rispetto allo standard PDF/UA utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/advanced-features/validate-pdf-ua-standard-aspose-dotnet/"
 "weight": 1
 ---

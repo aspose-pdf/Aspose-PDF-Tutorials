@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Tìm hiểu cách thêm ngắt trang trong tài liệu PDF bằng Aspose.PDF cho .NET. Làm theo hướng dẫn từng bước của chúng tôi về cài đặt, thiết lập và triển khai."
-"title": "Thêm ngắt trang trong PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Thêm ngắt trang trong PDF bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/"
 "weight": 1
 ---

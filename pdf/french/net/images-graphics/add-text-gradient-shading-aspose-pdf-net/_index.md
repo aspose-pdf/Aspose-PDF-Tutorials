@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Découvrez comment ajouter du texte dégradé à vos PDF avec Aspose.PDF pour .NET. Suivez ce guide pour améliorer l'esthétique et la lisibilité de vos documents."
-"title": "Ajouter du texte avec dégradé dans Aspose.PDF pour .NET &#58; un guide étape par étape"
+"title": "Ajouter du texte avec dégradé dans Aspose.PDF pour .NET: un guide étape par étape"
 "url": "/fr/net/images-graphics/add-text-gradient-shading-aspose-pdf-net/"
 "weight": 1
 ---

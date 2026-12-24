@@ -1,5 +1,5 @@
 ---
-title: "Master PDF Manipulation&#58; Extract Metadata & Validate Encryption Using Aspose.PDF for Java"
+title: "Master PDF Manipulation: Extract Metadata & Validate Encryption Using Aspose.PDF for Java"
 description: "Learn to extract metadata and validate encryption in PDFs using Aspose.PDF for Java. Perfect your document management skills with this comprehensive guide."
 date: "2025-04-14"
 weight: 1

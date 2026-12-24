@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "C#을 사용하여 Aspose.PDF 라이선스를 적용하고 사용자 정의 CSS를 적용하여 PDF를 HTML로 변환하는 방법을 알아보세요. 지금 바로 모든 문서 처리 기능을 활용하세요."
-"title": "Aspose.PDF .NET 마스터하기&#58; 사용자 정의 CSS를 사용하여 PDF를 HTML로 변환"
+"title": "Aspose.PDF .NET 마스터하기: 사용자 정의 CSS를 사용하여 PDF를 HTML로 변환"
 "url": "/ko/net/conversion-export/aspose-pdf-net-license-html-conversion-custom-css/"
 "weight": 1
 ---

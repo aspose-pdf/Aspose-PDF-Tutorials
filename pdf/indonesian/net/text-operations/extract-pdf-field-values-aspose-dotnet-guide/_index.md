@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara mengekstrak nilai bidang dari PDF menggunakan Aspose.PDF untuk .NET di C#. Panduan ini mencakup instalasi, implementasi, dan praktik terbaik."
-"title": "Ekstrak Nilai Bidang PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Ekstrak Nilai Bidang PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/"
 "weight": 1
 ---

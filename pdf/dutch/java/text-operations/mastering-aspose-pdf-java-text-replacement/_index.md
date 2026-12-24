@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u tekstvervanging in pdf's kunt automatiseren met Aspose.PDF voor Java. Ontdek technieken voor het vervangen van tekst op meerdere pagina's, het gebruik van reguliere expressies en het verwerken van niet-Engelstalige lettertypen."
-"title": "Leer PDF-tekstvervanging met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "Leer PDF-tekstvervanging met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/text-operations/mastering-aspose-pdf-java-text-replacement/"
 "weight": 1
 ---

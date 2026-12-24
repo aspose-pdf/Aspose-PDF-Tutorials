@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u naadloos XFDF-gegevens importeert in PDF-formulieren met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "Hoe u XFDF-gegevens in PDF's importeert met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u XFDF-gegevens in PDF's importeert met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/"
 "weight": 1
 ---

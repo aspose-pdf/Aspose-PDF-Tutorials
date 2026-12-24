@@ -1,5 +1,5 @@
 ---
-title: "Creating PDFs with Tables in Java using Aspose.PDF&#58; A Comprehensive Guide"
+title: "Creating PDFs with Tables in Java using Aspose.PDF: A Comprehensive Guide"
 description: "Learn how to create professional PDF documents with tables in Java using Aspose.PDF. This guide covers setup, configuration, and implementation."
 date: "2025-04-14"
 weight: 1

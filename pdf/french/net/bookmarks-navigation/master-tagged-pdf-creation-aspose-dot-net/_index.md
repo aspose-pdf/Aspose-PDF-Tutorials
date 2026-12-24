@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Apprenez à créer des PDF balisés accessibles avec Aspose.PDF .NET. Ce guide couvre la configuration, les techniques de balisage, les contrôles de conformité et les applications pratiques pour une meilleure accessibilité des documents."
-"title": "Maîtrisez la création de PDF balisés avec Aspose.PDF .NET &#58; Améliorez l'accessibilité et la navigation"
+"title": "Maîtrisez la création de PDF balisés avec Aspose.PDF .NET: Améliorez l'accessibilité et la navigation"
 "url": "/fr/net/bookmarks-navigation/master-tagged-pdf-creation-aspose-dot-net/"
 "weight": 1
 ---

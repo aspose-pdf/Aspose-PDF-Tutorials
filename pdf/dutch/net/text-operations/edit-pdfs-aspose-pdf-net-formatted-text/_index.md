@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Leer hoe u opgemaakte tekst aan uw PDF's kunt toevoegen met Aspose.PDF voor .NET. Deze handleiding behandelt het moeiteloos openen, bewerken en opmaken van PDF-bestanden."
-"title": "PDF's bewerken met Aspose.PDF voor .NET&#58; eenvoudig opgemaakte tekst toevoegen"
+"title": "PDF's bewerken met Aspose.PDF voor .NET: eenvoudig opgemaakte tekst toevoegen"
 "url": "/nl/net/text-operations/edit-pdfs-aspose-pdf-net-formatted-text/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Aspose.PDF for Java&#58; Master PDF Creation & Modification in Your Projects"
+title: "Aspose.PDF for Java: Master PDF Creation & Modification in Your Projects"
 description: "Learn how to create, modify, and enhance PDF documents using Aspose.PDF for Java. Follow this guide for easy integration into your Java projects."
 date: "2025-04-14"
 weight: 1

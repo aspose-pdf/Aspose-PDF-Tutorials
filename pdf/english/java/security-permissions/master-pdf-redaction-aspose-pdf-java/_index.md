@@ -1,5 +1,5 @@
 ---
-title: "Master PDF Redaction with Aspose.PDF in Java&#58; A Comprehensive Guide for Security & Permissions"
+title: "Master PDF Redaction with Aspose.PDF in Java: A Comprehensive Guide for Security & Permissions"
 description: "Learn how to redact sensitive information in PDFs using Aspose.PDF for Java. This guide covers detailed steps, best practices, and performance tips."
 date: "2025-04-14"
 weight: 1

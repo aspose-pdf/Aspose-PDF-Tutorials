@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Узнайте, как вставлять и добавлять пустые страницы в PDF-документ с помощью Aspose.PDF для Java. В этом руководстве рассматриваются настройка, реализация и передовой опыт."
-"title": "Вставка или добавление пустых страниц в PDF с помощью Aspose.PDF Java&#58; Полное руководство"
+"title": "Вставка или добавление пустых страниц в PDF с помощью Aspose.PDF Java: Полное руководство"
 "url": "/ru/java/document-manipulation/insert-append-empty-pages-aspose-pdf-java/"
 "weight": 1
 ---

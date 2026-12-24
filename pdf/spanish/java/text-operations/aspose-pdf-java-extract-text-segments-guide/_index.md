@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a buscar y extraer segmentos de texto de archivos PDF de forma eficiente con Aspose.PDF para Java. Optimice sus flujos de trabajo de procesamiento de datos con esta guía completa."
-"title": "Extraer segmentos de texto de archivos PDF con Aspose.PDF para Java&#58; guía paso a paso"
+"title": "Extraer segmentos de texto de archivos PDF con Aspose.PDF para Java: guía paso a paso"
 "url": "/es/java/text-operations/aspose-pdf-java-extract-text-segments-guide/"
 "weight": 1
 ---

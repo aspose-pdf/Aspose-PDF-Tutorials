@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Java 中的 Aspose.PDF 自動從 PDF 簽名欄位中擷取影像。請按照本逐步指南簡化您的文件工作流程。"
-"title": "使用 Aspose.PDF Java 從 PDF 簽名中提取圖像&#58;綜合指南"
+"title": "使用 Aspose.PDF Java 從 PDF 簽名中提取圖像:綜合指南"
 "url": "/zh-hant/java/images-graphics/extract-images-pdf-signatures-aspose-pdf-java/"
 "weight": 1
 ---

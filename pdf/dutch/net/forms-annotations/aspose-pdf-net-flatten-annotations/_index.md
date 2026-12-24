@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u annotaties in PDF's kunt afvlakken met Aspose.PDF voor .NET. Deze handleiding biedt stapsgewijze instructies en aanbevolen procedures voor een schone, professionele documentdistributie."
-"title": "PDF-annotaties afvlakken met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "PDF-annotaties afvlakken met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/forms-annotations/aspose-pdf-net-flatten-annotations/"
 "weight": 1
 ---

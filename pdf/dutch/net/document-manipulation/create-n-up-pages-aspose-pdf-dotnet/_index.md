@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u PDF-documenten met meerdere pagina's (N-Up) maakt van één pagina met Aspose.PDF voor .NET. Stroomlijn uw documentverwerkingsworkflows efficiënt."
-"title": "Maak N-Up-pagina's in .NET met Aspose.PDF&#58; een uitgebreide handleiding"
+"title": "Maak N-Up-pagina's in .NET met Aspose.PDF: een uitgebreide handleiding"
 "url": "/nl/net/document-manipulation/create-n-up-pages-aspose-pdf-dotnet/"
 "weight": 1
 ---

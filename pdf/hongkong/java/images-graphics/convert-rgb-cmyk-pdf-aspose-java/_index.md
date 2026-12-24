@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "使用此有關使用 Aspose.PDF for Java 的詳細指南掌握 PDF 中 RGB 顏色到 CMYK 的轉換，確保您的文件可列印且色彩準確。"
-"title": "使用 Aspose.PDF for Java 將 PDF 中的 RGB 轉換為 CMYK&#58;逐步指南"
+"title": "使用 Aspose.PDF for Java 將 PDF 中的 RGB 轉換為 CMYK:逐步指南"
 "url": "/zh-hant/java/images-graphics/convert-rgb-cmyk-pdf-aspose-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak bir PDF belgesinden belirli sayfaları kolayca nasıl sileceğinizi öğrenin. Bu adım adım kılavuz, kurulumu, uygulamayı ve en iyi uygulamaları kapsar."
-"title": "Aspose.PDF .NET&#58; Kullanarak PDF'den Sayfalar Nasıl Silinir Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF .NET: Kullanarak PDF'den Sayfalar Nasıl Silinir Kapsamlı Bir Kılavuz"
 "url": "/tr/net/document-manipulation/delete-pdf-pages-aspose-net/"
 "weight": 1
 ---

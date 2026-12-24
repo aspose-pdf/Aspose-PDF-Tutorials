@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách thiết lập và lấy các hệ số thu phóng trong tài liệu PDF bằng Aspose.PDF Java. Nâng cao trải nghiệm người dùng với các thiết lập trình bày tài liệu tự động."
-"title": "Aspose.PDF Java&#58; Cách thiết lập và nhận mức thu phóng PDF để trình bày tài liệu nâng cao"
+"title": "Aspose.PDF Java: Cách thiết lập và nhận mức thu phóng PDF để trình bày tài liệu nâng cao"
 "url": "/vi/java/printing-rendering/aspose-pdf-java-set-get-zoom-factor/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 PDF를 전문적인 소책자로 변환하는 방법을 알아보세요. 이 단계별 가이드를 따라 .NET 애플리케이션에서 문서 생성을 간소화하세요."
-"title": "Aspose.PDF for .NET을 사용하여 전문적인 소책자를 만드는 방법&#58; 단계별 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 전문적인 소책자를 만드는 방법: 단계별 가이드"
 "url": "/ko/net/document-creation/creating-booklets-aspose-pdf-net-tutorial/"
 "weight": 1
 ---

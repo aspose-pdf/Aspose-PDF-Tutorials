@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF에서 텍스트 세그먼트를 효율적으로 검색하고 추출하는 방법을 알아보세요. 이 포괄적인 가이드를 통해 데이터 처리 워크플로를 개선하세요."
-"title": "Aspose.PDF for Java를 사용하여 PDF에서 텍스트 세그먼트 추출하기&#58; 단계별 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF에서 텍스트 세그먼트 추출하기: 단계별 가이드"
 "url": "/ko/java/text-operations/aspose-pdf-java-extract-text-segments-guide/"
 "weight": 1
 ---

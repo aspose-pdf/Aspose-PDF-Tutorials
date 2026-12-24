@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF와 Java를 사용하여 PDF에 머리글을 추가하고 사용자 지정하는 방법을 알아보세요. 이 가이드에서는 전문적인 문서 프레젠테이션을 위한 정렬, 크기 조정, 회전 등을 다룹니다."
-"title": "맞춤형 PDF 헤더를 위한 Aspose.PDF Java 마스터링&#58; 종합 가이드"
+"title": "맞춤형 PDF 헤더를 위한 Aspose.PDF Java 마스터링: 종합 가이드"
 "url": "/ko/java/document-manipulation/master-aspose-pdf-java-customized-headers/"
 "weight": 1
 ---

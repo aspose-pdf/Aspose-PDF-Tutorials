@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Tìm hiểu cách thiết lập siêu dữ liệu như tác giả, tiêu đề và từ khóa hiệu quả trong PDF bằng Aspose.PDF cho .NET. Đơn giản hóa quy trình quản lý tài liệu của bạn với hướng dẫn toàn diện này."
-"title": "Thiết lập siêu dữ liệu tài liệu PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Thiết lập siêu dữ liệu tài liệu PDF bằng Aspose.PDF cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/metadata-document-info/set-pdf-metadata-aspose-pdf-dotnet/"
 "weight": 1
 ---

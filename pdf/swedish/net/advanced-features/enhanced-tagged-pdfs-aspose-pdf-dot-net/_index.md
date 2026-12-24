@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Lär dig hur du skapar tillgängliga taggade PDF-filer med Aspose.PDF för .NET. Ställ in titlar, alt-text och layoutattribut som BBox med C#. Förbättra dokumenttillgängligheten."
-"title": "Skapa tillgängliga taggade PDF-filer med Aspose.PDF för .NET &#5; Förbättra titlar, alt-text och layout"
+"title": "Skapa tillgängliga taggade PDF-filer med Aspose.PDF för .NET: Förbättra titlar, alt-text och layout"
 "url": "/sv/net/advanced-features/enhanced-tagged-pdfs-aspose-pdf-dot-net/"
 "weight": 1
 ---

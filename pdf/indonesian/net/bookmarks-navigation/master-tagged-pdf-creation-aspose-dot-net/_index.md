@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuat PDF bertanda yang mudah diakses menggunakan Aspose.PDF .NET. Panduan ini mencakup penyiapan, teknik penandaan, pemeriksaan kepatuhan, dan aplikasi praktis untuk meningkatkan aksesibilitas dokumen."
-"title": "Kuasai Pembuatan PDF Berlabel dengan Aspose.PDF .NET&#58; Tingkatkan Aksesibilitas dan Navigasi"
+"title": "Kuasai Pembuatan PDF Berlabel dengan Aspose.PDF .NET: Tingkatkan Aksesibilitas dan Navigasi"
 "url": "/id/net/bookmarks-navigation/master-tagged-pdf-creation-aspose-dot-net/"
 "weight": 1
 ---

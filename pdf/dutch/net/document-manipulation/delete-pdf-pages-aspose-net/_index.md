@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u eenvoudig specifieke pagina's uit een PDF-document verwijdert met Aspose.PDF voor .NET. Deze stapsgewijze handleiding behandelt de installatie, implementatie en aanbevolen procedures."
-"title": "Pagina's uit een PDF verwijderen met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "Pagina's uit een PDF verwijderen met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/document-manipulation/delete-pdf-pages-aspose-net/"
 "weight": 1
 ---

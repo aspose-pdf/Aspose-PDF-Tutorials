@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF Java kullanarak PDF belgelerinde yakınlaştırma faktörlerinin nasıl ayarlanacağını ve alınacağını öğrenin. Otomatik belge sunum ayarlarıyla kullanıcı deneyimini geliştirin."
-"title": "Aspose.PDF Java&#58; Gelişmiş Belge Sunumu için PDF Yakınlaştırma Düzeyleri Nasıl Ayarlanır ve Elde Edilir"
+"title": "Aspose.PDF Java: Gelişmiş Belge Sunumu için PDF Yakınlaştırma Düzeyleri Nasıl Ayarlanır ve Elde Edilir"
 "url": "/tr/java/printing-rendering/aspose-pdf-java-set-get-zoom-factor/"
 "weight": 1
 ---

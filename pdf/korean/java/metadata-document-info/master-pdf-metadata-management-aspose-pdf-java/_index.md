@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF 메타데이터를 효율적으로 관리하는 방법을 알아보세요. 이 자세한 가이드를 따라 메타데이터 속성을 원활하게 생성, 수정 및 저장하세요."
-"title": "Aspose.PDF for Java를 활용한 PDF 메타데이터 관리 마스터하기&#58; 종합 가이드"
+"title": "Aspose.PDF for Java를 활용한 PDF 메타데이터 관리 마스터하기: 종합 가이드"
 "url": "/ko/java/metadata-document-info/master-pdf-metadata-management-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Extract Text from Each Page Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Extract Text from Each Page Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently extract text from each page of a PDF document using Aspose.PDF for .NET with this step-by-step tutorial."
 date: "2025-04-13"
 weight: 1

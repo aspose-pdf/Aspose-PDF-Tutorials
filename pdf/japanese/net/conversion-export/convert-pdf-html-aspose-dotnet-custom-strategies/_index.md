@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET を使い、カスタム戦略に基づいて PDF を HTML に変換する方法を学びましょう。高い忠実度を維持しながら、画像、フォント、CSS を効果的に処理します。"
-"title": "包括的なガイド&#58; Aspose.PDF .NET を使用してカスタム戦略で PDF を HTML に変換する"
+"title": "包括的なガイド: Aspose.PDF .NET を使用してカスタム戦略で PDF を HTML に変換する"
 "url": "/ja/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Extract Pages Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Extract Pages Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently extract specific pages from PDFs in your .NET applications using Aspose.PDF. This guide covers setup, implementation, and practical use cases."
 date: "2025-04-12"
 weight: 1

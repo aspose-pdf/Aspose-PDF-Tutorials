@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF .NET을 사용하여 PDF에 첨부 파일을 손쉽게 추가하는 방법을 알아보세요. 이 단계별 가이드에서는 설치, 구현 및 실제 적용 방법을 다룹니다."
-"title": "Aspose.PDF .NET을 사용하여 PDF에 첨부 파일을 추가하는 방법&#58; 개발자를 위한 완벽한 가이드"
+"title": "Aspose.PDF .NET을 사용하여 PDF에 첨부 파일을 추가하는 방법: 개발자를 위한 완벽한 가이드"
 "url": "/ko/net/attachments-embedded-files/add-attachments-aspose-pdf-net/"
 "weight": 1
 ---

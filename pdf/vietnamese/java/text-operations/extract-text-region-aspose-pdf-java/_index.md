@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách trích xuất văn bản từ các vùng cụ thể của PDF bằng Aspose.PDF cho Java. Thực hiện theo hướng dẫn từng bước này để nâng cao các tác vụ xử lý tài liệu của bạn."
-"title": "Trích xuất văn bản từ vùng PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất văn bản từ vùng PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/text-operations/extract-text-region-aspose-pdf-java/"
 "weight": 1
 ---

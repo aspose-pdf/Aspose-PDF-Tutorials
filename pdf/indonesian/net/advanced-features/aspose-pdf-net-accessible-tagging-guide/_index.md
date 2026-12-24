@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menggunakan Aspose.PDF .NET untuk pemberian tag yang mudah diakses dalam PDF. Tetapkan judul, bahasa, dan struktur logis dengan mudah."
-"title": "Aspose.PDF .NET&#58; Meningkatkan Aksesibilitas PDF melalui Penandaan"
+"title": "Aspose.PDF .NET: Meningkatkan Aksesibilitas PDF melalui Penandaan"
 "url": "/id/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/"
 "weight": 1
 ---

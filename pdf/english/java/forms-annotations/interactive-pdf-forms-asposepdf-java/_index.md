@@ -1,5 +1,5 @@
 ---
-title: "Create Interactive PDF Forms with Aspose.PDF Java&#58; A Comprehensive Guide"
+title: "Create Interactive PDF Forms with Aspose.PDF Java: A Comprehensive Guide"
 description: "Learn how to create interactive PDF forms using Aspose.PDF for Java. This guide covers adding text boxes, radio buttons, combo boxes, and more."
 date: "2025-04-14"
 weight: 1

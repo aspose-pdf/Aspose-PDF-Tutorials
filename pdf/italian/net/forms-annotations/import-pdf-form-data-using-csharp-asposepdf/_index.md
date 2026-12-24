@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come importare dati in modo efficiente in moduli PDF utilizzando C# con Aspose.PDF per .NET. Semplifica i tuoi flussi di lavoro e migliora la gestione dei dati."
-"title": "Come importare dati da moduli PDF utilizzando C# e Aspose.PDF per .NET&#58; una guida completa"
+"title": "Come importare dati da moduli PDF utilizzando C# e Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/"
 "weight": 1
 ---

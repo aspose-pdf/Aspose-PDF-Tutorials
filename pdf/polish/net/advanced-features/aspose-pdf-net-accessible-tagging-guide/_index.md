@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak używać Aspose.PDF .NET do dostępnego tagowania w plikach PDF. Łatwo ustawiaj tytuły, języki i struktury logiczne."
-"title": "Aspose.PDF .NET&#58; Ulepszanie dostępności plików PDF poprzez tagowanie"
+"title": "Aspose.PDF .NET: Ulepszanie dostępności plików PDF poprzez tagowanie"
 "url": "/pl/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/"
 "weight": 1
 ---

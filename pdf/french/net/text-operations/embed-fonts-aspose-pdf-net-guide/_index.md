@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Apprenez à intégrer des polices dans vos documents PDF avec Aspose.PDF pour .NET. Assurez une typographie cohérente sur toutes les plateformes grâce à ce tutoriel complet."
-"title": "Intégrer des polices dans des fichiers PDF à l'aide d'Aspose.PDF pour .NET &#58; un guide étape par étape"
+"title": "Intégrer des polices dans des fichiers PDF à l'aide d'Aspose.PDF pour .NET: un guide étape par étape"
 "url": "/fr/net/text-operations/embed-fonts-aspose-pdf-net-guide/"
 "weight": 1
 ---

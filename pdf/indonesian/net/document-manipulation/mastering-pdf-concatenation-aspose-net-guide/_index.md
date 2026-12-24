@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menggabungkan beberapa file PDF dengan mudah menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup pengaturan, penggabungan, dan penanganan file yang rusak."
-"title": "Menguasai Penggabungan PDF dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Menguasai Penggabungan PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/document-manipulation/mastering-pdf-concatenation-aspose-net-guide/"
 "weight": 1
 ---

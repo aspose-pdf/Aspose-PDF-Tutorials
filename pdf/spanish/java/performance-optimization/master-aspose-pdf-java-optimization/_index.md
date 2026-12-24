@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a optimizar archivos PDF de forma eficiente con Aspose.PDF para Java. Esta guía abarca la integración, las técnicas de optimización y el almacenamiento de documentos optimizados."
-"title": "Optimice archivos PDF rápidamente con Aspose.PDF para Java&#58; una guía completa"
+"title": "Optimice archivos PDF rápidamente con Aspose.PDF para Java: una guía completa"
 "url": "/es/java/performance-optimization/master-aspose-pdf-java-optimization/"
 "weight": 1
 ---

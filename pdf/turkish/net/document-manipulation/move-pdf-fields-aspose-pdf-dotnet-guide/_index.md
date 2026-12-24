@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET ile PDF form alanlarını zahmetsizce nasıl taşıyacağınızı ve yeniden konumlandıracağınızı öğrenin. Bu kılavuz, kurulumu, adım adım talimatları ve sorun giderme ipuçlarını kapsar."
-"title": "Aspose.PDF&#58;i Kullanarak .NET'te PDF Form Alanlarını Taşıma Adım Adım Kılavuz"
+"title": "Aspose.PDF:i Kullanarak .NET'te PDF Form Alanlarını Taşıma Adım Adım Kılavuz"
 "url": "/tr/net/document-manipulation/move-pdf-fields-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

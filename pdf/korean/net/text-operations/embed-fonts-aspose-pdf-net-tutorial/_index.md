@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 문서에 사용자 지정 글꼴을 매끄럽게 포함하는 방법을 알아보세요. 이 포괄적인 튜토리얼을 따라 플랫폼 전반에서 브랜드 일관성을 유지하세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에 사용자 정의 글꼴 포함하기&#58; 전체 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에 사용자 정의 글꼴 포함하기: 전체 가이드"
 "url": "/ko/net/text-operations/embed-fonts-aspose-pdf-net-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come recuperare e manipolare il fattore di zoom dei documenti PDF utilizzando Aspose.PDF per .NET. Questa guida fornisce istruzioni dettagliate, esempi di codice e best practice."
-"title": "Come recuperare il fattore di zoom nei PDF utilizzando Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Come recuperare il fattore di zoom nei PDF utilizzando Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/printing-rendering/retrieve-zoom-factor-aspose-pdf-dotnet/"
 "weight": 1
 ---

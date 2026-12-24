@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách chuyển đổi liền mạch các tệp Ngôn ngữ lệnh máy in (PCL) thành PDF bằng Aspose.PDF cho .NET. Thực hiện theo hướng dẫn từng bước này với các ví dụ về mã và ứng dụng thực tế."
-"title": "Cách chuyển đổi PCL sang PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách chuyển đổi PCL sang PDF bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/conversion-export/convert-pcl-to-pdf-aspose-net/"
 "weight": 1
 ---

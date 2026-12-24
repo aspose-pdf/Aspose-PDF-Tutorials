@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u ongewenste geopende acties uit PDF-bestanden verwijdert met Aspose.PDF voor .NET. Deze handleiding biedt stapsgewijze instructies en aanbevolen procedures."
-"title": "Hoe PDF-openacties te verwijderen met Aspose.PDF voor .NET&#58; een complete handleiding"
+"title": "Hoe PDF-openacties te verwijderen met Aspose.PDF voor .NET: een complete handleiding"
 "url": "/nl/net/document-manipulation/remove-pdf-open-action-aspose-dotnet-guide/"
 "weight": 1
 ---

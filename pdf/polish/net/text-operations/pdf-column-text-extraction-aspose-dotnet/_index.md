@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak wydajnie wyodrębniać tekst z wielokolumnowych plików PDF w aplikacjach .NET za pomocą Aspose.PDF. Postępuj zgodnie z tym kompleksowym przewodnikiem, aby skonfigurować, wdrożyć i zoptymalizować wyodrębnianie tekstu kolumnowego."
-"title": "Wyodrębnianie tekstu z kolumn PDF przy użyciu Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Wyodrębnianie tekstu z kolumn PDF przy użyciu Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/text-operations/pdf-column-text-extraction-aspose-dotnet/"
 "weight": 1
 ---

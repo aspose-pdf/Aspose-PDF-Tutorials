@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách triển khai giấy phép đo lường bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm thiết lập, cấu hình và khắc phục sự cố để tối ưu hóa các ứng dụng Java của bạn."
-"title": "Triển khai cấp phép theo lưu lượng trong Aspose.PDF cho Java&#58; Hướng dẫn từng bước"
+"title": "Triển khai cấp phép theo lưu lượng trong Aspose.PDF cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/getting-started/implement-metered-license-aspose-pdf-java/"
 "weight": 1
 ---

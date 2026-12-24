@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "जावा के लिए Aspose.PDF का उपयोग करके PDF में टेक्स्ट को बदलने का तरीका जानें, जिसमें रेगेक्स सर्च और फ़ॉन्ट कस्टमाइज़ेशन शामिल है। दस्तावेज़ प्रोसेसिंग को स्वचालित करने वाले डेवलपर्स के लिए आदर्श।"
-"title": "Aspose.PDF for Java&#58; PDF टेक्स्ट प्रतिस्थापन के लिए व्यापक गाइड"
+"title": "Aspose.PDF for Java: PDF टेक्स्ट प्रतिस्थापन के लिए व्यापक गाइड"
 "url": "/hi/java/text-operations/aspose-pdf-java-text-replacement-guide/"
 "weight": 1
 ---

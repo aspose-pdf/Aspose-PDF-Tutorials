@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a convertir páginas PDF en imágenes PNG de alta calidad con Aspose.PDF para .NET. Siga esta guía paso a paso para automatizar el proceso de conversión de forma eficiente."
-"title": "Convierta páginas PDF a PNG con Aspose.PDF .NET&#58; una guía completa"
+"title": "Convierta páginas PDF a PNG con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/conversion-export/convert-pdf-pages-to-png-aspose-net/"
 "weight": 1
 ---

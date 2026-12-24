@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Scopri come gestire le proprietà personalizzate nei documenti PDF utilizzando Aspose.PDF per .NET, migliorando le applicazioni basate su metadati come l'archiviazione digitale e la gestione dei documenti."
-"title": "Padroneggiare le proprietà personalizzate nei PDF con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Padroneggiare le proprietà personalizzate nei PDF con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/metadata-document-info/aspose-pdf-master-custom-properties/"
 "weight": 1
 ---

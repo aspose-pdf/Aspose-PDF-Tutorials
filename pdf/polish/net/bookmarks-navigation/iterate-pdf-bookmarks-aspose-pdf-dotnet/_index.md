@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak przeglądać zakładki PDF za pomocą Aspose.PDF dla platformy .NET. Ulepsz zarządzanie dokumentami dzięki temu przewodnikowi krok po kroku."
-"title": "Iteruj zakładki PDF w .NET przy użyciu Aspose.PDF&#58; Kompleksowy przewodnik"
+"title": "Iteruj zakładki PDF w .NET przy użyciu Aspose.PDF: Kompleksowy przewodnik"
 "url": "/pl/net/bookmarks-navigation/iterate-pdf-bookmarks-aspose-pdf-dotnet/"
 "weight": 1
 ---

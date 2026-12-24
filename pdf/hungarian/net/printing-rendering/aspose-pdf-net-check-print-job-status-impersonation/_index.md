@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Ismerje meg, hogyan használható az Aspose.PDF .NET nyomtatási feladatok állapotának ellenőrzésére és biztonságos nyomtatás végrehajtására megszemélyesítéssel. Ez az útmutató a beállítást, a megvalósítást és a gyakorlati alkalmazásokat ismerteti."
-"title": "Master Aspose.PDF .NET&#58; Nyomtatási feladat állapotának ellenőrzése és megszemélyesítés használata a biztonságos nyomtatáshoz"
+"title": "Master Aspose.PDF .NET: Nyomtatási feladat állapotának ellenőrzése és megszemélyesítés használata a biztonságos nyomtatáshoz"
 "url": "/hu/net/printing-rendering/aspose-pdf-net-check-print-job-status-impersonation/"
 "weight": 1
 ---

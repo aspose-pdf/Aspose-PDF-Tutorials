@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Узнайте, как разделить страницы PDF на отдельные файлы с помощью Aspose.PDF для Java. Это руководство охватывает настройку, реализацию и практическое применение."
-"title": "Как разделить страницы PDF с помощью Aspose.PDF для Java&#58; Подробное руководство"
+"title": "Как разделить страницы PDF с помощью Aspose.PDF для Java: Подробное руководство"
 "url": "/ru/java/document-manipulation/split-pdf-pages-aspose-java-guide/"
 "weight": 1
 ---

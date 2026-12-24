@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Pelajari cara mengotomatiskan tugas PDF menggunakan Aspose.PDF untuk .NET, termasuk menggabungkan file, menambahkan halaman, menyisipkan stempel teks, dan membuat tautan."
-"title": "Kuasai Manipulasi PDF dengan Aspose.PDF .NET&#58; Panduan Lengkap untuk Otomatisasi Dokumen"
+"title": "Kuasai Manipulasi PDF dengan Aspose.PDF .NET: Panduan Lengkap untuk Otomatisasi Dokumen"
 "url": "/id/net/document-manipulation/master-pdf-manipulation-aspose-dotnet-guide/"
 "weight": 1
 ---

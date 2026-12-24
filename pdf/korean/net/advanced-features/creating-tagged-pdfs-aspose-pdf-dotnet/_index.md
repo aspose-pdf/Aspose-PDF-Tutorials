@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 접근성 높은 태그가 있는 PDF 문서를 만드는 방법을 알아보세요. 이 포괄적인 가이드를 통해 문서의 구조와 접근성을 향상시키세요."
-"title": "Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF를 만드는 방법&#58; 고급 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF를 만드는 방법: 고급 가이드"
 "url": "/ko/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

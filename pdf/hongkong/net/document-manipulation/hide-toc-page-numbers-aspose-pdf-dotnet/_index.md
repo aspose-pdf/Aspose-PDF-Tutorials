@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 從 PDF 檔案的目錄中刪除頁碼。本指南提供逐步說明和關鍵配置選項。"
-"title": "使用 Aspose.PDF for .NET&#58; 在 PDF 中隱藏目錄頁碼逐步指南"
+"title": "使用 Aspose.PDF for .NET: 在 PDF 中隱藏目錄頁碼逐步指南"
 "url": "/zh-hant/net/document-manipulation/hide-toc-page-numbers-aspose-pdf-dotnet/"
 "weight": 1
 ---

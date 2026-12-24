@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách đảm bảo tài liệu PDF của bạn đáp ứng các tiêu chuẩn về khả năng truy cập với Aspose.PDF cho .NET. Hướng dẫn này bao gồm các bước xác thực, thiết lập và các ứng dụng thực tế."
-"title": "Cách xác thực PDF theo chuẩn PDF/UA bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách xác thực PDF theo chuẩn PDF/UA bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/advanced-features/validate-pdf-ua-standard-aspose-dotnet/"
 "weight": 1
 ---

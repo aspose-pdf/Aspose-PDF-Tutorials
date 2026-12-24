@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come convertire un documento PDF in un'immagine TIFF binarizzata utilizzando Aspose.PDF per .NET. Questo tutorial illustra installazione, configurazione e applicazioni pratiche."
-"title": "Come convertire PDF in TIFF binarizzato utilizzando Aspose.PDF .NET&#58; una guida completa"
+"title": "Come convertire PDF in TIFF binarizzato utilizzando Aspose.PDF .NET: una guida completa"
 "url": "/it/net/conversion-export/convert-pdf-to-binarized-tiff-aspose-dot-net/"
 "weight": 1
 ---

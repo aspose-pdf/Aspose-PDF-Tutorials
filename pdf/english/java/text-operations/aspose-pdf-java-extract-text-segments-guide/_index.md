@@ -1,5 +1,5 @@
 ---
-title: "Extract Text Segments from PDFs Using Aspose.PDF for Java&#58; A Step-by-Step Guide"
+title: "Extract Text Segments from PDFs Using Aspose.PDF for Java: A Step-by-Step Guide"
 description: "Learn how to efficiently search and extract text segments from PDFs using Aspose.PDF for Java. Enhance your data processing workflows with this comprehensive guide."
 date: "2025-04-14"
 weight: 1

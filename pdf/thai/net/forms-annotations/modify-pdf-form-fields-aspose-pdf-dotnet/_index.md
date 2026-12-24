@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "เรียนรู้วิธีการปรับเปลี่ยนฟิลด์ฟอร์ม PDF ด้วยโปรแกรมโดยใช้ Aspose.PDF สำหรับ .NET พร้อมขั้นตอนโดยละเอียดและแนวทางปฏิบัติที่ดีที่สุด"
-"title": "วิธีการแก้ไขฟิลด์ฟอร์ม PDF โดยใช้ Aspose.PDF สำหรับ .NET&#58; คำแนะนำฉบับสมบูรณ์"
+"title": "วิธีการแก้ไขฟิลด์ฟอร์ม PDF โดยใช้ Aspose.PDF สำหรับ .NET: คำแนะนำฉบับสมบูรณ์"
 "url": "/th/net/forms-annotations/modify-pdf-form-fields-aspose-pdf-dotnet/"
 "weight": 1
 ---

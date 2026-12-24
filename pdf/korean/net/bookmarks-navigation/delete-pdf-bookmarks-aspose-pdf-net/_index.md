@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET을 사용하여 PDF에서 북마크를 효율적으로 삭제하는 방법을 알아보세요. 이 단계별 가이드에서는 설정, 구현 및 실제 적용 방법을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 북마크 삭제하기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 북마크 삭제하기: 종합 가이드"
 "url": "/ko/net/bookmarks-navigation/delete-pdf-bookmarks-aspose-pdf-net/"
 "weight": 1
 ---

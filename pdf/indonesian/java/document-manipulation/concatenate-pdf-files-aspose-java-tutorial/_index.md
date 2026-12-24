@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara menggabungkan beberapa PDF menjadi satu dengan efisien menggunakan Aspose.PDF untuk Java. Panduan ini mencakup pengaturan, contoh kode, dan aplikasi praktis."
-"title": "Cara Menggabungkan File PDF Menggunakan Aspose.PDF untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menggabungkan File PDF Menggunakan Aspose.PDF untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/document-manipulation/concatenate-pdf-files-aspose-java-tutorial/"
 "weight": 1
 ---

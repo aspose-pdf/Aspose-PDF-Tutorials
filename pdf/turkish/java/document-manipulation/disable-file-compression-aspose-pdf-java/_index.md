@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF kullanarak PDF'lerdeki gömülü kaynaklar için dosya sıkıştırmayı nasıl devre dışı bırakacağınızı öğrenin. Veri bütünlüğünü ve uyumluluğunu sağlamak için bu kapsamlı kılavuzu izleyin."
-"title": "Aspose.PDF for Java Kullanarak PDF'lerde Dosya Sıkıştırmayı Devre Dışı Bırakın&#58; Adım Adım Kılavuz"
+"title": "Aspose.PDF for Java Kullanarak PDF'lerde Dosya Sıkıştırmayı Devre Dışı Bırakın: Adım Adım Kılavuz"
 "url": "/tr/java/document-manipulation/disable-file-compression-aspose-pdf-java/"
 "weight": 1
 ---

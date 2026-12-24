@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách chuyển đổi tệp TeX sang PDF một cách liền mạch bằng Aspose.PDF cho .NET với hướng dẫn chi tiết này. Khám phá các mẹo và phương pháp hay nhất để chuyển đổi hiệu quả."
-"title": "Chuyển đổi TeX sang PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi TeX sang PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/conversion-export/convert-tex-to-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

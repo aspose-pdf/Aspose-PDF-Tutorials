@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a reducir el tamaño de archivos PDF con Aspose.PDF .NET. Descubra técnicas para eliminar duplicados, comprimir imágenes y optimizar el almacenamiento."
-"title": "Guía completa&#58; Optimice el tamaño de archivos PDF con Aspose.PDF .NET para compartir más rápido y almacenar con mayor eficiencia"
+"title": "Guía completa: Optimice el tamaño de archivos PDF con Aspose.PDF .NET para compartir más rápido y almacenar con mayor eficiencia"
 "url": "/es/net/performance-optimization/optimize-pdf-file-size-aspose-pdf-dotnet/"
 "weight": 1
 ---

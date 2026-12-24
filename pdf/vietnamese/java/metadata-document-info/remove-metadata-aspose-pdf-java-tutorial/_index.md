@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
-"description": "Tìm hiểu cách xóa các mục siêu dữ liệu cụ thể như 'pdfaid&#58;part' và 'dc&#58;format' khỏi các tệp PDF bằng Aspose.PDF cho Java. Làm theo hướng dẫn từng bước này để quản lý PDF hiệu quả."
-"title": "Cách xóa siêu dữ liệu cụ thể khỏi tệp PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"description": "Tìm hiểu cách xóa các mục siêu dữ liệu cụ thể như 'pdfaid:part' và 'dc:format' khỏi các tệp PDF bằng Aspose.PDF cho Java. Làm theo hướng dẫn từng bước này để quản lý PDF hiệu quả."
+"title": "Cách xóa siêu dữ liệu cụ thể khỏi tệp PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/"
 "weight": 1
 ---

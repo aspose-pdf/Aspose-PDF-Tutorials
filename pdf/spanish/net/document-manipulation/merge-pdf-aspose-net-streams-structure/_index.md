@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a concatenar archivos PDF con Aspose.PDF para .NET, preservando la estructura lógica para mayor accesibilidad. Esta guía abarca la concatenación de flujos, la optimización del rendimiento y aplicaciones prácticas."
-"title": "Cómo fusionar archivos PDF con Aspose.PDF para .NET&#58; concatenación de secuencias y preservación de la estructura lógica"
+"title": "Cómo fusionar archivos PDF con Aspose.PDF para .NET: concatenación de secuencias y preservación de la estructura lógica"
 "url": "/es/net/document-manipulation/merge-pdf-aspose-net-streams-structure/"
 "weight": 1
 ---

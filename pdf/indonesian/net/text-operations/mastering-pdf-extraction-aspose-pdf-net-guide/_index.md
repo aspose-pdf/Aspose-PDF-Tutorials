@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengekstrak teks dari PDF secara efisien menggunakan Aspose.PDF for .NET, bahkan menangani tata letak yang rumit. Panduan ini mencakup pemuatan, penguraian, dan pengoptimalan proses ekstraksi."
-"title": "Menguasai Ekstraksi Teks PDF dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Menguasai Ekstraksi Teks PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/text-operations/mastering-pdf-extraction-aspose-pdf-net-guide/"
 "weight": 1
 ---

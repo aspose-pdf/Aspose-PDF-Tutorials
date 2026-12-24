@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a convertir documentos PDF en imágenes PNG de alta calidad utilizando Aspose.PDF .NET, garantizando una representación nítida del texto mediante sugerencias de fuentes."
-"title": "Convierta PDF a PNG con Aspose.PDF .NET&#58; mejore la representación de fuentes para una representación nítida del texto"
+"title": "Convierta PDF a PNG con Aspose.PDF .NET: mejore la representación de fuentes para una representación nítida del texto"
 "url": "/es/net/conversion-export/convert-pdf-png-aspose-net-font-hinting/"
 "weight": 1
 ---

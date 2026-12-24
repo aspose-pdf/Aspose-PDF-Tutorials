@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come modificare le preferenze del visualizzatore PDF in Java utilizzando Aspose.PDF. Personalizza la visualizzazione dei PDF, centra le finestre, nascondi i menu e disattiva le modalità di pagina con facilità."
-"title": "Come modificare le preferenze del visualizzatore PDF utilizzando Aspose.PDF per Java&#58; una guida completa"
+"title": "Come modificare le preferenze del visualizzatore PDF utilizzando Aspose.PDF per Java: una guida completa"
 "url": "/it/java/printing-rendering/modify-pdf-viewer-preferences-aspose-pdf-java/"
 "weight": 1
 ---

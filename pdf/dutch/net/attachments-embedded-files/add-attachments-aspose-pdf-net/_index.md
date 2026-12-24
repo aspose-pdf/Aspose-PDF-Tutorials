@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u moeiteloos bijlagen aan uw PDF's kunt toevoegen met Aspose.PDF .NET. Deze stapsgewijze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Bijlagen toevoegen aan PDF's met Aspose.PDF .NET&#58; een complete handleiding voor ontwikkelaars"
+"title": "Bijlagen toevoegen aan PDF's met Aspose.PDF .NET: een complete handleiding voor ontwikkelaars"
 "url": "/nl/net/attachments-embedded-files/add-attachments-aspose-pdf-net/"
 "weight": 1
 ---

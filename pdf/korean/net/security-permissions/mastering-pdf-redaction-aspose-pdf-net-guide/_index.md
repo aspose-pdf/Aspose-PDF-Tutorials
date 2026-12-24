@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF .NET을 사용하여 PDF를 안전하게 편집하는 방법을 알아보세요. 이 가이드에서는 주석 기반 및 Facades 접근 방식을 다루어 문서의 규정 준수를 보장합니다."
-"title": "Aspose.PDF .NET을 사용한 PDF 편집 마스터링&#58; 안전한 문서 처리를 위한 종합 가이드"
+"title": "Aspose.PDF .NET을 사용한 PDF 편집 마스터링: 안전한 문서 처리를 위한 종합 가이드"
 "url": "/ko/net/security-permissions/mastering-pdf-redaction-aspose-pdf-net-guide/"
 "weight": 1
 ---

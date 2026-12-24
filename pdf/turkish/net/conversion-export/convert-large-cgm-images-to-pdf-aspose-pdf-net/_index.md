@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF .NET kullanarak büyük Bilgisayar Grafikleri Meta Dosyası (CGM) görüntülerini kolayca PDF'lere nasıl dönüştüreceğinizi öğrenin. Bu kılavuz kurulum, uygulama ve en iyi uygulamaları kapsar."
-"title": "Aspose.PDF .NET&#58; Kullanarak Büyük CGM Görüntülerini PDF'ye Nasıl Dönüştürebilirsiniz? Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF .NET: Kullanarak Büyük CGM Görüntülerini PDF'ye Nasıl Dönüştürebilirsiniz? Kapsamlı Bir Kılavuz"
 "url": "/tr/net/conversion-export/convert-large-cgm-images-to-pdf-aspose-pdf-net/"
 "weight": 1
 ---

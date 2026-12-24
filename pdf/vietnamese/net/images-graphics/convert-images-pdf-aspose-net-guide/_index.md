@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách chuyển đổi hình ảnh thành một tệp PDF duy nhất bằng Aspose.PDF cho .NET trong C#. Hướng dẫn này cung cấp hướng dẫn từng bước, mẹo và các biện pháp thực hành tốt nhất."
-"title": "Chuyển đổi hình ảnh sang PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi hình ảnh sang PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/images-graphics/convert-images-pdf-aspose-net-guide/"
 "weight": 1
 ---

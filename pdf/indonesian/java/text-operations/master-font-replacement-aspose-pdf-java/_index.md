@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara mengganti font dalam dokumen PDF menggunakan Aspose.PDF untuk Java. Panduan ini mencakup pengaturan, penerapan, dan aplikasi praktis."
-"title": "Cara Mengganti Font dalam PDF Menggunakan Aspose.PDF untuk Java&#58; Panduan Lengkap"
+"title": "Cara Mengganti Font dalam PDF Menggunakan Aspose.PDF untuk Java: Panduan Lengkap"
 "url": "/id/java/text-operations/master-font-replacement-aspose-pdf-java/"
 "weight": 1
 ---

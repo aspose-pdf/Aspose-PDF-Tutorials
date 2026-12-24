@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menggunakan Aspose.PDF untuk .NET guna menggabungkan beberapa file PDF secara efisien menggunakan fungsionalitas N-Up. Ideal bagi pengembang yang ingin menyederhanakan manipulasi dokumen."
-"title": "Kuasai Aspose.PDF untuk .NET&#58; Gabungkan PDF dengan Mudah Menggunakan Fungsionalitas N-Up"
+"title": "Kuasai Aspose.PDF untuk .NET: Gabungkan PDF dengan Mudah Menggunakan Fungsionalitas N-Up"
 "url": "/id/net/document-manipulation/combine-pdfs-aspose-pdf-net-n-up-functionality/"
 "weight": 1
 ---

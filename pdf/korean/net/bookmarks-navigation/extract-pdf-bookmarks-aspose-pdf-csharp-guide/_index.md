@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 파일에서 북마크를 추출하고 관리하는 방법을 알아보세요. 이 가이드는 코드 예제와 실용적인 응용 프로그램을 포함한 포괄적인 튜토리얼을 제공합니다."
-"title": "C#에서 Aspose.PDF를 사용하여 PDF 북마크 추출하기&#58; 단계별 가이드"
+"title": "C#에서 Aspose.PDF를 사용하여 PDF 북마크 추출하기: 단계별 가이드"
 "url": "/ko/net/bookmarks-navigation/extract-pdf-bookmarks-aspose-pdf-csharp-guide/"
 "weight": 1
 ---

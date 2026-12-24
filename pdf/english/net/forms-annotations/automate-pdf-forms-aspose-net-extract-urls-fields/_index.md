@@ -1,5 +1,5 @@
 ---
-title: "Automate PDF Forms with Aspose.PDF for .NET&#58; Extract Fields & URLs Guide"
+title: "Automate PDF Forms with Aspose.PDF for .NET: Extract Fields & URLs Guide"
 description: "Learn how to automate data extraction from PDF forms using Aspose.PDF for .NET. This guide covers extracting field values and retrieving submit button URLs efficiently."
 date: "2025-04-10"
 weight: 1

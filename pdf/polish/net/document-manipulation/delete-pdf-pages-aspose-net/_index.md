@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak łatwo usuwać określone strony z dokumentu PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik krok po kroku obejmuje konfigurację, implementację i najlepsze praktyki."
-"title": "Jak usunąć strony z pliku PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik"
+"title": "Jak usunąć strony z pliku PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik"
 "url": "/pl/net/document-manipulation/delete-pdf-pages-aspose-net/"
 "weight": 1
 ---

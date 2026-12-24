@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF 문서에 페이지 번호를 자동으로 추가하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 사용자 지정에 대해 다룹니다."
-"title": "Aspose.PDF for Java를 사용하여 PDF에 페이지 번호를 추가하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF에 페이지 번호를 추가하는 방법: 완벽한 가이드"
 "url": "/ko/java/document-manipulation/add-page-numbers-aspose-pdf-java/"
 "weight": 1
 ---

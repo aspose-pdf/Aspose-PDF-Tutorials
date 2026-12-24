@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u professionele PDF-documenten maakt met LaTeX met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "PDF's maken met LaTeX met Aspose.PDF .NET&#58; een stapsgewijze handleiding"
+"title": "PDF's maken met LaTeX met Aspose.PDF .NET: een stapsgewijze handleiding"
 "url": "/nl/net/document-creation/create-pdf-latex-aspose-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come passare senza problemi dalla modalità di prova a quella con licenza per Aspose.PDF in .NET caricando un file di licenza, assicurando così il corretto funzionamento dell'applicazione."
-"title": "Caricamento della licenza Aspose.PDF da un file in .NET&#58; una guida completa"
+"title": "Caricamento della licenza Aspose.PDF da un file in .NET: una guida completa"
 "url": "/it/net/getting-started/load-aspose-pdf-license-file-net/"
 "weight": 1
 ---

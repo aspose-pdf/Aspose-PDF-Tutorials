@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menambahkan prangko dan mengonfigurasi properti dokumen dalam PDF menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup instalasi, pengaturan, dan aplikasi praktis."
-"title": "Tambahkan Stempel & Konfigurasikan Properti PDF dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Tambahkan Stempel & Konfigurasikan Properti PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/watermarks-backgrounds/add-stamp-configure-properties-aspose-pdf-net/"
 "weight": 1
 ---

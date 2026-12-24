@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách chuyển đổi trang web thành PDF bằng Aspose.PDF cho .NET với hướng dẫn từng bước này. Hoàn hảo cho việc quản lý tài liệu và truy cập ngoại tuyến."
-"title": "Cách chuyển đổi trang web sang PDF bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách chuyển đổi trang web sang PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/conversion-export/convert-web-pages-to-pdf-aspose-pdf-net/"
 "weight": 1
 ---

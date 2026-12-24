@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come aggiungere testo, caselle di controllo, caselle combinate, caselle di riepilogo e campi multi-riga ai PDF utilizzando Aspose.PDF per .NET. Questa guida include istruzioni di configurazione, esempi di codice e suggerimenti per l'integrazione."
-"title": "Aggiungere campi modulo ai PDF utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Aggiungere campi modulo ai PDF utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/forms-annotations/add-pdf-form-fields-aspose-pdf-dotnet/"
 "weight": 1
 ---

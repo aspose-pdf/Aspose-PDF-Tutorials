@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a añadir anotaciones de llamada e importar anotaciones XFDF a sus documentos PDF con Aspose.PDF para .NET. Mejore la claridad y la interacción en sus PDF sin esfuerzo."
-"title": "Mejore sus archivos PDF con anotaciones usando Aspose.PDF para .NET&#58; una guía completa"
+"title": "Mejore sus archivos PDF con anotaciones usando Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/forms-annotations/aspose-pdf-net-annotations-pdfs/"
 "weight": 1
 ---

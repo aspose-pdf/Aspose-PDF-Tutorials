@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Erfahren Sie, wie Sie Berechtigungen für PDF-Dokumente mit Aspose.PDF für Java festlegen. Diese Anleitung behandelt das Festlegen von Berechtigungen, das Verschlüsseln von Dateien und bewährte Methoden für den sicheren Dokumentenaustausch."
-"title": "So legen Sie PDF-Berechtigungen mit Aspose.PDF Java fest&#58; Ein sicherer Leitfaden für die Dokumentenverwaltung"
+"title": "So legen Sie PDF-Berechtigungen mit Aspose.PDF Java fest: Ein sicherer Leitfaden für die Dokumentenverwaltung"
 "url": "/de/java/security-permissions/set-pdf-privileges-aspose-pdf-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara mengonversi dokumen PDF/A ke PDF standar dengan mudah menggunakan Aspose.PDF for .NET dengan panduan langkah demi langkah ini."
-"title": "Konversi PDF/A ke PDF Standar Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Konversi PDF/A ke PDF Standar Menggunakan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/"
 "weight": 1
 ---

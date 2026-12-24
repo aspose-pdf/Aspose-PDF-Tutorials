@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 접근성이 뛰어나고 구조화된 태그가 지정된 PDF를 만드는 방법을 알아보세요. 이 가이드에서는 문서 속성 설정, 링크 추가, 이미지 삽입 방법을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용한 마스터 태그 PDF 생성&#58; 접근성 및 SEO에 대한 포괄적인 가이드"
+"title": "Aspose.PDF for .NET을 사용한 마스터 태그 PDF 생성: 접근성 및 SEO에 대한 포괄적인 가이드"
 "url": "/ko/net/document-creation/master-tagged-pdf-creation-aspose-pdf-dotnet/"
 "weight": 1
 ---

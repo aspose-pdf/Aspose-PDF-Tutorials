@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF kullanarak PDF'ye biçimlendirilmiş metin eklemeyi öğrenin. Bu kılavuz kurulum, uygulama ve en iyi uygulamaları kapsar."
-"title": "Java için Aspose.PDF ile PDF'ye Metin Ekleme&#58; Adım Adım Kılavuz"
+"title": "Java için Aspose.PDF ile PDF'ye Metin Ekleme: Adım Adım Kılavuz"
 "url": "/tr/java/text-operations/add-text-aspose-pdf-java/"
 "weight": 1
 ---

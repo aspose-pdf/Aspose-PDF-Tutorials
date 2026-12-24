@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 有效地刪除 PDF 表單中的清單項目。本綜合指南涵蓋設定、程式碼範例和最佳實務。"
-"title": "如何使用 Aspose.PDF for .NET 從 PDF 中刪除清單項目&#58;逐步指南"
+"title": "如何使用 Aspose.PDF for .NET 從 PDF 中刪除清單項目:逐步指南"
 "url": "/zh-hant/net/tables-lists/delete-list-item-pdf-aspose-net-guide/"
 "weight": 1
 ---

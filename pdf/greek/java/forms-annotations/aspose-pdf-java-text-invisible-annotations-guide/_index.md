@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Μάθετε πώς να προσθέτετε κείμενο και αόρατες σημειώσεις σε PDF με το Aspose.PDF για Java. Βελτιώστε τα έγγραφά σας αποτελεσματικά με τον αναλυτικό οδηγό μας."
-"title": "Προσθήκη κειμένου και αόρατων σχολίων σε PDF χρησιμοποιώντας το Aspose.PDF για Java&#58; Ένας πλήρης οδηγός"
+"title": "Προσθήκη κειμένου και αόρατων σχολίων σε PDF χρησιμοποιώντας το Aspose.PDF για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/forms-annotations/aspose-pdf-java-text-invisible-annotations-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuat dokumen PDF berlapis-lapis yang dinamis dan interaktif menggunakan Aspose.PDF untuk .NET dengan panduan langkah demi langkah ini."
-"title": "Cara Membuat PDF Multi-Layer Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Membuat PDF Multi-Layer Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

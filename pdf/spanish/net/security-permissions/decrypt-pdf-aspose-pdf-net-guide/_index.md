@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a descifrar archivos PDF en sus aplicaciones .NET con Aspose.PDF. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo descifrar archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo descifrar archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/security-permissions/decrypt-pdf-aspose-pdf-net-guide/"
 "weight": 1
 ---

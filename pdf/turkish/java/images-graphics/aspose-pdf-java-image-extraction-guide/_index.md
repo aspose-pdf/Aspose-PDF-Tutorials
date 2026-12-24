@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF'yi kullanarak PDF belgelerinden görüntü çıkarmayı kolayca nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz kurulumdan gelişmiş tekniklere kadar her şeyi kapsar."
-"title": "Aspose.PDF Java&#58;yı Kullanarak PDF'lerden Usta Görüntü Çıkarımı Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF Java:yı Kullanarak PDF'lerden Usta Görüntü Çıkarımı Kapsamlı Bir Kılavuz"
 "url": "/tr/java/images-graphics/aspose-pdf-java-image-extraction-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java के लिए Aspose.PDF के साथ PDF में टेक्स्ट और अदृश्य एनोटेशन जोड़ने का तरीका जानें। हमारे चरण-दर-चरण गाइड के साथ अपने दस्तावेज़ों को कुशलतापूर्वक बेहतर बनाएँ।"
-"title": "Java के लिए Aspose.PDF का उपयोग करके PDF में टेक्स्ट और अदृश्य एनोटेशन जोड़ें&#58; एक व्यापक गाइड"
+"title": "Java के लिए Aspose.PDF का उपयोग करके PDF में टेक्स्ट और अदृश्य एनोटेशन जोड़ें: एक व्यापक गाइड"
 "url": "/hi/java/forms-annotations/aspose-pdf-java-text-invisible-annotations-guide/"
 "weight": 1
 ---

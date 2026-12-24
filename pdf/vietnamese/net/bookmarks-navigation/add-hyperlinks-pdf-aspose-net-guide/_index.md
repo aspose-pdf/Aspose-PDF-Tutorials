@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thêm chú thích siêu liên kết và siêu liên kết văn bản tự do vào PDF bằng Aspose.PDF cho .NET. Cải thiện tài liệu của bạn bằng các liên kết có thể nhấp."
-"title": "Cách thêm siêu liên kết vào PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách thêm siêu liên kết vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/"
 "weight": 1
 ---

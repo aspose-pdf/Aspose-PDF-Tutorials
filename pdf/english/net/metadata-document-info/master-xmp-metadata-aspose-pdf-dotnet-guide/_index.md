@@ -1,5 +1,5 @@
 ---
-title: "Master XMP Metadata Manipulation with Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Master XMP Metadata Manipulation with Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn to manage PDF metadata using Aspose.PDF for .NET. This guide covers adding, modifying, and removing XMP metadata efficiently."
 date: "2025-04-13"
 weight: 1

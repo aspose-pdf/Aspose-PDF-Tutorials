@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 建立互動式 PDF 表單。本指南涵蓋新增文字方塊、單選按鈕、組合方塊等。"
-"title": "使用 Aspose.PDF Java&#58; 建立互動式 PDF 表單綜合指南"
+"title": "使用 Aspose.PDF Java: 建立互動式 PDF 表單綜合指南"
 "url": "/zh-hant/java/forms-annotations/interactive-pdf-forms-asposepdf-java/"
 "weight": 1
 ---

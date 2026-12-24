@@ -1,5 +1,5 @@
 ---
-title: "Add Local Hyperlinks to PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Add Local Hyperlinks to PDFs Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to enhance your PDF documents by adding local hyperlinks with Aspose.PDF for .NET. This step-by-step guide covers everything from setup to implementation, improving navigation and interactivity."
 date: "2025-04-11"
 weight: 1

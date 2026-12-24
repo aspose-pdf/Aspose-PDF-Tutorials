@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u HTML naadloos in tabellen kunt insluiten met Aspose.PDF voor .NET. Maak moeiteloos dynamische PDF's met RTF-indeling."
-"title": "HTML in PDF-tabellen insluiten met Aspose.PDF voor .NET&#58; een complete handleiding"
+"title": "HTML in PDF-tabellen insluiten met Aspose.PDF voor .NET: een complete handleiding"
 "url": "/nl/net/tables-lists/embed-html-in-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak PDF belgelerinize JavaScript işlevlerinin nasıl ekleneceğini ve kaldırılacağını öğrenin. Adım adım kılavuzumuzla belge etkileşiminizi ve işlevselliğinizi geliştirin."
-"title": "Aspose.PDF .NET&#58;i Kullanarak PDF'lere JavaScript Nasıl Eklenir ve Kaldırılır Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF .NET:i Kullanarak PDF'lere JavaScript Nasıl Eklenir ve Kaldırılır Kapsamlı Bir Kılavuz"
 "url": "/tr/net/document-manipulation/aspose-pdf-net-add-remove-javascript-pdfs/"
 "weight": 1
 ---

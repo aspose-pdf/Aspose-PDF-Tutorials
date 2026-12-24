@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u tekststempels aan PDF's toevoegt met Aspose.PDF voor Java. Deze handleiding behandelt de stapsgewijze implementatie, van installatie tot toepassing op alle pagina's."
-"title": "Hoe u een tekststempel aan een PDF toevoegt met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "Hoe u een tekststempel aan een PDF toevoegt met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/document-manipulation/aspose-pdf-java-add-text-stamp/"
 "weight": 1
 ---

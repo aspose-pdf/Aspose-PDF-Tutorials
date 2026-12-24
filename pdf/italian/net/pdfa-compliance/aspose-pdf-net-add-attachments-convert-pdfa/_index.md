@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Un tutorial sul codice per Aspose.PDF Net"
-"title": "Aspose.PDF .NET&#58; Aggiungi allegati e converti in PDF/A"
+"title": "Aspose.PDF .NET: Aggiungi allegati e converti in PDF/A"
 "url": "/it/net/pdfa-compliance/aspose-pdf-net-add-attachments-convert-pdfa/"
 "weight": 1
 ---

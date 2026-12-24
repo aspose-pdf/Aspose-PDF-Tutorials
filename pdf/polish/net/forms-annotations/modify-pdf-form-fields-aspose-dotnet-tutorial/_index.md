@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak skutecznie modyfikować i zarządzać polami formularzy PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje instalację, edycję wartości pól, ustawianie właściwości tylko do odczytu i wiele więcej."
-"title": "Jak modyfikować pola formularza PDF za pomocą Aspose.PDF dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak modyfikować pola formularza PDF za pomocą Aspose.PDF dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/forms-annotations/modify-pdf-form-fields-aspose-dotnet-tutorial/"
 "weight": 1
 ---

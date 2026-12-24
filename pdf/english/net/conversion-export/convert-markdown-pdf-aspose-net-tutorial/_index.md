@@ -1,5 +1,5 @@
 ---
-title: "Convert Markdown to PDF in .NET with Aspose.PDF&#58; A Comprehensive Guide"
+title: "Convert Markdown to PDF in .NET with Aspose.PDF: A Comprehensive Guide"
 description: "Learn how to convert Markdown files into PDFs using Aspose.PDF for .NET. Follow this step-by-step guide to integrate seamless document conversion into your applications."
 date: "2025-04-10"
 weight: 1

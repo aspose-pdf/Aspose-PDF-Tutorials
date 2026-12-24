@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara beralih dengan mudah antara mode uji coba dan mode berlisensi untuk Aspose.PDF di .NET dengan memuat berkas lisensi, yang memastikan fungsionalitas aplikasi yang lancar."
-"title": "Memuat Lisensi Aspose.PDF dari File dalam .NET&#58; Panduan Lengkap"
+"title": "Memuat Lisensi Aspose.PDF dari File dalam .NET: Panduan Lengkap"
 "url": "/id/net/getting-started/load-aspose-pdf-license-file-net/"
 "weight": 1
 ---

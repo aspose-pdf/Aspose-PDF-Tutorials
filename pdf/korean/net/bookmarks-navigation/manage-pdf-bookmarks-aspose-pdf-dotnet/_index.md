@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 북마크 추출 및 관리를 자동화하는 방법을 알아보세요. 이 가이드에서는 설정, 북마크 세부 정보 읽기, 그리고 실제 활용 방법을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 북마크 관리하기&#58; 포괄적인 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 북마크 관리하기: 포괄적인 가이드"
 "url": "/ko/net/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-dotnet/"
 "weight": 1
 ---

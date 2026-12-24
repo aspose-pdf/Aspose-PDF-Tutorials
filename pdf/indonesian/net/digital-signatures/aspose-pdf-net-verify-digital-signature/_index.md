@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara memverifikasi tanda tangan digital dalam file PDF menggunakan Aspose.PDF untuk .NET. Pastikan integritas dan keaslian dokumen dengan panduan langkah demi langkah kami."
-"title": "Menguasai Aspose.PDF .NET&#58; Cara Memverifikasi Tanda Tangan Digital dalam File PDF"
+"title": "Menguasai Aspose.PDF .NET: Cara Memverifikasi Tanda Tangan Digital dalam File PDF"
 "url": "/id/net/digital-signatures/aspose-pdf-net-verify-digital-signature/"
 "weight": 1
 ---

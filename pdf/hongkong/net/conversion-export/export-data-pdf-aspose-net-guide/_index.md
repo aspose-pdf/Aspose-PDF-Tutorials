@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "了解如何使用 Aspose.PDF for .NET 將資料從應用程式有效地匯出為 PDF。本指南涵蓋設定、C# 中的程式碼範例和主要功能。"
-"title": "使用 Aspose.PDF for .NET&#58; 將資料匯出為 PDF完整指南"
+"title": "使用 Aspose.PDF for .NET: 將資料匯出為 PDF完整指南"
 "url": "/zh-hant/net/conversion-export/export-data-pdf-aspose-net-guide/"
 "weight": 1
 ---

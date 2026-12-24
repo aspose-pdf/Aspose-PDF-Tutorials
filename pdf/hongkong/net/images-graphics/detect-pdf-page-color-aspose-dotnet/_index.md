@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 來確定 PDF 中每頁的顏色類型。本逐步教程涵蓋安裝、設定和實際應用。"
-"title": "如何使用 Aspose.PDF for .NET&#58; 偵測 PDF 頁面顏色綜合指南"
+"title": "如何使用 Aspose.PDF for .NET: 偵測 PDF 頁面顏色綜合指南"
 "url": "/zh-hant/net/images-graphics/detect-pdf-page-color-aspose-dotnet/"
 "weight": 1
 ---

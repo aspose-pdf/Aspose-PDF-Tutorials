@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come aggiungere immagini ai documenti PDF utilizzando Aspose.PDF per .NET con questa guida dettagliata. Migliora report e brochure padroneggiando le raccolte XImage e le trasformazioni di matrice."
-"title": "Aggiungere immagini ai PDF utilizzando Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Aggiungere immagini ai PDF utilizzando Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/images-graphics/adding-images-aspose-pdf-net-guide/"
 "weight": 1
 ---

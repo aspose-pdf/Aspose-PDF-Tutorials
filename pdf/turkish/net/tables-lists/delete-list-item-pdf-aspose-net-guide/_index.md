@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET kullanarak PDF formlarındaki liste öğelerini nasıl etkili bir şekilde sileceğinizi öğrenin. Bu kapsamlı kılavuz, kurulumu, kod örneklerini ve en iyi uygulamaları kapsar."
-"title": "Aspose.PDF for .NET Kullanarak PDF'lerden Liste Öğeleri Nasıl Silinir&#58; Adım Adım Kılavuz"
+"title": "Aspose.PDF for .NET Kullanarak PDF'lerden Liste Öğeleri Nasıl Silinir: Adım Adım Kılavuz"
 "url": "/tr/net/tables-lists/delete-list-item-pdf-aspose-net-guide/"
 "weight": 1
 ---

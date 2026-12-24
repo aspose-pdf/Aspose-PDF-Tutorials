@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u naadloos inhoud uit PDF-documenten kunt maken en extraheren met Aspose.PDF voor .NET. Verbeter uw documentbeheer met deze uitgebreide handleiding."
-"title": "Master Aspose.PDF voor .NET&#58; eenvoudig PDF's maken en extraheren"
+"title": "Master Aspose.PDF voor .NET: eenvoudig PDF's maken en extraheren"
 "url": "/nl/net/document-creation/master-aspose-pdf-net-create-extract-pdfs/"
 "weight": 1
 ---

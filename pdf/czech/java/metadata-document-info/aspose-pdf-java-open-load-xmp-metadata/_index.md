@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Naučte se, jak používat Aspose.PDF pro Javu k otevírání a načítání dokumentů PDF a zároveň přistupovat k metadatům XMP. Zvládněte manipulaci s dokumenty s naším komplexním průvodcem."
-"title": "Výukový program Aspose.PDF v Javě&#58; Efektivní otevírání, načítání PDF a přístup k metadatům XMP"
+"title": "Výukový program Aspose.PDF v Javě: Efektivní otevírání, načítání PDF a přístup k metadatům XMP"
 "url": "/cs/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/"
 "weight": 1
 ---

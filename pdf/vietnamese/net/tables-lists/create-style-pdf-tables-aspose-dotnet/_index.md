@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tạo các bảng PDF có kiểu dáng đẹp mắt bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến tùy chỉnh."
-"title": "Tạo và định dạng bảng PDF với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tạo và định dạng bảng PDF với Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/tables-lists/create-style-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

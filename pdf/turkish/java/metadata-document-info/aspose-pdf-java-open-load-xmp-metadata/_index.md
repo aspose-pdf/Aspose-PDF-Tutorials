@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "XMP meta verilerine erişirken PDF belgelerini açmak ve yüklemek için Aspose.PDF for Java'yı nasıl kullanacağınızı öğrenin. Kapsamlı kılavuzumuzla belge düzenlemede ustalaşın."
-"title": "Aspose.PDF Java Eğitimi&#58; PDF'leri Açın, Yükleyin ve XMP Meta Verilerine Etkili Şekilde Erişin"
+"title": "Aspose.PDF Java Eğitimi: PDF'leri Açın, Yükleyin ve XMP Meta Verilerine Etkili Şekilde Erişin"
 "url": "/tr/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/"
 "weight": 1
 ---

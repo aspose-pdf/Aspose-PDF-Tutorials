@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách quản lý siêu dữ liệu PDF dễ dàng bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm thiết lập và truy xuất các thuộc tính tài liệu như tác giả, ngày tạo, từ khóa, chủ đề và tiêu đề."
-"title": "Quản lý siêu dữ liệu PDF trong Java&#58; Hướng dẫn toàn diện sử dụng Aspose.PDF"
+"title": "Quản lý siêu dữ liệu PDF trong Java: Hướng dẫn toàn diện sử dụng Aspose.PDF"
 "url": "/vi/java/metadata-document-info/master-pdf-metadata-management-java-aspose-pdf/"
 "weight": 1
 ---

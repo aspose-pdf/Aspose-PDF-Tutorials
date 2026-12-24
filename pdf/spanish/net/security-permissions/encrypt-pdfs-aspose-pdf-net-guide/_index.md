@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a cifrar archivos PDF con contraseñas de usuario y propietario usando Aspose.PDF para .NET. Proteja sus documentos con cifrado AES de 256 bits con esta guía detallada paso a paso."
-"title": "Cifrar archivos PDF con Aspose.PDF .NET&#58; una guía completa sobre seguridad y permisos"
+"title": "Cifrar archivos PDF con Aspose.PDF .NET: una guía completa sobre seguridad y permisos"
 "url": "/es/net/security-permissions/encrypt-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

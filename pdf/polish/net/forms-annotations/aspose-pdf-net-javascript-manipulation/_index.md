@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak ładować, zapisywać i dodawać interaktywny JavaScript do plików PDF za pomocą Aspose.PDF dla .NET. Idealne dla programistów, którzy chcą ulepszyć funkcjonalność dokumentu."
-"title": "Ulepsz pliki PDF za pomocą JavaScript przy użyciu Aspose.PDF .NET&#58; Kompleksowy przewodnik"
+"title": "Ulepsz pliki PDF za pomocą JavaScript przy użyciu Aspose.PDF .NET: Kompleksowy przewodnik"
 "url": "/pl/net/forms-annotations/aspose-pdf-net-javascript-manipulation/"
 "weight": 1
 ---

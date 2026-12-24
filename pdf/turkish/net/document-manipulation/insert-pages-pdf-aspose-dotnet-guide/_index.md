@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": ".NET için Aspose.PDF kullanarak PDF'ye sayfa eklemeyi öğrenin. Bu adım adım kılavuz, kurulumdan uygulamaya kadar her şeyi kapsar ve C# geliştiricileri için mükemmeldir."
-"title": ".NET için Aspose.PDF Kullanarak PDF'ye Sayfalar Ekleme&#58; Belge İşleme İçin Eksiksiz Bir Kılavuz"
+"title": ".NET için Aspose.PDF Kullanarak PDF'ye Sayfalar Ekleme: Belge İşleme İçin Eksiksiz Bir Kılavuz"
 "url": "/tr/net/document-manipulation/insert-pages-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

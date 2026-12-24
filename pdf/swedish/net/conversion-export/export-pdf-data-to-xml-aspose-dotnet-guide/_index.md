@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Lär dig hur du effektivt exporterar PDF-formulärdata till strukturerad XML med hjälp av Aspose.PDF för .NET, ett kraftfullt bibliotek utformat för PDF-manipulation."
-"title": "Exportera PDF-data till XML med Aspose.PDF för .NET &#5; En steg-för-steg-guide"
+"title": "Exportera PDF-data till XML med Aspose.PDF för .NET: En steg-för-steg-guide"
 "url": "/sv/net/conversion-export/export-pdf-data-to-xml-aspose-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Kuasai pengaturan tampilan PDF menggunakan Aspose.PDF untuk .NET. Pelajari cara memusatkan jendela, menyesuaikan arah membaca, dan mengelola elemen UI dalam PDF Anda."
-"title": "Sesuaikan Pengaturan Tampilan PDF dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Sesuaikan Pengaturan Tampilan PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/printing-rendering/aspose-pdf-net-customize-display-settings/"
 "weight": 1
 ---

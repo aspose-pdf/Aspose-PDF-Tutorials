@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách xuất dữ liệu biểu mẫu PDF sang XML có cấu trúc một cách hiệu quả bằng Aspose.PDF cho .NET, một thư viện mạnh mẽ được thiết kế để xử lý PDF."
-"title": "Xuất dữ liệu PDF sang XML bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Xuất dữ liệu PDF sang XML bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/conversion-export/export-pdf-data-to-xml-aspose-dotnet-guide/"
 "weight": 1
 ---

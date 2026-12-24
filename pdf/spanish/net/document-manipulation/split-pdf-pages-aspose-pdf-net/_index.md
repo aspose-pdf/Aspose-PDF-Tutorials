@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a dividir páginas específicas de un PDF en archivos separados con Aspose.PDF para .NET. Esta guía explica el manejo y la configuración de flujos."
-"title": "Cómo dividir páginas PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo dividir páginas PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/document-manipulation/split-pdf-pages-aspose-pdf-net/"
 "weight": 1
 ---

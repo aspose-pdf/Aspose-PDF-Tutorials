@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách thêm chú thích chú thích và nhập chú thích XFDF vào tài liệu PDF của bạn bằng Aspose.PDF cho .NET. Tăng cường độ rõ ràng và tương tác trong PDF của bạn một cách dễ dàng."
-"title": "Cải thiện PDF bằng chú thích bằng cách sử dụng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cải thiện PDF bằng chú thích bằng cách sử dụng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/forms-annotations/aspose-pdf-net-annotations-pdfs/"
 "weight": 1
 ---

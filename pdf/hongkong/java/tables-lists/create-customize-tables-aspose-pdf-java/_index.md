@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "學習使用 Aspose.PDF for Java 建立和自訂 PDF 表。本指南涵蓋設定、表格建立、自訂和實際應用。"
-"title": "使用 Aspose.PDF for Java&#58; 建立和自訂 PDF 表格完整指南"
+"title": "使用 Aspose.PDF for Java: 建立和自訂 PDF 表格完整指南"
 "url": "/zh-hant/java/tables-lists/create-customize-tables-aspose-pdf-java/"
 "weight": 1
 ---

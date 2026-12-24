@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 양식의 데이터를 XFDF 형식으로 효율적으로 내보내는 방법을 알아보세요. 이 가이드에서는 설정, 단계별 지침, 그리고 실제 적용 사례를 다룹니다."
-"title": "Aspose.PDF .NET을 사용하여 PDF 양식 데이터를 XFDF로 내보내기&#58; 완전한 가이드"
+"title": "Aspose.PDF .NET을 사용하여 PDF 양식 데이터를 XFDF로 내보내기: 완전한 가이드"
 "url": "/ko/net/forms-annotations/aspose-pdf-net-export-form-data-to-xfdf/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "강력한 Aspose.PDF for Java 라이브러리를 사용하여 PDF 파일에서 이미지를 효율적으로 추출하는 방법을 알아보세요. 이 단계별 가이드를 따라 Java 애플리케이션에서 PDF 이미지 추출을 완벽하게 익혀보세요."
-"title": "Aspose.PDF for Java를 사용하여 PDF에서 이미지 추출 및 나열하기&#58; 포괄적인 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF에서 이미지 추출 및 나열하기: 포괄적인 가이드"
 "url": "/ko/java/images-graphics/aspose-pdf-java-extract-images/"
 "weight": 1
 ---

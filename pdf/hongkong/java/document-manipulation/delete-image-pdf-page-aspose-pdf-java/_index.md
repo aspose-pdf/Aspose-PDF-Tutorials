@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 從 PDF 頁面中有效地刪除特定影像。本逐步指南涵蓋設定、實施和最佳實務。"
-"title": "如何使用 Aspose.PDF for Java 從 PDF 頁面中刪除特定圖像&#58;逐步指南"
+"title": "如何使用 Aspose.PDF for Java 從 PDF 頁面中刪除特定圖像:逐步指南"
 "url": "/zh-hant/java/document-manipulation/delete-image-pdf-page-aspose-pdf-java/"
 "weight": 1
 ---

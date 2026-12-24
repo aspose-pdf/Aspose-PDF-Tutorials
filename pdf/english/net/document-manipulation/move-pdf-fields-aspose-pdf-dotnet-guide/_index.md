@@ -1,5 +1,5 @@
 ---
-title: "Move PDF Form Fields in .NET using Aspose.PDF&#58; A Step-by-Step Guide"
+title: "Move PDF Form Fields in .NET using Aspose.PDF: A Step-by-Step Guide"
 description: "Learn how to move and reposition PDF form fields effortlessly with Aspose.PDF for .NET. This guide covers setup, step-by-step instructions, and troubleshooting tips."
 date: "2025-04-12"
 weight: 1

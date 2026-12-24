@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Узнайте, как использовать Aspose.PDF .NET для доступной маркировки в PDF-файлах. Легко устанавливайте заголовки, языки и логические структуры."
-"title": "Aspose.PDF .NET&#58; Улучшение доступности PDF-файлов с помощью тегов"
+"title": "Aspose.PDF .NET: Улучшение доступности PDF-файлов с помощью тегов"
 "url": "/ru/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/"
 "weight": 1
 ---

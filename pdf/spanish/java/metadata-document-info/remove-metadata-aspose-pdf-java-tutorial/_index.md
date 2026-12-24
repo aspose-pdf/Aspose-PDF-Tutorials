@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a eliminar metadatos específicos como \"pdfaid-part\" y \"dc-format\" de archivos PDF con Aspose.PDF para Java. Siga esta guía paso a paso para una gestión eficiente de PDF."
-"title": "Cómo eliminar metadatos específicos de archivos PDF con Aspose.PDF para Java&#58; una guía completa"
+"title": "Cómo eliminar metadatos específicos de archivos PDF con Aspose.PDF para Java: una guía completa"
 "url": "/es/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/"
 "weight": 1
 ---

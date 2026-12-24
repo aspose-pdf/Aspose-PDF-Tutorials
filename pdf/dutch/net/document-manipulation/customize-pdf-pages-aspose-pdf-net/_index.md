@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Leer hoe u PDF-pagina's kunt aanpassen met Aspose.PDF voor .NET. Pas de uitlijning, grootte, rotatie en meer aan in uw C#-projecten."
-"title": "Pas PDF-pagina's aan met Aspose.PDF voor .NET&#58; een uitgebreide handleiding voor documentmanipulatie"
+"title": "Pas PDF-pagina's aan met Aspose.PDF voor .NET: een uitgebreide handleiding voor documentmanipulatie"
 "url": "/nl/net/document-manipulation/customize-pdf-pages-aspose-pdf-net/"
 "weight": 1
 ---

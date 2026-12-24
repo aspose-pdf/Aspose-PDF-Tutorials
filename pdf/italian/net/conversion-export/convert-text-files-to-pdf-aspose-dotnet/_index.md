@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Scopri come convertire senza problemi file di testo in documenti PDF professionali utilizzando Aspose.PDF per .NET. Segui questa guida passo passo con esempi di codice e suggerimenti per l'ottimizzazione."
-"title": "Convertire file di testo in PDF utilizzando Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Convertire file di testo in PDF utilizzando Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/conversion-export/convert-text-files-to-pdf-aspose-dotnet/"
 "weight": 1
 ---

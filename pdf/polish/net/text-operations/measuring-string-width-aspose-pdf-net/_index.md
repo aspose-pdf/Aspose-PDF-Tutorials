@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak dokładnie mierzyć szerokości ciągów za pomocą Aspose.PDF dla .NET z obiektami Font i TextState. Ten przewodnik obejmuje szczegółowe kroki implementacji, praktyczne zastosowania i wskazówki dotyczące wydajności."
-"title": "Jak zmierzyć szerokość ciągu w Aspose.PDF dla .NET&#58; Przewodnik po użyciu czcionki i stanu tekstu"
+"title": "Jak zmierzyć szerokość ciągu w Aspose.PDF dla .NET: Przewodnik po użyciu czcionki i stanu tekstu"
 "url": "/pl/net/text-operations/measuring-string-width-aspose-pdf-net/"
 "weight": 1
 ---

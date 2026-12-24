@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Yazdırma işi durumunu kontrol etmek ve kimliğe bürünmeyle güvenli yazdırmayı yürütmek için Aspose.PDF .NET'i nasıl kullanacağınızı öğrenin. Bu kılavuz, kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Master Aspose.PDF .NET&#58; Yazdırma İşi Durumunu Kontrol Edin ve Güvenli Yazdırma için Kimlik Taklidi Kullanın"
+"title": "Master Aspose.PDF .NET: Yazdırma İşi Durumunu Kontrol Edin ve Güvenli Yazdırma için Kimlik Taklidi Kullanın"
 "url": "/tr/net/printing-rendering/aspose-pdf-net-check-print-job-status-impersonation/"
 "weight": 1
 ---

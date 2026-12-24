@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách sửa đổi tùy chọn trình xem PDF trong Java bằng Aspose.PDF. Tùy chỉnh màn hình PDF, cửa sổ ở giữa, ẩn menu và tắt chế độ trang một cách dễ dàng."
-"title": "Cách thay đổi tùy chọn trình xem PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách thay đổi tùy chọn trình xem PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/printing-rendering/modify-pdf-viewer-preferences-aspose-pdf-java/"
 "weight": 1
 ---

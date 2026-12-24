@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Naučte se, jak nahradit text v PDF souborech pomocí Aspose.PDF pro Javu, včetně vyhledávání regulárních výrazů a přizpůsobení písem. Ideální pro vývojáře, kteří automatizují zpracování dokumentů."
-"title": "Aspose.PDF pro Javu&#58; Komplexní průvodce nahrazováním textu v PDF"
+"title": "Aspose.PDF pro Javu: Komplexní průvodce nahrazováním textu v PDF"
 "url": "/cs/java/text-operations/aspose-pdf-java-text-replacement-guide/"
 "weight": 1
 ---

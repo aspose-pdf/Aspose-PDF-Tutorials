@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách truy xuất và sửa đổi số lượng trang PDF hiệu quả bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Làm chủ việc đếm số trang PDF với Aspose.PDF cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Làm chủ việc đếm số trang PDF với Aspose.PDF cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/document-manipulation/mastering-pdf-manipulation-aspose-pdf-net/"
 "weight": 1
 ---

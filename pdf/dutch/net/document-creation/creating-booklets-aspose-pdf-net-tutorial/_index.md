@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u PDF's kunt converteren naar professionele brochures met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding om het maken van documenten in uw .NET-applicaties te stroomlijnen."
-"title": "Hoe u professionele boekjes maakt met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u professionele boekjes maakt met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/document-creation/creating-booklets-aspose-pdf-net-tutorial/"
 "weight": 1
 ---

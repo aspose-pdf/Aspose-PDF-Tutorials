@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u moeiteloos PDF-formuliervelden kunt verplaatsen en herpositioneren met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, stapsgewijze instructies en tips voor probleemoplossing."
-"title": "Verplaats PDF-formuliervelden in .NET met Aspose.PDF&#58; een stapsgewijze handleiding"
+"title": "Verplaats PDF-formuliervelden in .NET met Aspose.PDF: een stapsgewijze handleiding"
 "url": "/nl/net/document-manipulation/move-pdf-fields-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

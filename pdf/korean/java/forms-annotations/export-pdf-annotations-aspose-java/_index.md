@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF의 주석을 XFDF로 효율적으로 내보내는 방법을 알아보세요. 이 단계별 가이드에서는 설정, 구현 및 실제 적용 방법을 다룹니다."
-"title": "Aspose.PDF for Java를 사용하여 PDF 주석을 XFDF로 내보내기&#58; 단계별 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF 주석을 XFDF로 내보내기: 단계별 가이드"
 "url": "/ko/java/forms-annotations/export-pdf-annotations-aspose-java/"
 "weight": 1
 ---

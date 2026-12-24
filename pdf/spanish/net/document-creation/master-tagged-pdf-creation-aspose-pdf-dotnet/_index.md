@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a crear archivos PDF etiquetados, accesibles y bien estructurados con Aspose.PDF para .NET. Esta guía explica cómo configurar las propiedades del documento, añadir enlaces e incrustar imágenes."
-"title": "Domine la creación de PDF etiquetados con Aspose.PDF para .NET&#58; una guía completa sobre accesibilidad y SEO"
+"title": "Domine la creación de PDF etiquetados con Aspose.PDF para .NET: una guía completa sobre accesibilidad y SEO"
 "url": "/es/net/document-creation/master-tagged-pdf-creation-aspose-pdf-dotnet/"
 "weight": 1
 ---

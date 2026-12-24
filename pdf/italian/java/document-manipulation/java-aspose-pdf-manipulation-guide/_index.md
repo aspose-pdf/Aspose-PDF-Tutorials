@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Impara a manipolare i PDF in modo efficace con Aspose.PDF per Java. Questa guida illustra come aprire, modificare e salvare i PDF senza sforzo."
-"title": "Padroneggia la manipolazione dei PDF in Java usando Aspose.PDF&#58; una guida completa"
+"title": "Padroneggia la manipolazione dei PDF in Java usando Aspose.PDF: una guida completa"
 "url": "/it/java/document-manipulation/java-aspose-pdf-manipulation-guide/"
 "weight": 1
 ---

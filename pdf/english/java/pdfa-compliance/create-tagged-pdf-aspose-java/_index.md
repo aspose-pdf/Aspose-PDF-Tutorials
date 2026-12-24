@@ -1,5 +1,5 @@
 ---
-title: "How to Create a Tagged PDF with Aspose.PDF for Java&#58; A Comprehensive Guide"
+title: "How to Create a Tagged PDF with Aspose.PDF for Java: A Comprehensive Guide"
 description: "Learn how to create accessible tagged PDFs using Aspose.PDF for Java. Enhance document accessibility and navigate efficiently with this step-by-step guide."
 date: "2025-04-14"
 weight: 1

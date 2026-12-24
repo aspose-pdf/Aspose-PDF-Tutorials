@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a extraer imágenes de archivos PDF de forma eficiente con la potente biblioteca Aspose.PDF para Java. Siga esta guía paso a paso para dominar la extracción de imágenes PDF en sus aplicaciones Java."
-"title": "Extraer y listar imágenes de archivos PDF con Aspose.PDF para Java&#58; una guía completa"
+"title": "Extraer y listar imágenes de archivos PDF con Aspose.PDF para Java: una guía completa"
 "url": "/es/java/images-graphics/aspose-pdf-java-extract-images/"
 "weight": 1
 ---

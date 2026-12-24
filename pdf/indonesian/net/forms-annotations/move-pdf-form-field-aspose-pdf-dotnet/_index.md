@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara memindahkan kolom formulir PDF dengan mudah menggunakan Aspose.PDF untuk .NET. Panduan ini menyediakan petunjuk langkah demi langkah dan praktik terbaik bagi para pengembang."
-"title": "Cara Memindahkan Kolom Formulir PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Memindahkan Kolom Formulir PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/forms-annotations/move-pdf-form-field-aspose-pdf-dotnet/"
 "weight": 1
 ---

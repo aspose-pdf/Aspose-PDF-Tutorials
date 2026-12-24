@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Apprenez à convertir facilement des fichiers SVG en PDF de haute qualité avec Aspose.PDF pour .NET. Suivez ce tutoriel complet avec des exemples de code et des conseils de performance."
-"title": "Convertir un fichier SVG en PDF avec Aspose.PDF pour .NET &#58; un guide étape par étape"
+"title": "Convertir un fichier SVG en PDF avec Aspose.PDF pour .NET: un guide étape par étape"
 "url": "/fr/net/images-graphics/svg-to-pdf-aspose-pdf-net-tutorial/"
 "weight": 1
 ---

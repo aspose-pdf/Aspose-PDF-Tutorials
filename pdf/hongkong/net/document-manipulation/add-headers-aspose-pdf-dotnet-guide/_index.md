@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 將文字標題無縫新增至 PDF 文件，從而增強文件的可讀性和組織性。"
-"title": "如何使用 Aspose.PDF for .NET 為 PDF 新增頁首&#58;綜合指南"
+"title": "如何使用 Aspose.PDF for .NET 為 PDF 新增頁首:綜合指南"
 "url": "/zh-hant/net/document-manipulation/add-headers-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

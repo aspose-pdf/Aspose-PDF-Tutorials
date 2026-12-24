@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "透過我們的逐步指南了解如何使用 Aspose.PDF for .NET 將文字標記頁腳新增至 PDF 文件的每一頁。高效簡化文檔處理。"
-"title": "如何使用 Aspose.PDF for .NET 在 PDF 中新增文字印章頁尾&#58;逐步指南"
+"title": "如何使用 Aspose.PDF for .NET 在 PDF 中新增文字印章頁尾:逐步指南"
 "url": "/zh-hant/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/"
 "weight": 1
 ---

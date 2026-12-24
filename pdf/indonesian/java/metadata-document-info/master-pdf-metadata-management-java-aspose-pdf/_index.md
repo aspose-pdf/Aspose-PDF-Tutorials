@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara mengelola metadata PDF dengan mudah menggunakan Aspose.PDF untuk Java. Panduan ini mencakup pengaturan dan pengambilan properti dokumen seperti penulis, tanggal pembuatan, kata kunci, subjek, dan judul."
-"title": "Manajemen Metadata PDF di Java&#58; Panduan Lengkap Menggunakan Aspose.PDF"
+"title": "Manajemen Metadata PDF di Java: Panduan Lengkap Menggunakan Aspose.PDF"
 "url": "/id/java/metadata-document-info/master-pdf-metadata-management-java-aspose-pdf/"
 "weight": 1
 ---

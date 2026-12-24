@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara mengimpor anotasi dari file XFDF ke PDF menggunakan Aspose.PDF untuk .NET, menyederhanakan alur kerja Anda dengan mudah."
-"title": "Mengimpor Anotasi XFDF ke PDF dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Mengimpor Anotasi XFDF ke PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/forms-annotations/import-xfdf-annotations-aspose-pdf-net/"
 "weight": 1
 ---

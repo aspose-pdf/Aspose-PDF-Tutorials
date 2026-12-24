@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Lär dig hur du säkert redigerar PDF-filer med Aspose.PDF .NET. Den här guiden behandlar annoteringsbaserade metoder och fasadmetoder, vilket säkerställer att dina dokument förblir kompatibla."
-"title": "Bemästra PDF-redigering med Aspose.PDF .NET &#5; En omfattande guide för säker dokumenthantering"
+"title": "Bemästra PDF-redigering med Aspose.PDF .NET: En omfattande guide för säker dokumenthantering"
 "url": "/sv/net/security-permissions/mastering-pdf-redaction-aspose-pdf-net-guide/"
 "weight": 1
 ---

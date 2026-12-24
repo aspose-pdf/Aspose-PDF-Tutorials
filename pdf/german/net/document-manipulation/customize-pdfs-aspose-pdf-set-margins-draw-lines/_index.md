@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Erfahren Sie, wie Sie PDFs mit Aspose.PDF für .NET anpassen, indem Sie Seitenränder festlegen und Linien zeichnen. Ideal für Entwickler, die die Dokumentformatierung verbessern möchten."
-"title": "So passen Sie PDFs mit Aspose.PDF für .NET an&#58; Seitenränder festlegen und Linien zeichnen"
+"title": "So passen Sie PDFs mit Aspose.PDF für .NET an: Seitenränder festlegen und Linien zeichnen"
 "url": "/de/net/document-manipulation/customize-pdfs-aspose-pdf-set-margins-draw-lines/"
 "weight": 1
 ---

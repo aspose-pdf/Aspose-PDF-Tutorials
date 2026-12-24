@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF'de sahip parolasını kullanarak parola korumalı PDF dosyalarını etkili bir şekilde nasıl şifre çözeceğinizi öğrenin. Belgelerinize tam erişimin kilidini açmak için bu adım adım kılavuzu izleyin."
-"title": "Java için Aspose.PDF ile Sahip Parolasını Kullanarak PDF Dosyalarını Şifreleyin&#58; Eksiksiz Bir Kılavuz"
+"title": "Java için Aspose.PDF ile Sahip Parolasını Kullanarak PDF Dosyalarını Şifreleyin: Eksiksiz Bir Kılavuz"
 "url": "/tr/java/security-permissions/decrypt-pdf-aspose-pdf-java-owner-password/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách thay thế phông chữ trong tài liệu PDF bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách thay thế phông chữ trong PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách thay thế phông chữ trong PDF bằng Aspose.PDF cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/text-operations/master-font-replacement-aspose-pdf-java/"
 "weight": 1
 ---

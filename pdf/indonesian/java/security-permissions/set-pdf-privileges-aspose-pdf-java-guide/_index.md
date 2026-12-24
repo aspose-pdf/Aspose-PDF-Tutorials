@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara mengatur hak istimewa dokumen PDF menggunakan Aspose.PDF untuk Java. Panduan ini mencakup pengaturan izin, enkripsi file, dan praktik terbaik untuk berbagi dokumen yang aman."
-"title": "Cara Mengatur Hak Istimewa PDF Menggunakan Aspose.PDF Java&#58; Panduan Aman untuk Manajemen Dokumen"
+"title": "Cara Mengatur Hak Istimewa PDF Menggunakan Aspose.PDF Java: Panduan Aman untuk Manajemen Dokumen"
 "url": "/id/java/security-permissions/set-pdf-privileges-aspose-pdf-java-guide/"
 "weight": 1
 ---

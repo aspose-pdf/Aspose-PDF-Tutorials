@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Μάθετε πώς να μετατρέπετε τυπικά PDF σε συμβατές μορφές PDF/A χρησιμοποιώντας το Aspose.PDF για Java, εξασφαλίζοντας μακροπρόθεσμη προσβασιμότητα και συμμόρφωση."
-"title": "Πώς να μετατρέψετε PDF σε PDF/A χρησιμοποιώντας το Aspose.PDF για Java&#58; Οδηγός βήμα προς βήμα"
+"title": "Πώς να μετατρέψετε PDF σε PDF/A χρησιμοποιώντας το Aspose.PDF για Java: Οδηγός βήμα προς βήμα"
 "url": "/el/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/"
 "weight": 1
 ---

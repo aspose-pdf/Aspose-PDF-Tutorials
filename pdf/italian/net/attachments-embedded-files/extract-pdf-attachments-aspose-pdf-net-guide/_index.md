@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Scopri come estrarre e salvare in modo efficiente gli allegati PDF utilizzando Aspose.PDF per .NET con questa guida passo passo. Migliora le tue competenze di gestione dei documenti oggi stesso!"
-"title": "Come estrarre e salvare allegati PDF utilizzando Aspose.PDF .NET&#58; una guida completa"
+"title": "Come estrarre e salvare allegati PDF utilizzando Aspose.PDF .NET: una guida completa"
 "url": "/it/net/attachments-embedded-files/extract-pdf-attachments-aspose-pdf-net-guide/"
 "weight": 1
 ---

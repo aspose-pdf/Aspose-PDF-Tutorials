@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Узнайте, как реализовать цифровые подписи в PDF-файлах с помощью Aspose.PDF для .NET. Это руководство охватывает настройку, процессы подписания и управление внешним видом подписи."
-"title": "Цифровые подписи в PDF-файлах с Aspose.PDF для .NET&#58; Подробное руководство"
+"title": "Цифровые подписи в PDF-файлах с Aspose.PDF для .NET: Подробное руководство"
 "url": "/ru/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/"
 "weight": 1
 ---

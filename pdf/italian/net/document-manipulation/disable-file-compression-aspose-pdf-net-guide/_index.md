@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Scopri come disattivare la compressione dei file PDF utilizzando Aspose.PDF per .NET con questa guida completa. Migliora le tue competenze di gestione dei documenti oggi stesso."
-"title": "Come disabilitare la compressione dei file in Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Come disabilitare la compressione dei file in Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/document-manipulation/disable-file-compression-aspose-pdf-net-guide/"
 "weight": 1
 ---

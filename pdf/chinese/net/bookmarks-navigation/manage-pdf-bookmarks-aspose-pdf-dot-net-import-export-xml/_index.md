@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 高效地导入和导出 PDF 中的书签。本指南涵盖无缝书签管理的设置、实施和最佳实践。"
-"title": "使用 Aspose.PDF .NET 掌握 PDF 书签管理&#58;导入和导出 XML 书签"
+"title": "使用 Aspose.PDF .NET 掌握 PDF 书签管理:导入和导出 XML 书签"
 "url": "/zh/net/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-dot-net-import-export-xml/"
 "weight": 1
 ---

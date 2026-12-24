@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 접근성 높고 구조화된 PDF 문서를 만드는 방법을 알아보세요. 이 포괄적인 개발자 가이드를 통해 PDF의 접근성과 SEO를 향상시키세요."
-"title": "Aspose.PDF for .NET을 사용하여 구조화된 PDF 마스터하기&#58; 접근성 및 SEO에 대한 개발자 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 구조화된 PDF 마스터하기: 접근성 및 SEO에 대한 개발자 가이드"
 "url": "/ko/net/tables-lists/aspose-pdf-net-create-structured-pdfs/"
 "weight": 1
 ---

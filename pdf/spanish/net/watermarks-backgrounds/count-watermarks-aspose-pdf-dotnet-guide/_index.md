@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a contar marcas de agua en archivos PDF con Aspose.PDF para .NET. Esta guía completa abarca la configuración, ejemplos de código y prácticas recomendadas."
-"title": "Contar marcas de agua en archivos PDF con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Contar marcas de agua en archivos PDF con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/watermarks-backgrounds/count-watermarks-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

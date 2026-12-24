@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 문서를 열고 검색하는 방법을 알아보세요. 이 가이드에서는 설정, 특정 페이지의 텍스트 검색, 그리고 실제 활용 방법을 다룹니다."
-"title": ".NET용 Aspose.PDF 마스터하기&#58; PDF 문서를 효율적으로 열고 검색하세요"
+"title": ".NET용 Aspose.PDF 마스터하기: PDF 문서를 효율적으로 열고 검색하세요"
 "url": "/ko/net/text-operations/aspose-pdf-net-open-search-pdfs/"
 "weight": 1
 ---

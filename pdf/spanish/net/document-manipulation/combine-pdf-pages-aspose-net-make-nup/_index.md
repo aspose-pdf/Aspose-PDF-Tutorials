@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a reorganizar páginas PDF con Aspose.PDF para .NET. Esta guía abarca la configuración, la codificación y las aplicaciones prácticas de la función MakeNUp."
-"title": "Combine páginas PDF en .NET con Aspose.PDF&#58; una guía completa para diseños de MakeNUp"
+"title": "Combine páginas PDF en .NET con Aspose.PDF: una guía completa para diseños de MakeNUp"
 "url": "/es/net/document-manipulation/combine-pdf-pages-aspose-net-make-nup/"
 "weight": 1
 ---

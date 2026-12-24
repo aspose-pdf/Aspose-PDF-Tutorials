@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 회전된 텍스트 조각을 만들고 스타일을 지정하는 방법을 알아보세요. 이 종합 가이드로 PDF 디자인을 더욱 향상시켜 보세요."
-"title": "Aspose.PDF Java 가이드&#58; 향상된 문서 디자인을 위한 PDF의 회전된 텍스트 마스터링"
+"title": "Aspose.PDF Java 가이드: 향상된 문서 디자인을 위한 PDF의 회전된 텍스트 마스터링"
 "url": "/ko/java/text-operations/aspose-pdf-java-rotated-text-guide/"
 "weight": 1
 ---

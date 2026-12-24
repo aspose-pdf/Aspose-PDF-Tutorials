@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF kullanarak bir PDF'nin ayrı sayfalarından metni etkili bir şekilde nasıl çıkaracağınızı öğrenin. Bu kılavuz, kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.PDF Java&#58;yı Kullanarak PDF Sayfalarından Metin Çıkarma Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF Java:yı Kullanarak PDF Sayfalarından Metin Çıkarma Kapsamlı Bir Kılavuz"
 "url": "/tr/java/text-operations/aspose-pdf-java-extract-text-from-pages/"
 "weight": 1
 ---

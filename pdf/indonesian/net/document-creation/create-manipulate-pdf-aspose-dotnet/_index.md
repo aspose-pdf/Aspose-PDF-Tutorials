@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuat, memanipulasi, dan menyempurnakan dokumen PDF menggunakan Aspose.PDF untuk .NET. Kuasai cara menambahkan grafik dan teks transparan dalam PDF Anda."
-"title": "Cara Membuat dan Memanipulasi PDF dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Membuat dan Memanipulasi PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/document-creation/create-manipulate-pdf-aspose-dotnet/"
 "weight": 1
 ---

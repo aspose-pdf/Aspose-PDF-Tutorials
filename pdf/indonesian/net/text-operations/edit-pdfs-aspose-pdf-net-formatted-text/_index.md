@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Pelajari cara menambahkan teks berformat ke PDF Anda menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup cara membuka, mengedit, dan memformat file PDF dengan mudah."
-"title": "Cara Mengedit PDF dengan Aspose.PDF untuk .NET&#58; Menambahkan Teks Berformat Menjadi Mudah"
+"title": "Cara Mengedit PDF dengan Aspose.PDF untuk .NET: Menambahkan Teks Berformat Menjadi Mudah"
 "url": "/id/net/text-operations/edit-pdfs-aspose-pdf-net-formatted-text/"
 "weight": 1
 ---

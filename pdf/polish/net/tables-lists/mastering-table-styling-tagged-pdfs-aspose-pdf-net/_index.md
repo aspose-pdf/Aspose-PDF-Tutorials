@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Naucz się stylizować tabele w oznaczonych plikach PDF za pomocą Aspose.PDF dla platformy .NET. Zwiększ dostępność i estetykę, zapewniając jednocześnie zgodność ze standardami PDF/UA."
-"title": "Opanowanie stylów tabel w plikach PDF z tagami za pomocą Aspose.PDF dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Opanowanie stylów tabel w plikach PDF z tagami za pomocą Aspose.PDF dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/tables-lists/mastering-table-styling-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

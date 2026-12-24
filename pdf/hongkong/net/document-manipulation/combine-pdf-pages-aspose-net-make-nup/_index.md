@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 重新組織 PDF 頁面。本指南涵蓋 MakeNUp 功能的設定、編碼和實際應用。"
-"title": "使用 Aspose.PDF&#58; 在 .NET 中合併 PDF 頁面MakeNUp 版面完整指南"
+"title": "使用 Aspose.PDF: 在 .NET 中合併 PDF 頁面MakeNUp 版面完整指南"
 "url": "/zh-hant/net/document-manipulation/combine-pdf-pages-aspose-net-make-nup/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "जानें कि .NET के लिए Aspose.PDF के साथ N-Up विधि का उपयोग करके PDF पृष्ठों को कुशलतापूर्वक कैसे संयोजित किया जाए। यह मार्गदर्शिका सेटअप, कार्यान्वयन और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": ".NET&#58; N-Up विधि गाइड के लिए Aspose.PDF का उपयोग करके PDF पृष्ठों को कुशलतापूर्वक संयोजित करें"
+"title": ".NET: N-Up विधि गाइड के लिए Aspose.PDF का उपयोग करके PDF पृष्ठों को कुशलतापूर्वक संयोजित करें"
 "url": "/hi/net/document-manipulation/combine-pdf-pages-aspose-net-nup-method/"
 "weight": 1
 ---

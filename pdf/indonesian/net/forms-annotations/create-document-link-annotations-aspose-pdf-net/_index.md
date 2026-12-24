@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuat anotasi tautan dokumen menggunakan Aspose.PDF untuk .NET, yang akan meningkatkan navigasi dan pengalaman pengguna dalam file PDF Anda. Ikuti panduan langkah demi langkah kami."
-"title": "Membuat Anotasi Tautan Dokumen dalam PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Membuat Anotasi Tautan Dokumen dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/forms-annotations/create-document-link-annotations-aspose-pdf-net/"
 "weight": 1
 ---

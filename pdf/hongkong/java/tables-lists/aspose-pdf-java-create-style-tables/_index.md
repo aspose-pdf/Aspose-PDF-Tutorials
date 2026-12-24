@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 在 PDF 文件中建立、設定樣式和管理表單。透過逐步說明掌握文件自動化的這項基本技能。"
-"title": "使用 Aspose.PDF for Java 在 PDF 中建立和設定表格樣式&#58;綜合指南"
+"title": "使用 Aspose.PDF for Java 在 PDF 中建立和設定表格樣式:綜合指南"
 "url": "/zh-hant/java/tables-lists/aspose-pdf-java-create-style-tables/"
 "weight": 1
 ---

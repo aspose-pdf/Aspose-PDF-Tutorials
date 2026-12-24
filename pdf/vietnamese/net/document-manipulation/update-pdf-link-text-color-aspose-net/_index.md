@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thay đổi màu văn bản của liên kết trong PDF một cách dễ dàng bằng Aspose.PDF cho .NET. Hướng dẫn toàn diện này bao gồm các mẹo cài đặt, triển khai và tối ưu hóa."
-"title": "Cách cập nhật màu văn bản liên kết PDF bằng Aspose.PDF .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách cập nhật màu văn bản liên kết PDF bằng Aspose.PDF .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/document-manipulation/update-pdf-link-text-color-aspose-net/"
 "weight": 1
 ---

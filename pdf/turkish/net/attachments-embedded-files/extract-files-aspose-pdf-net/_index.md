@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak bir PDF portföyünden gömülü dosyaları etkili bir şekilde nasıl çıkaracağınızı öğrenin, iş akışınızı hızlandırın ve zamandan tasarruf edin."
-"title": "Aspose.PDF for .NET Kullanarak PDF Portföyünden Dosyaları Çıkarın&#58; Tam Bir Kılavuz"
+"title": "Aspose.PDF for .NET Kullanarak PDF Portföyünden Dosyaları Çıkarın: Tam Bir Kılavuz"
 "url": "/tr/net/attachments-embedded-files/extract-files-aspose-pdf-net/"
 "weight": 1
 ---

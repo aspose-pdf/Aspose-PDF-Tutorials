@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Научитесь эффективно манипулировать страницами PDF с помощью Aspose.PDF для .NET. В этом руководстве рассматриваются вращение, масштабирование и установка начал без Adobe Acrobat."
-"title": "Эффективная обработка страниц PDF с помощью Aspose.PDF для .NET&#58; Руководство разработчика"
+"title": "Эффективная обработка страниц PDF с помощью Aspose.PDF для .NET: Руководство разработчика"
 "url": "/ru/net/document-manipulation/manipulate-pdf-pages-aspose-dot-net/"
 "weight": 1
 ---

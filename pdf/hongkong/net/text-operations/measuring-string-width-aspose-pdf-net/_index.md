@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用帶有 Font 和 TextState 物件的 Aspose.PDF for .NET 準確測量字串寬度。本指南涵蓋了詳細的實施步驟、實際應用和效能技巧。"
-"title": "如何在 Aspose.PDF for .NET 中測量字串寬度&#58;字體和 TextState 使用指南"
+"title": "如何在 Aspose.PDF for .NET 中測量字串寬度:字體和 TextState 使用指南"
 "url": "/zh-hant/net/text-operations/measuring-string-width-aspose-pdf-net/"
 "weight": 1
 ---

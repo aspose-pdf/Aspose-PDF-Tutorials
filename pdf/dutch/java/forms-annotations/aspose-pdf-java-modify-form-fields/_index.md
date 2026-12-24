@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u PDF-formuliervelden efficiënt kunt aanpassen met Aspose.PDF voor Java. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "Wijzig PDF-formuliervelden in Java met Aspose.PDF&#58; een uitgebreide handleiding"
+"title": "Wijzig PDF-formuliervelden in Java met Aspose.PDF: een uitgebreide handleiding"
 "url": "/nl/java/forms-annotations/aspose-pdf-java-modify-form-fields/"
 "weight": 1
 ---

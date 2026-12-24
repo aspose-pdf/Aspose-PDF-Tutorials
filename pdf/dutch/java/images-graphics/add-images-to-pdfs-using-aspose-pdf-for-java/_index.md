@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe je naadloos afbeeldingen toevoegt aan PDF-documenten met Aspose.PDF voor Java. Verbeter je digitale content met deze uitgebreide handleiding."
-"title": "Het beheersen van beeldintegratie in PDF's&#58; een stapsgewijze handleiding voor het gebruik van Aspose.PDF voor Java"
+"title": "Het beheersen van beeldintegratie in PDF's: een stapsgewijze handleiding voor het gebruik van Aspose.PDF voor Java"
 "url": "/nl/java/images-graphics/add-images-to-pdfs-using-aspose-pdf-for-java/"
 "weight": 1
 ---

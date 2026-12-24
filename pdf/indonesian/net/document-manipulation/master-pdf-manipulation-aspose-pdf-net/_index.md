@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menguasai manipulasi PDF menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup pemuatan, penyimpanan, dan penggantian teks dalam PDF, ideal bagi pengembang yang menginginkan efisiensi."
-"title": "Panduan Utama untuk Manipulasi PDF dengan Aspose.PDF .NET&#58; Muat, Simpan & Ganti Teks Secara Efisien"
+"title": "Panduan Utama untuk Manipulasi PDF dengan Aspose.PDF .NET: Muat, Simpan & Ganti Teks Secara Efisien"
 "url": "/id/net/document-manipulation/master-pdf-manipulation-aspose-pdf-net/"
 "weight": 1
 ---

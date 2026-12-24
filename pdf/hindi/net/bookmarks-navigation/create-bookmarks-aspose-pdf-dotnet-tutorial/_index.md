@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": ".NET के लिए Aspose.PDF का उपयोग करके PDF फ़ाइलों में बुकमार्क बनाने का तरीका जानें। यह चरण-दर-चरण मार्गदर्शिका दस्तावेज़ नेविगेशन और उपयोगकर्ता अनुभव को बेहतर बनाती है।"
-"title": ".NET के लिए Aspose.PDF का उपयोग करके PDF में बुकमार्क कैसे बनाएं&#58; चरण-दर-चरण मार्गदर्शिका"
+"title": ".NET के लिए Aspose.PDF का उपयोग करके PDF में बुकमार्क कैसे बनाएं: चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/net/bookmarks-navigation/create-bookmarks-aspose-pdf-dotnet-tutorial/"
 "weight": 1
 ---

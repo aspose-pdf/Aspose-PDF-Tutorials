@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java के साथ PDF को प्रोग्रामेटिक रूप से संपादित, परिवर्तित और प्रबंधित करना सीखें। अपने दस्तावेज़ वर्कफ़्लो को कुशलतापूर्वक सुव्यवस्थित करें।"
-"title": "Aspose.PDF का उपयोग करके जावा में PDF मैनिपुलेशन में महारत हासिल करें&#58; एक डेवलपर गाइड"
+"title": "Aspose.PDF का उपयोग करके जावा में PDF मैनिपुलेशन में महारत हासिल करें: एक डेवलपर गाइड"
 "url": "/hi/java/document-manipulation/master-pdf-manipulation-java-aspose-pdf-guide/"
 "weight": 1
 ---

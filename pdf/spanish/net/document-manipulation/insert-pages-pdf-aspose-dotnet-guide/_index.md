@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a insertar páginas en un PDF con Aspose.PDF para .NET. Esta guía paso a paso abarca todo, desde la configuración hasta la implementación, ideal para desarrolladores de C#."
-"title": "Insertar páginas en PDF con Aspose.PDF para .NET&#58; una guía completa para la manipulación de documentos"
+"title": "Insertar páginas en PDF con Aspose.PDF para .NET: una guía completa para la manipulación de documentos"
 "url": "/es/net/document-manipulation/insert-pages-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

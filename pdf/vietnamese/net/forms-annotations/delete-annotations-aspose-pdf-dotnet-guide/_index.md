@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách xóa chú thích khỏi các trang PDF hiệu quả bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai mã và ứng dụng thực tế."
-"title": "Xóa chú thích khỏi PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Xóa chú thích khỏi PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/forms-annotations/delete-annotations-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

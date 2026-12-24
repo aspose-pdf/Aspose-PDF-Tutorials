@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak dodawać stemple tekstowe do plików PDF za pomocą Aspose.PDF dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby ulepszyć swój przepływ pracy w zakresie zarządzania dokumentami."
-"title": "Jak dodać stempel tekstowy do pliku PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik"
+"title": "Jak dodać stempel tekstowy do pliku PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik"
 "url": "/pl/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/"
 "weight": 1
 ---

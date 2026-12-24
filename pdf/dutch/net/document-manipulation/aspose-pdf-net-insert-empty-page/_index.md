@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u eenvoudig lege pagina's in PDF-documenten kunt invoegen met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding om uw vaardigheden in documentverwerking te verbeteren."
-"title": "Een lege pagina invoegen in een PDF met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "Een lege pagina invoegen in een PDF met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/document-manipulation/aspose-pdf-net-insert-empty-page/"
 "weight": 1
 ---

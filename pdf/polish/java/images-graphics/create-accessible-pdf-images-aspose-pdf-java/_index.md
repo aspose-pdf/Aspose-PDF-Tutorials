@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak tworzyć dostępne, oznaczone dokumenty PDF z obrazami w Javie przy użyciu Aspose.PDF. Zwiększ dostępność i upewnij się, że Twoja treść jest inkluzywna."
-"title": "Twórz dostępne pliki PDF z obrazami za pomocą Aspose.PDF dla Java&#58; Kompletny przewodnik po tworzeniu oznaczonych plików PDF"
+"title": "Twórz dostępne pliki PDF z obrazami za pomocą Aspose.PDF dla Java: Kompletny przewodnik po tworzeniu oznaczonych plików PDF"
 "url": "/pl/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/"
 "weight": 1
 ---

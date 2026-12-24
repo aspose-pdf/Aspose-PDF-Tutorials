@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Узнайте, как программно обновлять аннотации PDF с помощью Aspose.PDF для .NET. В этом руководстве рассматриваются советы по настройке, внедрению и производительности."
-"title": "Обновление аннотаций PDF с помощью Aspose.PDF для .NET&#58; Полное руководство"
+"title": "Обновление аннотаций PDF с помощью Aspose.PDF для .NET: Полное руководство"
 "url": "/ru/net/forms-annotations/update-pdf-annotations-aspose-pdf-dotnet/"
 "weight": 1
 ---

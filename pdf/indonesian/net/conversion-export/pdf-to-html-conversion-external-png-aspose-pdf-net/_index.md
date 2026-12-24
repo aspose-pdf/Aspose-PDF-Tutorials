@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara mengonversi dokumen PDF ke HTML dengan gambar PNG eksternal menggunakan Aspose.PDF untuk .NET. Panduan ini memastikan pelestarian tata letak dan pengoptimalan kinerja web."
-"title": "Konversi PDF ke HTML Menggunakan Aspose.PDF .NET&#58; Simpan Gambar sebagai PNG Eksternal"
+"title": "Konversi PDF ke HTML Menggunakan Aspose.PDF .NET: Simpan Gambar sebagai PNG Eksternal"
 "url": "/id/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/"
 "weight": 1
 ---

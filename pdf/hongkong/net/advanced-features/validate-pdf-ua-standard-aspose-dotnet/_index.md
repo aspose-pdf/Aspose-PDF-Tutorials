@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 確保您的 PDF 文件符合無障礙標準。本指南涵蓋驗證步驟、設定和實際應用。"
-"title": "如何使用 Aspose.PDF for .NET&#58; 根據 PDF/UA 標準驗證 PDF綜合指南"
+"title": "如何使用 Aspose.PDF for .NET: 根據 PDF/UA 標準驗證 PDF綜合指南"
 "url": "/zh-hant/net/advanced-features/validate-pdf-ua-standard-aspose-dotnet/"
 "weight": 1
 ---

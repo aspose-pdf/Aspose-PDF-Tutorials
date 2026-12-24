@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 문서에 텍스트와 이미지를 포함한 헤더를 원활하게 추가하는 방법을 알아보세요. 문서 브랜딩을 강화하는 데 적합합니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에 헤더를 추가하는 방법&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에 헤더를 추가하는 방법: 종합 가이드"
 "url": "/ko/net/document-manipulation/add-header-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

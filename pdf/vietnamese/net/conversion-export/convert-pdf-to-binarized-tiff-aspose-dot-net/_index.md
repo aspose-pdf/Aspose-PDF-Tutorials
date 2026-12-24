@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách chuyển đổi tài liệu PDF thành hình ảnh TIFF nhị phân bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, cấu hình và ứng dụng thực tế."
-"title": "Cách chuyển đổi PDF sang TIFF nhị phân bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách chuyển đổi PDF sang TIFF nhị phân bằng Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/conversion-export/convert-pdf-to-binarized-tiff-aspose-dot-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Disable File Compression in PDFs Using Aspose.PDF for Java&#58; A Step-by-Step Guide"
+title: "Disable File Compression in PDFs Using Aspose.PDF for Java: A Step-by-Step Guide"
 description: "Learn how to disable file compression for embedded resources in PDFs using Aspose.PDF for Java. Follow this comprehensive guide to ensure data integrity and compatibility."
 date: "2025-04-14"
 weight: 1

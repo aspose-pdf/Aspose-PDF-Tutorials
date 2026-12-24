@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak yeniden kullanılabilir içerikle PDF dosyalarını nasıl optimize edeceğinizi öğrenin. Dosya boyutunu azaltın, performansı iyileştirin ve belge yönetimini kolaylaştırın."
-"title": "Gelişmiş Performans için Aspose.PDF .NET&#58; Yeniden Kullanılabilir İçerik Kullanarak PDF'leri Optimize Edin"
+"title": "Gelişmiş Performans için Aspose.PDF .NET: Yeniden Kullanılabilir İçerik Kullanarak PDF'leri Optimize Edin"
 "url": "/tr/net/performance-optimization/optimize-pdfs-aspose-pdf-net-reusable-content/"
 "weight": 1
 ---

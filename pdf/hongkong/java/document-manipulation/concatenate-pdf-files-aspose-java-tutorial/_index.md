@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 有效率地將多個 PDF 合併為一個。本指南涵蓋設定、程式碼範例和實際應用。"
-"title": "如何使用 Aspose.PDF for Java 連線 PDF 檔案&#58;逐步指南"
+"title": "如何使用 Aspose.PDF for Java 連線 PDF 檔案:逐步指南"
 "url": "/zh-hant/java/document-manipulation/concatenate-pdf-files-aspose-java-tutorial/"
 "weight": 1
 ---

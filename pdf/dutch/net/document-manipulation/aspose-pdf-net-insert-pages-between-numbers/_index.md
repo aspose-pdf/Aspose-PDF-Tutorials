@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u pagina's in een PDF kunt invoegen met Aspose.PDF voor .NET met deze stapsgewijze handleiding. Stroomlijn uw documentworkflow efficiënt."
-"title": "Pagina's invoegen in PDF met Aspose.PDF voor .NET&#58; een uitgebreide handleiding voor naadloze documentmanipulatie"
+"title": "Pagina's invoegen in PDF met Aspose.PDF voor .NET: een uitgebreide handleiding voor naadloze documentmanipulatie"
 "url": "/nl/net/document-manipulation/aspose-pdf-net-insert-pages-between-numbers/"
 "weight": 1
 ---

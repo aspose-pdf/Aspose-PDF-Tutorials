@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u links in PDF-bestanden programmatisch kunt bijwerken met Aspose.PDF voor .NET. Automatiseer linkupdates efficiënt met deze stapsgewijze handleiding."
-"title": "Hoe u koppelingen in PDF-bestanden kunt bijwerken met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u koppelingen in PDF-bestanden kunt bijwerken met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/document-manipulation/update-links-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

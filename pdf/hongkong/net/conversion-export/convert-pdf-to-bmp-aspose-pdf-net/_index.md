@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "透過本綜合指南了解如何使用 Aspose.PDF for .NET 將 PDF 頁面轉換為高品質的 BMP 影像。"
-"title": "使用 Aspose.PDF for .NET&#58; 將 PDF 轉換為 BMP逐步指南"
+"title": "使用 Aspose.PDF for .NET: 將 PDF 轉換為 BMP逐步指南"
 "url": "/zh-hant/net/conversion-export/convert-pdf-to-bmp-aspose-pdf-net/"
 "weight": 1
 ---

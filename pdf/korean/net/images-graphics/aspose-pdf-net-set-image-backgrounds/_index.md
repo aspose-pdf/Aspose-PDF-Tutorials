@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 이미지 배경을 설정하여 PDF 문서를 개선하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 최적화 팁을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에 이미지 배경 설정하기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에 이미지 배경 설정하기: 종합 가이드"
 "url": "/ko/net/images-graphics/aspose-pdf-net-set-image-backgrounds/"
 "weight": 1
 ---

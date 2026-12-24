@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Domina la manipulación de PDF en Java con Aspose.PDF. Aprende a abrir, cargar y acceder eficazmente a campos de formulario en PDF."
-"title": "Manipulación de PDF en Java con Aspose.PDF&#58; una guía completa para el procesamiento de documentos"
+"title": "Manipulación de PDF en Java con Aspose.PDF: una guía completa para el procesamiento de documentos"
 "url": "/es/java/document-manipulation/java-pdf-manipulation-aspose-pdf-guide/"
 "weight": 1
 ---

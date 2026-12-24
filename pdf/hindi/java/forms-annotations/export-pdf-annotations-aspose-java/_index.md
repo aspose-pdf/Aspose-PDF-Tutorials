@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "जानें कि Aspose.PDF for Java का उपयोग करके PDF से XFDF में एनोटेशन को कुशलतापूर्वक कैसे निर्यात किया जाए। यह चरण-दर-चरण मार्गदर्शिका सेटअप, कार्यान्वयन और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "Java के लिए Aspose.PDF का उपयोग करके PDF एनोटेशन को XFDF में निर्यात करें&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "Java के लिए Aspose.PDF का उपयोग करके PDF एनोटेशन को XFDF में निर्यात करें: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/forms-annotations/export-pdf-annotations-aspose-java/"
 "weight": 1
 ---

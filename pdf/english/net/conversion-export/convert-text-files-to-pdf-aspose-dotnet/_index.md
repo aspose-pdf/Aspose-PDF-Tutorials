@@ -1,5 +1,5 @@
 ---
-title: "Convert Text Files to PDF Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "Convert Text Files to PDF Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to seamlessly convert text files into professional PDF documents using Aspose.PDF for .NET. Follow this step-by-step guide with code examples and optimization tips."
 date: "2025-04-10"
 weight: 1

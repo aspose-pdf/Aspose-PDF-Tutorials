@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Maîtrisez l'art de définir les marges et de personnaliser les en-têtes et pieds de page de vos PDF avec Aspose.PDF pour .NET. Suivez ce guide détaillé pour améliorer la cohérence de la mise en page de vos documents."
-"title": "Aspose.PDF .NET &#58; définir les marges PDF et personnaliser les en-têtes et pieds de page"
+"title": "Aspose.PDF .NET: définir les marges PDF et personnaliser les en-têtes et pieds de page"
 "url": "/fr/net/document-manipulation/aspose-pdf-net-master-pdfs-margins-headers-footers/"
 "weight": 1
 ---

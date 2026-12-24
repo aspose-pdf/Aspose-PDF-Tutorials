@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u naadloos meerdere PDF-bestanden kunt samenvoegen met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, samenvoeging en het omgaan met beschadigde bestanden."
-"title": "PDF-samenvoeging onder de knie krijgen met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "PDF-samenvoeging onder de knie krijgen met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/document-manipulation/mastering-pdf-concatenation-aspose-net-guide/"
 "weight": 1
 ---

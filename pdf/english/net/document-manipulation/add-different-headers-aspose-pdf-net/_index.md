@@ -1,5 +1,5 @@
 ---
-title: "How to Add Different Headers in PDF Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "How to Add Different Headers in PDF Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to add and customize different headers on each page of a PDF document using Aspose.PDF for .NET with this detailed C# tutorial."
 date: "2025-04-11"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Master PDF Manipulation with Aspose.PDF .NET&#58; A Comprehensive Guide to Document Automation"
+title: "Master PDF Manipulation with Aspose.PDF .NET: A Comprehensive Guide to Document Automation"
 description: "Learn how to automate PDF tasks using Aspose.PDF for .NET, including concatenating files, adding pages, inserting text stamps, and creating links."
 date: "2025-04-13"
 weight: 1

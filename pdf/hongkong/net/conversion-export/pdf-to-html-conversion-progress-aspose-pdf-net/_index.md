@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 將 PDF 轉換為互動式 HTML 格式，並具有即時進度更新功能。非常適合數位行銷人員和電子學習平台。"
-"title": "綜合指南&#58;使用 Aspose.PDF for .NET 將 PDF 轉換為 HTML 並即時更新進度"
+"title": "綜合指南:使用 Aspose.PDF for .NET 將 PDF 轉換為 HTML 並即時更新進度"
 "url": "/zh-hant/net/conversion-export/pdf-to-html-conversion-progress-aspose-pdf-net/"
 "weight": 1
 ---

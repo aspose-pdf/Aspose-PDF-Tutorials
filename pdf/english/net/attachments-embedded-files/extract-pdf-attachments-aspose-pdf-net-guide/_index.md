@@ -1,5 +1,5 @@
 ---
-title: "How to Extract and Save PDF Attachments Using Aspose.PDF .NET&#58; A Comprehensive Guide"
+title: "How to Extract and Save PDF Attachments Using Aspose.PDF .NET: A Comprehensive Guide"
 description: "Learn how to efficiently extract and save PDF attachments using Aspose.PDF for .NET with this step-by-step guide. Enhance your document management skills today!"
 date: "2025-04-10"
 weight: 1

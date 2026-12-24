@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tanulja meg, hogyan kezelheti egyszerűen a PDF metaadatokat az Aspose.PDF for Java segítségével. Ez az útmutató a dokumentumtulajdonságok, például a szerző, a létrehozási dátum, a kulcsszavak, a tárgy és a cím beállítását és lekérését ismerteti."
-"title": "PDF metaadat-kezelés Java nyelven&#58; Átfogó útmutató az Aspose.PDF használatához"
+"title": "PDF metaadat-kezelés Java nyelven: Átfogó útmutató az Aspose.PDF használatához"
 "url": "/hu/java/metadata-document-info/master-pdf-metadata-management-java-aspose-pdf/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengekstrak teks dari anotasi stempel dalam dokumen PDF secara efisien menggunakan Aspose.PDF untuk .NET. Tutorial ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Ekstrak Teks dari Anotasi Stamp Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap untuk Pengembang C#"
+"title": "Ekstrak Teks dari Anotasi Stamp Menggunakan Aspose.PDF .NET: Panduan Lengkap untuk Pengembang C#"
 "url": "/id/net/text-operations/extract-text-aspose-pdf-net-stamp-annotations/"
 "weight": 1
 ---

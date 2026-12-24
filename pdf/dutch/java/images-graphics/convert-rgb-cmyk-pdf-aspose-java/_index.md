@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u RGB-kleuren naar CMYK in PDF's kunt omzetten met deze gedetailleerde handleiding over het gebruik van Aspose.PDF voor Java. Zo weet u zeker dat uw documenten klaar zijn om af te drukken en de kleuren nauwkeurig zijn."
-"title": "RGB naar CMYK converteren in PDF met Aspose.PDF voor Java&#58; een stapsgewijze handleiding"
+"title": "RGB naar CMYK converteren in PDF met Aspose.PDF voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/images-graphics/convert-rgb-cmyk-pdf-aspose-java/"
 "weight": 1
 ---

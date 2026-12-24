@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a configurar y administrar permisos de PDF con Aspose.PDF para .NET, garantizando así un intercambio seguro de documentos. Siga nuestra guía paso a paso para una implementación eficiente."
-"title": "Cómo configurar permisos de PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo configurar permisos de PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/security-permissions/set-pdf-privileges-aspose-pdf-dotnet/"
 "weight": 1
 ---

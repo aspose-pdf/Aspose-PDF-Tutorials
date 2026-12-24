@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a concatenar secuencias PDF con Aspose.PDF para .NET con esta guía completa. Explore las instrucciones paso a paso, los prerrequisitos y las aplicaciones prácticas."
-"title": "Cómo concatenar secuencias PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo concatenar secuencias PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/document-manipulation/aspose-pdf-net-stream-concatenation-guide/"
 "weight": 1
 ---

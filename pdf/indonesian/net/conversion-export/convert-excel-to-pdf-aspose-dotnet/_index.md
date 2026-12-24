@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengonversi lembar kerja Excel ke dalam tabel PDF secara efisien menggunakan Aspose.PDF for .NET. Panduan ini menyediakan petunjuk langkah demi langkah dan kiat-kiat penting."
-"title": "Konversi Tabel Excel ke PDF dengan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Konversi Tabel Excel ke PDF dengan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/conversion-export/convert-excel-to-pdf-aspose-dotnet/"
 "weight": 1
 ---

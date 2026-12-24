@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aspose.PDF for .NET을 사용하여 기존 PDF 양식에 동적으로 텍스트 필드를 추가하는 방법을 알아보고, 쉽고 정확하게 문서 관리를 향상시켜 보세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 양식에 텍스트 필드 추가하기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 양식에 텍스트 필드 추가하기: 종합 가이드"
 "url": "/ko/net/forms-annotations/add-textfields-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak wyodrębniać linki z plików PDF za pomocą Aspose.PDF dla .NET dzięki temu przewodnikowi krok po kroku. Udoskonal swoje umiejętności przetwarzania dokumentów."
-"title": "Jak wyodrębnić linki z plików PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak wyodrębnić linki z plików PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/forms-annotations/extract-links-pdf-aspose-dotnet/"
 "weight": 1
 ---

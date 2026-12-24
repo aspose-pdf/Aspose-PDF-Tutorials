@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Erfahren Sie, wie Sie digitale Signaturen in PDF-Dateien mit Aspose.PDF für .NET überprüfen. Stellen Sie die Integrität und Authentizität von Dokumenten mit unserer Schritt-für-Schritt-Anleitung sicher."
-"title": "Aspose.PDF .NET beherrschen&#58; So überprüfen Sie digitale Signaturen in PDF-Dateien"
+"title": "Aspose.PDF .NET beherrschen: So überprüfen Sie digitale Signaturen in PDF-Dateien"
 "url": "/de/net/digital-signatures/aspose-pdf-net-verify-digital-signature/"
 "weight": 1
 ---

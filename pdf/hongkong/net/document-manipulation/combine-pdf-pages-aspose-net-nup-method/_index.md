@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 N-Up 方法和 Aspose.PDF for .NET 有效率地合併 PDF 頁面。本指南涵蓋設定、實施和實際應用。"
-"title": "使用 Aspose.PDF for .NET&#58; 有效率地合併 PDF 頁面N-Up 方法指南"
+"title": "使用 Aspose.PDF for .NET: 有效率地合併 PDF 頁面N-Up 方法指南"
 "url": "/zh-hant/net/document-manipulation/combine-pdf-pages-aspose-net-nup-method/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe je tekst en onzichtbare annotaties toevoegt aan PDF's met Aspose.PDF voor Java. Verbeter je documenten efficiënt met onze stapsgewijze handleiding."
-"title": "Tekst en onzichtbare annotaties toevoegen aan PDF's met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "Tekst en onzichtbare annotaties toevoegen aan PDF's met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/forms-annotations/aspose-pdf-java-text-invisible-annotations-guide/"
 "weight": 1
 ---

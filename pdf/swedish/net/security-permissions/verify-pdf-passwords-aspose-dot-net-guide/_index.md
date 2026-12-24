@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Lär dig hur du verifierar PDF-lösenord med Aspose.PDF för .NET i C#. Den här omfattande guiden förenklar dokumentsäkerhet och åtkomstkontroll."
-"title": "Verifiera PDF-lösenord med Aspose.PDF .NET &#58; En steg-för-steg-guide för säkerhet och behörigheter"
+"title": "Verifiera PDF-lösenord med Aspose.PDF .NET: En steg-för-steg-guide för säkerhet och behörigheter"
 "url": "/sv/net/security-permissions/verify-pdf-passwords-aspose-dot-net-guide/"
 "weight": 1
 ---

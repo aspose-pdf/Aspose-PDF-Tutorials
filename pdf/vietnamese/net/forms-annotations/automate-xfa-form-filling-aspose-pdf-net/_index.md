@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách tự động điền biểu mẫu XFA phức tạp vào PDF bằng Aspose.PDF cho .NET. Hướng dẫn từng bước này bao gồm các ví dụ về mã và các biện pháp thực hành tốt nhất."
-"title": "Làm chủ Tự động hóa Biểu mẫu XFA trong PDF với Aspose.PDF cho .NET&#58; Hướng dẫn Toàn diện"
+"title": "Làm chủ Tự động hóa Biểu mẫu XFA trong PDF với Aspose.PDF cho .NET: Hướng dẫn Toàn diện"
 "url": "/vi/net/forms-annotations/automate-xfa-form-filling-aspose-pdf-net/"
 "weight": 1
 ---

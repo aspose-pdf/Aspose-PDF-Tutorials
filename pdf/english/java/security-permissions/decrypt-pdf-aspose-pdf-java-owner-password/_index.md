@@ -1,5 +1,5 @@
 ---
-title: "Decrypt PDF Files Using Owner Password with Aspose.PDF for Java&#58; A Complete Guide"
+title: "Decrypt PDF Files Using Owner Password with Aspose.PDF for Java: A Complete Guide"
 description: "Learn how to efficiently decrypt password-protected PDF files using the owner password in Aspose.PDF for Java. Follow this step-by-step guide to unlock full access to your documents."
 date: "2025-04-14"
 weight: 1

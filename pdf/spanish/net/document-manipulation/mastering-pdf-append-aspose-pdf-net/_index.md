@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a anexar archivos PDF de forma eficiente con Aspose.PDF para .NET con esta guía detallada. Domine la manipulación de documentos para optimizar sus flujos de trabajo."
-"title": "Cómo añadir archivos PDF con Aspose.PDF en .NET&#58; una guía completa"
+"title": "Cómo añadir archivos PDF con Aspose.PDF en .NET: una guía completa"
 "url": "/es/net/document-manipulation/mastering-pdf-append-aspose-pdf-net/"
 "weight": 1
 ---

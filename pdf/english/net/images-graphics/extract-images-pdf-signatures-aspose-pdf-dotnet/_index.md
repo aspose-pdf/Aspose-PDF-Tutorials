@@ -1,5 +1,5 @@
 ---
-title: "Extract Images from PDF Signatures Using Aspose.PDF .NET&#58; A Comprehensive Guide"
+title: "Extract Images from PDF Signatures Using Aspose.PDF .NET: A Comprehensive Guide"
 description: "Learn how to extract images embedded in PDF signatures using Aspose.PDF for .NET. This guide provides step-by-step instructions and practical applications."
 date: "2025-04-12"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thêm nội dung HTML vào tài liệu PDF một cách liền mạch bằng Aspose.PDF .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế để tạo tài liệu động."
-"title": "Cách thêm nội dung HTML vào PDF bằng Aspose.PDF .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách thêm nội dung HTML vào PDF bằng Aspose.PDF .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/conversion-export/add-html-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

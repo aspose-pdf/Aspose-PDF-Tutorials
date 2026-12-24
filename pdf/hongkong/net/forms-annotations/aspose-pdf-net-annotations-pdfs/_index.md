@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 新增標註註解並將 XFDF 註解匯入到您的 PDF 文件中。輕鬆增強 PDF 的清晰度和吸引力。"
-"title": "使用 Aspose.PDF for .NET&#58; 透過註解增強 PDF綜合指南"
+"title": "使用 Aspose.PDF for .NET: 透過註解增強 PDF綜合指南"
 "url": "/zh-hant/net/forms-annotations/aspose-pdf-net-annotations-pdfs/"
 "weight": 1
 ---

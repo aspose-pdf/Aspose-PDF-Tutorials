@@ -1,5 +1,5 @@
 ---
-title: "How to Delete PDF Form Fields Using Aspose.PDF in .NET&#58; Step-by-Step Guide"
+title: "How to Delete PDF Form Fields Using Aspose.PDF in .NET: Step-by-Step Guide"
 description: "Learn how to delete form fields from a PDF document using Aspose.PDF for .NET. This practical guide covers setup, implementation, and best practices."
 date: "2025-04-10"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Kuasai rotasi teks dalam PDF dengan Aspose.PDF untuk .NET menggunakan panduan lengkap ini. Pelajari cara menyempurnakan tata letak dokumen Anda dengan teks yang diputar secara efisien."
-"title": "Cara Memutar Teks dalam PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Memutar Teks dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/text-operations/rotate-text-aspose-pdf-net-guide/"
 "weight": 1
 ---

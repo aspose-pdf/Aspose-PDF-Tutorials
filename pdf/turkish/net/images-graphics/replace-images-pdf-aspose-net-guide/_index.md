@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak PDF belgelerindeki görselleri etkili bir şekilde nasıl değiştireceğinizi öğrenin. Bu kapsamlı geliştirici kılavuzuyla belge güncellemelerinizi kolaylaştırın."
-"title": "Aspose.PDF .NET&#58;i Kullanarak PDF'lerdeki Resimleri Nasıl Değiştirirsiniz? Geliştiricinin Kılavuzu"
+"title": "Aspose.PDF .NET:i Kullanarak PDF'lerdeki Resimleri Nasıl Değiştirirsiniz? Geliştiricinin Kılavuzu"
 "url": "/tr/net/images-graphics/replace-images-pdf-aspose-net-guide/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Delete Pages from a PDF using Aspose.PDF .NET&#58; A Comprehensive Guide"
+title: "How to Delete Pages from a PDF using Aspose.PDF .NET: A Comprehensive Guide"
 description: "Learn how to easily delete specific pages from a PDF document using Aspose.PDF for .NET. This step-by-step guide covers setup, implementation, and best practices."
 date: "2025-04-11"
 weight: 1

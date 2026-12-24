@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Μάθετε πώς να δημιουργείτε και να προσαρμόζετε διαφανή στοιχεία σε PDF χρησιμοποιώντας το Aspose.PDF για Java, βελτιώνοντας την οπτική ελκυστικότητα και το σχεδιασμό."
-"title": "Δημιουργήστε διαφανή PDF με το Aspose.PDF για Java &#58; Ένας πλήρης οδηγός"
+"title": "Δημιουργήστε διαφανή PDF με το Aspose.PDF για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/images-graphics/create-transparent-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

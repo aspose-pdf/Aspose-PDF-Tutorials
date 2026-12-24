@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thêm số trang bằng Aspose.PDF cho .NET với hướng dẫn từng bước về cách triển khai tính năng FloatingBox. Nâng cao khả năng điều hướng tài liệu và tính chuyên nghiệp của bạn."
-"title": "Aspose.PDF .NET&#58; Thêm số trang vào PDF bằng FloatingBox"
+"title": "Aspose.PDF .NET: Thêm số trang vào PDF bằng FloatingBox"
 "url": "/vi/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/"
 "weight": 1
 ---

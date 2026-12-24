@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách trích xuất và lưu tệp đính kèm PDF hiệu quả bằng Aspose.PDF cho .NET với hướng dẫn từng bước này. Nâng cao kỹ năng quản lý tài liệu của bạn ngay hôm nay!"
-"title": "Cách trích xuất và lưu tệp đính kèm PDF bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách trích xuất và lưu tệp đính kèm PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/attachments-embedded-files/extract-pdf-attachments-aspose-pdf-net-guide/"
 "weight": 1
 ---

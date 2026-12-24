@@ -1,5 +1,5 @@
 ---
-title: "Master PDF Manipulation in Java Using Aspose.PDF&#58; A Developer's Guide"
+title: "Master PDF Manipulation in Java Using Aspose.PDF: A Developer's Guide"
 description: "Learn how to edit, convert, and manage PDFs programmatically with Aspose.PDF for Java. Streamline your document workflows efficiently."
 date: "2025-04-14"
 weight: 1

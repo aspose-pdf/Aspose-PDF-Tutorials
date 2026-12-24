@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách thay thế văn bản hiệu quả trên các trang cụ thể của tài liệu PDF bằng Aspose.PDF cho Java. Tự động hóa các tác vụ chỉnh sửa tài liệu của bạn một cách dễ dàng và chính xác."
-"title": "Thay thế văn bản trên các trang PDF cụ thể bằng Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Thay thế văn bản trên các trang PDF cụ thể bằng Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/text-operations/replace-text-page-specific-aspose-pdf-java/"
 "weight": 1
 ---

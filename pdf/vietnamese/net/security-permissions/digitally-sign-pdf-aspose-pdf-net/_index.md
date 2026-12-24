@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách ký và xác minh kỹ thuật số tài liệu PDF bằng Aspose.PDF cho .NET với hướng dẫn từng bước, các biện pháp tốt nhất và thông tin chuyên sâu về kỹ thuật."
-"title": "Cách ký số PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách ký số PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Lär dig hur du effektivt extraherar stycken från PDF-dokument med Aspose.PDF för .NET. Den här guiden täcker installation, implementering och praktiska tillämpningar."
-"title": "Extrahera stycken från PDF med Aspose.PDF .NET &#5; En komplett guide för textoperationer"
+"title": "Extrahera stycken från PDF med Aspose.PDF .NET: En komplett guide för textoperationer"
 "url": "/sv/net/text-operations/extract-paragraphs-from-pdf-aspose-pdf-net/"
 "weight": 1
 ---

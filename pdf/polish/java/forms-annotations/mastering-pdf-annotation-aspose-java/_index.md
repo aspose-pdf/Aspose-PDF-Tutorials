@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak skutecznie zarządzać adnotacjami PDF za pomocą Aspose.PDF dla Java. Ten przewodnik obejmuje otwieranie, pętlenie i manipulowanie adnotacjami PDF bezproblemowo."
-"title": "Opanowanie obsługi adnotacji PDF za pomocą Aspose.PDF Java&#58; Kompleksowy przewodnik"
+"title": "Opanowanie obsługi adnotacji PDF za pomocą Aspose.PDF Java: Kompleksowy przewodnik"
 "url": "/pl/java/forms-annotations/mastering-pdf-annotation-aspose-java/"
 "weight": 1
 ---

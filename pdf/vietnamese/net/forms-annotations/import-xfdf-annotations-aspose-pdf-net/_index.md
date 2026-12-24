@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách nhập chú thích từ tệp XFDF vào PDF bằng Aspose.PDF cho .NET, giúp hợp lý hóa quy trình làm việc của bạn một cách dễ dàng."
-"title": "Nhập chú thích XFDF vào PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Nhập chú thích XFDF vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/forms-annotations/import-xfdf-annotations-aspose-pdf-net/"
 "weight": 1
 ---

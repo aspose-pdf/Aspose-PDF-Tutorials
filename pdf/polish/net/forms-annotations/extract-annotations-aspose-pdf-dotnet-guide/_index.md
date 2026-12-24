@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak wydajnie wyodrębniać adnotacje z plików PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, implementację i najlepsze praktyki."
-"title": "Wyodrębnij adnotacje PDF za pomocą Aspose.PDF dla .NET&#58; Podręcznik programisty"
+"title": "Wyodrębnij adnotacje PDF za pomocą Aspose.PDF dla .NET: Podręcznik programisty"
 "url": "/pl/net/forms-annotations/extract-annotations-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

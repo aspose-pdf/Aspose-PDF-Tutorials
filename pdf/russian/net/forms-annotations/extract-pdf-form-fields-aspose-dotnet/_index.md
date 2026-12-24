@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Узнайте, как эффективно извлекать данные из форм PDF с помощью Aspose.PDF для .NET. Это руководство охватывает настройку, извлечение полей и практическое применение."
-"title": "Извлечение полей формы PDF с помощью Aspose.PDF .NET&#58; Полное руководство"
+"title": "Извлечение полей формы PDF с помощью Aspose.PDF .NET: Полное руководство"
 "url": "/ru/net/forms-annotations/extract-pdf-form-fields-aspose-dotnet/"
 "weight": 1
 ---

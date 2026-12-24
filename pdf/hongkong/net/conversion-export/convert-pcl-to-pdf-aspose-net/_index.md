@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 將印表機指令語言 (PCL) 檔案無縫轉換為 PDF。請按照本逐步指南，了解程式碼範例和實際應用。"
-"title": "如何使用 Aspose.PDF for .NET 將 PCL 轉換為 PDF&#58;完整指南"
+"title": "如何使用 Aspose.PDF for .NET 將 PCL 轉換為 PDF:完整指南"
 "url": "/zh-hant/net/conversion-export/convert-pcl-to-pdf-aspose-net/"
 "weight": 1
 ---

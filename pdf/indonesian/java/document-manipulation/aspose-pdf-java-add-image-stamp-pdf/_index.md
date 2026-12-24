@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara menambahkan stempel gambar ke PDF Anda menggunakan Aspose.PDF untuk Java. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis dengan contoh kode."
-"title": "Aspose.PDF Java&#58; Menambahkan Cap Gambar ke PDF - Panduan untuk Manipulasi Dokumen"
+"title": "Aspose.PDF Java: Menambahkan Cap Gambar ke PDF - Panduan untuk Manipulasi Dokumen"
 "url": "/id/java/document-manipulation/aspose-pdf-java-add-image-stamp-pdf/"
 "weight": 1
 ---

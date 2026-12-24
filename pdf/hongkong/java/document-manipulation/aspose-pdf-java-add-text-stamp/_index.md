@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 為 PDF 新增文字標記。本指南涵蓋了從設定到應用程式所有頁面的逐步實施。"
-"title": "如何使用 Aspose.PDF for Java 為 PDF 新增文字印章&#58;綜合指南"
+"title": "如何使用 Aspose.PDF for Java 為 PDF 新增文字印章:綜合指南"
 "url": "/zh-hant/java/document-manipulation/aspose-pdf-java-add-text-stamp/"
 "weight": 1
 ---

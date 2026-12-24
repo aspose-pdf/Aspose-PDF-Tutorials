@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF Net 代码教程"
-"title": "掌握 .NET PDF 操作&#58;加载和删除表格"
+"title": "掌握 .NET PDF 操作:加载和删除表格"
 "url": "/zh/net/tables-lists/master-dotnet-pdf-manipulation-load-remove-tables/"
 "weight": 1
 ---

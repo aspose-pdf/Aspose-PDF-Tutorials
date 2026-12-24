@@ -1,5 +1,5 @@
 ---
-title: "Loading Aspose.PDF License from File in .NET&#58; A Comprehensive Guide"
+title: "Loading Aspose.PDF License from File in .NET: A Comprehensive Guide"
 description: "Learn how to seamlessly switch between trial and licensed modes for Aspose.PDF in .NET by loading a license file, ensuring smooth application functionality."
 date: "2025-04-11"
 weight: 1

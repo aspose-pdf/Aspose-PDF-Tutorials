@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách nối nhiều tệp PDF thành một tệp bằng Aspose.PDF cho Java, quản lý dàn ý và tối ưu hóa việc xử lý tài liệu."
-"title": "Cách nối các tệp PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách nối các tệp PDF bằng Aspose.PDF cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/document-manipulation/concatenate-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

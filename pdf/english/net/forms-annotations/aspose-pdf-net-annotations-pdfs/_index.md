@@ -1,5 +1,5 @@
 ---
-title: "Enhance PDFs with Annotations Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Enhance PDFs with Annotations Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to add callout annotations and import XFDF annotations into your PDF documents using Aspose.PDF for .NET. Enhance clarity and engagement in your PDFs effortlessly."
 date: "2025-04-10"
 weight: 1

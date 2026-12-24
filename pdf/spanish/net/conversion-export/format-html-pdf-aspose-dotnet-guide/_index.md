@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a formatear fácilmente contenido HTML en archivos PDF con Aspose.PDF para .NET con esta guía completa. Ideal para desarrolladores que buscan un proceso de conversión optimizado."
-"title": "Formatear HTML a PDF con Aspose.PDF para .NET&#58; una guía paso a paso"
+"title": "Formatear HTML a PDF con Aspose.PDF para .NET: una guía paso a paso"
 "url": "/es/net/conversion-export/format-html-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 在 PDF 中建立和自訂透明元素，增強視覺吸引力和設計。"
-"title": "使用 Aspose.PDF for Java&#58; 建立透明 PDF完整指南"
+"title": "使用 Aspose.PDF for Java: 建立透明 PDF完整指南"
 "url": "/zh-hant/java/images-graphics/create-transparent-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

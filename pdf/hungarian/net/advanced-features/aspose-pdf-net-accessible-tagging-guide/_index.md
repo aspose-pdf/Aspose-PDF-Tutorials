@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tanulja meg az Aspose.PDF .NET használatát a PDF-ek akadálymentes címkézéséhez. Állítsa be egyszerűen a címeket, nyelveket és logikai struktúrákat."
-"title": "Aspose.PDF .NET&#58; A PDF akadálymentesítésének javítása címkézéssel"
+"title": "Aspose.PDF .NET: A PDF akadálymentesítésének javítása címkézéssel"
 "url": "/hu/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/"
 "weight": 1
 ---

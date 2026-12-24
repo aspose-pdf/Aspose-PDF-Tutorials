@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak dzielić strony PDF za pomocą Aspose.PDF dla .NET dzięki temu kompleksowemu przewodnikowi. Opanuj manipulację dokumentami w C# i zoptymalizuj swój przepływ pracy."
-"title": "Jak dzielić strony PDF za pomocą Aspose.PDF dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak dzielić strony PDF za pomocą Aspose.PDF dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/document-manipulation/split-pdf-pages-aspose-pdf-net-guide/"
 "weight": 1
 ---

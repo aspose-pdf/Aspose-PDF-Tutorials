@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u velden uit PDF's kunt laden en extraheren in Java met Aspose.PDF. Beheers formulierverwerking, data-extractie en automatisering met deze uitgebreide handleiding."
-"title": "Java PDF-manipulatie&#58; velden laden en extraheren met Aspose.PDF voor Java"
+"title": "Java PDF-manipulatie: velden laden en extraheren met Aspose.PDF voor Java"
 "url": "/nl/java/forms-annotations/java-pdf-manipulation-aspose-pdf-load-extract-fields/"
 "weight": 1
 ---

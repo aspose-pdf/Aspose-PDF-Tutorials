@@ -1,5 +1,5 @@
 ---
-title: "Customize PDF Display Settings with Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Customize PDF Display Settings with Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Master PDF display settings using Aspose.PDF for .NET. Learn to center windows, adjust reading directions, and manage UI elements in your PDFs."
 date: "2025-04-11"
 weight: 1

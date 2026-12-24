@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u efficiënt tekstvelden tussen PDF-documenten kunt kopiëren met Aspose.PDF voor .NET. Volg deze uitgebreide handleiding met stapsgewijze instructies en aanbevolen procedures."
-"title": "PDF-tekstvelden kopiëren met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "PDF-tekstvelden kopiëren met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/forms-annotations/copy-pdf-text-fields-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

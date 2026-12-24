@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a extraer enlaces de archivos PDF con Aspose.PDF para .NET con esta guía paso a paso. Mejore sus habilidades de procesamiento de documentos."
-"title": "Cómo extraer enlaces de archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo extraer enlaces de archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/forms-annotations/extract-links-pdf-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 根據 PDF/UA-1 標準驗證和處理可存取的 PDF 文件。透過本綜合指南增強數位文件的可用性。"
-"title": "掌握 Aspose.PDF .NET 以實現可存取的 PDF&#58;驗證和處理 PDF/UA-1 文檔"
+"title": "掌握 Aspose.PDF .NET 以實現可存取的 PDF:驗證和處理 PDF/UA-1 文檔"
 "url": "/zh-hant/net/advanced-features/mastering-aspose-pdf-net-accessible-pdfs/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u PDF-documentrechten instelt met Aspose.PDF voor Java. Deze handleiding behandelt het instellen van rechten, het versleutelen van bestanden en best practices voor het veilig delen van documenten."
-"title": "PDF-rechten instellen met Aspose.PDF Java&#58; een veilige handleiding voor documentbeheer"
+"title": "PDF-rechten instellen met Aspose.PDF Java: een veilige handleiding voor documentbeheer"
 "url": "/nl/java/security-permissions/set-pdf-privileges-aspose-pdf-java-guide/"
 "weight": 1
 ---

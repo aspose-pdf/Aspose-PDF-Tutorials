@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java के लिए Aspose.PDF का उपयोग करके PDF दस्तावेज़ से विशिष्ट पृष्ठों को कुशलतापूर्वक निकालने का तरीका जानें। इस चरण-दर-चरण मार्गदर्शिका के साथ अपने दस्तावेज़ वर्कफ़्लो को सुव्यवस्थित करें।"
-"title": "Java के लिए Aspose.PDF का उपयोग करके PDF से विशिष्ट पृष्ठ निकालें&#58; एक व्यापक गाइड"
+"title": "Java के लिए Aspose.PDF का उपयोग करके PDF से विशिष्ट पृष्ठ निकालें: एक व्यापक गाइड"
 "url": "/hi/java/document-manipulation/extract-specific-page-aspose-pdf-java/"
 "weight": 1
 ---

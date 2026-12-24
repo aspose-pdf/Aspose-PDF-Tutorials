@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak PDF belgelerine TextBox alanlarının nasıl ekleneceğini ve özelleştirileceğini öğrenin. Bu kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.PDF for .NET Kullanarak PDF'lere TextBox Alanları Nasıl Eklenir&#58; Adım Adım Kılavuz"
+"title": "Aspose.PDF for .NET Kullanarak PDF'lere TextBox Alanları Nasıl Eklenir: Adım Adım Kılavuz"
 "url": "/tr/net/forms-annotations/add-textbox-field-aspose-pdf-net/"
 "weight": 1
 ---

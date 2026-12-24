@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET을 사용하여 PDF를 다루는 방법을 익혀보세요. 이 가이드에서는 문서 불러오기, 텍스트 검색, 취소선과 같은 주석 적용 방법을 다룹니다."
-"title": "Aspose.PDF .NET을 활용한 PDF 조작 마스터하기&#58; 로드, 검색, 주석 달기 가이드"
+"title": "Aspose.PDF .NET을 활용한 PDF 조작 마스터하기: 로드, 검색, 주석 달기 가이드"
 "url": "/ko/net/document-manipulation/aspose-pdf-dotnet-mastering-pdfs-manipulation-guide/"
 "weight": 1
 ---

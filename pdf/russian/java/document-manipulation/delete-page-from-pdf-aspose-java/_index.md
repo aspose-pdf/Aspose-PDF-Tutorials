@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Узнайте, как удалить определенные страницы из документа PDF с помощью Aspose.PDF для Java. В этом руководстве описывается настройка, примеры кода и советы по устранению неполадок."
-"title": "Удалить страницу из PDF с помощью Aspose.PDF для Java&#58; Полное руководство"
+"title": "Удалить страницу из PDF с помощью Aspose.PDF для Java: Полное руководство"
 "url": "/ru/java/document-manipulation/delete-page-from-pdf-aspose-java/"
 "weight": 1
 ---

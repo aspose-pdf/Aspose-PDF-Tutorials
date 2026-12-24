@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u uw XML-gegevens kunt omzetten naar gestileerde PDF's met Aspose.PDF en XSLT in .NET. Deze handleiding behandelt de installatie, conversiestappen en praktische toepassingen."
-"title": "Converteer XML naar PDF met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Converteer XML naar PDF met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/conversion-export/convert-xml-pdf-aspose-dotnet/"
 "weight": 1
 ---

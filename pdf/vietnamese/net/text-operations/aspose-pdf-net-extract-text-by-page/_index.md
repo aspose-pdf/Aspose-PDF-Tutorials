@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Tìm hiểu cách trích xuất văn bản hiệu quả từ mỗi trang của tài liệu PDF bằng Aspose.PDF cho .NET với hướng dẫn từng bước này."
-"title": "Trích xuất văn bản từ mỗi trang bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất văn bản từ mỗi trang bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/text-operations/aspose-pdf-net-extract-text-by-page/"
 "weight": 1
 ---

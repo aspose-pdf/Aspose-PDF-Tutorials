@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "تعرّف على كيفية إضافة طوابع الصور إلى ملفات PDF باستخدام Aspose.PDF لجافا. يغطي هذا الدليل الإعداد والتنفيذ والتطبيقات العملية مع أمثلة برمجية."
-"title": "Aspose.PDF Java&#58; إضافة ختم صورة إلى PDF - دليل لمعالجة المستندات"
+"title": "Aspose.PDF Java: إضافة ختم صورة إلى PDF - دليل لمعالجة المستندات"
 "url": "/ar/java/document-manipulation/aspose-pdf-java-add-image-stamp-pdf/"
 "weight": 1
 ---

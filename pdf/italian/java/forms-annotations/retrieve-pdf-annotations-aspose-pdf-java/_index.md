@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come recuperare e manipolare in modo efficiente le annotazioni PDF utilizzando Aspose.PDF per Java. Questa guida illustra la configurazione, esempi di codice e le best practice."
-"title": "Come recuperare annotazioni PDF utilizzando Aspose.PDF per Java&#58; una guida completa"
+"title": "Come recuperare annotazioni PDF utilizzando Aspose.PDF per Java: una guida completa"
 "url": "/it/java/forms-annotations/retrieve-pdf-annotations-aspose-pdf-java/"
 "weight": 1
 ---

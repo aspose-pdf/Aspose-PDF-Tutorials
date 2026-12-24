@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Domine la conversión de PDF a HTML con Aspose.PDF para .NET. Mejore la accesibilidad y la interacción con los documentos con opciones personalizables."
-"title": "Conversión de PDF a HTML con Aspose.PDF .NET&#58; una guía completa"
+"title": "Conversión de PDF a HTML con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/conversion-export/aspose-pdf-net-pdf-to-html-conversion/"
 "weight": 1
 ---

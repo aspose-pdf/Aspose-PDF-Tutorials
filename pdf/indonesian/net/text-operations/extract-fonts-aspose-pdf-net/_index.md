@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengekstrak font dari dokumen PDF secara efisien menggunakan Aspose.PDF for .NET. Sempurna untuk audit dokumen dan pelestarian digital."
-"title": "Ekstrak Font dari PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Ekstrak Font dari PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/text-operations/extract-fonts-aspose-pdf-net/"
 "weight": 1
 ---

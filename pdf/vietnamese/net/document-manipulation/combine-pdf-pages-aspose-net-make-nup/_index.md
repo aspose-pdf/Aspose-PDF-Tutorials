@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách sắp xếp lại các trang PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, mã hóa và ứng dụng thực tế của tính năng MakeNUp."
-"title": "Kết hợp các trang PDF trong .NET với Aspose.PDF&#58; Hướng dẫn đầy đủ về bố cục MakeNUp"
+"title": "Kết hợp các trang PDF trong .NET với Aspose.PDF: Hướng dẫn đầy đủ về bố cục MakeNUp"
 "url": "/vi/net/document-manipulation/combine-pdf-pages-aspose-net-make-nup/"
 "weight": 1
 ---

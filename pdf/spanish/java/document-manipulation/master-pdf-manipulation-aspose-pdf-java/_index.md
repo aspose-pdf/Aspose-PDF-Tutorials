@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a abrir, editar y guardar archivos PDF de forma eficiente con Aspose.PDF para Java. Esta guía abarca todo, desde la configuración hasta la manipulación avanzada de campos de formulario."
-"title": "Domine la manipulación de PDF con Aspose.PDF para Java&#58; una guía completa"
+"title": "Domine la manipulación de PDF con Aspose.PDF para Java: una guía completa"
 "url": "/es/java/document-manipulation/master-pdf-manipulation-aspose-pdf-java/"
 "weight": 1
 ---

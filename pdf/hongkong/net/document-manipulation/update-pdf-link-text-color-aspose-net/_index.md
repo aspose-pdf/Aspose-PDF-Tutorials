@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 輕鬆變更 PDF 中連結的文字顏色。本綜合指南涵蓋安裝、實施和最佳化技巧。"
-"title": "如何使用 Aspose.PDF .NET&#58; 更新 PDF 連結文字顏色完整指南"
+"title": "如何使用 Aspose.PDF .NET: 更新 PDF 連結文字顏色完整指南"
 "url": "/zh-hant/net/document-manipulation/update-pdf-link-text-color-aspose-net/"
 "weight": 1
 ---

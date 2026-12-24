@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak skutecznie zastępować obrazy w dokumentach PDF za pomocą Aspose.PDF dla platformy .NET. Usprawnij aktualizację dokumentów dzięki temu kompleksowemu przewodnikowi dla programistów."
-"title": "Jak zamieniać obrazy w plikach PDF za pomocą Aspose.PDF .NET&#58; Podręcznik programisty"
+"title": "Jak zamieniać obrazy w plikach PDF za pomocą Aspose.PDF .NET: Podręcznik programisty"
 "url": "/pl/net/images-graphics/replace-images-pdf-aspose-net-guide/"
 "weight": 1
 ---

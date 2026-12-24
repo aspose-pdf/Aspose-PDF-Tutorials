@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Ismerje meg, hogyan szúrhat be és fűzhet hozzá üres oldalakat egy PDF dokumentumhoz az Aspose.PDF for Java használatával. Ez az útmutató a beállítást, a megvalósítást és a bevált gyakorlatokat ismerteti."
-"title": "Üres oldalak beszúrása vagy hozzáfűzése PDF-ben az Aspose.PDF Java használatával&#58; Átfogó útmutató"
+"title": "Üres oldalak beszúrása vagy hozzáfűzése PDF-ben az Aspose.PDF Java használatával: Átfogó útmutató"
 "url": "/hu/java/document-manipulation/insert-append-empty-pages-aspose-pdf-java/"
 "weight": 1
 ---

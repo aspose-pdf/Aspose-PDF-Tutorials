@@ -1,5 +1,5 @@
 ---
-title: "Copy PDF Fields Using Aspose.PDF in C#&#58; A Comprehensive Guide"
+title: "Copy PDF Fields Using Aspose.PDF in C#: A Comprehensive Guide"
 description: "Learn how to efficiently copy fields within PDFs using Aspose.PDF in C#. This guide covers setup, code implementation, and practical applications."
 date: "2025-04-12"
 weight: 1

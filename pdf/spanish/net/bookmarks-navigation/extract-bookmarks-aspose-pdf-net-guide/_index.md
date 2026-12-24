@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a extraer marcadores de archivos PDF de forma eficiente con Aspose.PDF para .NET. Esta guía incluye instrucciones paso a paso, fragmentos de código y aplicaciones prácticas."
-"title": "Cómo extraer marcadores de un PDF con Aspose.PDF .NET&#58; Guía para desarrolladores"
+"title": "Cómo extraer marcadores de un PDF con Aspose.PDF .NET: Guía para desarrolladores"
 "url": "/es/net/bookmarks-navigation/extract-bookmarks-aspose-pdf-net-guide/"
 "weight": 1
 ---

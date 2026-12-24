@@ -1,5 +1,5 @@
 ---
-title: "How to Create a PDF Portfolio Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "How to Create a PDF Portfolio Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to create a PDF portfolio using Aspose.PDF for .NET. This guide covers setup, adding files like Excel and Word, and best practices for efficient document management."
 date: "2025-04-11"
 weight: 1

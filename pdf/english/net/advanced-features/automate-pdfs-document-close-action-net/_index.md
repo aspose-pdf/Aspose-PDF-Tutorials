@@ -1,5 +1,5 @@
 ---
-title: "Automate PDFs in .NET&#58; Implement Document Close Action with Aspose.PDF"
+title: "Automate PDFs in .NET: Implement Document Close Action with Aspose.PDF"
 description: "Learn how to automate PDF workflows using Aspose.PDF for .NET by adding interactive document close actions. Enhance user engagement and streamline processes."
 date: "2025-04-12"
 weight: 1

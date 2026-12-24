@@ -1,5 +1,5 @@
 ---
-title: "Master PDF Metadata Management with Aspose.PDF for Java&#58; A Comprehensive Guide"
+title: "Master PDF Metadata Management with Aspose.PDF for Java: A Comprehensive Guide"
 description: "Learn how to efficiently manage PDF metadata using Aspose.PDF for Java. Follow this detailed guide to create, modify, and save metadata properties seamlessly."
 date: "2025-04-14"
 weight: 1

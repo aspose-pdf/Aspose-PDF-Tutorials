@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "เรียนรู้วิธีการค้นหา regex ขั้นสูงในเอกสาร PDF โดยใช้ Aspose.PDF สำหรับ .NET ครอบคลุมถึงการจับคู่ที่ตรงกัน การไม่คำนึงถึงตัวพิมพ์เล็ก/ใหญ่ และการดึงไฮเปอร์ลิงก์"
-"title": "การค้นหา Regex ขั้นสูงใน PDF ด้วย Aspose.PDF .NET&#58; คู่มือที่ครอบคลุม"
+"title": "การค้นหา Regex ขั้นสูงใน PDF ด้วย Aspose.PDF .NET: คู่มือที่ครอบคลุม"
 "url": "/th/net/text-operations/aspose-pdf-net-advanced-regex-searches/"
 "weight": 1
 ---

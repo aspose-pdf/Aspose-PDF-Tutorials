@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Узнайте, как эффективно извлекать и искать текст из PDF-файлов с помощью Aspose.PDF для .NET. Следуйте этому руководству для практических шагов внедрения."
-"title": "Мастер извлечения текста из PDF в .NET с помощью Aspose.PDF&#58; Полное руководство"
+"title": "Мастер извлечения текста из PDF в .NET с помощью Aspose.PDF: Полное руководство"
 "url": "/ru/net/text-operations/mastering-pdf-text-extraction-dotnet-asposepdf/"
 "weight": 1
 ---

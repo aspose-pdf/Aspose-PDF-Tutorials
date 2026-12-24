@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come rimuovere in modo efficiente immagini specifiche dalle pagine PDF utilizzando Aspose.PDF per Java. Questa guida dettagliata illustra la configurazione, l'implementazione e le best practice."
-"title": "Come rimuovere un'immagine specifica da una pagina PDF utilizzando Aspose.PDF per Java&#58; una guida passo passo"
+"title": "Come rimuovere un'immagine specifica da una pagina PDF utilizzando Aspose.PDF per Java: una guida passo passo"
 "url": "/it/java/document-manipulation/delete-image-pdf-page-aspose-pdf-java/"
 "weight": 1
 ---

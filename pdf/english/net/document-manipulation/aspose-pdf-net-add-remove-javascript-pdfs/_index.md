@@ -1,5 +1,5 @@
 ---
-title: "How to Add and Remove JavaScript in PDFs Using Aspose.PDF .NET&#58; A Comprehensive Guide"
+title: "How to Add and Remove JavaScript in PDFs Using Aspose.PDF .NET: A Comprehensive Guide"
 description: "Learn how to add and remove JavaScript functions in your PDF documents using Aspose.PDF for .NET. Enhance your document interactivity and functionality with our step-by-step guide."
 date: "2025-04-11"
 weight: 1

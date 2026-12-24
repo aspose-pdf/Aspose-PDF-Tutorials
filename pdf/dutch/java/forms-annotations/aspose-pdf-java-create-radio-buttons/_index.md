@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u dynamische PDF-formulieren maakt met Aspose.PDF voor Java. Deze handleiding behandelt het toevoegen en stylen van keuzerondjes, waardoor uw documenten interactief worden."
-"title": "PDF's maken met Aspose.PDF voor Java&#58; keuzerondjes toevoegen en vormgeven in formulieren"
+"title": "PDF's maken met Aspose.PDF voor Java: keuzerondjes toevoegen en vormgeven in formulieren"
 "url": "/nl/java/forms-annotations/aspose-pdf-java-create-radio-buttons/"
 "weight": 1
 ---

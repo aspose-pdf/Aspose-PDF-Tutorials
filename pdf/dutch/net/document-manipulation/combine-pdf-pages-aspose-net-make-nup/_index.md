@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u PDF-pagina's kunt reorganiseren met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, codering en praktische toepassingen van de MakeNUp-functie."
-"title": "Combineer PDF-pagina's in .NET met Aspose.PDF&#58; een complete handleiding voor het maken van NUp-layouts"
+"title": "Combineer PDF-pagina's in .NET met Aspose.PDF: een complete handleiding voor het maken van NUp-layouts"
 "url": "/nl/net/document-manipulation/combine-pdf-pages-aspose-net-make-nup/"
 "weight": 1
 ---

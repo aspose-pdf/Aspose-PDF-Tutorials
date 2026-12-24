@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak osadzać niestandardowe czcionki w dokumentach PDF za pomocą Aspose.PDF dla Java, zapewniając spójną typografię na różnych platformach. Postępuj zgodnie z tym przewodnikiem krok po kroku z przykładami kodu."
-"title": "Osadzanie niestandardowych czcionek w plikach PDF za pomocą Aspose.PDF dla Java&#58; Kompletny przewodnik"
+"title": "Osadzanie niestandardowych czcionek w plikach PDF za pomocą Aspose.PDF dla Java: Kompletny przewodnik"
 "url": "/pl/java/text-operations/embed-custom-fonts-aspose-pdf-java/"
 "weight": 1
 ---

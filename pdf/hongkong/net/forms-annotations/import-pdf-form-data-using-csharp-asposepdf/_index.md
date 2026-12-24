@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 C# 和 Aspose.PDF for .NET 將資料有效率地匯入 PDF 表單。簡化您的工作流程並改善資料管理。"
-"title": "如何使用 C# 和 Aspose.PDF for .NET 匯入 PDF 表單資料&#58;完整指南"
+"title": "如何使用 C# 和 Aspose.PDF for .NET 匯入 PDF 表單資料:完整指南"
 "url": "/zh-hant/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/"
 "weight": 1
 ---

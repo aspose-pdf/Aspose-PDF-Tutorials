@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak wydajnie wyodrębniać czcionki z pliku PDF za pomocą Aspose.PDF dla Java. Zapewnij spójność czcionek i analizę projektu dzięki temu przewodnikowi krok po kroku."
-"title": "Wyodrębnij czcionki z pliku PDF za pomocą Aspose.PDF Java&#58; Kompleksowy przewodnik"
+"title": "Wyodrębnij czcionki z pliku PDF za pomocą Aspose.PDF Java: Kompleksowy przewodnik"
 "url": "/pl/java/text-operations/extract-fonts-aspose-pdf-java-guide/"
 "weight": 1
 ---

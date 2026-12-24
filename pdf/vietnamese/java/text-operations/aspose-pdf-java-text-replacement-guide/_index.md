@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách thay thế văn bản trong PDF bằng Aspose.PDF cho Java, bao gồm tìm kiếm regex và tùy chỉnh phông chữ. Lý tưởng cho các nhà phát triển tự động hóa xử lý tài liệu."
-"title": "Aspose.PDF cho Java&#58; Hướng dẫn toàn diện về thay thế văn bản PDF"
+"title": "Aspose.PDF cho Java: Hướng dẫn toàn diện về thay thế văn bản PDF"
 "url": "/vi/java/text-operations/aspose-pdf-java-text-replacement-guide/"
 "weight": 1
 ---

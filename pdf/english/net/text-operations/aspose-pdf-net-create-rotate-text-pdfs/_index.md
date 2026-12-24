@@ -1,5 +1,5 @@
 ---
-title: "Master PDF Text Manipulation&#58; Rotate and Customize Text in PDFs Using Aspose.PDF for .NET"
+title: "Master PDF Text Manipulation: Rotate and Customize Text in PDFs Using Aspose.PDF for .NET"
 description: "Learn how to effectively rotate and customize text within PDF documents using Aspose.PDF for .NET. This guide covers setup, implementation, and advanced features."
 date: "2025-04-11"
 weight: 1

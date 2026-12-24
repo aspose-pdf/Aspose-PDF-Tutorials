@@ -1,5 +1,5 @@
 ---
-title: "How to Edit PDFs with Aspose.PDF for .NET&#58; Adding Formatted Text Made Easy"
+title: "How to Edit PDFs with Aspose.PDF for .NET: Adding Formatted Text Made Easy"
 description: "Learn how to add formatted text to your PDFs using Aspose.PDF for .NET. This guide covers opening, editing, and formatting PDF files effortlessly."
 date: "2025-04-13"
 weight: 1

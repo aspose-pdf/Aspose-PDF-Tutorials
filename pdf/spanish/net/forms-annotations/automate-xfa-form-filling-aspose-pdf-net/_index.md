@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a automatizar el llenado de formularios XFA complejos en archivos PDF con Aspose.PDF para .NET. Esta guía paso a paso incluye ejemplos de código y prácticas recomendadas."
-"title": "Cómo dominar la automatización de formularios XFA en archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo dominar la automatización de formularios XFA en archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/forms-annotations/automate-xfa-form-filling-aspose-pdf-net/"
 "weight": 1
 ---

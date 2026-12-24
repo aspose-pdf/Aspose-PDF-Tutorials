@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak dodawać i usuwać funkcje JavaScript w dokumentach PDF za pomocą Aspose.PDF dla .NET. Zwiększ interaktywność i funkcjonalność swojego dokumentu dzięki naszemu przewodnikowi krok po kroku."
-"title": "Jak dodawać i usuwać JavaScript w plikach PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik"
+"title": "Jak dodawać i usuwać JavaScript w plikach PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik"
 "url": "/pl/net/document-manipulation/aspose-pdf-net-add-remove-javascript-pdfs/"
 "weight": 1
 ---

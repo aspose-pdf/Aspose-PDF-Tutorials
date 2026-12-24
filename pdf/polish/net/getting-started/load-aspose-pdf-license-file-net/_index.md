@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak płynnie przełączać się między trybem próbnym a licencjonowanym aplikacji Aspose.PDF w środowisku .NET, ładując plik licencji i zapewniając tym samym płynne działanie aplikacji."
-"title": "Ładowanie licencji Aspose.PDF z pliku w .NET&#58; Kompleksowy przewodnik"
+"title": "Ładowanie licencji Aspose.PDF z pliku w .NET: Kompleksowy przewodnik"
 "url": "/pl/net/getting-started/load-aspose-pdf-license-file-net/"
 "weight": 1
 ---

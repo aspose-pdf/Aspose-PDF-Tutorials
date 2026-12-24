@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Lär dig hur du skapar och formaterar roterade textfragment med Aspose.PDF för Java. Förbättra dina PDF-designer med den här omfattande guiden."
-"title": "Aspose.PDF Java Guide&#55; Bemästra roterad text i PDF-filer för förbättrad dokumentdesign"
+"title": "Aspose.PDF Java Guide: Bemästra roterad text i PDF-filer för förbättrad dokumentdesign"
 "url": "/sv/java/text-operations/aspose-pdf-java-rotated-text-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Узнайте, как эффективно выделять текст в PDF-документах с помощью Aspose.PDF .NET, с помощью пошаговых инструкций и примеров кода."
-"title": "Как выделить текст в PDF-файлах с помощью Aspose.PDF .NET&#58; Подробное руководство"
+"title": "Как выделить текст в PDF-файлах с помощью Aspose.PDF .NET: Подробное руководство"
 "url": "/ru/net/text-operations/highlight-text-aspose-pdf-net/"
 "weight": 1
 ---

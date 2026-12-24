@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Узнайте, как проверить соответствие PDF/A-1a с помощью Aspose.PDF для .NET. Это руководство предлагает пошаговые инструкции, примеры кода и советы по интеграции."
-"title": "Как проверить PDF/A-1a с помощью Aspose.PDF для .NET&#58; Подробное руководство"
+"title": "Как проверить PDF/A-1a с помощью Aspose.PDF для .NET: Подробное руководство"
 "url": "/ru/net/pdfa-compliance/validate-pdf-a-1a-aspose-pdf-dotnet/"
 "weight": 1
 ---

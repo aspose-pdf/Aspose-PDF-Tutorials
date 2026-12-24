@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 將 PDF 中的註解有效率地匯出到 XFDF。本逐步指南涵蓋設定、實施和實際應用。"
-"title": "使用 Aspose.PDF for Java&#58; 將 PDF 註解匯出為 XFDF逐步指南"
+"title": "使用 Aspose.PDF for Java: 將 PDF 註解匯出為 XFDF逐步指南"
 "url": "/zh-hant/java/forms-annotations/export-pdf-annotations-aspose-java/"
 "weight": 1
 ---

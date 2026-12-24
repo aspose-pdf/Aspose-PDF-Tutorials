@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a combinar varios archivos PDF en uno solo de forma eficiente con Aspose.PDF para Java. Esta guía abarca la configuración, ejemplos de código y aplicaciones prácticas."
-"title": "Cómo concatenar archivos PDF con Aspose.PDF para Java&#58; guía paso a paso"
+"title": "Cómo concatenar archivos PDF con Aspose.PDF para Java: guía paso a paso"
 "url": "/es/java/document-manipulation/concatenate-pdf-files-aspose-java-tutorial/"
 "weight": 1
 ---

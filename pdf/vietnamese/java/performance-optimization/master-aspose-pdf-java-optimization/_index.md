@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách tối ưu hóa hiệu quả các tệp PDF bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm tích hợp, kỹ thuật tối ưu hóa và lưu các tài liệu đã tối ưu hóa."
-"title": "Tối ưu hóa tệp PDF nhanh chóng với Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Tối ưu hóa tệp PDF nhanh chóng với Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/performance-optimization/master-aspose-pdf-java-optimization/"
 "weight": 1
 ---

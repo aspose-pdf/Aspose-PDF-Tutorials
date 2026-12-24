@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách nhúng liên kết ứng dụng vào tệp PDF của bạn bằng Aspose.PDF cho .NET, tăng cường tương tác của người dùng và khả năng sử dụng tài liệu."
-"title": "Nhúng liên kết ứng dụng vào PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Nhúng liên kết ứng dụng vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/bookmarks-navigation/embed-application-links-aspose-pdf-net/"
 "weight": 1
 ---

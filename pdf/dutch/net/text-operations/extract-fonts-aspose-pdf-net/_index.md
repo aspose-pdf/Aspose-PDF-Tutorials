@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u efficiënt lettertypen uit PDF-documenten kunt extraheren met Aspose.PDF voor .NET. Perfect voor documentcontrole en digitale bewaring."
-"title": "Lettertypen uit PDF's extraheren met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Lettertypen uit PDF's extraheren met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/text-operations/extract-fonts-aspose-pdf-net/"
 "weight": 1
 ---

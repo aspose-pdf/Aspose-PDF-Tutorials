@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Узнайте, как заменить шрифты в документах PDF с помощью Aspose.PDF для Java. Это руководство охватывает настройку, реализацию и практическое применение."
-"title": "Как заменить шрифты в PDF-файлах с помощью Aspose.PDF для Java&#58; Полное руководство"
+"title": "Как заменить шрифты в PDF-файлах с помощью Aspose.PDF для Java: Полное руководство"
 "url": "/ru/java/text-operations/master-font-replacement-aspose-pdf-java/"
 "weight": 1
 ---

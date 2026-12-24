@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Apprenez à maîtriser la manipulation des PDF avec Aspose.PDF pour .NET. Ce guide couvre le chargement, l'enregistrement et le remplacement de texte dans les PDF, idéal pour les développeurs en quête d'efficacité."
-"title": "Guide ultime pour la manipulation de PDF avec Aspose.PDF .NET &#58; Charger, enregistrer et remplacer du texte efficacement"
+"title": "Guide ultime pour la manipulation de PDF avec Aspose.PDF .NET: Charger, enregistrer et remplacer du texte efficacement"
 "url": "/fr/net/document-manipulation/master-pdf-manipulation-aspose-pdf-net/"
 "weight": 1
 ---

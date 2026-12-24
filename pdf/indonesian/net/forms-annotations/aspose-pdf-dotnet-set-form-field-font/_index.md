@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara menyesuaikan font di bidang formulir PDF menggunakan Aspose.PDF untuk .NET dengan panduan terperinci ini."
-"title": "Master Aspose.PDF .NET&#58; Mengatur Font untuk Bidang Formulir PDF dengan Mudah"
+"title": "Master Aspose.PDF .NET: Mengatur Font untuk Bidang Formulir PDF dengan Mudah"
 "url": "/id/net/forms-annotations/aspose-pdf-dotnet-set-form-field-font/"
 "weight": 1
 ---

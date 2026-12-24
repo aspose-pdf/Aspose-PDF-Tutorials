@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Beheers de weergave-instellingen van PDF's met Aspose.PDF voor .NET. Leer vensters centreren, leesrichtingen aanpassen en gebruikersinterface-elementen in uw PDF's beheren."
-"title": "Pas PDF-weergave-instellingen aan met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Pas PDF-weergave-instellingen aan met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/printing-rendering/aspose-pdf-net-customize-display-settings/"
 "weight": 1
 ---

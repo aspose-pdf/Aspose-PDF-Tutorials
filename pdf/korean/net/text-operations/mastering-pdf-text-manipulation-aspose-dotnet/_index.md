@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF에 텍스트를 추가하고 스타일을 지정하는 방법을 알아보세요. 이 가이드에서는 설정, 스타일 지정, 하이퍼링크 및 실제 적용 방법을 다룹니다."
-"title": "Aspose.PDF for .NET을 활용한 PDF 텍스트 조작 마스터하기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 활용한 PDF 텍스트 조작 마스터하기: 종합 가이드"
 "url": "/ko/net/text-operations/mastering-pdf-text-manipulation-aspose-dotnet/"
 "weight": 1
 ---

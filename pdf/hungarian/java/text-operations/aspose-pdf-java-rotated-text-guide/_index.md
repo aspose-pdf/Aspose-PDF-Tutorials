@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tanuld meg, hogyan hozhatsz létre és formázhatsz elforgatott szövegrészeket az Aspose.PDF for Java segítségével. Fokozd PDF-terveidet ezzel az átfogó útmutatóval."
-"title": "Aspose.PDF Java útmutató&#58; Elforgatott szöveg elsajátítása PDF-ekben a továbbfejlesztett dokumentumtervezéshez"
+"title": "Aspose.PDF Java útmutató: Elforgatott szöveg elsajátítása PDF-ekben a továbbfejlesztett dokumentumtervezéshez"
 "url": "/hu/java/text-operations/aspose-pdf-java-rotated-text-guide/"
 "weight": 1
 ---

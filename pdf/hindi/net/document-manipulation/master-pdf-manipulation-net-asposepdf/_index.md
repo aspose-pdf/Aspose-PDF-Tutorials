@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": ".NET के लिए Aspose.PDF के साथ PDF को कुशलतापूर्वक प्रबंधित करना सीखें। इस विस्तृत गाइड के साथ PDF फ़ाइलों को आसानी से जोड़ें, निकालें और विभाजित करें।"
-"title": "Aspose.PDF का उपयोग करके .NET में PDF मैनिपुलेशन में महारत हासिल करें&#58; एक व्यापक गाइड"
+"title": "Aspose.PDF का उपयोग करके .NET में PDF मैनिपुलेशन में महारत हासिल करें: एक व्यापक गाइड"
 "url": "/hi/net/document-manipulation/master-pdf-manipulation-net-asposepdf/"
 "weight": 1
 ---

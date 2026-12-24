@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come convertire i PDF in immagini ed evidenziare il testo utilizzando Aspose.PDF per .NET. Questa guida illustra l'installazione, esempi di codice e le best practice."
-"title": "Converti e annota i PDF con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Converti e annota i PDF con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/conversion-export/convert-annotate-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

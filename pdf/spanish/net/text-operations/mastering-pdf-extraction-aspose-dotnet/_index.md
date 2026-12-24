@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aprenda a extraer texto e imágenes de archivos PDF de forma eficiente con Aspose.PDF para .NET. Siga esta guía paso a paso para optimizar sus flujos de trabajo de procesamiento de documentos."
-"title": "Domine las técnicas de extracción de PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Domine las técnicas de extracción de PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/text-operations/mastering-pdf-extraction-aspose-dotnet/"
 "weight": 1
 ---

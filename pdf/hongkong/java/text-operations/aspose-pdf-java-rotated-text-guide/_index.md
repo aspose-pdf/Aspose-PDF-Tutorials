@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 建立和設定旋轉文字片段的樣式。使用本綜合指南增強您的 PDF 設計。"
-"title": "Aspose.PDF Java 指南&#58;掌握 PDF 中的旋轉文字以增強文件設計"
+"title": "Aspose.PDF Java 指南:掌握 PDF 中的旋轉文字以增強文件設計"
 "url": "/zh-hant/java/text-operations/aspose-pdf-java-rotated-text-guide/"
 "weight": 1
 ---

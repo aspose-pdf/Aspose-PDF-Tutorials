@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara mengekstrak gambar dari dokumen PDF dengan mudah menggunakan Aspose.PDF for .NET dengan panduan pengembang yang komprehensif ini. Tingkatkan alur kerja pemrosesan dokumen Anda hari ini."
-"title": "Cara Mengekstrak Gambar dari PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Pengembang"
+"title": "Cara Mengekstrak Gambar dari PDF Menggunakan Aspose.PDF untuk .NET: Panduan Pengembang"
 "url": "/id/net/images-graphics/extract-images-from-pdf-aspose-net-guide/"
 "weight": 1
 ---

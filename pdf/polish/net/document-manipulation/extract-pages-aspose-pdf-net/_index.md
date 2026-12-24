@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak wydajnie wyodrębniać określone strony z plików PDF w aplikacjach .NET przy użyciu Aspose.PDF. Ten przewodnik obejmuje konfigurację, implementację i praktyczne przypadki użycia."
-"title": "Wyodrębnij strony za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Wyodrębnij strony za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/document-manipulation/extract-pages-aspose-pdf-net/"
 "weight": 1
 ---

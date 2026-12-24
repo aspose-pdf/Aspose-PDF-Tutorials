@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thêm các đoạn văn bản và hình ảnh vào tài liệu PDF theo chương trình với Aspose.PDF cho .NET sử dụng C#. Hướng dẫn này bao gồm tất cả các bước cần thiết từ thiết lập đến triển khai."
-"title": "Aspose.PDF cho .NET&#58; Thêm văn bản và hình ảnh vào PDF bằng C# (Hướng dẫn)"
+"title": "Aspose.PDF cho .NET: Thêm văn bản và hình ảnh vào PDF bằng C# (Hướng dẫn)"
 "url": "/vi/net/document-manipulation/aspose-pdf-add-text-images-csharp/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a actualizar enlaces en archivos PDF mediante programación con Aspose.PDF para .NET. Automatice las actualizaciones de enlaces de forma eficiente con esta guía paso a paso."
-"title": "Cómo actualizar enlaces en archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo actualizar enlaces en archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/document-manipulation/update-links-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách thay đổi kích thước nội dung PDF hiệu quả với Aspose.PDF cho Java. Hướng dẫn này bao gồm tải, thao tác và lưu tài liệu PDF."
-"title": "Cách thay đổi kích thước nội dung PDF trong Java bằng Aspose.PDF&#58; Hướng dẫn từng bước"
+"title": "Cách thay đổi kích thước nội dung PDF trong Java bằng Aspose.PDF: Hướng dẫn từng bước"
 "url": "/vi/java/document-manipulation/mastering-pdf-resizing-java-aspose-pdf-guide/"
 "weight": 1
 ---

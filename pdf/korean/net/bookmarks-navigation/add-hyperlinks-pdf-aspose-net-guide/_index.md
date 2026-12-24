@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF에 하이퍼링크 주석과 자유 텍스트 하이퍼링크를 추가하는 방법을 알아보세요. 클릭 가능한 링크로 문서를 더욱 풍성하게 만들어 보세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에 하이퍼링크를 추가하는 방법&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에 하이퍼링크를 추가하는 방법: 종합 가이드"
 "url": "/ko/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/"
 "weight": 1
 ---

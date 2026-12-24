@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Erfahren Sie, wie Sie mit Aspose.PDF für .NET und C# programmgesteuert Textfragmente und Bilder zu PDF-Dokumenten hinzufügen. Dieses Tutorial behandelt alle notwendigen Schritte von der Einrichtung bis zur Implementierung."
-"title": "Aspose.PDF für .NET&#58; Text und Bilder mit C# zu PDFs hinzufügen (Tutorial)"
+"title": "Aspose.PDF für .NET: Text und Bilder mit C# zu PDFs hinzufügen (Tutorial)"
 "url": "/de/net/document-manipulation/aspose-pdf-add-text-images-csharp/"
 "weight": 1
 ---

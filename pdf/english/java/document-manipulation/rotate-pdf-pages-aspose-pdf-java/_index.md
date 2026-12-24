@@ -1,5 +1,5 @@
 ---
-title: "Rotate PDF Pages to Landscape with Aspose.PDF for Java&#58; A Comprehensive Guide"
+title: "Rotate PDF Pages to Landscape with Aspose.PDF for Java: A Comprehensive Guide"
 description: "Learn how to rotate PDF pages from portrait to landscape using Aspose.PDF for Java. This guide covers installation, code implementation, and real-world applications."
 date: "2025-04-14"
 weight: 1

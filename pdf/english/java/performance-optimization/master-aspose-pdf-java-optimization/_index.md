@@ -1,5 +1,5 @@
 ---
-title: "Optimize PDF Files Quickly with Aspose.PDF for Java&#58; A Comprehensive Guide"
+title: "Optimize PDF Files Quickly with Aspose.PDF for Java: A Comprehensive Guide"
 description: "Learn how to efficiently optimize PDF files using Aspose.PDF for Java. This guide covers integration, optimization techniques, and saving optimized documents."
 date: "2025-04-14"
 weight: 1

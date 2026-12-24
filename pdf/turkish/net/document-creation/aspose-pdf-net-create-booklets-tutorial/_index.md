@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET ile profesyonel PDF kitapçıkları oluşturmayı öğrenin. Bu eğitim kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.PDF for .NET Kullanarak PDF Kitapçıkları Oluşturun&#58; Adım Adım Kılavuz"
+"title": "Aspose.PDF for .NET Kullanarak PDF Kitapçıkları Oluşturun: Adım Adım Kılavuz"
 "url": "/tr/net/document-creation/aspose-pdf-net-create-booklets-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a garantizar que sus documentos PDF cumplan con los estándares de accesibilidad con Aspose.PDF para .NET. Esta guía abarca los pasos de validación, la configuración y las aplicaciones prácticas."
-"title": "Cómo validar archivos PDF según el estándar PDF/UA con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo validar archivos PDF según el estándar PDF/UA con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/advanced-features/validate-pdf-ua-standard-aspose-dotnet/"
 "weight": 1
 ---

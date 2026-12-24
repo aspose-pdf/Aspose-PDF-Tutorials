@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF'yi kullanarak döndürülmüş metin parçalarının nasıl oluşturulacağını ve biçimlendirileceğini öğrenin. Bu kapsamlı kılavuzla PDF tasarımlarınızı geliştirin."
-"title": "Aspose.PDF Java Kılavuzu&#58; Gelişmiş Belge Tasarımı için PDF'lerde Döndürülmüş Metni Yönetin"
+"title": "Aspose.PDF Java Kılavuzu: Gelişmiş Belge Tasarımı için PDF'lerde Döndürülmüş Metni Yönetin"
 "url": "/tr/java/text-operations/aspose-pdf-java-rotated-text-guide/"
 "weight": 1
 ---

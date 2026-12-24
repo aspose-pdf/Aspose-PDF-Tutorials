@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Lär dig hur du skapar dynamiska PDF-sidor och bäddar in grafer med Aspose.PDF för Java. Perfekt för rapportgenerering, datavisualisering och mer."
-"title": "Aspose.PDF Java&#55; Hur man skapar PDF-sidor och grafer programmatiskt"
+"title": "Aspose.PDF Java: Hur man skapar PDF-sidor och grafer programmatiskt"
 "url": "/sv/java/images-graphics/aspose-pdf-java-create-pages-graphs-pdfs/"
 "weight": 1
 ---

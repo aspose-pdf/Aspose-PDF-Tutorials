@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Apprenez à créer des PDF interactifs avec Aspose.PDF pour .NET en ajoutant des actions de survol. Améliorez l'engagement et la compréhension des utilisateurs dans des documents tels que des rapports, des formulaires et des manuels."
-"title": "Création de PDF interactifs avec Aspose.PDF .NET &#58; implémentation d'actions de survol pour un engagement accru"
+"title": "Création de PDF interactifs avec Aspose.PDF .NET: implémentation d'actions de survol pour un engagement accru"
 "url": "/fr/net/forms-annotations/interactive-pdfs-aspose-pdf-net-hover-actions/"
 "weight": 1
 ---

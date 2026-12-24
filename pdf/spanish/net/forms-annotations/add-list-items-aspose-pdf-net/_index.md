@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a agregar elementos de lista a formularios PDF existentes con Aspose.PDF para .NET con instrucciones paso a paso y ejemplos prácticos. Optimice sus flujos de trabajo documentales hoy mismo."
-"title": "Agregar elementos de lista a formularios PDF con Aspose.PDF .NET&#58; una guía completa"
+"title": "Agregar elementos de lista a formularios PDF con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/forms-annotations/add-list-items-aspose-pdf-net/"
 "weight": 1
 ---

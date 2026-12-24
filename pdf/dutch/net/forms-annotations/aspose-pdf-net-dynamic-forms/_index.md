@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u interactieve PDF-formulieren kunt maken en aanpassen met Aspose.PDF voor .NET. Verbeter moeiteloos de functionaliteit en gebruikerservaring."
-"title": "Dynamische PDF-formulieren onder de knie krijgen met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Dynamische PDF-formulieren onder de knie krijgen met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/forms-annotations/aspose-pdf-net-dynamic-forms/"
 "weight": 1
 ---

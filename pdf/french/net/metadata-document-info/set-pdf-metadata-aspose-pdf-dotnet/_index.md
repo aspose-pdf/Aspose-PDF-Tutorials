@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Apprenez à définir efficacement des métadonnées comme l'auteur, le titre et les mots-clés dans vos PDF avec Aspose.PDF pour .NET. Simplifiez votre gestion documentaire grâce à ce guide complet."
-"title": "Définir les métadonnées d'un document PDF à l'aide d'Aspose.PDF pour .NET &#58; Guide du développeur"
+"title": "Définir les métadonnées d'un document PDF à l'aide d'Aspose.PDF pour .NET: Guide du développeur"
 "url": "/fr/net/metadata-document-info/set-pdf-metadata-aspose-pdf-dotnet/"
 "weight": 1
 ---

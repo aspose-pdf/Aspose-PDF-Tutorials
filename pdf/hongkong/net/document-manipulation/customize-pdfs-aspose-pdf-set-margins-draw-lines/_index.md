@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 透過設定頁邊距和繪製線條來自訂 PDF。非常適合希望增強文件格式的開發人員。"
-"title": "如何使用 Aspose.PDF for .NET 自訂 PDF&#58;設定頁邊距並繪製線條"
+"title": "如何使用 Aspose.PDF for .NET 自訂 PDF:設定頁邊距並繪製線條"
 "url": "/zh-hant/net/document-manipulation/customize-pdfs-aspose-pdf-set-margins-draw-lines/"
 "weight": 1
 ---

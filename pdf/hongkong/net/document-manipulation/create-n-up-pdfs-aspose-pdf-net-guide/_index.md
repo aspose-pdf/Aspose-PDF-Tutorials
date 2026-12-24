@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 的 N-Up 功能將多個 PDF 檔案合併為一個。遵循本綜合指南可以簡化您的文件處理。"
-"title": "使用 Aspose.PDF for .NET&#58; 有效率地建立 N-Up PDF逐步指南"
+"title": "使用 Aspose.PDF for .NET: 有效率地建立 N-Up PDF逐步指南"
 "url": "/zh-hant/net/document-manipulation/create-n-up-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 從 PDF 文件中提取頁面屬性。本指南涵蓋設定、程式碼範例和實際應用。"
-"title": "使用 Aspose.PDF for Java 擷取 PDF 頁面屬性&#58;完整指南"
+"title": "使用 Aspose.PDF for Java 擷取 PDF 頁面屬性:完整指南"
 "url": "/zh-hant/java/metadata-document-info/extract-pdf-page-properties-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Erfahren Sie, wie Sie mit Aspose.PDF Java Zoomfaktoren in PDF-Dokumenten festlegen und abrufen. Verbessern Sie die Benutzerfreundlichkeit mit automatisierten Einstellungen für die Dokumentpräsentation."
-"title": "Aspose.PDF Java&#58; So legen Sie PDF-Zoomstufen für eine verbesserte Dokumentpräsentation fest und erhalten sie"
+"title": "Aspose.PDF Java: So legen Sie PDF-Zoomstufen für eine verbesserte Dokumentpräsentation fest und erhalten sie"
 "url": "/de/java/printing-rendering/aspose-pdf-java-set-get-zoom-factor/"
 "weight": 1
 ---

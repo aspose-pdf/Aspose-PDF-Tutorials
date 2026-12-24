@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menambahkan teks, kotak centang, kotak kombo, kotak daftar, dan bidang multi-baris ke PDF menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, contoh kode, dan kiat integrasi."
-"title": "Tambahkan Kolom Formulir ke PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Tambahkan Kolom Formulir ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/forms-annotations/add-pdf-form-fields-aspose-pdf-dotnet/"
 "weight": 1
 ---

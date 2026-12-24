@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 문서의 이미지를 압축하고 최적화하는 방법을 알아보세요. 파일 크기는 줄이면서 품질은 유지합니다. 개발자와 문서 관리자에게 적합합니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 이미지 최적화하기&#58; 포괄적인 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 이미지 최적화하기: 포괄적인 가이드"
 "url": "/ko/net/images-graphics/optimize-pdf-images-aspose-pdf-dotnet/"
 "weight": 1
 ---

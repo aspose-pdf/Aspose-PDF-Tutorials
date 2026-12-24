@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak tworzyć, stylizować i zarządzać tabelami w dokumentach PDF za pomocą Aspose.PDF dla Java. Opanuj tę podstawową umiejętność automatyzacji dokumentów dzięki instrukcjom krok po kroku."
-"title": "Tworzenie i stylizowanie tabel w plikach PDF przy użyciu Aspose.PDF dla Java&#58; Kompleksowy przewodnik"
+"title": "Tworzenie i stylizowanie tabel w plikach PDF przy użyciu Aspose.PDF dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/tables-lists/aspose-pdf-java-create-style-tables/"
 "weight": 1
 ---

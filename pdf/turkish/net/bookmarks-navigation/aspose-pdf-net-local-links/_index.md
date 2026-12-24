@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET kullanarak yerel bağlantılar ekleyerek PDF belgelerinizi nasıl geliştireceğinizi öğrenin. Bu kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": ".NET için Aspose.PDF Kullanarak PDF'lere Yerel Bağlantılar Ekleyin&#58; Bir Geliştiricinin Kılavuzu"
+"title": ".NET için Aspose.PDF Kullanarak PDF'lere Yerel Bağlantılar Ekleyin: Bir Geliştiricinin Kılavuzu"
 "url": "/tr/net/bookmarks-navigation/aspose-pdf-net-local-links/"
 "weight": 1
 ---

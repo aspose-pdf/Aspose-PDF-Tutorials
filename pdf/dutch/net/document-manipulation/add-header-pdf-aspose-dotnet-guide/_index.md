@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u naadloos kopteksten, inclusief tekst en afbeeldingen, aan uw PDF-documenten kunt toevoegen met Aspose.PDF voor .NET. Perfect voor het verbeteren van de huisstijl van uw document."
-"title": "Hoe u kopteksten aan PDF's toevoegt met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u kopteksten aan PDF's toevoegt met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/document-manipulation/add-header-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

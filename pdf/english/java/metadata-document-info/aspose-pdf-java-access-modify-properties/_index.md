@@ -1,5 +1,5 @@
 ---
-title: "How to Access and Modify PDF Properties with Aspose.PDF for Java&#58; A Comprehensive Guide"
+title: "How to Access and Modify PDF Properties with Aspose.PDF for Java: A Comprehensive Guide"
 description: "Learn how to access and modify PDF properties using Aspose.PDF for Java. This guide covers document metadata, window settings, reading order, and more."
 date: "2025-04-14"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Master Custom Tab Stops in PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Master Custom Tab Stops in PDFs Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to master custom tab stops in PDF documents using Aspose.PDF for .NET, enhancing your document formatting and presentation skills."
 date: "2025-04-11"
 weight: 1

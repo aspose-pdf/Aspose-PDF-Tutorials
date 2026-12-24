@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Làm chủ chuyển đổi PDF sang HTML bằng Aspose.PDF cho .NET. Tăng cường khả năng truy cập và tương tác của tài liệu với các tùy chọn có thể tùy chỉnh."
-"title": "Chuyển đổi PDF sang HTML với Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi PDF sang HTML với Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/conversion-export/aspose-pdf-net-pdf-to-html-conversion/"
 "weight": 1
 ---

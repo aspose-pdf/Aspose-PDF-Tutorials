@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak wyodrębnić właściwości strony, takie jak wymiary i wymiary pól, z plików PDF za pomocą Aspose.PDF dla platformy .NET. Ulepsz swoje przepływy pracy przetwarzania dokumentów dzięki temu kompleksowemu przewodnikowi."
-"title": "Jak wyodrębnić właściwości strony PDF za pomocą Aspose.PDF .NET&#58; Przewodnik krok po kroku"
+"title": "Jak wyodrębnić właściwości strony PDF za pomocą Aspose.PDF .NET: Przewodnik krok po kroku"
 "url": "/pl/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET kullanarak bir PDF'den metin açıklamalarının nasıl dışa aktarılacağını öğrenin. Bu kapsamlı kılavuz, C# kod parçacıkları, kurulum talimatları ve en iyi uygulamaları içerir."
-"title": ".NET için Aspose.PDF Kullanarak PDF Açıklamalarını Dışa Aktarma&#58; Bir Geliştiricinin Kılavuzu"
+"title": ".NET için Aspose.PDF Kullanarak PDF Açıklamalarını Dışa Aktarma: Bir Geliştiricinin Kılavuzu"
 "url": "/tr/net/forms-annotations/export-pdf-annotations-aspose-dotnet-guide/"
 "weight": 1
 ---

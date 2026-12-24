@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak efektywnie wyodrębniać osadzone pliki z portfolio PDF przy użyciu Aspose.PDF dla platformy .NET, usprawniając swój przepływ pracy i oszczędzając czas."
-"title": "Wyodrębnij pliki z portfolio PDF za pomocą Aspose.PDF dla .NET&#58; Kompletny przewodnik"
+"title": "Wyodrębnij pliki z portfolio PDF za pomocą Aspose.PDF dla .NET: Kompletny przewodnik"
 "url": "/pl/net/attachments-embedded-files/extract-files-aspose-pdf-net/"
 "weight": 1
 ---

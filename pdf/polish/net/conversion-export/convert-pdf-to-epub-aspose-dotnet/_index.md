@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak konwertować pliki PDF do formatu EPUB za pomocą Aspose.PDF dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby ulepszyć publikowanie cyfrowe i dostępność treści."
-"title": "Jak przekonwertować PDF do EPUB za pomocą Aspose.PDF dla .NET&#58; Podręcznik programisty"
+"title": "Jak przekonwertować PDF do EPUB za pomocą Aspose.PDF dla .NET: Podręcznik programisty"
 "url": "/pl/net/conversion-export/convert-pdf-to-epub-aspose-dotnet/"
 "weight": 1
 ---

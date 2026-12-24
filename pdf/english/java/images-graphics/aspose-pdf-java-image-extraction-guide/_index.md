@@ -1,5 +1,5 @@
 ---
-title: "Master Image Extraction from PDFs Using Aspose.PDF Java&#58; A Comprehensive Guide"
+title: "Master Image Extraction from PDFs Using Aspose.PDF Java: A Comprehensive Guide"
 description: "Learn how to automate image extraction from PDF documents with ease using Aspose.PDF for Java. This guide covers everything from setup to advanced techniques."
 date: "2025-04-14"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come evidenziare in modo efficiente il testo nei documenti PDF utilizzando Aspose.PDF .NET, con istruzioni dettagliate ed esempi di codice."
-"title": "Come evidenziare il testo nei PDF utilizzando Aspose.PDF .NET&#58; una guida completa"
+"title": "Come evidenziare il testo nei PDF utilizzando Aspose.PDF .NET: una guida completa"
 "url": "/it/net/text-operations/highlight-text-aspose-pdf-net/"
 "weight": 1
 ---

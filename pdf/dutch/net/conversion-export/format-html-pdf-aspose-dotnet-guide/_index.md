@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u eenvoudig HTML-inhoud in PDF's kunt opmaken met Aspose.PDF voor .NET met deze uitgebreide handleiding. Perfect voor ontwikkelaars die op zoek zijn naar een gestroomlijnd conversieproces."
-"title": "HTML naar PDF opmaken met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "HTML naar PDF opmaken met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/conversion-export/format-html-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

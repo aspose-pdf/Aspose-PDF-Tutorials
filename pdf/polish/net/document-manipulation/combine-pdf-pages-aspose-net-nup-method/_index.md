@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak efektywnie łączyć strony PDF za pomocą metody N-Up z Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Skuteczne łączenie stron PDF za pomocą Aspose.PDF dla .NET&#58; Przewodnik po metodzie N-Up"
+"title": "Skuteczne łączenie stron PDF za pomocą Aspose.PDF dla .NET: Przewodnik po metodzie N-Up"
 "url": "/pl/net/document-manipulation/combine-pdf-pages-aspose-net-nup-method/"
 "weight": 1
 ---

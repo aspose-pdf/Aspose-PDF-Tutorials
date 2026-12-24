@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 計算 PDF 檔案中的浮水印。本綜合指南涵蓋設定、程式碼範例和最佳實務。"
-"title": "使用 Aspose.PDF for .NET&#58; 計算 PDF 中的浮水印逐步指南"
+"title": "使用 Aspose.PDF for .NET: 計算 PDF 中的浮水印逐步指南"
 "url": "/zh-hant/net/watermarks-backgrounds/count-watermarks-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

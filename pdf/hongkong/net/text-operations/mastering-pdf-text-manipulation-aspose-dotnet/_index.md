@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 在 PDF 中新增和設定文字樣式。本指南涵蓋設定、樣式、超連結和實際應用。"
-"title": "使用 Aspose.PDF for .NET 掌握 PDF 文字操作&#58;綜合指南"
+"title": "使用 Aspose.PDF for .NET 掌握 PDF 文字操作:綜合指南"
 "url": "/zh-hant/net/text-operations/mastering-pdf-text-manipulation-aspose-dotnet/"
 "weight": 1
 ---

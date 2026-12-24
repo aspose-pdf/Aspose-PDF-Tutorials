@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET ile C# kullanarak PDF belgelerine metin parçaları ve resimlerin programatik olarak nasıl ekleneceğini öğrenin. Bu eğitim, kurulumdan uygulamaya kadar gerekli tüm adımları kapsar."
-"title": ".NET için Aspose.PDF&#58; C# kullanarak PDF'lere Metin ve Görüntüler Ekleyin (Eğitim)"
+"title": ".NET için Aspose.PDF: C# kullanarak PDF'lere Metin ve Görüntüler Ekleyin (Eğitim)"
 "url": "/tr/net/document-manipulation/aspose-pdf-add-text-images-csharp/"
 "weight": 1
 ---

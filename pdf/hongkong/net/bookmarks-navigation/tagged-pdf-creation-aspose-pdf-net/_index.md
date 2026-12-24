@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 建立結構化且可存取的標籤的 PDF 文件。本指南涵蓋了創建各種結構元素以增強可訪問性。"
-"title": "如何使用 Aspose.PDF for .NET&#58; 建立標籤的 PDF增強可訪問性"
+"title": "如何使用 Aspose.PDF for .NET: 建立標籤的 PDF增強可訪問性"
 "url": "/zh-hant/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/"
 "weight": 1
 ---

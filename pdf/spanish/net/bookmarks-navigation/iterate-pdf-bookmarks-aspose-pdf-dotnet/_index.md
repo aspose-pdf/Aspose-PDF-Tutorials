@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a iterar entre marcadores PDF con Aspose.PDF para .NET. Mejore la gestión de documentos con esta guía paso a paso."
-"title": "Iterar marcadores PDF en .NET con Aspose.PDF&#58; una guía completa"
+"title": "Iterar marcadores PDF en .NET con Aspose.PDF: una guía completa"
 "url": "/es/net/bookmarks-navigation/iterate-pdf-bookmarks-aspose-pdf-dotnet/"
 "weight": 1
 ---

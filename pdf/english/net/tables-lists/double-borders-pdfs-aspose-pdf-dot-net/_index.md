@@ -1,5 +1,5 @@
 ---
-title: "Implement Double Borders in PDF Tables using Aspose.PDF for .NET&#58; A Complete Guide"
+title: "Implement Double Borders in PDF Tables using Aspose.PDF for .NET: A Complete Guide"
 description: "Learn how to enhance your PDF documents with double borders in tables using Aspose.PDF for .NET. Follow this comprehensive guide to improve readability and professionalism."
 date: "2025-04-11"
 weight: 1

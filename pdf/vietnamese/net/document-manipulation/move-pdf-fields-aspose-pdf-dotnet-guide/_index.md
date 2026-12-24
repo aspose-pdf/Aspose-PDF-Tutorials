@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách di chuyển và định vị lại các trường biểu mẫu PDF một cách dễ dàng với Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, hướng dẫn từng bước và mẹo khắc phục sự cố."
-"title": "Di chuyển các trường biểu mẫu PDF trong .NET bằng Aspose.PDF&#58; Hướng dẫn từng bước"
+"title": "Di chuyển các trường biểu mẫu PDF trong .NET bằng Aspose.PDF: Hướng dẫn từng bước"
 "url": "/vi/net/document-manipulation/move-pdf-fields-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Học cách tạo PDF chuyên nghiệp với bảng và hình ảnh bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm mọi thứ từ thiết lập cơ bản đến các tính năng nâng cao."
-"title": "Tạo PDF trong .NET bằng Aspose&#58; Thêm bảng và hình ảnh dễ dàng"
+"title": "Tạo PDF trong .NET bằng Aspose: Thêm bảng và hình ảnh dễ dàng"
 "url": "/vi/net/tables-lists/create-pdfs-net-aspose-tables-images/"
 "weight": 1
 ---

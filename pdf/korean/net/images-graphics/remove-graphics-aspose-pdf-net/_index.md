@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 PDF에서 그래픽을 효율적으로 제거하는 방법을 알아보세요. 이 단계별 가이드를 따라 문서를 정리하고 파일 크기를 최적화하세요."
-"title": "Aspose.PDF .NET을 사용하여 PDF에서 그래픽을 제거하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.PDF .NET을 사용하여 PDF에서 그래픽을 제거하는 방법: 완벽한 가이드"
 "url": "/ko/net/images-graphics/remove-graphics-aspose-pdf-net/"
 "weight": 1
 ---

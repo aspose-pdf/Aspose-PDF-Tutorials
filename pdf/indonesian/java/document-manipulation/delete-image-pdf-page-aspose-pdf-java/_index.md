@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara menghapus gambar tertentu dari halaman PDF secara efisien menggunakan Aspose.PDF untuk Java. Panduan langkah demi langkah ini mencakup penyiapan, penerapan, dan praktik terbaik."
-"title": "Cara Menghapus Gambar Tertentu dari Halaman PDF Menggunakan Aspose.PDF untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menghapus Gambar Tertentu dari Halaman PDF Menggunakan Aspose.PDF untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/document-manipulation/delete-image-pdf-page-aspose-pdf-java/"
 "weight": 1
 ---

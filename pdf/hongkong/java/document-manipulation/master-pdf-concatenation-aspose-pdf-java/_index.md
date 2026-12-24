@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "學習使用 Aspose.PDF for Java 高效連接 PDF 檔案。本指南涵蓋設定、程式碼實作和實際應用。"
-"title": "使用 Aspose.PDF Java&#58; 實現高效率的 PDF 連線綜合指南"
+"title": "使用 Aspose.PDF Java: 實現高效率的 PDF 連線綜合指南"
 "url": "/zh-hant/java/document-manipulation/master-pdf-concatenation-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET kullanarak PDF dosyalarını DOC ve DOCX formatlarına sorunsuz bir şekilde nasıl dönüştüreceğinizi öğrenin. Adım adım kılavuzumuzla gelişmiş dönüştürme tekniklerinde ustalaşın."
-"title": "Aspose.PDF .NET&#58;i Kullanarak PDF'yi Word'e Dönüştürme Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF .NET:i Kullanarak PDF'yi Word'e Dönüştürme Kapsamlı Bir Kılavuz"
 "url": "/tr/net/conversion-export/convert-pdf-word-aspose-net/"
 "weight": 1
 ---

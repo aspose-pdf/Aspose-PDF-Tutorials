@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 권한을 설정하고 관리하고 안전한 문서 공유를 보장하는 방법을 알아보세요. 효율적인 구현을 위한 단계별 가이드를 따라해 보세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 권한을 설정하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 권한을 설정하는 방법: 포괄적인 가이드"
 "url": "/ko/net/security-permissions/set-pdf-privileges-aspose-pdf-dotnet/"
 "weight": 1
 ---

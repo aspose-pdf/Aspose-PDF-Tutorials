@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": ".NET için Aspose.PDF kullanarak erişilebilir etiketli PDF belgelerinin nasıl oluşturulacağını öğrenin. Bu eğitim, belge erişilebilirliğini artırmak için başlıkları ayarlamayı, üstbilgiler eklemeyi ve metin blokları oluşturmayı kapsar."
-"title": ".NET için Aspose.PDF ile Erişilebilir Etiketli PDF'ler Oluşturma&#58; Başlıklar ve Metin Blokları Konusunda Uzmanlaşma"
+"title": ".NET için Aspose.PDF ile Erişilebilir Etiketli PDF'ler Oluşturma: Başlıklar ve Metin Blokları Konusunda Uzmanlaşma"
 "url": "/tr/net/bookmarks-navigation/aspose-pdf-net-create-tagged-pdfs/"
 "weight": 1
 ---

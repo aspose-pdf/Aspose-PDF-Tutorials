@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Lär dig hur du verifierar digitala signaturer i PDF-filer med Aspose.PDF för .NET. Säkerställ dokumentintegritet och äkthet med vår steg-för-steg-guide."
-"title": "Behärska Aspose.PDF .NET&#56; Hur man verifierar digitala signaturer i PDF-filer"
+"title": "Behärska Aspose.PDF .NET: Hur man verifierar digitala signaturer i PDF-filer"
 "url": "/sv/net/digital-signatures/aspose-pdf-net-verify-digital-signature/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Add JavaScript to PDF Buttons Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Add JavaScript to PDF Buttons Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to enhance your PDF documents by adding interactive JavaScript to push button fields using Aspose.PDF for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-04-12"
 weight: 1

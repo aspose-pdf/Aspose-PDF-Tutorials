@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak PDF belgelerinize fontları nasıl yerleştireceğinizi öğrenin. Bu kapsamlı eğitimle platformlar arasında tutarlı tipografi sağlayın."
-"title": "Aspose.PDF for .NET Kullanarak PDF'lere Fontları Gömme&#58; Adım Adım Kılavuz"
+"title": "Aspose.PDF for .NET Kullanarak PDF'lere Fontları Gömme: Adım Adım Kılavuz"
 "url": "/tr/net/text-operations/embed-fonts-aspose-pdf-net-guide/"
 "weight": 1
 ---

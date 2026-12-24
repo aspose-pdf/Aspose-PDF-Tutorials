@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come creare documenti PDF professionali con layout precisi utilizzando Aspose.PDF per .NET. Scopri l'impostazione di pagina, i riquadri mobili e le intestazioni numerate."
-"title": "Crea PDF professionali con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Crea PDF professionali con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/document-creation/create-professional-pdf-aspose-dotnet/"
 "weight": 1
 ---

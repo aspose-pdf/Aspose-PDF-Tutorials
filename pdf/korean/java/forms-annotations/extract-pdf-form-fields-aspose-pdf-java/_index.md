@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF에서 양식 필드를 추출하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.PDF for Java를 사용하여 PDF 양식 필드를 추출하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF 양식 필드를 추출하는 방법: 포괄적인 가이드"
 "url": "/ko/java/forms-annotations/extract-pdf-form-fields-aspose-pdf-java/"
 "weight": 1
 ---

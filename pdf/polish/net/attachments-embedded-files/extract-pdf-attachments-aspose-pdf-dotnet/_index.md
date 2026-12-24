@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak bez wysiłku wyodrębniać załączniki z plików PDF za pomocą Aspose.PDF dla .NET. Ten kompleksowy przewodnik obejmuje konfigurację, implementację kodu i praktyczne zastosowania."
-"title": "Jak wyodrębnić załączniki PDF za pomocą Aspose.PDF dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak wyodrębnić załączniki PDF za pomocą Aspose.PDF dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/attachments-embedded-files/extract-pdf-attachments-aspose-pdf-dotnet/"
 "weight": 1
 ---

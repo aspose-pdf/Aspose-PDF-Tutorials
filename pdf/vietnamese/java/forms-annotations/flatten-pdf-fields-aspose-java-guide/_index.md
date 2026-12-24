@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách làm phẳng tất cả các trường trong tài liệu PDF bằng Aspose.PDF cho Java, khiến chúng không thể chỉnh sửa và an toàn. Hoàn hảo để nâng cao kỹ năng xử lý PDF Java của bạn."
-"title": "Làm phẳng các trường PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Làm phẳng các trường PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/forms-annotations/flatten-pdf-fields-aspose-java-guide/"
 "weight": 1
 ---

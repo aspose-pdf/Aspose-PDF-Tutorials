@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Impara a estrarre testo in modo efficiente dai PDF utilizzando Aspose.PDF per .NET, gestendo anche layout complessi. Questa guida illustra i processi di caricamento, analisi e ottimizzazione dell'estrazione."
-"title": "Padroneggia l'estrazione di testo PDF con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Padroneggia l'estrazione di testo PDF con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/text-operations/mastering-pdf-extraction-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Resize PDF Content in Java Using Aspose.PDF&#58; A Step-by-Step Guide"
+title: "How to Resize PDF Content in Java Using Aspose.PDF: A Step-by-Step Guide"
 description: "Learn how to resize PDF content efficiently with Aspose.PDF for Java. This guide covers loading, manipulating, and saving PDF documents."
 date: "2025-04-14"
 weight: 1

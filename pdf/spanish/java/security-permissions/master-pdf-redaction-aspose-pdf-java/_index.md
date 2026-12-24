@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a redactar información confidencial en archivos PDF con Aspose.PDF para Java. Esta guía explica los pasos detallados, las prácticas recomendadas y los consejos de rendimiento."
-"title": "Domine la redacción de PDF con Aspose.PDF en Java&#58; una guía completa sobre seguridad y permisos"
+"title": "Domine la redacción de PDF con Aspose.PDF en Java: una guía completa sobre seguridad y permisos"
 "url": "/es/java/security-permissions/master-pdf-redaction-aspose-pdf-java/"
 "weight": 1
 ---

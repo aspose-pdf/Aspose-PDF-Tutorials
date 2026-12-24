@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come recuperare e modificare in modo efficiente il conteggio delle pagine PDF utilizzando Aspose.PDF per .NET. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Padroneggia la manipolazione del conteggio delle pagine PDF con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Padroneggia la manipolazione del conteggio delle pagine PDF con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/document-manipulation/mastering-pdf-manipulation-aspose-pdf-net/"
 "weight": 1
 ---

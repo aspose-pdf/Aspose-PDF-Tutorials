@@ -1,5 +1,5 @@
 ---
-title: "How to Highlight Text in PDFs Using Aspose.PDF .NET&#58; A Comprehensive Guide"
+title: "How to Highlight Text in PDFs Using Aspose.PDF .NET: A Comprehensive Guide"
 description: "Learn how to efficiently highlight text in PDF documents using Aspose.PDF .NET, with step-by-step instructions and code examples."
 date: "2025-04-11"
 weight: 1

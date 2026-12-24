@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 開啟和搜尋 PDF 文件。本指南涵蓋設定、在特定頁面中搜尋文字以及實際應用程式。"
-"title": "掌握 Aspose.PDF for .NET&#58;有效率開啟和搜尋 PDF 文檔"
+"title": "掌握 Aspose.PDF for .NET:有效率開啟和搜尋 PDF 文檔"
 "url": "/zh-hant/net/text-operations/aspose-pdf-net-open-search-pdfs/"
 "weight": 1
 ---

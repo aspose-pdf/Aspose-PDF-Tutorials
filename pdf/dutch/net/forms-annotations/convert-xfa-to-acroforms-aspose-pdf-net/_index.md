@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u dynamische XFA-formulieren kunt converteren naar standaard AcroForms met Aspose.PDF voor .NET. Deze stapsgewijze handleiding behandelt de installatie, het conversieproces en tips voor probleemoplossing."
-"title": "Converteer XFA-formulieren naar AcroForms met Aspose.PDF voor .NET&#58; een complete handleiding"
+"title": "Converteer XFA-formulieren naar AcroForms met Aspose.PDF voor .NET: een complete handleiding"
 "url": "/nl/net/forms-annotations/convert-xfa-to-acroforms-aspose-pdf-net/"
 "weight": 1
 ---

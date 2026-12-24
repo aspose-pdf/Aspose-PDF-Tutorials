@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 從 PDF 文件中高效提取特定文字片段。本指南涵蓋設定、使用和實際應用。"
-"title": "如何使用 Aspose.PDF for Java 擷取 PDF 文字片段&#58;綜合指南"
+"title": "如何使用 Aspose.PDF for Java 擷取 PDF 文字片段:綜合指南"
 "url": "/zh-hant/java/text-operations/extract-pdf-text-fragments-aspose-java/"
 "weight": 1
 ---

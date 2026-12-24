@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 주석을 프로그래밍 방식으로 업데이트하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 성능 향상 팁을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 주석 업데이트하기&#58; 포괄적인 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 주석 업데이트하기: 포괄적인 가이드"
 "url": "/ko/net/forms-annotations/update-pdf-annotations-aspose-pdf-dotnet/"
 "weight": 1
 ---

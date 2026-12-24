@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Học cách tự động đọc, thêm, sửa đổi và xóa các trường trong PDF bằng Aspose.PDF cho .NET. Hoàn hảo cho các nhà phát triển muốn hợp lý hóa quy trình làm việc của tài liệu."
-"title": "Làm chủ thao tác trường PDF với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện dành cho nhà phát triển"
+"title": "Làm chủ thao tác trường PDF với Aspose.PDF cho .NET: Hướng dẫn toàn diện dành cho nhà phát triển"
 "url": "/vi/net/forms-annotations/aspose-pdf-net-mastering-field-manipulation-guide/"
 "weight": 1
 ---

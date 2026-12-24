@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF kullanarak PDF belge ayrıcalıklarının nasıl ayarlanacağını öğrenin. Bu kılavuz, izinleri ayarlamayı, dosyaları şifrelemeyi ve güvenli belge paylaşımı için en iyi uygulamaları kapsar."
-"title": "Aspose.PDF Java&#58; Kullanarak PDF Ayrıcalıkları Nasıl Ayarlanır Belge Yönetimi İçin Güvenli Bir Kılavuz"
+"title": "Aspose.PDF Java: Kullanarak PDF Ayrıcalıkları Nasıl Ayarlanır Belge Yönetimi İçin Güvenli Bir Kılavuz"
 "url": "/tr/java/security-permissions/set-pdf-privileges-aspose-pdf-java-guide/"
 "weight": 1
 ---

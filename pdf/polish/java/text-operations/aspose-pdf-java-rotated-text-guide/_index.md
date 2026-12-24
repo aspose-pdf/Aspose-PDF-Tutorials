@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak tworzyć i stylizować obrócone fragmenty tekstu za pomocą Aspose.PDF dla Java. Ulepsz swoje projekty PDF dzięki temu kompleksowemu przewodnikowi."
-"title": "Aspose.PDF Java Guide&#58; Opanuj obracany tekst w plikach PDF, aby ulepszyć projektowanie dokumentów"
+"title": "Aspose.PDF Java Guide: Opanuj obracany tekst w plikach PDF, aby ulepszyć projektowanie dokumentów"
 "url": "/pl/java/text-operations/aspose-pdf-java-rotated-text-guide/"
 "weight": 1
 ---

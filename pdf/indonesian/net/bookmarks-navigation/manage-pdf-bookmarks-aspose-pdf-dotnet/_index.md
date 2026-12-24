@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara mengotomatiskan ekstraksi dan pengelolaan bookmark PDF menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, membaca detail bookmark, dan aplikasi praktis."
-"title": "Kelola Bookmark PDF dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Kelola Bookmark PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-dotnet/"
 "weight": 1
 ---

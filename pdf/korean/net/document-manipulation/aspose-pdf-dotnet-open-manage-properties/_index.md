@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 문서 속성을 열고, 가져오고, 표시하는 방법을 알아보세요. 다양한 애플리케이션에서 PDF 보기 환경을 개선해 보세요."
-"title": "PDF 관리 마스터하기&#58; Aspose.PDF for .NET으로 문서 속성 열기 및 관리"
+"title": "PDF 관리 마스터하기: Aspose.PDF for .NET으로 문서 속성 열기 및 관리"
 "url": "/ko/net/document-manipulation/aspose-pdf-dotnet-open-manage-properties/"
 "weight": 1
 ---

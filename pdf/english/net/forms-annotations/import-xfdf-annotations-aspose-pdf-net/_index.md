@@ -1,5 +1,5 @@
 ---
-title: "Import XFDF Annotations into PDFs with Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Import XFDF Annotations into PDFs with Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to import annotations from an XFDF file into a PDF using Aspose.PDF for .NET, streamlining your workflow with ease."
 date: "2025-04-12"
 weight: 1

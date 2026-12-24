@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u verschillende kopteksten op elke pagina van een PDF-document kunt toevoegen en aanpassen met Aspose.PDF voor .NET met deze gedetailleerde C#-zelfstudie."
-"title": "Hoe u verschillende kopteksten toevoegt aan een PDF met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u verschillende kopteksten toevoegt aan een PDF met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/document-manipulation/add-different-headers-aspose-pdf-net/"
 "weight": 1
 ---

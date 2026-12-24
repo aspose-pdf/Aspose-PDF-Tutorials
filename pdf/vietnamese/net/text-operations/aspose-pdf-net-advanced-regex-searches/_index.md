@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thực hiện tìm kiếm regex nâng cao trong tài liệu PDF bằng Aspose.PDF cho .NET, bao gồm tìm kiếm chính xác, không phân biệt chữ hoa chữ thường và trích xuất siêu liên kết."
-"title": "Tìm kiếm Regex nâng cao trong PDF với Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Tìm kiếm Regex nâng cao trong PDF với Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/text-operations/aspose-pdf-net-advanced-regex-searches/"
 "weight": 1
 ---

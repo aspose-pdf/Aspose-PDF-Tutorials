@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách tạo tài liệu PDF động, giàu toán học bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến nhúng tập lệnh LaTeX."
-"title": "Tạo PDF hỗ trợ LaTeX bằng Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Tạo PDF hỗ trợ LaTeX bằng Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/document-creation/generate-latex-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

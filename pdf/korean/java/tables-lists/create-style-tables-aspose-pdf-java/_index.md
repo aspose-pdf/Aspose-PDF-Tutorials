@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF에서 표를 손쉽게 만들고 스타일을 지정하는 방법을 알아보세요. 이 가이드에서는 설정, 세로 줄바꿈, 머리글 스타일 지정 등에 대해 다룹니다."
-"title": "Aspose.PDF for Java를 사용하여 PDF 테이블 만들기 및 스타일링하기&#58; 종합 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF 테이블 만들기 및 스타일링하기: 종합 가이드"
 "url": "/ko/java/tables-lists/create-style-tables-aspose-pdf-java/"
 "weight": 1
 ---

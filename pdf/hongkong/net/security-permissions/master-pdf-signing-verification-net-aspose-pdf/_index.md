@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "了解如何使用 Aspose.PDF 在 .NET 中為 PDF 實現安全數位簽章和驗證。掌握簽署、驗證和最佳化文件工作流程。"
-"title": "使用 Aspose.PDF&#58; 在 .NET 中掌握 PDF 簽名和驗證綜合指南"
+"title": "使用 Aspose.PDF: 在 .NET 中掌握 PDF 簽名和驗證綜合指南"
 "url": "/zh-hant/net/security-permissions/master-pdf-signing-verification-net-aspose-pdf/"
 "weight": 1
 ---

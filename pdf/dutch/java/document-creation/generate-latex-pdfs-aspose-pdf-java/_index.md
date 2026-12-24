@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe je dynamische, wiskundig rijke PDF-documenten maakt met Aspose.PDF voor Java. Deze handleiding behandelt alles van installatie tot het insluiten van LaTeX-scripts."
-"title": "Genereer LaTeX-aangedreven PDF's met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "Genereer LaTeX-aangedreven PDF's met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/document-creation/generate-latex-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

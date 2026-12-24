@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u de zoomfactor van PDF-documenten kunt ophalen en bewerken met Aspose.PDF voor .NET. Deze handleiding biedt stapsgewijze instructies, codevoorbeelden en best practices."
-"title": "Zoomfactor ophalen in PDF's met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Zoomfactor ophalen in PDF's met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/printing-rendering/retrieve-zoom-factor-aspose-pdf-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF .NET 優化 PDF 文檔，以提高 Web 效能並加快載入時間。透過簡化的 PDF 檔案增強用戶參與度。"
-"title": "使用 Aspose.PDF .NET&#58; 優化 PDF 的 Web 效能逐步指南"
+"title": "使用 Aspose.PDF .NET: 優化 PDF 的 Web 效能逐步指南"
 "url": "/zh-hant/net/performance-optimization/optimize-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

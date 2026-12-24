@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF .NET을 사용하여 인쇄 작업 상태를 확인하고 가장 기능을 사용하여 보안 인쇄를 실행하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Master Aspose.PDF .NET&#58; 인쇄 작업 상태 확인 및 보안 인쇄를 위한 가장 사용"
+"title": "Master Aspose.PDF .NET: 인쇄 작업 상태 확인 및 보안 인쇄를 위한 가장 사용"
 "url": "/ko/net/printing-rendering/aspose-pdf-net-check-print-job-status-impersonation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a transformar sus documentos PDF estándar en folletos profesionales utilizando Aspose.PDF .NET con esta guía paso a paso."
-"title": "Cómo crear un folleto PDF con Aspose.PDF .NET&#58; una guía completa"
+"title": "Cómo crear un folleto PDF con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/"
 "weight": 1
 ---

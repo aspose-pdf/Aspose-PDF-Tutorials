@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak dodawać tekst z cieniowaniem gradientowym do plików PDF za pomocą Aspose.PDF dla .NET. Postępuj zgodnie z tym przewodnikiem, aby poprawić estetykę i czytelność dokumentu."
-"title": "Dodaj tekst z cieniowaniem gradientowym w Aspose.PDF dla .NET&#58; Przewodnik krok po kroku"
+"title": "Dodaj tekst z cieniowaniem gradientowym w Aspose.PDF dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/images-graphics/add-text-gradient-shading-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "강력한 PDF 조작 라이브러리인 Aspose.PDF for .NET을 사용하여 PDF 양식 데이터를 구조화된 XML로 효율적으로 내보내는 방법을 알아보세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 데이터를 XML로 내보내기&#58; 단계별 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 데이터를 XML로 내보내기: 단계별 가이드"
 "url": "/ko/net/conversion-export/export-pdf-data-to-xml-aspose-dotnet-guide/"
 "weight": 1
 ---

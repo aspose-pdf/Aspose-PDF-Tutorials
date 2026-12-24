@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 파일에 텍스트 머리글을 원활하게 추가하는 방법을 알아보고, 문서의 가독성과 구성을 향상시켜 보세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에 헤더를 추가하는 방법&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에 헤더를 추가하는 방법: 종합 가이드"
 "url": "/ko/net/document-manipulation/add-headers-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

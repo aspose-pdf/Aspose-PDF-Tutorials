@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a configurar una licencia Aspose.PDF utilizando un flujo para sus aplicaciones Java, garantizando una gestión e integración perfecta de PDF."
-"title": "Cómo configurar una licencia Aspose.PDF mediante un flujo de datos en Java&#58; una guía completa"
+"title": "Cómo configurar una licencia Aspose.PDF mediante un flujo de datos en Java: una guía completa"
 "url": "/es/java/getting-started/aspose-pdf-license-setup-java-stream/"
 "weight": 1
 ---

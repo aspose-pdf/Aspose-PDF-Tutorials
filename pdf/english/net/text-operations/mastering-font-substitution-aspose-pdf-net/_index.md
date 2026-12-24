@@ -1,5 +1,5 @@
 ---
-title: "Master Font Substitution in PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Master Font Substitution in PDFs Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn to seamlessly handle font substitutions in PDF documents with Aspose.PDF for .NET. This tutorial provides step-by-step guidance on setting up and implementing effective solutions."
 date: "2025-04-11"
 weight: 1

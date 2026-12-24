@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Naučte se, jak efektivně extrahovat text z PDF souborů pomocí Aspose.PDF pro .NET. Tato komplexní příručka se zabývá nastavením, implementací a integrací funkcí pro extrakci textu."
-"title": "Extrakce textu z hlavních PDF souborů pomocí Aspose.PDF pro .NET&#58; Průvodce vývojáře"
+"title": "Extrakce textu z hlavních PDF souborů pomocí Aspose.PDF pro .NET: Průvodce vývojáře"
 "url": "/cs/net/text-operations/aspose-pdf-net-text-extraction-guide/"
 "weight": 1
 ---

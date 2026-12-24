@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Découvrez comment automatiser l'extraction de données à partir de formulaires PDF avec Aspose.PDF pour .NET. Ce guide explique comment extraire efficacement les valeurs des champs et récupérer les URL des boutons d'envoi."
-"title": "Automatiser les formulaires PDF avec Aspose.PDF pour .NET &#58; Guide d'extraction des champs et des URL"
+"title": "Automatiser les formulaires PDF avec Aspose.PDF pour .NET: Guide d'extraction des champs et des URL"
 "url": "/fr/net/forms-annotations/automate-pdf-forms-aspose-net-extract-urls-fields/"
 "weight": 1
 ---

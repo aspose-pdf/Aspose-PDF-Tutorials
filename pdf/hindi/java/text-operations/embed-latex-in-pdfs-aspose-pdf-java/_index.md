@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "जानें कि Aspose.PDF for Java के साथ अपने PDF दस्तावेज़ों में जटिल गणितीय संकेतन को कैसे सहजता से एकीकृत किया जाए। यह मार्गदर्शिका इंस्टॉलेशन, LaTeX स्क्रिप्ट एम्बेड करना और PDF प्रदर्शन को अनुकूलित करना शामिल करती है।"
-"title": "Java के लिए Aspose.PDF का उपयोग करके PDF में LaTeX को कैसे एम्बेड करें&#58; एक व्यापक डेवलपर गाइड"
+"title": "Java के लिए Aspose.PDF का उपयोग करके PDF में LaTeX को कैसे एम्बेड करें: एक व्यापक डेवलपर गाइड"
 "url": "/hi/java/text-operations/embed-latex-in-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

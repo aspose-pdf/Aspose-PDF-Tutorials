@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Узнайте, как создавать и оформлять повернутые текстовые фрагменты с помощью Aspose.PDF для Java. Улучшите свои PDF-дизайны с помощью этого всеобъемлющего руководства."
-"title": "Aspose.PDF Java Guide&#58; Мастер поворота текста в PDF-файлах для улучшенного дизайна документов"
+"title": "Aspose.PDF Java Guide: Мастер поворота текста в PDF-файлах для улучшенного дизайна документов"
 "url": "/ru/java/text-operations/aspose-pdf-java-rotated-text-guide/"
 "weight": 1
 ---

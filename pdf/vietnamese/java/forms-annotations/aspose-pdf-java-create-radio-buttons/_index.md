@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách tạo biểu mẫu PDF động bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm cách thêm và tạo kiểu cho các nút radio, giúp tài liệu của bạn trở nên tương tác."
-"title": "Tạo PDF bằng Aspose.PDF cho Java&#58; Thêm và định dạng nút radio trong biểu mẫu"
+"title": "Tạo PDF bằng Aspose.PDF cho Java: Thêm và định dạng nút radio trong biểu mẫu"
 "url": "/vi/java/forms-annotations/aspose-pdf-java-create-radio-buttons/"
 "weight": 1
 ---

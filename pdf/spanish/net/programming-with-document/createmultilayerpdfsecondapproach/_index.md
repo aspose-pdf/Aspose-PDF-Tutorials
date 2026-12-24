@@ -1,8 +1,8 @@
 ---
 "description": "Aprenda a crear un PDF multicapa con Aspose.PDF para .NET. Siga nuestra guía paso a paso para añadir texto, imágenes y capas a su archivo PDF fácilmente."
-"linktitle": "Crear un archivo PDF multicapa&#58; segundo enfoque"
+"linktitle": "Crear un archivo PDF multicapa: segundo enfoque"
 "second_title": "Referencia de la API de Aspose.PDF para .NET"
-"title": "Crear un archivo PDF multicapa&#58; segundo enfoque"
+"title": "Crear un archivo PDF multicapa: segundo enfoque"
 "url": "/es/net/programming-with-document/createmultilayerpdfsecondapproach/"
 "weight": 80
 ---

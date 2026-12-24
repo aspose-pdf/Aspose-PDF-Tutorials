@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a eliminar anotaciones de páginas PDF de forma eficiente con Aspose.PDF para .NET. Esta guía abarca la configuración, la implementación de código y aplicaciones prácticas."
-"title": "Eliminar anotaciones de archivos PDF con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Eliminar anotaciones de archivos PDF con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/forms-annotations/delete-annotations-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

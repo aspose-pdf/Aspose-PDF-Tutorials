@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come estrarre in modo efficiente le immagini dai file PDF utilizzando la potente libreria Aspose.PDF per Java. Segui questa guida passo passo per padroneggiare l'estrazione di immagini PDF nelle tue applicazioni Java."
-"title": "Estrarre ed elencare immagini da PDF utilizzando Aspose.PDF per Java&#58; una guida completa"
+"title": "Estrarre ed elencare immagini da PDF utilizzando Aspose.PDF per Java: una guida completa"
 "url": "/it/java/images-graphics/aspose-pdf-java-extract-images/"
 "weight": 1
 ---

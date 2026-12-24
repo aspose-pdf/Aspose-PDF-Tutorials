@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menambahkan objek garis dalam PDF menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, contoh pengodean, dan aplikasi praktis."
-"title": "Cara Menambahkan Objek Garis dalam PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menambahkan Objek Garis dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/"
 "weight": 1
 ---

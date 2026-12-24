@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a aplanar todos los campos de un documento PDF con Aspose.PDF para Java, haciéndolos no editables y seguros. Perfecto para mejorar sus habilidades de gestión de PDF en Java."
-"title": "Aplanar campos PDF con Aspose.PDF para Java&#58; una guía completa"
+"title": "Aplanar campos PDF con Aspose.PDF para Java: una guía completa"
 "url": "/es/java/forms-annotations/flatten-pdf-fields-aspose-java-guide/"
 "weight": 1
 ---

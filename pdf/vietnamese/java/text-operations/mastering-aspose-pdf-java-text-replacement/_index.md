@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách tự động thay thế văn bản trong PDF bằng Aspose.PDF cho Java. Khám phá các kỹ thuật thay thế văn bản trên nhiều trang, sử dụng biểu thức chính quy và xử lý phông chữ không phải tiếng Anh."
-"title": "Làm chủ việc thay thế văn bản PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc thay thế văn bản PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/text-operations/mastering-aspose-pdf-java-text-replacement/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 展平 PDF 表單字段，確保資料完整性和安全性。請按照本逐步指南中的程式碼範例進行操作。"
-"title": "如何使用 Aspose.PDF for .NET&#58; 展平 PDF 表單欄位開發者指南"
+"title": "如何使用 Aspose.PDF for .NET: 展平 PDF 表單欄位開發者指南"
 "url": "/zh-hant/net/forms-annotations/flatten-pdf-form-fields-aspose-pdf-net-guide/"
 "weight": 1
 ---

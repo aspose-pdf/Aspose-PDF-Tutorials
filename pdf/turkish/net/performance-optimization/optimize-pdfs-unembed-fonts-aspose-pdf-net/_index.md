@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak PDF dosyalarınızdaki yazı tiplerini nasıl kaldıracağınızı öğrenin. Bu adım adım kılavuzla PDF performansını optimize edin, dosya boyutunu küçültün ve yükleme sürelerini iyileştirin."
-"title": "Aspose.PDF for .NET Kullanarak PDF'lerdeki Yazı Tiplerini Kaldırın&#58; Dosya Boyutunu Azaltın ve Performansı İyileştirin"
+"title": "Aspose.PDF for .NET Kullanarak PDF'lerdeki Yazı Tiplerini Kaldırın: Dosya Boyutunu Azaltın ve Performansı İyileştirin"
 "url": "/tr/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/"
 "weight": 1
 ---

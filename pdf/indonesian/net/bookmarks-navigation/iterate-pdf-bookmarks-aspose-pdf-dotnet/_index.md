@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara mengulang bookmark PDF menggunakan Aspose.PDF untuk .NET. Tingkatkan pengelolaan dokumen dengan panduan langkah demi langkah ini."
-"title": "Iterasi Bookmark PDF di .NET Menggunakan Aspose.PDF&#58; Panduan Lengkap"
+"title": "Iterasi Bookmark PDF di .NET Menggunakan Aspose.PDF: Panduan Lengkap"
 "url": "/id/net/bookmarks-navigation/iterate-pdf-bookmarks-aspose-pdf-dotnet/"
 "weight": 1
 ---

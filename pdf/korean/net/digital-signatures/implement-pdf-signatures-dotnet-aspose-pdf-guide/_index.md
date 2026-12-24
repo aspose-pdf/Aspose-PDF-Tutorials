@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 PDF에 보안 디지털 서명을 구현하는 방법, 선택적 필드를 억제하는 방법 등을 알아보세요."
-"title": "Aspose.PDF를 사용하여 .NET에서 디지털 서명을 구현하는 방법&#58; 종합 가이드"
+"title": "Aspose.PDF를 사용하여 .NET에서 디지털 서명을 구현하는 방법: 종합 가이드"
 "url": "/ko/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/"
 "weight": 1
 ---

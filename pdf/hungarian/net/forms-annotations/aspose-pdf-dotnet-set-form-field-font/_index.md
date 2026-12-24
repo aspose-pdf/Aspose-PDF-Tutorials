@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tanulja meg, hogyan szabhatja testre a betűtípusokat a PDF űrlapmezőkben az Aspose.PDF for .NET használatával ebből a részletes útmutatóból."
-"title": "Master Aspose.PDF .NET&#58; Betűtípus beállítása PDF űrlapmezőkhöz egyszerűen"
+"title": "Master Aspose.PDF .NET: Betűtípus beállítása PDF űrlapmezőkhöz egyszerűen"
 "url": "/hu/net/forms-annotations/aspose-pdf-dotnet-set-form-field-font/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "เรียนรู้วิธีเพิ่มประสิทธิภาพฟอนต์ PDF โดยใช้ Aspose.PDF .NET ปรับปรุงเอกสารของคุณโดยลบฟอนต์ที่ไม่ได้ใช้และแทนที่ด้วย Arial Bold"
-"title": "เพิ่มประสิทธิภาพฟอนต์ PDF ด้วย Aspose.PDF .NET&#58; คู่มือฉบับสมบูรณ์สำหรับการดำเนินการกับข้อความ"
+"title": "เพิ่มประสิทธิภาพฟอนต์ PDF ด้วย Aspose.PDF .NET: คู่มือฉบับสมบูรณ์สำหรับการดำเนินการกับข้อความ"
 "url": "/th/net/text-operations/optimize-pdf-fonts-aspose-pdf-net-guide/"
 "weight": 1
 ---

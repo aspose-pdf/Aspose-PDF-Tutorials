@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aprenda a gestionar archivos PDF de forma eficiente con Aspose.PDF para .NET. Adjunte, extraiga y divida archivos PDF fácilmente con esta guía detallada."
-"title": "Domine la manipulación de PDF en .NET con Aspose.PDF&#58; una guía completa"
+"title": "Domine la manipulación de PDF en .NET con Aspose.PDF: una guía completa"
 "url": "/es/net/document-manipulation/master-pdf-manipulation-net-asposepdf/"
 "weight": 1
 ---

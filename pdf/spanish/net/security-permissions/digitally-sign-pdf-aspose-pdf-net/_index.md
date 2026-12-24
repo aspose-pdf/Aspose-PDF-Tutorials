@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a firmar y verificar digitalmente documentos PDF usando Aspose.PDF para .NET con instrucciones paso a paso, mejores prácticas y conocimientos técnicos."
-"title": "Cómo firmar digitalmente archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo firmar digitalmente archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/"
 "weight": 1
 ---

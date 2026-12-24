@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u PDF-viewervoorkeuren in Java kunt aanpassen met Aspose.PDF. Pas PDF-weergaven eenvoudig aan, centreer vensters, verberg menu's en schakel paginamodi uit."
-"title": "Hoe u PDF-viewervoorkeuren kunt wijzigen met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "Hoe u PDF-viewervoorkeuren kunt wijzigen met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/printing-rendering/modify-pdf-viewer-preferences-aspose-pdf-java/"
 "weight": 1
 ---

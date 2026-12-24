@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak wydajnie wyodrębniać akapity z dokumentów PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Wyodrębnij akapity z pliku PDF za pomocą Aspose.PDF .NET&#58; Kompletny przewodnik po operacjach tekstowych"
+"title": "Wyodrębnij akapity z pliku PDF za pomocą Aspose.PDF .NET: Kompletny przewodnik po operacjach tekstowych"
 "url": "/pl/net/text-operations/extract-paragraphs-from-pdf-aspose-pdf-net/"
 "weight": 1
 ---

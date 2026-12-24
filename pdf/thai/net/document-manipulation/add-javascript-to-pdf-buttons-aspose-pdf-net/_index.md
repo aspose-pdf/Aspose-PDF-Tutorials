@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "เรียนรู้วิธีปรับปรุงเอกสาร PDF ของคุณโดยเพิ่ม JavaScript แบบโต้ตอบลงในฟิลด์ปุ่มกดโดยใช้ Aspose.PDF สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การนำไปใช้งาน และแอปพลิเคชันในทางปฏิบัติ"
-"title": "เพิ่ม JavaScript ลงในปุ่ม PDF โดยใช้ Aspose.PDF สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "เพิ่ม JavaScript ลงในปุ่ม PDF โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/document-manipulation/add-javascript-to-pdf-buttons-aspose-pdf-net/"
 "weight": 1
 ---

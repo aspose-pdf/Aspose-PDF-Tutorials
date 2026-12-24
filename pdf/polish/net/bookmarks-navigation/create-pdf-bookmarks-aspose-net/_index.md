@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak tworzyć strony zakładek w dokumentach PDF za pomocą Aspose.PDF dla platformy .NET. Ulepsz nawigację i użyteczność dzięki przykładom kodowania krok po kroku."
-"title": "Jak tworzyć strony zakładek w plikach PDF za pomocą Aspose.PDF dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak tworzyć strony zakładek w plikach PDF za pomocą Aspose.PDF dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/bookmarks-navigation/create-pdf-bookmarks-aspose-net/"
 "weight": 1
 ---

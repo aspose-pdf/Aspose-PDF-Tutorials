@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak zastosować licencję Aspose.PDF i konwertować pliki PDF do HTML za pomocą niestandardowego CSS przy użyciu C#. Odblokuj pełne możliwości przetwarzania dokumentów już dziś."
-"title": "Master Aspose.PDF .NET&#58; Konwertuj PDF do HTML za pomocą niestandardowego CSS"
+"title": "Master Aspose.PDF .NET: Konwertuj PDF do HTML za pomocą niestandardowego CSS"
 "url": "/pl/net/conversion-export/aspose-pdf-net-license-html-conversion-custom-css/"
 "weight": 1
 ---

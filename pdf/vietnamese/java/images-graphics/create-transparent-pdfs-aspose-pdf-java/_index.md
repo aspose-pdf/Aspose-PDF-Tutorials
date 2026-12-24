@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách tạo và tùy chỉnh các thành phần trong suốt trong tệp PDF bằng Aspose.PDF cho Java, tăng cường tính hấp dẫn về mặt hình ảnh và thiết kế."
-"title": "Tạo PDF trong suốt với Aspose.PDF cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Tạo PDF trong suốt với Aspose.PDF cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/images-graphics/create-transparent-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

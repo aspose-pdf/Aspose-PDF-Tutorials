@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer Java PDF-bewerking met Aspose.PDF. Leer hoe u formuliervelden in PDF's effectief kunt openen, laden en gebruiken."
-"title": "Java PDF-manipulatie met Aspose.PDF&#58; een uitgebreide handleiding voor documentverwerking"
+"title": "Java PDF-manipulatie met Aspose.PDF: een uitgebreide handleiding voor documentverwerking"
 "url": "/nl/java/document-manipulation/java-pdf-manipulation-aspose-pdf-guide/"
 "weight": 1
 ---

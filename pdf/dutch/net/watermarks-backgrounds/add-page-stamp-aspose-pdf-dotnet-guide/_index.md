@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u aangepaste paginastempels of watermerken toevoegt aan PDF-documenten met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding voor effectieve integratie en verbeterde documentfunctionaliteit."
-"title": "Paginastempels toevoegen aan PDF's met Aspose.PDF voor .NET&#58; een complete handleiding"
+"title": "Paginastempels toevoegen aan PDF's met Aspose.PDF voor .NET: een complete handleiding"
 "url": "/nl/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

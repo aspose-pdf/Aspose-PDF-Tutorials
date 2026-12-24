@@ -1,5 +1,5 @@
 ---
-title: "Master PDF Manipulation in .NET with Aspose.PDF&#58; A Comprehensive Guide"
+title: "Master PDF Manipulation in .NET with Aspose.PDF: A Comprehensive Guide"
 description: "Learn how to programmatically manage PDFs in .NET using Aspose.PDF. This guide covers loading documents, accessing form fields, and iterating over options."
 date: "2025-04-10"
 weight: 1

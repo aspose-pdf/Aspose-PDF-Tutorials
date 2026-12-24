@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Bu adım adım kılavuzla Aspose.PDF .NET kullanarak PDF'lerden tüm ekleri etkili bir şekilde nasıl kaldıracağınızı öğrenin, veri güvenliğini ve sorunsuz belge yönetimini garantileyin."
-"title": "Aspose.PDF .NET&#58;i Kullanarak Bir PDF'den Tüm Ekleri Nasıl Kaldırırsınız? Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF .NET:i Kullanarak Bir PDF'den Tüm Ekleri Nasıl Kaldırırsınız? Kapsamlı Bir Kılavuz"
 "url": "/tr/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/"
 "weight": 1
 ---

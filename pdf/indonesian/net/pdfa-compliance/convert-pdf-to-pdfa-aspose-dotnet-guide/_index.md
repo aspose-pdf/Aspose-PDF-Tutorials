@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara mengonversi PDF biasa menjadi dokumen yang sesuai dengan PDF/A-1b dengan Aspose.PDF .NET. Pastikan kualitas dan kepatuhan arsip melalui panduan terperinci dan langkah demi langkah ini."
-"title": "Konversi PDF ke PDF/A Menggunakan Aspose.PDF .NET&#58; Panduan Langkah demi Langkah untuk Kepatuhan"
+"title": "Konversi PDF ke PDF/A Menggunakan Aspose.PDF .NET: Panduan Langkah demi Langkah untuk Kepatuhan"
 "url": "/id/net/pdfa-compliance/convert-pdf-to-pdfa-aspose-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u PDF-inhoud efficiënt kunt aanpassen met Aspose.PDF voor Java. Deze handleiding behandelt het laden, bewerken en opslaan van PDF-documenten."
-"title": "Hoe u de grootte van PDF-inhoud in Java kunt aanpassen met Aspose.PDF&#58; een stapsgewijze handleiding"
+"title": "Hoe u de grootte van PDF-inhoud in Java kunt aanpassen met Aspose.PDF: een stapsgewijze handleiding"
 "url": "/nl/java/document-manipulation/mastering-pdf-resizing-java-aspose-pdf-guide/"
 "weight": 1
 ---

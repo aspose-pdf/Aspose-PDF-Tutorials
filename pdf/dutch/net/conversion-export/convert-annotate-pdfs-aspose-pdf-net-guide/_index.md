@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u PDF's naar afbeeldingen converteert en tekst markeert met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures."
-"title": "PDF's converteren en annoteren met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "PDF's converteren en annoteren met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/conversion-export/convert-annotate-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

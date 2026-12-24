@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 有效管理 PDF 註解。本指南涵蓋如何無縫開啟、循環和操作 PDF 註釋。"
-"title": "使用 Aspose.PDF Java 掌握 PDF 註解處理&#58;綜合指南"
+"title": "使用 Aspose.PDF Java 掌握 PDF 註解處理:綜合指南"
 "url": "/zh-hant/java/forms-annotations/mastering-pdf-annotation-aspose-java/"
 "weight": 1
 ---

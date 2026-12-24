@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 將動態 XFA 表單轉換為標準 AcroForms。本逐步指南涵蓋設定、轉換流程和故障排除提示。"
-"title": "使用 Aspose.PDF for .NET&#58; 將 XFA 表單轉換為 AcroForms完整指南"
+"title": "使用 Aspose.PDF for .NET: 將 XFA 表單轉換為 AcroForms完整指南"
 "url": "/zh-hant/net/forms-annotations/convert-xfa-to-acroforms-aspose-pdf-net/"
 "weight": 1
 ---

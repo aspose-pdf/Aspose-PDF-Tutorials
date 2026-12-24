@@ -1,5 +1,5 @@
 ---
-title: "Manage PDF Bookmarks with Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Manage PDF Bookmarks with Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to automate the extraction and management of PDF bookmarks using Aspose.PDF for .NET. This guide covers setup, reading bookmark details, and practical applications."
 date: "2025-04-10"
 weight: 1

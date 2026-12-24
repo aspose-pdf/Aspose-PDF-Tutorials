@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Узнайте, как легко объединить файлы PDF с помощью Aspose.PDF для .NET. Это пошаговое руководство охватывает настройку, реализацию и практическое применение."
-"title": "Объединение PDF-файлов в .NET с помощью Aspose.PDF&#58; Подробное руководство"
+"title": "Объединение PDF-файлов в .NET с помощью Aspose.PDF: Подробное руководство"
 "url": "/ru/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/"
 "weight": 1
 ---

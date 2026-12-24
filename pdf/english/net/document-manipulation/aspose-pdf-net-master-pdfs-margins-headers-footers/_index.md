@@ -1,5 +1,5 @@
 ---
-title: "Aspose.PDF .NET&#58; Set PDF Margins & Customize Headers/Footers"
+title: "Aspose.PDF .NET: Set PDF Margins & Customize Headers/Footers"
 description: "Master the art of setting page margins and customizing headers/footers in your PDFs with Aspose.PDF for .NET. Follow this detailed guide to enhance document layout consistency."
 date: "2025-04-11"
 weight: 1

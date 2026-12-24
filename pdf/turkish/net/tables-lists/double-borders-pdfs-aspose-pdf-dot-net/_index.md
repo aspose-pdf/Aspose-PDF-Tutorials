@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": ".NET için Aspose.PDF kullanarak tablolarda çift kenarlıklarla PDF belgelerinizi nasıl geliştireceğinizi öğrenin. Okunabilirliği ve profesyonelliği geliştirmek için bu kapsamlı kılavuzu izleyin."
-"title": ".NET için Aspose.PDF'yi Kullanarak PDF Tablolarında Çift Kenarlık Uygulaması&#58; Tam Bir Kılavuz"
+"title": ".NET için Aspose.PDF'yi Kullanarak PDF Tablolarında Çift Kenarlık Uygulaması: Tam Bir Kılavuz"
 "url": "/tr/net/tables-lists/double-borders-pdfs-aspose-pdf-dot-net/"
 "weight": 1
 ---

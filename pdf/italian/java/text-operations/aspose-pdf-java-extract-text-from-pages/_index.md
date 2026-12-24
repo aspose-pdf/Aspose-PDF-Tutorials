@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come estrarre in modo efficiente il testo da singole pagine di un PDF utilizzando Aspose.PDF per Java. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Estrarre testo da pagine PDF utilizzando Aspose.PDF Java&#58; una guida completa"
+"title": "Estrarre testo da pagine PDF utilizzando Aspose.PDF Java: una guida completa"
 "url": "/it/java/text-operations/aspose-pdf-java-extract-text-from-pages/"
 "weight": 1
 ---

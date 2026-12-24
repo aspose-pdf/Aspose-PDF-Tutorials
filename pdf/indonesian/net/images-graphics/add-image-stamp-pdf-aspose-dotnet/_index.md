@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menambahkan stempel gambar, seperti logo atau tanda air, ke PDF Anda menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Cara Menambahkan Cap Gambar ke PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menambahkan Cap Gambar ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/"
 "weight": 1
 ---

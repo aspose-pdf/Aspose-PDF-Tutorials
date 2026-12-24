@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 停用 PDF 中嵌入資源的檔案壓縮。遵循本綜合指南可確保資料完整性和相容性。"
-"title": "使用 Aspose.PDF for Java 停用 PDF 中的檔案壓縮&#58;逐步指南"
+"title": "使用 Aspose.PDF for Java 停用 PDF 中的檔案壓縮:逐步指南"
 "url": "/zh-hant/java/document-manipulation/disable-file-compression-aspose-pdf-java/"
 "weight": 1
 ---

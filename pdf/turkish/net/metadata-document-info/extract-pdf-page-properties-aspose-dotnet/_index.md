@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak PDF'lerden boyutlar ve kutu ölçümleri gibi sayfa özelliklerini nasıl çıkaracağınızı öğrenin. Bu kapsamlı kılavuzla belge işleme iş akışlarınızı geliştirin."
-"title": "Aspose.PDF .NET&#58;i Kullanarak PDF Sayfa Özellikleri Nasıl Çıkarılır Adım Adım Kılavuz"
+"title": "Aspose.PDF .NET:i Kullanarak PDF Sayfa Özellikleri Nasıl Çıkarılır Adım Adım Kılavuz"
 "url": "/tr/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/"
 "weight": 1
 ---

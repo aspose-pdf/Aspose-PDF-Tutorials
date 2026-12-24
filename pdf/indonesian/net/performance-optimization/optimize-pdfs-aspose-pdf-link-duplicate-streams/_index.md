@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengurangi ukuran file PDF dan meningkatkan kinerja dengan menghubungkan aliran duplikat dengan Aspose.PDF untuk .NET. Ikuti panduan mudah kami untuk mengoptimalkan dokumen Anda."
-"title": "Optimalkan PDF Secara Efisien&#58; Hubungkan Aliran Duplikat Menggunakan Aspose.PDF untuk .NET"
+"title": "Optimalkan PDF Secara Efisien: Hubungkan Aliran Duplikat Menggunakan Aspose.PDF untuk .NET"
 "url": "/id/net/performance-optimization/optimize-pdfs-aspose-pdf-link-duplicate-streams/"
 "weight": 1
 ---

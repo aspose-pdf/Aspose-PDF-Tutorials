@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách sao chép hiệu quả các trường văn bản giữa các tài liệu PDF bằng Aspose.PDF cho .NET. Thực hiện theo hướng dẫn toàn diện này với các hướng dẫn từng bước và các biện pháp thực hành tốt nhất."
-"title": "Cách sao chép các trường văn bản PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách sao chép các trường văn bản PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/forms-annotations/copy-pdf-text-fields-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

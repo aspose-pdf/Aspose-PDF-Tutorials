@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 將 PDF 轉換為 HTML，同時保留 TrueType (TTF) 和 Web 開放字體格式 (WOFF)。帶有程式碼範例的分步指南。"
-"title": "使用 Aspose.PDF for .NET&#58; 將 PDF 轉換為 HTML保留 TTF 和 WOFF 格式的字體"
+"title": "使用 Aspose.PDF for .NET: 將 PDF 轉換為 HTML保留 TTF 和 WOFF 格式的字體"
 "url": "/zh-hant/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/"
 "weight": 1
 ---

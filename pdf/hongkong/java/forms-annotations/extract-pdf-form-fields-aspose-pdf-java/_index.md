@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 從 PDF 中提取表單欄位。本指南涵蓋設定、實施和實際應用。"
-"title": "如何使用 Aspose.PDF for Java 提取 PDF 表單欄位&#58;綜合指南"
+"title": "如何使用 Aspose.PDF for Java 提取 PDF 表單欄位:綜合指南"
 "url": "/zh-hant/java/forms-annotations/extract-pdf-form-fields-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer rechthoeken toevoegen en pagina's configureren in PDF's met Aspose.PDF voor .NET. Volg deze handleiding om effectief technieken voor documentmanipulatie te leren."
-"title": "Rechthoeken toevoegen en PDF-pagina's configureren met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "Rechthoeken toevoegen en PDF-pagina's configureren met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/document-manipulation/aspose-pdf-net-add-rectangles-configure-pages/"
 "weight": 1
 ---

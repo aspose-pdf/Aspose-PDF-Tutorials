@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u toegankelijke, gelabelde PDF-documenten maakt met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, het toevoegen van illustraties en het opslaan van uw document."
-"title": "Maak toegankelijke, gelabelde PDF's met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Maak toegankelijke, gelabelde PDF's met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

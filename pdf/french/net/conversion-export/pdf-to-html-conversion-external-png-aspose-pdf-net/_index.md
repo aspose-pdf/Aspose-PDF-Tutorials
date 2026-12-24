@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Apprenez à convertir des documents PDF en HTML avec des images PNG externes grâce à Aspose.PDF pour .NET. Ce guide garantit la préservation de la mise en page et l'optimisation des performances web."
-"title": "Conversion PDF en HTML à l'aide d'Aspose.PDF .NET &#58; Enregistrer les images au format PNG externe"
+"title": "Conversion PDF en HTML à l'aide d'Aspose.PDF .NET: Enregistrer les images au format PNG externe"
 "url": "/fr/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/"
 "weight": 1
 ---

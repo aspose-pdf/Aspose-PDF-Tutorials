@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách hợp nhất các tệp PDF một cách liền mạch bằng Aspose.PDF cho .NET. Hướng dẫn từng bước này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Hợp nhất PDF trong .NET bằng Aspose.PDF&#58; Hướng dẫn toàn diện"
+"title": "Hợp nhất PDF trong .NET bằng Aspose.PDF: Hướng dẫn toàn diện"
 "url": "/vi/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/"
 "weight": 1
 ---

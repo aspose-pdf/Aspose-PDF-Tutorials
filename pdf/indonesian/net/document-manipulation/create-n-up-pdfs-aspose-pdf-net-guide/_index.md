@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menggabungkan beberapa file PDF menjadi satu dengan fitur N-Up Aspose.PDF untuk .NET. Ikuti panduan lengkap ini untuk menyederhanakan pemrosesan dokumen Anda."
-"title": "Buat N-Up PDF Secara Efisien Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Buat N-Up PDF Secara Efisien Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/document-manipulation/create-n-up-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

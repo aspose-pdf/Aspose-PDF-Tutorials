@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come incorporare i font nei tuoi documenti PDF utilizzando Aspose.PDF per .NET. Garantisci una tipografia coerente su tutte le piattaforme con questo tutorial completo."
-"title": "Incorporare i font nei PDF utilizzando Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Incorporare i font nei PDF utilizzando Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/text-operations/embed-fonts-aspose-pdf-net-guide/"
 "weight": 1
 ---

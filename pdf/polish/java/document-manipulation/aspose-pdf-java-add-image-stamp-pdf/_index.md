@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak dodawać stemple graficzne do plików PDF za pomocą Aspose.PDF dla Java. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania z przykładami kodu."
-"title": "Aspose.PDF Java&#58; Dodaj stempel obrazkowy do pliku PDF - Przewodnik po manipulacji dokumentem"
+"title": "Aspose.PDF Java: Dodaj stempel obrazkowy do pliku PDF - Przewodnik po manipulacji dokumentem"
 "url": "/pl/java/document-manipulation/aspose-pdf-java-add-image-stamp-pdf/"
 "weight": 1
 ---

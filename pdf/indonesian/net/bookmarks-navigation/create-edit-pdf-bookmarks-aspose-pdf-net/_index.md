@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara membuat dan mengelola bookmark dalam PDF menggunakan Aspose.PDF for .NET. Panduan ini mencakup pengaturan pustaka, pembuatan bookmark induk dan anak, serta pengeditan bookmark yang sudah ada."
-"title": "Membuat dan Mengedit Bookmark PDF dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Membuat dan Mengedit Bookmark PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/bookmarks-navigation/create-edit-pdf-bookmarks-aspose-pdf-net/"
 "weight": 1
 ---

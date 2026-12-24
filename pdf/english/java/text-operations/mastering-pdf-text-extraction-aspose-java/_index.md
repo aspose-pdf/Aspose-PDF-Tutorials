@@ -1,5 +1,5 @@
 ---
-title: "Master PDF Text Extraction Using Aspose.PDF for Java&#58; Techniques and Tips"
+title: "Master PDF Text Extraction Using Aspose.PDF for Java: Techniques and Tips"
 description: "Learn how to effectively extract text from PDFs using Aspose.PDF for Java. Discover techniques for handling columns, adjusting font sizes, and optimizing performance."
 date: "2025-04-14"
 weight: 1

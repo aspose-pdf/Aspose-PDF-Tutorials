@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak skutecznie importować i eksportować zakładki w plikach PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, implementację i najlepsze praktyki dotyczące płynnego zarządzania zakładkami."
-"title": "Opanuj zarządzanie zakładkami PDF za pomocą Aspose.PDF .NET&#58; Importuj i eksportuj zakładki XML"
+"title": "Opanuj zarządzanie zakładkami PDF za pomocą Aspose.PDF .NET: Importuj i eksportuj zakładki XML"
 "url": "/pl/net/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-dot-net-import-export-xml/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách chuyển đổi hiệu quả các bảng tính Excel thành các bảng PDF bằng Aspose.PDF cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước và các mẹo thiết yếu."
-"title": "Chuyển đổi bảng Excel sang PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi bảng Excel sang PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/conversion-export/convert-excel-to-pdf-aspose-dotnet/"
 "weight": 1
 ---

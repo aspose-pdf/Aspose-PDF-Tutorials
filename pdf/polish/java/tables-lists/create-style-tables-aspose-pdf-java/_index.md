@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak bez wysiłku tworzyć i stylizować tabele w plikach PDF za pomocą Aspose.PDF dla Java. Ten przewodnik obejmuje konfigurację, podziały pionowe, stylizację nagłówka i wiele więcej."
-"title": "Tworzenie i stylizowanie tabel PDF za pomocą Aspose.PDF dla Java&#58; Kompleksowy przewodnik"
+"title": "Tworzenie i stylizowanie tabel PDF za pomocą Aspose.PDF dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/tables-lists/create-style-tables-aspose-pdf-java/"
 "weight": 1
 ---

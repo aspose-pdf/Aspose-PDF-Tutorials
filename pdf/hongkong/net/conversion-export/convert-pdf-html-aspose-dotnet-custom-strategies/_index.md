@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 透過自訂策略將 PDF 轉換為 HTML。保持高保真度，有效處理圖片、字體和 CSS。"
-"title": "綜合指南&#58;使用 Aspose.PDF .NET 結合自訂策略將 PDF 轉換為 HTML"
+"title": "綜合指南:使用 Aspose.PDF .NET 結合自訂策略將 PDF 轉換為 HTML"
 "url": "/zh-hant/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/"
 "weight": 1
 ---

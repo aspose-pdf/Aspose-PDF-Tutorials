@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Scopri come aggiungere dinamicamente campi di testo ai moduli PDF esistenti utilizzando Aspose.PDF per .NET, migliorando la gestione dei documenti con facilità e precisione."
-"title": "Aggiungere campi di testo ai moduli PDF utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Aggiungere campi di testo ai moduli PDF utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/forms-annotations/add-textfields-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

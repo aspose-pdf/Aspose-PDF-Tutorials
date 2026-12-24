@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF kullanarak Java'da görsellerle erişilebilir, etiketli PDF belgelerinin nasıl oluşturulacağını öğrenin. Erişilebilirliği artırın ve içeriğinizin kapsayıcı olduğundan emin olun."
-"title": "Java için Aspose.PDF Kullanarak Görüntülerle Erişilebilir PDF'ler Oluşturun&#58; Etiketli PDF Oluşturmaya Yönelik Eksiksiz Bir Kılavuz"
+"title": "Java için Aspose.PDF Kullanarak Görüntülerle Erişilebilir PDF'ler Oluşturun: Etiketli PDF Oluşturmaya Yönelik Eksiksiz Bir Kılavuz"
 "url": "/tr/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/"
 "weight": 1
 ---

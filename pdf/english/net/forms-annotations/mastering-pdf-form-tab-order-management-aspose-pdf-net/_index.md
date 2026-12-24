@@ -1,5 +1,5 @@
 ---
-title: "Optimize PDF Form Tab Order with Aspose.PDF .NET&#58; A Comprehensive Guide"
+title: "Optimize PDF Form Tab Order with Aspose.PDF .NET: A Comprehensive Guide"
 description: "Learn how to manage and optimize PDF form tab orders using Aspose.PDF for .NET. Streamline your document workflows with our step-by-step guide."
 date: "2025-04-10"
 weight: 1

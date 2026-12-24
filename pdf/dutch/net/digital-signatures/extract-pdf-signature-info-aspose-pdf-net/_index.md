@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u digitale handtekeninginformatie uit PDF's kunt halen met Aspose.PDF voor .NET. Deze stapsgewijze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Hoe u PDF-handtekeninginformatie kunt extraheren met Aspose.PDF .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u PDF-handtekeninginformatie kunt extraheren met Aspose.PDF .NET: een stapsgewijze handleiding"
 "url": "/nl/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/"
 "weight": 1
 ---

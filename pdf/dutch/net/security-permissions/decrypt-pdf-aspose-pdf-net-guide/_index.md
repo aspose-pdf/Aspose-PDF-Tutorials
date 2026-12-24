@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u PDF-bestanden in uw .NET-applicaties kunt decoderen met Aspose.PDF. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "PDF's decoderen met Aspose.PDF voor .NET&#58; een complete handleiding"
+"title": "PDF's decoderen met Aspose.PDF voor .NET: een complete handleiding"
 "url": "/nl/net/security-permissions/decrypt-pdf-aspose-pdf-net-guide/"
 "weight": 1
 ---

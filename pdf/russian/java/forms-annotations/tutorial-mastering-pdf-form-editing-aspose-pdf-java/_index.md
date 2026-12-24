@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Узнайте, как редактировать и сохранять формы PDF с помощью Aspose.PDF для Java. В этом руководстве описывается эффективная загрузка, изменение полей и сохранение изменений."
-"title": "Мастер редактирования PDF-форм с помощью Aspose.PDF для Java&#58; Полное руководство"
+"title": "Мастер редактирования PDF-форм с помощью Aspose.PDF для Java: Полное руководство"
 "url": "/ru/java/forms-annotations/tutorial-mastering-pdf-form-editing-aspose-pdf-java/"
 "weight": 1
 ---

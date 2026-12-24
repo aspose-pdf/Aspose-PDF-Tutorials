@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak skutecznie usuwać zakładki z plików PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik krok po kroku obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Usuwanie zakładek PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Usuwanie zakładek PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/bookmarks-navigation/delete-pdf-bookmarks-aspose-pdf-net/"
 "weight": 1
 ---

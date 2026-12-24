@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a reemplazar tablas en documentos PDF con Aspose.PDF para .NET con esta guía paso a paso. Optimice sus tareas de edición de documentos."
-"title": "Reemplazar tablas en archivos PDF con Aspose.PDF .NET&#58; una guía completa"
+"title": "Reemplazar tablas en archivos PDF con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/tables-lists/replace-tables-aspose-pdf-net-guide/"
 "weight": 1
 ---

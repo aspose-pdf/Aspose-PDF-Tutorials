@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuat dan menyesuaikan dokumen PDF dengan batas teks menggunakan Aspose.PDF untuk .NET, menyempurnakan laporan, faktur, dan brosur Anda."
-"title": "Membuat PDF dengan Batas Teks Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Membuat PDF dengan Batas Teks Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/text-operations/pdf-creation-aspose-net-text-borders/"
 "weight": 1
 ---

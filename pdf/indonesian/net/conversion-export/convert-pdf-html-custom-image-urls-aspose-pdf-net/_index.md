@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara mengonversi dokumen PDF ke format HTML menggunakan Aspose.PDF untuk .NET, termasuk menyesuaikan URL gambar dan menerapkan strategi penghematan sumber daya yang disesuaikan."
-"title": "Konversi PDF ke HTML dengan URL Gambar Kustom Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Konversi PDF ke HTML dengan URL Gambar Kustom Menggunakan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/conversion-export/convert-pdf-html-custom-image-urls-aspose-pdf-net/"
 "weight": 1
 ---

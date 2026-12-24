@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a agregar y personalizar diferentes encabezados en cada página de un documento PDF usando Aspose.PDF para .NET con este detallado tutorial de C#."
-"title": "Cómo agregar diferentes encabezados en un PDF con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Cómo agregar diferentes encabezados en un PDF con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/document-manipulation/add-different-headers-aspose-pdf-net/"
 "weight": 1
 ---

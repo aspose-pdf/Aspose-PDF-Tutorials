@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Lär dig hur du optimerar PDF-teckensnitt med Aspose.PDF .NET, effektivisera dina dokument genom att ta bort oanvända teckensnitt och ersätta dem med Arial Bold."
-"title": "Optimera PDF-teckensnitt med Aspose.PDF .NET &#5; En komplett guide för textoperationer"
+"title": "Optimera PDF-teckensnitt med Aspose.PDF .NET: En komplett guide för textoperationer"
 "url": "/sv/net/text-operations/optimize-pdf-fonts-aspose-pdf-net-guide/"
 "weight": 1
 ---

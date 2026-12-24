@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách xóa dấu trang khỏi tệp PDF của bạn một cách hiệu quả bằng Aspose.PDF cho .NET. Hướng dẫn từng bước này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Xóa Dấu trang PDF Sử dụng Aspose.PDF cho .NET&#58; Hướng dẫn Toàn diện"
+"title": "Xóa Dấu trang PDF Sử dụng Aspose.PDF cho .NET: Hướng dẫn Toàn diện"
 "url": "/vi/net/bookmarks-navigation/delete-pdf-bookmarks-aspose-pdf-net/"
 "weight": 1
 ---

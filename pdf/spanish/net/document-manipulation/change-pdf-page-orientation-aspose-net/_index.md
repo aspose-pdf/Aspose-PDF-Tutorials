@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a cambiar la orientación de las páginas PDF con Aspose.PDF para .NET. Esta guía completa abarca la carga de documentos, la iteración de páginas y el ajuste de dimensiones con ejemplos de código claros."
-"title": "Cambiar la orientación de una página PDF con Aspose.PDF en .NET&#58; guía completa"
+"title": "Cambiar la orientación de una página PDF con Aspose.PDF en .NET: guía completa"
 "url": "/es/net/document-manipulation/change-pdf-page-orientation-aspose-net/"
 "weight": 1
 ---

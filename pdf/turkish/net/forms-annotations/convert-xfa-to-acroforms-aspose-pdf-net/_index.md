@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET kullanarak dinamik XFA formlarını standart AcroForms'a nasıl dönüştüreceğinizi öğrenin. Bu adım adım kılavuz, kurulum, dönüştürme süreci ve sorun giderme ipuçlarını kapsar."
-"title": ".NET için Aspose.PDF Kullanarak XFA Formlarını AcroForms'a Dönüştürme&#58; Tam Bir Kılavuz"
+"title": ".NET için Aspose.PDF Kullanarak XFA Formlarını AcroForms'a Dönüştürme: Tam Bir Kılavuz"
 "url": "/tr/net/forms-annotations/convert-xfa-to-acroforms-aspose-pdf-net/"
 "weight": 1
 ---

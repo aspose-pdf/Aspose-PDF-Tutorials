@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách chia các trang PDF thành các tệp riêng lẻ bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách chia trang PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách chia trang PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/document-manipulation/split-pdf-pages-aspose-java-guide/"
 "weight": 1
 ---

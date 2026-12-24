@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "जावा के लिए Aspose.PDF का उपयोग करके PDF दस्तावेज़ से पृष्ठ गुण निकालने का तरीका जानें। यह मार्गदर्शिका सेटअप, कोड उदाहरण और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "Java के लिए Aspose.PDF का उपयोग करके PDF पृष्ठ गुण निकालें&#58; एक संपूर्ण गाइड"
+"title": "Java के लिए Aspose.PDF का उपयोग करके PDF पृष्ठ गुण निकालें: एक संपूर्ण गाइड"
 "url": "/hi/java/metadata-document-info/extract-pdf-page-properties-aspose-pdf-java/"
 "weight": 1
 ---

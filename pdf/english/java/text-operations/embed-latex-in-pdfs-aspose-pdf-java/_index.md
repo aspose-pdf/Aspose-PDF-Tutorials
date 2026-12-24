@@ -1,5 +1,5 @@
 ---
-title: "How to Embed LaTeX in PDFs using Aspose.PDF for Java&#58; A Comprehensive Developer’s Guide"
+title: "How to Embed LaTeX in PDFs using Aspose.PDF for Java: A Comprehensive Developer’s Guide"
 description: "Learn how to seamlessly integrate complex mathematical notations into your PDF documents with Aspose.PDF for Java. This guide covers installation, embedding LaTeX scripts, and optimizing PDF performance."
 date: "2025-04-14"
 weight: 1

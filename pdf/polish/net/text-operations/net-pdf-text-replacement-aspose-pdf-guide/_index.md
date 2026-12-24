@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Dowiedz się, jak skutecznie zastępować tekst w plikach PDF za pomocą Aspose.PDF dla platformy .NET. Usprawnij obieg dokumentów dzięki temu kompleksowemu przewodnikowi."
-"title": "Efektywna zamiana tekstu PDF w .NET przy użyciu Aspose.PDF&#58; Przewodnik krok po kroku"
+"title": "Efektywna zamiana tekstu PDF w .NET przy użyciu Aspose.PDF: Przewodnik krok po kroku"
 "url": "/pl/net/text-operations/net-pdf-text-replacement-aspose-pdf-guide/"
 "weight": 1
 ---

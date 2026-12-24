@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "เรียนรู้วิธีการแปลงเอกสาร PDF เป็นภาพ PNG คุณภาพสูงโดยใช้ Aspose.PDF .NET รับประกันการแสดงผลข้อความคมชัดผ่านการบอกใบ้แบบอักษร"
-"title": "แปลง PDF เป็น PNG ด้วย Aspose.PDF .NET&#58; ปรับปรุงการแสดงข้อความให้คมชัดยิ่งขึ้น"
+"title": "แปลง PDF เป็น PNG ด้วย Aspose.PDF .NET: ปรับปรุงการแสดงข้อความให้คมชัดยิ่งขึ้น"
 "url": "/th/net/conversion-export/convert-pdf-png-aspose-net-font-hinting/"
 "weight": 1
 ---

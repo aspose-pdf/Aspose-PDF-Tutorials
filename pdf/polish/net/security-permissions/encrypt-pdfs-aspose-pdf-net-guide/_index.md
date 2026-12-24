@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak szyfrować pliki PDF za pomocą haseł użytkownika i właściciela, używając Aspose.PDF dla .NET. Zabezpiecz swoje dokumenty za pomocą szyfrowania AES 256-bit w tym szczegółowym przewodniku krok po kroku."
-"title": "Szyfruj pliki PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik po zabezpieczeniach i uprawnieniach"
+"title": "Szyfruj pliki PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik po zabezpieczeniach i uprawnieniach"
 "url": "/pl/net/security-permissions/encrypt-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

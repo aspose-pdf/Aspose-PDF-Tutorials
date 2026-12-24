@@ -1,5 +1,5 @@
 ---
-title: "Aspose.PDF .NET&#58; Enhancing PDF Accessibility through Tagging"
+title: "Aspose.PDF .NET: Enhancing PDF Accessibility through Tagging"
 description: "Learn how to use Aspose.PDF .NET for accessible tagging in PDFs. Set titles, languages, and logical structures easily."
 date: "2025-04-11"
 weight: 1

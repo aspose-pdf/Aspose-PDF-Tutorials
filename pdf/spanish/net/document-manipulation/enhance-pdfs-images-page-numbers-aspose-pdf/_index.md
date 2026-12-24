@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a mejorar sus documentos PDF añadiendo imágenes y números de página con Aspose.PDF para .NET. Siga esta guía paso a paso para crear informes, boletines o documentos empresariales con un aspecto profesional."
-"title": "Agregar imágenes y números de página a archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Agregar imágenes y números de página a archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/"
 "weight": 1
 ---

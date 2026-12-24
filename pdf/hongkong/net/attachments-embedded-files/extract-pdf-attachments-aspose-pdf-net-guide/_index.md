@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "透過本逐步指南了解如何使用 Aspose.PDF for .NET 有效率地擷取和儲存 PDF 附件。立即增強您的文件管理技能！"
-"title": "如何使用 Aspose.PDF .NET&#58; 擷取並儲存 PDF 附件綜合指南"
+"title": "如何使用 Aspose.PDF .NET: 擷取並儲存 PDF 附件綜合指南"
 "url": "/zh-hant/net/attachments-embedded-files/extract-pdf-attachments-aspose-pdf-net-guide/"
 "weight": 1
 ---

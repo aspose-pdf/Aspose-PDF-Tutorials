@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Узнайте, как эффективно экспортировать данные из форм PDF в формат XFDF с помощью Aspose.PDF для .NET. Это руководство охватывает настройку, пошаговые инструкции и реальные приложения."
-"title": "Экспорт данных формы PDF в XFDF с помощью Aspose.PDF .NET&#58; Полное руководство"
+"title": "Экспорт данных формы PDF в XFDF с помощью Aspose.PDF .NET: Полное руководство"
 "url": "/ru/net/forms-annotations/aspose-pdf-net-export-form-data-to-xfdf/"
 "weight": 1
 ---

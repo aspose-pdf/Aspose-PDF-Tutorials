@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Ismerd meg, hogyan alkalmazhatsz Aspose.PDF licencet, és hogyan konvertálhatsz PDF fájlokat HTML-be egyéni CSS-sel C# segítségével. Használd ki a teljes dokumentumfeldolgozási lehetőségeket még ma!"
-"title": "Master Aspose.PDF .NET&#5; PDF konvertálása HTML-be egyéni CSS-sel"
+"title": "Master Aspose.PDF .NET: PDF konvertálása HTML-be egyéni CSS-sel"
 "url": "/hu/net/conversion-export/aspose-pdf-net-license-html-conversion-custom-css/"
 "weight": 1
 ---

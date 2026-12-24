@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 最佳化 PDF 檔案。刪除不必要的物件並壓縮影像以增強效能。"
-"title": "Aspose.PDF Java 教學&#58;透過刪除物件和壓縮影像來優化 PDF"
+"title": "Aspose.PDF Java 教學:透過刪除物件和壓縮影像來優化 PDF"
 "url": "/zh-hant/java/performance-optimization/optimize-pdfs-aspose-pdf-java-remove-compress-images/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u PDF-metadata eenvoudig kunt beheren met Aspose.PDF voor Java. Deze handleiding behandelt het instellen en ophalen van documenteigenschappen zoals auteur, aanmaakdatum, trefwoorden, onderwerp en titel."
-"title": "PDF-metadatabeheer in Java&#58; een uitgebreide handleiding met Aspose.PDF"
+"title": "PDF-metadatabeheer in Java: een uitgebreide handleiding met Aspose.PDF"
 "url": "/nl/java/metadata-document-info/master-pdf-metadata-management-java-aspose-pdf/"
 "weight": 1
 ---

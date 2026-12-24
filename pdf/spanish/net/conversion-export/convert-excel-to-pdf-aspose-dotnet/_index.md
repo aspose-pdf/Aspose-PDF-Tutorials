@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a convertir hojas de cálculo de Excel en tablas PDF de forma eficiente con Aspose.PDF para .NET. Esta guía ofrece instrucciones paso a paso y consejos esenciales."
-"title": "Convertir tablas de Excel a PDF con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Convertir tablas de Excel a PDF con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/conversion-export/convert-excel-to-pdf-aspose-dotnet/"
 "weight": 1
 ---

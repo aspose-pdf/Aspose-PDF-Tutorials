@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a leer y manipular eficientemente las propiedades de anotación de línea en archivos PDF con Aspose.PDF para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo dominar las anotaciones de línea en archivos PDF con Aspose.PDF .NET&#58; una guía completa de C#"
+"title": "Cómo dominar las anotaciones de línea en archivos PDF con Aspose.PDF .NET: una guía completa de C#"
 "url": "/es/net/forms-annotations/aspose-pdf-net-line-annotations-csharp-guide/"
 "weight": 1
 ---

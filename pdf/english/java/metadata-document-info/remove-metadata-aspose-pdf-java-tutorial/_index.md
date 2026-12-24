@@ -1,6 +1,6 @@
 ---
-title: "How to Remove Specific Metadata from PDFs Using Aspose.PDF for Java&#58; A Comprehensive Guide"
-description: "Learn how to remove specific metadata entries like 'pdfaid&#58;part' and 'dc&#58;format' from PDF files using Aspose.PDF for Java. Follow this step-by-step guide for efficient PDF management."
+title: "How to Remove Specific Metadata from PDFs Using Aspose.PDF for Java: A Comprehensive Guide"
+description: "Learn how to remove specific metadata entries like 'pdfaid:part' and 'dc:format' from PDF files using Aspose.PDF for Java. Follow this step-by-step guide for efficient PDF management."
 date: "2025-04-14"
 weight: 1
 url: "/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/"

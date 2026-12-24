@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u PDF-bladwijzers efficiënt kunt wijzigen met Aspose.PDF voor .NET met behulp van C#. Volg deze handleiding voor ontwikkelaars voor stapsgewijze instructies, installatietips en praktische toepassingen."
-"title": "PDF-bladwijzers wijzigen met Aspose.PDF voor .NET&#58; een handleiding voor ontwikkelaars"
+"title": "PDF-bladwijzers wijzigen met Aspose.PDF voor .NET: een handleiding voor ontwikkelaars"
 "url": "/nl/net/bookmarks-navigation/modify-pdf-bookmarks-aspose-pdf-dotnet/"
 "weight": 1
 ---

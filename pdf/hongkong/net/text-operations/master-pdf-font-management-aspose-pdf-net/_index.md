@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 在 PDF 中設定預設字型。輕鬆確保文件間的一致性。"
-"title": "掌握 PDF 字體管理&#58;使用 Aspose.PDF for .NET 設定文件中的預設字體"
+"title": "掌握 PDF 字體管理:使用 Aspose.PDF for .NET 設定文件中的預設字體"
 "url": "/zh-hant/net/text-operations/master-pdf-font-management-aspose-pdf-net/"
 "weight": 1
 ---

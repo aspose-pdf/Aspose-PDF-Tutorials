@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "学习如何使用 Aspose.PDF for .NET 添加页码，并逐步指导如何实现浮动框 (FloatingBox) 功能。提升您的文档导航能力，提升专业性。"
-"title": "Aspose.PDF .NET&#58; 使用 FloatingBox 为 PDF 添加页码"
+"title": "Aspose.PDF .NET: 使用 FloatingBox 为 PDF 添加页码"
 "url": "/zh/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/"
 "weight": 1
 ---

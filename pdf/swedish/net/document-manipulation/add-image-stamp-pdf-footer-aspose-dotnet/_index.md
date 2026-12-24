@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Lär dig hur du lägger till en bildstämpel, till exempel en logotyp eller ett vattenmärke, i sidfoten på dina PDF-dokument med Aspose.PDF för .NET med den här omfattande guiden."
-"title": "Lägg till bildstämpel till PDF-sidfot med Aspose.PDF .NET &#5; En steg-för-steg-guide"
+"title": "Lägg till bildstämpel till PDF-sidfot med Aspose.PDF .NET: En steg-för-steg-guide"
 "url": "/sv/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/"
 "weight": 1
 ---

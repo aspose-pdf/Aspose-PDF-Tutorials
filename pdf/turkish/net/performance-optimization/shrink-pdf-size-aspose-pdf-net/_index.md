@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Bu kapsamlı kılavuzla Aspose.PDF for .NET kullanarak PDF dosya boyutlarını etkili bir şekilde nasıl azaltacağınızı öğrenin. Belgelerinizi zahmetsizce optimize edin ve depolama verimliliğini artırın."
-"title": "Aspose.PDF for .NET Kullanarak PDF Boyutu Nasıl Küçültülür&#58; Adım Adım Kılavuz"
+"title": "Aspose.PDF for .NET Kullanarak PDF Boyutu Nasıl Küçültülür: Adım Adım Kılavuz"
 "url": "/tr/net/performance-optimization/shrink-pdf-size-aspose-pdf-net/"
 "weight": 1
 ---

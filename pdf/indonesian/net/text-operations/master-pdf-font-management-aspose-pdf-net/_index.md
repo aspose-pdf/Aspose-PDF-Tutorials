@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengatur font default dalam PDF dengan Aspose.PDF untuk .NET. Pastikan konsistensi di seluruh dokumen dengan mudah."
-"title": "Master PDF Font Management&#58; Mengatur Font Default dalam Dokumen Menggunakan Aspose.PDF untuk .NET"
+"title": "Master PDF Font Management: Mengatur Font Default dalam Dokumen Menggunakan Aspose.PDF untuk .NET"
 "url": "/id/net/text-operations/master-pdf-font-management-aspose-pdf-net/"
 "weight": 1
 ---

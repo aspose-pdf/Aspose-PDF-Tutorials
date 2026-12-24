@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak usunąć osadzone czcionki z plików PDF za pomocą Aspose.PDF dla .NET. Zoptymalizuj wydajność PDF, zmniejsz rozmiar pliku i skróć czas ładowania dzięki temu przewodnikowi krok po kroku."
-"title": "Nieosadzone czcionki w plikach PDF przy użyciu Aspose.PDF dla .NET&#58; Zmniejsz rozmiar pliku i popraw wydajność"
+"title": "Nieosadzone czcionki w plikach PDF przy użyciu Aspose.PDF dla .NET: Zmniejsz rozmiar pliku i popraw wydajność"
 "url": "/pl/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/"
 "weight": 1
 ---

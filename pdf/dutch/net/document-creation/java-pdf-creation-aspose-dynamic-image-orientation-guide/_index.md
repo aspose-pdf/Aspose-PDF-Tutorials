@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u met Aspose.PDF voor .NET automatisch PDF-bestanden kunt maken op basis van Java. Daarbij wordt de beeldoriëntatie dynamisch aangepast op basis van de afmetingen."
-"title": "Java PDF-creatie met Aspose&#58; dynamische beeldoriëntatiegids voor .NET-ontwikkelaars"
+"title": "Java PDF-creatie met Aspose: dynamische beeldoriëntatiegids voor .NET-ontwikkelaars"
 "url": "/nl/net/document-creation/java-pdf-creation-aspose-dynamic-image-orientation-guide/"
 "weight": 1
 ---

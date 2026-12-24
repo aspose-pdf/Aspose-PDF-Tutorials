@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer PDF-bewerking onder de knie te krijgen met Aspose.PDF voor .NET. Deze handleiding behandelt het laden van documenten, het zoeken naar tekst en het toepassen van annotaties zoals doorhalingen."
-"title": "Beheers PDF-manipulatie met Aspose.PDF .NET&#58; handleiding voor laden, zoeken en annoteren"
+"title": "Beheers PDF-manipulatie met Aspose.PDF .NET: handleiding voor laden, zoeken en annoteren"
 "url": "/nl/net/document-manipulation/aspose-pdf-dotnet-mastering-pdfs-manipulation-guide/"
 "weight": 1
 ---

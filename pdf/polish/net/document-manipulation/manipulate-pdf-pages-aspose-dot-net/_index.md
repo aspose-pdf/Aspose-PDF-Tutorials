@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Naucz się efektywnie manipulować stronami PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje obracanie, powiększanie i ustawianie początków bez programu Adobe Acrobat."
-"title": "Efektywna manipulacja stronami PDF za pomocą Aspose.PDF dla .NET&#58; Podręcznik programisty"
+"title": "Efektywna manipulacja stronami PDF za pomocą Aspose.PDF dla .NET: Podręcznik programisty"
 "url": "/pl/net/document-manipulation/manipulate-pdf-pages-aspose-dot-net/"
 "weight": 1
 ---

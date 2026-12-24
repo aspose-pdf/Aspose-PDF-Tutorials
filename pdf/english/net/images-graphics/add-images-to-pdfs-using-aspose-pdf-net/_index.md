@@ -1,5 +1,5 @@
 ---
-title: "How to Add Images to PDFs Using Aspose.PDF for .NET&#58; A Complete Guide"
+title: "How to Add Images to PDFs Using Aspose.PDF for .NET: A Complete Guide"
 description: "Learn how to seamlessly add images to your PDF documents using Aspose.PDF for .NET. This step-by-step guide covers setup, implementation, and practical applications."
 date: "2025-04-12"
 weight: 1

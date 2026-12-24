@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Domine el arte de configurar márgenes de página y personalizar encabezados y pies de página en sus PDF con Aspose.PDF para .NET. Siga esta guía detallada para mejorar la consistencia del diseño de sus documentos."
-"title": "Aspose.PDF .NET&#58; Establecer márgenes de PDF y personalizar encabezados y pies de página"
+"title": "Aspose.PDF .NET: Establecer márgenes de PDF y personalizar encabezados y pies de página"
 "url": "/es/net/document-manipulation/aspose-pdf-net-master-pdfs-margins-headers-footers/"
 "weight": 1
 ---

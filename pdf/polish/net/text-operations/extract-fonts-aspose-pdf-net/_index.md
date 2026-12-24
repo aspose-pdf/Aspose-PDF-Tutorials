@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak wydajnie wyodrębniać czcionki z dokumentów PDF za pomocą Aspose.PDF dla .NET. Idealne do audytu dokumentów i cyfrowej konserwacji."
-"title": "Wyodrębnij czcionki z plików PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Wyodrębnij czcionki z plików PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/text-operations/extract-fonts-aspose-pdf-net/"
 "weight": 1
 ---

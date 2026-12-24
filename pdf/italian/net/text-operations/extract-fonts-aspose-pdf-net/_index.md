@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come estrarre in modo efficiente i font dai documenti PDF utilizzando Aspose.PDF per .NET. Perfetto per la verifica dei documenti e la conservazione digitale."
-"title": "Estrarre i font dai PDF utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Estrarre i font dai PDF utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/text-operations/extract-fonts-aspose-pdf-net/"
 "weight": 1
 ---

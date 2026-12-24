@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u tekst in PDF's kunt toevoegen en opmaken met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, opmaak, hyperlinks en praktische toepassingen."
-"title": "Leer PDF-tekstmanipulatie met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Leer PDF-tekstmanipulatie met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/text-operations/mastering-pdf-text-manipulation-aspose-dotnet/"
 "weight": 1
 ---

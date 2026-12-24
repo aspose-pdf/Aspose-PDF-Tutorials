@@ -1,5 +1,5 @@
 ---
-title: "Extract Images from PDF Signatures Using Aspose.PDF Java&#58; A Comprehensive Guide"
+title: "Extract Images from PDF Signatures Using Aspose.PDF Java: A Comprehensive Guide"
 description: "Learn how to automate image extraction from PDF signature fields with Aspose.PDF in Java. Streamline your document workflows with this step-by-step guide."
 date: "2025-04-14"
 weight: 1

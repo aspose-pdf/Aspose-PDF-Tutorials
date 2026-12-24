@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF kullanarak PDF dosyalarını nasıl optimize edeceğinizi öğrenin. Performansı artırmak için gereksiz nesneleri kaldırın ve resimleri sıkıştırın."
-"title": "Aspose.PDF Java Eğitimi&#58; Nesneleri Kaldırarak ve Görüntüleri Sıkıştırarak PDF'leri Optimize Edin"
+"title": "Aspose.PDF Java Eğitimi: Nesneleri Kaldırarak ve Görüntüleri Sıkıştırarak PDF'leri Optimize Edin"
 "url": "/tr/java/performance-optimization/optimize-pdfs-aspose-pdf-java-remove-compress-images/"
 "weight": 1
 ---

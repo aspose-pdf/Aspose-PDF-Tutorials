@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 문서의 텍스트를 회전하는 방법을 알아보세요. 이 종합 가이드에서는 설정, 코드 예제, 그리고 실제 적용 사례를 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에서 텍스트 회전 마스터하기&#58; 완벽한 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에서 텍스트 회전 마스터하기: 완벽한 가이드"
 "url": "/ko/net/text-operations/rotate-text-pdf-aspose-dotnet/"
 "weight": 1
 ---

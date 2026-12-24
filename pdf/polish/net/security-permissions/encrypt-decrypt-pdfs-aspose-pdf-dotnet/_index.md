@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak szyfrować i odszyfrowywać dokumenty PDF za pomocą Aspose.PDF dla .NET. Zwiększ bezpieczeństwo dokumentów dzięki szyfrowaniu RC4x128."
-"title": "Szyfruj i odszyfrowuj pliki PDF za pomocą Aspose.PDF dla .NET&nbsp; Łatwe zabezpieczanie dokumentów"
+"title": "Szyfruj i odszyfrowuj pliki PDF za pomocą Aspose.PDF dla .NET  Łatwe zabezpieczanie dokumentów"
 "url": "/pl/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

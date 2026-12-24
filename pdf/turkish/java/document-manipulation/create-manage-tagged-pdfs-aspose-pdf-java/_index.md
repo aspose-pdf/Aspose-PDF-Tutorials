@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF ile erişilebilir, etiketli PDF belgelerinin nasıl oluşturulacağını öğrenin. Başlıkları, paragrafları, notları ve dil ayarlarını yapılandırarak ekran okuyucular için belge erişilebilirliğini artırın."
-"title": "Java için Aspose.PDF'yi Kullanarak Etiketli PDF'ler Oluşturun ve Yönetin&#58; Belgelerinizdeki Erişilebilirliği Geliştirin"
+"title": "Java için Aspose.PDF'yi Kullanarak Etiketli PDF'ler Oluşturun ve Yönetin: Belgelerinizdeki Erişilebilirliği Geliştirin"
 "url": "/tr/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

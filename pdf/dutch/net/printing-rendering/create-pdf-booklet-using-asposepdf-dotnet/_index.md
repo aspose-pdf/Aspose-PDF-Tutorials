@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u uw standaard PDF-documenten kunt omzetten in professionele boekjes met behulp van Aspose.PDF .NET met deze stapsgewijze handleiding."
-"title": "Hoe u een PDF-boekje maakt met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u een PDF-boekje maakt met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/"
 "weight": 1
 ---

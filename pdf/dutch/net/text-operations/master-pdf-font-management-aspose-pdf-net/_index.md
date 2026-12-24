@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u standaardlettertypen in PDF's instelt met Aspose.PDF voor .NET. Zorg moeiteloos voor consistentie in al uw documenten."
-"title": "Master PDF-lettertypebeheer&#58; stel standaardlettertypen in documenten in met Aspose.PDF voor .NET"
+"title": "Master PDF-lettertypebeheer: stel standaardlettertypen in documenten in met Aspose.PDF voor .NET"
 "url": "/nl/net/text-operations/master-pdf-font-management-aspose-pdf-net/"
 "weight": 1
 ---

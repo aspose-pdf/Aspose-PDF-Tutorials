@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 C# 中的 Aspose.PDF for .NET 從 PDF 中提取欄位值。本指南涵蓋安裝、實施和最佳實務。"
-"title": "使用 Aspose.PDF for .NET 擷取 PDF 欄位值&#58;逐步指南"
+"title": "使用 Aspose.PDF for .NET 擷取 PDF 欄位值:逐步指南"
 "url": "/zh-hant/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/"
 "weight": 1
 ---

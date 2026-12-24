@@ -1,5 +1,5 @@
 ---
-title: "Aspose.PDF Java Guide&#58; Master Rotated Text in PDFs for Enhanced Document Design"
+title: "Aspose.PDF Java Guide: Master Rotated Text in PDFs for Enhanced Document Design"
 description: "Learn how to create and style rotated text fragments using Aspose.PDF for Java. Enhance your PDF designs with this comprehensive guide."
 date: "2025-04-14"
 weight: 1

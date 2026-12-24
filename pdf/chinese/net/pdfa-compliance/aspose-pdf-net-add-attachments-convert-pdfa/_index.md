@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF Net 代码教程"
-"title": "Aspose.PDF .NET&#58; 添加附件并转换为 PDF/A"
+"title": "Aspose.PDF .NET: 添加附件并转换为 PDF/A"
 "url": "/zh/net/pdfa-compliance/aspose-pdf-net-add-attachments-convert-pdfa/"
 "weight": 1
 ---

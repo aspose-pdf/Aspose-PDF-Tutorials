@@ -1,5 +1,5 @@
 ---
-title: "How to Add Attachments to PDFs Using Aspose.PDF .NET&#58; A Complete Guide for Developers"
+title: "How to Add Attachments to PDFs Using Aspose.PDF .NET: A Complete Guide for Developers"
 description: "Learn how to effortlessly add attachments to your PDFs using Aspose.PDF .NET. This step-by-step guide covers installation, implementation, and practical applications."
 date: "2025-04-10"
 weight: 1

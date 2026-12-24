@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u efficiënt afbeeldingen uit PDF-bestanden kunt extraheren met de krachtige Aspose.PDF voor Java-bibliotheek. Volg deze stapsgewijze handleiding om PDF-afbeeldingen te extraheren in uw Java-applicaties."
-"title": "Afbeeldingen uit PDF's extraheren en weergeven met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "Afbeeldingen uit PDF's extraheren en weergeven met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/images-graphics/aspose-pdf-java-extract-images/"
 "weight": 1
 ---

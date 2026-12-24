@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak wydajnie wyodrębniać zakładki z plików PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik zawiera instrukcje krok po kroku, fragmenty kodu i praktyczne zastosowania."
-"title": "Jak wyodrębnić zakładki z pliku PDF za pomocą Aspose.PDF .NET&#58; Podręcznik programisty"
+"title": "Jak wyodrębnić zakładki z pliku PDF za pomocą Aspose.PDF .NET: Podręcznik programisty"
 "url": "/pl/net/bookmarks-navigation/extract-bookmarks-aspose-pdf-net-guide/"
 "weight": 1
 ---

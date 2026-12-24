@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come modificare le password del proprietario e dell'utente in un documento PDF utilizzando Aspose.PDF per .NET. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche per la gestione sicura dei PDF."
-"title": "Come modificare le password dei PDF utilizzando Aspose.PDF per .NET&#58; proteggi facilmente i tuoi documenti"
+"title": "Come modificare le password dei PDF utilizzando Aspose.PDF per .NET: proteggi facilmente i tuoi documenti"
 "url": "/it/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/"
 "weight": 1
 ---

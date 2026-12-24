@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách kết hợp nhiều tệp PDF thành một tệp bằng tính năng N-Up của Aspose.PDF cho .NET. Thực hiện theo hướng dẫn toàn diện này để hợp lý hóa quá trình xử lý tài liệu của bạn."
-"title": "Tạo PDF N-Up hiệu quả bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Tạo PDF N-Up hiệu quả bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/document-manipulation/create-n-up-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

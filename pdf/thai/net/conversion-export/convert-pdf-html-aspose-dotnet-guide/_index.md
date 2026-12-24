@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "เรียนรู้วิธีการแปลงไฟล์ PDF เป็น HTML ด้วย Aspose.PDF สำหรับ .NET โดยใช้เอาต์พุตสตรีม ปรับปรุงการบูรณาการและการเข้าถึงเว็บของคุณ"
-"title": "แปลง PDF เป็น HTML โดยใช้ Aspose.PDF สำหรับ .NET&#58; คู่มือสตรีมเอาท์พุต"
+"title": "แปลง PDF เป็น HTML โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือสตรีมเอาท์พุต"
 "url": "/th/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/"
 "weight": 1
 ---

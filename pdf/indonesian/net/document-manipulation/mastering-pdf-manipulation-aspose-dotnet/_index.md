@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menguasai pemuatan, navigasi, dan modifikasi dokumen PDF menggunakan pustaka Aspose.PDF .NET yang canggih. Tingkatkan aplikasi Anda hari ini!"
-"title": "Kuasai Manipulasi PDF dengan Aspose.PDF .NET&#58; Muat dan Ubah Dokumen dengan Mudah"
+"title": "Kuasai Manipulasi PDF dengan Aspose.PDF .NET: Muat dan Ubah Dokumen dengan Mudah"
 "url": "/id/net/document-manipulation/mastering-pdf-manipulation-aspose-dotnet/"
 "weight": 1
 ---

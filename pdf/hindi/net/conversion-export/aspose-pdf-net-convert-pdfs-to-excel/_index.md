@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": ".NET के लिए Aspose.PDF का उपयोग करके PDF को Excel में परिवर्तित करने की उन्नत तकनीकें सीखें, डेटा निष्कर्षण को सरल बनाएं और उत्पादकता को अनुकूलित करें।"
-"title": "उन्नत पीडीएफ से एक्सेल रूपांतरण&#58; मास्टर Aspose.PDF .NET तकनीकों के लिए"
+"title": "उन्नत पीडीएफ से एक्सेल रूपांतरण: मास्टर Aspose.PDF .NET तकनीकों के लिए"
 "url": "/hi/net/conversion-export/aspose-pdf-net-convert-pdfs-to-excel/"
 "weight": 1
 ---

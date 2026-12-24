@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u bestandscompressie in PDF's kunt uitschakelen met Aspose.PDF voor .NET met deze uitgebreide handleiding. Verbeter vandaag nog uw vaardigheden in documentverwerking."
-"title": "Hoe u bestandscompressie in Aspose.PDF voor .NET kunt uitschakelen&#58; een stapsgewijze handleiding"
+"title": "Hoe u bestandscompressie in Aspose.PDF voor .NET kunt uitschakelen: een stapsgewijze handleiding"
 "url": "/nl/net/document-manipulation/disable-file-compression-aspose-pdf-net-guide/"
 "weight": 1
 ---

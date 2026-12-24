@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 驗證 PDF/A-1a 合規性。本指南提供逐步說明、程式碼範例和整合技巧。"
-"title": "如何使用 Aspose.PDF for .NET 驗證 PDF/A-1a&#58;綜合指南"
+"title": "如何使用 Aspose.PDF for .NET 驗證 PDF/A-1a:綜合指南"
 "url": "/zh-hant/net/pdfa-compliance/validate-pdf-a-1a-aspose-pdf-dotnet/"
 "weight": 1
 ---

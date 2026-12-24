@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a acceder y modificar las propiedades de PDF con Aspose.PDF para Java. Esta guía abarca los metadatos del documento, la configuración de ventanas, el orden de lectura y más."
-"title": "Cómo acceder y modificar propiedades de PDF con Aspose.PDF para Java&#58; una guía completa"
+"title": "Cómo acceder y modificar propiedades de PDF con Aspose.PDF para Java: una guía completa"
 "url": "/es/java/metadata-document-info/aspose-pdf-java-access-modify-properties/"
 "weight": 1
 ---

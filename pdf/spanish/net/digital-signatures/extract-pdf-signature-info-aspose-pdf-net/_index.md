@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a extraer información de firma digital de archivos PDF con Aspose.PDF para .NET. Esta guía paso a paso abarca la instalación, la implementación y las aplicaciones prácticas."
-"title": "Cómo extraer información de firma de PDF con Aspose.PDF .NET&#58; guía paso a paso"
+"title": "Cómo extraer información de firma de PDF con Aspose.PDF .NET: guía paso a paso"
 "url": "/es/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/"
 "weight": 1
 ---

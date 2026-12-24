@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "जावा के लिए Aspose.PDF का उपयोग करके PDF फ़ाइलों में XMP मेटाडेटा को निकालने और प्रबंधित करने का तरीका जानें। यह मार्गदर्शिका सेटअप, कोड उदाहरण और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "Java के लिए Aspose.PDF का उपयोग करके PDF से XMP मेटाडेटा निकालें&#58; एक व्यापक गाइड"
+"title": "Java के लिए Aspose.PDF का उपयोग करके PDF से XMP मेटाडेटा निकालें: एक व्यापक गाइड"
 "url": "/hi/java/metadata-document-info/extract-xmp-metadata-pdf-aspose-pdf-java/"
 "weight": 1
 ---

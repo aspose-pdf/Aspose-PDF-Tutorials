@@ -1,5 +1,5 @@
 ---
-title: "Creating Interactive PDFs with Aspose.PDF .NET&#58; Implementing Hover Actions for Enhanced Engagement"
+title: "Creating Interactive PDFs with Aspose.PDF .NET: Implementing Hover Actions for Enhanced Engagement"
 description: "Learn how to create interactive PDFs using Aspose.PDF for .NET by adding mouse hover actions. Enhance user engagement and comprehension in documents like reports, forms, and manuals."
 date: "2025-04-11"
 weight: 1

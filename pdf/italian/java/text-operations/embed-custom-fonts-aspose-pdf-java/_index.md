@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come incorporare font personalizzati nei documenti PDF utilizzando Aspose.PDF per Java, garantendo una tipografia coerente su tutte le piattaforme. Segui questa guida passo passo con esempi di codice."
-"title": "Incorporare font personalizzati nei PDF utilizzando Aspose.PDF per Java&#58; una guida completa"
+"title": "Incorporare font personalizzati nei PDF utilizzando Aspose.PDF per Java: una guida completa"
 "url": "/it/java/text-operations/embed-custom-fonts-aspose-pdf-java/"
 "weight": 1
 ---

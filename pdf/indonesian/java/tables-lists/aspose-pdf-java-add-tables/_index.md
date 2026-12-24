@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara menambahkan dan menyesuaikan tabel dalam dokumen PDF dengan mudah menggunakan Aspose.PDF Java. Tingkatkan keterampilan manipulasi PDF Anda secara efisien."
-"title": "Menguasai Menambahkan Tabel ke PDF dengan Aspose.PDF Java&#58; Panduan Lengkap"
+"title": "Menguasai Menambahkan Tabel ke PDF dengan Aspose.PDF Java: Panduan Lengkap"
 "url": "/id/java/tables-lists/aspose-pdf-java-add-tables/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 在 PDF 中新增文字和不可見註解。透過我們的逐步指南有效地增強您的文件。"
-"title": "使用 Aspose.PDF for Java 在 PDF 中加入文字和隱形註解&#58;綜合指南"
+"title": "使用 Aspose.PDF for Java 在 PDF 中加入文字和隱形註解:綜合指南"
 "url": "/zh-hant/java/forms-annotations/aspose-pdf-java-text-invisible-annotations-guide/"
 "weight": 1
 ---

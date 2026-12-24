@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aprenda a extraer texto de manera eficiente de cada página de un documento PDF usando Aspose.PDF para .NET con este tutorial paso a paso."
-"title": "Extraer texto de cada página con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Extraer texto de cada página con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/text-operations/aspose-pdf-net-extract-text-by-page/"
 "weight": 1
 ---

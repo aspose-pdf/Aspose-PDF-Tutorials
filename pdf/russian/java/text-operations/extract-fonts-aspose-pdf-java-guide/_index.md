@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Узнайте, как эффективно извлекать шрифты из PDF с помощью Aspose.PDF для Java. Обеспечьте согласованность шрифтов и анализ дизайна с помощью этого пошагового руководства."
-"title": "Извлечение шрифтов из PDF с помощью Aspose.PDF Java&#58; Подробное руководство"
+"title": "Извлечение шрифтов из PDF с помощью Aspose.PDF Java: Подробное руководство"
 "url": "/ru/java/text-operations/extract-fonts-aspose-pdf-java-guide/"
 "weight": 1
 ---

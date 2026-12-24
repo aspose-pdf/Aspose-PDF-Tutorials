@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come estrarre facilmente le filigrane dai file PDF utilizzando Aspose.PDF per .NET. Questa guida passo passo illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Come estrarre filigrane dai PDF utilizzando Aspose.PDF .NET&#58; una guida passo passo"
+"title": "Come estrarre filigrane dai PDF utilizzando Aspose.PDF .NET: una guida passo passo"
 "url": "/it/net/watermarks-backgrounds/extract-pdf-watermarks-aspose-pdf-net/"
 "weight": 1
 ---

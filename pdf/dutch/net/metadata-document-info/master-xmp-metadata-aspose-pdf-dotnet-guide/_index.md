@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Leer hoe u PDF-metadata beheert met Aspose.PDF voor .NET. Deze handleiding behandelt het efficiënt toevoegen, wijzigen en verwijderen van XMP-metadata."
-"title": "Beheers XMP-metadatamanipulatie met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Beheers XMP-metadatamanipulatie met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/metadata-document-info/master-xmp-metadata-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 PDF에 애플리케이션 링크를 포함하는 방법을 알아보고, 사용자 상호작용과 문서 유용성을 향상하세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에 애플리케이션 링크 삽입하기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에 애플리케이션 링크 삽입하기: 종합 가이드"
 "url": "/ko/net/bookmarks-navigation/embed-application-links-aspose-pdf-net/"
 "weight": 1
 ---

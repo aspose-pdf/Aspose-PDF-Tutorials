@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak bezproblemowo dodawać stemple graficzne, takie jak logo, do każdej strony pliku PDF za pomocą Aspose.PDF dla .NET. Ulepsz swoje dokumenty dzięki profesjonalnemu brandingowi."
-"title": "Dodawanie stempli graficznych do plików PDF za pomocą Aspose.PDF dla .NET&#58; Przewodnik krok po kroku"
+"title": "Dodawanie stempli graficznych do plików PDF za pomocą Aspose.PDF dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/images-graphics/add-image-stamp-to-pdf-aspose-dotnet/"
 "weight": 1
 ---

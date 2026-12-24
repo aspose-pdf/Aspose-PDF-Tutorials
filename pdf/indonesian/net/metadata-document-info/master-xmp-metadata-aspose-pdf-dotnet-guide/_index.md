@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Pelajari cara mengelola metadata PDF menggunakan Aspose.PDF untuk .NET. Panduan ini membahas cara menambahkan, mengubah, dan menghapus metadata XMP secara efisien."
-"title": "Kuasai Manipulasi Metadata XMP dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Kuasai Manipulasi Metadata XMP dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/metadata-document-info/master-xmp-metadata-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

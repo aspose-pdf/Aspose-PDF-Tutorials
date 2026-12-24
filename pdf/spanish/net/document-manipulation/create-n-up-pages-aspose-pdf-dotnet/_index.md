@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a crear documentos PDF multipágina (N-Up) a partir de páginas individuales con Aspose.PDF para .NET. Optimice sus flujos de trabajo de procesamiento de documentos."
-"title": "Cree páginas N-Up en .NET con Aspose.PDF&#58; una guía completa"
+"title": "Cree páginas N-Up en .NET con Aspose.PDF: una guía completa"
 "url": "/es/net/document-manipulation/create-n-up-pages-aspose-pdf-dotnet/"
 "weight": 1
 ---

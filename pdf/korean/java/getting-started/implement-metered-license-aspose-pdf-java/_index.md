@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 계량형 라이선스를 구현하는 방법을 알아보세요. 이 가이드에서는 Java 애플리케이션 최적화를 위한 설정, 구성 및 문제 해결 방법을 다룹니다."
-"title": "Aspose.PDF에서 Java용 계량형 라이선스 구현하기&#58; 단계별 가이드"
+"title": "Aspose.PDF에서 Java용 계량형 라이선스 구현하기: 단계별 가이드"
 "url": "/ko/java/getting-started/implement-metered-license-aspose-pdf-java/"
 "weight": 1
 ---

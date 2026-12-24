@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come ridurre le immagini nei file PDF utilizzando Aspose.PDF per .NET, riducendo le dimensioni dei file senza compromettere la qualità. Perfetto per un caricamento più rapido e un'archiviazione efficiente."
-"title": "Riduzione rapida delle immagini nei PDF con Aspose.PDF .NET&#58; ottimizza e comprimi le immagini in modo efficiente"
+"title": "Riduzione rapida delle immagini nei PDF con Aspose.PDF .NET: ottimizza e comprimi le immagini in modo efficiente"
 "url": "/it/net/images-graphics/optimize-pdf-images-aspose-net-fast-compression/"
 "weight": 1
 ---

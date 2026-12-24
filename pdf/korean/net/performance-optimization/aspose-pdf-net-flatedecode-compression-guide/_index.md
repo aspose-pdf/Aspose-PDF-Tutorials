@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET에서 FlateDecode 압축을 사용하여 PDF 파일 크기를 줄이는 방법을 알아보세요. 이 가이드를 따라 이미지를 최적화하고, 성능을 개선하고, 품질을 유지하세요."
-"title": "Aspose.PDF .NET을 사용하여 PDF 최적화하기&#58; Master FlateDecode 압축 기술"
+"title": "Aspose.PDF .NET을 사용하여 PDF 최적화하기: Master FlateDecode 압축 기술"
 "url": "/ko/net/performance-optimization/aspose-pdf-net-flatedecode-compression-guide/"
 "weight": 1
 ---

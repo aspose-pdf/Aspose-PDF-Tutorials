@@ -1,5 +1,5 @@
 ---
-title: "Mastering PDF Annotations&#58; Free Text with Aspose.PDF .NET"
+title: "Mastering PDF Annotations: Free Text with Aspose.PDF .NET"
 description: "A code tutorial for Aspose.PDF Net"
 date: "2025-04-11"
 weight: 1

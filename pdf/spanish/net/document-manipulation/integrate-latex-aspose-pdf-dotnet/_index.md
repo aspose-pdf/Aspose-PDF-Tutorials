@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a integrar LaTeX en archivos PDF con Aspose.PDF para .NET. Mejore sus documentos con expresiones matemáticas y fórmulas científicas profesionales."
-"title": "Dominando Aspose.PDF .NET&#58; Integre LaTeX sin problemas en tablas y celdas PDF"
+"title": "Dominando Aspose.PDF .NET: Integre LaTeX sin problemas en tablas y celdas PDF"
 "url": "/es/net/document-manipulation/integrate-latex-aspose-pdf-dotnet/"
 "weight": 1
 ---

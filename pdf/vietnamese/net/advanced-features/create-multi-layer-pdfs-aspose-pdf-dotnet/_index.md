@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tạo tài liệu PDF nhiều lớp động và tương tác bằng Aspose.PDF cho .NET với hướng dẫn từng bước này."
-"title": "Cách tạo PDF nhiều lớp bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách tạo PDF nhiều lớp bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

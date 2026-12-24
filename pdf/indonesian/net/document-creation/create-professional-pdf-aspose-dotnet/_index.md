@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuat dokumen PDF profesional dengan tata letak yang tepat menggunakan Aspose.PDF untuk .NET. Temukan pengaturan halaman, kotak mengambang, dan judul bernomor."
-"title": "Buat PDF Profesional Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Buat PDF Profesional Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/document-creation/create-professional-pdf-aspose-dotnet/"
 "weight": 1
 ---

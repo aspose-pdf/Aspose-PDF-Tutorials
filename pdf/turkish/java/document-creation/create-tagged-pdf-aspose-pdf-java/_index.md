@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java'yı kullanarak etiketli PDF belgelerinin nasıl oluşturulacağını ve yapılandırılacağını öğrenin ve tüm kullanıcılar için erişilebilirliği artırın."
-"title": "Java için Aspose.PDF ile Erişilebilir Etiketli PDF'ler Oluşturun&#58; Adım Adım Kılavuz"
+"title": "Java için Aspose.PDF ile Erişilebilir Etiketli PDF'ler Oluşturun: Adım Adım Kılavuz"
 "url": "/tr/java/document-creation/create-tagged-pdf-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,6 +1,6 @@
 ---
 "date": "2025-04-14"
-"description": "เรียนรู้วิธีลบรายการเมตาข้อมูลเฉพาะ เช่น 'pdfaid&#58;part' และ 'dc&#58;format' จากไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ Java ปฏิบัติตามคำแนะนำทีละขั้นตอนนี้เพื่อการจัดการ PDF อย่างมีประสิทธิภาพ"
+"description": "เรียนรู้วิธีลบรายการเมตาข้อมูลเฉพาะ เช่น 'pdfaid:part' และ 'dc:format' จากไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ Java ปฏิบัติตามคำแนะนำทีละขั้นตอนนี้เพื่อการจัดการ PDF อย่างมีประสิทธิภาพ"
 "title": "วิธีลบข้อมูลเมตาเฉพาะจาก PDF โดยใช้ Aspose.PDF สำหรับ Java - คำแนะนำที่ครอบคลุม"
 "url": "/th/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/"
 "weight": 1

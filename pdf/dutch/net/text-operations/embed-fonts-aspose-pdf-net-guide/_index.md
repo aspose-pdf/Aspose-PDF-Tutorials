@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u lettertypen in uw PDF-documenten kunt insluiten met Aspose.PDF voor .NET. Zorg voor consistente typografie op alle platforms met deze uitgebreide tutorial."
-"title": "Lettertypen in PDF's insluiten met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Lettertypen in PDF's insluiten met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/text-operations/embed-fonts-aspose-pdf-net-guide/"
 "weight": 1
 ---

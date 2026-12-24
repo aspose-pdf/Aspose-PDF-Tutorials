@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe je PDF-bestanden efficiënt kunt samenvoegen met Aspose.PDF voor Java. Deze handleiding behandelt de installatie, code-implementatie en praktische toepassingen."
-"title": "Efficiënte PDF-samenvoeging met Aspose.PDF Java&#58; een uitgebreide handleiding"
+"title": "Efficiënte PDF-samenvoeging met Aspose.PDF Java: een uitgebreide handleiding"
 "url": "/nl/java/document-manipulation/master-pdf-concatenation-aspose-pdf-java/"
 "weight": 1
 ---

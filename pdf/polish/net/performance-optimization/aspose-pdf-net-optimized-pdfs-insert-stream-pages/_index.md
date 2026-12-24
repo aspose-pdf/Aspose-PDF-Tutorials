@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak zoptymalizować zarządzanie plikami PDF w .NET za pomocą Aspose.PDF. Ten przewodnik obejmuje wstawianie stron, obsługę strumienia i techniki optymalizacji wydajności w celu bezproblemowej manipulacji dokumentami."
-"title": "Efektywne zarządzanie plikami PDF w środowisku .NET przy użyciu funkcji Aspose.PDF&#58; Insert and Stream Pages"
+"title": "Efektywne zarządzanie plikami PDF w środowisku .NET przy użyciu funkcji Aspose.PDF: Insert and Stream Pages"
 "url": "/pl/net/performance-optimization/aspose-pdf-net-optimized-pdfs-insert-stream-pages/"
 "weight": 1
 ---

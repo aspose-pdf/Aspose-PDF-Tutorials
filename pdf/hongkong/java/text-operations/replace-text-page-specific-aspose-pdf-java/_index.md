@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 有效地替換 PDF 文件特定頁面上的文字。輕鬆、精確地自動化您的文件編輯任務。"
-"title": "使用 Aspose.PDF for Java 取代特定 PDF 頁面上的文字&#58;綜合指南"
+"title": "使用 Aspose.PDF for Java 取代特定 PDF 頁面上的文字:綜合指南"
 "url": "/zh-hant/java/text-operations/replace-text-page-specific-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak bez wysiłku dodawać załączniki do plików PDF za pomocą Aspose.PDF .NET. Ten przewodnik krok po kroku obejmuje instalację, wdrożenie i praktyczne zastosowania."
-"title": "Jak dodawać załączniki do plików PDF za pomocą Aspose.PDF .NET&#58; Kompletny przewodnik dla programistów"
+"title": "Jak dodawać załączniki do plików PDF za pomocą Aspose.PDF .NET: Kompletny przewodnik dla programistów"
 "url": "/pl/net/attachments-embedded-files/add-attachments-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách tích hợp JavaScript liền mạch vào PDF của bạn bằng Aspose.PDF cho Java. Cải thiện việc gửi biểu mẫu và tương tác của người dùng với hướng dẫn chi tiết này."
-"title": "Tích hợp JavaScript thành thạo trong PDF với Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Tích hợp JavaScript thành thạo trong PDF với Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/forms-annotations/master-javascript-integration-aspose-pdf-java/"
 "weight": 1
 ---

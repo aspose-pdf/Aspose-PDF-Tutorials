@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 표준 PDF를 호환되는 PDF/A 형식으로 변환하는 방법을 알아보고 장기적인 접근성과 규정 준수를 확보하세요."
-"title": "Aspose.PDF for Java를 사용하여 PDF를 PDF/A로 변환하는 방법&#58; 단계별 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF를 PDF/A로 변환하는 방법: 단계별 가이드"
 "url": "/ko/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/"
 "weight": 1
 ---

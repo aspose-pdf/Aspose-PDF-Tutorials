@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak wydajnie wyodrębniać i wyszukiwać tekst z plików PDF za pomocą Aspose.PDF dla .NET. Postępuj zgodnie z tym przewodnikiem, aby poznać praktyczne kroki implementacji."
-"title": "Opanuj ekstrakcję tekstu PDF w .NET przy użyciu Aspose.PDF&#58; Kompleksowy przewodnik"
+"title": "Opanuj ekstrakcję tekstu PDF w .NET przy użyciu Aspose.PDF: Kompleksowy przewodnik"
 "url": "/pl/net/text-operations/mastering-pdf-text-extraction-dotnet-asposepdf/"
 "weight": 1
 ---

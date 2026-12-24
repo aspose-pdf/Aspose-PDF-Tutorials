@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF 표를 만들고 사용자 지정하는 방법을 알아보세요. 이 가이드에서는 설정, 표 생성, 사용자 지정 및 실제 적용 방법을 다룹니다."
-"title": "Aspose.PDF for Java를 사용하여 PDF 테이블 만들기 및 사용자 정의하기&#58; 완벽한 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF 테이블 만들기 및 사용자 정의하기: 완벽한 가이드"
 "url": "/ko/java/tables-lists/create-customize-tables-aspose-pdf-java/"
 "weight": 1
 ---

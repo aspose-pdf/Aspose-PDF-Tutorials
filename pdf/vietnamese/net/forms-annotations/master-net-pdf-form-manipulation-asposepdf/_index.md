@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Khám phá cách mở, chỉnh sửa và lưu biểu mẫu PDF hiệu quả bằng Aspose.PDF cho .NET. Hoàn hảo cho các nhà phát triển hợp lý hóa quá trình xử lý tài liệu."
-"title": "Làm chủ việc xử lý biểu mẫu PDF trong .NET với Aspose.PDF&#58; Hướng dẫn đầy đủ"
+"title": "Làm chủ việc xử lý biểu mẫu PDF trong .NET với Aspose.PDF: Hướng dẫn đầy đủ"
 "url": "/vi/net/forms-annotations/master-net-pdf-form-manipulation-asposepdf/"
 "weight": 1
 ---

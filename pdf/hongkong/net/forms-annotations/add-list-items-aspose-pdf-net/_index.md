@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "透過逐步說明和實際範例了解如何使用 Aspose.PDF for .NET 將清單項目新增至現有 PDF 表單。立即簡化您的文件工作流程。"
-"title": "使用 Aspose.PDF .NET&#58; 將清單項目新增至 PDF 表單完整指南"
+"title": "使用 Aspose.PDF .NET: 將清單項目新增至 PDF 表單完整指南"
 "url": "/zh-hant/net/forms-annotations/add-list-items-aspose-pdf-net/"
 "weight": 1
 ---

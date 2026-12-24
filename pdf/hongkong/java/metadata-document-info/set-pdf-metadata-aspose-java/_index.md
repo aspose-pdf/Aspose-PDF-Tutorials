@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 有效管理和修改 PDF 元資料。本指南涵蓋設定作者、標題、關鍵字等。"
-"title": "如何使用 Aspose.PDF for Java 設定 PDF 元資料&#58;綜合指南"
+"title": "如何使用 Aspose.PDF for Java 設定 PDF 元資料:綜合指南"
 "url": "/zh-hant/java/metadata-document-info/set-pdf-metadata-aspose-java/"
 "weight": 1
 ---

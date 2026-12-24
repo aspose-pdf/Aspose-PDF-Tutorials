@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Naučte se, jak optimalizovat soubory PDF pomocí Aspose.PDF pro Javu. Odstraňte nepotřebné objekty a komprimujte obrázky pro zvýšení výkonu."
-"title": "Výukový program Aspose.PDF v Javě&#58; Optimalizace PDF souborů odstraněním objektů a kompresí obrázků"
+"title": "Výukový program Aspose.PDF v Javě: Optimalizace PDF souborů odstraněním objektů a kompresí obrázků"
 "url": "/cs/java/performance-optimization/optimize-pdfs-aspose-pdf-java-remove-compress-images/"
 "weight": 1
 ---

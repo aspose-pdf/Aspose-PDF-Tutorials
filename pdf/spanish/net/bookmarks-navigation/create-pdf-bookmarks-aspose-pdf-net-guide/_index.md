@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a crear y administrar marcadores en archivos PDF fácilmente con Aspose.PDF para .NET. Siga esta guía paso a paso para una navegación optimizada en los documentos."
-"title": "Cómo crear marcadores PDF con Aspose.PDF .NET&#58; una guía completa"
+"title": "Cómo crear marcadores PDF con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/bookmarks-navigation/create-pdf-bookmarks-aspose-pdf-net-guide/"
 "weight": 1
 ---

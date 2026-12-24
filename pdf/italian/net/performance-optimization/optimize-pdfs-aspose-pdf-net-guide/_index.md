@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come ottimizzare i documenti PDF utilizzando Aspose.PDF .NET per migliorare le prestazioni web e i tempi di caricamento. Aumenta il coinvolgimento degli utenti con file PDF ottimizzati."
-"title": "Ottimizzare i PDF per le prestazioni Web utilizzando Aspose.PDF .NET&#58; una guida passo passo"
+"title": "Ottimizzare i PDF per le prestazioni Web utilizzando Aspose.PDF .NET: una guida passo passo"
 "url": "/it/net/performance-optimization/optimize-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

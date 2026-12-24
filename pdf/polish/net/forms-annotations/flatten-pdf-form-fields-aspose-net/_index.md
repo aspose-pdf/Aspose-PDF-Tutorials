@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak spłaszczyć pola formularza PDF za pomocą Aspose.PDF dla .NET. Upewnij się, że Twoje dokumenty pozostaną nieedytowalne dzięki temu kompleksowemu przewodnikowi dla programistów."
-"title": "Jak spłaszczyć pola formularza PDF za pomocą Aspose.PDF dla .NET&#58; Podręcznik programisty"
+"title": "Jak spłaszczyć pola formularza PDF za pomocą Aspose.PDF dla .NET: Podręcznik programisty"
 "url": "/pl/net/forms-annotations/flatten-pdf-form-fields-aspose-net/"
 "weight": 1
 ---

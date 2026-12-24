@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF .NET 將 PDF 文件轉換為高品質的 PNG 圖像，確保透過字體提示實現清晰的文字呈現。"
-"title": "使用 Aspose.PDF .NET&#58; 將 PDF 轉換為 PNG增強字體提示以實現清晰的文字渲染"
+"title": "使用 Aspose.PDF .NET: 將 PDF 轉換為 PNG增強字體提示以實現清晰的文字渲染"
 "url": "/zh-hant/net/conversion-export/convert-pdf-png-aspose-net-font-hinting/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java ile PDF'leri etkili bir şekilde düzenlemeyi öğrenin. Bu kılavuz PDF'leri zahmetsizce açmayı, değiştirmeyi ve kaydetmeyi kapsar."
-"title": "Aspose.PDF&#58; Kullanarak Java'da PDF İşlemede Ustalaşın Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF: Kullanarak Java'da PDF İşlemede Ustalaşın Kapsamlı Bir Kılavuz"
 "url": "/tr/java/document-manipulation/java-aspose-pdf-manipulation-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come aggiungere annotazioni con collegamenti ipertestuali e collegamenti ipertestuali di testo libero nei PDF utilizzando Aspose.PDF per .NET. Arricchisci i tuoi documenti con link cliccabili."
-"title": "Come aggiungere collegamenti ipertestuali nei PDF utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Come aggiungere collegamenti ipertestuali nei PDF utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/"
 "weight": 1
 ---

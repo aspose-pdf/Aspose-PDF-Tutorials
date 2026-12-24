@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 페이지 수를 효율적으로 검색하고 수정하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.PDF for .NET을 이용한 PDF 페이지 수 조작 마스터하기&#58; 완벽한 가이드"
+"title": "Aspose.PDF for .NET을 이용한 PDF 페이지 수 조작 마스터하기: 완벽한 가이드"
 "url": "/ko/net/document-manipulation/mastering-pdf-manipulation-aspose-pdf-net/"
 "weight": 1
 ---

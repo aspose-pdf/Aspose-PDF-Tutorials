@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tùy chỉnh PDF bằng Aspose.PDF cho .NET bằng cách thiết lập lề trang và vẽ đường. Hoàn hảo cho các nhà phát triển muốn cải thiện định dạng tài liệu."
-"title": "Cách tùy chỉnh PDF bằng Aspose.PDF cho .NET&#58; Thiết lập lề trang và vẽ đường"
+"title": "Cách tùy chỉnh PDF bằng Aspose.PDF cho .NET: Thiết lập lề trang và vẽ đường"
 "url": "/vi/net/document-manipulation/customize-pdfs-aspose-pdf-set-margins-draw-lines/"
 "weight": 1
 ---

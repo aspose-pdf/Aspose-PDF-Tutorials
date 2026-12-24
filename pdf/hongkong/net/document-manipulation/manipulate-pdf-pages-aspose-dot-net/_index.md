@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "學習使用 Aspose.PDF for .NET 有效地操作 PDF 頁面。本指南說明如何在不使用 Adobe Acrobat 的情況下旋轉、縮放和設定原點。"
-"title": "使用 Aspose.PDF for .NET&#58; 實現高效率的 PDF 頁面操作開發者指南"
+"title": "使用 Aspose.PDF for .NET: 實現高效率的 PDF 頁面操作開發者指南"
 "url": "/zh-hant/net/document-manipulation/manipulate-pdf-pages-aspose-dot-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come ridurre le dimensioni dei file PDF e migliorare le prestazioni collegando i flussi duplicati con Aspose.PDF per .NET. Segui la nostra semplice guida per ottimizzare i tuoi documenti."
-"title": "Ottimizza i PDF in modo efficiente&#58; collega i flussi duplicati utilizzando Aspose.PDF per .NET"
+"title": "Ottimizza i PDF in modo efficiente: collega i flussi duplicati utilizzando Aspose.PDF per .NET"
 "url": "/it/net/performance-optimization/optimize-pdfs-aspose-pdf-link-duplicate-streams/"
 "weight": 1
 ---

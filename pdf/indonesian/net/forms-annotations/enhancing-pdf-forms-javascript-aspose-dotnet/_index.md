@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara menyempurnakan formulir PDF Anda menggunakan JavaScript dan Aspose.PDF untuk .NET. Panduan ini mencakup pengaturan, penerapan tindakan, dan pemecahan masalah untuk membuat dokumen Anda interaktif."
-"title": "Meningkatkan Formulir PDF dengan JavaScript Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Meningkatkan Formulir PDF dengan JavaScript Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/forms-annotations/enhancing-pdf-forms-javascript-aspose-dotnet/"
 "weight": 1
 ---

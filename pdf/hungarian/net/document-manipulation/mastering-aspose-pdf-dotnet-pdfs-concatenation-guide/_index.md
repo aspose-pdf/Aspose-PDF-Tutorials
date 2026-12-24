@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Tanulja meg, hogyan fűzhet össze PDF fájlokat az Aspose.PDF for .NET használatával ezzel az átfogó útmutatóval. Egyszerűsítse dokumentumfeldolgozási feladatait könnyedén."
-"title": "Master Aspose.PDF .NET-hez&#5; Hatékony PDF-összefűzési útmutató"
+"title": "Master Aspose.PDF .NET-hez: Hatékony PDF-összefűzési útmutató"
 "url": "/hu/net/document-manipulation/mastering-aspose-pdf-dotnet-pdfs-concatenation-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Un tutoriel de code pour Aspose.PDF Net"
-"title": "Aspose.PDF .NET &#58; ajouter des pièces jointes et convertir au format PDF/A"
+"title": "Aspose.PDF .NET: ajouter des pièces jointes et convertir au format PDF/A"
 "url": "/fr/net/pdfa-compliance/aspose-pdf-net-add-attachments-convert-pdfa/"
 "weight": 1
 ---

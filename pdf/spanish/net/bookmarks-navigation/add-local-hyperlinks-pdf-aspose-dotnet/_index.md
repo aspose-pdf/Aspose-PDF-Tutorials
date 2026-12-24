@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a mejorar sus documentos PDF añadiendo hipervínculos locales con Aspose.PDF para .NET. Esta guía paso a paso abarca todo, desde la configuración hasta la implementación, mejorando la navegación y la interactividad."
-"title": "Cómo agregar hipervínculos locales a archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo agregar hipervínculos locales a archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/bookmarks-navigation/add-local-hyperlinks-pdf-aspose-dotnet/"
 "weight": 1
 ---

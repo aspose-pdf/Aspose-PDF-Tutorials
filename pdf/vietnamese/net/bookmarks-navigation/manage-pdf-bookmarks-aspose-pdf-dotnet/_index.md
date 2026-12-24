@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách tự động trích xuất và quản lý dấu trang PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, đọc chi tiết dấu trang và ứng dụng thực tế."
-"title": "Quản lý dấu trang PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Quản lý dấu trang PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-dotnet/"
 "weight": 1
 ---

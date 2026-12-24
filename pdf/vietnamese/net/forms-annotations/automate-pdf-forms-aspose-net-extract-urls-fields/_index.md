@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách tự động trích xuất dữ liệu từ biểu mẫu PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm trích xuất giá trị trường và truy xuất URL nút gửi hiệu quả."
-"title": "Tự động hóa biểu mẫu PDF với Aspose.PDF cho .NET&#58; Trích xuất trường & URL Hướng dẫn"
+"title": "Tự động hóa biểu mẫu PDF với Aspose.PDF cho .NET: Trích xuất trường & URL Hướng dẫn"
 "url": "/vi/net/forms-annotations/automate-pdf-forms-aspose-net-extract-urls-fields/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come estrarre proprietà di pagina come dimensioni e misure di riquadri dai PDF utilizzando Aspose.PDF per .NET. Migliora i tuoi flussi di lavoro di elaborazione dei documenti con questa guida completa."
-"title": "Come estrarre le proprietà delle pagine PDF utilizzando Aspose.PDF .NET&#58; una guida passo passo"
+"title": "Come estrarre le proprietà delle pagine PDF utilizzando Aspose.PDF .NET: una guida passo passo"
 "url": "/it/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/"
 "weight": 1
 ---

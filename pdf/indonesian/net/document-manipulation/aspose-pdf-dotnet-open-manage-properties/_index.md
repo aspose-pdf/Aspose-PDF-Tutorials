@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuka, mengambil, dan menampilkan properti dokumen PDF menggunakan Aspose.PDF untuk .NET. Tingkatkan pengalaman menonton PDF Anda di berbagai aplikasi."
-"title": "Kuasai Manajemen PDF&#58; Buka dan Kelola Properti Dokumen dengan Aspose.PDF untuk .NET"
+"title": "Kuasai Manajemen PDF: Buka dan Kelola Properti Dokumen dengan Aspose.PDF untuk .NET"
 "url": "/id/net/document-manipulation/aspose-pdf-dotnet-open-manage-properties/"
 "weight": 1
 ---

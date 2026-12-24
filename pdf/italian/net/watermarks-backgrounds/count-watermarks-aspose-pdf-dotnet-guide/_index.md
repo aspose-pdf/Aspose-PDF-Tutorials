@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come contare le filigrane nei file PDF utilizzando Aspose.PDF per .NET. Questa guida completa illustra la configurazione, gli esempi di codice e le best practice."
-"title": "Contare le filigrane nei PDF utilizzando Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Contare le filigrane nei PDF utilizzando Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/watermarks-backgrounds/count-watermarks-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

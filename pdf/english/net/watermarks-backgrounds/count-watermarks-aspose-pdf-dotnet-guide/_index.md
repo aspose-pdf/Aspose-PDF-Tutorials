@@ -1,5 +1,5 @@
 ---
-title: "Count Watermarks in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "Count Watermarks in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to count watermarks in PDF files using Aspose.PDF for .NET. This comprehensive guide covers setup, code examples, and best practices."
 date: "2025-04-11"
 weight: 1

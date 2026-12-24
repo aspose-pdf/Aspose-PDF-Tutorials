@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 加密和解密 PDF 文件。使用 RC4x128 加密增強文件安全性。"
-"title": "使用 Aspose.PDF for .NET&#58; 加密和解密 PDF輕鬆保護您的文檔"
+"title": "使用 Aspose.PDF for .NET: 加密和解密 PDF輕鬆保護您的文檔"
 "url": "/zh-hant/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

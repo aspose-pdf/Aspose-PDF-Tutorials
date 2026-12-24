@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "PDF belgelerinde regex aramaları yüklemek, düzenlemek ve gerçekleştirmek için Aspose.PDF for .NET'i nasıl kullanacağınızı öğrenin. Belge işleme görevlerinizi verimli bir şekilde otomatikleştirin."
-"title": "PDF Manipülasyonunda Ustalaşma&#58; Regex Aramaları ve Belge İşleme için Aspose.PDF .NET"
+"title": "PDF Manipülasyonunda Ustalaşma: Regex Aramaları ve Belge İşleme için Aspose.PDF .NET"
 "url": "/tr/net/document-manipulation/aspose-pdf-net-regex-searching/"
 "weight": 1
 ---

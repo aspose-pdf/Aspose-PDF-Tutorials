@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Naucz się tworzyć dostępne, stylizowane i oznaczone dokumenty PDF przy użyciu Aspose.PDF dla .NET. Opanuj tworzenie zgodnych plików PDF ze strukturalnymi tabelami i ulepszoną dostępnością."
-"title": "Opanowanie tworzenia dostępnych plików PDF za pomocą Aspose.PDF .NET&#58; Tworzenie oznaczonych plików PDF za pomocą tabel ze stylami"
+"title": "Opanowanie tworzenia dostępnych plików PDF za pomocą Aspose.PDF .NET: Tworzenie oznaczonych plików PDF za pomocą tabel ze stylami"
 "url": "/pl/net/advanced-features/aspose-pdf-net-tagged-pdfs-styled-tables/"
 "weight": 1
 ---

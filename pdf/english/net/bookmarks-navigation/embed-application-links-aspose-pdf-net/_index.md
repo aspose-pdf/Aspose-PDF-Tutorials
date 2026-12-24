@@ -1,5 +1,5 @@
 ---
-title: "Embed Application Links in PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Embed Application Links in PDFs Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to embed application links in your PDFs using Aspose.PDF for .NET, enhancing user interaction and document usability."
 date: "2025-04-12"
 weight: 1

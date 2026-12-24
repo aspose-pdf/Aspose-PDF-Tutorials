@@ -1,5 +1,5 @@
 ---
-title: "Optimize PDFs Efficiently&#58; Link Duplicate Streams Using Aspose.PDF for .NET"
+title: "Optimize PDFs Efficiently: Link Duplicate Streams Using Aspose.PDF for .NET"
 description: "Learn how to reduce PDF file size and enhance performance by linking duplicate streams with Aspose.PDF for .NET. Follow our easy guide to optimize your documents."
 date: "2025-04-11"
 weight: 1

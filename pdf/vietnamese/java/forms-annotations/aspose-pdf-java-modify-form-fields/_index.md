@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách sửa đổi hiệu quả các trường biểu mẫu PDF bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm thiết lập, ví dụ mã và ứng dụng thực tế."
-"title": "Sửa đổi các trường biểu mẫu PDF trong Java bằng Aspose.PDF&#58; Hướng dẫn toàn diện"
+"title": "Sửa đổi các trường biểu mẫu PDF trong Java bằng Aspose.PDF: Hướng dẫn toàn diện"
 "url": "/vi/java/forms-annotations/aspose-pdf-java-modify-form-fields/"
 "weight": 1
 ---

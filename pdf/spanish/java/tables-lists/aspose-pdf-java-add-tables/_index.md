@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a agregar y ajustar tablas en documentos PDF sin problemas con Aspose.PDF Java. Mejore sus habilidades de manipulación de PDF de forma eficiente."
-"title": "Domine la adición de tablas a archivos PDF con Aspose.PDF Java&#58; una guía completa"
+"title": "Domine la adición de tablas a archivos PDF con Aspose.PDF Java: una guía completa"
 "url": "/es/java/tables-lists/aspose-pdf-java-add-tables/"
 "weight": 1
 ---

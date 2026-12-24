@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Узнайте, как легко преобразовать файлы Printer Command Language (PCL) в PDF с помощью Aspose.PDF для .NET. Следуйте этому пошаговому руководству с примерами кода и практическими приложениями."
-"title": "Как преобразовать PCL в PDF с помощью Aspose.PDF для .NET&#58; Полное руководство"
+"title": "Как преобразовать PCL в PDF с помощью Aspose.PDF для .NET: Полное руководство"
 "url": "/ru/net/conversion-export/convert-pcl-to-pdf-aspose-net/"
 "weight": 1
 ---

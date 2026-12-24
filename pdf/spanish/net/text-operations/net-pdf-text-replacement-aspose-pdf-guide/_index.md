@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aprenda a reemplazar texto en archivos PDF de forma eficiente con Aspose.PDF para .NET. Optimice sus flujos de trabajo con esta guía completa."
-"title": "Reemplazo eficiente de texto en PDF en .NET con Aspose.PDF&#58; guía paso a paso"
+"title": "Reemplazo eficiente de texto en PDF en .NET con Aspose.PDF: guía paso a paso"
 "url": "/es/net/text-operations/net-pdf-text-replacement-aspose-pdf-guide/"
 "weight": 1
 ---

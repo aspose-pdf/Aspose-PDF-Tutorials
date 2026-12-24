@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách trích xuất dữ liệu hiệu quả từ biểu mẫu PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, truy xuất trường và ứng dụng thực tế."
-"title": "Trích xuất các trường biểu mẫu PDF bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất các trường biểu mẫu PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/forms-annotations/extract-pdf-form-fields-aspose-dotnet/"
 "weight": 1
 ---

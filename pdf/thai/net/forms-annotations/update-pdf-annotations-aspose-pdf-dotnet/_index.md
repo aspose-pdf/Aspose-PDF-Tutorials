@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "เรียนรู้วิธีอัปเดตคำอธิบายประกอบ PDF ด้วยโปรแกรมโดยใช้ Aspose.PDF สำหรับ .NET คู่มือนี้ครอบคลุมถึงเคล็ดลับการตั้งค่า การใช้งาน และประสิทธิภาพการทำงาน"
-"title": "อัปเดตคำอธิบายประกอบ PDF ด้วย Aspose.PDF สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "อัปเดตคำอธิบายประกอบ PDF ด้วย Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/forms-annotations/update-pdf-annotations-aspose-pdf-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak liczyć znaki wodne w plikach PDF za pomocą Aspose.PDF dla .NET. Ten kompleksowy przewodnik obejmuje konfigurację, przykłady kodu i najlepsze praktyki."
-"title": "Liczenie znaków wodnych w plikach PDF za pomocą Aspose.PDF dla .NET&#58; Przewodnik krok po kroku"
+"title": "Liczenie znaków wodnych w plikach PDF za pomocą Aspose.PDF dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/watermarks-backgrounds/count-watermarks-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

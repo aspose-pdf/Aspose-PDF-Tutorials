@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
-"description": "了解如何使用 Aspose.PDF for Java 從 PDF 檔案中刪除特定元資料條目，如「pdfaid&#58;part」和「dc&#58;format」。請依照本逐步指南進行高效率的 PDF 管理。"
-"title": "如何使用 Aspose.PDF for Java 從 PDF 中刪除特定元資料&#58;綜合指南"
+"description": "了解如何使用 Aspose.PDF for Java 從 PDF 檔案中刪除特定元資料條目，如「pdfaid:part」和「dc:format」。請依照本逐步指南進行高效率的 PDF 管理。"
+"title": "如何使用 Aspose.PDF for Java 從 PDF 中刪除特定元資料:綜合指南"
 "url": "/zh-hant/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak tworzyć ustrukturyzowane i dostępne dokumenty PDF z tagami przy użyciu Aspose.PDF dla .NET. Ten przewodnik obejmuje tworzenie różnych elementów strukturalnych w celu zwiększenia dostępności."
-"title": "Jak tworzyć oznaczone pliki PDF za pomocą Aspose.PDF dla platformy .NET&#58; Zwiększanie dostępności"
+"title": "Jak tworzyć oznaczone pliki PDF za pomocą Aspose.PDF dla platformy .NET: Zwiększanie dostępności"
 "url": "/pl/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara memvalidasi kepatuhan PDF/A-1a menggunakan Aspose.PDF untuk .NET. Panduan ini menawarkan petunjuk langkah demi langkah, contoh kode, dan kiat integrasi."
-"title": "Cara Memvalidasi PDF/A-1a dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Memvalidasi PDF/A-1a dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/pdfa-compliance/validate-pdf-a-1a-aspose-pdf-dotnet/"
 "weight": 1
 ---

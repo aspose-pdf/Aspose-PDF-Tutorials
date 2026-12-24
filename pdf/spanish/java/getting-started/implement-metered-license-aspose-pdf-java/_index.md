@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a implementar una licencia medida con Aspose.PDF para Java. Esta guía abarca la configuración y la resolución de problemas para optimizar sus aplicaciones Java."
-"title": "Implementar licencias medidas en Aspose.PDF para Java&#58; guía paso a paso"
+"title": "Implementar licencias medidas en Aspose.PDF para Java: guía paso a paso"
 "url": "/es/java/getting-started/implement-metered-license-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 사용자 지정 모양으로 PDF에 디지털 서명하는 방법을 알아보세요. 이 가이드에서는 문서에서 디지털 서명의 설정, 사용자 지정 및 실제 적용 방법을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 사용자 지정 모양으로 PDF에 디지털 서명하기&#58; 단계별 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 사용자 지정 모양으로 PDF에 디지털 서명하기: 단계별 가이드"
 "url": "/ko/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/"
 "weight": 1
 ---

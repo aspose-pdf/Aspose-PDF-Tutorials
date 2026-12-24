@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come implementare firme digitali sicure nei PDF utilizzando Aspose.PDF per .NET, inclusa la soppressione dei campi facoltativi."
-"title": "Come implementare le firme digitali in .NET con Aspose.PDF&#58; una guida completa"
+"title": "Come implementare le firme digitali in .NET con Aspose.PDF: una guida completa"
 "url": "/it/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/"
 "weight": 1
 ---

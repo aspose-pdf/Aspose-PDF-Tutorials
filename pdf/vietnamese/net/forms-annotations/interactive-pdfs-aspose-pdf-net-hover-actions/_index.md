@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tạo PDF tương tác bằng Aspose.PDF cho .NET bằng cách thêm hành động di chuột. Tăng cường sự tham gia và hiểu biết của người dùng trong các tài liệu như báo cáo, biểu mẫu và hướng dẫn."
-"title": "Tạo PDF tương tác với Aspose.PDF .NET&#58; Triển khai hành động di chuột để tăng cường sự tương tác"
+"title": "Tạo PDF tương tác với Aspose.PDF .NET: Triển khai hành động di chuột để tăng cường sự tương tác"
 "url": "/vi/net/forms-annotations/interactive-pdfs-aspose-pdf-net-hover-actions/"
 "weight": 1
 ---

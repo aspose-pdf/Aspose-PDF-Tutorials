@@ -1,5 +1,5 @@
 ---
-title: "Digitally Sign a PDF with Custom Appearance Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "Digitally Sign a PDF with Custom Appearance Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to digitally sign a PDF with custom appearance using Aspose.PDF for .NET. This guide covers setup, customization, and practical applications of digital signatures in your documents."
 date: "2025-04-12"
 weight: 1

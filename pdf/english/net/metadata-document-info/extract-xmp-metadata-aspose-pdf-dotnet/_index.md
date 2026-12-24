@@ -1,5 +1,5 @@
 ---
-title: "How to Extract XMP Metadata from PDFs Using Aspose.PDF for .NET&#58; A Complete Guide"
+title: "How to Extract XMP Metadata from PDFs Using Aspose.PDF for .NET: A Complete Guide"
 description: "Learn how to efficiently extract XMP metadata from PDF documents using Aspose.PDF for .NET. Follow this detailed guide with step-by-step instructions and practical applications."
 date: "2025-04-11"
 weight: 1

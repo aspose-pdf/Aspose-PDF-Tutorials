@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menyempurnakan dokumen PDF Anda dengan menambahkan hyperlink lokal dengan Aspose.PDF untuk .NET. Panduan langkah demi langkah ini mencakup semuanya mulai dari penyiapan hingga penerapan, peningkatan navigasi dan interaktivitas."
-"title": "Tambahkan Hyperlink Lokal ke PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Tambahkan Hyperlink Lokal ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/bookmarks-navigation/add-local-hyperlinks-pdf-aspose-dotnet/"
 "weight": 1
 ---

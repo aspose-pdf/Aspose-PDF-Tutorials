@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách xoay và tùy chỉnh văn bản hiệu quả trong tài liệu PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và các tính năng nâng cao."
-"title": "Làm chủ thao tác văn bản PDF&#58; Xoay và tùy chỉnh văn bản trong PDF bằng Aspose.PDF cho .NET"
+"title": "Làm chủ thao tác văn bản PDF: Xoay và tùy chỉnh văn bản trong PDF bằng Aspose.PDF cho .NET"
 "url": "/vi/net/text-operations/aspose-pdf-net-create-rotate-text-pdfs/"
 "weight": 1
 ---

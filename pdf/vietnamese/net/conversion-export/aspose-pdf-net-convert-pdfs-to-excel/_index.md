@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu các kỹ thuật nâng cao để chuyển đổi PDF sang Excel bằng Aspose.PDF cho .NET, hợp lý hóa việc trích xuất dữ liệu và tối ưu hóa năng suất."
-"title": "Chuyển đổi PDF sang Excel nâng cao&#58; Master Aspose.PDF cho Kỹ thuật .NET"
+"title": "Chuyển đổi PDF sang Excel nâng cao: Master Aspose.PDF cho Kỹ thuật .NET"
 "url": "/vi/net/conversion-export/aspose-pdf-net-convert-pdfs-to-excel/"
 "weight": 1
 ---

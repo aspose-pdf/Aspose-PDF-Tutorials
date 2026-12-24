@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách tạo tài liệu PDF chuyên nghiệp có bảng trong Java bằng Aspose.PDF. Hướng dẫn này bao gồm thiết lập, cấu hình và triển khai."
-"title": "Tạo PDF có Bảng trong Java bằng Aspose.PDF&#58; Hướng dẫn toàn diện"
+"title": "Tạo PDF có Bảng trong Java bằng Aspose.PDF: Hướng dẫn toàn diện"
 "url": "/vi/java/tables-lists/create-pdfs-tables-aspose-pdf-java/"
 "weight": 1
 ---

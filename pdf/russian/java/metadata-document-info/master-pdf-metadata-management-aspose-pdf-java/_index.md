@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Узнайте, как эффективно управлять метаданными PDF с помощью Aspose.PDF для Java. Следуйте этому подробному руководству, чтобы легко создавать, изменять и сохранять свойства метаданных."
-"title": "Мастер управления метаданными PDF с помощью Aspose.PDF для Java&#58; Полное руководство"
+"title": "Мастер управления метаданными PDF с помощью Aspose.PDF для Java: Полное руководство"
 "url": "/ru/java/metadata-document-info/master-pdf-metadata-management-aspose-pdf-java/"
 "weight": 1
 ---

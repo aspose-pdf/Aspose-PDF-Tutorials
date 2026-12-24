@@ -1,5 +1,5 @@
 ---
-title: "Add and Change Images in PDFs Using Aspose.PDF for Java&#58; A Comprehensive Guide"
+title: "Add and Change Images in PDFs Using Aspose.PDF for Java: A Comprehensive Guide"
 description: "Learn how to effortlessly add and modify images in PDFs using Aspose.PDF for Java. This guide covers creating, inserting, and optimizing images within your documents."
 date: "2025-04-14"
 weight: 1

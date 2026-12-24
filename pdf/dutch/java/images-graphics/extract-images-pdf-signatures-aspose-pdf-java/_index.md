@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u automatisch afbeeldingen uit PDF-handtekeningvelden kunt extraheren met Aspose.PDF in Java. Stroomlijn uw documentworkflows met deze stapsgewijze handleiding."
-"title": "Afbeeldingen uit PDF-handtekeningen extraheren met Aspose.PDF Java&#58; een uitgebreide handleiding"
+"title": "Afbeeldingen uit PDF-handtekeningen extraheren met Aspose.PDF Java: een uitgebreide handleiding"
 "url": "/nl/java/images-graphics/extract-images-pdf-signatures-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Impara a formattare le tabelle nei PDF con tag utilizzando Aspose.PDF per .NET. Migliora l'accessibilità e l'estetica, garantendo al contempo la conformità agli standard PDF/UA."
-"title": "Padroneggiare lo stile delle tabelle nei PDF taggati con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Padroneggiare lo stile delle tabelle nei PDF taggati con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/tables-lists/mastering-table-styling-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

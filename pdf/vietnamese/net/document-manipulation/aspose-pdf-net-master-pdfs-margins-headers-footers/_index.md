@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Làm chủ nghệ thuật thiết lập lề trang và tùy chỉnh tiêu đề/chân trang trong tệp PDF của bạn với Aspose.PDF cho .NET. Thực hiện theo hướng dẫn chi tiết này để tăng cường tính nhất quán của bố cục tài liệu."
-"title": "Aspose.PDF .NET&#58; Thiết lập lề PDF & Tùy chỉnh tiêu đề/chân trang"
+"title": "Aspose.PDF .NET: Thiết lập lề PDF & Tùy chỉnh tiêu đề/chân trang"
 "url": "/vi/net/document-manipulation/aspose-pdf-net-master-pdfs-margins-headers-footers/"
 "weight": 1
 ---

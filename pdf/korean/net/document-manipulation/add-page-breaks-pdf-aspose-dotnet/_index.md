@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 문서에 페이지 나누기를 추가하는 방법을 알아보세요. 설치, 설정 및 구현에 대한 단계별 가이드를 따라해 보세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에 페이지 나누기 추가하기&#58; 완벽한 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에 페이지 나누기 추가하기: 완벽한 가이드"
 "url": "/ko/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Aspose.PDF Java Tutorial&#58; Optimize PDFs by Removing Objects & Compressing Images"
+title: "Aspose.PDF Java Tutorial: Optimize PDFs by Removing Objects & Compressing Images"
 description: "Learn how to optimize PDF files using Aspose.PDF for Java. Remove unnecessary objects and compress images to enhance performance."
 date: "2025-04-14"
 weight: 1

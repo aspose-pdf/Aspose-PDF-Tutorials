@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "라이선스 파일을 로드하여 .NET에서 Aspose.PDF의 평가판과 라이선스 모드 사이를 원활하게 전환하는 방법을 알아보고, 원활한 애플리케이션 기능을 보장합니다."
-"title": ".NET에서 파일에서 Aspose.PDF 라이선스 로드하기&#58; 종합 가이드"
+"title": ".NET에서 파일에서 Aspose.PDF 라이선스 로드하기: 종합 가이드"
 "url": "/ko/net/getting-started/load-aspose-pdf-license-file-net/"
 "weight": 1
 ---

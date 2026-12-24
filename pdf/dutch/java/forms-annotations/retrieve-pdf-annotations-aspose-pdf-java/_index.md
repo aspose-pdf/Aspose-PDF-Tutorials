@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u PDF-annotaties efficiënt kunt ophalen en bewerken met Aspose.PDF voor Java. Deze handleiding behandelt de installatie, codevoorbeelden en best practices."
-"title": "PDF-annotaties ophalen met Aspose.PDF voor Java&#58; een complete handleiding"
+"title": "PDF-annotaties ophalen met Aspose.PDF voor Java: een complete handleiding"
 "url": "/nl/java/forms-annotations/retrieve-pdf-annotations-aspose-pdf-java/"
 "weight": 1
 ---

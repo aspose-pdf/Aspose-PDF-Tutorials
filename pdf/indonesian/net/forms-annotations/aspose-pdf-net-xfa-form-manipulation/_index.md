@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara memanipulasi formulir XFA secara efisien menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup pemuatan, pengeditan, dan penyimpanan PDF dengan mudah."
-"title": "Menguasai Manipulasi Formulir XFA dengan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Menguasai Manipulasi Formulir XFA dengan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/forms-annotations/aspose-pdf-net-xfa-form-manipulation/"
 "weight": 1
 ---

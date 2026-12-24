@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come creare documenti PDF multilingue accessibili con tag utilizzando Aspose.PDF per .NET, migliorando l'esperienza utente e l'accessibilità."
-"title": "Crea PDF con tag multilingue con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Crea PDF con tag multilingue con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/advanced-features/create-multilingual-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

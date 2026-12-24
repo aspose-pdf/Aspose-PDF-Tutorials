@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u PDF-documenten kunt maken, vormgeven en bewerken met Aspose.PDF voor Java. Deze handleiding behandelt alles van de installatie tot het toevoegen van pagina's en het tekenen van lijnen."
-"title": "Uitgebreide handleiding&#58; PDF's maken en stylen met Aspose.PDF voor Java"
+"title": "Uitgebreide handleiding: PDF's maken en stylen met Aspose.PDF voor Java"
 "url": "/nl/java/document-creation/create-style-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak wydajnie wyodrębniać określone strony z dokumentu PDF za pomocą Aspose.PDF dla Java. Usprawnij przepływ pracy nad dokumentem dzięki temu przewodnikowi krok po kroku."
-"title": "Wyodrębnij określone strony z pliku PDF za pomocą Aspose.PDF dla Java&#58; Kompleksowy przewodnik"
+"title": "Wyodrębnij określone strony z pliku PDF za pomocą Aspose.PDF dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/document-manipulation/extract-specific-page-aspose-pdf-java/"
 "weight": 1
 ---

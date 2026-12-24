@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "了解如何使用 Aspose.PDF for .NET 將 PDF 文件轉換為 TIFF 影像。掌握自訂色彩深度和先進的影像處理技術。"
-"title": "使用 Aspose.PDF&#58; 在 .NET 中將 PDF 轉換為 TIFF逐步指南"
+"title": "使用 Aspose.PDF: 在 .NET 中將 PDF 轉換為 TIFF逐步指南"
 "url": "/zh-hant/net/conversion-export/pdf-to-tiff-conversion-aspose-pdf-net/"
 "weight": 1
 ---

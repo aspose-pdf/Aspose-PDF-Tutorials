@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Lär dig hur du redigerar, konverterar och hanterar PDF-filer programmatiskt med Aspose.PDF för Java. Effektivisera dina dokumentarbetsflöden."
-"title": "Bemästra PDF-manipulation i Java med hjälp av Aspose.PDF&#5; En utvecklarguide"
+"title": "Bemästra PDF-manipulation i Java med hjälp av Aspose.PDF: En utvecklarguide"
 "url": "/sv/java/document-manipulation/master-pdf-manipulation-java-aspose-pdf-guide/"
 "weight": 1
 ---

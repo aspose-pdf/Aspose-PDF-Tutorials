@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Lär dig hur du använder Aspose.PDF .NET för att kontrollera utskriftsstatus och utföra säker utskrift med personifiering. Den här guiden behandlar installation, implementering och praktiska tillämpningar."
-"title": "Master Aspose.PDF .NET&#50; Kontrollera utskriftsjobbstatus och använd personifiering för säker utskrift"
+"title": "Master Aspose.PDF .NET: Kontrollera utskriftsjobbstatus och använd personifiering för säker utskrift"
 "url": "/sv/net/printing-rendering/aspose-pdf-net-check-print-job-status-impersonation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF .NET을 사용하여 PDF 글꼴을 최적화하고, 사용하지 않는 글꼴을 제거하고 Arial Bold로 대체하여 문서를 간소화하는 방법을 알아보세요."
-"title": "Aspose.PDF .NET을 사용하여 PDF 글꼴 최적화하기&#58; 텍스트 작업을 위한 완벽한 가이드"
+"title": "Aspose.PDF .NET을 사용하여 PDF 글꼴 최적화하기: 텍스트 작업을 위한 완벽한 가이드"
 "url": "/ko/net/text-operations/optimize-pdf-fonts-aspose-pdf-net-guide/"
 "weight": 1
 ---

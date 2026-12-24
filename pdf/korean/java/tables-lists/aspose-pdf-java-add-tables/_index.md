@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF Java를 사용하여 PDF 문서에 표를 원활하게 추가하고 조정하는 방법을 알아보세요. PDF 편집 기술을 효율적으로 향상시켜 보세요."
-"title": "Aspose.PDF Java를 사용하여 PDF에 표 추가하기 마스터하기&#58; 종합 가이드"
+"title": "Aspose.PDF Java를 사용하여 PDF에 표 추가하기 마스터하기: 종합 가이드"
 "url": "/ko/java/tables-lists/aspose-pdf-java-add-tables/"
 "weight": 1
 ---

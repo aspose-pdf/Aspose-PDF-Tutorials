@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF .NET을 사용하여 PDF 문서에 HTML 콘텐츠를 원활하게 추가하는 방법을 알아보세요. 이 가이드에서는 동적 문서 생성을 위한 설정, 구현 및 실제 적용 방법을 다룹니다."
-"title": "Aspose.PDF .NET을 사용하여 PDF에 HTML 콘텐츠를 추가하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.PDF .NET을 사용하여 PDF에 HTML 콘텐츠를 추가하는 방법: 완벽한 가이드"
 "url": "/ko/net/conversion-export/add-html-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u PDF-bestanden kunt versleutelen met gebruikers- en eigenaarswachtwoorden met Aspose.PDF voor .NET. Beveilig uw documenten met AES 256-bits encryptie in deze gedetailleerde stapsgewijze handleiding."
-"title": "PDF-bestanden versleutelen met Aspose.PDF .NET&#58; een uitgebreide handleiding voor beveiliging en machtigingen"
+"title": "PDF-bestanden versleutelen met Aspose.PDF .NET: een uitgebreide handleiding voor beveiliging en machtigingen"
 "url": "/nl/net/security-permissions/encrypt-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

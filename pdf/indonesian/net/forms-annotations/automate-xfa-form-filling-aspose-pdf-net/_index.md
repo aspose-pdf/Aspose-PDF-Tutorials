@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara mengotomatiskan pengisian formulir XFA yang rumit dalam format PDF menggunakan Aspose.PDF untuk .NET. Panduan langkah demi langkah ini mencakup contoh kode dan praktik terbaik."
-"title": "Menguasai Otomatisasi Formulir XFA dalam PDF dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Menguasai Otomatisasi Formulir XFA dalam PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/forms-annotations/automate-xfa-form-filling-aspose-pdf-net/"
 "weight": 1
 ---

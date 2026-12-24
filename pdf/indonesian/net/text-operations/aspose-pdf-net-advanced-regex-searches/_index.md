@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara melakukan pencarian regex tingkat lanjut dalam dokumen PDF menggunakan Aspose.PDF untuk .NET, yang mencakup pencocokan tepat, ketidakpekaan huruf besar/kecil, dan ekstraksi hyperlink."
-"title": "Pencarian Regex Lanjutan dalam PDF dengan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Pencarian Regex Lanjutan dalam PDF dengan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/text-operations/aspose-pdf-net-advanced-regex-searches/"
 "weight": 1
 ---

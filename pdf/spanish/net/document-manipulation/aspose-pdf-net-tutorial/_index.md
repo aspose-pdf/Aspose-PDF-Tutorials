@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a gestionar archivos PDF mediante programación en .NET con Aspose.PDF. Esta guía explica cómo cargar documentos, acceder a campos de formulario e iterar sobre opciones."
-"title": "Domine la manipulación de PDF en .NET con Aspose.PDF&#58; una guía completa"
+"title": "Domine la manipulación de PDF en .NET con Aspose.PDF: una guía completa"
 "url": "/es/net/document-manipulation/aspose-pdf-net-tutorial/"
 "weight": 1
 ---

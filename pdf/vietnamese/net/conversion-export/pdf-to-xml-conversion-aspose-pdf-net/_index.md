@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Làm chủ nghệ thuật chuyển đổi tài liệu PDF sang XML với Aspose.PDF cho .NET. Thực hiện theo hướng dẫn toàn diện này và nâng cao khả năng quản lý tài liệu của bạn."
-"title": "Cách chuyển đổi PDF sang XML bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách chuyển đổi PDF sang XML bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/"
 "weight": 1
 ---

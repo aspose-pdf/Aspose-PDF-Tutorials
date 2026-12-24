@@ -1,5 +1,5 @@
 ---
-title: "Mastering PDF Concatenation with Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Mastering PDF Concatenation with Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to seamlessly concatenate multiple PDF files using Aspose.PDF for .NET. This guide covers setup, concatenation, and handling corrupted files."
 date: "2025-04-12"
 weight: 1

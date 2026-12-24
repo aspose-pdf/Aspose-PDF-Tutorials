@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Lär dig hur du enkelt lägger till bilagor till dina PDF-filer med Aspose.PDF .NET. Den här steg-för-steg-guiden täcker installation, implementering och praktiska tillämpningar."
-"title": "Hur man lägger till bilagor till PDF-filer med Aspose.PDF .NET&#5; En komplett guide för utvecklare"
+"title": "Hur man lägger till bilagor till PDF-filer med Aspose.PDF .NET: En komplett guide för utvecklare"
 "url": "/sv/net/attachments-embedded-files/add-attachments-aspose-pdf-net/"
 "weight": 1
 ---

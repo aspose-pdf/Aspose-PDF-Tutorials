@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET ile PDF düzenlemede ustalaşın. Yüklemeyi, kaydetmeyi, boyutları çıkarmayı ve yakınlaştırma ayarlarını etkin bir şekilde yapılandırmayı öğrenin."
-"title": "PDF İşleme Kolaylaştırıldı&#58; Aspose.PDF .NET Yükleme, Kaydetme ve Yakınlaştırma Yapılandırması Kılavuzu"
+"title": "PDF İşleme Kolaylaştırıldı: Aspose.PDF .NET Yükleme, Kaydetme ve Yakınlaştırma Yapılandırması Kılavuzu"
 "url": "/tr/net/document-manipulation/master-pdf-manipulation-aspose-dotnet-load-save-configure-page-zoom/"
 "weight": 1
 ---

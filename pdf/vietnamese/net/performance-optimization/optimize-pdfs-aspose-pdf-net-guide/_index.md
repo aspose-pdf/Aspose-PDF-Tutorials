@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tối ưu hóa tài liệu PDF bằng Aspose.PDF .NET để cải thiện hiệu suất web và thời gian tải nhanh hơn. Tăng cường sự tương tác của người dùng với các tệp PDF được sắp xếp hợp lý."
-"title": "Tối ưu hóa PDF cho hiệu suất web bằng Aspose.PDF .NET&#58; Hướng dẫn từng bước"
+"title": "Tối ưu hóa PDF cho hiệu suất web bằng Aspose.PDF .NET: Hướng dẫn từng bước"
 "url": "/vi/net/performance-optimization/optimize-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Extract Links from PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "How to Extract Links from PDFs Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to extract links from PDFs using Aspose.PDF for .NET with this step-by-step guide. Enhance your document processing skills."
 date: "2025-04-11"
 weight: 1

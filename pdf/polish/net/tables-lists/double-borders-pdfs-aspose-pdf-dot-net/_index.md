@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak ulepszyć swoje dokumenty PDF za pomocą podwójnych obramowań w tabelach, używając Aspose.PDF dla .NET. Postępuj zgodnie z tym kompleksowym przewodnikiem, aby poprawić czytelność i profesjonalizm."
-"title": "Implementacja podwójnych obramowań w tabelach PDF przy użyciu Aspose.PDF dla .NET&#58; Kompletny przewodnik"
+"title": "Implementacja podwójnych obramowań w tabelach PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik"
 "url": "/pl/net/tables-lists/double-borders-pdfs-aspose-pdf-dot-net/"
 "weight": 1
 ---

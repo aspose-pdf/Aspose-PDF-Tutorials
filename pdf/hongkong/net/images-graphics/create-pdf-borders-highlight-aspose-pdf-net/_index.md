@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF .NET 提取和突出顯示段落來建立具有視覺吸引力的 PDF 文件。使用自訂邊框增強文件的可讀性。"
-"title": "使用 Aspose.PDF .NET&#58; 建立帶有邊框高亮的 PDF開發人員綜合指南"
+"title": "使用 Aspose.PDF .NET: 建立帶有邊框高亮的 PDF開發人員綜合指南"
 "url": "/zh-hant/net/images-graphics/create-pdf-borders-highlight-aspose-pdf-net/"
 "weight": 1
 ---

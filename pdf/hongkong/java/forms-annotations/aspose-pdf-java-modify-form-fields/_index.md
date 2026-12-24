@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 有效修改 PDF 表單欄位。本指南涵蓋設定、程式碼範例和實際應用。"
-"title": "使用 Aspose.PDF&#58; 在 Java 中修改 PDF 表單欄位綜合指南"
+"title": "使用 Aspose.PDF: 在 Java 中修改 PDF 表單欄位綜合指南"
 "url": "/zh-hant/java/forms-annotations/aspose-pdf-java-modify-form-fields/"
 "weight": 1
 ---

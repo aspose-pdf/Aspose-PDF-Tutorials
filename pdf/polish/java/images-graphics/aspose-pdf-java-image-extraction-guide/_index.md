@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak z łatwością zautomatyzować ekstrakcję obrazów z dokumentów PDF za pomocą Aspose.PDF dla Java. Ten przewodnik obejmuje wszystko, od konfiguracji po zaawansowane techniki."
-"title": "Przewodnik po ekstrakcji obrazów z plików PDF przy użyciu Aspose.PDF Java&#58;"
+"title": "Przewodnik po ekstrakcji obrazów z plików PDF przy użyciu Aspose.PDF Java:"
 "url": "/pl/java/images-graphics/aspose-pdf-java-image-extraction-guide/"
 "weight": 1
 ---

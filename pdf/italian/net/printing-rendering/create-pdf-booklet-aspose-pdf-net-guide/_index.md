@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come creare opuscoli PDF professionali con Aspose.PDF per .NET. Segui la nostra guida passo passo per semplificare l'elaborazione dei documenti e migliorare le tue presentazioni."
-"title": "Come creare un opuscolo PDF utilizzando Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Come creare un opuscolo PDF utilizzando Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/printing-rendering/create-pdf-booklet-aspose-pdf-net-guide/"
 "weight": 1
 ---

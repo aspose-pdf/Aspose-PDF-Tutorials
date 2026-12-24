@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": ".NET के लिए Aspose.PDF के साथ अपने PDF में पेज मार्जिन सेट करने और हेडर/फुटर को कस्टमाइज़ करने की कला में महारत हासिल करें। दस्तावेज़ लेआउट की एकरूपता बढ़ाने के लिए इस विस्तृत गाइड का पालन करें।"
-"title": "Aspose.PDF .NET&#58; PDF मार्जिन सेट करें और हेडर/फुटर कस्टमाइज़ करें"
+"title": "Aspose.PDF .NET: PDF मार्जिन सेट करें और हेडर/फुटर कस्टमाइज़ करें"
 "url": "/hi/net/document-manipulation/aspose-pdf-net-master-pdfs-margins-headers-footers/"
 "weight": 1
 ---

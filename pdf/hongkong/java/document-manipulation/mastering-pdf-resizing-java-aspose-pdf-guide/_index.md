@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 有效調整 PDF 內容大小。本指南涵蓋如何載入、操作和儲存 PDF 文件。"
-"title": "如何使用 Aspose.PDF&#58; 在 Java 中調整 PDF 內容大小逐步指南"
+"title": "如何使用 Aspose.PDF: 在 Java 中調整 PDF 內容大小逐步指南"
 "url": "/zh-hant/java/document-manipulation/mastering-pdf-resizing-java-aspose-pdf-guide/"
 "weight": 1
 ---

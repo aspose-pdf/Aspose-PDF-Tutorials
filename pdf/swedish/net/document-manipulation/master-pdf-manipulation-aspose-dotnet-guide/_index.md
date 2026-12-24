@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Lär dig hur du automatiserar PDF-uppgifter med Aspose.PDF för .NET, inklusive att sammanfoga filer, lägga till sidor, infoga textstämplar och skapa länkar."
-"title": "Bemästra PDF-manipulation med Aspose.PDF .NET &#50; En omfattande guide till dokumentautomation"
+"title": "Bemästra PDF-manipulation med Aspose.PDF .NET: En omfattande guide till dokumentautomation"
 "url": "/sv/net/document-manipulation/master-pdf-manipulation-aspose-dotnet-guide/"
 "weight": 1
 ---

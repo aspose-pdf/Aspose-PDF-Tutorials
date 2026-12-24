@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Ismerje meg, hogyan kinyerhet és kezelhet könyvjelzőket PDF fájlokból az Aspose.PDF for .NET segítségével. Ez az útmutató átfogó oktatóanyagot kínál kódpéldákkal és gyakorlati alkalmazásokkal."
-"title": "PDF könyvjelzők kibontása az Aspose.PDF használatával C##-ben&#58; Lépésről lépésre útmutató"
+"title": "PDF könyvjelzők kibontása az Aspose.PDF használatával C##-ben: Lépésről lépésre útmutató"
 "url": "/hu/net/bookmarks-navigation/extract-pdf-bookmarks-aspose-pdf-csharp-guide/"
 "weight": 1
 ---

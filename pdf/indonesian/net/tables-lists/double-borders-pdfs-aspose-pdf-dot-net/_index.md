@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menyempurnakan dokumen PDF Anda dengan batas ganda pada tabel menggunakan Aspose.PDF untuk .NET. Ikuti panduan lengkap ini untuk meningkatkan keterbacaan dan profesionalisme."
-"title": "Menerapkan Batas Ganda pada Tabel PDF menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Menerapkan Batas Ganda pada Tabel PDF menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/tables-lists/double-borders-pdfs-aspose-pdf-dot-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 自動為 PDF 文件新增頁碼。本指南涵蓋設定、實施和客製化。"
-"title": "如何使用 Aspose.PDF for Java 為 PDF 新增頁碼&#58;完整指南"
+"title": "如何使用 Aspose.PDF for Java 為 PDF 新增頁碼:完整指南"
 "url": "/zh-hant/java/document-manipulation/add-page-numbers-aspose-pdf-java/"
 "weight": 1
 ---

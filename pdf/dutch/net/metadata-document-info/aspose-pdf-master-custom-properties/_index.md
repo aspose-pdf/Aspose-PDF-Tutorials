@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Leer hoe u aangepaste eigenschappen in PDF-documenten kunt beheren met Aspose.PDF voor .NET en zo metadatagestuurde toepassingen zoals digitale archivering en documentbeheer kunt verbeteren."
-"title": "Aangepaste eigenschappen in PDF's onder de knie krijgen met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Aangepaste eigenschappen in PDF's onder de knie krijgen met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/metadata-document-info/aspose-pdf-master-custom-properties/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak wydajnie wyodrębniać tekst z poszczególnych stron pliku PDF za pomocą Aspose.PDF dla Java. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Wyodrębnij tekst ze stron PDF za pomocą Aspose.PDF Java&#58; Kompleksowy przewodnik"
+"title": "Wyodrębnij tekst ze stron PDF za pomocą Aspose.PDF Java: Kompleksowy przewodnik"
 "url": "/pl/java/text-operations/aspose-pdf-java-extract-text-from-pages/"
 "weight": 1
 ---

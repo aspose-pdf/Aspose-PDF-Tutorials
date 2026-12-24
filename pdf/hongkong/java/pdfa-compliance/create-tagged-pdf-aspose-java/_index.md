@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 建立可存取的標籤的 PDF。透過此逐步指南增強文件可存取性並高效導航。"
-"title": "如何使用 Aspose.PDF for Java 建立標籤的 PDF&#58;綜合指南"
+"title": "如何使用 Aspose.PDF for Java 建立標籤的 PDF:綜合指南"
 "url": "/zh-hant/java/pdfa-compliance/create-tagged-pdf-aspose-java/"
 "weight": 1
 ---

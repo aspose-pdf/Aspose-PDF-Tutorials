@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak tworzyć dynamiczne strony PDF i osadzać wykresy za pomocą Aspose.PDF dla Java. Idealne do generowania raportów, wizualizacji danych i nie tylko."
-"title": "Aspose.PDF Java&#58; Jak programowo tworzyć strony i wykresy PDF"
+"title": "Aspose.PDF Java: Jak programowo tworzyć strony i wykresy PDF"
 "url": "/pl/java/images-graphics/aspose-pdf-java-create-pages-graphs-pdfs/"
 "weight": 1
 ---

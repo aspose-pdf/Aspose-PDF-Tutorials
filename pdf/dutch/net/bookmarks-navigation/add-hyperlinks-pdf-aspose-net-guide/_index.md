@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u hyperlinkannotaties en vrije tekst-hyperlinks toevoegt aan PDF's met Aspose.PDF voor .NET. Verbeter uw documenten met klikbare links."
-"title": "Hyperlinks toevoegen in PDF's met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Hyperlinks toevoegen in PDF's met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/"
 "weight": 1
 ---

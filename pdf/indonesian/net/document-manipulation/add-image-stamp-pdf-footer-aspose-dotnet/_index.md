@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menambahkan stempel gambar, seperti logo atau tanda air, ke footer dokumen PDF Anda menggunakan Aspose.PDF untuk .NET dengan panduan komprehensif ini."
-"title": "Menambahkan Cap Gambar ke Footer PDF Menggunakan Aspose.PDF .NET&#58; Panduan Langkah demi Langkah"
+"title": "Menambahkan Cap Gambar ke Footer PDF Menggunakan Aspose.PDF .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/"
 "weight": 1
 ---

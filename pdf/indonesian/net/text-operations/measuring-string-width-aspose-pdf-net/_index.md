@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengukur lebar string secara akurat menggunakan Aspose.PDF untuk .NET dengan objek Font dan TextState. Panduan ini mencakup langkah-langkah implementasi terperinci, aplikasi praktis, dan kiat performa."
-"title": "Cara Mengukur Lebar String di Aspose.PDF untuk .NET&#58; Panduan tentang Penggunaan Font dan TextState"
+"title": "Cara Mengukur Lebar String di Aspose.PDF untuk .NET: Panduan tentang Penggunaan Font dan TextState"
 "url": "/id/net/text-operations/measuring-string-width-aspose-pdf-net/"
 "weight": 1
 ---

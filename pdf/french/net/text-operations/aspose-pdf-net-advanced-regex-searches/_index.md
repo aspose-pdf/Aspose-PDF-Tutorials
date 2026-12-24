@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Découvrez comment effectuer des recherches regex avancées dans des documents PDF à l'aide d'Aspose.PDF pour .NET, couvrant les correspondances exactes, l'insensibilité à la casse et l'extraction d'hyperliens."
-"title": "Recherches Regex avancées dans les PDF avec Aspose.PDF .NET&#58; Un guide complet"
+"title": "Recherches Regex avancées dans les PDF avec Aspose.PDF .NET: Un guide complet"
 "url": "/fr/net/text-operations/aspose-pdf-net-advanced-regex-searches/"
 "weight": 1
 ---

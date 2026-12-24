@@ -1,5 +1,5 @@
 ---
-title: "How to Convert PDF to Binarized TIFF Using Aspose.PDF .NET&#58; A Comprehensive Guide"
+title: "How to Convert PDF to Binarized TIFF Using Aspose.PDF .NET: A Comprehensive Guide"
 description: "Learn how to convert a PDF document into a binarized TIFF image using Aspose.PDF for .NET. This tutorial covers setup, configuration, and practical applications."
 date: "2025-04-11"
 weight: 1

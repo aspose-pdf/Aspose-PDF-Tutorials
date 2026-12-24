@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách trích xuất văn bản hiệu quả từ tài liệu PDF bằng Aspose.PDF cho Java. Khám phá hướng dẫn từng bước, các biện pháp thực hành tốt nhất và tối ưu hóa quy trình xử lý tài liệu của bạn."
-"title": "Trích xuất văn bản từ PDF bằng Aspose.PDF Java&#58; Hướng dẫn đầy đủ"
+"title": "Trích xuất văn bản từ PDF bằng Aspose.PDF Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/text-operations/master-text-extraction-aspose-pdf-java/"
 "weight": 1
 ---

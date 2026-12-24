@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak tworzyć dostępne i oznaczone tabele PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje wszystko, od podstawowego tworzenia tabeli po dodawanie nagłówków, stopek i atrybutów podsumowania."
-"title": "Tworzenie oznaczonych tabel PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Tworzenie oznaczonych tabel PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/tables-lists/tagged-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

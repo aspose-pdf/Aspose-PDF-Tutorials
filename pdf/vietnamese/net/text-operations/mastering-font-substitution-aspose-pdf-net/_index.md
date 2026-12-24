@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Học cách xử lý liền mạch việc thay thế phông chữ trong tài liệu PDF bằng Aspose.PDF cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước về cách thiết lập và triển khai các giải pháp hiệu quả."
-"title": "Thay thế phông chữ chính trong PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Thay thế phông chữ chính trong PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/text-operations/mastering-font-substitution-aspose-pdf-net/"
 "weight": 1
 ---

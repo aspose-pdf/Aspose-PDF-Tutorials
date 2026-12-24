@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menyisipkan halaman tertentu dari satu PDF ke PDF lain menggunakan Aspose.PDF untuk .NET. Ikuti panduan langkah demi langkah ini untuk meningkatkan keterampilan manipulasi dokumen Anda."
-"title": "Cara Memasukkan Halaman ke dalam PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Memasukkan Halaman ke dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/document-manipulation/insert-pages-into-pdf-aspose-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u PDF-documenten kunt converteren naar PNG-afbeeldingen van hoge kwaliteit met behulp van Aspose.PDF .NET, waarbij u verzekerd bent van een scherpe tekstweergave dankzij lettertypehints."
-"title": "Converteer PDF naar PNG met Aspose.PDF .NET&#58; Verbeter lettertype-aanwijzingen voor scherpe tekstweergave"
+"title": "Converteer PDF naar PNG met Aspose.PDF .NET: Verbeter lettertype-aanwijzingen voor scherpe tekstweergave"
 "url": "/nl/net/conversion-export/convert-pdf-png-aspose-net-font-hinting/"
 "weight": 1
 ---

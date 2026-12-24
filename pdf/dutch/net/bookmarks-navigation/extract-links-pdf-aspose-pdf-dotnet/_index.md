@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u efficiënt hyperlinks uit PDF-documenten kunt extraheren met Aspose.PDF voor .NET met deze gedetailleerde handleiding. Ontdek de tools en stappen die nodig zijn voor een naadloze implementatie."
-"title": "Hyperlinks uit PDF's extraheren met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Hyperlinks uit PDF's extraheren met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/"
 "weight": 1
 ---

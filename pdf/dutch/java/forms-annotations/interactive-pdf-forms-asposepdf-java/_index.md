@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u interactieve PDF-formulieren maakt met Aspose.PDF voor Java. Deze handleiding behandelt het toevoegen van tekstvakken, keuzerondjes, keuzelijsten en meer."
-"title": "Maak interactieve PDF-formulieren met Aspose.PDF Java&#58; een uitgebreide handleiding"
+"title": "Maak interactieve PDF-formulieren met Aspose.PDF Java: een uitgebreide handleiding"
 "url": "/nl/java/forms-annotations/interactive-pdf-forms-asposepdf-java/"
 "weight": 1
 ---

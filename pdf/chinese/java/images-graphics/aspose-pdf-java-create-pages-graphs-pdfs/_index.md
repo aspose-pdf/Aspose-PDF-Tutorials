@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "学习如何使用 Aspose.PDF for Java 创建动态 PDF 页面并嵌入图表。非常适合生成报告、数据可视化等。"
-"title": "Aspose.PDF Java&#58; 如何以编程方式创建 PDF 页面和图表"
+"title": "Aspose.PDF Java: 如何以编程方式创建 PDF 页面和图表"
 "url": "/zh/java/images-graphics/aspose-pdf-java-create-pages-graphs-pdfs/"
 "weight": 1
 ---

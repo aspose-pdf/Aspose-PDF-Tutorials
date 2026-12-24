@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Kuasai manipulasi PDF Java menggunakan Aspose.PDF. Pelajari cara membuka, memuat, dan mengakses kolom formulir dalam PDF secara efektif."
-"title": "Manipulasi PDF Java dengan Aspose.PDF&#58; Panduan Lengkap untuk Pemrosesan Dokumen"
+"title": "Manipulasi PDF Java dengan Aspose.PDF: Panduan Lengkap untuk Pemrosesan Dokumen"
 "url": "/id/java/document-manipulation/java-pdf-manipulation-aspose-pdf-guide/"
 "weight": 1
 ---

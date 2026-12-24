@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Lär dig hur du automatiserar PDF-arbetsflöden med Aspose.PDF för .NET genom att lägga till interaktiva dokumentstängningsåtgärder. Förbättra användarengagemang och effektivisera processer."
-"title": "Automatisera PDF-filer i .NET &#5; Implementera dokumentstängningsåtgärd med Aspose.PDF"
+"title": "Automatisera PDF-filer i .NET: Implementera dokumentstängningsåtgärd med Aspose.PDF"
 "url": "/sv/net/advanced-features/automate-pdfs-document-close-action-net/"
 "weight": 1
 ---

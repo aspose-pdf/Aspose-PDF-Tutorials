@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengubah warna teks tautan dalam PDF dengan mudah menggunakan Aspose.PDF untuk .NET. Panduan lengkap ini mencakup kiat pemasangan, penerapan, dan pengoptimalan."
-"title": "Cara Memperbarui Warna Teks Tautan PDF Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Cara Memperbarui Warna Teks Tautan PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/document-manipulation/update-pdf-link-text-color-aspose-net/"
 "weight": 1
 ---

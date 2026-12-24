@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mendekripsi file PDF di aplikasi .NET Anda menggunakan Aspose.PDF. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Cara Mendekripsi PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mendekripsi PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/security-permissions/decrypt-pdf-aspose-pdf-net-guide/"
 "weight": 1
 ---

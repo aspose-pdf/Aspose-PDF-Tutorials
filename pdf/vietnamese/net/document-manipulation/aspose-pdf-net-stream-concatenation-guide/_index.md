@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách nối các luồng PDF bằng Aspose.PDF cho .NET với hướng dẫn toàn diện này. Khám phá hướng dẫn từng bước, điều kiện tiên quyết và ứng dụng thực tế."
-"title": "Cách nối các luồng PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách nối các luồng PDF bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/document-manipulation/aspose-pdf-net-stream-concatenation-guide/"
 "weight": 1
 ---

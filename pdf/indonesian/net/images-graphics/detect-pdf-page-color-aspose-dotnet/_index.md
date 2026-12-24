@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menentukan jenis warna setiap halaman dalam PDF menggunakan Aspose.PDF untuk .NET. Tutorial langkah demi langkah ini mencakup instalasi, pengaturan, dan aplikasi praktis."
-"title": "Cara Mendeteksi Warna Halaman PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mendeteksi Warna Halaman PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/images-graphics/detect-pdf-page-color-aspose-dotnet/"
 "weight": 1
 ---

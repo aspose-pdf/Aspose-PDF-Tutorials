@@ -1,6 +1,6 @@
 ---
 "date": "2025-04-14"
-"description": "تعرّف على كيفية إزالة مدخلات بيانات تعريفية محددة، مثل \"pdfaid&#58;part\" و\"dc&#58;format\" من ملفات PDF باستخدام Aspose.PDF لجافا. اتبع هذا الدليل خطوة بخطوة لإدارة ملفات PDF بكفاءة."
+"description": "تعرّف على كيفية إزالة مدخلات بيانات تعريفية محددة، مثل \"pdfaid:part\" و\"dc:format\" من ملفات PDF باستخدام Aspose.PDF لجافا. اتبع هذا الدليل خطوة بخطوة لإدارة ملفات PDF بكفاءة."
 "title": "كيفية إزالة بيانات تعريفية محددة من ملفات PDF باستخدام Aspose.PDF لـ Java - دليل شامل"
 "url": "/ar/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/"
 "weight": 1

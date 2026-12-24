@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u toegankelijke, meertalige, getagde PDF-documenten maakt met Aspose.PDF voor .NET. Zo verbetert u de gebruikerservaring en de toegankelijkheid."
-"title": "Maak meertalige getagde PDF's met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Maak meertalige getagde PDF's met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/advanced-features/create-multilingual-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

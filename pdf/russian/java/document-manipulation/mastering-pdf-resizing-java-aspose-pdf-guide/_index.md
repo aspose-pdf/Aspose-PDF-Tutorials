@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Узнайте, как эффективно изменять размер содержимого PDF с помощью Aspose.PDF для Java. В этом руководстве рассматриваются загрузка, обработка и сохранение документов PDF."
-"title": "Как изменить размер содержимого PDF-файла в Java с помощью Aspose.PDF&#58; Пошаговое руководство"
+"title": "Как изменить размер содержимого PDF-файла в Java с помощью Aspose.PDF: Пошаговое руководство"
 "url": "/ru/java/document-manipulation/mastering-pdf-resizing-java-aspose-pdf-guide/"
 "weight": 1
 ---

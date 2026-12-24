@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u professionele PDF-boekjes maakt met Aspose.PDF voor .NET. Deze tutorial behandelt de installatie, implementatie en praktische toepassingen."
-"title": "PDF-boekjes maken met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "PDF-boekjes maken met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/document-creation/aspose-pdf-net-create-booklets-tutorial/"
 "weight": 1
 ---

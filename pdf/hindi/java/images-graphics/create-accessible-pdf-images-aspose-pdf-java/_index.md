@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF का उपयोग करके Java में छवियों के साथ सुलभ, टैग किए गए PDF दस्तावेज़ बनाने का तरीका जानें। सुलभता बढ़ाएँ और सुनिश्चित करें कि आपकी सामग्री समावेशी है।"
-"title": "Aspose.PDF for Java का उपयोग करके छवियों के साथ सुलभ PDF बनाएं&#58; टैग की गई PDF निर्माण के लिए एक संपूर्ण मार्गदर्शिका"
+"title": "Aspose.PDF for Java का उपयोग करके छवियों के साथ सुलभ PDF बनाएं: टैग की गई PDF निर्माण के लिए एक संपूर्ण मार्गदर्शिका"
 "url": "/hi/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/"
 "weight": 1
 ---

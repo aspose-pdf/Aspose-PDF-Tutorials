@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Naučte se, jak snadno automatizovat změnu velikosti stránek PDF pomocí Aspose.PDF pro Javu. Tato příručka se zabývá nastavením, implementací a praktickými aplikacemi."
-"title": "Změna velikosti stránek PDF pomocí Aspose.PDF v Javě&#58; Průvodce vývojáře k automatizované správě rozvržení"
+"title": "Změna velikosti stránek PDF pomocí Aspose.PDF v Javě: Průvodce vývojáře k automatizované správě rozvržení"
 "url": "/cs/java/document-manipulation/resize-pdf-pages-aspose-pdf-java-guide/"
 "weight": 1
 ---

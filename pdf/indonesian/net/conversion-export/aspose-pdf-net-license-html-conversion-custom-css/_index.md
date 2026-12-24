@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara menerapkan lisensi Aspose.PDF dan mengonversi PDF ke HTML dengan CSS khusus menggunakan C#. Dapatkan kemampuan pemrosesan dokumen lengkap hari ini."
-"title": "Kuasai Aspose.PDF .NET&#58; Ubah PDF ke HTML dengan CSS Kustom"
+"title": "Kuasai Aspose.PDF .NET: Ubah PDF ke HTML dengan CSS Kustom"
 "url": "/id/net/conversion-export/aspose-pdf-net-license-html-conversion-custom-css/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u automatisch paginanummers aan uw PDF-documenten kunt toevoegen met Aspose.PDF voor Java. Deze handleiding behandelt de installatie, implementatie en aanpassing."
-"title": "Paginanummers toevoegen aan PDF's met Aspose.PDF voor Java&#58; een complete handleiding"
+"title": "Paginanummers toevoegen aan PDF's met Aspose.PDF voor Java: een complete handleiding"
 "url": "/nl/java/document-manipulation/add-page-numbers-aspose-pdf-java/"
 "weight": 1
 ---

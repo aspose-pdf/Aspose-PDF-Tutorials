@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 建立和自訂帶有文字邊框的 PDF 文檔，以增強您的報告、發票和小冊子。"
-"title": "使用 Aspose.PDF for .NET&#58; 建立帶有文字邊框的 PDF綜合指南"
+"title": "使用 Aspose.PDF for .NET: 建立帶有文字邊框的 PDF綜合指南"
 "url": "/zh-hant/net/text-operations/pdf-creation-aspose-net-text-borders/"
 "weight": 1
 ---

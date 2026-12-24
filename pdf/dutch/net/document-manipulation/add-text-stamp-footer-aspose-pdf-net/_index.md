@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u tekststempelvoetteksten aan elke pagina van uw PDF-documenten toevoegt met Aspose.PDF voor .NET met onze stapsgewijze handleiding. Stroomlijn uw documentverwerking efficiënt."
-"title": "Een tekststempelvoettekst toevoegen aan PDF's met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Een tekststempelvoettekst toevoegen aan PDF's met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/"
 "weight": 1
 ---

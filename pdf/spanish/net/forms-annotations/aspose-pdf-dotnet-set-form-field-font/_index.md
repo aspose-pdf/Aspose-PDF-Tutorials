@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a personalizar fuentes en campos de formulario PDF usando Aspose.PDF para .NET con esta guía detallada."
-"title": "Domine Aspose.PDF .NET&#58; Establezca fuentes para campos de formulario PDF fácilmente"
+"title": "Domine Aspose.PDF .NET: Establezca fuentes para campos de formulario PDF fácilmente"
 "url": "/es/net/forms-annotations/aspose-pdf-dotnet-set-form-field-font/"
 "weight": 1
 ---

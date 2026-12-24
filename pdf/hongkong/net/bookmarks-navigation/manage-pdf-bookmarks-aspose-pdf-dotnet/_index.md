@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 自動擷取和管理 PDF 書籤。本指南涵蓋設定、閱讀書籤詳細資訊和實際應用。"
-"title": "使用 Aspose.PDF for .NET&#58; 管理 PDF 書籤綜合指南"
+"title": "使用 Aspose.PDF for .NET: 管理 PDF 書籤綜合指南"
 "url": "/zh-hant/net/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-dotnet/"
 "weight": 1
 ---

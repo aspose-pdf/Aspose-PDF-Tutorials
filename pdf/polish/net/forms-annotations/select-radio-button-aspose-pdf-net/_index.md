@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak programowo wybierać przyciski radiowe w plikach PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, przykłady kodu i praktyczne zastosowania."
-"title": "Jak wybrać RadioButton w pliku PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik"
+"title": "Jak wybrać RadioButton w pliku PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik"
 "url": "/pl/net/forms-annotations/select-radio-button-aspose-pdf-net/"
 "weight": 1
 ---

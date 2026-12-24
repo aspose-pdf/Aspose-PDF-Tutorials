@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menambahkan tajuk, termasuk teks dan gambar, ke dokumen PDF Anda dengan mudah menggunakan Aspose.PDF for .NET. Sempurna untuk meningkatkan pencitraan merek dokumen."
-"title": "Cara Menambahkan Header ke PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menambahkan Header ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/document-manipulation/add-header-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

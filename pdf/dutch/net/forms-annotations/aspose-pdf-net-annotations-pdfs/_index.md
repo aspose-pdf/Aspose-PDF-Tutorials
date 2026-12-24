@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u tekstballonnen toevoegt en XFDF-annotaties importeert in uw PDF-documenten met Aspose.PDF voor .NET. Verbeter moeiteloos de helderheid en interactie in uw PDF's."
-"title": "Verbeter PDF's met annotaties met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Verbeter PDF's met annotaties met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/forms-annotations/aspose-pdf-net-annotations-pdfs/"
 "weight": 1
 ---

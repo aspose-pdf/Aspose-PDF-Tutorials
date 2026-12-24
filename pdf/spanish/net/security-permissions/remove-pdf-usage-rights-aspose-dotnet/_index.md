@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a eliminar eficientemente los permisos de uso de un PDF con Aspose.PDF para .NET. Esta guía proporciona instrucciones paso a paso y prácticas recomendadas para administrar los permisos de documentos."
-"title": "Cómo eliminar los derechos de uso de PDF con Aspose.PDF .NET&#58; una guía completa"
+"title": "Cómo eliminar los derechos de uso de PDF con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/security-permissions/remove-pdf-usage-rights-aspose-dotnet/"
 "weight": 1
 ---

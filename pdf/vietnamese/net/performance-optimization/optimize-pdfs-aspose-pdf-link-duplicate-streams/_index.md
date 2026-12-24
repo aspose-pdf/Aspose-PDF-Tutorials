@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách giảm kích thước tệp PDF và tăng hiệu suất bằng cách liên kết các luồng trùng lặp với Aspose.PDF cho .NET. Làm theo hướng dẫn dễ dàng của chúng tôi để tối ưu hóa tài liệu của bạn."
-"title": "Tối ưu hóa PDF hiệu quả&#58; Liên kết các luồng trùng lặp bằng Aspose.PDF cho .NET"
+"title": "Tối ưu hóa PDF hiệu quả: Liên kết các luồng trùng lặp bằng Aspose.PDF cho .NET"
 "url": "/vi/net/performance-optimization/optimize-pdfs-aspose-pdf-link-duplicate-streams/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a incrustar fuentes en sus documentos PDF con Aspose.PDF para .NET. Garantice la coherencia tipográfica en todas las plataformas con este completo tutorial."
-"title": "Incrustar fuentes en archivos PDF con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Incrustar fuentes en archivos PDF con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/text-operations/embed-fonts-aspose-pdf-net-guide/"
 "weight": 1
 ---

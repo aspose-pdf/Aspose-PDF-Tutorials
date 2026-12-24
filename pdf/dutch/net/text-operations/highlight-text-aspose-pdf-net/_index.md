@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u efficiënt tekst in PDF-documenten kunt markeren met Aspose.PDF .NET, met stapsgewijze instructies en codevoorbeelden."
-"title": "Tekst markeren in PDF's met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "Tekst markeren in PDF's met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/text-operations/highlight-text-aspose-pdf-net/"
 "weight": 1
 ---

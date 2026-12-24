@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thêm tiêu đề, bao gồm văn bản và hình ảnh, vào tài liệu PDF của bạn một cách liền mạch bằng Aspose.PDF cho .NET. Hoàn hảo để nâng cao thương hiệu tài liệu."
-"title": "Cách Thêm Tiêu đề vào PDF Sử dụng Aspose.PDF cho .NET&#58; Hướng dẫn Toàn diện"
+"title": "Cách Thêm Tiêu đề vào PDF Sử dụng Aspose.PDF cho .NET: Hướng dẫn Toàn diện"
 "url": "/vi/net/document-manipulation/add-header-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

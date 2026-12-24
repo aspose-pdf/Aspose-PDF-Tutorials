@@ -1,5 +1,5 @@
 ---
-"description": "Aspose.PDF för .NET&#58;s handledningar om programmering med stämplar och vattenstämplar lär dig hur du lägger till säkerhets- och personaliseringselement i dina PDF-dokument."
+"description": "Aspose.PDF för .NET:s handledningar om programmering med stämplar och vattenstämplar lär dig hur du lägger till säkerhets- och personaliseringselement i dina PDF-dokument."
 "linktitle": "Programmering med stämplar och vattenstämplar"
 "title": "Programmering med stämplar och vattenstämplar"
 "url": "/sv/net/programming-with-stamps-and-watermarks/"

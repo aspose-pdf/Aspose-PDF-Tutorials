@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": ".NET için Aspose.PDF ile erişilebilir etiketli PDF'lerin nasıl oluşturulacağını öğrenin. C# kullanarak BBox gibi başlıkları, alternatif metni ve düzen niteliklerini ayarlayın. Belge erişilebilirliğini iyileştirin."
-"title": "Aspose.PDF for .NET Kullanarak Erişilebilir Etiketli PDF'ler Oluşturun&#58; Başlıkları, Alternatif Metni ve Düzeni Geliştirin"
+"title": "Aspose.PDF for .NET Kullanarak Erişilebilir Etiketli PDF'ler Oluşturun: Başlıkları, Alternatif Metni ve Düzeni Geliştirin"
 "url": "/tr/net/advanced-features/enhanced-tagged-pdfs-aspose-pdf-dot-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a crear formularios PDF interactivos con Aspose.PDF para Java. Esta guía explica cómo añadir cuadros de texto, botones de opción, cuadros combinados y más."
-"title": "Cree formularios PDF interactivos con Aspose.PDF Java&#58; una guía completa"
+"title": "Cree formularios PDF interactivos con Aspose.PDF Java: una guía completa"
 "url": "/es/java/forms-annotations/interactive-pdf-forms-asposepdf-java/"
 "weight": 1
 ---

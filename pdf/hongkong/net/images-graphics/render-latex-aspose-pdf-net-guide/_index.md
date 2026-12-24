@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 將複雜的 LaTeX 腳本呈現為 PDF 文檔，包括設定、實作和最佳化技巧。"
-"title": "使用 Aspose.PDF .NET 在 PDF 中渲染 LaTeX&#58;逐步指南"
+"title": "使用 Aspose.PDF .NET 在 PDF 中渲染 LaTeX:逐步指南"
 "url": "/zh-hant/net/images-graphics/render-latex-aspose-pdf-net-guide/"
 "weight": 1
 ---

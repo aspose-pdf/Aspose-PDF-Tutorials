@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET kullanarak PDF imzalarına gömülü görsellerin nasıl çıkarılacağını öğrenin. Bu kılavuz adım adım talimatlar ve pratik uygulamalar sağlar."
-"title": "Aspose.PDF .NET&#58; Kullanarak PDF İmzalarından Görüntüleri Çıkarın Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF .NET: Kullanarak PDF İmzalarından Görüntüleri Çıkarın Kapsamlı Bir Kılavuz"
 "url": "/tr/net/images-graphics/extract-images-pdf-signatures-aspose-pdf-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Découvrez comment faire pivoter et personnaliser efficacement le texte de vos documents PDF avec Aspose.PDF pour .NET. Ce guide couvre la configuration, la mise en œuvre et les fonctionnalités avancées."
-"title": "Maîtriser la manipulation de texte PDF &#58; faire pivoter et personnaliser le texte dans les PDF avec Aspose.PDF pour .NET"
+"title": "Maîtriser la manipulation de texte PDF: faire pivoter et personnaliser le texte dans les PDF avec Aspose.PDF pour .NET"
 "url": "/fr/net/text-operations/aspose-pdf-net-create-rotate-text-pdfs/"
 "weight": 1
 ---

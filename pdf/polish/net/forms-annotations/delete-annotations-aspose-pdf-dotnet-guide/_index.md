@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak skutecznie usuwać adnotacje ze stron PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, implementację kodu i praktyczne zastosowania."
-"title": "Usuwanie adnotacji z plików PDF za pomocą Aspose.PDF dla .NET&#58; Przewodnik krok po kroku"
+"title": "Usuwanie adnotacji z plików PDF za pomocą Aspose.PDF dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/forms-annotations/delete-annotations-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

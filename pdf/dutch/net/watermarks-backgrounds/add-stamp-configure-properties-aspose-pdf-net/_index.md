@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u stempels toevoegt en documenteigenschappen configureert in PDF's met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, configuratie en praktische toepassingen."
-"title": "Voeg stempels toe en configureer PDF-eigenschappen met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Voeg stempels toe en configureer PDF-eigenschappen met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/watermarks-backgrounds/add-stamp-configure-properties-aspose-pdf-net/"
 "weight": 1
 ---

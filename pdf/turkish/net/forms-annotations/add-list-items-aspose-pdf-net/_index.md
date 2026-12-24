@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET'i kullanarak mevcut PDF formlarına liste öğelerinin nasıl ekleneceğini adım adım talimatlar ve pratik örneklerle öğrenin. Belge iş akışlarınızı bugün kolaylaştırın."
-"title": "Aspose.PDF .NET&#58;i Kullanarak PDF Formlarına Liste Öğeleri Ekleyin Tam Bir Kılavuz"
+"title": "Aspose.PDF .NET:i Kullanarak PDF Formlarına Liste Öğeleri Ekleyin Tam Bir Kılavuz"
 "url": "/tr/net/forms-annotations/add-list-items-aspose-pdf-net/"
 "weight": 1
 ---

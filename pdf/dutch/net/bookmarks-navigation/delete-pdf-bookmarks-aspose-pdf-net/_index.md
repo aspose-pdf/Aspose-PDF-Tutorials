@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u efficiënt bladwijzers uit uw PDF's verwijdert met Aspose.PDF voor .NET. Deze stapsgewijze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "PDF-bladwijzers verwijderen met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "PDF-bladwijzers verwijderen met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/bookmarks-navigation/delete-pdf-bookmarks-aspose-pdf-net/"
 "weight": 1
 ---

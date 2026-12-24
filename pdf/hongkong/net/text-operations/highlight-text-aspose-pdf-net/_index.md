@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "透過逐步說明和程式碼範例，了解如何使用 Aspose.PDF .NET 有效地反白顯示 PDF 文件中的文字。"
-"title": "如何使用 Aspose.PDF .NET&#58; 反白 PDF 中的文字綜合指南"
+"title": "如何使用 Aspose.PDF .NET: 反白 PDF 中的文字綜合指南"
 "url": "/zh-hant/net/text-operations/highlight-text-aspose-pdf-net/"
 "weight": 1
 ---

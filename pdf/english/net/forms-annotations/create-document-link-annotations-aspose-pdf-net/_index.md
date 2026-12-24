@@ -1,5 +1,5 @@
 ---
-title: "Create Document Link Annotations in PDFs Using Aspose.PDF for .NET&#58; A Complete Guide"
+title: "Create Document Link Annotations in PDFs Using Aspose.PDF for .NET: A Complete Guide"
 description: "Learn how to create document link annotations using Aspose.PDF for .NET, enhancing navigation and user experience in your PDF files. Follow our step-by-step guide."
 date: "2025-04-11"
 weight: 1

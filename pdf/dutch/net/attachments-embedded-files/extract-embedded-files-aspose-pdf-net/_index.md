@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u ingesloten bestanden in PDF-documenten kunt extraheren en beheren met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding voor een naadloze implementatie."
-"title": "Ingesloten bestanden uit PDF's extraheren met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "Ingesloten bestanden uit PDF's extraheren met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/attachments-embedded-files/extract-embedded-files-aspose-pdf-net/"
 "weight": 1
 ---

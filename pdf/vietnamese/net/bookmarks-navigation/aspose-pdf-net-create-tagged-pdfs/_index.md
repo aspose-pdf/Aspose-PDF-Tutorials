@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tạo tài liệu PDF có gắn thẻ có thể truy cập bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm cách đặt tiêu đề, thêm tiêu đề và tạo khối văn bản để tăng cường khả năng truy cập tài liệu."
-"title": "Tạo PDF có gắn thẻ có thể truy cập được với Aspose.PDF cho .NET&#58; Làm chủ tiêu đề và khối văn bản"
+"title": "Tạo PDF có gắn thẻ có thể truy cập được với Aspose.PDF cho .NET: Làm chủ tiêu đề và khối văn bản"
 "url": "/vi/net/bookmarks-navigation/aspose-pdf-net-create-tagged-pdfs/"
 "weight": 1
 ---

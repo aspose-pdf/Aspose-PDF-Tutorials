@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a extraer y guardar archivos PDF adjuntos de forma eficiente con Aspose.PDF para .NET con esta guía paso a paso. ¡Mejore sus habilidades de gestión documental hoy mismo!"
-"title": "Cómo extraer y guardar archivos PDF adjuntos con Aspose.PDF .NET&#58; una guía completa"
+"title": "Cómo extraer y guardar archivos PDF adjuntos con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/attachments-embedded-files/extract-pdf-attachments-aspose-pdf-net-guide/"
 "weight": 1
 ---

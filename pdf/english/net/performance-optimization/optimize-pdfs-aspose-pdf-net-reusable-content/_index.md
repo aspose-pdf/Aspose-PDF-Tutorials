@@ -1,5 +1,5 @@
 ---
-title: "Optimize PDFs Using Aspose.PDF .NET&#58; Reusable Content for Enhanced Performance"
+title: "Optimize PDFs Using Aspose.PDF .NET: Reusable Content for Enhanced Performance"
 description: "Learn how to optimize PDF files with reusable content using Aspose.PDF for .NET. Reduce file size, improve performance, and streamline document management."
 date: "2025-04-11"
 weight: 1

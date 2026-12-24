@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 擷取和操作 PDF 文件的縮放比例。本指南提供逐步說明、程式碼範例和最佳實務。"
-"title": "如何使用 Aspose.PDF for .NET&#58; 擷取 PDF 中的縮放係數逐步指南"
+"title": "如何使用 Aspose.PDF for .NET: 擷取 PDF 中的縮放係數逐步指南"
 "url": "/zh-hant/net/printing-rendering/retrieve-zoom-factor-aspose-pdf-dotnet/"
 "weight": 1
 ---

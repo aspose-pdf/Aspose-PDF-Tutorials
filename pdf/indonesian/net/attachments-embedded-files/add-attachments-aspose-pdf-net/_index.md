@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara menambahkan lampiran ke PDF Anda dengan mudah menggunakan Aspose.PDF .NET. Panduan langkah demi langkah ini mencakup instalasi, implementasi, dan aplikasi praktis."
-"title": "Cara Menambahkan Lampiran ke PDF Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap untuk Pengembang"
+"title": "Cara Menambahkan Lampiran ke PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap untuk Pengembang"
 "url": "/id/net/attachments-embedded-files/add-attachments-aspose-pdf-net/"
 "weight": 1
 ---

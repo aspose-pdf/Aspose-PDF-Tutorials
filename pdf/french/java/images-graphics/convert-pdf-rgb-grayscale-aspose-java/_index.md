@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Apprenez à convertir des documents PDF colorés en niveaux de gris avec Aspose.PDF pour Java. Suivez ce guide étape par étape pour réduire la taille des fichiers et optimiser vos documents."
-"title": "Convertir un PDF RVB en niveaux de gris à l'aide d'Aspose.PDF pour Java &#58; guide étape par étape"
+"title": "Convertir un PDF RVB en niveaux de gris à l'aide d'Aspose.PDF pour Java: guide étape par étape"
 "url": "/fr/java/images-graphics/convert-pdf-rgb-grayscale-aspose-java/"
 "weight": 1
 ---

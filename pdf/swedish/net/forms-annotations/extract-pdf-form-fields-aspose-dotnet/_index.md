@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Lär dig hur du effektivt extraherar data från PDF-formulär med Aspose.PDF för .NET. Den här guiden behandlar installation, fälthämtning och praktiska tillämpningar."
-"title": "Extrahera PDF-formulärfält med Aspose.PDF .NET &#50; En omfattande guide"
+"title": "Extrahera PDF-formulärfält med Aspose.PDF .NET: En omfattande guide"
 "url": "/sv/net/forms-annotations/extract-pdf-form-fields-aspose-dotnet/"
 "weight": 1
 ---

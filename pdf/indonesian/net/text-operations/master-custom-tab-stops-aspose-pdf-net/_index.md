@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menguasai penghentian tab khusus dalam dokumen PDF menggunakan Aspose.PDF untuk .NET, yang akan meningkatkan keterampilan pemformatan dokumen dan presentasi Anda."
-"title": "Kuasai Penghentian Tab Kustom dalam PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Kuasai Penghentian Tab Kustom dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/text-operations/master-custom-tab-stops-aspose-pdf-net/"
 "weight": 1
 ---

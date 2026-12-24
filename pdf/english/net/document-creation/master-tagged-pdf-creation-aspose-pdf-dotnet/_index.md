@@ -1,5 +1,5 @@
 ---
-title: "Master Tagged PDF Creation with Aspose.PDF for .NET&#58; A Comprehensive Guide to Accessibility and SEO"
+title: "Master Tagged PDF Creation with Aspose.PDF for .NET: A Comprehensive Guide to Accessibility and SEO"
 description: "Learn how to create accessible, well-structured tagged PDFs using Aspose.PDF for .NET. This guide covers setting document properties, adding links, and embedding images."
 date: "2025-04-11"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách sử dụng Aspose.PDF cho .NET để tải, thao tác và thực hiện tìm kiếm regex trong tài liệu PDF. Tự động hóa các tác vụ xử lý tài liệu của bạn một cách hiệu quả."
-"title": "Làm chủ thao tác PDF&#58; Aspose.PDF .NET để tìm kiếm Regex và xử lý tài liệu"
+"title": "Làm chủ thao tác PDF: Aspose.PDF .NET để tìm kiếm Regex và xử lý tài liệu"
 "url": "/vi/net/document-manipulation/aspose-pdf-net-regex-searching/"
 "weight": 1
 ---

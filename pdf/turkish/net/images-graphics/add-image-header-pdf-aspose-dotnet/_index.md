@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Bu kapsamlı adım adım kılavuzla Aspose.PDF for .NET'i kullanarak PDF belgelerinize resim başlıklarının nasıl ekleneceğini öğrenin."
-"title": "Aspose.PDF for .NET Kullanarak PDF'lere Resim Başlığı Nasıl Eklenir&#58; Adım Adım Kılavuz"
+"title": "Aspose.PDF for .NET Kullanarak PDF'lere Resim Başlığı Nasıl Eklenir: Adım Adım Kılavuz"
 "url": "/tr/net/images-graphics/add-image-header-pdf-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Detect Text and Images in PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "How to Detect Text and Images in PDFs Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently detect text and images in PDF files using Aspose.PDF for .NET. This guide covers setup, extraction techniques, and practical applications."
 date: "2025-04-13"
 weight: 1

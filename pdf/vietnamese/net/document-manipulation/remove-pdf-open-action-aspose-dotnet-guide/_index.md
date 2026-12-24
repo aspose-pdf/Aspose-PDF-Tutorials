@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách loại bỏ các hành động mở không mong muốn khỏi tệp PDF bằng Aspose.PDF cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước và các biện pháp thực hành tốt nhất."
-"title": "Cách xóa hành động mở PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách xóa hành động mở PDF bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/document-manipulation/remove-pdf-open-action-aspose-dotnet-guide/"
 "weight": 1
 ---

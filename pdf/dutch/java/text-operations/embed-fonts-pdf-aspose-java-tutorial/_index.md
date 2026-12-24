@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u lettertypen in PDF's kunt insluiten met Aspose.PDF voor Java om een consistente weergave op alle platforms te garanderen. Deze tutorial behandelt de installatie, insluittechnieken en praktische toepassingen."
-"title": "Lettertypen in PDF-bestanden insluiten met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "Lettertypen in PDF-bestanden insluiten met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/text-operations/embed-fonts-pdf-aspose-java-tutorial/"
 "weight": 1
 ---

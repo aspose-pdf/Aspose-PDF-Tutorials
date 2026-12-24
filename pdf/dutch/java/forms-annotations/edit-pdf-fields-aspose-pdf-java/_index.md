@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u PDF-formuliervelden programmatisch kunt bewerken en beheren met Aspose.PDF voor Java. Leer PDF-documenten efficiënt openen, wijzigen en openen."
-"title": "PDF-velden bewerken met Aspose.PDF voor Java&#58; een stapsgewijze handleiding"
+"title": "PDF-velden bewerken met Aspose.PDF voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/forms-annotations/edit-pdf-fields-aspose-pdf-java/"
 "weight": 1
 ---

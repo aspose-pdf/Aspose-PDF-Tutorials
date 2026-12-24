@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET kullanarak PDF dosyalarından görselleri nasıl sileceğinizi öğrenin. Bu kapsamlı kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.PDF .NET&#58;i Kullanarak PDF'den Görüntüler Nasıl Silinir Adım Adım Kılavuz"
+"title": "Aspose.PDF .NET:i Kullanarak PDF'den Görüntüler Nasıl Silinir Adım Adım Kılavuz"
 "url": "/tr/net/images-graphics/delete-images-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Bu kapsamlı kılavuzla Aspose.PDF for .NET'i kullanarak PDF belgelerinizin altbilgisine logo veya filigran gibi bir resim damgasının nasıl ekleneceğini öğrenin."
-"title": "Aspose.PDF .NET&#58;i Kullanarak PDF Alt Bilgisine Resim Damgası Ekleme Adım Adım Kılavuz"
+"title": "Aspose.PDF .NET:i Kullanarak PDF Alt Bilgisine Resim Damgası Ekleme Adım Adım Kılavuz"
 "url": "/tr/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/"
 "weight": 1
 ---

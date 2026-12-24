@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用串流為您的 Java 應用程式設定 Aspose.PDF 許可證，確保無縫的 PDF 管理和整合。"
-"title": "如何使用 Java 中的串流設定 Aspose.PDF 許可證&#58;綜合指南"
+"title": "如何使用 Java 中的串流設定 Aspose.PDF 許可證:綜合指南"
 "url": "/zh-hant/java/getting-started/aspose-pdf-license-setup-java-stream/"
 "weight": 1
 ---

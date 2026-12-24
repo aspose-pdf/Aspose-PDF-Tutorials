@@ -1,5 +1,5 @@
 ---
-title: "Delete PDF Bookmarks Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Delete PDF Bookmarks Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently delete bookmarks from your PDFs using Aspose.PDF for .NET. This step-by-step guide covers setup, implementation, and practical applications."
 date: "2025-04-10"
 weight: 1

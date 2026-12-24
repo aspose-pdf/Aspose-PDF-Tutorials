@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u vrije tekstannotaties aan PDF-documenten kunt toevoegen met Aspose.PDF voor Java. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "Hoe u gratis tekstannotaties aan PDF's kunt toevoegen met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "Hoe u gratis tekstannotaties aan PDF's kunt toevoegen met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/forms-annotations/aspose-pdf-java-free-text-annotations/"
 "weight": 1
 ---

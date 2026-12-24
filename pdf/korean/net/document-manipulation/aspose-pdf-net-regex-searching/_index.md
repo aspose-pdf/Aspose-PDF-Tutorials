@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 문서를 로드, 조작 및 정규식 검색하는 방법을 알아보세요. 문서 처리 작업을 효율적으로 자동화하세요."
-"title": "PDF 조작 마스터하기&#58; 정규 표현식 검색 및 문서 처리를 위한 Aspose.PDF .NET"
+"title": "PDF 조작 마스터하기: 정규 표현식 검색 및 문서 처리를 위한 Aspose.PDF .NET"
 "url": "/ko/net/document-manipulation/aspose-pdf-net-regex-searching/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Creating PDFs with Aspose.PDF for Java&#58; Add and Style Radio Buttons in Forms"
+title: "Creating PDFs with Aspose.PDF for Java: Add and Style Radio Buttons in Forms"
 description: "Learn how to create dynamic PDF forms using Aspose.PDF for Java. This guide covers adding and styling radio buttons, making your documents interactive."
 date: "2025-04-14"
 weight: 1

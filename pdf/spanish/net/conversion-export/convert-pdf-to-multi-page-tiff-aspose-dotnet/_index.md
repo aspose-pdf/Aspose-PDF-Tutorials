@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a convertir archivos PDF en imágenes TIFF multipágina de alta calidad con Aspose.PDF para .NET. Siga esta guía paso a paso para una implementación sencilla en C#."
-"title": "Cómo convertir un PDF a TIFF multipágina con Aspose.PDF .NET&#58; guía paso a paso"
+"title": "Cómo convertir un PDF a TIFF multipágina con Aspose.PDF .NET: guía paso a paso"
 "url": "/es/net/conversion-export/convert-pdf-to-multi-page-tiff-aspose-dotnet/"
 "weight": 1
 ---

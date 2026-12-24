@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Lär dig hur du använder Aspose.PDF för Java för att enkelt automatisera storleksändringen av PDF-sidor. Den här guiden täcker installation, implementering och praktiska tillämpningar."
-"title": "Ändra storlek på PDF-sidor med Aspose.PDF Java&#50; En utvecklarguide till automatiserad layouthantering"
+"title": "Ändra storlek på PDF-sidor med Aspose.PDF Java: En utvecklarguide till automatiserad layouthantering"
 "url": "/sv/java/document-manipulation/resize-pdf-pages-aspose-pdf-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 建立動態、數學豐富的 PDF 文件。本指南涵蓋從設定到嵌入 LaTeX 腳本的所有內容。"
-"title": "使用 Aspose.PDF for Java 產生 LaTeX 驅動的 PDF&#58;綜合指南"
+"title": "使用 Aspose.PDF for Java 產生 LaTeX 驅動的 PDF:綜合指南"
 "url": "/zh-hant/java/document-creation/generate-latex-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

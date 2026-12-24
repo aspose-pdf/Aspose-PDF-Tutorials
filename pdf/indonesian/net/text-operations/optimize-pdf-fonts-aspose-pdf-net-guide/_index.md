@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengoptimalkan font PDF menggunakan Aspose.PDF .NET, sederhanakan dokumen Anda dengan menghapus font yang tidak digunakan dan menggantinya dengan Arial Bold."
-"title": "Optimalkan Font PDF dengan Aspose.PDF .NET&#58; Panduan Lengkap untuk Operasi Teks"
+"title": "Optimalkan Font PDF dengan Aspose.PDF .NET: Panduan Lengkap untuk Operasi Teks"
 "url": "/id/net/text-operations/optimize-pdf-fonts-aspose-pdf-net-guide/"
 "weight": 1
 ---

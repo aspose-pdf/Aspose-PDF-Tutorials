@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách trích xuất chú thích hiệu quả từ tệp PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Trích xuất chú thích PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Trích xuất chú thích PDF bằng Aspose.PDF cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/forms-annotations/extract-annotations-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

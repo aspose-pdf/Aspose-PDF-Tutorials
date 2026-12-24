@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u PDF-eigenschappen kunt openen en wijzigen met Aspose.PDF voor Java. Deze handleiding behandelt documentmetadata, vensterinstellingen, leesvolgorde en meer."
-"title": "PDF-eigenschappen openen en wijzigen met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "PDF-eigenschappen openen en wijzigen met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/metadata-document-info/aspose-pdf-java-access-modify-properties/"
 "weight": 1
 ---

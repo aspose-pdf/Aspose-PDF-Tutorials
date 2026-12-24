@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách thêm tem hình ảnh vào PDF của bạn bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế với các ví dụ mã."
-"title": "Aspose.PDF Java&#58; Thêm dấu ảnh vào PDF - Hướng dẫn xử lý tài liệu"
+"title": "Aspose.PDF Java: Thêm dấu ảnh vào PDF - Hướng dẫn xử lý tài liệu"
 "url": "/vi/java/document-manipulation/aspose-pdf-java-add-image-stamp-pdf/"
 "weight": 1
 ---

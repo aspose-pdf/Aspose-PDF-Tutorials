@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a manipular páginas PDF de forma eficiente con Aspose.PDF para .NET. Esta guía explica cómo rotar, ampliar y configurar orígenes sin Adobe Acrobat."
-"title": "Manipulación eficiente de páginas PDF con Aspose.PDF para .NET&#58; Guía para desarrolladores"
+"title": "Manipulación eficiente de páginas PDF con Aspose.PDF para .NET: Guía para desarrolladores"
 "url": "/es/net/document-manipulation/manipulate-pdf-pages-aspose-dot-net/"
 "weight": 1
 ---

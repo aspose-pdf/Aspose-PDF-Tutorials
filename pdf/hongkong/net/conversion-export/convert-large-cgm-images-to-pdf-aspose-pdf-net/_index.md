@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF .NET 輕鬆地將大型電腦圖形元檔案 (CGM) 影像轉換為 PDF。本指南涵蓋設定、實施和最佳實務。"
-"title": "如何使用 Aspose.PDF .NET&#58; 將大型 CGM 影像轉換為 PDF綜合指南"
+"title": "如何使用 Aspose.PDF .NET: 將大型 CGM 影像轉換為 PDF綜合指南"
 "url": "/zh-hant/net/conversion-export/convert-large-cgm-images-to-pdf-aspose-pdf-net/"
 "weight": 1
 ---

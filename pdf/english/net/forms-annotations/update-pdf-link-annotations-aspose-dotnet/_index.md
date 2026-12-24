@@ -1,5 +1,5 @@
 ---
-title: "How to Update PDF Link Annotations with Aspose.PDF for .NET&#58; Step-by-Step Guide"
+title: "How to Update PDF Link Annotations with Aspose.PDF for .NET: Step-by-Step Guide"
 description: "Learn how to update link annotations in PDFs using Aspose.PDF for .NET. This guide covers modifying internal and external links, ensuring your documents function seamlessly."
 date: "2025-04-11"
 weight: 1

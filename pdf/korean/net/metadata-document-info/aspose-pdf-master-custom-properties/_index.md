@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 문서의 사용자 정의 속성을 관리하는 방법을 알아보고 디지털 보관 및 문서 관리와 같은 메타데이터 기반 애플리케이션을 향상시켜 보세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF의 사용자 정의 속성 마스터하기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF의 사용자 정의 속성 마스터하기: 종합 가이드"
 "url": "/ko/net/metadata-document-info/aspose-pdf-master-custom-properties/"
 "weight": 1
 ---

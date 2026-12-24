@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak özel yazı tiplerini PDF belgelerinize sorunsuz bir şekilde nasıl yerleştireceğinizi öğrenin. Platformlar arasında marka tutarlılığını sağlamak için bu kapsamlı öğreticiyi izleyin."
-"title": "Aspose.PDF for .NET Kullanarak PDF'lere Özel Yazı Tipleri Gömün&#58; Tam Kılavuz"
+"title": "Aspose.PDF for .NET Kullanarak PDF'lere Özel Yazı Tipleri Gömün: Tam Kılavuz"
 "url": "/tr/net/text-operations/embed-fonts-aspose-pdf-net-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a convertir fácilmente imágenes grandes de metarchivo de gráficos de computadora (CGM) a PDF con Aspose.PDF .NET. Esta guía abarca la configuración, la implementación y las prácticas recomendadas."
-"title": "Cómo convertir imágenes CGM grandes a PDF con Aspose.PDF .NET&#58; una guía completa"
+"title": "Cómo convertir imágenes CGM grandes a PDF con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/conversion-export/convert-large-cgm-images-to-pdf-aspose-pdf-net/"
 "weight": 1
 ---

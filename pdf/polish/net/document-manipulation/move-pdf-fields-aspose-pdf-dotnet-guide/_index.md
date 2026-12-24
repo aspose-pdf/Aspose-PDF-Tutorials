@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak bez wysiłku przenosić i zmieniać położenie pól formularzy PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, instrukcje krok po kroku i wskazówki dotyczące rozwiązywania problemów."
-"title": "Przenoszenie pól formularza PDF w .NET przy użyciu Aspose.PDF&#58; Przewodnik krok po kroku"
+"title": "Przenoszenie pól formularza PDF w .NET przy użyciu Aspose.PDF: Przewodnik krok po kroku"
 "url": "/pl/net/document-manipulation/move-pdf-fields-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak ulepszyć swoje dokumenty PDF, dodając lokalne linki za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Dodawanie łączy lokalnych w plikach PDF przy użyciu Aspose.PDF dla .NET&#58; Podręcznik programisty"
+"title": "Dodawanie łączy lokalnych w plikach PDF przy użyciu Aspose.PDF dla .NET: Podręcznik programisty"
 "url": "/pl/net/bookmarks-navigation/aspose-pdf-net-local-links/"
 "weight": 1
 ---

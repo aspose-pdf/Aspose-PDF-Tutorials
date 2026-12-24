@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a crear documentos PDF accesibles y etiquetados con imágenes en Java con Aspose.PDF. Mejore la accesibilidad y garantice la inclusión de su contenido."
-"title": "Cree archivos PDF accesibles con imágenes usando Aspose.PDF para Java&#58; una guía completa para la creación de PDF etiquetados"
+"title": "Cree archivos PDF accesibles con imágenes usando Aspose.PDF para Java: una guía completa para la creación de PDF etiquetados"
 "url": "/es/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/"
 "weight": 1
 ---

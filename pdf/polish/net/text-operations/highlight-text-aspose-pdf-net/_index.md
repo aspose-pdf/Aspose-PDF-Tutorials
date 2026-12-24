@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak efektywnie wyróżniać tekst w dokumentach PDF za pomocą Aspose.PDF .NET, korzystając z instrukcji krok po kroku i przykładów kodu."
-"title": "Jak wyróżnić tekst w plikach PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik"
+"title": "Jak wyróżnić tekst w plikach PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik"
 "url": "/pl/net/text-operations/highlight-text-aspose-pdf-net/"
 "weight": 1
 ---

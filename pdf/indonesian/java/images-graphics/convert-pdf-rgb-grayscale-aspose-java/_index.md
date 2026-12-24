@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara mengonversi dokumen PDF berwarna menjadi skala abu-abu menggunakan Aspose.PDF untuk Java. Ikuti panduan langkah demi langkah ini untuk mengurangi ukuran file dan mengoptimalkan dokumen Anda."
-"title": "Konversi PDF RGB ke Skala Abu-abu Menggunakan Aspose.PDF untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Konversi PDF RGB ke Skala Abu-abu Menggunakan Aspose.PDF untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/images-graphics/convert-pdf-rgb-grayscale-aspose-java/"
 "weight": 1
 ---

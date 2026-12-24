@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u efficiënt specifieke afbeeldingen van PDF-pagina's verwijdert met Aspose.PDF voor Java. Deze stapsgewijze handleiding behandelt de installatie, implementatie en aanbevolen procedures."
-"title": "Een specifieke afbeelding van een PDF-pagina verwijderen met Aspose.PDF voor Java&#58; een stapsgewijze handleiding"
+"title": "Een specifieke afbeelding van een PDF-pagina verwijderen met Aspose.PDF voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/document-manipulation/delete-image-pdf-page-aspose-pdf-java/"
 "weight": 1
 ---

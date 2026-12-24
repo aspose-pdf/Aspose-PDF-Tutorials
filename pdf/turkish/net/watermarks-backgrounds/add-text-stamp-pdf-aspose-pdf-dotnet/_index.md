@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET ile PDF dosyalarına metin damgaları eklemeyi öğrenin. Belge yönetimi iş akışınızı geliştirmek için bu adım adım kılavuzu izleyin."
-"title": "Aspose.PDF .NET&#58;i Kullanarak PDF'e Metin Damgası Nasıl Eklenir Kapsamlı Kılavuz"
+"title": "Aspose.PDF .NET:i Kullanarak PDF'e Metin Damgası Nasıl Eklenir Kapsamlı Kılavuz"
 "url": "/tr/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/"
 "weight": 1
 ---

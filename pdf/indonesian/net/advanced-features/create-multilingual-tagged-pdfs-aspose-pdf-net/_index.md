@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuat dokumen PDF bertag multibahasa yang dapat diakses menggunakan Aspose.PDF untuk .NET, meningkatkan pengalaman pengguna dan aksesibilitas."
-"title": "Buat PDF Bertag Multibahasa dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Buat PDF Bertag Multibahasa dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/advanced-features/create-multilingual-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

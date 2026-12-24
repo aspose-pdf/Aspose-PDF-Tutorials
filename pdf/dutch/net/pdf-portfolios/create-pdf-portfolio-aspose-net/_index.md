@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u een PDF-portfolio maakt met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, het toevoegen van bestanden zoals Excel en Word, en de beste werkwijzen voor efficiënt documentbeheer."
-"title": "Een PDF-portfolio maken met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Een PDF-portfolio maken met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/pdf-portfolios/create-pdf-portfolio-aspose-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menyempurnakan dokumen PDF Anda dengan menambahkan gambar dan nomor halaman menggunakan Aspose.PDF untuk .NET. Ikuti panduan langkah demi langkah ini untuk membuat laporan, buletin, atau dokumen bisnis yang tampak profesional."
-"title": "Tambahkan Gambar & Nomor Halaman ke PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Tambahkan Gambar & Nomor Halaman ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/"
 "weight": 1
 ---

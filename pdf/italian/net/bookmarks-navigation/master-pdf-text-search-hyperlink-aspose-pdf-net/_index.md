@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come cercare e creare collegamenti ipertestuali in modo efficiente nei PDF utilizzando Aspose.PDF per .NET. Questa guida tratta espressioni regolari, collegamenti ipertestuali, configurazione e applicazioni pratiche."
-"title": "Padroneggia la ricerca di testo e i collegamenti ipertestuali nei PDF con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Padroneggia la ricerca di testo e i collegamenti ipertestuali nei PDF con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/bookmarks-navigation/master-pdf-text-search-hyperlink-aspose-pdf-net/"
 "weight": 1
 ---

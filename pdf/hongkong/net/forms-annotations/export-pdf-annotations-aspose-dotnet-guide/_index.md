@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 從 PDF 匯出文字註解。本綜合指南包括 C# 程式碼片段、設定說明和最佳實踐。"
-"title": "使用 Aspose.PDF for .NET&#58; 匯出 PDF 註解開發者指南"
+"title": "使用 Aspose.PDF for .NET: 匯出 PDF 註解開發者指南"
 "url": "/zh-hant/net/forms-annotations/export-pdf-annotations-aspose-dotnet-guide/"
 "weight": 1
 ---

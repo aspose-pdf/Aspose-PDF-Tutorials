@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Dowiedz się, jak obracać strony PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje obracanie określonych stron o stopnie i zawiera przykłady kodu do wydajnej manipulacji dokumentem."
-"title": "Obróć strony PDF za pomocą Aspose.PDF w .NET&#58; Podręcznik programisty"
+"title": "Obróć strony PDF za pomocą Aspose.PDF w .NET: Podręcznik programisty"
 "url": "/pl/net/document-manipulation/rotate-pdf-pages-aspose-pdf-dotnet/"
 "weight": 1
 ---

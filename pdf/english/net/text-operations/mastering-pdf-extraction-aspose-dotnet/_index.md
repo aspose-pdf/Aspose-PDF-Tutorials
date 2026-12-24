@@ -1,5 +1,5 @@
 ---
-title: "Master PDF Extraction Techniques with Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Master PDF Extraction Techniques with Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently extract text and images from PDFs using Aspose.PDF for .NET. Follow this step-by-step guide to enhance your document processing workflows."
 date: "2025-04-13"
 weight: 1

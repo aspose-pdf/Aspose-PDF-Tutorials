@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aspose.PDF for .NET을 사용하여 애플리케이션에서 PDF로 데이터를 효율적으로 내보내는 방법을 알아보세요. 이 가이드에서는 설정, C# 코드 예제, 그리고 주요 기능에 대해 설명합니다."
-"title": "Aspose.PDF for .NET을 사용하여 데이터를 PDF로 내보내기&#58; 완벽한 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 데이터를 PDF로 내보내기: 완벽한 가이드"
 "url": "/ko/net/conversion-export/export-data-pdf-aspose-net-guide/"
 "weight": 1
 ---

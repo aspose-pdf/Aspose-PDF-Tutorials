@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Học cách thao tác hiệu quả các trang PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm xoay, thu phóng và thiết lập gốc mà không cần Adobe Acrobat."
-"title": "Thao tác trang PDF hiệu quả với Aspose.PDF cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Thao tác trang PDF hiệu quả với Aspose.PDF cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/document-manipulation/manipulate-pdf-pages-aspose-dot-net/"
 "weight": 1
 ---

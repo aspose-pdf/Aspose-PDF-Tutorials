@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak sayfa numaralarının nasıl ekleneceğini adım adım FloatingBox özelliğinin uygulanmasıyla ilgili bir kılavuzla öğrenin. Belge gezinmenizi ve profesyonelliğinizi geliştirin."
-"title": "Aspose.PDF .NET&#58; FloatingBox Kullanarak PDF'lere Sayfa Numaraları Ekleyin"
+"title": "Aspose.PDF .NET: FloatingBox Kullanarak PDF'lere Sayfa Numaraları Ekleyin"
 "url": "/tr/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách triển khai chữ ký số trong PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, quy trình ký và quản lý giao diện chữ ký."
-"title": "Chữ ký số trong PDF với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Chữ ký số trong PDF với Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/"
 "weight": 1
 ---

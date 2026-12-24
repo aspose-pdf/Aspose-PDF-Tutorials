@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u bestandscompressie voor ingesloten bronnen in PDF's kunt uitschakelen met Aspose.PDF voor Java. Volg deze uitgebreide handleiding om de integriteit en compatibiliteit van uw gegevens te garanderen."
-"title": "Bestandscompressie in PDF's uitschakelen met Aspose.PDF voor Java&#58; een stapsgewijze handleiding"
+"title": "Bestandscompressie in PDF's uitschakelen met Aspose.PDF voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/document-manipulation/disable-file-compression-aspose-pdf-java/"
 "weight": 1
 ---

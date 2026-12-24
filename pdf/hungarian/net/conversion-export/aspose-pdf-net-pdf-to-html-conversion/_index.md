@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Sajátítsa el a PDF-HTML konverzió mesteri szintjét az Aspose.PDF for .NET segítségével. Javítsa a dokumentumok akadálymentesítését és interakcióját testreszabható beállításokkal."
-"title": "PDF HTML-be konvertálása az Aspose.PDF .NET segítségével&#58; Átfogó útmutató"
+"title": "PDF HTML-be konvertálása az Aspose.PDF .NET segítségével: Átfogó útmutató"
 "url": "/hu/net/conversion-export/aspose-pdf-net-pdf-to-html-conversion/"
 "weight": 1
 ---

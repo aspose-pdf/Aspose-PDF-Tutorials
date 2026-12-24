@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u bladwijzers in PDF's kunt maken en beheren met Aspose.PDF voor .NET. Deze handleiding behandelt het instellen van de bibliotheek, het maken van bovenliggende en onderliggende bladwijzers en het bewerken van bestaande bladwijzers."
-"title": "PDF-bladwijzers maken en bewerken met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "PDF-bladwijzers maken en bewerken met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/bookmarks-navigation/create-edit-pdf-bookmarks-aspose-pdf-net/"
 "weight": 1
 ---

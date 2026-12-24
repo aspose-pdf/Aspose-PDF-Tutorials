@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a usar Aspose.PDF para .NET para cargar, manipular y realizar búsquedas de expresiones regulares en documentos PDF. Automatice sus tareas de procesamiento de documentos eficientemente."
-"title": "Dominando la manipulación de PDF&#58; Aspose.PDF .NET para búsquedas de expresiones regulares y procesamiento de documentos"
+"title": "Dominando la manipulación de PDF: Aspose.PDF .NET para búsquedas de expresiones regulares y procesamiento de documentos"
 "url": "/es/net/document-manipulation/aspose-pdf-net-regex-searching/"
 "weight": 1
 ---

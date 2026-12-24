@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Scopri come aprire, modificare e salvare in modo efficiente i moduli PDF utilizzando Aspose.PDF per .NET. Perfetto per gli sviluppatori che vogliono semplificare l'elaborazione dei documenti."
-"title": "Padroneggia la manipolazione dei moduli PDF in .NET con Aspose.PDF&#58; una guida completa"
+"title": "Padroneggia la manipolazione dei moduli PDF in .NET con Aspose.PDF: una guida completa"
 "url": "/it/net/forms-annotations/master-net-pdf-form-manipulation-asposepdf/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Узнайте, как заменить текст в PDF-файлах с помощью Aspose.PDF для Java, включая поиск регулярных выражений и настройку шрифтов. Идеально подходит для разработчиков, автоматизирующих обработку документов."
-"title": "Aspose.PDF for Java&#58; Полное руководство по замене текста в PDF"
+"title": "Aspose.PDF for Java: Полное руководство по замене текста в PDF"
 "url": "/ru/java/text-operations/aspose-pdf-java-text-replacement-guide/"
 "weight": 1
 ---

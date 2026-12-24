@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Apprenez à créer des formulaires PDF dynamiques avec Aspose.PDF pour Java. Ce guide explique comment ajouter et styliser des boutons radio, rendant vos documents interactifs."
-"title": "Création de PDF avec Aspose.PDF pour Java &#58; Ajouter et styliser des boutons radio dans les formulaires"
+"title": "Création de PDF avec Aspose.PDF pour Java: Ajouter et styliser des boutons radio dans les formulaires"
 "url": "/fr/java/forms-annotations/aspose-pdf-java-create-radio-buttons/"
 "weight": 1
 ---

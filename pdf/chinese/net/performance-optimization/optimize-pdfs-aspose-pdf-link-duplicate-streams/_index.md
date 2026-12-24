@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何通过使用 Aspose.PDF for .NET 链接重复流来减小 PDF 文件大小并提升性能。请遵循我们的简易指南来优化您的文档。"
-"title": "高效优化 PDF &#58; 使用 Aspose.PDF for .NET 链接重复流"
+"title": "高效优化 PDF: 使用 Aspose.PDF for .NET 链接重复流"
 "url": "/zh/net/performance-optimization/optimize-pdfs-aspose-pdf-link-duplicate-streams/"
 "weight": 1
 ---

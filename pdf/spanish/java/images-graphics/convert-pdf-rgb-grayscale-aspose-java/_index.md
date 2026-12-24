@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a convertir documentos PDF a color a escala de grises con Aspose.PDF para Java. Siga esta guía paso a paso para reducir el tamaño de archivo y optimizar sus documentos."
-"title": "Convertir PDF RGB a escala de grises con Aspose.PDF para Java&#58; guía paso a paso"
+"title": "Convertir PDF RGB a escala de grises con Aspose.PDF para Java: guía paso a paso"
 "url": "/es/java/images-graphics/convert-pdf-rgb-grayscale-aspose-java/"
 "weight": 1
 ---

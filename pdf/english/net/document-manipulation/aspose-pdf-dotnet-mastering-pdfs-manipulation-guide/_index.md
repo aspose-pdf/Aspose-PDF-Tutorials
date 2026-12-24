@@ -1,5 +1,5 @@
 ---
-title: "Master PDF Manipulation with Aspose.PDF .NET&#58; Load, Search, Annotate Guide"
+title: "Master PDF Manipulation with Aspose.PDF .NET: Load, Search, Annotate Guide"
 description: "Learn to master PDF manipulation using Aspose.PDF for .NET. This guide covers loading documents, searching text, and applying annotations like strikeouts."
 date: "2025-04-10"
 weight: 1

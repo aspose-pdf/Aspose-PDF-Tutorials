@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara mengubah dokumen PDF standar Anda menjadi buklet profesional menggunakan Aspose.PDF .NET dengan panduan langkah demi langkah ini."
-"title": "Cara Membuat Buklet PDF Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Cara Membuat Buklet PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/"
 "weight": 1
 ---

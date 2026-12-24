@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Een codetutorial voor Aspose.PDF Net"
-"title": "Aspose.PDF .NET&#58; Bijlagen toevoegen en converteren naar PDF/A"
+"title": "Aspose.PDF .NET: Bijlagen toevoegen en converteren naar PDF/A"
 "url": "/nl/net/pdfa-compliance/aspose-pdf-net-add-attachments-convert-pdfa/"
 "weight": 1
 ---

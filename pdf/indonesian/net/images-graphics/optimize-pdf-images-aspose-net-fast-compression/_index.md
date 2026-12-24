@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengecilkan gambar dalam file PDF menggunakan Aspose.PDF for .NET, mengurangi ukuran file sambil mempertahankan kualitas. Sempurna untuk pemuatan yang lebih cepat dan penyimpanan yang efisien."
-"title": "Mengecilkan Gambar dengan Cepat dalam PDF dengan Aspose.PDF .NET&#58; Mengoptimalkan dan Mengompres Gambar Secara Efisien"
+"title": "Mengecilkan Gambar dengan Cepat dalam PDF dengan Aspose.PDF .NET: Mengoptimalkan dan Mengompres Gambar Secara Efisien"
 "url": "/id/net/images-graphics/optimize-pdf-images-aspose-net-fast-compression/"
 "weight": 1
 ---

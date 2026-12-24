@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách tùy chỉnh phông chữ trong các trường biểu mẫu PDF bằng Aspose.PDF cho .NET với hướng dẫn chi tiết này."
-"title": "Làm chủ Aspose.PDF .NET&#58; Đặt phông chữ cho các trường biểu mẫu PDF một cách dễ dàng"
+"title": "Làm chủ Aspose.PDF .NET: Đặt phông chữ cho các trường biểu mẫu PDF một cách dễ dàng"
 "url": "/vi/net/forms-annotations/aspose-pdf-dotnet-set-form-field-font/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách chèn và thêm các trang trống vào tài liệu PDF bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Chèn hoặc Thêm các Trang Trống vào PDF bằng Aspose.PDF Java&#58; Hướng dẫn Toàn diện"
+"title": "Chèn hoặc Thêm các Trang Trống vào PDF bằng Aspose.PDF Java: Hướng dẫn Toàn diện"
 "url": "/vi/java/document-manipulation/insert-append-empty-pages-aspose-pdf-java/"
 "weight": 1
 ---

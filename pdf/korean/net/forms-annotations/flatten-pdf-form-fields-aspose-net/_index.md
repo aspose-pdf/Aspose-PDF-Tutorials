@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 양식 필드를 평면화하는 방법을 알아보세요. 이 포괄적인 개발자 가이드를 통해 문서를 편집할 수 없도록 하세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 양식 필드를 평면화하는 방법&#58; 개발자 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 양식 필드를 평면화하는 방법: 개발자 가이드"
 "url": "/ko/net/forms-annotations/flatten-pdf-form-fields-aspose-net/"
 "weight": 1
 ---

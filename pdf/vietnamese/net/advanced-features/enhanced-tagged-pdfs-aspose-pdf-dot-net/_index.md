@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tạo PDF có gắn thẻ có thể truy cập được bằng Aspose.PDF cho .NET. Đặt tiêu đề, văn bản thay thế và thuộc tính bố cục như BBox bằng C#. Cải thiện khả năng truy cập tài liệu."
-"title": "Tạo PDF có gắn thẻ có thể truy cập bằng Aspose.PDF cho .NET&#58; Cải thiện tiêu đề, văn bản thay thế và bố cục"
+"title": "Tạo PDF có gắn thẻ có thể truy cập bằng Aspose.PDF cho .NET: Cải thiện tiêu đề, văn bản thay thế và bố cục"
 "url": "/vi/net/advanced-features/enhanced-tagged-pdfs-aspose-pdf-dot-net/"
 "weight": 1
 ---

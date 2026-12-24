@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come migliorare i tuoi documenti PDF aggiungendo collegamenti ipertestuali locali con Aspose.PDF per .NET. Questa guida passo passo copre tutto, dalla configurazione all'implementazione, migliorando la navigazione e l'interattività."
-"title": "Aggiungere collegamenti ipertestuali locali ai PDF utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Aggiungere collegamenti ipertestuali locali ai PDF utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/bookmarks-navigation/add-local-hyperlinks-pdf-aspose-dotnet/"
 "weight": 1
 ---

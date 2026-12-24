@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Naučte se, jak snadno automatizovat extrakci obrázků z PDF dokumentů pomocí Aspose.PDF pro Javu. Tato příručka zahrnuje vše od nastavení až po pokročilé techniky."
-"title": "Extrakce hlavních obrázků z PDF pomocí Aspose.PDF v Javě&#58; Komplexní průvodce"
+"title": "Extrakce hlavních obrázků z PDF pomocí Aspose.PDF v Javě: Komplexní průvodce"
 "url": "/cs/java/images-graphics/aspose-pdf-java-image-extraction-guide/"
 "weight": 1
 ---

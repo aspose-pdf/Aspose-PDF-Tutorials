@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come creare un portfolio PDF utilizzando Aspose.PDF per .NET. Questa guida illustra la configurazione, l'aggiunta di file come Excel e Word e le migliori pratiche per una gestione efficiente dei documenti."
-"title": "Come creare un portfolio PDF utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Come creare un portfolio PDF utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/pdf-portfolios/create-pdf-portfolio-aspose-net/"
 "weight": 1
 ---

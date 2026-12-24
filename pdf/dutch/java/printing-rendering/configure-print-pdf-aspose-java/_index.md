@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u moeiteloos PDF-documenten kunt configureren en afdrukken met Aspose.PDF voor Java. Deze handleiding behandelt het instellen van uw omgeving, het maken van PdfViewer-objecten en het afdrukken zonder handmatige tussenkomst."
-"title": "PDF's configureren en afdrukken met Aspose.PDF voor Java&#58; een complete handleiding"
+"title": "PDF's configureren en afdrukken met Aspose.PDF voor Java: een complete handleiding"
 "url": "/nl/java/printing-rendering/configure-print-pdf-aspose-java/"
 "weight": 1
 ---

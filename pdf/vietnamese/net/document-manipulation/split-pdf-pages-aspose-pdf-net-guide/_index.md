@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách chia trang PDF bằng Aspose.PDF cho .NET với hướng dẫn toàn diện này. Làm chủ thao tác tài liệu trong C# và tối ưu hóa quy trình làm việc của bạn."
-"title": "Cách chia trang PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách chia trang PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/document-manipulation/split-pdf-pages-aspose-pdf-net-guide/"
 "weight": 1
 ---

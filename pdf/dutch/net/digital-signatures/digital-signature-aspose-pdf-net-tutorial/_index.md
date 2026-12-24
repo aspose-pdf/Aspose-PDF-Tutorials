@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u digitale handtekeningen in PDF's implementeert met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, ondertekeningsprocessen en het beheer van de weergave van handtekeningen."
-"title": "Digitale handtekeningen in PDF's met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Digitale handtekeningen in PDF's met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/"
 "weight": 1
 ---

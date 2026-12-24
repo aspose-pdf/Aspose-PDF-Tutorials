@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuat dan menata tabel yang dapat diakses dalam PDF yang diberi tag menggunakan Aspose.PDF untuk .NET. Pastikan kepatuhan terhadap standar aksesibilitas."
-"title": "Membuat Tabel yang Dapat Diakses dalam PDF yang Ditandai dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Membuat Tabel yang Dapat Diakses dalam PDF yang Ditandai dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/tables-lists/creating-accessible-tables-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

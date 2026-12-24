@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u de tekstkleur van links in PDF's eenvoudig kunt wijzigen met Aspose.PDF voor .NET. Deze uitgebreide handleiding bevat tips voor installatie, implementatie en optimalisatie."
-"title": "Hoe u de kleur van een PDF-linktekst kunt bijwerken met Aspose.PDF .NET&#58; een complete handleiding"
+"title": "Hoe u de kleur van een PDF-linktekst kunt bijwerken met Aspose.PDF .NET: een complete handleiding"
 "url": "/nl/net/document-manipulation/update-pdf-link-text-color-aspose-net/"
 "weight": 1
 ---

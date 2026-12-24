@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u efficiënt tekst in PDF's kunt zoeken en er hyperlinks mee kunt maken met Aspose.PDF voor .NET. Deze handleiding behandelt reguliere expressies, hyperlinks, installatie en praktische toepassingen."
-"title": "Leer PDF-tekst zoeken en hyperlinken met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Leer PDF-tekst zoeken en hyperlinken met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/bookmarks-navigation/master-pdf-text-search-hyperlink-aspose-pdf-net/"
 "weight": 1
 ---

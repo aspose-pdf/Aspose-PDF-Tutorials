@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thêm và tùy chỉnh các trường TextBox trong tài liệu PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách Thêm Trường TextBox vào PDF Sử dụng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách Thêm Trường TextBox vào PDF Sử dụng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/forms-annotations/add-textbox-field-aspose-pdf-net/"
 "weight": 1
 ---

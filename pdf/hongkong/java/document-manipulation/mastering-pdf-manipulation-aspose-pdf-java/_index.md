@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 掌握 PDF 操作。本指南說明如何有效地開啟、修改和保存 PDF。"
-"title": "使用 Aspose.PDF for Java 掌握 PDF 操作&#58;綜合指南"
+"title": "使用 Aspose.PDF for Java 掌握 PDF 操作:綜合指南"
 "url": "/zh-hant/java/document-manipulation/mastering-pdf-manipulation-aspose-pdf-java/"
 "weight": 1
 ---

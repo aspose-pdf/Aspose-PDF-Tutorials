@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak tworzyć i dostosowywać przezroczyste elementy w plikach PDF za pomocą Aspose.PDF dla Java, zwiększając atrakcyjność wizualną i design."
-"title": "Tworzenie przezroczystych plików PDF za pomocą Aspose.PDF dla Java&#58; Kompletny przewodnik"
+"title": "Tworzenie przezroczystych plików PDF za pomocą Aspose.PDF dla Java: Kompletny przewodnik"
 "url": "/pl/java/images-graphics/create-transparent-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

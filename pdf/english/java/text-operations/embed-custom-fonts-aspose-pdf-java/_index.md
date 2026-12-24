@@ -1,5 +1,5 @@
 ---
-title: "Embed Custom Fonts in PDFs Using Aspose.PDF for Java&#58; A Complete Guide"
+title: "Embed Custom Fonts in PDFs Using Aspose.PDF for Java: A Complete Guide"
 description: "Learn how to embed custom fonts into PDF documents using Aspose.PDF for Java, ensuring consistent typography across platforms. Follow this step-by-step guide with code examples."
 date: "2025-04-14"
 weight: 1

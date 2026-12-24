@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 복잡한 수학 표기법을 PDF 문서에 원활하게 통합하는 방법을 알아보세요. 이 가이드에서는 설치, LaTeX 스크립트 임베드, PDF 성능 최적화 방법을 다룹니다."
-"title": "Aspose.PDF for Java를 사용하여 PDF에 LaTeX를 포함하는 방법&#58; 포괄적인 개발자 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF에 LaTeX를 포함하는 방법: 포괄적인 개발자 가이드"
 "url": "/ko/java/text-operations/embed-latex-in-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

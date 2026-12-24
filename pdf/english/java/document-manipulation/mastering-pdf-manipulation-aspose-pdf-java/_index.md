@@ -1,5 +1,5 @@
 ---
-title: "Master PDF Manipulation with Aspose.PDF for Java&#58; A Comprehensive Guide"
+title: "Master PDF Manipulation with Aspose.PDF for Java: A Comprehensive Guide"
 description: "Learn how to master PDF manipulation using Aspose.PDF for Java. This guide covers opening, modifying, and saving PDFs efficiently."
 date: "2025-04-14"
 weight: 1

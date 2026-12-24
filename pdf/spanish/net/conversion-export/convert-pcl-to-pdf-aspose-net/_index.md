@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a convertir archivos PCL (Lenguaje de Comandos de Impresora) a PDF sin problemas con Aspose.PDF para .NET. Siga esta guía paso a paso con ejemplos de código y aplicaciones prácticas."
-"title": "Cómo convertir PCL a PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo convertir PCL a PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/conversion-export/convert-pcl-to-pdf-aspose-net/"
 "weight": 1
 ---

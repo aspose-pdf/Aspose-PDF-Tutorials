@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara membuat dokumen PDF yang mudah diakses dan diberi tag dengan Aspose.PDF untuk Java. Tingkatkan aksesibilitas dokumen untuk pembaca layar dengan mengonfigurasi judul, paragraf, catatan, dan pengaturan bahasa."
-"title": "Buat dan Kelola PDF yang Ditandai Menggunakan Aspose.PDF untuk Java&#58; Tingkatkan Aksesibilitas dalam Dokumen Anda"
+"title": "Buat dan Kelola PDF yang Ditandai Menggunakan Aspose.PDF untuk Java: Tingkatkan Aksesibilitas dalam Dokumen Anda"
 "url": "/id/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

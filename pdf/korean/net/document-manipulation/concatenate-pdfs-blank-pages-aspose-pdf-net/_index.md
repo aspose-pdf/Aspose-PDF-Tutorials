@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 파일을 병합하고 빈 페이지를 추가하는 방법을 알아보세요. 문서 관리 워크플로를 효율적으로 간소화하세요."
-"title": "Aspose.PDF for .NET을 사용하여 빈 페이지가 있는 PDF를 연결하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 빈 페이지가 있는 PDF를 연결하는 방법: 완벽한 가이드"
 "url": "/ko/net/document-manipulation/concatenate-pdfs-blank-pages-aspose-pdf-net/"
 "weight": 1
 ---

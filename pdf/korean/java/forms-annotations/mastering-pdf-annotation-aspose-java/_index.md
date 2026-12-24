@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF 주석을 효과적으로 관리하는 방법을 알아보세요. 이 가이드에서는 PDF 주석을 열고, 반복하고, 조작하는 방법을 다룹니다."
-"title": "Aspose.PDF Java를 활용한 PDF 주석 처리 마스터하기&#58; 종합 가이드"
+"title": "Aspose.PDF Java를 활용한 PDF 주석 처리 마스터하기: 종합 가이드"
 "url": "/ko/java/forms-annotations/mastering-pdf-annotation-aspose-java/"
 "weight": 1
 ---

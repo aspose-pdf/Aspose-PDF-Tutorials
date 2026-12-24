@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 將自訂字體嵌入 PDF 文檔，確保跨平台的排版一致性。請按照本逐步指南中的程式碼範例進行操作。"
-"title": "使用 Aspose.PDF for Java 在 PDF 中嵌入自訂字體&#58;完整指南"
+"title": "使用 Aspose.PDF for Java 在 PDF 中嵌入自訂字體:完整指南"
 "url": "/zh-hant/java/text-operations/embed-custom-fonts-aspose-pdf-java/"
 "weight": 1
 ---

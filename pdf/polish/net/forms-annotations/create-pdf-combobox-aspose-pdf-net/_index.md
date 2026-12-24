@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak tworzyć interaktywne dokumenty PDF z polami ComboBox przy użyciu Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, implementację i rozwiązywanie problemów."
-"title": "Utwórz pole kombi PDF przy użyciu Aspose.PDF dla .NET&#58; Podręcznik programisty"
+"title": "Utwórz pole kombi PDF przy użyciu Aspose.PDF dla .NET: Podręcznik programisty"
 "url": "/pl/net/forms-annotations/create-pdf-combobox-aspose-pdf-net/"
 "weight": 1
 ---

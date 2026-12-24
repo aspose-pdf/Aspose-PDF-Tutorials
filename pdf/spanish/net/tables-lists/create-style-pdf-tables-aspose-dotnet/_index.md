@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a crear tablas PDF visualmente atractivas y con estilo con Aspose.PDF para .NET. Esta guía abarca todo, desde la configuración hasta la personalización."
-"title": "Cree y estilice tablas PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cree y estilice tablas PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/tables-lists/create-style-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

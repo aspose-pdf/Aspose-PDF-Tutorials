@@ -1,5 +1,5 @@
 ---
-title: "Aspose.PDF Java&#58; How to Set and Get PDF Zoom Levels for Enhanced Document Presentation"
+title: "Aspose.PDF Java: How to Set and Get PDF Zoom Levels for Enhanced Document Presentation"
 description: "Learn how to set and retrieve zoom factors in PDF documents using Aspose.PDF Java. Enhance user experience with automated document presentation settings."
 date: "2025-04-14"
 weight: 1

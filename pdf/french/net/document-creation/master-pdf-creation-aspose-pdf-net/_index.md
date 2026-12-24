@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Apprenez à créer des documents PDF complexes avec Aspose.PDF pour .NET. Ce guide couvre la création de tableaux imbriqués, l'ajout de colonnes répétitives, et bien plus encore."
-"title": "Maîtrisez la création et la manipulation de PDF avec Aspose.PDF pour .NET &#58; un guide complet"
+"title": "Maîtrisez la création et la manipulation de PDF avec Aspose.PDF pour .NET: un guide complet"
 "url": "/fr/net/document-creation/master-pdf-creation-aspose-pdf-net/"
 "weight": 1
 ---

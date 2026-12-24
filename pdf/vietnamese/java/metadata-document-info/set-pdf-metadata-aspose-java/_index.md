@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách quản lý và sửa đổi siêu dữ liệu PDF hiệu quả bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm thiết lập tác giả, tiêu đề, từ khóa và nhiều hơn nữa."
-"title": "Cách thiết lập siêu dữ liệu PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách thiết lập siêu dữ liệu PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/metadata-document-info/set-pdf-metadata-aspose-java/"
 "weight": 1
 ---

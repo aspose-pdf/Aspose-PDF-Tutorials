@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách chuyển đổi tệp PDF sang định dạng DOC và DOCX một cách liền mạch bằng Aspose.PDF cho .NET. Làm chủ các kỹ thuật chuyển đổi nâng cao với hướng dẫn từng bước của chúng tôi."
-"title": "Chuyển đổi PDF sang Word bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi PDF sang Word bằng Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/conversion-export/convert-pdf-word-aspose-net/"
 "weight": 1
 ---

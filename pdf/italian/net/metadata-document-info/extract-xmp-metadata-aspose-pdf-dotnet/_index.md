@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come estrarre in modo efficiente i metadati XMP dai documenti PDF utilizzando Aspose.PDF per .NET. Segui questa guida dettagliata con istruzioni dettagliate e applicazioni pratiche."
-"title": "Come estrarre i metadati XMP dai PDF utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Come estrarre i metadati XMP dai PDF utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/metadata-document-info/extract-xmp-metadata-aspose-pdf-dotnet/"
 "weight": 1
 ---

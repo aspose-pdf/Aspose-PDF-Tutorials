@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari teknik tingkat lanjut untuk mengonversi PDF ke Excel menggunakan Aspose.PDF untuk .NET, menyederhanakan ekstraksi data, dan mengoptimalkan produktivitas."
-"title": "Konversi PDF ke Excel Tingkat Lanjut&#58; Kuasai Teknik Aspose.PDF untuk .NET"
+"title": "Konversi PDF ke Excel Tingkat Lanjut: Kuasai Teknik Aspose.PDF untuk .NET"
 "url": "/id/net/conversion-export/aspose-pdf-net-convert-pdfs-to-excel/"
 "weight": 1
 ---

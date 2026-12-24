@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java kullanarak PDF'lerdeki metni nasıl değiştireceğinizi öğrenin, regex aramaları ve yazı tipi özelleştirmesi dahil. Belge işlemeyi otomatikleştiren geliştiriciler için idealdir."
-"title": "Java için Aspose.PDF&#58; PDF Metin Değiştirme için Kapsamlı Kılavuz"
+"title": "Java için Aspose.PDF: PDF Metin Değiştirme için Kapsamlı Kılavuz"
 "url": "/tr/java/text-operations/aspose-pdf-java-text-replacement-guide/"
 "weight": 1
 ---

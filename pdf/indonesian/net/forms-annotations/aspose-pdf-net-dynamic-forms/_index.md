@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara membuat dan menyesuaikan formulir PDF interaktif menggunakan Aspose.PDF untuk .NET. Tingkatkan fungsionalitas dan pengalaman pengguna dengan mudah."
-"title": "Menguasai Formulir PDF Dinamis dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Menguasai Formulir PDF Dinamis dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/forms-annotations/aspose-pdf-net-dynamic-forms/"
 "weight": 1
 ---

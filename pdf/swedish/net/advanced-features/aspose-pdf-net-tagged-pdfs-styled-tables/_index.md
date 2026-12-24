@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Lär dig skapa tillgängliga, formaterade taggade PDF-dokument med Aspose.PDF för .NET. Bemästra skapandet av kompatibla PDF-filer med strukturerade tabeller och förbättrad tillgänglighet."
-"title": "Bemästra skapande av tillgängliga PDF-filer med Aspose.PDF .NET&#50; Skapa taggade PDF-filer med formaterade tabeller"
+"title": "Bemästra skapande av tillgängliga PDF-filer med Aspose.PDF .NET: Skapa taggade PDF-filer med formaterade tabeller"
 "url": "/sv/net/advanced-features/aspose-pdf-net-tagged-pdfs-styled-tables/"
 "weight": 1
 ---

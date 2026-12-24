@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách xóa các trang cụ thể khỏi tài liệu PDF bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm thiết lập, ví dụ mã và mẹo khắc phục sự cố."
-"title": "Xóa một trang khỏi PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Xóa một trang khỏi PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/document-manipulation/delete-page-from-pdf-aspose-java/"
 "weight": 1
 ---

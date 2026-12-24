@@ -1,5 +1,5 @@
 ---
-title: "Mastering Table Styling in Tagged PDFs with Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Mastering Table Styling in Tagged PDFs with Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn to style tables in tagged PDFs using Aspose.PDF for .NET. Enhance accessibility and aesthetics while ensuring compliance with PDF/UA standards."
 date: "2025-04-11"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come aggiungere in modo efficiente più file PDF in un unico documento utilizzando Aspose.PDF per .NET, con passaggi dettagliati ed esempi di codice."
-"title": "Come aggiungere più file PDF utilizzando Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Come aggiungere più file PDF utilizzando Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/document-manipulation/append-multiple-pdf-files-aspose-net/"
 "weight": 1
 ---

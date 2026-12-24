@@ -1,5 +1,5 @@
 ---
-title: "How to Add and Extract PDF Form Fields Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "How to Add and Extract PDF Form Fields Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Master adding and extracting PDF form fields using Aspose.PDF for .NET. This guide provides step-by-step instructions with code examples, best practices, and performance tips."
 date: "2025-04-13"
 weight: 1

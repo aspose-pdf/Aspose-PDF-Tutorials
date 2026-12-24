@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak konwertować pliki XPS do PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik krok po kroku obejmuje konfigurację, proces konwersji i wskazówki dotyczące rozwiązywania problemów."
-"title": "Konwertuj XPS do PDF za pomocą Aspose.PDF .NET&#58; Przewodnik krok po kroku"
+"title": "Konwertuj XPS do PDF za pomocą Aspose.PDF .NET: Przewodnik krok po kroku"
 "url": "/pl/net/conversion-export/convert-xps-to-pdf-aspose-net/"
 "weight": 1
 ---

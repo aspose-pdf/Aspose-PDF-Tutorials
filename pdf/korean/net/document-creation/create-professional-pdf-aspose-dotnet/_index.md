@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 정밀한 레이아웃의 전문적인 PDF 문서를 만드는 방법을 알아보세요. 페이지 설정, 떠다니는 상자, 번호 매기기 제목 등을 살펴보세요."
-"title": "Aspose.PDF for .NET을 사용하여 전문적인 PDF 만들기&#58; 포괄적인 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 전문적인 PDF 만들기: 포괄적인 가이드"
 "url": "/ko/net/document-creation/create-professional-pdf-aspose-dotnet/"
 "weight": 1
 ---

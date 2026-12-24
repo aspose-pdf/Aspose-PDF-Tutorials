@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách biên tập PDF an toàn bằng Aspose.PDF .NET. Hướng dẫn này đề cập đến các phương pháp tiếp cận dựa trên chú thích và facades, đảm bảo tài liệu của bạn vẫn tuân thủ."
-"title": "Làm chủ việc biên tập PDF với Aspose.PDF .NET&#58; Hướng dẫn toàn diện để xử lý tài liệu an toàn"
+"title": "Làm chủ việc biên tập PDF với Aspose.PDF .NET: Hướng dẫn toàn diện để xử lý tài liệu an toàn"
 "url": "/vi/net/security-permissions/mastering-pdf-redaction-aspose-pdf-net-guide/"
 "weight": 1
 ---

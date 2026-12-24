@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a extraer páginas específicas de un documento PDF de forma eficiente con Aspose.PDF para Java. Optimice su flujo de trabajo con esta guía paso a paso."
-"title": "Extraer páginas específicas de un PDF con Aspose.PDF para Java&#58; una guía completa"
+"title": "Extraer páginas específicas de un PDF con Aspose.PDF para Java: una guía completa"
 "url": "/es/java/document-manipulation/extract-specific-page-aspose-pdf-java/"
 "weight": 1
 ---

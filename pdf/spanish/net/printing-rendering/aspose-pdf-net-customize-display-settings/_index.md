@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Domine la configuración de visualización de PDF con Aspose.PDF para .NET. Aprenda a centrar ventanas, ajustar las direcciones de lectura y administrar los elementos de la interfaz de usuario en sus PDF."
-"title": "Personalice la configuración de visualización de PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Personalice la configuración de visualización de PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/printing-rendering/aspose-pdf-net-customize-display-settings/"
 "weight": 1
 ---

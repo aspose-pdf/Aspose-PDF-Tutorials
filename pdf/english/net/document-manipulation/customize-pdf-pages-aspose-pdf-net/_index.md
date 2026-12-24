@@ -1,5 +1,5 @@
 ---
-title: "Customize PDF Pages with Aspose.PDF for .NET&#58; A Comprehensive Guide to Document Manipulation"
+title: "Customize PDF Pages with Aspose.PDF for .NET: A Comprehensive Guide to Document Manipulation"
 description: "Learn how to customize PDF pages using Aspose.PDF for .NET. Adjust alignment, size, rotation, and more in your C# projects."
 date: "2025-04-13"
 weight: 1

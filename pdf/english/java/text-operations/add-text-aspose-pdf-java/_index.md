@@ -1,5 +1,5 @@
 ---
-title: "Add Text to PDF with Aspose.PDF for Java&#58; A Step-by-Step Guide"
+title: "Add Text to PDF with Aspose.PDF for Java: A Step-by-Step Guide"
 description: "Learn how to add formatted text to a PDF using Aspose.PDF for Java. This guide covers setup, implementation, and best practices."
 date: "2025-04-14"
 weight: 1

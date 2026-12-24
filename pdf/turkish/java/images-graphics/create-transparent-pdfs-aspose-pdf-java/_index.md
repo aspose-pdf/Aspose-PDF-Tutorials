@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java'yı kullanarak PDF'lerde şeffaf öğelerin nasıl oluşturulacağını ve özelleştirileceğini öğrenerek görsel çekiciliği ve tasarımı geliştirin."
-"title": "Java için Aspose.PDF ile Şeffaf PDF'ler Oluşturun&#58; Eksiksiz Bir Kılavuz"
+"title": "Java için Aspose.PDF ile Şeffaf PDF'ler Oluşturun: Eksiksiz Bir Kılavuz"
 "url": "/tr/java/images-graphics/create-transparent-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

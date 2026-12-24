@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u naadloos tabellen kunt toevoegen en aanpassen in PDF-documenten met Aspose.PDF Java. Verbeter uw vaardigheden in het efficiënt bewerken van PDF-documenten."
-"title": "Leer tabellen toevoegen aan PDF's met Aspose.PDF Java&#58; een uitgebreide handleiding"
+"title": "Leer tabellen toevoegen aan PDF's met Aspose.PDF Java: een uitgebreide handleiding"
 "url": "/nl/java/tables-lists/aspose-pdf-java-add-tables/"
 "weight": 1
 ---

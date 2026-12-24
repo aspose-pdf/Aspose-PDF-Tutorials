@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Apprenez à créer et remplir des rectangles dans des documents PDF avec Aspose.PDF pour .NET. Ce guide étape par étape couvre toutes les étapes, de la configuration à l'implémentation en C#."
-"title": "Créer et remplir des rectangles dans des fichiers PDF à l'aide d'Aspose.PDF pour .NET &#58; un guide étape par étape"
+"title": "Créer et remplir des rectangles dans des fichiers PDF à l'aide d'Aspose.PDF pour .NET: un guide étape par étape"
 "url": "/fr/net/images-graphics/create-fill-rectangle-aspose-pdf-net/"
 "weight": 1
 ---

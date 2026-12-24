@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Apprenez à créer des documents PDF balisés accessibles avec Aspose.PDF pour .NET. Ce tutoriel explique comment définir des titres, ajouter des en-têtes et créer des blocs de texte pour améliorer l'accessibilité des documents."
-"title": "Création de PDF balisés accessibles avec Aspose.PDF pour .NET &#58; Maîtrise des en-têtes et des blocs de texte"
+"title": "Création de PDF balisés accessibles avec Aspose.PDF pour .NET: Maîtrise des en-têtes et des blocs de texte"
 "url": "/fr/net/bookmarks-navigation/aspose-pdf-net-create-tagged-pdfs/"
 "weight": 1
 ---

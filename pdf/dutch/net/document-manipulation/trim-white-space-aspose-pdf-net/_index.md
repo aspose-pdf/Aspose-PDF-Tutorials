@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u efficiënt witruimte uit PDF-documenten kunt verwijderen met Aspose.PDF voor .NET. Deze handleiding behandelt installatie, technieken en optimalisatietips."
-"title": "Hoe u witruimte uit PDF's kunt verwijderen met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u witruimte uit PDF's kunt verwijderen met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/document-manipulation/trim-white-space-aspose-pdf-net/"
 "weight": 1
 ---

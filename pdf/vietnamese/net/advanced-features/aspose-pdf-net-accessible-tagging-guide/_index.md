@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách sử dụng Aspose.PDF .NET để gắn thẻ có thể truy cập trong PDF. Đặt tiêu đề, ngôn ngữ và cấu trúc logic dễ dàng."
-"title": "Aspose.PDF .NET&#58; Nâng cao khả năng truy cập PDF thông qua việc gắn thẻ"
+"title": "Aspose.PDF .NET: Nâng cao khả năng truy cập PDF thông qua việc gắn thẻ"
 "url": "/vi/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/"
 "weight": 1
 ---

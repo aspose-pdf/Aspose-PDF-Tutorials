@@ -1,5 +1,5 @@
 ---
-title: "Create Tagged PDFs with Aspose.PDF for .NET&#58; A Complete Guide to Enhancing Accessibility and Document Structure"
+title: "Create Tagged PDFs with Aspose.PDF for .NET: A Complete Guide to Enhancing Accessibility and Document Structure"
 description: "Learn how to create accessible, well-structured tagged PDFs using Aspose.PDF for .NET. Ensure compliance with accessibility standards and enhance your document navigation."
 date: "2025-04-11"
 weight: 1

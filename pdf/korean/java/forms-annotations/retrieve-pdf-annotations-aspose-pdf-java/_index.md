@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF 주석을 효율적으로 검색하고 조작하는 방법을 알아보세요. 이 가이드에서는 설정, 코드 예제, 그리고 모범 사례를 다룹니다."
-"title": "Aspose.PDF for Java를 사용하여 PDF 주석을 검색하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF 주석을 검색하는 방법: 완벽한 가이드"
 "url": "/ko/java/forms-annotations/retrieve-pdf-annotations-aspose-pdf-java/"
 "weight": 1
 ---

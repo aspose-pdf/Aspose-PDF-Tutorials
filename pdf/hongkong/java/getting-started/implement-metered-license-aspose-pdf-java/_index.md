@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 實作計量許可。本指南涵蓋設定、配置和故障排除，以優化您的 Java 應用程式。"
-"title": "在 Aspose.PDF for Java 中實作計量許可&#58;逐步指南"
+"title": "在 Aspose.PDF for Java 中實作計量許可:逐步指南"
 "url": "/zh-hant/java/getting-started/implement-metered-license-aspose-pdf-java/"
 "weight": 1
 ---

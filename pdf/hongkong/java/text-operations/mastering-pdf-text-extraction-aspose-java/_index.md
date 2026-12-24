@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 從 PDF 中有效地提取文字。探索處理列、調整字體大小和最佳化效能的技術。"
-"title": "掌握使用 Aspose.PDF for Java 的 PDF 文字擷取&#58;技巧與提示"
+"title": "掌握使用 Aspose.PDF for Java 的 PDF 文字擷取:技巧與提示"
 "url": "/zh-hant/java/text-operations/mastering-pdf-text-extraction-aspose-java/"
 "weight": 1
 ---

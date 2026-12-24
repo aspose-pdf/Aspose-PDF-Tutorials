@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u uw PDF-formulieren kunt verbeteren met JavaScript en Aspose.PDF voor .NET. Deze handleiding behandelt het instellen, toepassen van acties en het oplossen van problemen om uw documenten interactief te maken."
-"title": "Verbeter PDF-formulieren met JavaScript met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Verbeter PDF-formulieren met JavaScript met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/forms-annotations/enhancing-pdf-forms-javascript-aspose-dotnet/"
 "weight": 1
 ---

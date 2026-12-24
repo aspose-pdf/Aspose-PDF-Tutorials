@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách cải thiện tài liệu PDF của bạn bằng cách thêm hình ảnh và số trang bằng Aspose.PDF cho .NET. Làm theo hướng dẫn từng bước này để tạo báo cáo, bản tin hoặc tài liệu kinh doanh chuyên nghiệp."
-"title": "Thêm hình ảnh và số trang vào PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Thêm hình ảnh và số trang vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/"
 "weight": 1
 ---

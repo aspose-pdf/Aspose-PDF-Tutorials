@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak wzbogacić dokumenty PDF o klikalne linki przy użyciu Aspose.PDF w środowisku .NET. Ulepsz nawigację i komfort użytkowania dokumentów cyfrowych."
-"title": "Tworzenie klikalnych linków PDF w .NET przy użyciu Aspose.PDF&#58; Podręcznik programisty"
+"title": "Tworzenie klikalnych linków PDF w .NET przy użyciu Aspose.PDF: Podręcznik programisty"
 "url": "/pl/net/bookmarks-navigation/create-clickable-pdf-links-net-aspose-pdf-guide/"
 "weight": 1
 ---

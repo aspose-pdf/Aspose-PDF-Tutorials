@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Apprenez à créer et extraire facilement du contenu de documents PDF grâce à Aspose.PDF pour .NET. Optimisez la gestion de vos documents grâce à ce guide complet."
-"title": "Maîtrisez Aspose.PDF pour .NET &#58; créez et extrayez facilement des fichiers PDF"
+"title": "Maîtrisez Aspose.PDF pour .NET: créez et extrayez facilement des fichiers PDF"
 "url": "/fr/net/document-creation/master-aspose-pdf-net-create-extract-pdfs/"
 "weight": 1
 ---

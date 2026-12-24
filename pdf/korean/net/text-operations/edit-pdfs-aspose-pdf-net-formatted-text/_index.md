@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aspose.PDF for .NET을 사용하여 PDF에 서식 있는 텍스트를 추가하는 방법을 알아보세요. 이 가이드에서는 PDF 파일을 손쉽게 열고, 편집하고, 서식을 지정하는 방법을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF를 편집하는 방법&#58; 서식 있는 텍스트 추가를 간편하게"
+"title": "Aspose.PDF for .NET을 사용하여 PDF를 편집하는 방법: 서식 있는 텍스트 추가를 간편하게"
 "url": "/ko/net/text-operations/edit-pdfs-aspose-pdf-net-formatted-text/"
 "weight": 1
 ---

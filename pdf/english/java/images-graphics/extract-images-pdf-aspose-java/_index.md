@@ -1,5 +1,5 @@
 ---
-title: "Extract Images from PDF Files Using Aspose.PDF for Java&#58; A Step-by-Step Guide"
+title: "Extract Images from PDF Files Using Aspose.PDF for Java: A Step-by-Step Guide"
 description: "Learn how to efficiently extract images from PDF documents using Aspose.PDF for Java with this comprehensive step-by-step guide. Enhance your document handling capabilities today!"
 date: "2025-04-14"
 weight: 1

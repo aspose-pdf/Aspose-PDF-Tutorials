@@ -1,5 +1,5 @@
 ---
-title: "How to Validate PDFs Against the PDF/UA Standard Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "How to Validate PDFs Against the PDF/UA Standard Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to ensure your PDF documents meet accessibility standards with Aspose.PDF for .NET. This guide covers validation steps, setup, and real-world applications."
 date: "2025-04-11"
 weight: 1

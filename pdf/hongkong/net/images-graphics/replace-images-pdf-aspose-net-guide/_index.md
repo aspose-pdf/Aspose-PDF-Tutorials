@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 有效地取代 PDF 文件中的影像。使用這份全面的開發人員指南簡化您的文件更新。"
-"title": "如何使用 Aspose.PDF .NET&#58; 取代 PDF 中的影像開發者指南"
+"title": "如何使用 Aspose.PDF .NET: 取代 PDF 中的影像開發者指南"
 "url": "/zh-hant/net/images-graphics/replace-images-pdf-aspose-net-guide/"
 "weight": 1
 ---

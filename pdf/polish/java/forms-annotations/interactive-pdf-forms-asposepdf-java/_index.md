@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak tworzyć interaktywne formularze PDF za pomocą Aspose.PDF dla Java. Ten przewodnik obejmuje dodawanie pól tekstowych, przycisków radiowych, pól kombi i innych."
-"title": "Tworzenie interaktywnych formularzy PDF za pomocą Aspose.PDF Java&#58; Kompleksowy przewodnik"
+"title": "Tworzenie interaktywnych formularzy PDF za pomocą Aspose.PDF Java: Kompleksowy przewodnik"
 "url": "/pl/java/forms-annotations/interactive-pdf-forms-asposepdf-java/"
 "weight": 1
 ---

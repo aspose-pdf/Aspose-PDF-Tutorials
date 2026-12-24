@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Bemästra hur man lägger till rektanglar och konfigurerar sidor i PDF-filer med Aspose.PDF för .NET. Följ den här guiden för att lära dig tekniker för dokumenthantering effektivt."
-"title": "Lägg till rektanglar och konfigurera PDF-sidor med Aspose.PDF .NET &#58; En omfattande guide"
+"title": "Lägg till rektanglar och konfigurera PDF-sidor med Aspose.PDF .NET: En omfattande guide"
 "url": "/sv/net/document-manipulation/aspose-pdf-net-add-rectangles-configure-pages/"
 "weight": 1
 ---

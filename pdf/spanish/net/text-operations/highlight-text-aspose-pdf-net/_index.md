@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a resaltar texto de manera eficiente en documentos PDF usando Aspose.PDF .NET, con instrucciones paso a paso y ejemplos de código."
-"title": "Cómo resaltar texto en archivos PDF con Aspose.PDF .NET&#58; una guía completa"
+"title": "Cómo resaltar texto en archivos PDF con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/text-operations/highlight-text-aspose-pdf-net/"
 "weight": 1
 ---

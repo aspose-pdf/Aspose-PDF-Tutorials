@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 建立可存取的結構化 PDF 文件。透過這份全面的開發人員指南增強 PDF 的可近性和 SEO。"
-"title": "使用 Aspose.PDF for .NET&#58; 掌握結構化 PDF開發人員的可訪問性和 SEO 指南"
+"title": "使用 Aspose.PDF for .NET: 掌握結構化 PDF開發人員的可訪問性和 SEO 指南"
 "url": "/zh-hant/net/tables-lists/aspose-pdf-net-create-structured-pdfs/"
 "weight": 1
 ---

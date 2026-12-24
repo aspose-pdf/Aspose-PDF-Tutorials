@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Naucz się tworzyć profesjonalne wielokolumnowe dokumenty PDF przy użyciu Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, dostosowywanie i praktyczne zastosowania."
-"title": "Tworzenie wielokolumnowych plików PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Tworzenie wielokolumnowych plików PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/tables-lists/create-multi-column-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

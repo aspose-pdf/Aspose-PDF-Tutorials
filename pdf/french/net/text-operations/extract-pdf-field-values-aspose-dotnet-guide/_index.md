@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Découvrez comment extraire les valeurs des champs de fichiers PDF avec Aspose.PDF pour .NET en C#. Ce guide couvre l'installation, la mise en œuvre et les bonnes pratiques."
-"title": "Extraire les valeurs des champs PDF à l'aide d'Aspose.PDF pour .NET &#58; un guide étape par étape"
+"title": "Extraire les valeurs des champs PDF à l'aide d'Aspose.PDF pour .NET: un guide étape par étape"
 "url": "/fr/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak konwertować pliki PDF na profesjonalne broszury za pomocą Aspose.PDF dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby usprawnić tworzenie dokumentów w aplikacjach .NET."
-"title": "Jak tworzyć profesjonalne broszury przy użyciu Aspose.PDF dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak tworzyć profesjonalne broszury przy użyciu Aspose.PDF dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/document-creation/creating-booklets-aspose-pdf-net-tutorial/"
 "weight": 1
 ---

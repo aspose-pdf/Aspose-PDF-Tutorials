@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a convertir documentos PDF estándar al robusto formato PDF/X-4 con Aspose.PDF para .NET. Esta guía abarca la configuración, la implementación y la resolución de problemas."
-"title": "Cómo convertir archivos PDF a PDF/X-4 con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Cómo convertir archivos PDF a PDF/X-4 con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/"
 "weight": 1
 ---

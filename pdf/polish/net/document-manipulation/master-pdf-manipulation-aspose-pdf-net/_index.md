@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak opanować manipulację PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje ładowanie, zapisywanie i zastępowanie tekstu w plikach PDF, co jest idealne dla programistów poszukujących wydajności."
-"title": "Kompletny przewodnik po manipulacji plikami PDF za pomocą Aspose.PDF .NET&#58; Ładowanie, zapisywanie i zamiana tekstu w sposób wydajny"
+"title": "Kompletny przewodnik po manipulacji plikami PDF za pomocą Aspose.PDF .NET: Ładowanie, zapisywanie i zamiana tekstu w sposób wydajny"
 "url": "/pl/net/document-manipulation/master-pdf-manipulation-aspose-pdf-net/"
 "weight": 1
 ---

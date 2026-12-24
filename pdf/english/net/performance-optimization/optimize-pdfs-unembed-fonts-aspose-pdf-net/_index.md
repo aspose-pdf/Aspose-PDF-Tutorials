@@ -1,5 +1,5 @@
 ---
-title: "Unembed Fonts in PDFs Using Aspose.PDF for .NET&#58; Reduce File Size and Improve Performance"
+title: "Unembed Fonts in PDFs Using Aspose.PDF for .NET: Reduce File Size and Improve Performance"
 description: "Learn how to unembed fonts from your PDF files using Aspose.PDF for .NET. Optimize PDF performance, reduce file size, and improve load times with this step-by-step guide."
 date: "2025-04-11"
 weight: 1

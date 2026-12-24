@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a configurar e imprimir documentos PDF fácilmente con Aspose.PDF para Java. Esta guía explica cómo configurar su entorno, crear objetos PdfViewer e imprimir sin intervención manual."
-"title": "Cómo configurar e imprimir archivos PDF con Aspose.PDF para Java&#58; una guía completa"
+"title": "Cómo configurar e imprimir archivos PDF con Aspose.PDF para Java: una guía completa"
 "url": "/es/java/printing-rendering/configure-print-pdf-aspose-java/"
 "weight": 1
 ---

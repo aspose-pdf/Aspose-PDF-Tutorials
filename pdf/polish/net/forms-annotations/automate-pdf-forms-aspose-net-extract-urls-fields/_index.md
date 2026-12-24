@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak zautomatyzować ekstrakcję danych z formularzy PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje wydajne wyodrębnianie wartości pól i pobieranie adresów URL przycisków przesyłania."
-"title": "Automatyzacja formularzy PDF za pomocą Aspose.PDF dla .NET&#58; Przewodnik po wyodrębnianiu pól i adresów URL"
+"title": "Automatyzacja formularzy PDF za pomocą Aspose.PDF dla .NET: Przewodnik po wyodrębnianiu pól i adresów URL"
 "url": "/pl/net/forms-annotations/automate-pdf-forms-aspose-net-extract-urls-fields/"
 "weight": 1
 ---

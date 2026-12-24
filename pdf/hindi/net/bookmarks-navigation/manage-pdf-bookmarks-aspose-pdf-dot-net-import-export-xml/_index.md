@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "जानें कि .NET के लिए Aspose.PDF का उपयोग करके PDF में बुकमार्क को कुशलतापूर्वक कैसे आयात और निर्यात किया जाए। यह मार्गदर्शिका सहज बुकमार्क प्रबंधन के लिए सेटअप, कार्यान्वयन और सर्वोत्तम अभ्यासों को कवर करती है।"
-"title": "Aspose.PDF .NET&#58; के साथ मास्टर PDF बुकमार्क प्रबंधन XML बुकमार्क आयात और निर्यात करें"
+"title": "Aspose.PDF .NET: के साथ मास्टर PDF बुकमार्क प्रबंधन XML बुकमार्क आयात और निर्यात करें"
 "url": "/hi/net/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-dot-net-import-export-xml/"
 "weight": 1
 ---

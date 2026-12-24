@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak tworzyć dynamiczne, bogate matematycznie dokumenty PDF przy użyciu Aspose.PDF dla Java. Ten przewodnik obejmuje wszystko, od konfiguracji po osadzanie skryptów LaTeX."
-"title": "Generuj pliki PDF oparte na LaTeX-ie przy użyciu Aspose.PDF dla Java&#58; Kompleksowy przewodnik"
+"title": "Generuj pliki PDF oparte na LaTeX-ie przy użyciu Aspose.PDF dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/document-creation/generate-latex-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

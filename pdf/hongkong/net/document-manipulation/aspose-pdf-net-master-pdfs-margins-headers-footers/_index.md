@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "掌握使用 Aspose.PDF for .NET 設定 PDF 頁邊距和自訂頁首/頁尾的技巧。請按照此詳細指南來增強文件佈局的一致性。"
-"title": "Aspose.PDF .NET&#58;設定 PDF 頁邊距和自訂頁首/頁尾"
+"title": "Aspose.PDF .NET:設定 PDF 頁邊距和自訂頁首/頁尾"
 "url": "/zh-hant/net/document-manipulation/aspose-pdf-net-master-pdfs-margins-headers-footers/"
 "weight": 1
 ---

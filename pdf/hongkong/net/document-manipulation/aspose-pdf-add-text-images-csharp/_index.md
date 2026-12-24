@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 C# 透過 Aspose.PDF for .NET 以程式設計方式將文字片段和影像新增至 PDF 文件。本教程涵蓋了從設定到實施的所有必要步驟。"
-"title": "Aspose.PDF for .NET&#58;使用 C# 在 PDF 中新增文字和圖像（教學）"
+"title": "Aspose.PDF for .NET:使用 C# 在 PDF 中新增文字和圖像（教學）"
 "url": "/zh-hant/net/document-manipulation/aspose-pdf-add-text-images-csharp/"
 "weight": 1
 ---

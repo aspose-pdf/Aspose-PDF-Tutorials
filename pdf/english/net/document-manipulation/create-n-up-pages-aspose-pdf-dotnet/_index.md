@@ -1,5 +1,5 @@
 ---
-title: "Create N-Up Pages in .NET using Aspose.PDF&#58; A Comprehensive Guide"
+title: "Create N-Up Pages in .NET using Aspose.PDF: A Comprehensive Guide"
 description: "Learn how to create multi-page (N-Up) PDF documents from single pages with Aspose.PDF for .NET. Streamline your document processing workflows efficiently."
 date: "2025-04-12"
 weight: 1

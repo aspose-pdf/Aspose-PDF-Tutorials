@@ -1,5 +1,5 @@
 ---
-title: "Convert PDF to SVG with Aspose.PDF for .NET&#58; Step-by-Step Guide"
+title: "Convert PDF to SVG with Aspose.PDF for .NET: Step-by-Step Guide"
 description: "Learn how to convert PDFs to SVG using Aspose.PDF for .NET. This comprehensive guide covers setup, conversion steps, and optimization tips."
 date: "2025-04-10"
 weight: 1

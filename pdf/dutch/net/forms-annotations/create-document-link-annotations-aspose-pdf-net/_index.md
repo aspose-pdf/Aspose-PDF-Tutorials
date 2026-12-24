@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u documentlinkannotaties maakt met Aspose.PDF voor .NET, waarmee u de navigatie en gebruikerservaring in uw PDF-bestanden verbetert. Volg onze stapsgewijze handleiding."
-"title": "Maak documentkoppelingannotaties in PDF's met Aspose.PDF voor .NET&#58; een complete handleiding"
+"title": "Maak documentkoppelingannotaties in PDF's met Aspose.PDF voor .NET: een complete handleiding"
 "url": "/nl/net/forms-annotations/create-document-link-annotations-aspose-pdf-net/"
 "weight": 1
 ---

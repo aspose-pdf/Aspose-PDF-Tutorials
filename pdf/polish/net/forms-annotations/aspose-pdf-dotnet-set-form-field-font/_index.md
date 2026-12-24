@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak dostosować czcionki w polach formularzy PDF za pomocą Aspose.PDF dla platformy .NET, korzystając z tego szczegółowego przewodnika."
-"title": "Master Aspose.PDF .NET&#58; Ustaw czcionkę dla pól formularzy PDF w prosty sposób"
+"title": "Master Aspose.PDF .NET: Ustaw czcionkę dla pól formularzy PDF w prosty sposób"
 "url": "/pl/net/forms-annotations/aspose-pdf-dotnet-set-form-field-font/"
 "weight": 1
 ---

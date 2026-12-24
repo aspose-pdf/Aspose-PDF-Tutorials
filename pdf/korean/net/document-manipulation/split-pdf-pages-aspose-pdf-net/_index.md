@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 PDF의 특정 페이지를 여러 파일로 분할하는 방법을 알아보세요. 이 가이드에서는 스트림 처리 및 설정에 대해 설명합니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 페이지를 분할하는 방법&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 페이지를 분할하는 방법: 종합 가이드"
 "url": "/ko/net/document-manipulation/split-pdf-pages-aspose-pdf-net/"
 "weight": 1
 ---

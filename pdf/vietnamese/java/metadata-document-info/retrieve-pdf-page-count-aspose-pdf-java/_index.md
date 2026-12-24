@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách lấy số trang của tài liệu PDF hiệu quả bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách lấy số trang PDF bằng Aspose.PDF Java&#58; Hướng dẫn từng bước"
+"title": "Cách lấy số trang PDF bằng Aspose.PDF Java: Hướng dẫn từng bước"
 "url": "/vi/java/metadata-document-info/retrieve-pdf-page-count-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara mengatur dan mengambil faktor zoom dalam dokumen PDF menggunakan Aspose.PDF Java. Tingkatkan pengalaman pengguna dengan pengaturan presentasi dokumen otomatis."
-"title": "Aspose.PDF Java&#58; Cara Mengatur dan Mendapatkan Tingkat Zoom PDF untuk Presentasi Dokumen yang Lebih Baik"
+"title": "Aspose.PDF Java: Cara Mengatur dan Mendapatkan Tingkat Zoom PDF untuk Presentasi Dokumen yang Lebih Baik"
 "url": "/id/java/printing-rendering/aspose-pdf-java-set-get-zoom-factor/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come eliminare in modo efficiente gli spazi vuoti dai documenti PDF utilizzando Aspose.PDF per .NET. Questa guida illustra configurazione, tecniche e suggerimenti per l'ottimizzazione."
-"title": "Come tagliare gli spazi vuoti dai PDF usando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Come tagliare gli spazi vuoti dai PDF usando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/document-manipulation/trim-white-space-aspose-pdf-net/"
 "weight": 1
 ---

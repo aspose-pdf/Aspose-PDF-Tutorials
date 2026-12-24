@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u toegankelijke, getagde PDF's maakt met Aspose.PDF .NET. Deze handleiding behandelt de installatie, taggingtechnieken, nalevingscontroles en praktische toepassingen voor verbeterde toegankelijkheid van documenten."
-"title": "Beheers het maken van PDF-bestanden met Aspose.PDF .NET&#58; verbeterde toegankelijkheid en navigatie"
+"title": "Beheers het maken van PDF-bestanden met Aspose.PDF .NET: verbeterde toegankelijkheid en navigatie"
 "url": "/nl/net/bookmarks-navigation/master-tagged-pdf-creation-aspose-dot-net/"
 "weight": 1
 ---

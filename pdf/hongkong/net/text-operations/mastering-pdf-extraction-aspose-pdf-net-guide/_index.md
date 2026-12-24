@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "學習使用 Aspose.PDF for .NET 從 PDF 中高效提取文本，甚至處理複雜的佈局。本指南涵蓋載入、解析和最佳化提取過程。"
-"title": "使用 Aspose.PDF for .NET 掌握 PDF 文字擷取&#58;綜合指南"
+"title": "使用 Aspose.PDF for .NET 掌握 PDF 文字擷取:綜合指南"
 "url": "/zh-hant/net/text-operations/mastering-pdf-extraction-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 이미지와 페이지 번호를 추가하여 PDF 문서를 더욱 돋보이게 하는 방법을 알아보세요. 이 단계별 가이드를 따라 전문가 수준의 보고서, 뉴스레터 또는 비즈니스 문서를 만들어 보세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에 이미지 및 페이지 번호 추가하기&#58; 완벽한 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에 이미지 및 페이지 번호 추가하기: 완벽한 가이드"
 "url": "/ko/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/"
 "weight": 1
 ---

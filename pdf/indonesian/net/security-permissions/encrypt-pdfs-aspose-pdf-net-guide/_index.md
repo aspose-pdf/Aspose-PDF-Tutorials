@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara mengenkripsi file PDF dengan kata sandi pengguna dan pemilik menggunakan Aspose.PDF untuk .NET. Amankan dokumen Anda dengan enkripsi AES 256-bit dalam panduan langkah demi langkah terperinci ini."
-"title": "Enkripsi File PDF Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap tentang Keamanan dan Izin"
+"title": "Enkripsi File PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap tentang Keamanan dan Izin"
 "url": "/id/net/security-permissions/encrypt-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

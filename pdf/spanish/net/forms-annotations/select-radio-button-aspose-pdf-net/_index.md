@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a seleccionar botones de opción programáticamente en archivos PDF con Aspose.PDF para .NET. Esta guía abarca la configuración, ejemplos de código y aplicaciones prácticas."
-"title": "Cómo seleccionar un botón de opción en PDF con Aspose.PDF .NET&#58; una guía completa"
+"title": "Cómo seleccionar un botón de opción en PDF con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/forms-annotations/select-radio-button-aspose-pdf-net/"
 "weight": 1
 ---

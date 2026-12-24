@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a mejorar sus documentos PDF añadiendo JavaScript interactivo a los campos de pulsación con Aspose.PDF para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Agregar JavaScript a los botones PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Agregar JavaScript a los botones PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/document-manipulation/add-javascript-to-pdf-buttons-aspose-pdf-net/"
 "weight": 1
 ---

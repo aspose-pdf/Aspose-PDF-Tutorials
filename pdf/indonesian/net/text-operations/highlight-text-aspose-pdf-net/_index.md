@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menyorot teks secara efisien dalam dokumen PDF menggunakan Aspose.PDF .NET, dengan petunjuk langkah demi langkah dan contoh kode."
-"title": "Cara Menyorot Teks dalam PDF Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Cara Menyorot Teks dalam PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/text-operations/highlight-text-aspose-pdf-net/"
 "weight": 1
 ---

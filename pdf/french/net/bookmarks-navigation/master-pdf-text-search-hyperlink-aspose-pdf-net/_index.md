@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Apprenez à rechercher et à créer efficacement des hyperliens dans des PDF avec Aspose.PDF pour .NET. Ce guide couvre les expressions régulières, les hyperliens, la configuration et les applications pratiques."
-"title": "Maîtrisez la recherche de texte et les hyperliens PDF avec Aspose.PDF pour .NET &#58; un guide complet"
+"title": "Maîtrisez la recherche de texte et les hyperliens PDF avec Aspose.PDF pour .NET: un guide complet"
 "url": "/fr/net/bookmarks-navigation/master-pdf-text-search-hyperlink-aspose-pdf-net/"
 "weight": 1
 ---

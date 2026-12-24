@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u met deze stapsgewijze zelfstudie in C# efficiënt specifieke pagina's uit een PDF kunt verwijderen met Aspose.PDF voor .NET."
-"title": "PDF-pagina's verwijderen met Aspose.PDF en C# Streams&#58; een complete handleiding"
+"title": "PDF-pagina's verwijderen met Aspose.PDF en C# Streams: een complete handleiding"
 "url": "/nl/net/document-manipulation/delete-pdf-pages-aspose-pdf-c-sharp-streams/"
 "weight": 1
 ---

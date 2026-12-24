@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách chuyển đổi hiệu quả nhiều hình ảnh TIFF thành một tài liệu PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và tối ưu hóa hiệu suất."
-"title": "Cách chuyển đổi nhiều hình ảnh TIFF thành một tệp PDF duy nhất bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách chuyển đổi nhiều hình ảnh TIFF thành một tệp PDF duy nhất bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/conversion-export/convert-tiff-to-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

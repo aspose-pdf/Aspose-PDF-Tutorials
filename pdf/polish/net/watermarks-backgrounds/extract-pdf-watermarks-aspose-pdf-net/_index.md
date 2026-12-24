@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak łatwo wyodrębnić znaki wodne z plików PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik krok po kroku obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Jak wyodrębnić znaki wodne z plików PDF za pomocą Aspose.PDF .NET&#58; Przewodnik krok po kroku"
+"title": "Jak wyodrębnić znaki wodne z plików PDF za pomocą Aspose.PDF .NET: Przewodnik krok po kroku"
 "url": "/pl/net/watermarks-backgrounds/extract-pdf-watermarks-aspose-pdf-net/"
 "weight": 1
 ---

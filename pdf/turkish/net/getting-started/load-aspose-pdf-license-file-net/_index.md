@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": ".NET'te Aspose.PDF için deneme ve lisanslı modlar arasında sorunsuz bir şekilde geçiş yapmayı öğrenmek için bir lisans dosyası yükleyin ve uygulamanın sorunsuz çalışmasını sağlayın."
-"title": ".NET&#58;te Dosyadan Aspose.PDF Lisansını Yükleme Kapsamlı Bir Kılavuz"
+"title": ".NET:te Dosyadan Aspose.PDF Lisansını Yükleme Kapsamlı Bir Kılavuz"
 "url": "/tr/net/getting-started/load-aspose-pdf-license-file-net/"
 "weight": 1
 ---

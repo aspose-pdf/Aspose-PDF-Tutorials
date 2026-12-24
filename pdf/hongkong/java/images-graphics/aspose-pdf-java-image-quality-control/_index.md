@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 控制 PDF 中的影像品質。本指南涵蓋 DOM 和 Facades 方法，確保高品質的視覺內容。"
-"title": "使用 Aspose.PDF Java 掌握 PDF 中的影像品質控制&#58;綜合指南"
+"title": "使用 Aspose.PDF Java 掌握 PDF 中的影像品質控制:綜合指南"
 "url": "/zh-hant/java/images-graphics/aspose-pdf-java-image-quality-control/"
 "weight": 1
 ---

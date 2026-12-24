@@ -1,5 +1,5 @@
 ---
-title: "Edit PDF Fields with Aspose.PDF for Java&#58; A Step-by-Step Guide"
+title: "Edit PDF Fields with Aspose.PDF for Java: A Step-by-Step Guide"
 description: "Learn how to programmatically edit and manage PDF form fields using Aspose.PDF for Java. Master opening, modifying, and accessing PDF documents efficiently."
 date: "2025-04-14"
 weight: 1

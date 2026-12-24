@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a redactar PDF de forma segura con Aspose.PDF .NET. Esta guía abarca enfoques basados en anotaciones y fachadas, garantizando así la conformidad de sus documentos."
-"title": "Dominar la redacción de PDF con Aspose.PDF .NET&#58; una guía completa para el manejo seguro de documentos"
+"title": "Dominar la redacción de PDF con Aspose.PDF .NET: una guía completa para el manejo seguro de documentos"
 "url": "/es/net/security-permissions/mastering-pdf-redaction-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Leer hoe u PDF-pagina's roteert met Aspose.PDF voor .NET. Deze handleiding behandelt het roteren van specifieke pagina's met graden en bevat codevoorbeelden voor efficiënte documentbewerking."
-"title": "PDF-pagina's roteren met Aspose.PDF in .NET&#58; een handleiding voor ontwikkelaars"
+"title": "PDF-pagina's roteren met Aspose.PDF in .NET: een handleiding voor ontwikkelaars"
 "url": "/nl/net/document-manipulation/rotate-pdf-pages-aspose-pdf-dotnet/"
 "weight": 1
 ---

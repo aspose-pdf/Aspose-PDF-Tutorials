@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come recuperare in modo efficiente il numero di pagine di un documento PDF utilizzando Aspose.PDF per Java. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Come recuperare il conteggio delle pagine PDF utilizzando Aspose.PDF Java&#58; una guida passo passo"
+"title": "Come recuperare il conteggio delle pagine PDF utilizzando Aspose.PDF Java: una guida passo passo"
 "url": "/it/java/metadata-document-info/retrieve-pdf-page-count-aspose-pdf-java/"
 "weight": 1
 ---

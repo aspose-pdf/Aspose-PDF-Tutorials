@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a criar e estilizar fragmentos de texto rotacionados usando o Aspose.PDF para Java. Aprimore seus designs de PDF com este guia completo."
-"title": "Guia Java Aspose.PDF&#58; Domine o texto rotacionado em PDFs para aprimorar o design do documento"
+"title": "Guia Java Aspose.PDF: Domine o texto rotacionado em PDFs para aprimorar o design do documento"
 "url": "/pt/java/text-operations/aspose-pdf-java-rotated-text-guide/"
 "weight": 1
 ---

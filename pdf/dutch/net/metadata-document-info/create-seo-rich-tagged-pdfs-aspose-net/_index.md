@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u toegankelijke en SEO-vriendelijke getagde PDF's maakt met Aspose.PDF voor .NET. Verbeter de toegankelijkheid van uw documenten, verbeter de indexering door zoekmachines en vergroot uw vindbaarheid."
-"title": "Maak SEO-geoptimaliseerde, getagde PDF's met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Maak SEO-geoptimaliseerde, getagde PDF's met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/metadata-document-info/create-seo-rich-tagged-pdfs-aspose-net/"
 "weight": 1
 ---

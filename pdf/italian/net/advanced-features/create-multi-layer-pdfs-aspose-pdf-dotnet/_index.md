@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come creare documenti PDF multilivello dinamici e interattivi utilizzando Aspose.PDF per .NET con questa guida dettagliata."
-"title": "Come creare PDF multilivello utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Come creare PDF multilivello utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

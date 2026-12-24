@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u afbeeldingseigenschappen zoals afmetingen en compressiedetails uit PDF-bestanden kunt extraheren met Aspose.PDF voor Java. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Hoe u afbeeldingseigenschappen uit PDF's kunt extraheren met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "Hoe u afbeeldingseigenschappen uit PDF's kunt extraheren met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/images-graphics/extract-image-properties-pdf-aspose-java/"
 "weight": 1
 ---

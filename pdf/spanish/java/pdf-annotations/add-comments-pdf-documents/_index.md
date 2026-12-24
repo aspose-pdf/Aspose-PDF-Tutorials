@@ -1,5 +1,5 @@
 ---
-"description": "Aprenda a agregar comentarios a documentos PDF usando Aspose.PDF para Java&#58; una guía paso a paso con ejemplos de código."
+"description": "Aprenda a agregar comentarios a documentos PDF usando Aspose.PDF para Java: una guía paso a paso con ejemplos de código."
 "linktitle": "Agregar comentarios a documentos PDF"
 "second_title": "API de procesamiento de PDF de Java Aspose.PDF"
 "title": "Agregar comentarios a documentos PDF"

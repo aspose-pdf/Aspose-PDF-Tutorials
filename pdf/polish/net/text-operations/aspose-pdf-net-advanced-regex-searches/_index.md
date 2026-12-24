@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak wykonywać zaawansowane wyszukiwania wyrażeń regularnych w dokumentach PDF za pomocą Aspose.PDF dla platformy .NET, obejmujące dokładne dopasowania, ignorowanie wielkości liter i wyodrębnianie hiperłączy."
-"title": "Zaawansowane wyszukiwanie wyrażeń regularnych w plikach PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik"
+"title": "Zaawansowane wyszukiwanie wyrażeń regularnych w plikach PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik"
 "url": "/pl/net/text-operations/aspose-pdf-net-advanced-regex-searches/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tạo PDF có gắn thẻ có cấu trúc tốt, dễ truy cập bằng Aspose.PDF cho .NET. Đảm bảo tuân thủ các tiêu chuẩn về khả năng truy cập và cải thiện khả năng điều hướng tài liệu của bạn."
-"title": "Tạo PDF có gắn thẻ với Aspose.PDF cho .NET&#58; Hướng dẫn đầy đủ để nâng cao khả năng truy cập và cấu trúc tài liệu"
+"title": "Tạo PDF có gắn thẻ với Aspose.PDF cho .NET: Hướng dẫn đầy đủ để nâng cao khả năng truy cập và cấu trúc tài liệu"
 "url": "/vi/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

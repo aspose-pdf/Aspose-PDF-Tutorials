@@ -1,5 +1,5 @@
 ---
-title: "Create PDFs in .NET Using Aspose&#58; Add Tables and Images Easily"
+title: "Create PDFs in .NET Using Aspose: Add Tables and Images Easily"
 description: "Learn to create professional-looking PDFs with tables and images using Aspose.PDF for .NET. This tutorial covers everything from basic setup to advanced features."
 date: "2025-04-11"
 weight: 1

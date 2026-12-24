@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 푸시 버튼 필드에 대화형 JavaScript를 추가하여 PDF 문서를 개선하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 버튼에 JavaScript 추가하기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 버튼에 JavaScript 추가하기: 종합 가이드"
 "url": "/ko/net/document-manipulation/add-javascript-to-pdf-buttons-aspose-pdf-net/"
 "weight": 1
 ---

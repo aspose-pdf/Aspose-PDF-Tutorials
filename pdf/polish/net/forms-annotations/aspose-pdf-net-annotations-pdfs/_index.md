@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak dodawać adnotacje z objaśnieniami i importować adnotacje XFDF do dokumentów PDF za pomocą Aspose.PDF dla platformy .NET. Bez wysiłku zwiększ przejrzystość i atrakcyjność swoich plików PDF."
-"title": "Ulepsz pliki PDF za pomocą adnotacji przy użyciu Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Ulepsz pliki PDF za pomocą adnotacji przy użyciu Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/forms-annotations/aspose-pdf-net-annotations-pdfs/"
 "weight": 1
 ---

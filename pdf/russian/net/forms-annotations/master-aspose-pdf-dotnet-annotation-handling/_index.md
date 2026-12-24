@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Мастер обработки аннотаций PDF с помощью Aspose.PDF для .NET. Научитесь эффективно загружать, получать доступ и управлять аннотациями PDF."
-"title": "Эффективная обработка аннотаций PDF с помощью Aspose.PDF .NET&#58; Руководство разработчика"
+"title": "Эффективная обработка аннотаций PDF с помощью Aspose.PDF .NET: Руководство разработчика"
 "url": "/ru/net/forms-annotations/master-aspose-pdf-dotnet-annotation-handling/"
 "weight": 1
 ---

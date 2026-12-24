@@ -1,5 +1,5 @@
 ---
-title: "Aspose.PDF .NET&#58; Add Attachments & Convert to PDF/A"
+title: "Aspose.PDF .NET: Add Attachments & Convert to PDF/A"
 description: "A code tutorial for Aspose.PDF Net"
 date: "2025-04-10"
 weight: 1

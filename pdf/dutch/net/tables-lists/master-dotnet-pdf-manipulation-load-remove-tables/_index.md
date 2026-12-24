@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Een codetutorial voor Aspose.PDF Net"
-"title": "Master .NET PDF-manipulatie&#58; tabellen laden en verwijderen"
+"title": "Master .NET PDF-manipulatie: tabellen laden en verwijderen"
 "url": "/nl/net/tables-lists/master-dotnet-pdf-manipulation-load-remove-tables/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Apprenez à maîtriser la manipulation des PDF avec Aspose.PDF pour .NET. Ce guide couvre le chargement de documents, la recherche de texte et l'application d'annotations comme les barrés."
-"title": "Maîtriser la manipulation PDF avec Aspose.PDF .NET &#58; Guide de chargement, de recherche et d'annotation"
+"title": "Maîtriser la manipulation PDF avec Aspose.PDF .NET: Guide de chargement, de recherche et d'annotation"
 "url": "/fr/net/document-manipulation/aspose-pdf-dotnet-mastering-pdfs-manipulation-guide/"
 "weight": 1
 ---

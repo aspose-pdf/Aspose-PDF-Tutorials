@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u efficiënt bladwijzers uit PDF-bestanden kunt extraheren met Aspose.PDF voor .NET. Deze handleiding bevat stapsgewijze instructies, codefragmenten en praktische toepassingen."
-"title": "Bladwijzers uit een PDF extraheren met Aspose.PDF .NET&#58; een handleiding voor ontwikkelaars"
+"title": "Bladwijzers uit een PDF extraheren met Aspose.PDF .NET: een handleiding voor ontwikkelaars"
 "url": "/nl/net/bookmarks-navigation/extract-bookmarks-aspose-pdf-net-guide/"
 "weight": 1
 ---

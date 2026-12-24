@@ -1,5 +1,5 @@
 ---
-title: "Master PDF Creation and Manipulation with Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Master PDF Creation and Manipulation with Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn to create complex PDF documents using Aspose.PDF for .NET. This guide covers creating nested tables, adding repeating columns, and more."
 date: "2025-04-11"
 weight: 1

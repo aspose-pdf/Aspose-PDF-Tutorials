@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u efficiënt annotaties uit PDF's verwijdert met Aspose.PDF voor .NET. Deze stapsgewijze handleiding behandelt het openen en verwijderen van specifieke annotaties, zoals tekstnotities, en het opslaan van uw documenten."
-"title": "PDF-annotaties verwijderen met Aspose.PDF voor .NET&#58; een complete handleiding"
+"title": "PDF-annotaties verwijderen met Aspose.PDF voor .NET: een complete handleiding"
 "url": "/nl/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/"
 "weight": 1
 ---

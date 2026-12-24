@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Học cách định dạng bảng trong PDF được gắn thẻ bằng Aspose.PDF cho .NET. Nâng cao khả năng truy cập và tính thẩm mỹ đồng thời đảm bảo tuân thủ các tiêu chuẩn PDF/UA."
-"title": "Làm chủ kiểu bảng trong tệp PDF được gắn thẻ với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ kiểu bảng trong tệp PDF được gắn thẻ với Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/tables-lists/mastering-table-styling-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

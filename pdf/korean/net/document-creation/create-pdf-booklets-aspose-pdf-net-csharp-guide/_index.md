@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": ".NET 및 C#용 Aspose.PDF를 사용하여 전문적인 PDF 소책자를 만드는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 모범 사례를 다룹니다."
-"title": "C#에서 Aspose.PDF .NET을 사용하여 PDF 소책자를 만드는 방법&#58; 단계별 가이드"
+"title": "C#에서 Aspose.PDF .NET을 사용하여 PDF 소책자를 만드는 방법: 단계별 가이드"
 "url": "/ko/net/document-creation/create-pdf-booklets-aspose-pdf-net-csharp-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách thêm tệp PDF hiệu quả bằng Aspose.PDF cho .NET với hướng dẫn chi tiết này, hoàn hảo để hợp lý hóa quy trình làm việc của tài liệu trong C#."
-"title": "Cách Thêm Tệp PDF Sử Dụng Aspose.PDF cho .NET&#58; Hướng Dẫn Toàn Diện"
+"title": "Cách Thêm Tệp PDF Sử Dụng Aspose.PDF cho .NET: Hướng Dẫn Toàn Diện"
 "url": "/vi/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/"
 "weight": 1
 ---

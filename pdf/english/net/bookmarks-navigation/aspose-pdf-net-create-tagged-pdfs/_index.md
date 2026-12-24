@@ -1,5 +1,5 @@
 ---
-title: "Creating Accessible Tagged PDFs with Aspose.PDF for .NET&#58; Mastering Headers and Text Blocks"
+title: "Creating Accessible Tagged PDFs with Aspose.PDF for .NET: Mastering Headers and Text Blocks"
 description: "Learn how to create accessible tagged PDF documents using Aspose.PDF for .NET. This tutorial covers setting titles, adding headers, and creating text blocks to enhance document accessibility."
 date: "2025-04-11"
 weight: 1

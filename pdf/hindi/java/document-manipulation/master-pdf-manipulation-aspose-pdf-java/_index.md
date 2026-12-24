@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "जानें कि Aspose.PDF for Java का उपयोग करके PDF को कुशलतापूर्वक कैसे खोलें, संपादित करें और सहेजें। यह गाइड सेटअप से लेकर उन्नत फ़ॉर्म फ़ील्ड मैनिपुलेशन तक सब कुछ कवर करता है।"
-"title": "Aspose.PDF for Java के साथ PDF मैनिपुलेशन में महारत हासिल करें&#58; एक व्यापक गाइड"
+"title": "Aspose.PDF for Java के साथ PDF मैनिपुलेशन में महारत हासिल करें: एक व्यापक गाइड"
 "url": "/hi/java/document-manipulation/master-pdf-manipulation-aspose-pdf-java/"
 "weight": 1
 ---

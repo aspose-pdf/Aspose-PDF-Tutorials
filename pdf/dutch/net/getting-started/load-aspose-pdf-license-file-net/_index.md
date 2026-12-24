@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Ontdek hoe u naadloos kunt schakelen tussen de proefversie en de licentieversie voor Aspose.PDF in .NET door een licentiebestand te laden, zodat de functionaliteit van de toepassing soepel verloopt."
-"title": "Aspose.PDF-licentie laden vanuit een bestand in .NET&#58; een uitgebreide handleiding"
+"title": "Aspose.PDF-licentie laden vanuit een bestand in .NET: een uitgebreide handleiding"
 "url": "/nl/net/getting-started/load-aspose-pdf-license-file-net/"
 "weight": 1
 ---

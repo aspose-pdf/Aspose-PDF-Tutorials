@@ -1,6 +1,6 @@
 ---
 "date": "2025-04-14"
-"description": "Ismerje meg, hogyan távolíthat el bizonyos metaadat-bejegyzéseket, például a „pdfaid&#58;part” és a „dc&#58;format” fájlokból az Aspose.PDF for Java használatával. Kövesse ezt a lépésről lépésre szóló útmutatót a hatékony PDF-kezeléshez."
+"description": "Ismerje meg, hogyan távolíthat el bizonyos metaadat-bejegyzéseket, például a „pdfaid:part” és a „dc:format” fájlokból az Aspose.PDF for Java használatával. Kövesse ezt a lépésről lépésre szóló útmutatót a hatékony PDF-kezeléshez."
 "title": "Hogyan távolítsunk el bizonyos metaadatokat PDF-ekből az Aspose.PDF for Java használatával? Átfogó útmutató"
 "url": "/hu/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/"
 "weight": 1

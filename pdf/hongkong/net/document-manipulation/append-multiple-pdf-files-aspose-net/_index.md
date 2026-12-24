@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 將多個 PDF 文件有效地附加到單一文件中，並提供詳細步驟和程式碼範例。"
-"title": "如何使用 Aspose.PDF for .NET&#58; 附加多個 PDF 檔案逐步指南"
+"title": "如何使用 Aspose.PDF for .NET: 附加多個 PDF 檔案逐步指南"
 "url": "/zh-hant/net/document-manipulation/append-multiple-pdf-files-aspose-net/"
 "weight": 1
 ---

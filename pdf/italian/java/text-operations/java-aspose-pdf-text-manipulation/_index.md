@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come manipolare il testo nei PDF Java utilizzando Aspose.PDF. Questa guida illustra come caricare, cercare, estrarre e sostituire il testo in modo efficace."
-"title": "Manipolazione del testo PDF in Java con Aspose.PDF&#58; una guida completa"
+"title": "Manipolazione del testo PDF in Java con Aspose.PDF: una guida completa"
 "url": "/it/java/text-operations/java-aspose-pdf-text-manipulation/"
 "weight": 1
 ---

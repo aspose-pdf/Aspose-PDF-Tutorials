@@ -1,5 +1,5 @@
 ---
-title: "Convert PDF to PPTX with Aspose.PDF for .NET&#58; Step-by-Step Guide"
+title: "Convert PDF to PPTX with Aspose.PDF for .NET: Step-by-Step Guide"
 description: "Learn how to efficiently convert PDF documents into PowerPoint presentations using Aspose.PDF for .NET. This step-by-step guide covers basic conversion, advanced features like image slides, and progress tracking."
 date: "2025-04-10"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe je gedraaide tekstfragmenten kunt maken en vormgeven met Aspose.PDF voor Java. Verbeter je PDF-ontwerpen met deze uitgebreide handleiding."
-"title": "Aspose.PDF Java Guide&#58; Master gedraaide tekst in PDF's voor verbeterd documentontwerp"
+"title": "Aspose.PDF Java Guide: Master gedraaide tekst in PDF's voor verbeterd documentontwerp"
 "url": "/nl/java/text-operations/aspose-pdf-java-rotated-text-guide/"
 "weight": 1
 ---

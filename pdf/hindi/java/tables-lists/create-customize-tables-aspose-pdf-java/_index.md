@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java का उपयोग करके PDF टेबल बनाना और कस्टमाइज़ करना सीखें। यह गाइड सेटअप, टेबल निर्माण, कस्टमाइज़ेशन और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "Aspose.PDF for Java के साथ PDF टेबल्स बनाएं और कस्टमाइज़ करें&#58; एक संपूर्ण गाइड"
+"title": "Aspose.PDF for Java के साथ PDF टेबल्स बनाएं और कस्टमाइज़ करें: एक संपूर्ण गाइड"
 "url": "/hi/java/tables-lists/create-customize-tables-aspose-pdf-java/"
 "weight": 1
 ---

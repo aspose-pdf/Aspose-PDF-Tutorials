@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF kullanarak PDF'lerden XFDF'ye açıklamaları etkili bir şekilde nasıl aktaracağınızı öğrenin. Bu adım adım kılavuz, kurulumu, uygulamayı ve pratik uygulamaları kapsar."
-"title": "Java için Aspose.PDF Kullanarak PDF Açıklamalarını XFDF'ye Aktarma&#58; Adım Adım Kılavuz"
+"title": "Java için Aspose.PDF Kullanarak PDF Açıklamalarını XFDF'ye Aktarma: Adım Adım Kılavuz"
 "url": "/tr/java/forms-annotations/export-pdf-annotations-aspose-java/"
 "weight": 1
 ---

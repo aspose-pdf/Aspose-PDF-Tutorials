@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF kullanarak bir PDF belgesinden sayfa özelliklerinin nasıl çıkarılacağını öğrenin. Bu kılavuz kurulumu, kod örneklerini ve pratik uygulamaları kapsar."
-"title": "Java için Aspose.PDF Kullanarak PDF Sayfa Özelliklerini Çıkarın&#58; Tam Bir Kılavuz"
+"title": "Java için Aspose.PDF Kullanarak PDF Sayfa Özelliklerini Çıkarın: Tam Bir Kılavuz"
 "url": "/tr/java/metadata-document-info/extract-pdf-page-properties-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Découvrez comment exporter efficacement les annotations de PDF vers XFDF avec Aspose.PDF pour Java. Ce guide étape par étape couvre la configuration, la mise en œuvre et les applications pratiques."
-"title": "Exporter des annotations PDF vers XFDF à l'aide d'Aspose.PDF pour Java &#58; un guide étape par étape"
+"title": "Exporter des annotations PDF vers XFDF à l'aide d'Aspose.PDF pour Java: un guide étape par étape"
 "url": "/fr/java/forms-annotations/export-pdf-annotations-aspose-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF का उपयोग करके जावा में PDF व्यूअर वरीयताओं को संशोधित करना सीखें। PDF डिस्प्ले, सेंटर विंडो, मेनू छिपाएँ और पेज मोड को आसानी से अक्षम करें।"
-"title": "Aspose.PDF for Java का उपयोग करके PDF व्यूअर प्राथमिकताएँ कैसे बदलें&#58; एक व्यापक गाइड"
+"title": "Aspose.PDF for Java का उपयोग करके PDF व्यूअर प्राथमिकताएँ कैसे बदलें: एक व्यापक गाइड"
 "url": "/hi/java/printing-rendering/modify-pdf-viewer-preferences-aspose-pdf-java/"
 "weight": 1
 ---

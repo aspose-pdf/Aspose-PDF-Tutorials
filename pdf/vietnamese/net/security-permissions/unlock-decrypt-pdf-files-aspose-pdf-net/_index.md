@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách mở khóa và giải mã các tệp PDF được bảo vệ bằng Aspose.PDF cho .NET trong C#. Hướng dẫn này bao gồm thiết lập, các bước giải mã và các biện pháp thực hành tốt nhất."
-"title": "Mở khóa và giải mã các tệp PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Mở khóa và giải mã các tệp PDF bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/security-permissions/unlock-decrypt-pdf-files-aspose-pdf-net/"
 "weight": 1
 ---

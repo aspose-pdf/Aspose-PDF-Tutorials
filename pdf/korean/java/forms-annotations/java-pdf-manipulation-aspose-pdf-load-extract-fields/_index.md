@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF를 사용하여 Java에서 PDF의 필드를 로드하고 추출하는 방법을 알아보세요. 이 포괄적인 가이드를 통해 양식 처리, 데이터 추출 및 자동화를 완벽하게 익힐 수 있습니다."
-"title": "Java PDF 조작&#58; Java용 Aspose.PDF를 사용하여 필드 로드 및 추출"
+"title": "Java PDF 조작: Java용 Aspose.PDF를 사용하여 필드 로드 및 추출"
 "url": "/ko/java/forms-annotations/java-pdf-manipulation-aspose-pdf-load-extract-fields/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Embed Fonts in PDF Files Using Aspose.PDF for Java&#58; A Comprehensive Guide"
+title: "How to Embed Fonts in PDF Files Using Aspose.PDF for Java: A Comprehensive Guide"
 description: "Learn how to embed fonts in PDFs with Aspose.PDF for Java to ensure consistent appearance across all platforms. This tutorial covers setup, embedding techniques, and practical applications."
 date: "2025-04-14"
 weight: 1

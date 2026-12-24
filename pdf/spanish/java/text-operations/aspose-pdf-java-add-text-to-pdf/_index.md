@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a añadir texto fácilmente a documentos PDF con Aspose.PDF para Java. Esta guía explica cómo cargar, editar y guardar archivos PDF fácilmente."
-"title": "Cómo añadir texto a archivos PDF con Aspose.PDF para Java&#58; una guía completa"
+"title": "Cómo añadir texto a archivos PDF con Aspose.PDF para Java: una guía completa"
 "url": "/es/java/text-operations/aspose-pdf-java-add-text-to-pdf/"
 "weight": 1
 ---

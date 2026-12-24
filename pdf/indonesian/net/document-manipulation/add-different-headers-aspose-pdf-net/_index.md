@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menambahkan dan menyesuaikan tajuk berbeda di setiap halaman dokumen PDF menggunakan Aspose.PDF for .NET dengan tutorial C# terperinci ini."
-"title": "Cara Menambahkan Header Berbeda dalam PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menambahkan Header Berbeda dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/document-manipulation/add-different-headers-aspose-pdf-net/"
 "weight": 1
 ---

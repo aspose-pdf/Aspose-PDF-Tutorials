@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java का उपयोग करके कई PDF को कुशलतापूर्वक एक में मर्ज करने का तरीका जानें। यह गाइड सेटअप, कोड उदाहरण और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "जावा के लिए Aspose.PDF का उपयोग करके PDF फ़ाइलों को कैसे संयोजित करें&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "जावा के लिए Aspose.PDF का उपयोग करके PDF फ़ाइलों को कैसे संयोजित करें: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/document-manipulation/concatenate-pdf-files-aspose-java-tutorial/"
 "weight": 1
 ---

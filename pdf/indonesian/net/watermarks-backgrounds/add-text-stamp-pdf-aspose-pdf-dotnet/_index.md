@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menambahkan stempel teks ke file PDF dengan Aspose.PDF untuk .NET. Ikuti panduan langkah demi langkah ini untuk menyempurnakan alur kerja manajemen dokumen Anda."
-"title": "Cara Menambahkan Cap Teks ke PDF Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Cara Menambahkan Cap Teks ke PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/"
 "weight": 1
 ---

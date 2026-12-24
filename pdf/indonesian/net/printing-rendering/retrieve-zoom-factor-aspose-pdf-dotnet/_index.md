@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengambil dan memanipulasi faktor zoom dokumen PDF menggunakan Aspose.PDF untuk .NET. Panduan ini menyediakan petunjuk langkah demi langkah, contoh kode, dan praktik terbaik."
-"title": "Cara Mengambil Faktor Zoom dalam PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengambil Faktor Zoom dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/printing-rendering/retrieve-zoom-factor-aspose-pdf-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a gestionar fácilmente la sustitución de fuentes en documentos PDF con Aspose.PDF para .NET. Este tutorial proporciona instrucciones paso a paso para configurar e implementar soluciones eficaces."
-"title": "Domine la sustitución de fuentes en archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Domine la sustitución de fuentes en archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/text-operations/mastering-font-substitution-aspose-pdf-net/"
 "weight": 1
 ---

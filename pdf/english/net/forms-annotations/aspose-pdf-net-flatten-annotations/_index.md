@@ -1,5 +1,5 @@
 ---
-title: "Flatten PDF Annotations Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Flatten PDF Annotations Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to flatten annotations in PDFs using Aspose.PDF for .NET. This guide provides step-by-step instructions and best practices to ensure clean, professional document distribution."
 date: "2025-04-11"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": ".NET için Aspose.PDF ile PDF sayfalarının nasıl döndürüleceğini öğrenin. Bu kılavuz, belirli sayfaların derecelere göre döndürülmesini kapsar ve verimli belge düzenleme için kod örnekleri içerir."
-"title": ".NET&#58;te Aspose.PDF Kullanarak PDF Sayfalarını Döndürme Geliştiricinin Kılavuzu"
+"title": ".NET:te Aspose.PDF Kullanarak PDF Sayfalarını Döndürme Geliştiricinin Kılavuzu"
 "url": "/tr/net/document-manipulation/rotate-pdf-pages-aspose-pdf-dotnet/"
 "weight": 1
 ---

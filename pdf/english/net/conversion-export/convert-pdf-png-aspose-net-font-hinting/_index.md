@@ -1,5 +1,5 @@
 ---
-title: "Convert PDF to PNG with Aspose.PDF .NET&#58; Enhance Font Hinting for Sharp Text Rendering"
+title: "Convert PDF to PNG with Aspose.PDF .NET: Enhance Font Hinting for Sharp Text Rendering"
 description: "Learn how to convert PDF documents into high-quality PNG images using Aspose.PDF .NET, ensuring sharp text rendering through font hinting."
 date: "2025-04-10"
 weight: 1

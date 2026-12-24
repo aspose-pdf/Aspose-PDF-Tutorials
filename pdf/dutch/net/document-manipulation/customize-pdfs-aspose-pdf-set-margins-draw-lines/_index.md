@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u PDF's kunt aanpassen met Aspose.PDF voor .NET door paginamarges in te stellen en lijnen te tekenen. Perfect voor ontwikkelaars die de documentopmaak willen verbeteren."
-"title": "PDF's aanpassen met Aspose.PDF voor .NET&#58; paginamarges instellen en lijnen tekenen"
+"title": "PDF's aanpassen met Aspose.PDF voor .NET: paginamarges instellen en lijnen tekenen"
 "url": "/nl/net/document-manipulation/customize-pdfs-aspose-pdf-set-margins-draw-lines/"
 "weight": 1
 ---

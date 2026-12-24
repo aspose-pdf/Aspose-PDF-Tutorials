@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aprenda a añadir texto formateado a sus archivos PDF con Aspose.PDF para .NET. Esta guía explica cómo abrir, editar y formatear archivos PDF sin esfuerzo."
-"title": "Cómo editar archivos PDF con Aspose.PDF para .NET&#58; añadir texto con formato fácilmente"
+"title": "Cómo editar archivos PDF con Aspose.PDF para .NET: añadir texto con formato fácilmente"
 "url": "/es/net/text-operations/edit-pdfs-aspose-pdf-net-formatted-text/"
 "weight": 1
 ---

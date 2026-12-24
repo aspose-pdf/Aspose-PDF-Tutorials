@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come misurare con precisione la larghezza delle stringhe utilizzando Aspose.PDF per .NET con oggetti Font e TextState. Questa guida illustra i passaggi di implementazione dettagliati, le applicazioni pratiche e i suggerimenti sulle prestazioni."
-"title": "Come misurare la larghezza della stringa in Aspose.PDF per .NET&#58; una guida all'utilizzo di font e TextState"
+"title": "Come misurare la larghezza della stringa in Aspose.PDF per .NET: una guida all'utilizzo di font e TextState"
 "url": "/it/net/text-operations/measuring-string-width-aspose-pdf-net/"
 "weight": 1
 ---

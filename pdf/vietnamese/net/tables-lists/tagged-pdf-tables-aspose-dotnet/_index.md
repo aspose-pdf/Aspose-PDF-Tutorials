@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tạo bảng PDF có thể truy cập và gắn thẻ bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm mọi thứ từ việc tạo bảng cơ bản đến việc thêm tiêu đề, chân trang và thuộc tính tóm tắt."
-"title": "Tạo bảng PDF có gắn thẻ với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tạo bảng PDF có gắn thẻ với Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/tables-lists/tagged-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

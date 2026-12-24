@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Apprenez à créer, modifier, fusionner et extraire efficacement des données de PDF avec Aspose.PDF pour .NET. Optimisez vos flux de travail documentaires et gagnez en productivité."
-"title": "Maîtrisez la manipulation PDF avec Aspose.PDF pour .NET &#58; un guide complet"
+"title": "Maîtrisez la manipulation PDF avec Aspose.PDF pour .NET: un guide complet"
 "url": "/fr/net/document-manipulation/mastering-pdf-manipulation-aspose-pdf-net-guide/"
 "weight": 1
 ---

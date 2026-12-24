@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Lär dig bemästra PDF-manipulation med Aspose.PDF för .NET. Den här guiden behandlar hur man laddar dokument, söker text och använder anteckningar som överstrukna texter."
-"title": "Bemästra PDF-manipulation med Aspose.PDF .NET&#5; Guide för laddning, sökning och annotering"
+"title": "Bemästra PDF-manipulation med Aspose.PDF .NET: Guide för laddning, sökning och annotering"
 "url": "/sv/net/document-manipulation/aspose-pdf-dotnet-mastering-pdfs-manipulation-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aprenda a automatizar tareas de PDF utilizando Aspose.PDF para .NET, incluida la concatenación de archivos, la adición de páginas, la inserción de sellos de texto y la creación de enlaces."
-"title": "Domine la manipulación de PDF con Aspose.PDF .NET&#58; una guía completa para la automatización de documentos"
+"title": "Domine la manipulación de PDF con Aspose.PDF .NET: una guía completa para la automatización de documentos"
 "url": "/es/net/document-manipulation/master-pdf-manipulation-aspose-dotnet-guide/"
 "weight": 1
 ---

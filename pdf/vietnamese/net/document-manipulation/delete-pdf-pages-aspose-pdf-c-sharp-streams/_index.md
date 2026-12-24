@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách xóa hiệu quả các trang cụ thể khỏi PDF bằng Aspose.PDF cho .NET với hướng dẫn từng bước bằng C# này."
-"title": "Xóa các trang PDF bằng Aspose.PDF và C# Streams&#58; Hướng dẫn đầy đủ"
+"title": "Xóa các trang PDF bằng Aspose.PDF và C# Streams: Hướng dẫn đầy đủ"
 "url": "/vi/net/document-manipulation/delete-pdf-pages-aspose-pdf-c-sharp-streams/"
 "weight": 1
 ---

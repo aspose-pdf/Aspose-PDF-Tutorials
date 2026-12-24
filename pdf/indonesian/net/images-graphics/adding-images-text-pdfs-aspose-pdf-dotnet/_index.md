@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menambahkan gambar dan teks ke PDF menggunakan Aspose.PDF untuk .NET. Panduan komprehensif ini mencakup semuanya mulai dari pengaturan hingga penerapan, cocok untuk meningkatkan keterampilan mengedit dokumen Anda."
-"title": "Cara Menambahkan Gambar dan Teks ke PDF dengan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menambahkan Gambar dan Teks ke PDF dengan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/images-graphics/adding-images-text-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come creare e ruotare il testo nei documenti PDF utilizzando Aspose.PDF per .NET. Questa guida illustra l'inizializzazione, la configurazione del testo e i layout creativi con C#."
-"title": "Crea e ruota il testo nei PDF usando Aspose.PDF .NET&#58; una guida completa per gli sviluppatori"
+"title": "Crea e ruota il testo nei PDF usando Aspose.PDF .NET: una guida completa per gli sviluppatori"
 "url": "/it/net/text-operations/create-rotate-text-aspose-pdf-net/"
 "weight": 1
 ---

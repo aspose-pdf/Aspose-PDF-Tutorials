@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "이 단계별 튜토리얼을 통해 Aspose.PDF for .NET을 사용하여 PDF 문서의 각 페이지에서 효율적으로 텍스트를 추출하는 방법을 알아보세요."
-"title": "Aspose.PDF for .NET을 사용하여 각 페이지에서 텍스트 추출하기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 각 페이지에서 텍스트 추출하기: 종합 가이드"
 "url": "/ko/net/text-operations/aspose-pdf-net-extract-text-by-page/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Kuasai manipulasi PDF dengan Aspose.PDF untuk .NET. Pelajari cara memuat, menyimpan, mengekstrak dimensi, dan mengonfigurasi pengaturan zoom secara efisien."
-"title": "Manipulasi PDF Menjadi Mudah&#58; Panduan Aspose.PDF .NET untuk Memuat, Menyimpan, dan Memperbesar Konfigurasi"
+"title": "Manipulasi PDF Menjadi Mudah: Panduan Aspose.PDF .NET untuk Memuat, Menyimpan, dan Memperbesar Konfigurasi"
 "url": "/id/net/document-manipulation/master-pdf-manipulation-aspose-dotnet-load-save-configure-page-zoom/"
 "weight": 1
 ---

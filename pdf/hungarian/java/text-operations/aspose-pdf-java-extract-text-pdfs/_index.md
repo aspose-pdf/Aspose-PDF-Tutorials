@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Ismerje meg, hogyan lehet hatékonyan kinyerni szöveget PDF dokumentumokból az Aspose.PDF for Java használatával. Ez az útmutató a beállítást, a kódpéldákat és a bevált gyakorlatokat ismerteti."
-"title": "Szöveg kinyerése PDF-ekből az Aspose.PDF Java használatával&#58; Átfogó útmutató fejlesztőknek"
+"title": "Szöveg kinyerése PDF-ekből az Aspose.PDF Java használatával: Átfogó útmutató fejlesztőknek"
 "url": "/hu/java/text-operations/aspose-pdf-java-extract-text-pdfs/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách chuyển đổi các tài liệu PDF phức tạp sang định dạng TeX có thể chỉnh sửa bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm cài đặt, các bước chuyển đổi và tối ưu hóa hiệu suất."
-"title": "Chuyển đổi PDF sang TeX bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi PDF sang TeX bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/conversion-export/convert-pdf-to-tex-aspose-dotnet/"
 "weight": 1
 ---

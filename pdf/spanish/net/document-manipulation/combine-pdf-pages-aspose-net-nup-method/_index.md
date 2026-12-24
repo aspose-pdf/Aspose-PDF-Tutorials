@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a combinar páginas PDF eficientemente con el método N-Up de Aspose.PDF para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Combine páginas PDF de forma eficiente con Aspose.PDF para .NET&#58; Guía del método N-Up"
+"title": "Combine páginas PDF de forma eficiente con Aspose.PDF para .NET: Guía del método N-Up"
 "url": "/es/net/document-manipulation/combine-pdf-pages-aspose-net-nup-method/"
 "weight": 1
 ---

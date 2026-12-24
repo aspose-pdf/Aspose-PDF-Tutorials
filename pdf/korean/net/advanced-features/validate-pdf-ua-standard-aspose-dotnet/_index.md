@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 문서가 접근성 표준을 충족하는지 확인하는 방법을 알아보세요. 이 가이드에서는 유효성 검사 단계, 설정 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF/UA 표준에 따라 PDF를 검증하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF/UA 표준에 따라 PDF를 검증하는 방법: 포괄적인 가이드"
 "url": "/ko/net/advanced-features/validate-pdf-ua-standard-aspose-dotnet/"
 "weight": 1
 ---

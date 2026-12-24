@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u eenvoudig watermerken uit PDF-bestanden kunt extraheren met Aspose.PDF voor .NET. Deze stapsgewijze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Watermerken uit PDF's extraheren met Aspose.PDF .NET&#58; een stapsgewijze handleiding"
+"title": "Watermerken uit PDF's extraheren met Aspose.PDF .NET: een stapsgewijze handleiding"
 "url": "/nl/net/watermarks-backgrounds/extract-pdf-watermarks-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 여러 PDF 파일을 원활하게 연결하는 방법을 알아보세요. 이 가이드에서는 설정, 연결 및 손상된 파일 처리 방법을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용한 PDF 연결 마스터하기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용한 PDF 연결 마스터하기: 종합 가이드"
 "url": "/ko/net/document-manipulation/mastering-pdf-concatenation-aspose-net-guide/"
 "weight": 1
 ---

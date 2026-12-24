@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a implementar firmas digitales en archivos PDF con Aspose.PDF para .NET. Esta guía abarca la configuración, los procesos de firma y la gestión de la apariencia de las firmas."
-"title": "Firmas digitales en archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Firmas digitales en archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/"
 "weight": 1
 ---

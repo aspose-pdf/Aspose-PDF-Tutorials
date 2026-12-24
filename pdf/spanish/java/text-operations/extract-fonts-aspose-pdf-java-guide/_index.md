@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a extraer fuentes de un PDF de forma eficiente con Aspose.PDF para Java. Garantice la consistencia de las fuentes y el análisis del diseño con esta guía paso a paso."
-"title": "Extraer fuentes de PDF con Aspose.PDF Java&#58; una guía completa"
+"title": "Extraer fuentes de PDF con Aspose.PDF Java: una guía completa"
 "url": "/es/java/text-operations/extract-fonts-aspose-pdf-java-guide/"
 "weight": 1
 ---

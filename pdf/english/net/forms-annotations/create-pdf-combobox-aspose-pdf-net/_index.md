@@ -1,5 +1,5 @@
 ---
-title: "Create a PDF ComboBox Field Using Aspose.PDF for .NET&#58; A Developer's Guide"
+title: "Create a PDF ComboBox Field Using Aspose.PDF for .NET: A Developer's Guide"
 description: "Learn how to create interactive PDF documents with ComboBox fields using Aspose.PDF for .NET. This guide covers setup, implementation, and troubleshooting."
 date: "2025-04-10"
 weight: 1

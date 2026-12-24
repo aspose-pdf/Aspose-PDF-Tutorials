@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Узнайте, как преобразовать файлы PDF в HTML с помощью Aspose.PDF для .NET, используя потоковый вывод. Улучшите свою веб-интеграцию и доступность."
-"title": "Преобразование PDF в HTML с помощью Aspose.PDF для .NET&#58; Руководство по потоковому выводу"
+"title": "Преобразование PDF в HTML с помощью Aspose.PDF для .NET: Руководство по потоковому выводу"
 "url": "/ru/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/"
 "weight": 1
 ---

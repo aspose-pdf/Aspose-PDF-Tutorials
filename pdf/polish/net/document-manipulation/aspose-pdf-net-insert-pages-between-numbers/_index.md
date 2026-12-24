@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak wstawiać strony do pliku PDF za pomocą Aspose.PDF dla .NET dzięki temu przewodnikowi krok po kroku. Usprawnij skutecznie przepływ pracy nad dokumentami."
-"title": "Wstawianie stron do pliku PDF przy użyciu Aspose.PDF dla .NET&#58; Kompleksowy przewodnik po bezproblemowej manipulacji dokumentami"
+"title": "Wstawianie stron do pliku PDF przy użyciu Aspose.PDF dla .NET: Kompleksowy przewodnik po bezproblemowej manipulacji dokumentami"
 "url": "/pl/net/document-manipulation/aspose-pdf-net-insert-pages-between-numbers/"
 "weight": 1
 ---

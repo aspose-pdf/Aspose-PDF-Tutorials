@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak dodać znacznik graficzny, na przykład logo lub znak wodny, do stopki dokumentów PDF za pomocą Aspose.PDF dla platformy .NET dzięki temu kompleksowemu przewodnikowi."
-"title": "Dodaj pieczątkę obrazkową do stopki PDF za pomocą Aspose.PDF .NET&#58; Przewodnik krok po kroku"
+"title": "Dodaj pieczątkę obrazkową do stopki PDF za pomocą Aspose.PDF .NET: Przewodnik krok po kroku"
 "url": "/pl/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/"
 "weight": 1
 ---

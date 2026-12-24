@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 從 PDF 文件中有效地提取特定頁面。透過本逐步指南簡化您的文件工作流程。"
-"title": "使用 Aspose.PDF for Java 從 PDF 擷取特定頁面&#58;綜合指南"
+"title": "使用 Aspose.PDF for Java 從 PDF 擷取特定頁面:綜合指南"
 "url": "/zh-hant/java/document-manipulation/extract-specific-page-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Découvrez comment importer et exporter efficacement des signets dans des PDF avec Aspose.PDF pour .NET. Ce guide couvre la configuration, la mise en œuvre et les bonnes pratiques pour une gestion fluide des signets."
-"title": "Maîtrisez la gestion des signets PDF avec Aspose.PDF .NET &#58; Importation et exportation de signets XML"
+"title": "Maîtrisez la gestion des signets PDF avec Aspose.PDF .NET: Importation et exportation de signets XML"
 "url": "/fr/net/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-dot-net-import-export-xml/"
 "weight": 1
 ---

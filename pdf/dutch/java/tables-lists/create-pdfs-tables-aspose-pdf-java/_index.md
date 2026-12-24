@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u professionele PDF-documenten met tabellen in Java maakt met Aspose.PDF. Deze handleiding behandelt de installatie, configuratie en implementatie."
-"title": "PDF's met tabellen maken in Java met Aspose.PDF&#58; een uitgebreide handleiding"
+"title": "PDF's met tabellen maken in Java met Aspose.PDF: een uitgebreide handleiding"
 "url": "/nl/java/tables-lists/create-pdfs-tables-aspose-pdf-java/"
 "weight": 1
 ---

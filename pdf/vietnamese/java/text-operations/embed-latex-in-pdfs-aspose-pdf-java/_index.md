@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách tích hợp liền mạch các ký hiệu toán học phức tạp vào tài liệu PDF của bạn với Aspose.PDF for Java. Hướng dẫn này bao gồm cài đặt, nhúng tập lệnh LaTeX và tối ưu hóa hiệu suất PDF."
-"title": "Cách nhúng LaTeX vào PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn toàn diện dành cho nhà phát triển"
+"title": "Cách nhúng LaTeX vào PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện dành cho nhà phát triển"
 "url": "/vi/java/text-operations/embed-latex-in-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "透過逐步說明、最佳實踐和技術見解，了解如何使用 Aspose.PDF for .NET 對 PDF 文件進行數位簽章和驗證。"
-"title": "如何使用 Aspose.PDF for .NET&#58; 對 PDF 進行數位簽章綜合指南"
+"title": "如何使用 Aspose.PDF for .NET: 對 PDF 進行數位簽章綜合指南"
 "url": "/zh-hant/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/"
 "weight": 1
 ---

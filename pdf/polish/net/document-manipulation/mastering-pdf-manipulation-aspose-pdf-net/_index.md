@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak wydajnie pobierać i modyfikować liczbę stron PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Opanuj manipulację liczbą stron w PDF za pomocą Aspose.PDF dla .NET&#58; Kompletny przewodnik"
+"title": "Opanuj manipulację liczbą stron w PDF za pomocą Aspose.PDF dla .NET: Kompletny przewodnik"
 "url": "/pl/net/document-manipulation/mastering-pdf-manipulation-aspose-pdf-net/"
 "weight": 1
 ---

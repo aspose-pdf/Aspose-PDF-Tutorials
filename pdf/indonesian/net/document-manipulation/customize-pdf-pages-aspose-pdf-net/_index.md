@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Pelajari cara menyesuaikan halaman PDF menggunakan Aspose.PDF untuk .NET. Sesuaikan perataan, ukuran, rotasi, dan lainnya dalam proyek C# Anda."
-"title": "Kustomisasi Halaman PDF dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap untuk Manipulasi Dokumen"
+"title": "Kustomisasi Halaman PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap untuk Manipulasi Dokumen"
 "url": "/id/net/document-manipulation/customize-pdf-pages-aspose-pdf-net/"
 "weight": 1
 ---

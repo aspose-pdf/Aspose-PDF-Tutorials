@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": ".NET और C# के लिए Aspose.PDF का उपयोग करके पेशेवर PDF पुस्तिकाएँ बनाना सीखें। यह मार्गदर्शिका सेटअप, कार्यान्वयन और सर्वोत्तम अभ्यासों को कवर करती है।"
-"title": "C# में Aspose.PDF .NET के साथ PDF बुकलेट कैसे बनाएं&#58; चरण-दर-चरण मार्गदर्शिका"
+"title": "C# में Aspose.PDF .NET के साथ PDF बुकलेट कैसे बनाएं: चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/net/document-creation/create-pdf-booklets-aspose-pdf-net-csharp-guide/"
 "weight": 1
 ---

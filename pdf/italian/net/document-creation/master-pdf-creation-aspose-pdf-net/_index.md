@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Impara a creare documenti PDF complessi utilizzando Aspose.PDF per .NET. Questa guida illustra la creazione di tabelle nidificate, l'aggiunta di colonne ripetute e altro ancora."
-"title": "Padroneggia la creazione e la manipolazione di PDF con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Padroneggia la creazione e la manipolazione di PDF con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/document-creation/master-pdf-creation-aspose-pdf-net/"
 "weight": 1
 ---

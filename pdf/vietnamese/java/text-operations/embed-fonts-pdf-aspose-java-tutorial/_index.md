@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách nhúng phông chữ vào PDF bằng Aspose.PDF cho Java để đảm bảo giao diện nhất quán trên mọi nền tảng. Hướng dẫn này bao gồm thiết lập, kỹ thuật nhúng và ứng dụng thực tế."
-"title": "Cách nhúng phông chữ vào tệp PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách nhúng phông chữ vào tệp PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/text-operations/embed-fonts-pdf-aspose-java-tutorial/"
 "weight": 1
 ---

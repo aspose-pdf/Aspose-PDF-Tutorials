@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET を使用して、ユーザーと所有者のパスワードでPDFファイルを暗号化する方法を学びましょう。この詳細なステップバイステップガイドで、AES 256ビット暗号化でドキュメントを保護しましょう。"
-"title": "Aspose.PDF .NET を使用した PDF ファイルの暗号化&#58; セキュリティと権限に関する包括的なガイド"
+"title": "Aspose.PDF .NET を使用した PDF ファイルの暗号化: セキュリティと権限に関する包括的なガイド"
 "url": "/ja/net/security-permissions/encrypt-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

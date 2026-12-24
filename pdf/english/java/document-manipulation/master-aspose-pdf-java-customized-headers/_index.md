@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.PDF Java for Customized PDF Headers&#58; A Comprehensive Guide"
+title: "Mastering Aspose.PDF Java for Customized PDF Headers: A Comprehensive Guide"
 description: "Learn to add and customize headers in PDFs using Aspose.PDF with Java. This guide covers alignment, scaling, rotation, and more for professional document presentation."
 date: "2025-04-14"
 weight: 1

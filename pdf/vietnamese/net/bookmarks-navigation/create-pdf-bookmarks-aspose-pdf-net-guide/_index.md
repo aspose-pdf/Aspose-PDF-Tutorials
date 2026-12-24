@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách tạo và quản lý dấu trang trong PDF dễ dàng bằng Aspose.PDF cho .NET. Làm theo hướng dẫn từng bước này để điều hướng tài liệu nâng cao."
-"title": "Cách tạo dấu trang PDF bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách tạo dấu trang PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/bookmarks-navigation/create-pdf-bookmarks-aspose-pdf-net-guide/"
 "weight": 1
 ---

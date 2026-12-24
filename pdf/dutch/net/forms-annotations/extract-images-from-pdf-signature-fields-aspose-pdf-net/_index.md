@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u afbeeldingen die in PDF-handtekeningvelden zijn ingesloten, kunt extraheren met Aspose.PDF voor .NET. Volg deze uitgebreide handleiding om uw documentverwerking te stroomlijnen."
-"title": "Afbeeldingen uit PDF-handtekeningvelden extraheren met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Afbeeldingen uit PDF-handtekeningvelden extraheren met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/"
 "weight": 1
 ---

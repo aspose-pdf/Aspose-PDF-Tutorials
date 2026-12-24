@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF에서 텍스트를 효과적으로 추출하는 방법을 알아보세요. 열 처리, 글꼴 크기 조정, 성능 최적화 기법도 알아보세요."
-"title": "Aspose.PDF for Java를 활용한 PDF 텍스트 추출 마스터하기&#58; 기술 및 팁"
+"title": "Aspose.PDF for Java를 활용한 PDF 텍스트 추출 마스터하기: 기술 및 팁"
 "url": "/ko/java/text-operations/mastering-pdf-text-extraction-aspose-java/"
 "weight": 1
 ---

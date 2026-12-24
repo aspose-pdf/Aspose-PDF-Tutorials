@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 無縫合併 PDF 檔案。本逐步指南涵蓋設定、實施和實際應用。"
-"title": "使用 Aspose.PDF 在 .NET 中合併 PDF&#58;綜合指南"
+"title": "使用 Aspose.PDF 在 .NET 中合併 PDF:綜合指南"
 "url": "/zh-hant/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/"
 "weight": 1
 ---

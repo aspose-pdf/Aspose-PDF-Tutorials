@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u afbeeldingsheaders toevoegt aan uw PDF-documenten met Aspose.PDF voor .NET met deze uitgebreide stapsgewijze handleiding."
-"title": "Een afbeeldingsheader toevoegen aan PDF's met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Een afbeeldingsheader toevoegen aan PDF's met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/images-graphics/add-image-header-pdf-aspose-dotnet/"
 "weight": 1
 ---

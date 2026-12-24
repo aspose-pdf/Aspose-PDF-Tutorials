@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 주석을 효율적으로 로드, 액세스 및 조작하는 방법을 알아보세요. 문서 관리 시스템 개발에 적합한 도구입니다."
-"title": "Aspose.PDF .NET을 사용한 PDF 주석 마스터하기&#58; 종합 가이드"
+"title": "Aspose.PDF .NET을 사용한 PDF 주석 마스터하기: 종합 가이드"
 "url": "/ko/net/forms-annotations/aspose-pdf-net-mastering-annotations/"
 "weight": 1
 ---

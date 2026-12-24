@@ -1,5 +1,5 @@
 ---
-title: "Embed HTML in PDF Tables Using Aspose.PDF for .NET&#58; A Complete Guide"
+title: "Embed HTML in PDF Tables Using Aspose.PDF for .NET: A Complete Guide"
 description: "Learn how to seamlessly embed HTML into tables with Aspose.PDF for .NET. Create dynamic, rich-text formatted PDFs effortlessly."
 date: "2025-04-11"
 weight: 1

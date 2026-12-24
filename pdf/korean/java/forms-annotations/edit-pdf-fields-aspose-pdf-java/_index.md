@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF 양식 필드를 프로그래밍 방식으로 편집하고 관리하는 방법을 알아보세요. PDF 문서를 효율적으로 열고, 수정하고, 접근하는 방법을 익혀보세요."
-"title": "Aspose.PDF for Java를 사용하여 PDF 필드 편집하기&#58; 단계별 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF 필드 편집하기: 단계별 가이드"
 "url": "/ko/java/forms-annotations/edit-pdf-fields-aspose-pdf-java/"
 "weight": 1
 ---

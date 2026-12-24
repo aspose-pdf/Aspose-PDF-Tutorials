@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u paginanummers toevoegt met Aspose.PDF voor .NET met een stapsgewijze handleiding voor het implementeren van de FloatingBox-functie. Verbeter de navigatie en professionaliteit van uw document."
-"title": "Aspose.PDF .NET&#58; paginanummers toevoegen aan PDF's met behulp van FloatingBox"
+"title": "Aspose.PDF .NET: paginanummers toevoegen aan PDF's met behulp van FloatingBox"
 "url": "/nl/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aspose.PDF for .NET kullanarak PDF sayfalarını nasıl özelleştireceğinizi öğrenin. C# projelerinizde hizalamayı, boyutu, dönüşü ve daha fazlasını ayarlayın."
-"title": "Aspose.PDF for .NET ile PDF Sayfalarını Özelleştirin&#58; Belge İşleme İçin Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF for .NET ile PDF Sayfalarını Özelleştirin: Belge İşleme İçin Kapsamlı Bir Kılavuz"
 "url": "/tr/net/document-manipulation/customize-pdf-pages-aspose-pdf-net/"
 "weight": 1
 ---

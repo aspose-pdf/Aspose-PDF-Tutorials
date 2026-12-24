@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Lär dig hur du optimerar PDF-hantering i .NET med Aspose.PDF. Den här guiden behandlar insättning av sidor, hantering av strömmar och prestandaoptimeringstekniker för sömlös dokumenthantering."
-"title": "Effektiv PDF-hantering i .NET med Aspose.PDF&#5; Insert och Stream Pages"
+"title": "Effektiv PDF-hantering i .NET med Aspose.PDF: Insert och Stream Pages"
 "url": "/sv/net/performance-optimization/aspose-pdf-net-optimized-pdfs-insert-stream-pages/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara membuat dokumen PDF interaktif dengan kolom ComboBox menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan pemecahan masalah."
-"title": "Membuat Kolom ComboBox PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Pengembang"
+"title": "Membuat Kolom ComboBox PDF Menggunakan Aspose.PDF untuk .NET: Panduan Pengembang"
 "url": "/id/net/forms-annotations/create-pdf-combobox-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF Net için bir kod öğreticisi"
-"title": "PDF Açıklamalarında Ustalaşma&#58; Aspose.PDF .NET ile Serbest Metin"
+"title": "PDF Açıklamalarında Ustalaşma: Aspose.PDF .NET ile Serbest Metin"
 "url": "/tr/net/forms-annotations/aspose-pdf-net-free-text-annotations/"
 "weight": 1
 ---

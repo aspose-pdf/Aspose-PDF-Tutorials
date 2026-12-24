@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a importar y exportar marcadores en archivos PDF de forma eficiente con Aspose.PDF para .NET. Esta guía abarca la configuración, la implementación y las prácticas recomendadas para una gestión fluida de marcadores."
-"title": "Domine la gestión de marcadores PDF con Aspose.PDF .NET&#58; Importe y exporte marcadores XML"
+"title": "Domine la gestión de marcadores PDF con Aspose.PDF .NET: Importe y exporte marcadores XML"
 "url": "/es/net/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-dot-net-import-export-xml/"
 "weight": 1
 ---

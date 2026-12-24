@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "이 포괄적인 개발자 가이드를 통해 Aspose.PDF for .NET을 사용하여 PDF 문서에서 이미지를 손쉽게 추출하는 방법을 알아보세요. 지금 바로 문서 처리 워크플로를 개선하세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에서 이미지를 추출하는 방법&#58; 개발자 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에서 이미지를 추출하는 방법: 개발자 가이드"
 "url": "/ko/net/images-graphics/extract-images-from-pdf-aspose-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a extraer texto de páginas individuales de un PDF de forma eficiente con Aspose.PDF para Java. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Extraer texto de páginas PDF con Aspose.PDF Java&#58; una guía completa"
+"title": "Extraer texto de páginas PDF con Aspose.PDF Java: una guía completa"
 "url": "/es/java/text-operations/aspose-pdf-java-extract-text-from-pages/"
 "weight": 1
 ---

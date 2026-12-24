@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u lijstitems toevoegt aan bestaande PDF-formulieren met Aspose.PDF voor .NET, met stapsgewijze instructies en praktische voorbeelden. Stroomlijn uw documentworkflows vandaag nog."
-"title": "Lijstitems toevoegen aan PDF-formulieren met Aspose.PDF .NET&#58; een complete handleiding"
+"title": "Lijstitems toevoegen aan PDF-formulieren met Aspose.PDF .NET: een complete handleiding"
 "url": "/nl/net/forms-annotations/add-list-items-aspose-pdf-net/"
 "weight": 1
 ---

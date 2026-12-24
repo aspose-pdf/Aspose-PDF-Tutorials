@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Tìm hiểu cách phát hiện hiệu quả văn bản và hình ảnh trong tệp PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, kỹ thuật trích xuất và ứng dụng thực tế."
-"title": "Cách phát hiện văn bản và hình ảnh trong PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách phát hiện văn bản và hình ảnh trong PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/text-operations/detect-text-images-pdf-aspose-pdf-net/"
 "weight": 1
 ---

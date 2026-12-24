@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengekstrak teks secara efisien dari PDF multi-kolom di aplikasi .NET Anda dengan Aspose.PDF. Ikuti panduan lengkap ini untuk menyiapkan, menerapkan, dan mengoptimalkan ekstraksi teks kolom."
-"title": "Mengekstrak Teks dari Kolom PDF menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Mengekstrak Teks dari Kolom PDF menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/text-operations/pdf-column-text-extraction-aspose-dotnet/"
 "weight": 1
 ---

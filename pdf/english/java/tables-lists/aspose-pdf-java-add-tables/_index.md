@@ -1,5 +1,5 @@
 ---
-title: "Master Adding Tables to PDFs with Aspose.PDF Java&#58; A Comprehensive Guide"
+title: "Master Adding Tables to PDFs with Aspose.PDF Java: A Comprehensive Guide"
 description: "Learn how to seamlessly add and adjust tables in PDF documents using Aspose.PDF Java. Enhance your PDF manipulation skills efficiently."
 date: "2025-04-14"
 weight: 1

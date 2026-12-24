@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a desincrustar fuentes de sus archivos PDF con Aspose.PDF para .NET. Optimice el rendimiento de sus archivos PDF, reduzca el tamaño de los archivos y mejore los tiempos de carga con esta guía paso a paso."
-"title": "Desincrustar fuentes en archivos PDF con Aspose.PDF para .NET&#58; reducir el tamaño del archivo y mejorar el rendimiento"
+"title": "Desincrustar fuentes en archivos PDF con Aspose.PDF para .NET: reducir el tamaño del archivo y mejorar el rendimiento"
 "url": "/es/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/"
 "weight": 1
 ---

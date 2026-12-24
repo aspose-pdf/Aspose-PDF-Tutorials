@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.PDF for .NET&#58; Open and Search PDF Documents Efficiently"
+title: "Master Aspose.PDF for .NET: Open and Search PDF Documents Efficiently"
 description: "Learn how to use Aspose.PDF for .NET to open and search PDF documents. This guide covers setup, searching text in specific pages, and practical applications."
 date: "2025-04-11"
 weight: 1

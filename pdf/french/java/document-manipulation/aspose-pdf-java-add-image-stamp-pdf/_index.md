@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Apprenez à ajouter des tampons d'image à vos PDF avec Aspose.PDF pour Java. Ce guide couvre la configuration, la mise en œuvre et les applications pratiques avec des exemples de code."
-"title": "Aspose.PDF Java &#58; Ajouter un tampon d'image au PDF – Guide de manipulation de documents"
+"title": "Aspose.PDF Java: Ajouter un tampon d'image au PDF – Guide de manipulation de documents"
 "url": "/fr/java/document-manipulation/aspose-pdf-java-add-image-stamp-pdf/"
 "weight": 1
 ---

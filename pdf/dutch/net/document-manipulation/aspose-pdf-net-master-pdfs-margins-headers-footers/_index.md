@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Beheers de kunst van het instellen van paginamarges en het aanpassen van kop- en voetteksten in uw PDF's met Aspose.PDF voor .NET. Volg deze gedetailleerde handleiding om de consistentie van uw documentlay-out te verbeteren."
-"title": "Aspose.PDF .NET&#58; PDF-marges instellen en kopteksten/voetteksten aanpassen"
+"title": "Aspose.PDF .NET: PDF-marges instellen en kopteksten/voetteksten aanpassen"
 "url": "/nl/net/document-manipulation/aspose-pdf-net-master-pdfs-margins-headers-footers/"
 "weight": 1
 ---

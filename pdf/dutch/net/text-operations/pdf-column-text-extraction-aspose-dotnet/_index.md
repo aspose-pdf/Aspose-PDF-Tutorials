@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u efficiënt tekst uit PDF's met meerdere kolommen in uw .NET-toepassingen kunt extraheren met Aspose.PDF. Volg deze uitgebreide handleiding om de extractie van kolomtekst in te stellen, te implementeren en te optimaliseren."
-"title": "Tekst uit PDF-kolommen extraheren met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Tekst uit PDF-kolommen extraheren met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/text-operations/pdf-column-text-extraction-aspose-dotnet/"
 "weight": 1
 ---

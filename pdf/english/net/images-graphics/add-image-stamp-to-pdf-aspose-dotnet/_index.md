@@ -1,5 +1,5 @@
 ---
-title: "Add Image Stamps to PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "Add Image Stamps to PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to seamlessly add image stamps, such as logos, to every page of a PDF using Aspose.PDF for .NET. Enhance your documents with professional branding."
 date: "2025-04-12"
 weight: 1

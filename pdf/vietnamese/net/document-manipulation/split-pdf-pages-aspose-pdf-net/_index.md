@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách tách các trang cụ thể từ PDF thành các tệp riêng biệt bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm cách xử lý và thiết lập luồng."
-"title": "Cách chia nhỏ các trang PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách chia nhỏ các trang PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/document-manipulation/split-pdf-pages-aspose-pdf-net/"
 "weight": 1
 ---

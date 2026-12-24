@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách nén và tối ưu hóa hình ảnh trong tài liệu PDF bằng Aspose.PDF cho .NET, giảm kích thước tệp trong khi vẫn duy trì chất lượng. Lý tưởng cho các nhà phát triển và quản lý tài liệu."
-"title": "Tối ưu hóa hình ảnh PDF với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tối ưu hóa hình ảnh PDF với Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/images-graphics/optimize-pdf-images-aspose-pdf-dotnet/"
 "weight": 1
 ---

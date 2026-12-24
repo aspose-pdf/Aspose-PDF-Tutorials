@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF'yi kullanarak PDF belgelerine özel yazı tiplerini nasıl yerleştireceğinizi öğrenin ve platformlar arasında tutarlı tipografi sağlayın. Kod örnekleriyle bu adım adım kılavuzu izleyin."
-"title": "Java için Aspose.PDF Kullanarak PDF'lere Özel Yazı Tipleri Gömün&#58; Tam Bir Kılavuz"
+"title": "Java için Aspose.PDF Kullanarak PDF'lere Özel Yazı Tipleri Gömün: Tam Bir Kılavuz"
 "url": "/tr/java/text-operations/embed-custom-fonts-aspose-pdf-java/"
 "weight": 1
 ---

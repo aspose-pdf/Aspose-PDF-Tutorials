@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách cải thiện tài liệu PDF của bạn bằng cách thêm các đường nét đứt bằng Aspose.PDF cho .NET. Làm theo hướng dẫn từng bước này để có giao diện chuyên nghiệp, bóng bẩy."
-"title": "Cách tạo đường nét đứt trong PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách tạo đường nét đứt trong PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/images-graphics/create-dashed-lines-aspose-pdf-net/"
 "weight": 1
 ---

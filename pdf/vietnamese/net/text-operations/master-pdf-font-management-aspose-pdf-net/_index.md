@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thiết lập phông chữ mặc định trong PDF bằng Aspose.PDF cho .NET. Đảm bảo tính nhất quán giữa các tài liệu một cách dễ dàng."
-"title": "Quản lý phông chữ PDF chính xác&#58; Đặt phông chữ mặc định trong tài liệu bằng Aspose.PDF cho .NET"
+"title": "Quản lý phông chữ PDF chính xác: Đặt phông chữ mặc định trong tài liệu bằng Aspose.PDF cho .NET"
 "url": "/vi/net/text-operations/master-pdf-font-management-aspose-pdf-net/"
 "weight": 1
 ---

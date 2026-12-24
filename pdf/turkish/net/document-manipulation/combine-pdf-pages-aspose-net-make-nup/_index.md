@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET kullanarak PDF sayfalarını nasıl yeniden düzenleyeceğinizi öğrenin. Bu kılavuz, MakeNUp özelliğinin kurulumunu, kodlamasını ve pratik uygulamalarını kapsar."
-"title": "PDF Sayfalarını .NET'te Aspose.PDF&#58; ile Birleştirin MakeNUp Düzenlerine İlişkin Tam Bir Kılavuz"
+"title": "PDF Sayfalarını .NET'te Aspose.PDF: ile Birleştirin MakeNUp Düzenlerine İlişkin Tam Bir Kılavuz"
 "url": "/tr/net/document-manipulation/combine-pdf-pages-aspose-net-make-nup/"
 "weight": 1
 ---

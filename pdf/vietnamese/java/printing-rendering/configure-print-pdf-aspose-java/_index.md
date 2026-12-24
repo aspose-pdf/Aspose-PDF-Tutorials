@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách cấu hình và in tài liệu PDF dễ dàng với Aspose.PDF for Java. Hướng dẫn này bao gồm thiết lập môi trường của bạn, tạo đối tượng PdfViewer và in mà không cần can thiệp thủ công."
-"title": "Cách cấu hình và in PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách cấu hình và in PDF bằng Aspose.PDF cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/printing-rendering/configure-print-pdf-aspose-java/"
 "weight": 1
 ---

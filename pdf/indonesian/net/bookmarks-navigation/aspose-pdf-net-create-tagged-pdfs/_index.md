@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuat dokumen PDF bertag yang dapat diakses menggunakan Aspose.PDF untuk .NET. Tutorial ini mencakup pengaturan judul, penambahan tajuk, dan pembuatan blok teks untuk meningkatkan aksesibilitas dokumen."
-"title": "Membuat PDF Bertag yang Dapat Diakses dengan Aspose.PDF untuk .NET&#58; Menguasai Header dan Blok Teks"
+"title": "Membuat PDF Bertag yang Dapat Diakses dengan Aspose.PDF untuk .NET: Menguasai Header dan Blok Teks"
 "url": "/id/net/bookmarks-navigation/aspose-pdf-net-create-tagged-pdfs/"
 "weight": 1
 ---

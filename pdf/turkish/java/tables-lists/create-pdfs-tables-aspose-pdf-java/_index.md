@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF kullanarak Java'da tablolarla profesyonel PDF belgelerinin nasıl oluşturulacağını öğrenin. Bu kılavuz kurulum, yapılandırma ve uygulamayı kapsar."
-"title": "Aspose.PDF&#58; Kullanarak Java'da Tablolarla PDF Oluşturma Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF: Kullanarak Java'da Tablolarla PDF Oluşturma Kapsamlı Bir Kılavuz"
 "url": "/tr/java/tables-lists/create-pdfs-tables-aspose-pdf-java/"
 "weight": 1
 ---

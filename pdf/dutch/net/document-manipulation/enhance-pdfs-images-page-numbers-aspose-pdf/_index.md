@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u uw PDF-documenten kunt verbeteren door afbeeldingen en paginanummers toe te voegen met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding om professioneel ogende rapporten, nieuwsbrieven of zakelijke documenten te maken."
-"title": "Afbeeldingen en paginanummers toevoegen aan PDF's met Aspose.PDF voor .NET&#58; een complete handleiding"
+"title": "Afbeeldingen en paginanummers toevoegen aan PDF's met Aspose.PDF voor .NET: een complete handleiding"
 "url": "/nl/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/"
 "weight": 1
 ---

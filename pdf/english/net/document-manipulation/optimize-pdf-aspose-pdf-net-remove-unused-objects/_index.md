@@ -1,5 +1,5 @@
 ---
-title: "Efficient PDF Optimization&#58; Remove Unused Objects using Aspose.PDF for .NET"
+title: "Efficient PDF Optimization: Remove Unused Objects using Aspose.PDF for .NET"
 description: "Learn how to optimize PDFs by removing unused objects with Aspose.PDF for .NET, improving file size and performance."
 date: "2025-04-11"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a convertir archivos PDF a imágenes y a resaltar texto con Aspose.PDF para .NET. Esta guía explica la instalación, ejemplos de código y las prácticas recomendadas."
-"title": "Convertir y anotar archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Convertir y anotar archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/conversion-export/convert-annotate-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

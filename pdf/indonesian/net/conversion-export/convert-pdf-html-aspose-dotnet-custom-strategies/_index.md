@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara mengonversi PDF ke HTML dengan strategi khusus menggunakan Aspose.PDF untuk .NET. Pertahankan fidelitas tinggi, tangani gambar, font, dan CSS secara efektif."
-"title": "Panduan Lengkap&#58; Konversi PDF ke HTML Menggunakan Aspose.PDF .NET dengan Strategi Kustom"
+"title": "Panduan Lengkap: Konversi PDF ke HTML Menggunakan Aspose.PDF .NET dengan Strategi Kustom"
 "url": "/id/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master PDF Text Manipulation with Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Master PDF Text Manipulation with Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to add and style text in PDFs using Aspose.PDF for .NET. This guide covers setup, styling, hyperlinks, and practical applications."
 date: "2025-04-11"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aspose.PDF .NET kullanarak bir PDF'in belirli sayfalarından metni nasıl verimli bir şekilde çıkaracağınızı öğrenin. Kurulum, uygulama ve optimizasyon ipuçları için bu ayrıntılı kılavuzu izleyin."
-"title": "Aspose.PDF .NET&#58;i Kullanarak PDF'lerdeki Belirli Sayfalardan Metin Çıkarma Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF .NET:i Kullanarak PDF'lerdeki Belirli Sayfalardan Metin Çıkarma Kapsamlı Bir Kılavuz"
 "url": "/tr/net/text-operations/extract-text-aspose-pdf-net-specific-pages/"
 "weight": 1
 ---

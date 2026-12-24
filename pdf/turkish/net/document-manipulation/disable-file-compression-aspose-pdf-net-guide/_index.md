@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Bu kapsamlı kılavuzla Aspose.PDF for .NET kullanarak PDF'lerde dosya sıkıştırmayı nasıl devre dışı bırakacağınızı öğrenin. Belge işleme becerilerinizi bugün geliştirin."
-"title": "Aspose.PDF for .NET'te Dosya Sıkıştırma Nasıl Devre Dışı Bırakılır&#58; Adım Adım Kılavuz"
+"title": "Aspose.PDF for .NET'te Dosya Sıkıştırma Nasıl Devre Dışı Bırakılır: Adım Adım Kılavuz"
 "url": "/tr/net/document-manipulation/disable-file-compression-aspose-pdf-net-guide/"
 "weight": 1
 ---

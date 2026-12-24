@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Узнайте, как преобразовать файлы PDF в формат XML с помощью Aspose.PDF для .NET. Расширьте возможности интеграции и обработки данных."
-"title": "Конвертируйте PDF в XML с помощью Aspose.PDF для .NET&#58; пошаговое руководство"
+"title": "Конвертируйте PDF в XML с помощью Aspose.PDF для .NET: пошаговое руководство"
 "url": "/ru/net/conversion-export/convert-pdf-to-xml-aspose-pdf-net/"
 "weight": 1
 ---

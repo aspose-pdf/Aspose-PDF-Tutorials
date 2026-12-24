@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u aangepaste lettertypen in PDF-documenten kunt insluiten met Aspose.PDF voor Java, zodat u consistente typografie op alle platforms kunt garanderen. Volg deze stapsgewijze handleiding met codevoorbeelden."
-"title": "Aangepaste lettertypen in PDF's insluiten met Aspose.PDF voor Java&#58; een complete handleiding"
+"title": "Aangepaste lettertypen in PDF's insluiten met Aspose.PDF voor Java: een complete handleiding"
 "url": "/nl/java/text-operations/embed-custom-fonts-aspose-pdf-java/"
 "weight": 1
 ---

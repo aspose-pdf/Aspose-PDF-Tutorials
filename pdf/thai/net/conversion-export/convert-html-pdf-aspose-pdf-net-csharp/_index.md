@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "เรียนรู้วิธีแปลงเนื้อหา HTML เป็น PDF แบบมืออาชีพโดยใช้ Aspose.PDF สำหรับ .NET และ C# คู่มือนี้ครอบคลุมคำขอ HTTP ที่ผ่านการตรวจสอบ กระบวนการแปลง และการตั้งค่าข้อมูลประจำตัว"
-"title": "แปลง HTML เป็น PDF ใน C# โดยใช้ Aspose.PDF&#58; คู่มือฉบับสมบูรณ์"
+"title": "แปลง HTML เป็น PDF ใน C# โดยใช้ Aspose.PDF: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/"
 "weight": 1
 ---

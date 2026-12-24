@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Domine la gestión de anotaciones en PDF con Aspose.PDF para .NET. Aprenda a cargar, acceder y manipular anotaciones en PDF de forma eficiente."
-"title": "Manejo eficiente de anotaciones en PDF con Aspose.PDF .NET&#58; Guía para desarrolladores"
+"title": "Manejo eficiente de anotaciones en PDF con Aspose.PDF .NET: Guía para desarrolladores"
 "url": "/es/net/forms-annotations/master-aspose-pdf-dotnet-annotation-handling/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET'i kullanarak PDF belgelerinizin her sayfasına metin damgası altbilgileri eklemeyi adım adım kılavuzumuzla öğrenin. Belge işlemeyi verimli bir şekilde kolaylaştırın."
-"title": "Aspose.PDF for .NET Kullanarak PDF'lere Metin Damgası Alt Bilgisi Nasıl Eklenir&#58; Adım Adım Kılavuz"
+"title": "Aspose.PDF for .NET Kullanarak PDF'lere Metin Damgası Alt Bilgisi Nasıl Eklenir: Adım Adım Kılavuz"
 "url": "/tr/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/"
 "weight": 1
 ---

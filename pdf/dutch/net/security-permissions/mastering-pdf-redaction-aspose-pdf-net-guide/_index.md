@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u PDF's veilig kunt redigeren met Aspose.PDF .NET. Deze handleiding behandelt annotatie- en façadebenaderingen, zodat uw documenten aan de regels blijven voldoen."
-"title": "PDF-redactie onder de knie krijgen met Aspose.PDF .NET&#58; een uitgebreide handleiding voor veilig documentbeheer"
+"title": "PDF-redactie onder de knie krijgen met Aspose.PDF .NET: een uitgebreide handleiding voor veilig documentbeheer"
 "url": "/nl/net/security-permissions/mastering-pdf-redaction-aspose-pdf-net-guide/"
 "weight": 1
 ---

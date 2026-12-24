@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF kullanarak .NET uygulamalarınızdaki PDF'lerden belirli sayfaları nasıl verimli bir şekilde çıkaracağınızı öğrenin. Bu kılavuz kurulum, uygulama ve pratik kullanım durumlarını kapsar."
-"title": ".NET için Aspose.PDF Kullanarak Sayfaları Çıkarın&#58; Kapsamlı Bir Kılavuz"
+"title": ".NET için Aspose.PDF Kullanarak Sayfaları Çıkarın: Kapsamlı Bir Kılavuz"
 "url": "/tr/net/document-manipulation/extract-pages-aspose-pdf-net/"
 "weight": 1
 ---

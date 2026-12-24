@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách thêm các mục danh sách vào biểu mẫu PDF hiện có bằng Aspose.PDF cho .NET với hướng dẫn từng bước và ví dụ thực tế. Tối ưu hóa quy trình làm việc tài liệu của bạn ngay hôm nay."
-"title": "Thêm mục danh sách vào biểu mẫu PDF bằng Aspose.PDF .NET&#58; Hướng dẫn đầy đủ"
+"title": "Thêm mục danh sách vào biểu mẫu PDF bằng Aspose.PDF .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/forms-annotations/add-list-items-aspose-pdf-net/"
 "weight": 1
 ---

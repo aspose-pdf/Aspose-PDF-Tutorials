@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Leer hoe u dynamisch tekstvelden kunt toevoegen aan bestaande PDF-formulieren met Aspose.PDF voor .NET, waarmee u uw documentbeheer eenvoudig en nauwkeurig kunt verbeteren."
-"title": "Tekstvelden toevoegen aan PDF-formulieren met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Tekstvelden toevoegen aan PDF-formulieren met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/forms-annotations/add-textfields-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

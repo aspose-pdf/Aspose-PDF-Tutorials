@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF를 사용하여 Java에서 AES-256 암호화를 사용하여 PDF 문서를 보호하는 방법을 알아보세요. 이 종합 가이드를 따라 문서 보안을 강화하고 민감한 정보를 보호하세요."
-"title": "Aspose.PDF for Java를 사용하여 AES-256을 사용하여 PDF를 암호화하는 방법&#58; 단계별 가이드"
+"title": "Aspose.PDF for Java를 사용하여 AES-256을 사용하여 PDF를 암호화하는 방법: 단계별 가이드"
 "url": "/ko/java/security-permissions/encrypt-pdf-aes-256-aspose-java/"
 "weight": 1
 ---

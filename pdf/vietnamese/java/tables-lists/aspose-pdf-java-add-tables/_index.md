@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách thêm và điều chỉnh bảng trong tài liệu PDF một cách liền mạch bằng Aspose.PDF Java. Nâng cao kỹ năng thao tác PDF của bạn một cách hiệu quả."
-"title": "Làm chủ việc thêm bảng vào PDF bằng Aspose.PDF Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc thêm bảng vào PDF bằng Aspose.PDF Java: Hướng dẫn toàn diện"
 "url": "/vi/java/tables-lists/aspose-pdf-java-add-tables/"
 "weight": 1
 ---

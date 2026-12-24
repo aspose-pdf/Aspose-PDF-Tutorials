@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Découvrez comment optimiser vos fichiers PDF avec du contenu réutilisable grâce à Aspose.PDF pour .NET. Réduisez la taille de vos fichiers, améliorez les performances et simplifiez la gestion de vos documents."
-"title": "Optimiser les PDF avec Aspose.PDF .NET &#58; contenu réutilisable pour des performances améliorées"
+"title": "Optimiser les PDF avec Aspose.PDF .NET: contenu réutilisable pour des performances améliorées"
 "url": "/fr/net/performance-optimization/optimize-pdfs-aspose-pdf-net-reusable-content/"
 "weight": 1
 ---

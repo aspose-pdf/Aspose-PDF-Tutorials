@@ -1,5 +1,5 @@
 ---
-title: "Extract PDF Field Values Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "Extract PDF Field Values Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to extract field values from PDFs using Aspose.PDF for .NET in C#. This guide covers installation, implementation, and best practices."
 date: "2025-04-10"
 weight: 1

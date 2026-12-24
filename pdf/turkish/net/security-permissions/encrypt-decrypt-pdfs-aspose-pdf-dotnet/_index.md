@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak PDF belgelerini nasıl şifreleyeceğinizi ve şifresini nasıl çözeceğinizi öğrenin. RC4x128 şifrelemesiyle belge güvenliğini artırın."
-"title": "Aspose.PDF for .NET Kullanarak PDF'leri Şifreleyin ve Şifresini Çözün&#58; Belgelerinizi Kolayca Güvende Tutun"
+"title": "Aspose.PDF for .NET Kullanarak PDF'leri Şifreleyin ve Şifresini Çözün: Belgelerinizi Kolayca Güvende Tutun"
 "url": "/tr/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

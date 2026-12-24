@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Apprenez à extraire efficacement du texte de PDF avec Aspose.PDF pour Java. Découvrez des techniques de gestion des colonnes, d'ajustement de la taille des polices et d'optimisation des performances."
-"title": "Maîtriser l'extraction de texte PDF avec Aspose.PDF pour Java &#58; techniques et astuces"
+"title": "Maîtriser l'extraction de texte PDF avec Aspose.PDF pour Java: techniques et astuces"
 "url": "/fr/java/text-operations/mastering-pdf-text-extraction-aspose-java/"
 "weight": 1
 ---

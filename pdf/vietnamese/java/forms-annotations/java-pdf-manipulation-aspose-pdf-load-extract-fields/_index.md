@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách tải và trích xuất các trường từ PDF trong Java bằng Aspose.PDF. Làm chủ xử lý biểu mẫu, trích xuất dữ liệu và tự động hóa với hướng dẫn toàn diện này."
-"title": "Thao tác PDF Java&#58; Tải & Trích xuất các trường bằng Aspose.PDF cho Java"
+"title": "Thao tác PDF Java: Tải & Trích xuất các trường bằng Aspose.PDF cho Java"
 "url": "/vi/java/forms-annotations/java-pdf-manipulation-aspose-pdf-load-extract-fields/"
 "weight": 1
 ---

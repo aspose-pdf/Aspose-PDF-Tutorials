@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe je annotaties uit PDF's verwijdert met Aspose.PDF voor Java in deze uitgebreide handleiding. Perfect voor ontwikkelaars die werken aan documentautomatisering."
-"title": "PDF-annotaties verwijderen in Java met Aspose.PDF&#58; een stapsgewijze handleiding"
+"title": "PDF-annotaties verwijderen in Java met Aspose.PDF: een stapsgewijze handleiding"
 "url": "/nl/java/forms-annotations/deleting-annotations-pdf-java-aspose-pdf/"
 "weight": 1
 ---

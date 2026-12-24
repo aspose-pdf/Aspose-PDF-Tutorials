@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 有效管理 PDF 元資料。請按照此詳細指南無縫建立、修改和儲存元資料屬性。"
-"title": "使用 Aspose.PDF for Java 掌握 PDF 元資料管理&#58;綜合指南"
+"title": "使用 Aspose.PDF for Java 掌握 PDF 元資料管理:綜合指南"
 "url": "/zh-hant/java/metadata-document-info/master-pdf-metadata-management-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Erfahren Sie, wie Sie mit Aspose.PDF für .NET Standardschriftarten in PDFs festlegen. Sorgen Sie mühelos für Konsistenz in allen Dokumenten."
-"title": "Master PDF Font Management&#58; Legen Sie Standardschriftarten in Dokumenten mit Aspose.PDF für .NET fest"
+"title": "Master PDF Font Management: Legen Sie Standardschriftarten in Dokumenten mit Aspose.PDF für .NET fest"
 "url": "/de/net/text-operations/master-pdf-font-management-aspose-pdf-net/"
 "weight": 1
 ---

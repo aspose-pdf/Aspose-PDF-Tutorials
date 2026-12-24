@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Узнайте, как исключить нежелательные действия открытия файлов PDF с помощью Aspose.PDF для .NET. Это руководство содержит пошаговые инструкции и лучшие практики."
-"title": "Как удалить действия открытия PDF с помощью Aspose.PDF для .NET&#58; Полное руководство"
+"title": "Как удалить действия открытия PDF с помощью Aspose.PDF для .NET: Полное руководство"
 "url": "/ru/net/document-manipulation/remove-pdf-open-action-aspose-dotnet-guide/"
 "weight": 1
 ---

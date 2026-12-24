@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak tworzyć i dostosowywać dokumenty PDF z obramowaniami tekstowymi za pomocą Aspose.PDF dla platformy .NET. Ulepszy to Twoje raporty, faktury i broszury."
-"title": "Tworzenie plików PDF z obramowaniami tekstowymi przy użyciu Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Tworzenie plików PDF z obramowaniami tekstowymi przy użyciu Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/text-operations/pdf-creation-aspose-net-text-borders/"
 "weight": 1
 ---

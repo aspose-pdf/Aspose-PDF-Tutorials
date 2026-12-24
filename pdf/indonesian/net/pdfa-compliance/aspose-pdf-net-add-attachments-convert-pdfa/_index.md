@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tutorial kode untuk Aspose.PDF Net"
-"title": "Aspose.PDF .NET&#58; Tambahkan Lampiran & Konversi ke PDF/A"
+"title": "Aspose.PDF .NET: Tambahkan Lampiran & Konversi ke PDF/A"
 "url": "/id/net/pdfa-compliance/aspose-pdf-net-add-attachments-convert-pdfa/"
 "weight": 1
 ---

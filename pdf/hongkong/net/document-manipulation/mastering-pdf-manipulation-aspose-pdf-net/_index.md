@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 有效地擷取和修改 PDF 頁數。本指南涵蓋設定、實施和實際應用。"
-"title": "使用 Aspose.PDF for .NET&#58; 掌握 PDF 頁數操作完整指南"
+"title": "使用 Aspose.PDF for .NET: 掌握 PDF 頁數操作完整指南"
 "url": "/zh-hant/net/document-manipulation/mastering-pdf-manipulation-aspose-pdf-net/"
 "weight": 1
 ---

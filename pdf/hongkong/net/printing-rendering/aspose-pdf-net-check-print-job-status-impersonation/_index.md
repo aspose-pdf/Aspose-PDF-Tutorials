@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF .NET 檢查列印作業狀態並透過模擬執行安全列印。本指南涵蓋設定、實施和實際應用。"
-"title": "掌握 Aspose.PDF .NET&#58;檢查列印作業狀態並使用模擬進行安全列印"
+"title": "掌握 Aspose.PDF .NET:檢查列印作業狀態並使用模擬進行安全列印"
 "url": "/zh-hant/net/printing-rendering/aspose-pdf-net-check-print-job-status-impersonation/"
 "weight": 1
 ---

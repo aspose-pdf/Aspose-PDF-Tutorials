@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come gestire efficacemente le annotazioni PDF utilizzando Aspose.PDF per Java. Questa guida illustra come aprire, scorrere e manipolare le annotazioni PDF in modo fluido."
-"title": "Padroneggiare la gestione delle annotazioni PDF con Aspose.PDF Java&#58; una guida completa"
+"title": "Padroneggiare la gestione delle annotazioni PDF con Aspose.PDF Java: una guida completa"
 "url": "/it/java/forms-annotations/mastering-pdf-annotation-aspose-java/"
 "weight": 1
 ---

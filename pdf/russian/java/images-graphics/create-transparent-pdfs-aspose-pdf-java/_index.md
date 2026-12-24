@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Узнайте, как создавать и настраивать прозрачные элементы в PDF-файлах с помощью Aspose.PDF для Java, улучшая визуальную привлекательность и дизайн."
-"title": "Создание прозрачных PDF-файлов с помощью Aspose.PDF для Java&#58; Полное руководство"
+"title": "Создание прозрачных PDF-файлов с помощью Aspose.PDF для Java: Полное руководство"
 "url": "/ru/java/images-graphics/create-transparent-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

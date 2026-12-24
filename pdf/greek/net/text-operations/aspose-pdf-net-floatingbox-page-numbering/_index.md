@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Μάθετε πώς να προσθέτετε αριθμούς σελίδων χρησιμοποιώντας το Aspose.PDF για .NET με έναν αναλυτικό οδηγό για την εφαρμογή της λειτουργίας FloatingBox. Βελτιώστε την πλοήγηση στα έγγραφά σας και τον επαγγελματισμό σας."
-"title": "Aspose.PDF .NET&#58; Προσθήκη αριθμών σελίδων σε PDF χρησιμοποιώντας το FloatingBox"
+"title": "Aspose.PDF .NET: Προσθήκη αριθμών σελίδων σε PDF χρησιμοποιώντας το FloatingBox"
 "url": "/el/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/"
 "weight": 1
 ---

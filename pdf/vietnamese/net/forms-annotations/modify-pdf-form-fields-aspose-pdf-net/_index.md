@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách sửa đổi các trường biểu mẫu PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm cài đặt, ví dụ mã và ứng dụng thực tế."
-"title": "Sửa đổi các trường biểu mẫu PDF với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Sửa đổi các trường biểu mẫu PDF với Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/forms-annotations/modify-pdf-form-fields-aspose-pdf-net/"
 "weight": 1
 ---

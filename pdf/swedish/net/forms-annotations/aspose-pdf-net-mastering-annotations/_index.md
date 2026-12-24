@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Lär dig hur du effektivt laddar, öppnar och manipulerar PDF-anteckningar med Aspose.PDF för .NET. Perfekt för utvecklare som arbetar med dokumenthanteringssystem."
-"title": "Bemästra PDF-anteckningar med Aspose.PDF .NET &#5; En omfattande guide"
+"title": "Bemästra PDF-anteckningar med Aspose.PDF .NET: En omfattande guide"
 "url": "/sv/net/forms-annotations/aspose-pdf-net-mastering-annotations/"
 "weight": 1
 ---

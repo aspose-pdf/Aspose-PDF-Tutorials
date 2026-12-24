@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách chèn các trang trống vào tài liệu PDF dễ dàng bằng Aspose.PDF cho .NET. Thực hiện theo hướng dẫn từng bước này để nâng cao kỹ năng thao tác tài liệu của bạn."
-"title": "Chèn một trang trống vào PDF bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Chèn một trang trống vào PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/document-manipulation/aspose-pdf-net-insert-empty-page/"
 "weight": 1
 ---

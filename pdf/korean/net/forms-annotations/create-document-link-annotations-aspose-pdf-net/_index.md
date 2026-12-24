@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 문서 링크 주석을 만드는 방법을 알아보세요. PDF 파일의 탐색 기능과 사용자 경험을 향상시켜 줍니다. 단계별 가이드를 따라 해 보세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에 문서 링크 주석 만들기&#58; 완벽한 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에 문서 링크 주석 만들기: 완벽한 가이드"
 "url": "/ko/net/forms-annotations/create-document-link-annotations-aspose-pdf-net/"
 "weight": 1
 ---

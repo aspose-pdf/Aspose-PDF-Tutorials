@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u programmatisch PDF's kunt beheren in .NET met Aspose.PDF. Deze handleiding behandelt het laden van documenten, het openen van formuliervelden en het doorlopen van opties."
-"title": "Word een expert in PDF-manipulatie in .NET met Aspose.PDF&#58; een uitgebreide handleiding"
+"title": "Word een expert in PDF-manipulatie in .NET met Aspose.PDF: een uitgebreide handleiding"
 "url": "/nl/net/document-manipulation/aspose-pdf-net-tutorial/"
 "weight": 1
 ---

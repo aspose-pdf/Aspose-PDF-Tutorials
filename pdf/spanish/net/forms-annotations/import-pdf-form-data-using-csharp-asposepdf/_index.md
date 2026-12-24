@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a importar datos eficientemente a formularios PDF usando C# con Aspose.PDF para .NET. Optimice sus flujos de trabajo y mejore la gestión de datos."
-"title": "Cómo importar datos de formularios PDF con C# y Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo importar datos de formularios PDF con C# y Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/"
 "weight": 1
 ---

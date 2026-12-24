@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menyederhanakan kustomisasi bidang PDF menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup teknik pengaturan, pengeditan, dan dekorasi."
-"title": "Meningkatkan Bidang PDF dengan Facades Aspose.PDF di .NET&#58; Panduan Langkah demi Langkah"
+"title": "Meningkatkan Bidang PDF dengan Facades Aspose.PDF di .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/forms-annotations/aspose-pdf-facades-net-guide/"
 "weight": 1
 ---

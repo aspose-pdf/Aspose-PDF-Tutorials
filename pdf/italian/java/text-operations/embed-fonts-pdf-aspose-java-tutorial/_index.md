@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come incorporare i font nei PDF con Aspose.PDF per Java per garantire un aspetto coerente su tutte le piattaforme. Questo tutorial illustra la configurazione, le tecniche di incorporamento e le applicazioni pratiche."
-"title": "Come incorporare i font nei file PDF utilizzando Aspose.PDF per Java&#58; una guida completa"
+"title": "Come incorporare i font nei file PDF utilizzando Aspose.PDF per Java: una guida completa"
 "url": "/it/java/text-operations/embed-fonts-pdf-aspose-java-tutorial/"
 "weight": 1
 ---

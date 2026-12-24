@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Impara ad aggiungere ed estrarre campi di moduli PDF utilizzando Aspose.PDF per .NET. Questa guida fornisce istruzioni dettagliate con esempi di codice, best practice e suggerimenti per le prestazioni."
-"title": "Come aggiungere ed estrarre campi di moduli PDF utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Come aggiungere ed estrarre campi di moduli PDF utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come utilizzare Aspose.PDF per .NET per convalidare ed elaborare documenti PDF accessibili secondo lo standard PDF/UA-1. Migliora l'usabilità dei documenti digitali con questa guida completa."
-"title": "Master Aspose.PDF .NET per PDF accessibili&#58; convalida ed elaborazione di documenti PDF/UA-1"
+"title": "Master Aspose.PDF .NET per PDF accessibili: convalida ed elaborazione di documenti PDF/UA-1"
 "url": "/it/net/advanced-features/mastering-aspose-pdf-net-accessible-pdfs/"
 "weight": 1
 ---

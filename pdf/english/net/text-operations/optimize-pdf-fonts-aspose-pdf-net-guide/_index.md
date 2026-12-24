@@ -1,5 +1,5 @@
 ---
-title: "Optimize PDF Fonts with Aspose.PDF .NET&#58; A Complete Guide for Text Operations"
+title: "Optimize PDF Fonts with Aspose.PDF .NET: A Complete Guide for Text Operations"
 description: "Learn how to optimize PDF fonts using Aspose.PDF .NET, streamline your documents by removing unused fonts and replacing them with Arial Bold."
 date: "2025-04-11"
 weight: 1

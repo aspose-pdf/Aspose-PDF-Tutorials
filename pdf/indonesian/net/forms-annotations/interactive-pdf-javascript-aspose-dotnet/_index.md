@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menambahkan tautan JavaScript interaktif ke PDF menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Meningkatkan Interaktivitas PDF&#58; Menambahkan Tautan JavaScript Menggunakan Aspose.PDF untuk .NET di C#"
+"title": "Meningkatkan Interaktivitas PDF: Menambahkan Tautan JavaScript Menggunakan Aspose.PDF untuk .NET di C#"
 "url": "/id/net/forms-annotations/interactive-pdf-javascript-aspose-dotnet/"
 "weight": 1
 ---

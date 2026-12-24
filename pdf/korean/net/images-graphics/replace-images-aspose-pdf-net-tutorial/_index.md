@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 문서의 이미지를 효율적으로 바꾸는 방법을 알아보세요. 이 종합 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF의 이미지를 바꾸는 방법&#58; 완벽한 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF의 이미지를 바꾸는 방법: 완벽한 가이드"
 "url": "/ko/net/images-graphics/replace-images-aspose-pdf-net-tutorial/"
 "weight": 1
 ---

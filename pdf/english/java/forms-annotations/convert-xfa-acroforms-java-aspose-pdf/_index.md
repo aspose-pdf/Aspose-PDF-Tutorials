@@ -1,5 +1,5 @@
 ---
-title: "Convert XFA to AcroForms in Java using Aspose.PDF&#58; A Comprehensive Guide"
+title: "Convert XFA to AcroForms in Java using Aspose.PDF: A Comprehensive Guide"
 description: "Learn how to convert XFA forms into AcroForms seamlessly with Aspose.PDF for Java. This guide covers setup, implementation, and optimization."
 date: "2025-04-14"
 weight: 1

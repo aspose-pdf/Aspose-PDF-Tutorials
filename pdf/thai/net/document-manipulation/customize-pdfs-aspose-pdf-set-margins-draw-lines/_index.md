@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "เรียนรู้วิธีปรับแต่ง PDF โดยใช้ Aspose.PDF สำหรับ .NET โดยการตั้งค่าระยะขอบหน้าและการวาดเส้น เหมาะสำหรับนักพัฒนาที่ต้องการปรับปรุงการจัดรูปแบบเอกสาร"
-"title": "วิธีปรับแต่ง PDF ด้วย Aspose.PDF สำหรับ .NET&#58; ตั้งค่าระยะขอบหน้าและวาดเส้น"
+"title": "วิธีปรับแต่ง PDF ด้วย Aspose.PDF สำหรับ .NET: ตั้งค่าระยะขอบหน้าและวาดเส้น"
 "url": "/th/net/document-manipulation/customize-pdfs-aspose-pdf-set-margins-draw-lines/"
 "weight": 1
 ---

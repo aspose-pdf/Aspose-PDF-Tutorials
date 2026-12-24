@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách tự động thêm số trang vào tài liệu PDF của bạn bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm thiết lập, triển khai và tùy chỉnh."
-"title": "Cách thêm số trang vào PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách thêm số trang vào PDF bằng Aspose.PDF cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/document-manipulation/add-page-numbers-aspose-pdf-java/"
 "weight": 1
 ---

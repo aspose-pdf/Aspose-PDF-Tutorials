@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u pagina-eigenschappen uit een PDF-document kunt extraheren met Aspose.PDF voor Java. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "PDF-pagina-eigenschappen extraheren met Aspose.PDF voor Java&#58; een complete handleiding"
+"title": "PDF-pagina-eigenschappen extraheren met Aspose.PDF voor Java: een complete handleiding"
 "url": "/nl/java/metadata-document-info/extract-pdf-page-properties-aspose-pdf-java/"
 "weight": 1
 ---

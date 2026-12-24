@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF kullanarak PDF'lerinize resim damgaları eklemeyi öğrenin. Bu kılavuz, kod örnekleriyle kurulumu, uygulamayı ve pratik uygulamaları kapsar."
-"title": "Aspose.PDF Java&#58; PDF'ye Resim Damgası Ekle - Belge İşleme Kılavuzu"
+"title": "Aspose.PDF Java: PDF'ye Resim Damgası Ekle - Belge İşleme Kılavuzu"
 "url": "/tr/java/document-manipulation/aspose-pdf-java-add-image-stamp-pdf/"
 "weight": 1
 ---

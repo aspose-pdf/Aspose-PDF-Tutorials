@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF .NET を使用して PDF を安全に編集する方法を学びましょう。このガイドでは、アノテーションベースとファサードベースのアプローチを取り上げ、ドキュメントのコンプライアンス維持を実現します。"
-"title": "Aspose.PDF .NET による PDF 編集のマスター&#58; 安全なドキュメント処理のための総合ガイド"
+"title": "Aspose.PDF .NET による PDF 編集のマスター: 安全なドキュメント処理のための総合ガイド"
 "url": "/ja/net/security-permissions/mastering-pdf-redaction-aspose-pdf-net-guide/"
 "weight": 1
 ---

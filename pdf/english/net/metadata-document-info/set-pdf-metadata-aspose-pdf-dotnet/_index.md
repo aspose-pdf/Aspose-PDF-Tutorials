@@ -1,5 +1,5 @@
 ---
-title: "Set PDF Document Metadata Using Aspose.PDF for .NET&#58; A Developer's Guide"
+title: "Set PDF Document Metadata Using Aspose.PDF for .NET: A Developer's Guide"
 description: "Learn how to efficiently set metadata like author, title, and keywords in PDFs using Aspose.PDF for .NET. Simplify your document management workflow with this comprehensive guide."
 date: "2025-04-13"
 weight: 1

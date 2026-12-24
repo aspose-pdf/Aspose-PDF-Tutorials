@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Узнайте, как эффективно импортировать данные в формы PDF с помощью C# с Aspose.PDF для .NET. Оптимизируйте свои рабочие процессы и улучшите управление данными."
-"title": "Как импортировать данные формы PDF с помощью C# и Aspose.PDF для .NET&#58; Полное руководство"
+"title": "Как импортировать данные формы PDF с помощью C# и Aspose.PDF для .NET: Полное руководство"
 "url": "/ru/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 透過自訂表單欄位外觀和字型來增強您的 PDF 表單。按照我們的指南建立專業文件。"
-"title": "如何使用 Aspose.PDF for .NET&#58; 自訂 PDF 表單欄位逐步指南"
+"title": "如何使用 Aspose.PDF for .NET: 自訂 PDF 表單欄位逐步指南"
 "url": "/zh-hant/net/forms-annotations/customize-pdf-form-fields-aspose-dotnet/"
 "weight": 1
 ---

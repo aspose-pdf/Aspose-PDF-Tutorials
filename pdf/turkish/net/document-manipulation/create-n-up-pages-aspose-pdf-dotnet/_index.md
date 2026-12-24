@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET ile tek sayfalardan çok sayfalı (N-Up) PDF belgelerinin nasıl oluşturulacağını öğrenin. Belge işleme iş akışlarınızı verimli bir şekilde kolaylaştırın."
-"title": "Aspose.PDF&#58; Kullanarak .NET'te N-Up Sayfaları Oluşturun Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF: Kullanarak .NET'te N-Up Sayfaları Oluşturun Kapsamlı Bir Kılavuz"
 "url": "/tr/net/document-manipulation/create-n-up-pages-aspose-pdf-dotnet/"
 "weight": 1
 ---

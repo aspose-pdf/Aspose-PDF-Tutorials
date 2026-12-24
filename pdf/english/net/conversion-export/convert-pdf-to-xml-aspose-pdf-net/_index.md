@@ -1,5 +1,5 @@
 ---
-title: "Convert PDF to XML Using Aspose.PDF for .NET&#58; Step-by-Step Guide"
+title: "Convert PDF to XML Using Aspose.PDF for .NET: Step-by-Step Guide"
 description: "Learn how to convert PDF files to XML format with Aspose.PDF for .NET. Enhance data integration and processing capabilities."
 date: "2025-04-13"
 weight: 1

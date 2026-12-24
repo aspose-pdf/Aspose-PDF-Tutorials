@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "了解如何使用 Aspose.PDF for .NET 有效偵測 PDF 檔案中的文字和影像。本指南涵蓋設定、提取技術和實際應用。"
-"title": "如何使用 Aspose.PDF for .NET&#58; 檢測 PDF 中的文字和圖像綜合指南"
+"title": "如何使用 Aspose.PDF for .NET: 檢測 PDF 中的文字和圖像綜合指南"
 "url": "/zh-hant/net/text-operations/detect-text-images-pdf-aspose-pdf-net/"
 "weight": 1
 ---

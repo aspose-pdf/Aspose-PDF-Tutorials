@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak spłaszczać adnotacje w plikach PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik zawiera instrukcje krok po kroku i najlepsze praktyki, aby zapewnić czystą, profesjonalną dystrybucję dokumentów."
-"title": "Spłaszczanie adnotacji PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Spłaszczanie adnotacji PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/forms-annotations/aspose-pdf-net-flatten-annotations/"
 "weight": 1
 ---

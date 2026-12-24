@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách chỉnh sửa và lưu biểu mẫu PDF bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm tải, sửa đổi trường và lưu thay đổi hiệu quả."
-"title": "Làm chủ việc chỉnh sửa biểu mẫu PDF với Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc chỉnh sửa biểu mẫu PDF với Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/forms-annotations/tutorial-mastering-pdf-form-editing-aspose-pdf-java/"
 "weight": 1
 ---

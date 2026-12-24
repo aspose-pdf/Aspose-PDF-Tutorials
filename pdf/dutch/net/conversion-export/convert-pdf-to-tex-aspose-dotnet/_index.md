@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u complexe PDF-documenten kunt converteren naar een bewerkbaar TeX-formaat met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, conversiestappen en prestatie-optimalisatie."
-"title": "PDF naar TeX converteren met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "PDF naar TeX converteren met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/conversion-export/convert-pdf-to-tex-aspose-dotnet/"
 "weight": 1
 ---

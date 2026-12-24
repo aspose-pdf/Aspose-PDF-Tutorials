@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 有效率地將 Excel 工作表轉換為 PDF 表。本指南提供了逐步說明和重要提示。"
-"title": "使用 Aspose.PDF for .NET&#58; 將 Excel 轉換為 PDF 表逐步指南"
+"title": "使用 Aspose.PDF for .NET: 將 Excel 轉換為 PDF 表逐步指南"
 "url": "/zh-hant/net/conversion-export/convert-excel-to-pdf-aspose-dotnet/"
 "weight": 1
 ---

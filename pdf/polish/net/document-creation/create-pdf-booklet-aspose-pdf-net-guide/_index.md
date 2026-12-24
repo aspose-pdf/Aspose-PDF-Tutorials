@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak zautomatyzować tworzenie broszur PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje wskazówki dotyczące konfiguracji, implementacji i optymalizacji."
-"title": "Utwórz broszurę PDF za pomocą Aspose.PDF .NET&#58; Uproszczony przewodnik krok po kroku"
+"title": "Utwórz broszurę PDF za pomocą Aspose.PDF .NET: Uproszczony przewodnik krok po kroku"
 "url": "/pl/net/document-creation/create-pdf-booklet-aspose-pdf-net-guide/"
 "weight": 1
 ---

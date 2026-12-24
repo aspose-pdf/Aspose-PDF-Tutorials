@@ -1,5 +1,5 @@
 ---
-title: "How to Append Multiple PDF Files Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "How to Append Multiple PDF Files Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently append multiple PDF files into a single document using Aspose.PDF for .NET, with detailed steps and code examples."
 date: "2025-04-12"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "C# dilinde Aspose.PDF for .NET kullanarak korumalı PDF dosyalarının kilidini açmayı ve şifresini çözmeyi öğrenin. Bu kılavuz kurulum, şifre çözme adımları ve en iyi uygulamaları kapsar."
-"title": "Aspose.PDF for .NET ile PDF Dosyalarının Kilidini Açın ve Şifresini Çözün&#58; Tam Bir Kılavuz"
+"title": "Aspose.PDF for .NET ile PDF Dosyalarının Kilidini Açın ve Şifresini Çözün: Tam Bir Kılavuz"
 "url": "/tr/net/security-permissions/unlock-decrypt-pdf-files-aspose-pdf-net/"
 "weight": 1
 ---

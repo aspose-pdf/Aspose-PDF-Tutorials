@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Apprenez à définir les polices par défaut dans vos PDF avec Aspose.PDF pour .NET. Assurez la cohérence de vos documents en toute simplicité."
-"title": "Maîtriser la gestion des polices PDF &#58; définir les polices par défaut dans les documents avec Aspose.PDF pour .NET"
+"title": "Maîtriser la gestion des polices PDF: définir les polices par défaut dans les documents avec Aspose.PDF pour .NET"
 "url": "/fr/net/text-operations/master-pdf-font-management-aspose-pdf-net/"
 "weight": 1
 ---

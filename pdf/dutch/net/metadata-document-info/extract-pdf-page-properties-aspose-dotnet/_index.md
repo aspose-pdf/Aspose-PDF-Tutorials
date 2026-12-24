@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u pagina-eigenschappen zoals afmetingen en doosmaten uit PDF's kunt extraheren met Aspose.PDF voor .NET. Verbeter uw documentverwerkingsworkflows met deze uitgebreide handleiding."
-"title": "Hoe u PDF-pagina-eigenschappen kunt extraheren met Aspose.PDF .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u PDF-pagina-eigenschappen kunt extraheren met Aspose.PDF .NET: een stapsgewijze handleiding"
 "url": "/nl/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengekstrak lampiran dari PDF dengan mudah menggunakan Aspose.PDF untuk .NET. Panduan lengkap ini mencakup pengaturan, penerapan kode, dan aplikasi praktis."
-"title": "Cara Mengekstrak Lampiran PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengekstrak Lampiran PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/attachments-embedded-files/extract-pdf-attachments-aspose-pdf-dotnet/"
 "weight": 1
 ---

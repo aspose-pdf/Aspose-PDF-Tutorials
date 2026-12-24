@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengekstrak anotasi dari file PDF secara efisien menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan praktik terbaik."
-"title": "Ekstrak Anotasi PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Pengembang"
+"title": "Ekstrak Anotasi PDF Menggunakan Aspose.PDF untuk .NET: Panduan Pengembang"
 "url": "/id/net/forms-annotations/extract-annotations-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

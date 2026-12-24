@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Tìm hiểu cách thay thế văn bản hiệu quả trong các tệp PDF bằng Aspose.PDF cho .NET. Hợp lý hóa quy trình làm việc tài liệu của bạn với hướng dẫn toàn diện này."
-"title": "Thay thế văn bản PDF hiệu quả trong .NET bằng Aspose.PDF&#58; Hướng dẫn từng bước"
+"title": "Thay thế văn bản PDF hiệu quả trong .NET bằng Aspose.PDF: Hướng dẫn từng bước"
 "url": "/vi/net/text-operations/net-pdf-text-replacement-aspose-pdf-guide/"
 "weight": 1
 ---

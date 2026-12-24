@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak optymalizować pliki PDF z zawartością nadającą się do ponownego użycia za pomocą Aspose.PDF dla .NET. Zmniejsz rozmiar pliku, popraw wydajność i usprawnij zarządzanie dokumentami."
-"title": "Optymalizacja plików PDF przy użyciu Aspose.PDF .NET&#58; Wielokrotnego użytku treści w celu zwiększenia wydajności"
+"title": "Optymalizacja plików PDF przy użyciu Aspose.PDF .NET: Wielokrotnego użytku treści w celu zwiększenia wydajności"
 "url": "/pl/net/performance-optimization/optimize-pdfs-aspose-pdf-net-reusable-content/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come concatenare senza problemi più file PDF utilizzando Aspose.PDF per .NET. Questa guida illustra la configurazione, la concatenazione e la gestione dei file danneggiati."
-"title": "Padroneggiare la concatenazione PDF con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Padroneggiare la concatenazione PDF con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/document-manipulation/mastering-pdf-concatenation-aspose-net-guide/"
 "weight": 1
 ---

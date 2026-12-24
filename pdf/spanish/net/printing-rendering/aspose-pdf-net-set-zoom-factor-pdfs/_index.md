@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a configurar un factor de zoom personalizado en documentos PDF con Aspose.PDF para .NET. Esta guía explica la instalación, los pasos de implementación y sus aplicaciones prácticas."
-"title": "Configurar un factor de zoom personalizado en archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Configurar un factor de zoom personalizado en archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/printing-rendering/aspose-pdf-net-set-zoom-factor-pdfs/"
 "weight": 1
 ---

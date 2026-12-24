@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF Net için bir kod öğreticisi"
-"title": "Aspose.PDF .NET&#58; Ekler Ekleyin ve PDF/A'ya Dönüştürün"
+"title": "Aspose.PDF .NET: Ekler Ekleyin ve PDF/A'ya Dönüştürün"
 "url": "/tr/net/pdfa-compliance/aspose-pdf-net-add-attachments-convert-pdfa/"
 "weight": 1
 ---

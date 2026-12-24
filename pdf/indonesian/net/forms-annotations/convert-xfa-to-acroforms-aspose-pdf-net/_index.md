@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara mengonversi formulir XFA dinamis ke AcroForms standar menggunakan Aspose.PDF untuk .NET. Panduan langkah demi langkah ini mencakup penyiapan, proses konversi, dan kiat pemecahan masalah."
-"title": "Konversi Formulir XFA ke AcroForms Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Konversi Formulir XFA ke AcroForms Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/forms-annotations/convert-xfa-to-acroforms-aspose-pdf-net/"
 "weight": 1
 ---

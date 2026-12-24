@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak podzielić strony PDF na osobne pliki za pomocą Aspose.PDF dla .NET. Ten kompleksowy przewodnik obejmuje wskazówki dotyczące konfiguracji, implementacji i optymalizacji."
-"title": "Podziel strony PDF na osobne pliki za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Podziel strony PDF na osobne pliki za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/document-manipulation/aspose-pdf-split-pdf-pages-net/"
 "weight": 1
 ---

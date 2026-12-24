@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET kullanarak PDF sayfalarını etkili bir şekilde düzenlemeyi öğrenin. Bu kılavuz, Adobe Acrobat olmadan döndürme, yakınlaştırma ve köken ayarlama konularını kapsar."
-"title": ".NET için Aspose.PDF ile Verimli PDF Sayfa Düzenlemesi&#58; Bir Geliştiricinin Kılavuzu"
+"title": ".NET için Aspose.PDF ile Verimli PDF Sayfa Düzenlemesi: Bir Geliştiricinin Kılavuzu"
 "url": "/tr/net/document-manipulation/manipulate-pdf-pages-aspose-dot-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak zautomatyzować ekstrakcję i zarządzanie zakładkami PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, odczytywanie szczegółów zakładek i praktyczne zastosowania."
-"title": "Zarządzaj zakładkami PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Zarządzaj zakładkami PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-dotnet/"
 "weight": 1
 ---

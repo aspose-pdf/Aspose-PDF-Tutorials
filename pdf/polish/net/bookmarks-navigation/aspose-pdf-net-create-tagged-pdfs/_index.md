@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak tworzyć dostępne, oznaczone dokumenty PDF przy użyciu Aspose.PDF dla .NET. Ten samouczek obejmuje ustawianie tytułów, dodawanie nagłówków i tworzenie bloków tekstowych w celu zwiększenia dostępności dokumentu."
-"title": "Tworzenie dostępnych, oznaczonych plików PDF za pomocą Aspose.PDF dla platformy .NET&nbsp; Opanowanie nagłówków i bloków tekstowych"
+"title": "Tworzenie dostępnych, oznaczonych plików PDF za pomocą Aspose.PDF dla platformy .NET  Opanowanie nagłówków i bloków tekstowych"
 "url": "/pl/net/bookmarks-navigation/aspose-pdf-net-create-tagged-pdfs/"
 "weight": 1
 ---

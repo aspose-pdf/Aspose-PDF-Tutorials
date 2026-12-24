@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Kód oktatóanyag az Aspose.PDF Nethez"
-"title": "PDF jegyzetek elsajátítása&#52; Szabad szöveg az Aspose.PDF .NET segítségével"
+"title": "PDF jegyzetek elsajátítása: Szabad szöveg az Aspose.PDF .NET segítségével"
 "url": "/hu/net/forms-annotations/aspose-pdf-net-free-text-annotations/"
 "weight": 1
 ---

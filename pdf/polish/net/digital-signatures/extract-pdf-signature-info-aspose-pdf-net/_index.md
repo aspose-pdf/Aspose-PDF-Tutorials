@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak wyodrębnić informacje o podpisie cyfrowym z plików PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik krok po kroku obejmuje instalację, implementację i praktyczne zastosowania."
-"title": "Jak wyodrębnić informacje o podpisie PDF za pomocą Aspose.PDF .NET&#58; Przewodnik krok po kroku"
+"title": "Jak wyodrębnić informacje o podpisie PDF za pomocą Aspose.PDF .NET: Przewodnik krok po kroku"
 "url": "/pl/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Научитесь управлять метаданными PDF с помощью Aspose.PDF для .NET. В этом руководстве рассматривается эффективное добавление, изменение и удаление метаданных XMP."
-"title": "Мастер манипуляции метаданными XMP с помощью Aspose.PDF для .NET&#58; Полное руководство"
+"title": "Мастер манипуляции метаданными XMP с помощью Aspose.PDF для .NET: Полное руководство"
 "url": "/ru/net/metadata-document-info/master-xmp-metadata-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

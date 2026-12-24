@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u complexe LaTeX-scripts kunt omzetten in PDF-documenten met Aspose.PDF voor .NET, inclusief tips voor installatie, implementatie en optimalisatie."
-"title": "LaTeX renderen in PDF's met Aspose.PDF .NET&#58; een stapsgewijze handleiding"
+"title": "LaTeX renderen in PDF's met Aspose.PDF .NET: een stapsgewijze handleiding"
 "url": "/nl/net/images-graphics/render-latex-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengekstrak informasi tanda tangan digital dari PDF menggunakan Aspose.PDF untuk .NET. Panduan langkah demi langkah ini mencakup instalasi, implementasi, dan aplikasi praktis."
-"title": "Cara Mengekstrak Informasi Tanda Tangan PDF Menggunakan Aspose.PDF .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengekstrak Informasi Tanda Tangan PDF Menggunakan Aspose.PDF .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/"
 "weight": 1
 ---

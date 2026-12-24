@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak dodawać i dostosowywać różne nagłówki na każdej stronie dokumentu PDF za pomocą Aspose.PDF dla .NET, korzystając z tego szczegółowego samouczka języka C#."
-"title": "Jak dodać różne nagłówki w pliku PDF za pomocą Aspose.PDF dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak dodać różne nagłówki w pliku PDF za pomocą Aspose.PDF dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/document-manipulation/add-different-headers-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET kullanarak PDF'lerdeki yer imlerini nasıl etkili bir şekilde içe ve dışa aktaracağınızı öğrenin. Bu kılavuz, sorunsuz yer imi yönetimi için kurulumu, uygulamayı ve en iyi uygulamaları kapsar."
-"title": "Aspose.PDF .NET&#58; ile PDF Yer İşareti Yönetiminde Ustalaşın XML Yer İşaretlerini İçe ve Dışa Aktarın"
+"title": "Aspose.PDF .NET: ile PDF Yer İşareti Yönetiminde Ustalaşın XML Yer İşaretlerini İçe ve Dışa Aktarın"
 "url": "/tr/net/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-dot-net-import-export-xml/"
 "weight": 1
 ---

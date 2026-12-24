@@ -1,5 +1,5 @@
 ---
-title: "Create N-Up PDFs Efficiently Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "Create N-Up PDFs Efficiently Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to combine multiple PDF files into one with Aspose.PDF for .NET's N-Up feature. Follow this comprehensive guide to streamline your document processing."
 date: "2025-04-12"
 weight: 1

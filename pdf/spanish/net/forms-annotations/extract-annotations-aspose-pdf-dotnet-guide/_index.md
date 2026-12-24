@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a extraer anotaciones de archivos PDF de forma eficiente con Aspose.PDF para .NET. Esta guía abarca la configuración, la implementación y las prácticas recomendadas."
-"title": "Extraer anotaciones de PDF con Aspose.PDF para .NET&#58; Guía para desarrolladores"
+"title": "Extraer anotaciones de PDF con Aspose.PDF para .NET: Guía para desarrolladores"
 "url": "/es/net/forms-annotations/extract-annotations-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

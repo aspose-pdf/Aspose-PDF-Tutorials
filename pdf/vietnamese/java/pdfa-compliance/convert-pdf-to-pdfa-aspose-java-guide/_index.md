@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách chuyển đổi PDF chuẩn sang định dạng PDF/A tuân thủ chuẩn bằng Aspose.PDF cho Java, đảm bảo khả năng truy cập và tuân thủ lâu dài."
-"title": "Cách chuyển đổi PDF sang PDF/A bằng Aspose.PDF cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách chuyển đổi PDF sang PDF/A bằng Aspose.PDF cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/"
 "weight": 1
 ---

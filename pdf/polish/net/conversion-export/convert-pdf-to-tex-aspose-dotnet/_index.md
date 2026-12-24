@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak konwertować złożone dokumenty PDF do edytowalnego formatu TeX za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje instalację, kroki konwersji i optymalizację wydajności."
-"title": "Konwersja PDF do TeX za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Konwersja PDF do TeX za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/conversion-export/convert-pdf-to-tex-aspose-dotnet/"
 "weight": 1
 ---

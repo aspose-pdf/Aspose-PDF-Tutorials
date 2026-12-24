@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách trích xuất và quản lý các tệp nhúng trong tài liệu PDF bằng Aspose.PDF cho .NET. Làm theo hướng dẫn từng bước này để triển khai liền mạch."
-"title": "Trích xuất các tệp nhúng từ PDF bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất các tệp nhúng từ PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/attachments-embedded-files/extract-embedded-files-aspose-pdf-net/"
 "weight": 1
 ---

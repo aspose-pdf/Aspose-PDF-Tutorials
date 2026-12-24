@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 將 JavaScript 無縫整合到您的 PDF 中。透過這個詳細的教學增強表單提交和使用者互動。"
-"title": "使用 Aspose.PDF for Java 掌握 PDF 中的 JavaScript 整合&#58;綜合指南"
+"title": "使用 Aspose.PDF for Java 掌握 PDF 中的 JavaScript 整合:綜合指南"
 "url": "/zh-hant/java/forms-annotations/master-javascript-integration-aspose-pdf-java/"
 "weight": 1
 ---

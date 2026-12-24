@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET kullanarak PDF belgelerinizde yer imi sayfalarının nasıl oluşturulacağını öğrenin. Adım adım kodlama örnekleriyle gezinmeyi ve kullanılabilirliği geliştirin."
-"title": "Aspose.PDF for .NET Kullanarak PDF'lerde Yer İmi Sayfaları Nasıl Oluşturulur&#58; Adım Adım Kılavuz"
+"title": "Aspose.PDF for .NET Kullanarak PDF'lerde Yer İmi Sayfaları Nasıl Oluşturulur: Adım Adım Kılavuz"
 "url": "/tr/net/bookmarks-navigation/create-pdf-bookmarks-aspose-net/"
 "weight": 1
 ---

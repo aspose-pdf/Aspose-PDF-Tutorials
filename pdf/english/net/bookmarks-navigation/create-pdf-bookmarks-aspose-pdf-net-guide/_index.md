@@ -1,5 +1,5 @@
 ---
-title: "How to Create PDF Bookmarks Using Aspose.PDF .NET&#58; A Comprehensive Guide"
+title: "How to Create PDF Bookmarks Using Aspose.PDF .NET: A Comprehensive Guide"
 description: "Learn how to create and manage bookmarks in PDFs with ease using Aspose.PDF for .NET. Follow this step-by-step guide for enhanced document navigation."
 date: "2025-04-12"
 weight: 1

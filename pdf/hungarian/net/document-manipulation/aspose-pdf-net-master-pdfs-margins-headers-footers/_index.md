@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Sajátítsd el az oldalmargók beállításának és a fejlécek/láblécek testreszabásának művészetét PDF-fájljaidban az Aspose.PDF for .NET segítségével. Kövesd ezt a részletes útmutatót a dokumentum elrendezésének egységességének javításához."
-"title": "Aspose.PDF .NET&#58; PDF margók beállítása és fejlécek/láblécek testreszabása"
+"title": "Aspose.PDF .NET: PDF margók beállítása és fejlécek/láblécek testreszabása"
 "url": "/hu/net/document-manipulation/aspose-pdf-net-master-pdfs-margins-headers-footers/"
 "weight": 1
 ---

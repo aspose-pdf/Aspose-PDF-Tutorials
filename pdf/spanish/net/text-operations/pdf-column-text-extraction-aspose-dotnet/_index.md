@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a extraer texto de archivos PDF de varias columnas de forma eficiente en sus aplicaciones .NET con Aspose.PDF. Siga esta guía completa para configurar, implementar y optimizar la extracción de texto de columnas."
-"title": "Cómo extraer texto de columnas PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo extraer texto de columnas PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/text-operations/pdf-column-text-extraction-aspose-dotnet/"
 "weight": 1
 ---

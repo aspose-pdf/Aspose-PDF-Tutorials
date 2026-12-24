@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u beveiligde PDF-bestanden kunt ontgrendelen en decoderen met Aspose.PDF voor .NET in C#. Deze handleiding behandelt de installatie, decoderingsstappen en aanbevolen procedures."
-"title": "PDF-bestanden ontgrendelen en decoderen met Aspose.PDF voor .NET&#58; een complete handleiding"
+"title": "PDF-bestanden ontgrendelen en decoderen met Aspose.PDF voor .NET: een complete handleiding"
 "url": "/nl/net/security-permissions/unlock-decrypt-pdf-files-aspose-pdf-net/"
 "weight": 1
 ---

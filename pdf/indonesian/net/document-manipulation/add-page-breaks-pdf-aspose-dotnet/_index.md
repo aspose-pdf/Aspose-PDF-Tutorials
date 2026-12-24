@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Pelajari cara menambahkan pemisah halaman dalam dokumen PDF menggunakan Aspose.PDF untuk .NET. Ikuti panduan langkah demi langkah kami tentang penginstalan, penyiapan, dan penerapan."
-"title": "Menambahkan Hentian Halaman dalam PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Menambahkan Hentian Halaman dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/"
 "weight": 1
 ---

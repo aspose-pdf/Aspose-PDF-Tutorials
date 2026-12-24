@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách thao tác hiệu quả các biểu mẫu XFA bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm cách tải, chỉnh sửa và lưu PDF dễ dàng."
-"title": "Làm chủ thao tác biểu mẫu XFA với Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ thao tác biểu mẫu XFA với Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/forms-annotations/aspose-pdf-net-xfa-form-manipulation/"
 "weight": 1
 ---

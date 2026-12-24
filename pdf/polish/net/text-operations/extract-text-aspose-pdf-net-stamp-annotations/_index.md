@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak wydajnie wyodrębniać tekst z adnotacji stempli w dokumentach PDF przy użyciu Aspose.PDF dla .NET. Ten samouczek obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Wyodrębnij tekst z adnotacji stempla za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik dla programistów C#"
+"title": "Wyodrębnij tekst z adnotacji stempla za pomocą Aspose.PDF .NET: Kompleksowy przewodnik dla programistów C#"
 "url": "/pl/net/text-operations/extract-text-aspose-pdf-net-stamp-annotations/"
 "weight": 1
 ---

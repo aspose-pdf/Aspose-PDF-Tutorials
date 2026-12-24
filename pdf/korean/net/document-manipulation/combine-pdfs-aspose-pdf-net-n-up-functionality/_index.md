@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 N-Up 기능을 활용하여 여러 PDF 파일을 효율적으로 병합하는 방법을 알아보세요. 문서 조작을 간소화하려는 개발자에게 이상적입니다."
-"title": ".NET용 Aspose.PDF 마스터하기&#58; N-Up 기능을 사용하여 PDF를 원활하게 결합하세요"
+"title": ".NET용 Aspose.PDF 마스터하기: N-Up 기능을 사용하여 PDF를 원활하게 결합하세요"
 "url": "/ko/net/document-manipulation/combine-pdfs-aspose-pdf-net-n-up-functionality/"
 "weight": 1
 ---

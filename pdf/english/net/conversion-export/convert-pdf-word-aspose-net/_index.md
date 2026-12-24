@@ -1,5 +1,5 @@
 ---
-title: "Convert PDF to Word Using Aspose.PDF .NET&#58; A Comprehensive Guide"
+title: "Convert PDF to Word Using Aspose.PDF .NET: A Comprehensive Guide"
 description: "Learn how to seamlessly convert PDF files to DOC and DOCX formats using Aspose.PDF for .NET. Master advanced conversion techniques with our step-by-step guide."
 date: "2025-04-10"
 weight: 1

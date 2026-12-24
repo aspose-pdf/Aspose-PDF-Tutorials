@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Узнайте, как преобразовывать сложные скрипты LaTeX в документы PDF с помощью Aspose.PDF для .NET, включая советы по настройке, внедрению и оптимизации."
-"title": "Визуализация LaTeX в PDF-файлах с помощью Aspose.PDF .NET&#58; Пошаговое руководство"
+"title": "Визуализация LaTeX в PDF-файлах с помощью Aspose.PDF .NET: Пошаговое руководство"
 "url": "/ru/net/images-graphics/render-latex-aspose-pdf-net-guide/"
 "weight": 1
 ---

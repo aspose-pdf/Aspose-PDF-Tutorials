@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come esportare in modo efficiente i dati dei moduli PDF in XML strutturato utilizzando Aspose.PDF per .NET, una potente libreria progettata per la manipolazione dei PDF."
-"title": "Esportare dati PDF in XML con Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Esportare dati PDF in XML con Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/conversion-export/export-pdf-data-to-xml-aspose-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 中的擁有者密碼有效地解密受密碼保護的 PDF 檔案。請按照本逐步指南解鎖對文件的完全存取權。"
-"title": "使用 Aspose.PDF for Java 的所有者密碼解密 PDF 檔案&#58;完整指南"
+"title": "使用 Aspose.PDF for Java 的所有者密碼解密 PDF 檔案:完整指南"
 "url": "/zh-hant/java/security-permissions/decrypt-pdf-aspose-pdf-java-owner-password/"
 "weight": 1
 ---

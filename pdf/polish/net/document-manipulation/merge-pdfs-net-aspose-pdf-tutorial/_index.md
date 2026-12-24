@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak bezproblemowo scalać pliki PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik krok po kroku obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Łączenie plików PDF w .NET przy użyciu Aspose.PDF&#58; Kompleksowy przewodnik"
+"title": "Łączenie plików PDF w .NET przy użyciu Aspose.PDF: Kompleksowy przewodnik"
 "url": "/pl/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách nhập và xuất dấu trang hiệu quả trong PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất để quản lý dấu trang liền mạch."
-"title": "Quản lý dấu trang PDF chuyên nghiệp với Aspose.PDF .NET&#58; Nhập và xuất dấu trang XML"
+"title": "Quản lý dấu trang PDF chuyên nghiệp với Aspose.PDF .NET: Nhập và xuất dấu trang XML"
 "url": "/vi/net/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-dot-net-import-export-xml/"
 "weight": 1
 ---

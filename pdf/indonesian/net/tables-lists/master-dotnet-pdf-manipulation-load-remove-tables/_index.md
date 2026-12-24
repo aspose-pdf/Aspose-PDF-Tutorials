@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tutorial kode untuk Aspose.PDF Net"
-"title": "Master .NET PDF Manipulation&#58; Muat & Hapus Tabel"
+"title": "Master .NET PDF Manipulation: Muat & Hapus Tabel"
 "url": "/id/net/tables-lists/master-dotnet-pdf-manipulation-load-remove-tables/"
 "weight": 1
 ---

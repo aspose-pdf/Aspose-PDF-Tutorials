@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a extraer texto de las anotaciones de sellos en documentos PDF de forma eficiente con Aspose.PDF para .NET. Este tutorial abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Extraer texto de anotaciones de sellos con Aspose.PDF .NET&#58; una guía completa para desarrolladores de C#"
+"title": "Extraer texto de anotaciones de sellos con Aspose.PDF .NET: una guía completa para desarrolladores de C#"
 "url": "/es/net/text-operations/extract-text-aspose-pdf-net-stamp-annotations/"
 "weight": 1
 ---

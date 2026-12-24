@@ -1,5 +1,5 @@
 ---
-title: "Convert XML to PDF in C# Using Aspose.PDF&#58; A Comprehensive Guide for .NET Developers"
+title: "Convert XML to PDF in C# Using Aspose.PDF: A Comprehensive Guide for .NET Developers"
 description: "Learn how to efficiently convert XML files into professional PDFs using Aspose.PDF and C#. Follow this step-by-step guide tailored for .NET developers."
 date: "2025-04-10"
 weight: 1

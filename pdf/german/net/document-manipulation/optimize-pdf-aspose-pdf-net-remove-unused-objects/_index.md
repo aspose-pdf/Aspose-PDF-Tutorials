@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Erfahren Sie, wie Sie PDFs optimieren, indem Sie mit Aspose.PDF für .NET nicht verwendete Objekte entfernen und so Dateigröße und Leistung verbessern."
-"title": "Effiziente PDF-Optimierung&#58; Entfernen nicht verwendeter Objekte mit Aspose.PDF für .NET"
+"title": "Effiziente PDF-Optimierung: Entfernen nicht verwendeter Objekte mit Aspose.PDF für .NET"
 "url": "/de/net/document-manipulation/optimize-pdf-aspose-pdf-net-remove-unused-objects/"
 "weight": 1
 ---

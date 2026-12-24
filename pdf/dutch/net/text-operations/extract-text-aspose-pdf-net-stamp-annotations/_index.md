@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u efficiënt tekst uit stempelannotaties in PDF-documenten kunt extraheren met Aspose.PDF voor .NET. Deze tutorial behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Tekst uit stempelannotaties extraheren met Aspose.PDF .NET&#58; een uitgebreide handleiding voor C#-ontwikkelaars"
+"title": "Tekst uit stempelannotaties extraheren met Aspose.PDF .NET: een uitgebreide handleiding voor C#-ontwikkelaars"
 "url": "/nl/net/text-operations/extract-text-aspose-pdf-net-stamp-annotations/"
 "weight": 1
 ---

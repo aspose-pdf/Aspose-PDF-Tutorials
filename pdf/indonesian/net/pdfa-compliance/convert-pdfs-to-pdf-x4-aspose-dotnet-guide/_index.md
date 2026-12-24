@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara mengonversi dokumen PDF standar ke format PDF/X-4 yang tangguh menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan pemecahan masalah."
-"title": "Cara Mengonversi PDF ke PDF/X-4 Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengonversi PDF ke PDF/X-4 Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/"
 "weight": 1
 ---

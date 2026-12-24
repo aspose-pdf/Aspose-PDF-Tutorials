@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Узнайте, как устанавливать шрифты по умолчанию в PDF-файлах с помощью Aspose.PDF для .NET. Обеспечьте единообразие в документах без усилий."
-"title": "Master PDF Font Management&#58; Установка шрифтов по умолчанию в документах с помощью Aspose.PDF для .NET"
+"title": "Master PDF Font Management: Установка шрифтов по умолчанию в документах с помощью Aspose.PDF для .NET"
 "url": "/ru/net/text-operations/master-pdf-font-management-aspose-pdf-net/"
 "weight": 1
 ---

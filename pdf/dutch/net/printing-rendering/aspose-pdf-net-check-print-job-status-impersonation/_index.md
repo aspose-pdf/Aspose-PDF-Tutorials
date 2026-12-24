@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u Aspose.PDF .NET kunt gebruiken om de status van afdruktaken te controleren en veilig af te drukken met imitatie. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Master Aspose.PDF .NET&#58; Controleer de status van de afdruktaak en gebruik imitatie voor veilig afdrukken"
+"title": "Master Aspose.PDF .NET: Controleer de status van de afdruktaak en gebruik imitatie voor veilig afdrukken"
 "url": "/nl/net/printing-rendering/aspose-pdf-net-check-print-job-status-impersonation/"
 "weight": 1
 ---

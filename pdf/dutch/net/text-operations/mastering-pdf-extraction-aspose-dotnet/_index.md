@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Leer hoe u efficiënt tekst en afbeeldingen uit PDF's kunt extraheren met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding om uw documentverwerkingsworkflows te verbeteren."
-"title": "Leer PDF-extractietechnieken met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Leer PDF-extractietechnieken met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/text-operations/mastering-pdf-extraction-aspose-dotnet/"
 "weight": 1
 ---

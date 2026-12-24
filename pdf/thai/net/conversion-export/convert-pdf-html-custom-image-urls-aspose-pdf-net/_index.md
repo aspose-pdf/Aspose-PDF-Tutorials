@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "เรียนรู้วิธีการแปลงเอกสาร PDF เป็นรูปแบบ HTML โดยใช้ Aspose.PDF สำหรับ .NET รวมถึงการปรับแต่ง URL ของรูปภาพและการใช้กลยุทธ์การประหยัดทรัพยากรที่เหมาะสม"
-"title": "แปลง PDF เป็น HTML ด้วย URL รูปภาพที่กำหนดเองโดยใช้ Aspose.PDF .NET&#58; คู่มือที่ครอบคลุม"
+"title": "แปลง PDF เป็น HTML ด้วย URL รูปภาพที่กำหนดเองโดยใช้ Aspose.PDF .NET: คู่มือที่ครอบคลุม"
 "url": "/th/net/conversion-export/convert-pdf-html-custom-image-urls-aspose-pdf-net/"
 "weight": 1
 ---

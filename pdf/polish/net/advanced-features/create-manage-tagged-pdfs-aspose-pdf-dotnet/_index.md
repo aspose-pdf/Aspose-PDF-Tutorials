@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak tworzyć dostępne, oznaczone dokumenty PDF przy użyciu Aspose.PDF w środowisku .NET. Popraw dostępność dokumentów i indeksowanie ich w wyszukiwarkach, korzystając z tego kompleksowego przewodnika."
-"title": "Twórz i zarządzaj plikami PDF z tagami za pomocą Aspose.PDF dla platformy .NET&#58; Zwiększ dostępność i SEO"
+"title": "Twórz i zarządzaj plikami PDF z tagami za pomocą Aspose.PDF dla platformy .NET: Zwiększ dostępność i SEO"
 "url": "/pl/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

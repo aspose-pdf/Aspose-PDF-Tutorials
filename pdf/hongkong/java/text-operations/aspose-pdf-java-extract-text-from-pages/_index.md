@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 從 PDF 的各個頁面有效提取文字。本指南涵蓋設定、實施和實際應用。"
-"title": "使用 Aspose.PDF Java 從 PDF 頁面中提取文字&#58;綜合指南"
+"title": "使用 Aspose.PDF Java 從 PDF 頁面中提取文字:綜合指南"
 "url": "/zh-hant/java/text-operations/aspose-pdf-java-extract-text-from-pages/"
 "weight": 1
 ---

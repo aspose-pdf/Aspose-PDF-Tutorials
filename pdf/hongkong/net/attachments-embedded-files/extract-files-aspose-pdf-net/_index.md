@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 從 PDF 組合中有效地提取嵌入文件，從而簡化您的工作流程並節省時間。"
-"title": "使用 Aspose.PDF for .NET 從 PDF 套件中提取文件&#58;完整指南"
+"title": "使用 Aspose.PDF for .NET 從 PDF 套件中提取文件:完整指南"
 "url": "/zh-hant/net/attachments-embedded-files/extract-files-aspose-pdf-net/"
 "weight": 1
 ---

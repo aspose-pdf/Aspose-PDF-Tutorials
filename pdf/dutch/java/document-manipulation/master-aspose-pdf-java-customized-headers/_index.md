@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe je kopteksten in PDF's kunt toevoegen en aanpassen met Aspose.PDF met Java. Deze handleiding behandelt uitlijning, schaling, rotatie en meer voor professionele documentpresentatie."
-"title": "Aspose.PDF Java onder de knie krijgen voor aangepaste PDF-headers&#58; een uitgebreide handleiding"
+"title": "Aspose.PDF Java onder de knie krijgen voor aangepaste PDF-headers: een uitgebreide handleiding"
 "url": "/nl/java/document-manipulation/master-aspose-pdf-java-customized-headers/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menambahkan anotasi hyperlink dan hyperlink teks bebas dalam PDF menggunakan Aspose.PDF for .NET. Sempurnakan dokumen Anda dengan tautan yang dapat diklik."
-"title": "Cara Menambahkan Hyperlink dalam PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menambahkan Hyperlink dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/"
 "weight": 1
 ---

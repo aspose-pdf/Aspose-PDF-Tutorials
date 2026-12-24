@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menangani penggantian font dengan mudah dalam dokumen PDF dengan Aspose.PDF untuk .NET. Tutorial ini menyediakan panduan langkah demi langkah tentang cara menyiapkan dan menerapkan solusi yang efektif."
-"title": "Master Font Substitution dalam PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Master Font Substitution dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/text-operations/mastering-font-substitution-aspose-pdf-net/"
 "weight": 1
 ---

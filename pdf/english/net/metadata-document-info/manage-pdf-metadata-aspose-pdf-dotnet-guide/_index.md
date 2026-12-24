@@ -1,5 +1,5 @@
 ---
-title: "Manage PDF Metadata with Aspose.PDF for .NET&#58; A Comprehensive Developer's Guide"
+title: "Manage PDF Metadata with Aspose.PDF for .NET: A Comprehensive Developer's Guide"
 description: "Learn how to automate and streamline PDF metadata management using Aspose.PDF for .NET. This guide covers setup, implementation, and best practices."
 date: "2025-04-11"
 weight: 1

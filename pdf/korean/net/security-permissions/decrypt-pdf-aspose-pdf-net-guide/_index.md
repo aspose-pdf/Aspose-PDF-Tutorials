@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF를 사용하여 .NET 애플리케이션에서 PDF 파일을 복호화하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF를 해독하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF를 해독하는 방법: 완벽한 가이드"
 "url": "/ko/net/security-permissions/decrypt-pdf-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak używać Aspose.PDF .NET do sprawdzania statusu zadania drukowania i wykonywania bezpiecznego drukowania z podszywaniem się. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Master Aspose.PDF .NET&#58; Sprawdź status zadania drukowania i użyj personifikacji w celu bezpiecznego drukowania"
+"title": "Master Aspose.PDF .NET: Sprawdź status zadania drukowania i użyj personifikacji w celu bezpiecznego drukowania"
 "url": "/pl/net/printing-rendering/aspose-pdf-net-check-print-job-status-impersonation/"
 "weight": 1
 ---

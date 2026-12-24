@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u toegankelijke, gestructureerde PDF-documenten maakt met Aspose.PDF voor .NET. Verbeter de toegankelijkheid en vindbaarheid van uw PDF's met deze uitgebreide handleiding voor ontwikkelaars."
-"title": "Gestructureerde PDF's onder de knie krijgen met Aspose.PDF voor .NET&#58; een handleiding voor ontwikkelaars over toegankelijkheid en SEO"
+"title": "Gestructureerde PDF's onder de knie krijgen met Aspose.PDF voor .NET: een handleiding voor ontwikkelaars over toegankelijkheid en SEO"
 "url": "/nl/net/tables-lists/aspose-pdf-net-create-structured-pdfs/"
 "weight": 1
 ---

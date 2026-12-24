@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 將 Markdown 文件轉換為 PDF。請按照本逐步指南將無縫文件轉換整合到您的應用程式中。"
-"title": "使用 Aspose.PDF 在 .NET 中將 Markdown 轉換為 PDF&#58;綜合指南"
+"title": "使用 Aspose.PDF 在 .NET 中將 Markdown 轉換為 PDF:綜合指南"
 "url": "/zh-hant/net/conversion-export/convert-markdown-pdf-aspose-net-tutorial/"
 "weight": 1
 ---

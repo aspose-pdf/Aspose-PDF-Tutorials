@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF의 페이지 여백을 설정하고 머리글/바닥글을 사용자 지정하는 방법을 익혀 보세요. 이 자세한 가이드를 따라 문서 레이아웃의 일관성을 향상해 보세요."
-"title": "Aspose.PDF .NET&#58; PDF 여백 설정 및 머리글/바닥글 사용자 정의"
+"title": "Aspose.PDF .NET: PDF 여백 설정 및 머리글/바닥글 사용자 정의"
 "url": "/ko/net/document-manipulation/aspose-pdf-net-master-pdfs-margins-headers-footers/"
 "weight": 1
 ---

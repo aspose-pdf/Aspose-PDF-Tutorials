@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a aplanar anotaciones en archivos PDF con Aspose.PDF para .NET. Esta guía proporciona instrucciones paso a paso y buenas prácticas para garantizar una distribución de documentos limpia y profesional."
-"title": "Aplanar anotaciones PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Aplanar anotaciones PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/forms-annotations/aspose-pdf-net-flatten-annotations/"
 "weight": 1
 ---

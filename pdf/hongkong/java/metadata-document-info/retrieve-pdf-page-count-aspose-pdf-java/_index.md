@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 有效地檢索 PDF 文件的頁數。本指南涵蓋設定、實施和實際應用。"
-"title": "如何使用 Aspose.PDF Java&#58; 擷取 PDF 頁數逐步指南"
+"title": "如何使用 Aspose.PDF Java: 擷取 PDF 頁數逐步指南"
 "url": "/zh-hant/java/metadata-document-info/retrieve-pdf-page-count-aspose-pdf-java/"
 "weight": 1
 ---

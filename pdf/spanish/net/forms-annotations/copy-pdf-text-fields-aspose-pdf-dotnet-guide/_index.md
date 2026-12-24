@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a copiar campos de texto entre documentos PDF de forma eficiente con Aspose.PDF para .NET. Siga esta guía completa con instrucciones paso a paso y prácticas recomendadas."
-"title": "Cómo copiar campos de texto PDF con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Cómo copiar campos de texto PDF con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/forms-annotations/copy-pdf-text-fields-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

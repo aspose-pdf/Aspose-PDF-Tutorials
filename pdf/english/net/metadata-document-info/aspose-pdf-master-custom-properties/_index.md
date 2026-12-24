@@ -1,5 +1,5 @@
 ---
-title: "Mastering Custom Properties in PDFs with Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Mastering Custom Properties in PDFs with Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to manage custom properties in PDF documents using Aspose.PDF for .NET, enhancing metadata-driven applications like digital archiving and document management."
 date: "2025-04-13"
 weight: 1

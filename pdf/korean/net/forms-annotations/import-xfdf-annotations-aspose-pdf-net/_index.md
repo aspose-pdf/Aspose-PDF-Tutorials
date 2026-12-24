@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 XFDF 파일에서 PDF로 주석을 가져오는 방법을 알아보고 작업 흐름을 쉽게 간소화하세요."
-"title": "Aspose.PDF for .NET을 사용하여 XFDF 주석을 PDF로 가져오기&#58; 포괄적인 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 XFDF 주석을 PDF로 가져오기: 포괄적인 가이드"
 "url": "/ko/net/forms-annotations/import-xfdf-annotations-aspose-pdf-net/"
 "weight": 1
 ---

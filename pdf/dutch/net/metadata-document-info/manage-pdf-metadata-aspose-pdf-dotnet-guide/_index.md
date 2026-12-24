@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u PDF-metadatabeheer kunt automatiseren en stroomlijnen met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en aanbevolen procedures."
-"title": "PDF-metagegevens beheren met Aspose.PDF voor .NET&#58; een uitgebreide handleiding voor ontwikkelaars"
+"title": "PDF-metagegevens beheren met Aspose.PDF voor .NET: een uitgebreide handleiding voor ontwikkelaars"
 "url": "/nl/net/metadata-document-info/manage-pdf-metadata-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

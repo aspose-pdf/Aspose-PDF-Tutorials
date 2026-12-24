@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a crear documentos PDF multicapa dinámicos e interactivos utilizando Aspose.PDF para .NET con esta guía paso a paso."
-"title": "Cómo crear archivos PDF multicapa con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo crear archivos PDF multicapa con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Bu kapsamlı adım adım kılavuzla Aspose.PDF for Java kullanarak PDF belgelerinden görüntüleri etkili bir şekilde nasıl çıkaracağınızı öğrenin. Belge işleme yeteneklerinizi bugün geliştirin!"
-"title": "Java için Aspose.PDF Kullanarak PDF Dosyalarından Görüntüleri Çıkarın&#58; Adım Adım Kılavuz"
+"title": "Java için Aspose.PDF Kullanarak PDF Dosyalarından Görüntüleri Çıkarın: Adım Adım Kılavuz"
 "url": "/tr/java/images-graphics/extract-images-pdf-aspose-java/"
 "weight": 1
 ---

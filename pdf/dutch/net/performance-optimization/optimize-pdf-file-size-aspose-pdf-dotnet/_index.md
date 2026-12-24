@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u PDF-bestanden kleiner kunt maken met Aspose.PDF .NET. Ontdek technieken voor het verwijderen van duplicaten, het comprimeren van afbeeldingen en het verbeteren van de opslagefficiëntie."
-"title": "Uitgebreide handleiding&#58; Optimaliseer de PDF-bestandsgrootte met Aspose.PDF .NET voor sneller delen en efficiëntere opslag"
+"title": "Uitgebreide handleiding: Optimaliseer de PDF-bestandsgrootte met Aspose.PDF .NET voor sneller delen en efficiëntere opslag"
 "url": "/nl/net/performance-optimization/optimize-pdf-file-size-aspose-pdf-dotnet/"
 "weight": 1
 ---

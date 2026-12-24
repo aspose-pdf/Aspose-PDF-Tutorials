@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 替換 PDF 中的文本，包括正規表示式搜尋和字體自訂。非常適合自動化文件處理的開發人員。"
-"title": "Aspose.PDF for Java&#58; PDF文字替換綜合指南"
+"title": "Aspose.PDF for Java: PDF文字替換綜合指南"
 "url": "/zh-hant/java/text-operations/aspose-pdf-java-text-replacement-guide/"
 "weight": 1
 ---

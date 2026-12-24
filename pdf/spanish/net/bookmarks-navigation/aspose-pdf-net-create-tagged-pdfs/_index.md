@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a crear documentos PDF etiquetados y accesibles con Aspose.PDF para .NET. Este tutorial explica cómo configurar títulos, añadir encabezados y crear bloques de texto para mejorar la accesibilidad de los documentos."
-"title": "Creación de archivos PDF etiquetados accesibles con Aspose.PDF para .NET&#58; Dominio de encabezados y bloques de texto"
+"title": "Creación de archivos PDF etiquetados accesibles con Aspose.PDF para .NET: Dominio de encabezados y bloques de texto"
 "url": "/es/net/bookmarks-navigation/aspose-pdf-net-create-tagged-pdfs/"
 "weight": 1
 ---

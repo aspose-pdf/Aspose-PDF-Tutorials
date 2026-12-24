@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF에 서식 있는 텍스트를 추가하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 모범 사례를 다룹니다."
-"title": "Aspose.PDF for Java를 사용하여 PDF에 텍스트 추가하기&#58; 단계별 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF에 텍스트 추가하기: 단계별 가이드"
 "url": "/ko/java/text-operations/add-text-aspose-pdf-java/"
 "weight": 1
 ---

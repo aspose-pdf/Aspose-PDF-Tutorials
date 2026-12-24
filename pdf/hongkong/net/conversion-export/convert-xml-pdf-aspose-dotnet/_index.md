@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 .NET 中的 Aspose.PDF 和 XSLT 將 XML 資料轉換為樣式化的 PDF。本指南涵蓋設定、轉換步驟和實際應用。"
-"title": "使用 Aspose.PDF for .NET&#58; 將 XML 轉換為 PDF逐步指南"
+"title": "使用 Aspose.PDF for .NET: 將 XML 轉換為 PDF逐步指南"
 "url": "/zh-hant/net/conversion-export/convert-xml-pdf-aspose-dotnet/"
 "weight": 1
 ---

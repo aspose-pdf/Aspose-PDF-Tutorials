@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "जानें कि .NET के लिए Aspose.PDF का उपयोग करके XFA फ़ॉर्म को कुशलतापूर्वक कैसे मैनिपुलेट किया जाए। यह गाइड आसानी से PDF को लोड करना, संपादित करना और सहेजना सिखाती है।"
-"title": "Aspose.PDF .NET&#58; के साथ XFA फॉर्म मैनिपुलेशन में महारत हासिल करना एक व्यापक गाइड"
+"title": "Aspose.PDF .NET: के साथ XFA फॉर्म मैनिपुलेशन में महारत हासिल करना एक व्यापक गाइड"
 "url": "/hi/net/forms-annotations/aspose-pdf-net-xfa-form-manipulation/"
 "weight": 1
 ---

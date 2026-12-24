@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Scopri come automatizzare l'estrazione e la gestione dei segnalibri PDF utilizzando Aspose.PDF per .NET. Questa guida illustra la configurazione, la lettura dei dettagli dei segnalibri e le applicazioni pratiche."
-"title": "Gestire i segnalibri PDF con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Gestire i segnalibri PDF con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": ".NET için Aspose.PDF kullanarak belge bağlantı açıklamaları oluşturmayı öğrenin, PDF dosyalarınızda gezinmeyi ve kullanıcı deneyimini geliştirin. Adım adım kılavuzumuzu izleyin."
-"title": ".NET için Aspose.PDF Kullanarak PDF'lerde Belge Bağlantı Açıklamaları Oluşturun&#58; Eksiksiz Bir Kılavuz"
+"title": ".NET için Aspose.PDF Kullanarak PDF'lerde Belge Bağlantı Açıklamaları Oluşturun: Eksiksiz Bir Kılavuz"
 "url": "/tr/net/forms-annotations/create-document-link-annotations-aspose-pdf-net/"
 "weight": 1
 ---

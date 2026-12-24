@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Naučte se, jak automatizovat extrakci dat z PDF formulářů pomocí Aspose.PDF pro .NET. Tato příručka se zabývá efektivním extrahováním hodnot polí a načítáním URL adres tlačítek pro odeslání."
-"title": "Automatizace PDF formulářů s Aspose.PDF pro .NET&#58; Průvodce extrakcí polí a URL"
+"title": "Automatizace PDF formulářů s Aspose.PDF pro .NET: Průvodce extrakcí polí a URL"
 "url": "/cs/net/forms-annotations/automate-pdf-forms-aspose-net-extract-urls-fields/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a agregar y personalizar encabezados en archivos PDF con Aspose.PDF y Java. Esta guía abarca la alineación, el escalado, la rotación y más para una presentación profesional de documentos."
-"title": "Dominando Aspose.PDF Java para encabezados PDF personalizados&#58; una guía completa"
+"title": "Dominando Aspose.PDF Java para encabezados PDF personalizados: una guía completa"
 "url": "/es/java/document-manipulation/master-aspose-pdf-java-customized-headers/"
 "weight": 1
 ---

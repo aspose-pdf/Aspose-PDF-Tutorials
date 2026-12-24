@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tanuld meg, hogyan kinyerheted a metaadatokat és ellenőrizheted a titkosítást PDF-ekben az Aspose.PDF for Java segítségével. Tökéletesítsd dokumentumkezelési készségeidet ezzel az átfogó útmutatóval."
-"title": "PDF-manipuláció mesterfokon&#58; metaadatok kinyerése és titkosítás érvényesítése Aspose.PDF for Java használatával"
+"title": "PDF-manipuláció mesterfokon: metaadatok kinyerése és titkosítás érvényesítése Aspose.PDF for Java használatával"
 "url": "/hu/java/security-permissions/pdf-manipulation-metadata-encryption-validation-aspose-pdf-java/"
 "weight": 1
 ---

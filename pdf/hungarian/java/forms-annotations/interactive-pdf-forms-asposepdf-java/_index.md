@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Ismerje meg, hogyan hozhat létre interaktív PDF űrlapokat az Aspose.PDF for Java használatával. Ez az útmutató a szövegdobozok, választógombok, kombinált listák és egyebek hozzáadásáról szól."
-"title": "Interaktív PDF űrlapok létrehozása az Aspose.PDF Java segítségével&#58; Átfogó útmutató"
+"title": "Interaktív PDF űrlapok létrehozása az Aspose.PDF Java segítségével: Átfogó útmutató"
 "url": "/hu/java/forms-annotations/interactive-pdf-forms-asposepdf-java/"
 "weight": 1
 ---

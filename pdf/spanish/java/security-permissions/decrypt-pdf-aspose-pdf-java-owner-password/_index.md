@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a descifrar eficientemente archivos PDF protegidos con contraseña usando la contraseña de propietario en Aspose.PDF para Java. Siga esta guía paso a paso para desbloquear el acceso completo a sus documentos."
-"title": "Descifrar archivos PDF usando la contraseña del propietario con Aspose.PDF para Java&#58; una guía completa"
+"title": "Descifrar archivos PDF usando la contraseña del propietario con Aspose.PDF para Java: una guía completa"
 "url": "/es/java/security-permissions/decrypt-pdf-aspose-pdf-java-owner-password/"
 "weight": 1
 ---

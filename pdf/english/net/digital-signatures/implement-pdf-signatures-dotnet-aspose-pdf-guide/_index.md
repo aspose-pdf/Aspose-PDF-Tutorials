@@ -1,5 +1,5 @@
 ---
-title: "How to Implement Digital Signatures in .NET with Aspose.PDF&#58; A Comprehensive Guide"
+title: "How to Implement Digital Signatures in .NET with Aspose.PDF: A Comprehensive Guide"
 description: "Learn how to implement secure digital signatures on PDFs using Aspose.PDF for .NET, including suppressing optional fields."
 date: "2025-04-12"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Μάθετε να προσθέτετε και να προσαρμόζετε κεφαλίδες σε PDF χρησιμοποιώντας το Aspose.PDF με Java. Αυτός ο οδηγός καλύπτει την ευθυγράμμιση, την κλιμάκωση, την περιστροφή και πολλά άλλα για επαγγελματική παρουσίαση εγγράφων."
-"title": "Mastering Aspose.PDF Java για προσαρμοσμένες κεφαλίδες PDF&#58; Ένας πλήρης οδηγός"
+"title": "Mastering Aspose.PDF Java για προσαρμοσμένες κεφαλίδες PDF: Ένας πλήρης οδηγός"
 "url": "/el/java/document-manipulation/master-aspose-pdf-java-customized-headers/"
 "weight": 1
 ---

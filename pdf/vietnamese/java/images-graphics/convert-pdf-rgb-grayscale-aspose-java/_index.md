@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách chuyển đổi tài liệu PDF nhiều màu sang dạng thang độ xám bằng Aspose.PDF cho Java. Thực hiện theo hướng dẫn từng bước này để giảm kích thước tệp và tối ưu hóa tài liệu của bạn."
-"title": "Chuyển đổi PDF RGB sang Grayscale bằng Aspose.PDF cho Java&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi PDF RGB sang Grayscale bằng Aspose.PDF cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/images-graphics/convert-pdf-rgb-grayscale-aspose-java/"
 "weight": 1
 ---

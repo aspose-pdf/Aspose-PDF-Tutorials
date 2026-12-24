@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Tìm hiểu cách quản lý PDF hiệu quả với Aspose.PDF cho .NET. Thêm, trích xuất và chia tách các tệp PDF một cách liền mạch với hướng dẫn chi tiết này."
-"title": "Làm chủ thao tác PDF trong .NET bằng Aspose.PDF&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ thao tác PDF trong .NET bằng Aspose.PDF: Hướng dẫn toàn diện"
 "url": "/vi/net/document-manipulation/master-pdf-manipulation-net-asposepdf/"
 "weight": 1
 ---

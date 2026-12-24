@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách đọc và thao tác hiệu quả các thuộc tính chú thích dòng trong PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Làm chủ chú thích dòng trong PDF với Aspose.PDF .NET&#58; Hướng dẫn toàn diện về C#"
+"title": "Làm chủ chú thích dòng trong PDF với Aspose.PDF .NET: Hướng dẫn toàn diện về C#"
 "url": "/vi/net/forms-annotations/aspose-pdf-net-line-annotations-csharp-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come disattivare la compressione dei file per le risorse incorporate nei PDF utilizzando Aspose.PDF per Java. Segui questa guida completa per garantire l'integrità e la compatibilità dei dati."
-"title": "Disabilitare la compressione dei file nei PDF utilizzando Aspose.PDF per Java&#58; una guida passo passo"
+"title": "Disabilitare la compressione dei file nei PDF utilizzando Aspose.PDF per Java: una guida passo passo"
 "url": "/it/java/document-manipulation/disable-file-compression-aspose-pdf-java/"
 "weight": 1
 ---

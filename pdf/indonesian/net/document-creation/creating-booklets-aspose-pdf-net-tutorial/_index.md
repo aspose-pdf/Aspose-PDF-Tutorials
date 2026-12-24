@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara mengonversi PDF menjadi buklet profesional menggunakan Aspose.PDF untuk .NET. Ikuti panduan langkah demi langkah ini untuk menyederhanakan pembuatan dokumen di aplikasi .NET Anda."
-"title": "Cara Membuat Brosur Profesional Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat Brosur Profesional Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/document-creation/creating-booklets-aspose-pdf-net-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET ile FlateDecode sıkıştırmasını kullanarak PDF dosya boyutlarını nasıl küçülteceğinizi öğrenin. Görüntüleri optimize etmek, performansı iyileştirmek ve kaliteyi korumak için bu kılavuzu izleyin."
-"title": "Aspose.PDF .NET&#58; ile PDF'leri Optimize Edin FlateDecode Sıkıştırma Tekniklerinde Ustalaşın"
+"title": "Aspose.PDF .NET: ile PDF'leri Optimize Edin FlateDecode Sıkıştırma Tekniklerinde Ustalaşın"
 "url": "/tr/net/performance-optimization/aspose-pdf-net-flatedecode-compression-guide/"
 "weight": 1
 ---

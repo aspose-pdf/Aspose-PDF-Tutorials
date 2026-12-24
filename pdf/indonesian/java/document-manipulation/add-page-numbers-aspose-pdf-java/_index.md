@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara mengotomatiskan penambahan nomor halaman ke dokumen PDF Anda menggunakan Aspose.PDF untuk Java. Panduan ini mencakup penyiapan, penerapan, dan penyesuaian."
-"title": "Cara Menambahkan Nomor Halaman ke PDF Menggunakan Aspose.PDF untuk Java&#58; Panduan Lengkap"
+"title": "Cara Menambahkan Nomor Halaman ke PDF Menggunakan Aspose.PDF untuk Java: Panduan Lengkap"
 "url": "/id/java/document-manipulation/add-page-numbers-aspose-pdf-java/"
 "weight": 1
 ---

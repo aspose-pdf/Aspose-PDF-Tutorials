@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách giải mã hiệu quả các tệp PDF được bảo vệ bằng mật khẩu bằng mật khẩu chủ sở hữu trong Aspose.PDF cho Java. Làm theo hướng dẫn từng bước này để mở khóa quyền truy cập đầy đủ vào tài liệu của bạn."
-"title": "Giải mã tệp PDF bằng mật khẩu chủ sở hữu với Aspose.PDF cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Giải mã tệp PDF bằng mật khẩu chủ sở hữu với Aspose.PDF cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/security-permissions/decrypt-pdf-aspose-pdf-java-owner-password/"
 "weight": 1
 ---

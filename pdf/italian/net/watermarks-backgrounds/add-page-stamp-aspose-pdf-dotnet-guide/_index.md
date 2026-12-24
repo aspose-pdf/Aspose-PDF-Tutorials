@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come aggiungere timbri di pagina o filigrane personalizzati ai documenti PDF utilizzando Aspose.PDF per .NET. Segui questa guida passo passo per un'integrazione efficace e funzionalità avanzate per i documenti."
-"title": "Come aggiungere timbri di pagina nei PDF utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Come aggiungere timbri di pagina nei PDF utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "透過本逐步指南了解如何使用 Aspose.PDF for .NET 建立動態和互動式多層 PDF 文件。"
-"title": "如何使用 Aspose.PDF for .NET&#58; 建立多層 PDF綜合指南"
+"title": "如何使用 Aspose.PDF for .NET: 建立多層 PDF綜合指南"
 "url": "/zh-hant/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

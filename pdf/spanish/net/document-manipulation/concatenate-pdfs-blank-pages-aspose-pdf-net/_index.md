@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a combinar archivos PDF y agregar páginas en blanco con Aspose.PDF para .NET. Optimice su flujo de trabajo de gestión documental."
-"title": "Cómo concatenar archivos PDF con páginas en blanco usando Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo concatenar archivos PDF con páginas en blanco usando Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/document-manipulation/concatenate-pdfs-blank-pages-aspose-pdf-net/"
 "weight": 1
 ---

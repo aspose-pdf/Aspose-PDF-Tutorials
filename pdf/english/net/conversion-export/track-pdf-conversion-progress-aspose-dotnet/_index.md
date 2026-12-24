@@ -1,5 +1,5 @@
 ---
-title: "How to Track PDF Conversion Progress with Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "How to Track PDF Conversion Progress with Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently track PDF conversion progress using Aspose.PDF for .NET. Follow this step-by-step guide to enhance document workflows and improve user feedback."
 date: "2025-04-11"
 weight: 1

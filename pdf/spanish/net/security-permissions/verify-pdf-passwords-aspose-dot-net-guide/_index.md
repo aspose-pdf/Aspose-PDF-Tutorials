@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a verificar contraseñas de PDF con Aspose.PDF para .NET en C#. Esta guía completa simplifica la seguridad de los documentos y el control de acceso."
-"title": "Verificar contraseñas PDF con Aspose.PDF .NET&#58; Guía paso a paso sobre seguridad y permisos"
+"title": "Verificar contraseñas PDF con Aspose.PDF .NET: Guía paso a paso sobre seguridad y permisos"
 "url": "/es/net/security-permissions/verify-pdf-passwords-aspose-dot-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara memodifikasi dan mengelola kolom formulir PDF secara efisien menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penginstalan, pengeditan nilai kolom, pengaturan properti baca-saja, dan banyak lagi."
-"title": "Cara Memodifikasi Kolom Formulir PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Memodifikasi Kolom Formulir PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/forms-annotations/modify-pdf-form-fields-aspose-dotnet-tutorial/"
 "weight": 1
 ---

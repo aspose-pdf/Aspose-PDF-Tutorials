@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Узнайте, как создавать многостраничные (N-Up) PDF-документы из отдельных страниц с помощью Aspose.PDF для .NET. Эффективно оптимизируйте рабочие процессы обработки документов."
-"title": "Создание страниц N-Up в .NET с помощью Aspose.PDF&#58; Подробное руководство"
+"title": "Создание страниц N-Up в .NET с помощью Aspose.PDF: Подробное руководство"
 "url": "/ru/net/document-manipulation/create-n-up-pages-aspose-pdf-dotnet/"
 "weight": 1
 ---

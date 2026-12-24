@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Lär dig hur du ersätter tabeller i PDF-dokument med Aspose.PDF för .NET med den här steg-för-steg-guiden. Effektivisera dina dokumentredigeringsuppgifter."
-"title": "Ersätt tabeller i PDF-filer med Aspose.PDF .NET &#5; En omfattande guide"
+"title": "Ersätt tabeller i PDF-filer med Aspose.PDF .NET: En omfattande guide"
 "url": "/sv/net/tables-lists/replace-tables-aspose-pdf-net-guide/"
 "weight": 1
 ---

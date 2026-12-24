@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a extraer marcas de agua de archivos PDF fácilmente con Aspose.PDF para .NET. Esta guía paso a paso abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo extraer marcas de agua de archivos PDF con Aspose.PDF .NET&#58; guía paso a paso"
+"title": "Cómo extraer marcas de agua de archivos PDF con Aspose.PDF .NET: guía paso a paso"
 "url": "/es/net/watermarks-backgrounds/extract-pdf-watermarks-aspose-pdf-net/"
 "weight": 1
 ---

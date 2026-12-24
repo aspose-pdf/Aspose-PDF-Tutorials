@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak usprawnić dostosowywanie pól PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje techniki konfiguracji, edycji i dekoracji."
-"title": "Ulepszanie pól PDF za pomocą Aspose.PDF Facades w .NET&#58; Przewodnik krok po kroku"
+"title": "Ulepszanie pól PDF za pomocą Aspose.PDF Facades w .NET: Przewodnik krok po kroku"
 "url": "/pl/net/forms-annotations/aspose-pdf-facades-net-guide/"
 "weight": 1
 ---

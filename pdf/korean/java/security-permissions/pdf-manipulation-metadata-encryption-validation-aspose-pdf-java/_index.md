@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF의 메타데이터를 추출하고 암호화를 검증하는 방법을 알아보세요. 이 포괄적인 가이드를 통해 문서 관리 기술을 더욱 향상시켜 보세요."
-"title": "Aspose.PDF for Java를 사용하여 PDF 조작 마스터하기&#58; 메타데이터 추출 및 암호화 검증"
+"title": "Aspose.PDF for Java를 사용하여 PDF 조작 마스터하기: 메타데이터 추출 및 암호화 검증"
 "url": "/ko/java/security-permissions/pdf-manipulation-metadata-encryption-validation-aspose-pdf-java/"
 "weight": 1
 ---

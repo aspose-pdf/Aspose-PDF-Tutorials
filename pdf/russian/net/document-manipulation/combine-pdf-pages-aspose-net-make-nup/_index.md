@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Узнайте, как реорганизовать страницы PDF с помощью Aspose.PDF для .NET. Это руководство охватывает настройку, кодирование и практическое применение функции MakeNUp."
-"title": "Объединение страниц PDF в .NET с помощью Aspose.PDF&#58; Полное руководство по макетам MakeNUp"
+"title": "Объединение страниц PDF в .NET с помощью Aspose.PDF: Полное руководство по макетам MakeNUp"
 "url": "/ru/net/document-manipulation/combine-pdf-pages-aspose-net-make-nup/"
 "weight": 1
 ---

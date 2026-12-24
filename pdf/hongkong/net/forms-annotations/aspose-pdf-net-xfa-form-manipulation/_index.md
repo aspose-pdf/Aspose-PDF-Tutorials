@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 有效地操作 XFA 表單。本指南介紹如何輕鬆載入、編輯和儲存 PDF。"
-"title": "掌握使用 Aspose.PDF .NET 進行 XFA 表單操作&#58;綜合指南"
+"title": "掌握使用 Aspose.PDF .NET 進行 XFA 表單操作:綜合指南"
 "url": "/zh-hant/net/forms-annotations/aspose-pdf-net-xfa-form-manipulation/"
 "weight": 1
 ---

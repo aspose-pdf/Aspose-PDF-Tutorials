@@ -1,5 +1,5 @@
 ---
-title: "How to Change PDF Passwords Using Aspose.PDF for .NET&#58; Secure Your Documents Easily"
+title: "How to Change PDF Passwords Using Aspose.PDF for .NET: Secure Your Documents Easily"
 description: "Learn how to change both owner and user passwords in a PDF document using Aspose.PDF for .NET. This guide covers setup, implementation, and practical applications for secure PDF management."
 date: "2025-04-12"
 weight: 1

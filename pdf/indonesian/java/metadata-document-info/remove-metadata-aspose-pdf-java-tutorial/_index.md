@@ -1,6 +1,6 @@
 ---
 "date": "2025-04-14"
-"description": "Pelajari cara menghapus entri metadata tertentu seperti 'pdfaid&#58;part' dan 'dc&#58;format' dari file PDF menggunakan Aspose.PDF untuk Java. Ikuti panduan langkah demi langkah ini untuk manajemen PDF yang efisien."
+"description": "Pelajari cara menghapus entri metadata tertentu seperti 'pdfaid:part' dan 'dc:format' dari file PDF menggunakan Aspose.PDF untuk Java. Ikuti panduan langkah demi langkah ini untuk manajemen PDF yang efisien."
 "title": "Cara Menghapus Metadata Tertentu dari PDF Menggunakan Aspose.PDF untuk Java; Panduan Lengkap"
 "url": "/id/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/"
 "weight": 1

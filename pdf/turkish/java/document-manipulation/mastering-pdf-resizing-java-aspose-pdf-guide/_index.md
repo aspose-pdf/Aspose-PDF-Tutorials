@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java ile PDF içeriğini verimli bir şekilde yeniden boyutlandırmayı öğrenin. Bu kılavuz PDF belgelerini yüklemeyi, düzenlemeyi ve kaydetmeyi kapsar."
-"title": "Aspose.PDF&#58; Kullanarak Java'da PDF İçeriği Nasıl Yeniden Boyutlandırılır Adım Adım Kılavuz"
+"title": "Aspose.PDF: Kullanarak Java'da PDF İçeriği Nasıl Yeniden Boyutlandırılır Adım Adım Kılavuz"
 "url": "/tr/java/document-manipulation/mastering-pdf-resizing-java-aspose-pdf-guide/"
 "weight": 1
 ---

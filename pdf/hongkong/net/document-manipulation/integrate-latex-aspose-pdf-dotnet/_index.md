@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "學習使用 Aspose.PDF for .NET 將 LaTeX 整合到 PDF 中。使用專業的數學表達式和科學公式來增強您的文件。"
-"title": "掌握 Aspose.PDF .NET&#58;將 LaTeX 無縫整合到 PDF 表格和單元格中"
+"title": "掌握 Aspose.PDF .NET:將 LaTeX 無縫整合到 PDF 表格和單元格中"
 "url": "/zh-hant/net/document-manipulation/integrate-latex-aspose-pdf-dotnet/"
 "weight": 1
 ---

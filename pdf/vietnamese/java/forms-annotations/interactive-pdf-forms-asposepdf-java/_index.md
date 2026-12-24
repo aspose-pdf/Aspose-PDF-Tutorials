@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách tạo biểu mẫu PDF tương tác bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm cách thêm hộp văn bản, nút radio, hộp kết hợp và nhiều hơn nữa."
-"title": "Tạo biểu mẫu PDF tương tác với Aspose.PDF Java&#58; Hướng dẫn toàn diện"
+"title": "Tạo biểu mẫu PDF tương tác với Aspose.PDF Java: Hướng dẫn toàn diện"
 "url": "/vi/java/forms-annotations/interactive-pdf-forms-asposepdf-java/"
 "weight": 1
 ---

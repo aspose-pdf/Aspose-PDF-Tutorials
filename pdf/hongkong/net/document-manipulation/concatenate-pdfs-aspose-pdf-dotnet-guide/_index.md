@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 合併多個 PDF 檔案。本綜合指南涵蓋設定、實施和實際應用。"
-"title": "如何使用 Aspose.PDF for .NET 連線 PDF&#58;完整指南"
+"title": "如何使用 Aspose.PDF for .NET 連線 PDF:完整指南"
 "url": "/zh-hant/net/document-manipulation/concatenate-pdfs-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

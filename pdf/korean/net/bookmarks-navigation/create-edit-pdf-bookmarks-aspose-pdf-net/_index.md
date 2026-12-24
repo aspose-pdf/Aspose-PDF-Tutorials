@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 PDF에서 북마크를 만들고 관리하는 방법을 알아보세요. 이 가이드에서는 라이브러리 설정, 상위 및 하위 북마크 생성, 기존 북마크 편집 방법을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 북마크 만들기 및 편집&#58; 포괄적인 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 북마크 만들기 및 편집: 포괄적인 가이드"
 "url": "/ko/net/bookmarks-navigation/create-edit-pdf-bookmarks-aspose-pdf-net/"
 "weight": 1
 ---

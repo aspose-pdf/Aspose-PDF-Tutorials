@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengonversi dokumen PDF menjadi gambar TIFF biner menggunakan Aspose.PDF untuk .NET. Tutorial ini mencakup penyiapan, konfigurasi, dan aplikasi praktis."
-"title": "Cara Mengonversi PDF ke TIFF Biner Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Cara Mengonversi PDF ke TIFF Biner Menggunakan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/conversion-export/convert-pdf-to-binarized-tiff-aspose-dot-net/"
 "weight": 1
 ---

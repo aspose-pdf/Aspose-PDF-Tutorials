@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thao tác hiệu quả các tệp PDF với Aspose.PDF cho .NET. Từ thiết lập đến các tính năng nâng cao, hướng dẫn này bao gồm mọi thứ bạn cần để tự động hóa tài liệu."
-"title": "Làm chủ thao tác PDF&#58; Hướng dẫn toàn diện về cách sử dụng Aspose.PDF cho .NET"
+"title": "Làm chủ thao tác PDF: Hướng dẫn toàn diện về cách sử dụng Aspose.PDF cho .NET"
 "url": "/vi/net/document-manipulation/aspose-pdf-net-manipulation-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Узнайте, как объединить несколько PDF-файлов в один с помощью Aspose.PDF для Java, управлять структурами и оптимизировать обработку документов."
-"title": "Как объединить PDF-файлы с помощью Aspose.PDF для Java&#58; Полное руководство"
+"title": "Как объединить PDF-файлы с помощью Aspose.PDF для Java: Полное руководство"
 "url": "/ru/java/document-manipulation/concatenate-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

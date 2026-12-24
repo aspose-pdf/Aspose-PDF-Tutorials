@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "透過本全面的逐步指南了解如何使用 Aspose.PDF for Java 從 PDF 文件中高效提取影像。立即增強您的文件處理能力！"
-"title": "使用 Aspose.PDF for Java 從 PDF 檔案中提取圖像&#58;逐步指南"
+"title": "使用 Aspose.PDF for Java 從 PDF 檔案中提取圖像:逐步指南"
 "url": "/zh-hant/java/images-graphics/extract-images-pdf-aspose-java/"
 "weight": 1
 ---

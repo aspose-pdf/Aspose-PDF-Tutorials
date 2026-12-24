@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF kullanarak PDF'lerde metin değiştirmeyi otomatikleştirmeyi öğrenin. Birden fazla sayfadaki metni değiştirme, düzenli ifadeler kullanma ve İngilizce olmayan yazı tiplerini işleme tekniklerini keşfedin."
-"title": "Java için Aspose.PDF ile PDF Metin Değiştirmede Ustalaşın&#58; Kapsamlı Bir Kılavuz"
+"title": "Java için Aspose.PDF ile PDF Metin Değiştirmede Ustalaşın: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/text-operations/mastering-aspose-pdf-java-text-replacement/"
 "weight": 1
 ---

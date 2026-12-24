@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u PDF-formuliervelden kunt wijzigen met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "Wijzig PDF-formuliervelden met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Wijzig PDF-formuliervelden met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/forms-annotations/modify-pdf-form-fields-aspose-pdf-net/"
 "weight": 1
 ---

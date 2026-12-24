@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Opanuj obrót tekstu w plikach PDF za pomocą Aspose.PDF dla .NET, korzystając z tego kompleksowego przewodnika. Dowiedz się, jak skutecznie ulepszyć układy dokumentów za pomocą obróconego tekstu."
-"title": "Jak obracać tekst w plikach PDF za pomocą Aspose.PDF dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak obracać tekst w plikach PDF za pomocą Aspose.PDF dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/text-operations/rotate-text-aspose-pdf-net-guide/"
 "weight": 1
 ---

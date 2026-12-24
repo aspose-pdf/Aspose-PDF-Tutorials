@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 開啟和載入 PDF 文件同時存取 XMP 元資料。透過我們的綜合指南掌握文件操作。"
-"title": "Aspose.PDF Java 教學&#58;高效開啟、載入 PDF 和存取 XMP 元數據"
+"title": "Aspose.PDF Java 教學:高效開啟、載入 PDF 和存取 XMP 元數據"
 "url": "/zh-hant/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách chuyển đổi tệp văn bản thành tài liệu PDF chuyên nghiệp một cách liền mạch bằng Aspose.PDF cho .NET. Thực hiện theo hướng dẫn từng bước này với các ví dụ về mã và mẹo tối ưu hóa."
-"title": "Chuyển đổi tệp văn bản sang PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi tệp văn bản sang PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/conversion-export/convert-text-files-to-pdf-aspose-dotnet/"
 "weight": 1
 ---

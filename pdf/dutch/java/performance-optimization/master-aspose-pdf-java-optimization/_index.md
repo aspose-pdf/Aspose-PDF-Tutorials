@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u PDF-bestanden efficiënt kunt optimaliseren met Aspose.PDF voor Java. Deze handleiding behandelt integratie, optimalisatietechnieken en het opslaan van geoptimaliseerde documenten."
-"title": "Optimaliseer PDF-bestanden snel met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "Optimaliseer PDF-bestanden snel met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/performance-optimization/master-aspose-pdf-java-optimization/"
 "weight": 1
 ---

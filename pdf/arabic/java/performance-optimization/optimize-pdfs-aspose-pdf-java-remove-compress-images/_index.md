@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "تعرّف على كيفية تحسين ملفات PDF باستخدام Aspose.PDF لجافا. أزل العناصر غير الضرورية واضغط الصور لتحسين الأداء."
-"title": "دورة تدريبية في جافا باستخدام Aspose.PDF&#58; تحسين ملفات PDF عن طريق إزالة الكائنات وضغط الصور"
+"title": "دورة تدريبية في جافا باستخدام Aspose.PDF: تحسين ملفات PDF عن طريق إزالة الكائنات وضغط الصور"
 "url": "/ar/java/performance-optimization/optimize-pdfs-aspose-pdf-java-remove-compress-images/"
 "weight": 1
 ---

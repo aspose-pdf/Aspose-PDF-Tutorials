@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Bu adım adım kılavuzla Aspose.PDF for .NET kullanarak PDF eklerini nasıl verimli bir şekilde çıkaracağınızı ve kaydedeceğinizi öğrenin. Belge yönetimi becerilerinizi bugün geliştirin!"
-"title": "Aspose.PDF .NET&#58; Kullanarak PDF Eklerini Nasıl Çıkarır ve Kaydedersiniz? Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF .NET: Kullanarak PDF Eklerini Nasıl Çıkarır ve Kaydedersiniz? Kapsamlı Bir Kılavuz"
 "url": "/tr/net/attachments-embedded-files/extract-pdf-attachments-aspose-pdf-net-guide/"
 "weight": 1
 ---

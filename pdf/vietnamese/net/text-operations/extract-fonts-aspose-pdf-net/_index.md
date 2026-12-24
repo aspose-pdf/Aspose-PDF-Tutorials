@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách trích xuất phông chữ hiệu quả từ tài liệu PDF bằng Aspose.PDF cho .NET. Hoàn hảo cho việc kiểm tra tài liệu và bảo quản kỹ thuật số."
-"title": "Trích xuất phông chữ từ PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất phông chữ từ PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/text-operations/extract-fonts-aspose-pdf-net/"
 "weight": 1
 ---

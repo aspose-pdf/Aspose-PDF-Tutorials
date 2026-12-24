@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tối ưu hóa phông chữ PDF bằng Aspose.PDF .NET, sắp xếp hợp lý tài liệu của bạn bằng cách xóa các phông chữ không sử dụng và thay thế chúng bằng Arial Bold."
-"title": "Tối ưu hóa phông chữ PDF với Aspose.PDF .NET&#58; Hướng dẫn đầy đủ về thao tác văn bản"
+"title": "Tối ưu hóa phông chữ PDF với Aspose.PDF .NET: Hướng dẫn đầy đủ về thao tác văn bản"
 "url": "/vi/net/text-operations/optimize-pdf-fonts-aspose-pdf-net-guide/"
 "weight": 1
 ---

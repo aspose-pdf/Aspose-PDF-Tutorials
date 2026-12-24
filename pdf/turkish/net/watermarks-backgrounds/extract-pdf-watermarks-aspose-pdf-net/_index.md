@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak PDF dosyalarından filigranları kolayca nasıl çıkaracağınızı öğrenin. Bu adım adım kılavuz, kurulumu, uygulamayı ve pratik uygulamaları kapsar."
-"title": "Aspose.PDF .NET&#58;i Kullanarak PDF'lerden Filigran Nasıl Çıkarılır Adım Adım Kılavuz"
+"title": "Aspose.PDF .NET:i Kullanarak PDF'lerden Filigran Nasıl Çıkarılır Adım Adım Kılavuz"
 "url": "/tr/net/watermarks-backgrounds/extract-pdf-watermarks-aspose-pdf-net/"
 "weight": 1
 ---

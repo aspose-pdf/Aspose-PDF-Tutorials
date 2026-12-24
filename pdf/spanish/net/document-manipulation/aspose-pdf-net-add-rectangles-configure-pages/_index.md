@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Domine la adición de rectángulos y la configuración de páginas en archivos PDF con Aspose.PDF para .NET. Siga esta guía para aprender técnicas eficaces de manipulación de documentos."
-"title": "Agregar rectángulos y configurar páginas PDF con Aspose.PDF .NET&#58; una guía completa"
+"title": "Agregar rectángulos y configurar páginas PDF con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/document-manipulation/aspose-pdf-net-add-rectangles-configure-pages/"
 "weight": 1
 ---

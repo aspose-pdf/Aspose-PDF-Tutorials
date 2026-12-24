@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF 문서를 손쉽게 구성하고 인쇄하는 방법을 알아보세요. 이 가이드에서는 환경 설정, PdfViewer 객체 생성, 그리고 수동 작업 없이 인쇄하는 방법을 다룹니다."
-"title": "Aspose.PDF for Java를 사용하여 PDF를 구성하고 인쇄하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF를 구성하고 인쇄하는 방법: 완벽한 가이드"
 "url": "/ko/java/printing-rendering/configure-print-pdf-aspose-java/"
 "weight": 1
 ---

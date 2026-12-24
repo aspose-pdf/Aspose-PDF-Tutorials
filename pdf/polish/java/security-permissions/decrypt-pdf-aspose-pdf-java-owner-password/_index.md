@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak skutecznie odszyfrować chronione hasłem pliki PDF, używając hasła właściciela w Aspose.PDF dla Java. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby odblokować pełny dostęp do swoich dokumentów."
-"title": "Odszyfruj pliki PDF za pomocą hasła właściciela za pomocą Aspose.PDF dla Java&#58; Kompletny przewodnik"
+"title": "Odszyfruj pliki PDF za pomocą hasła właściciela za pomocą Aspose.PDF dla Java: Kompletny przewodnik"
 "url": "/pl/java/security-permissions/decrypt-pdf-aspose-pdf-java-owner-password/"
 "weight": 1
 ---

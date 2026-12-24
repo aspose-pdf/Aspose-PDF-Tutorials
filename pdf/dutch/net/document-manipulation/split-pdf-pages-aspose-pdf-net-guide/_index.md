@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u PDF-pagina's kunt splitsen met Aspose.PDF voor .NET met deze uitgebreide handleiding. Beheers documentbewerking in C# en optimaliseer uw workflow."
-"title": "Hoe u PDF-pagina's kunt splitsen met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u PDF-pagina's kunt splitsen met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/document-manipulation/split-pdf-pages-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Apprenez à insérer facilement des pages vides dans vos documents PDF avec Aspose.PDF pour .NET. Suivez ce guide étape par étape pour améliorer vos compétences en manipulation de documents."
-"title": "Insérer une page vide dans un PDF à l'aide d'Aspose.PDF .NET&#58; Un guide complet"
+"title": "Insérer une page vide dans un PDF à l'aide d'Aspose.PDF .NET: Un guide complet"
 "url": "/fr/net/document-manipulation/aspose-pdf-net-insert-empty-page/"
 "weight": 1
 ---

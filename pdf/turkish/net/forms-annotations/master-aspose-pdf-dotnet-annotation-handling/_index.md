@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET kullanarak PDF açıklamalarını yönetmeyi öğrenin. PDF açıklamalarını etkili bir şekilde yüklemeyi, erişmeyi ve düzenlemeyi öğrenin."
-"title": "Aspose.PDF .NET&#58; ile Verimli PDF Açıklama İşleme Geliştiricinin Kılavuzu"
+"title": "Aspose.PDF .NET: ile Verimli PDF Açıklama İşleme Geliştiricinin Kılavuzu"
 "url": "/tr/net/forms-annotations/master-aspose-pdf-dotnet-annotation-handling/"
 "weight": 1
 ---

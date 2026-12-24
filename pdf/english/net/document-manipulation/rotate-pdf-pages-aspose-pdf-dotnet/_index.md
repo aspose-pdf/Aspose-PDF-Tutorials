@@ -1,5 +1,5 @@
 ---
-title: "Rotate PDF Pages Using Aspose.PDF in .NET&#58; A Developer’s Guide"
+title: "Rotate PDF Pages Using Aspose.PDF in .NET: A Developer’s Guide"
 description: "Learn how to rotate PDF pages with Aspose.PDF for .NET. This guide covers rotating specific pages by degrees and includes code examples for efficient document manipulation."
 date: "2025-04-13"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come verificare le firme digitali nei file PDF utilizzando Aspose.PDF per .NET. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Come verificare le firme PDF utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Come verificare le firme PDF utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/"
 "weight": 1
 ---

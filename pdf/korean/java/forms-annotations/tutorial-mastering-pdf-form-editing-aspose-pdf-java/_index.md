@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF 양식을 편집하고 저장하는 방법을 알아보세요. 이 가이드에서는 필드 로드, 수정 및 변경 사항 저장을 효율적으로 수행하는 방법을 다룹니다."
-"title": "Aspose.PDF for Java를 활용한 PDF 양식 편집 마스터하기&#58; 종합 가이드"
+"title": "Aspose.PDF for Java를 활용한 PDF 양식 편집 마스터하기: 종합 가이드"
 "url": "/ko/java/forms-annotations/tutorial-mastering-pdf-form-editing-aspose-pdf-java/"
 "weight": 1
 ---

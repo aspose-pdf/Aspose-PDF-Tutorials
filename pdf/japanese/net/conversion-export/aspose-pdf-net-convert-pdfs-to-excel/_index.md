@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET を使用して PDF を Excel に変換し、データ抽出を効率化し、生産性を最適化する高度なテクニックを学習します。"
-"title": "高度なPDFからExcelへの変換&#58; Aspose.PDF for .NETテクニックをマスター"
+"title": "高度なPDFからExcelへの変換: Aspose.PDF for .NETテクニックをマスター"
 "url": "/ja/net/conversion-export/aspose-pdf-net-convert-pdfs-to-excel/"
 "weight": 1
 ---

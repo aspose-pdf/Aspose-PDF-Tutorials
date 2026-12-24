@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách lập trình để chọn các nút radio trong PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, ví dụ mã và ứng dụng thực tế."
-"title": "Cách chọn RadioButton trong PDF bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách chọn RadioButton trong PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/forms-annotations/select-radio-button-aspose-pdf-net/"
 "weight": 1
 ---

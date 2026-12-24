@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 將 PDF 文件有效率地轉換為 PowerPoint 簡報。本逐步指南涵蓋基本轉換、影像幻燈片等高級功能以及進度追蹤。"
-"title": "使用 Aspose.PDF for .NET&#58; 將 PDF 轉換為 PPTX逐步指南"
+"title": "使用 Aspose.PDF for .NET: 將 PDF 轉換為 PPTX逐步指南"
 "url": "/zh-hant/net/conversion-export/convert-pdf-to-pptx-aspose-dotnet-guide/"
 "weight": 1
 ---

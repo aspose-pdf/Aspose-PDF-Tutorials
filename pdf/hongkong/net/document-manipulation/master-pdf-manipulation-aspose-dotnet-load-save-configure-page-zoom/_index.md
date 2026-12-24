@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "使用 Aspose.PDF for .NET 掌握 PDF 操作。了解如何有效地載入、儲存、提取尺寸以及配置縮放設定。"
-"title": "PDF 操作變得簡單&#58; Aspose.PDF .NET 載入、儲存和縮放設定指南"
+"title": "PDF 操作變得簡單: Aspose.PDF .NET 載入、儲存和縮放設定指南"
 "url": "/zh-hant/net/document-manipulation/master-pdf-manipulation-aspose-dotnet-load-save-configure-page-zoom/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come eliminare le azioni aperte indesiderate dai file PDF utilizzando Aspose.PDF per .NET. Questa guida fornisce istruzioni dettagliate e best practice."
-"title": "Come rimuovere le azioni di apertura PDF utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Come rimuovere le azioni di apertura PDF utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/document-manipulation/remove-pdf-open-action-aspose-dotnet-guide/"
 "weight": 1
 ---

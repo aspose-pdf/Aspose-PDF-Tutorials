@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come aggiungere e modificare facilmente le immagini nei PDF utilizzando Aspose.PDF per Java. Questa guida illustra come creare, inserire e ottimizzare le immagini nei documenti."
-"title": "Aggiungere e modificare immagini nei PDF utilizzando Aspose.PDF per Java&#58; una guida completa"
+"title": "Aggiungere e modificare immagini nei PDF utilizzando Aspose.PDF per Java: una guida completa"
 "url": "/it/java/images-graphics/add-change-images-aspose-pdf-java/"
 "weight": 1
 ---

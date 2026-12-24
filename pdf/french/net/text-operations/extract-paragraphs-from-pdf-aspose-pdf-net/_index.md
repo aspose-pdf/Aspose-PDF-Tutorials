@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Apprenez à extraire efficacement des paragraphes de documents PDF avec Aspose.PDF pour .NET. Ce guide couvre la configuration, la mise en œuvre et les applications pratiques."
-"title": "Extraire des paragraphes d'un PDF à l'aide d'Aspose.PDF .NET&#58; Un guide complet pour les opérations sur texte"
+"title": "Extraire des paragraphes d'un PDF à l'aide d'Aspose.PDF .NET: Un guide complet pour les opérations sur texte"
 "url": "/fr/net/text-operations/extract-paragraphs-from-pdf-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara memuat dan mengekstrak kolom dari PDF di Java menggunakan Aspose.PDF. Kuasai pemrosesan formulir, ekstraksi data, dan otomatisasi dengan panduan lengkap ini."
-"title": "Manipulasi PDF Java&#58; Memuat & Mengekstrak Bidang Menggunakan Aspose.PDF untuk Java"
+"title": "Manipulasi PDF Java: Memuat & Mengekstrak Bidang Menggunakan Aspose.PDF untuk Java"
 "url": "/id/java/forms-annotations/java-pdf-manipulation-aspose-pdf-load-extract-fields/"
 "weight": 1
 ---

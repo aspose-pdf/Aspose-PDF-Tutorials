@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak skutecznie konwertować wiele obrazów TIFF do jednego dokumentu PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, implementację i optymalizację wydajności."
-"title": "Jak przekonwertować wiele obrazów TIFF do jednego pliku PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak przekonwertować wiele obrazów TIFF do jednego pliku PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/conversion-export/convert-tiff-to-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

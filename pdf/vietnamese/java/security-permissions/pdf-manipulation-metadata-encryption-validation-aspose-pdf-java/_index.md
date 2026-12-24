@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Học cách trích xuất siêu dữ liệu và xác thực mã hóa trong PDF bằng Aspose.PDF cho Java. Hoàn thiện kỹ năng quản lý tài liệu của bạn với hướng dẫn toàn diện này."
-"title": "Làm chủ thao tác PDF&#58; Trích xuất siêu dữ liệu & Xác thực mã hóa bằng Aspose.PDF cho Java"
+"title": "Làm chủ thao tác PDF: Trích xuất siêu dữ liệu & Xác thực mã hóa bằng Aspose.PDF cho Java"
 "url": "/vi/java/security-permissions/pdf-manipulation-metadata-encryption-validation-aspose-pdf-java/"
 "weight": 1
 ---

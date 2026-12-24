@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "जानें कि .NET के लिए Aspose.PDF का उपयोग करके PDF पृष्ठों को कैसे पुनर्गठित किया जाए। यह मार्गदर्शिका MakeNUp सुविधा के सेटअप, कोडिंग और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": ".NET में PDF पृष्ठों को Aspose.PDF के साथ संयोजित करें&#58; MakeNUp लेआउट के लिए एक संपूर्ण गाइड"
+"title": ".NET में PDF पृष्ठों को Aspose.PDF के साथ संयोजित करें: MakeNUp लेआउट के लिए एक संपूर्ण गाइड"
 "url": "/hi/net/document-manipulation/combine-pdf-pages-aspose-net-make-nup/"
 "weight": 1
 ---

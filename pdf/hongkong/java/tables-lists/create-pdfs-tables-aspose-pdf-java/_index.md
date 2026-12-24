@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF 在 Java 中建立帶有表格的專業 PDF 文件。本指南涵蓋設定、配置和實作。"
-"title": "使用 Aspose.PDF&#58; 在 Java 中建立帶有表格的 PDF綜合指南"
+"title": "使用 Aspose.PDF: 在 Java 中建立帶有表格的 PDF綜合指南"
 "url": "/zh-hant/java/tables-lists/create-pdfs-tables-aspose-pdf-java/"
 "weight": 1
 ---

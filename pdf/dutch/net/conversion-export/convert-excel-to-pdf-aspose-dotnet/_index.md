@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u Excel-werkbladen efficiënt kunt converteren naar PDF-tabellen met Aspose.PDF voor .NET. Deze handleiding biedt stapsgewijze instructies en essentiële tips."
-"title": "Converteer Excel naar PDF-tabellen met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Converteer Excel naar PDF-tabellen met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/conversion-export/convert-excel-to-pdf-aspose-dotnet/"
 "weight": 1
 ---

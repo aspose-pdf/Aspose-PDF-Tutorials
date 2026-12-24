@@ -1,5 +1,5 @@
 ---
-title: "How to Create and Manipulate PDFs with Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "How to Create and Manipulate PDFs with Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to create, manipulate, and enhance PDF documents using Aspose.PDF for .NET. Master adding graphics and transparent text in your PDFs."
 date: "2025-04-11"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách đếm hình mờ trong tệp PDF bằng Aspose.PDF cho .NET. Hướng dẫn toàn diện này bao gồm thiết lập, ví dụ về mã và các biện pháp thực hành tốt nhất."
-"title": "Đếm hình mờ trong PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Đếm hình mờ trong PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/watermarks-backgrounds/count-watermarks-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

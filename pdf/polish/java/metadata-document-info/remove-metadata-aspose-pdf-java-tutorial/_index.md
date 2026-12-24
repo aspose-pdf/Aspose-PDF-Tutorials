@@ -1,6 +1,6 @@
 ---
 "date": "2025-04-14"
-"description": "Dowiedz się, jak usunąć określone wpisy metadanych, takie jak „pdfaid&#58;part” i „dc&#58;format” z plików PDF przy użyciu Aspose.PDF dla Java. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby skutecznie zarządzać plikami PDF."
+"description": "Dowiedz się, jak usunąć określone wpisy metadanych, takie jak „pdfaid:part” i „dc:format” z plików PDF przy użyciu Aspose.PDF dla Java. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby skutecznie zarządzać plikami PDF."
 "title": "Jak usunąć określone metadane z plików PDF za pomocą Aspose.PDF dla Java? Kompleksowy przewodnik"
 "url": "/pl/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/"
 "weight": 1

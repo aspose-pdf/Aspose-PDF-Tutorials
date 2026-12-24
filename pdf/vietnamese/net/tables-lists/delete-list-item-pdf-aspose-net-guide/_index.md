@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách xóa hiệu quả các mục danh sách trong biểu mẫu PDF bằng Aspose.PDF cho .NET. Hướng dẫn toàn diện này bao gồm thiết lập, ví dụ về mã và các biện pháp thực hành tốt nhất."
-"title": "Cách xóa các mục danh sách khỏi tệp PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách xóa các mục danh sách khỏi tệp PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/tables-lists/delete-list-item-pdf-aspose-net-guide/"
 "weight": 1
 ---

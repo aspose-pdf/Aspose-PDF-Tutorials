@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Impara a creare documenti PDF professionali multicolonna utilizzando Aspose.PDF per .NET. Questa guida illustra la configurazione, la personalizzazione e le applicazioni pratiche."
-"title": "Creare PDF multicolonna con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Creare PDF multicolonna con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/tables-lists/create-multi-column-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

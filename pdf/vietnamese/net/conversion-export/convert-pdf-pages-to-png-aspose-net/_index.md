@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách chuyển đổi các trang PDF thành hình ảnh PNG chất lượng cao bằng Aspose.PDF cho .NET. Thực hiện theo hướng dẫn từng bước này để tự động hóa quy trình chuyển đổi hiệu quả."
-"title": "Chuyển đổi trang PDF sang PNG bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi trang PDF sang PNG bằng Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/conversion-export/convert-pdf-pages-to-png-aspose-net/"
 "weight": 1
 ---

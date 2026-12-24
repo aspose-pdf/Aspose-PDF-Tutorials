@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "เรียนรู้วิธีเพิ่มประสิทธิภาพการจัดการ PDF ใน .NET ด้วย Aspose.PDF คู่มือนี้ครอบคลุมถึงการแทรกหน้า การจัดการสตรีม และเทคนิคเพิ่มประสิทธิภาพเพื่อการจัดการเอกสารอย่างราบรื่น"
-"title": "การจัดการ PDF อย่างมีประสิทธิภาพใน .NET โดยใช้ Aspose.PDF&#58; การแทรกและสตรีมหน้า"
+"title": "การจัดการ PDF อย่างมีประสิทธิภาพใน .NET โดยใช้ Aspose.PDF: การแทรกและสตรีมหน้า"
 "url": "/th/net/performance-optimization/aspose-pdf-net-optimized-pdfs-insert-stream-pages/"
 "weight": 1
 ---

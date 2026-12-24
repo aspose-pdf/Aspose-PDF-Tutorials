@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 문서에 사용자 지정 페이지 스탬프나 워터마크를 추가하는 방법을 알아보세요. 효과적인 통합과 향상된 문서 기능을 위한 단계별 가이드를 따라해 보세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에 페이지 스탬프를 추가하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에 페이지 스탬프를 추가하는 방법: 완벽한 가이드"
 "url": "/ko/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

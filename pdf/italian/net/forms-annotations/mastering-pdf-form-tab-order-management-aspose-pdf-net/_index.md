@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Scopri come gestire e ottimizzare l'ordine delle schede dei moduli PDF utilizzando Aspose.PDF per .NET. Semplifica i flussi di lavoro dei tuoi documenti con la nostra guida passo passo."
-"title": "Ottimizzare l'ordine delle schede nei moduli PDF con Aspose.PDF .NET&#58; una guida completa"
+"title": "Ottimizzare l'ordine delle schede nei moduli PDF con Aspose.PDF .NET: una guida completa"
 "url": "/it/net/forms-annotations/mastering-pdf-form-tab-order-management-aspose-pdf-net/"
 "weight": 1
 ---

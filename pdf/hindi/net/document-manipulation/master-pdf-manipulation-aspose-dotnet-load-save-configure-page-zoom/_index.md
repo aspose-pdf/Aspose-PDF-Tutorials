@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": ".NET के लिए Aspose.PDF के साथ PDF में हेरफेर करना सीखें। लोड करना, सहेजना, आयाम निकालना और ज़ूम सेटिंग को कुशलतापूर्वक कॉन्फ़िगर करना सीखें।"
-"title": "पीडीएफ हेरफेर आसान बना दिया&#58; Aspose.PDF .NET लोडिंग, सेविंग और ज़ूम कॉन्फ़िगरेशन के लिए गाइड"
+"title": "पीडीएफ हेरफेर आसान बना दिया: Aspose.PDF .NET लोडिंग, सेविंग और ज़ूम कॉन्फ़िगरेशन के लिए गाइड"
 "url": "/hi/net/document-manipulation/master-pdf-manipulation-aspose-dotnet-load-save-configure-page-zoom/"
 "weight": 1
 ---

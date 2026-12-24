@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a buscar y crear hipervínculos de texto en archivos PDF de forma eficiente con Aspose.PDF para .NET. Esta guía abarca expresiones regulares, hipervínculos, configuración y aplicaciones prácticas."
-"title": "Domine la búsqueda de texto y los hipervínculos en PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Domine la búsqueda de texto y los hipervínculos en PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/bookmarks-navigation/master-pdf-text-search-hyperlink-aspose-pdf-net/"
 "weight": 1
 ---

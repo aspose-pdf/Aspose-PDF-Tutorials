@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u tekst, selectievakjes, keuzelijsten met invoervakjes, keuzelijsten en velden met meerdere regels aan PDF's toevoegt met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en integratietips."
-"title": "Formuliervelden toevoegen aan PDF's met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Formuliervelden toevoegen aan PDF's met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/forms-annotations/add-pdf-form-fields-aspose-pdf-dotnet/"
 "weight": 1
 ---

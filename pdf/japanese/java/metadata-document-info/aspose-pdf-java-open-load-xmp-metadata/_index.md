@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java を使用して、XMP メタデータにアクセスしながら PDF ドキュメントを開いて読み込む方法を学びます。包括的なガイドでドキュメント操作をマスターしましょう。"
-"title": "Aspose.PDF Java チュートリアル&#58; PDF を開いて読み込み、XMP メタデータに効率的にアクセスする方法"
+"title": "Aspose.PDF Java チュートリアル: PDF を開いて読み込み、XMP メタデータに効率的にアクセスする方法"
 "url": "/ja/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/"
 "weight": 1
 ---

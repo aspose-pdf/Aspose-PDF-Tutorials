@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "使用 Aspose.PDF for .NET 掌握在 PDF 中设置页边距和自定义页眉/页脚的技巧。遵循本详细指南，增强文档布局的一致性。"
-"title": "Aspose.PDF .NET&#58; 设置 PDF 页边距和自定义页眉/页脚"
+"title": "Aspose.PDF .NET: 设置 PDF 页边距和自定义页眉/页脚"
 "url": "/zh/net/document-manipulation/aspose-pdf-net-master-pdfs-margins-headers-footers/"
 "weight": 1
 ---

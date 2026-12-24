@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak ulepszyć dokumenty PDF, dodając obrazy i numery stron za pomocą Aspose.PDF dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby tworzyć profesjonalnie wyglądające raporty, newslettery lub dokumenty biznesowe."
-"title": "Dodawanie obrazów i numerów stron do plików PDF za pomocą Aspose.PDF dla .NET&#58; Kompletny przewodnik"
+"title": "Dodawanie obrazów i numerów stron do plików PDF za pomocą Aspose.PDF dla .NET: Kompletny przewodnik"
 "url": "/pl/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/"
 "weight": 1
 ---

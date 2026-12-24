@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u afbeeldingen in PDF-documenten efficiënt kunt vervangen met Aspose.PDF voor .NET. Deze uitgebreide handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Afbeeldingen in PDF's vervangen met Aspose.PDF voor .NET&#58; een complete handleiding"
+"title": "Afbeeldingen in PDF's vervangen met Aspose.PDF voor .NET: een complete handleiding"
 "url": "/nl/net/images-graphics/replace-images-aspose-pdf-net-tutorial/"
 "weight": 1
 ---

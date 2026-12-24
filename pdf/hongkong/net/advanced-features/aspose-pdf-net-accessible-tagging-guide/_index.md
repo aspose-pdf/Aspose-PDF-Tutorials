@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF .NET 在 PDF 中進行可存取的標記。輕鬆設定標題、語言和邏輯結構。"
-"title": "Aspose.PDF .NET&#58;透過標記增強 PDF 可訪問性"
+"title": "Aspose.PDF .NET:透過標記增強 PDF 可訪問性"
 "url": "/zh-hant/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/"
 "weight": 1
 ---

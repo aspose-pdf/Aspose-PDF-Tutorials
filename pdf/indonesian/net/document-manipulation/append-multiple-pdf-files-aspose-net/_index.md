@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menambahkan beberapa file PDF ke dalam satu dokumen secara efisien menggunakan Aspose.PDF untuk .NET, dengan langkah-langkah terperinci dan contoh kode."
-"title": "Cara Menambahkan Beberapa File PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menambahkan Beberapa File PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/document-manipulation/append-multiple-pdf-files-aspose-net/"
 "weight": 1
 ---

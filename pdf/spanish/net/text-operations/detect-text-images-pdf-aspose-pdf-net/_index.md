@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aprenda a detectar texto e imágenes en archivos PDF de forma eficiente con Aspose.PDF para .NET. Esta guía abarca la configuración, las técnicas de extracción y sus aplicaciones prácticas."
-"title": "Cómo detectar texto e imágenes en archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo detectar texto e imágenes en archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/text-operations/detect-text-images-pdf-aspose-pdf-net/"
 "weight": 1
 ---

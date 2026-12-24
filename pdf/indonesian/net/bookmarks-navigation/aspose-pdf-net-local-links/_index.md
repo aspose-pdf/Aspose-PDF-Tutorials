@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menyempurnakan dokumen PDF Anda dengan menambahkan tautan lokal menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Menambahkan Tautan Lokal dalam PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Pengembang"
+"title": "Menambahkan Tautan Lokal dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Pengembang"
 "url": "/id/net/bookmarks-navigation/aspose-pdf-net-local-links/"
 "weight": 1
 ---

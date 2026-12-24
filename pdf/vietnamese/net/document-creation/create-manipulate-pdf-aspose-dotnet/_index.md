@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tạo, thao tác và cải thiện tài liệu PDF bằng Aspose.PDF cho .NET. Làm chủ việc thêm đồ họa và văn bản trong suốt vào PDF của bạn."
-"title": "Cách tạo và chỉnh sửa PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách tạo và chỉnh sửa PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/document-creation/create-manipulate-pdf-aspose-dotnet/"
 "weight": 1
 ---

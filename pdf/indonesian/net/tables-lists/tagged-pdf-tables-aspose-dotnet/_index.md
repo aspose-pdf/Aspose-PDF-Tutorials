@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuat tabel PDF yang mudah diakses dan diberi tag menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup semuanya mulai dari pembuatan tabel dasar hingga menambahkan atribut header, footer, dan ringkasan."
-"title": "Membuat Tabel PDF Berlabel dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Membuat Tabel PDF Berlabel dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/tables-lists/tagged-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

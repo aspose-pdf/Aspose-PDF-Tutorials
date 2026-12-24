@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách trích xuất hình ảnh hiệu quả từ các tệp PDF bằng thư viện Aspose.PDF mạnh mẽ cho Java. Thực hiện theo hướng dẫn từng bước này để thành thạo trích xuất hình ảnh PDF trong các ứng dụng Java của bạn."
-"title": "Trích xuất và liệt kê hình ảnh từ PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất và liệt kê hình ảnh từ PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/images-graphics/aspose-pdf-java-extract-images/"
 "weight": 1
 ---

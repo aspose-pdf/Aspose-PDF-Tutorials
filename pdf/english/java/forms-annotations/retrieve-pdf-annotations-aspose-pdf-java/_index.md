@@ -1,5 +1,5 @@
 ---
-title: "How to Retrieve PDF Annotations Using Aspose.PDF for Java&#58; A Complete Guide"
+title: "How to Retrieve PDF Annotations Using Aspose.PDF for Java: A Complete Guide"
 description: "Learn how to efficiently retrieve and manipulate PDF annotations using Aspose.PDF for Java. This guide covers setup, code examples, and best practices."
 date: "2025-04-14"
 weight: 1

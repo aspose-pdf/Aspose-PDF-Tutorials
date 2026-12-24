@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java에서 소유자 비밀번호를 사용하여 암호로 보호된 PDF 파일을 효율적으로 해독하는 방법을 알아보세요. 이 단계별 가이드를 따라 문서에 대한 모든 권한을 확보하세요."
-"title": "Aspose.PDF for Java를 사용하여 소유자 비밀번호를 사용하여 PDF 파일 암호 해독하기&#58; 완벽한 가이드"
+"title": "Aspose.PDF for Java를 사용하여 소유자 비밀번호를 사용하여 PDF 파일 암호 해독하기: 완벽한 가이드"
 "url": "/ko/java/security-permissions/decrypt-pdf-aspose-pdf-java-owner-password/"
 "weight": 1
 ---

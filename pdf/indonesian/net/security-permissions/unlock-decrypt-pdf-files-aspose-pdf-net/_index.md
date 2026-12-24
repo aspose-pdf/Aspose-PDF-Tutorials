@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara membuka kunci dan mendekripsi file PDF yang dilindungi menggunakan Aspose.PDF for .NET dalam C#. Panduan ini mencakup penyiapan, langkah-langkah dekripsi, dan praktik terbaik."
-"title": "Membuka dan Mendekripsi File PDF dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Membuka dan Mendekripsi File PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/security-permissions/unlock-decrypt-pdf-files-aspose-pdf-net/"
 "weight": 1
 ---

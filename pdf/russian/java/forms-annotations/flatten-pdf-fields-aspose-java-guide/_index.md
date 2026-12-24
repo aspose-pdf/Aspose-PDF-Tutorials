@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Узнайте, как сгладить все поля в документе PDF с помощью Aspose.PDF для Java, сделав их нередактируемыми и безопасными. Идеально подходит для улучшения навыков работы с Java PDF."
-"title": "Сглаживание полей PDF с помощью Aspose.PDF для Java&#58; Полное руководство"
+"title": "Сглаживание полей PDF с помощью Aspose.PDF для Java: Полное руководство"
 "url": "/ru/java/forms-annotations/flatten-pdf-fields-aspose-java-guide/"
 "weight": 1
 ---

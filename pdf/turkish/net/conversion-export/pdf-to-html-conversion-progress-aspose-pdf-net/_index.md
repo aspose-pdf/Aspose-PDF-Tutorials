@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Gerçek zamanlı ilerleme güncellemelerini içeren Aspose.PDF for .NET'i kullanarak PDF'leri etkileşimli HTML formatlarına nasıl dönüştüreceğinizi öğrenin. Dijital pazarlamacılar ve e-öğrenme platformları için idealdir."
-"title": "Kapsamlı Kılavuz&#58; Aspose.PDF for .NET Kullanarak Gerçek Zamanlı İlerleme Güncellemeleriyle PDF'yi HTML'ye Dönüştürme"
+"title": "Kapsamlı Kılavuz: Aspose.PDF for .NET Kullanarak Gerçek Zamanlı İlerleme Güncellemeleriyle PDF'yi HTML'ye Dönüştürme"
 "url": "/tr/net/conversion-export/pdf-to-html-conversion-progress-aspose-pdf-net/"
 "weight": 1
 ---

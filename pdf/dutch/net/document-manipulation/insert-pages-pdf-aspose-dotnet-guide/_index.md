@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe je pagina's in een PDF invoegt met Aspose.PDF voor .NET. Deze stapsgewijze handleiding behandelt alles van installatie tot implementatie, perfect voor C#-ontwikkelaars."
-"title": "Pagina's invoegen in PDF met Aspose.PDF voor .NET&#58; een complete handleiding voor documentmanipulatie"
+"title": "Pagina's invoegen in PDF met Aspose.PDF voor .NET: een complete handleiding voor documentmanipulatie"
 "url": "/nl/net/document-manipulation/insert-pages-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

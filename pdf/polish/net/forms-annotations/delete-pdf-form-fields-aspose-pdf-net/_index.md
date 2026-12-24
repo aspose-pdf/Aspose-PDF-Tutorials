@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak usuwać pola formularza z dokumentu PDF za pomocą Aspose.PDF dla .NET. Ten praktyczny przewodnik obejmuje konfigurację, implementację i najlepsze praktyki."
-"title": "Jak usunąć pola formularza PDF za pomocą Aspose.PDF w .NET&#58; Przewodnik krok po kroku"
+"title": "Jak usunąć pola formularza PDF za pomocą Aspose.PDF w .NET: Przewodnik krok po kroku"
 "url": "/pl/net/forms-annotations/delete-pdf-form-fields-aspose-pdf-net/"
 "weight": 1
 ---

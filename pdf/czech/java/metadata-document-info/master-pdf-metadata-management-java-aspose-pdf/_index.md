@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Naučte se, jak snadno spravovat metadata PDF pomocí Aspose.PDF pro Javu. Tato příručka se zabývá nastavením a načítáním vlastností dokumentu, jako je autor, datum vytvoření, klíčová slova, předmět a název."
-"title": "Správa metadat PDF v Javě&#58; Komplexní průvodce používáním Aspose.PDF"
+"title": "Správa metadat PDF v Javě: Komplexní průvodce používáním Aspose.PDF"
 "url": "/cs/java/metadata-document-info/master-pdf-metadata-management-java-aspose-pdf/"
 "weight": 1
 ---

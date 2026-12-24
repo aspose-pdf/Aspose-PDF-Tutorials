@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 和 C# 建立專業的 PDF 小冊子。本指南涵蓋設定、實施和最佳實務。"
-"title": "如何使用 C# 中的 Aspose.PDF .NET 建立 PDF 小冊子&#58;逐步指南"
+"title": "如何使用 C# 中的 Aspose.PDF .NET 建立 PDF 小冊子:逐步指南"
 "url": "/zh-hant/net/document-creation/create-pdf-booklets-aspose-pdf-net-csharp-guide/"
 "weight": 1
 ---

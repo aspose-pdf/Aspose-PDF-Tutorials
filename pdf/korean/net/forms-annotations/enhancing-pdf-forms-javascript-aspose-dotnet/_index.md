@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "JavaScript와 Aspose.PDF for .NET을 사용하여 PDF 양식을 개선하는 방법을 알아보세요. 이 가이드에서는 문서를 대화형으로 만들기 위한 설정, 동작 적용 및 문제 해결 방법을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 JavaScript로 PDF 양식 개선하기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 JavaScript로 PDF 양식 개선하기: 종합 가이드"
 "url": "/ko/net/forms-annotations/enhancing-pdf-forms-javascript-aspose-dotnet/"
 "weight": 1
 ---

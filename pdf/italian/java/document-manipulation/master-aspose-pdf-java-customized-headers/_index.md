@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Impara ad aggiungere e personalizzare le intestazioni nei PDF utilizzando Aspose.PDF con Java. Questa guida illustra allineamento, ridimensionamento, rotazione e altro ancora per una presentazione professionale dei documenti."
-"title": "Padroneggiare Aspose.PDF Java per intestazioni PDF personalizzate&#58; una guida completa"
+"title": "Padroneggiare Aspose.PDF Java per intestazioni PDF personalizzate: una guida completa"
 "url": "/it/java/document-manipulation/master-aspose-pdf-java-customized-headers/"
 "weight": 1
 ---

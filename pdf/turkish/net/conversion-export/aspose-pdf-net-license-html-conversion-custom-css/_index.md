@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF lisansını nasıl uygulayacağınızı ve C# kullanarak özel CSS ile PDF'leri HTML'ye nasıl dönüştüreceğinizi öğrenin. Bugün tam belge işleme yeteneklerinin kilidini açın."
-"title": "Master Aspose.PDF .NET&#58; Özel CSS ile PDF'yi HTML'ye Dönüştürün"
+"title": "Master Aspose.PDF .NET: Özel CSS ile PDF'yi HTML'ye Dönüştürün"
 "url": "/tr/net/conversion-export/aspose-pdf-net-license-html-conversion-custom-css/"
 "weight": 1
 ---

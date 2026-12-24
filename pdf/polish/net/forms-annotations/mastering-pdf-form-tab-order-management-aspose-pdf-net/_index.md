@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak zarządzać kolejnością kart w formularzach PDF i jak ją optymalizować, korzystając z Aspose.PDF dla platformy .NET. Usprawnij obieg dokumentów dzięki naszemu przewodnikowi krok po kroku."
-"title": "Optymalizacja kolejności zakładek w formularzach PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik"
+"title": "Optymalizacja kolejności zakładek w formularzach PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik"
 "url": "/pl/net/forms-annotations/mastering-pdf-form-tab-order-management-aspose-pdf-net/"
 "weight": 1
 ---

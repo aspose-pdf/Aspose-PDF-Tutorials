@@ -1,5 +1,5 @@
 ---
-title: "Efficiently Combine PDF Pages Using Aspose.PDF for .NET&#58; N-Up Method Guide"
+title: "Efficiently Combine PDF Pages Using Aspose.PDF for .NET: N-Up Method Guide"
 description: "Learn how to combine PDF pages efficiently using the N-Up method with Aspose.PDF for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-04-12"
 weight: 1

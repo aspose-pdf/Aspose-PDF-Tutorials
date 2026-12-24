@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET을 사용하여 PDF를 Excel로 변환하는 고급 기술을 배우고, 데이터 추출을 간소화하고, 생산성을 최적화하세요."
-"title": "고급 PDF-Excel 변환&#58; .NET 기술에 대한 Aspose.PDF 마스터"
+"title": "고급 PDF-Excel 변환: .NET 기술에 대한 Aspose.PDF 마스터"
 "url": "/ko/net/conversion-export/aspose-pdf-net-convert-pdfs-to-excel/"
 "weight": 1
 ---

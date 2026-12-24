@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Lär dig hur du effektivt hanterar XFA-formulär med Aspose.PDF för .NET. Den här guiden beskriver hur du enkelt laddar, redigerar och sparar PDF-filer."
-"title": "Bemästra XFA-formulärmanipulation med Aspose.PDF .NET &#5; En omfattande guide"
+"title": "Bemästra XFA-formulärmanipulation med Aspose.PDF .NET: En omfattande guide"
 "url": "/sv/net/forms-annotations/aspose-pdf-net-xfa-form-manipulation/"
 "weight": 1
 ---

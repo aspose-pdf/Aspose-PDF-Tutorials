@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u efficiënt eigenschappen van lijnannotaties in PDF's kunt lezen en bewerken met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Het beheersen van lijnannotaties in PDF's met Aspose.PDF .NET&#58; een uitgebreide C#-handleiding"
+"title": "Het beheersen van lijnannotaties in PDF's met Aspose.PDF .NET: een uitgebreide C#-handleiding"
 "url": "/nl/net/forms-annotations/aspose-pdf-net-line-annotations-csharp-guide/"
 "weight": 1
 ---

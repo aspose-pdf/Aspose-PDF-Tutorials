@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách sắp xếp hợp lý tùy chỉnh trường PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm các kỹ thuật thiết lập, chỉnh sửa và trang trí."
-"title": "Cải thiện các trường PDF với Aspose.PDF Facades trong .NET&#58; Hướng dẫn từng bước"
+"title": "Cải thiện các trường PDF với Aspose.PDF Facades trong .NET: Hướng dẫn từng bước"
 "url": "/vi/net/forms-annotations/aspose-pdf-facades-net-guide/"
 "weight": 1
 ---

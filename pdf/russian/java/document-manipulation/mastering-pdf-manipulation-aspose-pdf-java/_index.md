@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Узнайте, как освоить манипуляции PDF с помощью Aspose.PDF для Java. Это руководство охватывает эффективное открытие, изменение и сохранение PDF-файлов."
-"title": "Мастер манипуляций с PDF с помощью Aspose.PDF для Java&#58; Полное руководство"
+"title": "Мастер манипуляций с PDF с помощью Aspose.PDF для Java: Полное руководство"
 "url": "/ru/java/document-manipulation/mastering-pdf-manipulation-aspose-pdf-java/"
 "weight": 1
 ---

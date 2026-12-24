@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come sbloccare e decrittografare file PDF protetti utilizzando Aspose.PDF per .NET in C#. Questa guida illustra la configurazione, i passaggi di decrittografia e le best practice."
-"title": "Sblocca e decrittografa i file PDF con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Sblocca e decrittografa i file PDF con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/security-permissions/unlock-decrypt-pdf-files-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengekstrak paragraf dari dokumen PDF secara efisien menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup pengaturan, implementasi, dan aplikasi praktis."
-"title": "Ekstrak Paragraf dari PDF menggunakan Aspose.PDF .NET&#58; Panduan Lengkap untuk Operasi Teks"
+"title": "Ekstrak Paragraf dari PDF menggunakan Aspose.PDF .NET: Panduan Lengkap untuk Operasi Teks"
 "url": "/id/net/text-operations/extract-paragraphs-from-pdf-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 消除 PDF 檔案中不必要的開啟操作。本指南提供了逐步說明和最佳實踐。"
-"title": "如何使用 Aspose.PDF for .NET 刪除 PDF 開啟操作&#58;完整指南"
+"title": "如何使用 Aspose.PDF for .NET 刪除 PDF 開啟操作:完整指南"
 "url": "/zh-hant/net/document-manipulation/remove-pdf-open-action-aspose-dotnet-guide/"
 "weight": 1
 ---

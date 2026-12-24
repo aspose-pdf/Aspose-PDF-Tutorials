@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengekstrak file tertanam secara efisien dari portofolio PDF menggunakan Aspose.PDF untuk .NET, menyederhanakan alur kerja Anda dan menghemat waktu."
-"title": "Ekstrak File dari Portofolio PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Ekstrak File dari Portofolio PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/attachments-embedded-files/extract-files-aspose-pdf-net/"
 "weight": 1
 ---

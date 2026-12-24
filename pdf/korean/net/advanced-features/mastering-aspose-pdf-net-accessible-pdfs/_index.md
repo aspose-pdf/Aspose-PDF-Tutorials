@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF/UA-1 표준에 따라 접근 가능한 PDF 문서의 유효성을 검사하고 처리하는 방법을 알아보세요. 이 포괄적인 가이드를 통해 디지털 문서의 사용성을 향상시키세요."
-"title": "접근 가능한 PDF를 위한 Aspose.PDF .NET 마스터하기&#58; PDF/UA-1 문서 검증 및 처리"
+"title": "접근 가능한 PDF를 위한 Aspose.PDF .NET 마스터하기: PDF/UA-1 문서 검증 및 처리"
 "url": "/ko/net/advanced-features/mastering-aspose-pdf-net-accessible-pdfs/"
 "weight": 1
 ---

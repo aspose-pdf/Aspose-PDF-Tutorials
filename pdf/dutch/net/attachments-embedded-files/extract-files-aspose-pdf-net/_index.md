@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u met Aspose.PDF voor .NET op efficiënte wijze ingesloten bestanden uit een PDF-portfolio kunt extraheren. Zo stroomlijnt u uw workflow en bespaart u tijd."
-"title": "Bestanden uit een PDF-portfolio extraheren met Aspose.PDF voor .NET&#58; een complete handleiding"
+"title": "Bestanden uit een PDF-portfolio extraheren met Aspose.PDF voor .NET: een complete handleiding"
 "url": "/nl/net/attachments-embedded-files/extract-files-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak ulepszyć swoje dokumenty PDF, dodając linie przerywane za pomocą Aspose.PDF dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby uzyskać dopracowany, profesjonalny wygląd."
-"title": "Jak tworzyć linie przerywane w plikach PDF za pomocą Aspose.PDF dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak tworzyć linie przerywane w plikach PDF za pomocą Aspose.PDF dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/images-graphics/create-dashed-lines-aspose-pdf-net/"
 "weight": 1
 ---

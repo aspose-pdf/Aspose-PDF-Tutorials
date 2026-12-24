@@ -1,5 +1,5 @@
 ---
-title: "How to Concatenate PDF Files in Java Using Aspose.PDF&#58; A Comprehensive Guide"
+title: "How to Concatenate PDF Files in Java Using Aspose.PDF: A Comprehensive Guide"
 description: "Learn how to efficiently merge multiple PDF files into one using Aspose.PDF for Java with this step-by-step guide. Save time and streamline your document management tasks."
 date: "2025-04-14"
 weight: 1

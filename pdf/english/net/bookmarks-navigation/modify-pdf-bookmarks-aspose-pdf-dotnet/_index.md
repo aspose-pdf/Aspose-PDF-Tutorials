@@ -1,5 +1,5 @@
 ---
-title: "How to Modify PDF Bookmarks Using Aspose.PDF for .NET&#58; A Developer's Guide"
+title: "How to Modify PDF Bookmarks Using Aspose.PDF for .NET: A Developer's Guide"
 description: "Learn how to efficiently modify PDF bookmarks with Aspose.PDF for .NET using C#. Follow this developer's guide for step-by-step instructions, setup tips, and practical applications."
 date: "2025-04-12"
 weight: 1

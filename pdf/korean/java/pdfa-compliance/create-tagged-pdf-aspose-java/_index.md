@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 접근성이 높고 태그가 지정된 PDF를 만드는 방법을 알아보세요. 이 단계별 가이드를 통해 문서 접근성을 높이고 효율적으로 탐색해 보세요."
-"title": "Aspose.PDF for Java를 사용하여 태그가 지정된 PDF를 만드는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.PDF for Java를 사용하여 태그가 지정된 PDF를 만드는 방법: 포괄적인 가이드"
 "url": "/ko/java/pdfa-compliance/create-tagged-pdf-aspose-java/"
 "weight": 1
 ---

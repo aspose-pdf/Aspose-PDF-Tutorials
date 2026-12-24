@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách nhập dữ liệu XFDF vào biểu mẫu PDF một cách liền mạch bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm cài đặt, ví dụ mã và ứng dụng thực tế."
-"title": "Cách nhập dữ liệu XFDF vào PDF bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách nhập dữ liệu XFDF vào PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/"
 "weight": 1
 ---

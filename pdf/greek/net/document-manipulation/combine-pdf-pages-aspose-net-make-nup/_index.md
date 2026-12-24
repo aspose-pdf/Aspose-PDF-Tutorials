@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Μάθετε πώς να αναδιοργανώνετε σελίδες PDF χρησιμοποιώντας το Aspose.PDF για .NET. Αυτός ο οδηγός καλύπτει την εγκατάσταση, τον προγραμματισμό και τις πρακτικές εφαρμογές της λειτουργίας MakeNUp."
-"title": "Συνδυάστε σελίδες PDF σε .NET με το Aspose.PDF&#58; Ένας πλήρης οδηγός για διατάξεις MakeNUp"
+"title": "Συνδυάστε σελίδες PDF σε .NET με το Aspose.PDF: Ένας πλήρης οδηγός για διατάξεις MakeNUp"
 "url": "/el/net/document-manipulation/combine-pdf-pages-aspose-net-make-nup/"
 "weight": 1
 ---

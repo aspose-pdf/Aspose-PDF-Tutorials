@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 파일의 워터마크 개수를 세는 방법을 알아보세요. 이 종합 가이드에서는 설정, 코드 예제, 그리고 모범 사례를 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF의 워터마크 개수 세기&#58; 단계별 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF의 워터마크 개수 세기: 단계별 가이드"
 "url": "/ko/net/watermarks-backgrounds/count-watermarks-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

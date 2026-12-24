@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách xóa hiệu quả các hình ảnh cụ thể khỏi các trang PDF bằng Aspose.PDF cho Java. Hướng dẫn từng bước này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Cách xóa một hình ảnh cụ thể khỏi trang PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách xóa một hình ảnh cụ thể khỏi trang PDF bằng Aspose.PDF cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/document-manipulation/delete-image-pdf-page-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u efficiënt velden in PDF's kunt kopiëren met Aspose.PDF in C#. Deze handleiding behandelt de installatie, code-implementatie en praktische toepassingen."
-"title": "PDF-velden kopiëren met Aspose.PDF in C#&#58; een uitgebreide handleiding"
+"title": "PDF-velden kopiëren met Aspose.PDF in C#: een uitgebreide handleiding"
 "url": "/nl/net/document-manipulation/copy-pdf-fields-aspose-pdf-csharp/"
 "weight": 1
 ---

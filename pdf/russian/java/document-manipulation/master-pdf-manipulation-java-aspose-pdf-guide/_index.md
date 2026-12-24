@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Узнайте, как редактировать, конвертировать и управлять PDF-файлами программно с помощью Aspose.PDF для Java. Эффективно оптимизируйте свои рабочие процессы с документами."
-"title": "Мастер манипуляций с PDF-файлами в Java с помощью Aspose.PDF&#58; Руководство разработчика"
+"title": "Мастер манипуляций с PDF-файлами в Java с помощью Aspose.PDF: Руководство разработчика"
 "url": "/ru/java/document-manipulation/master-pdf-manipulation-java-aspose-pdf-guide/"
 "weight": 1
 ---

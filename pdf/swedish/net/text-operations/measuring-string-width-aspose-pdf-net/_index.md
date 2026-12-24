@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Lär dig hur du mäter strängbredder noggrant med hjälp av Aspose.PDF för .NET med Font- och TextState-objekt. Den här guiden täcker detaljerade implementeringssteg, praktiska tillämpningar och prestandatips."
-"title": "Hur man mäter strängbredd i Aspose.PDF för .NET &#55; En guide om användning av teckensnitt och texttillstånd"
+"title": "Hur man mäter strängbredd i Aspose.PDF för .NET: En guide om användning av teckensnitt och texttillstånd"
 "url": "/sv/net/text-operations/measuring-string-width-aspose-pdf-net/"
 "weight": 1
 ---

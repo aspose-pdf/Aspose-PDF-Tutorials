@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak ulepszyć swoje formularze PDF za pomocą JavaScript i Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurowanie, stosowanie akcji i rozwiązywanie problemów, aby uczynić Twoje dokumenty interaktywnymi."
-"title": "Ulepsz formularze PDF za pomocą JavaScript przy użyciu Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Ulepsz formularze PDF za pomocą JavaScript przy użyciu Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/forms-annotations/enhancing-pdf-forms-javascript-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Opanuj manipulację plikami PDF w Javie za pomocą Aspose.PDF. Dowiedz się, jak skutecznie otwierać, ładować i uzyskiwać dostęp do pól formularzy w plikach PDF."
-"title": "Manipulacja plikami PDF w Javie za pomocą Aspose.PDF&#58; Kompleksowy przewodnik po przetwarzaniu dokumentów"
+"title": "Manipulacja plikami PDF w Javie za pomocą Aspose.PDF: Kompleksowy przewodnik po przetwarzaniu dokumentów"
 "url": "/pl/java/document-manipulation/java-pdf-manipulation-aspose-pdf-guide/"
 "weight": 1
 ---

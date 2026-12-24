@@ -1,5 +1,5 @@
 ---
-"description": "Padroneggia gli elementi della struttura dei blocchi di testo PDF in Java&#58; una guida passo passo che utilizza Aspose.PDF per Java."
+"description": "Padroneggia gli elementi della struttura dei blocchi di testo PDF in Java: una guida passo passo che utilizza Aspose.PDF per Java."
 "linktitle": "Elementi della struttura del blocco di testo in PDF utilizzando Java"
 "second_title": "API di elaborazione PDF Java Aspose.PDF"
 "title": "Elementi della struttura del blocco di testo in PDF utilizzando Java"

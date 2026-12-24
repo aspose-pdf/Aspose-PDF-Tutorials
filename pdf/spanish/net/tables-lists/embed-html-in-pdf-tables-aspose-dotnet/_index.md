@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a incrustar HTML en tablas sin problemas con Aspose.PDF para .NET. Cree PDF dinámicos con formato de texto enriquecido sin esfuerzo."
-"title": "Incrustar HTML en tablas PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Incrustar HTML en tablas PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/tables-lists/embed-html-in-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

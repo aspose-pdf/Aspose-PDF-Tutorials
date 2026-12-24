@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF에서 접근성 있는 표를 만들고 스타일을 지정하는 방법을 알아보세요. 접근성 표준을 준수하는지 확인하세요."
-"title": "Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF에서 접근 가능한 표 만들기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF에서 접근 가능한 표 만들기: 종합 가이드"
 "url": "/ko/net/tables-lists/creating-accessible-tables-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

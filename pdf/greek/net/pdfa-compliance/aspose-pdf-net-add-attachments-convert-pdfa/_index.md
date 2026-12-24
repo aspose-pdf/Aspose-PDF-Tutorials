@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Ένα σεμινάριο κώδικα για το Aspose.PDF Net"
-"title": "Aspose.PDF .NET&#58; Προσθήκη συνημμένων και μετατροπή σε PDF/A"
+"title": "Aspose.PDF .NET: Προσθήκη συνημμένων και μετατροπή σε PDF/A"
 "url": "/el/net/pdfa-compliance/aspose-pdf-net-add-attachments-convert-pdfa/"
 "weight": 1
 ---

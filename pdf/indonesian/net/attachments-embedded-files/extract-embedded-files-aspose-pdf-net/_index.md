@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara mengekstrak dan mengelola file yang disematkan dalam dokumen PDF menggunakan Aspose.PDF for .NET. Ikuti panduan langkah demi langkah ini untuk penerapan yang lancar."
-"title": "Ekstrak File Tertanam dari PDF Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Ekstrak File Tertanam dari PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/attachments-embedded-files/extract-embedded-files-aspose-pdf-net/"
 "weight": 1
 ---

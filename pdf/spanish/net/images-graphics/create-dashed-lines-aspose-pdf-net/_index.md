@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a mejorar sus documentos PDF añadiendo líneas discontinuas con Aspose.PDF para .NET. Siga esta guía paso a paso para lograr un aspecto impecable y profesional."
-"title": "Cómo crear líneas discontinuas en archivos PDF con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Cómo crear líneas discontinuas en archivos PDF con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/images-graphics/create-dashed-lines-aspose-pdf-net/"
 "weight": 1
 ---

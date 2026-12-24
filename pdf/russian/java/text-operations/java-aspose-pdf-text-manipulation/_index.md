@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Узнайте, как выполнять текстовые манипуляции в Java PDF-файлах с помощью Aspose.PDF. Это руководство охватывает эффективную загрузку, поиск, извлечение и замену текста."
-"title": "Обработка текста Java PDF с помощью Aspose.PDF&#58; Полное руководство"
+"title": "Обработка текста Java PDF с помощью Aspose.PDF: Полное руководство"
 "url": "/ru/java/text-operations/java-aspose-pdf-text-manipulation/"
 "weight": 1
 ---

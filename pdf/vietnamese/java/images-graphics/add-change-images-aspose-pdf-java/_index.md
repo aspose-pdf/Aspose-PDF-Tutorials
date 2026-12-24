@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách dễ dàng thêm và sửa đổi hình ảnh trong PDF bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm việc tạo, chèn và tối ưu hóa hình ảnh trong tài liệu của bạn."
-"title": "Thêm và thay đổi hình ảnh trong PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Thêm và thay đổi hình ảnh trong PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/images-graphics/add-change-images-aspose-pdf-java/"
 "weight": 1
 ---

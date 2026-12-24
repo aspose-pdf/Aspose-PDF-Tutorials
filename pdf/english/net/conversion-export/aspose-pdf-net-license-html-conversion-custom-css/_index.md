@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.PDF .NET&#58; Convert PDF to HTML with Custom CSS"
+title: "Master Aspose.PDF .NET: Convert PDF to HTML with Custom CSS"
 description: "Learn how to apply an Aspose.PDF license and convert PDFs to HTML with custom CSS using C#. Unlock full document processing capabilities today."
 date: "2025-04-10"
 weight: 1

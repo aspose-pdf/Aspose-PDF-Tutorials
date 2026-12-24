@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF 문서를 생성, 수정 및 개선하는 방법을 알아보세요. 이 가이드를 따라 Java 프로젝트에 쉽게 통합하세요."
-"title": "Aspose.PDF for Java&#58; 프로젝트에서 PDF 생성 및 수정을 마스터하세요"
+"title": "Aspose.PDF for Java: 프로젝트에서 PDF 생성 및 수정을 마스터하세요"
 "url": "/ko/java/document-manipulation/aspose-pdf-java-creation-modification/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a añadir sellos de texto en cada página de sus documentos PDF con Aspose.PDF para .NET con nuestra guía paso a paso. Agilice el procesamiento de documentos."
-"title": "Cómo agregar un pie de página con sello de texto en archivos PDF con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Cómo agregar un pie de página con sello de texto en archivos PDF con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/"
 "weight": 1
 ---

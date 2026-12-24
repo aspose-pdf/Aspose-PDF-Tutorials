@@ -1,5 +1,5 @@
 ---
-title: "Remove Actions from PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Remove Actions from PDFs Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to remove unwanted actions from PDF files using Aspose.PDF for .NET in C#. Enhance your PDF manipulation skills with this detailed tutorial."
 date: "2025-04-12"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "เรียนรู้วิธีการส่งออกคำอธิบายประกอบจาก PDF อย่างมีประสิทธิภาพโดยใช้ Aspose.PDF สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การใช้งาน และแนวทางปฏิบัติที่ดีที่สุด"
-"title": "ส่งออกคำอธิบายประกอบ PDF ด้วย Aspose.PDF .NET&#58; คู่มือที่ครอบคลุม"
+"title": "ส่งออกคำอธิบายประกอบ PDF ด้วย Aspose.PDF .NET: คู่มือที่ครอบคลุม"
 "url": "/th/net/conversion-export/export-annotations-aspose-pdf-net/"
 "weight": 1
 ---

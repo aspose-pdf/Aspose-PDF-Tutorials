@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Découvrez comment mettre à jour dynamiquement les liens PDF avec Aspose.PDF pour .NET. Ce guide couvre la configuration, l'implémentation et le dépannage de la modification des hyperliens en C#."
-"title": "Définir les destinations des liens PDF avec Aspose.PDF pour .NET &#58; un guide complet pour la mise à jour des hyperliens dans les fichiers PDF"
+"title": "Définir les destinations des liens PDF avec Aspose.PDF pour .NET: un guide complet pour la mise à jour des hyperliens dans les fichiers PDF"
 "url": "/fr/net/bookmarks-navigation/set-pdf-link-destinations-aspose-pdf-net/"
 "weight": 1
 ---

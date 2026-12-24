@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF .NET 輕鬆地將附件新增至您的 PDF。本逐步指南涵蓋安裝、實施和實際應用。"
-"title": "如何使用 Aspose.PDF .NET&#58; 為 PDF 新增附件開發人員完整指南"
+"title": "如何使用 Aspose.PDF .NET: 為 PDF 新增附件開發人員完整指南"
 "url": "/zh-hant/net/attachments-embedded-files/add-attachments-aspose-pdf-net/"
 "weight": 1
 ---

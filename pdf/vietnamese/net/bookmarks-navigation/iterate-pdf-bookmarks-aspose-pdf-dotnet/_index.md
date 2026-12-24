@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách lặp lại qua các dấu trang PDF bằng Aspose.PDF cho .NET. Nâng cao khả năng quản lý tài liệu với hướng dẫn từng bước này."
-"title": "Lặp lại các dấu trang PDF trong .NET bằng Aspose.PDF&#58; Hướng dẫn toàn diện"
+"title": "Lặp lại các dấu trang PDF trong .NET bằng Aspose.PDF: Hướng dẫn toàn diện"
 "url": "/vi/net/bookmarks-navigation/iterate-pdf-bookmarks-aspose-pdf-dotnet/"
 "weight": 1
 ---

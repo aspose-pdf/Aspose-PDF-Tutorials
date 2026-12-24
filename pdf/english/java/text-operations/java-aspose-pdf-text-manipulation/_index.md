@@ -1,5 +1,5 @@
 ---
-title: "Java PDF Text Manipulation with Aspose.PDF&#58; A Complete Guide"
+title: "Java PDF Text Manipulation with Aspose.PDF: A Complete Guide"
 description: "Learn how to perform text manipulation in Java PDFs using Aspose.PDF. This guide covers loading, searching, extracting, and replacing text effectively."
 date: "2025-04-14"
 weight: 1

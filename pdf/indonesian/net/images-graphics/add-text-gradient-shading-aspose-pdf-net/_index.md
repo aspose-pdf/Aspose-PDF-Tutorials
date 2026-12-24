@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menambahkan teks bergradasi ke PDF menggunakan Aspose.PDF untuk .NET. Ikuti panduan ini untuk meningkatkan estetika dan keterbacaan dokumen."
-"title": "Menambahkan Teks dengan Gradient Shading di Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Menambahkan Teks dengan Gradient Shading di Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/images-graphics/add-text-gradient-shading-aspose-pdf-net/"
 "weight": 1
 ---

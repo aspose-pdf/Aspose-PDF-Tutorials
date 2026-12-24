@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Naučte se, jak ověřovat digitální podpisy v souborech PDF pomocí Aspose.PDF pro .NET. Zajistěte integritu a pravost dokumentu pomocí našeho podrobného návodu."
-"title": "Zvládnutí Aspose.PDF .NET&#58; Jak ověřovat digitální podpisy v souborech PDF"
+"title": "Zvládnutí Aspose.PDF .NET: Jak ověřovat digitální podpisy v souborech PDF"
 "url": "/cs/net/digital-signatures/aspose-pdf-net-verify-digital-signature/"
 "weight": 1
 ---

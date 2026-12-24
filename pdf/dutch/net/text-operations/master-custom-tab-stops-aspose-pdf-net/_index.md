@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u aangepaste tabstops in PDF-documenten kunt gebruiken met Aspose.PDF voor .NET. Zo verbetert u uw vaardigheden op het gebied van documentopmaak en presentatie."
-"title": "Aangepaste tabstops in PDF's onder de knie krijgen met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Aangepaste tabstops in PDF's onder de knie krijgen met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/text-operations/master-custom-tab-stops-aspose-pdf-net/"
 "weight": 1
 ---

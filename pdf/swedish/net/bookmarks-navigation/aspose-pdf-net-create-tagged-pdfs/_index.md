@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Lär dig hur du skapar tillgängliga taggade PDF-dokument med Aspose.PDF för .NET. Den här handledningen beskriver hur man ställer in titlar, lägger till rubriker och skapar textblock för att förbättra dokumenttillgängligheten."
-"title": "Skapa tillgängliga taggade PDF-filer med Aspose.PDF för .NET &#5; Mastering Headers and Text Blocks"
+"title": "Skapa tillgängliga taggade PDF-filer med Aspose.PDF för .NET: Mastering Headers and Text Blocks"
 "url": "/sv/net/bookmarks-navigation/aspose-pdf-net-create-tagged-pdfs/"
 "weight": 1
 ---

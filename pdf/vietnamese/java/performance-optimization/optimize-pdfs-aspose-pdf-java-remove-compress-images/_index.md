@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách tối ưu hóa tệp PDF bằng Aspose.PDF cho Java. Xóa các đối tượng không cần thiết và nén hình ảnh để nâng cao hiệu suất."
-"title": "Hướng dẫn Java Aspose.PDF&#58; Tối ưu hóa PDF bằng cách loại bỏ đối tượng và nén hình ảnh"
+"title": "Hướng dẫn Java Aspose.PDF: Tối ưu hóa PDF bằng cách loại bỏ đối tượng và nén hình ảnh"
 "url": "/vi/java/performance-optimization/optimize-pdfs-aspose-pdf-java-remove-compress-images/"
 "weight": 1
 ---

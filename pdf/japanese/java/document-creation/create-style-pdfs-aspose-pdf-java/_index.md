@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Javaを使用してPDFドキュメントを作成、スタイル設定、操作する方法を学びましょう。このガイドでは、セットアップからページの追加、線の描画まで、あらゆる内容を網羅しています。"
-"title": "総合ガイド&#58; Aspose.PDF for Java で PDF を作成し、スタイルを設定する"
+"title": "総合ガイド: Aspose.PDF for Java で PDF を作成し、スタイルを設定する"
 "url": "/ja/java/document-creation/create-style-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

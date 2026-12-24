@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come aggiungere annotazioni di testo libero ai documenti PDF utilizzando Aspose.PDF per Java. Questa guida illustra la configurazione, esempi di codice e applicazioni pratiche."
-"title": "Come aggiungere annotazioni di testo libero ai PDF utilizzando Aspose.PDF per Java&#58; una guida completa"
+"title": "Come aggiungere annotazioni di testo libero ai PDF utilizzando Aspose.PDF per Java: una guida completa"
 "url": "/it/java/forms-annotations/aspose-pdf-java-free-text-annotations/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak dodawać niestandardowe stemple stron lub znaki wodne do dokumentów PDF za pomocą Aspose.PDF dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby uzyskać skuteczną integrację i ulepszoną funkcjonalność dokumentu."
-"title": "Jak dodawać stemple stron w plikach PDF za pomocą Aspose.PDF dla .NET&#58; Kompletny przewodnik"
+"title": "Jak dodawać stemple stron w plikach PDF za pomocą Aspose.PDF dla .NET: Kompletny przewodnik"
 "url": "/pl/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

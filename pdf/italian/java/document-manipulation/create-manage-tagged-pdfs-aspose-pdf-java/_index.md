@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come creare documenti PDF accessibili e taggati con Aspose.PDF per Java. Migliora l'accessibilità dei documenti per gli screen reader configurando titoli, paragrafi, note e impostazioni di lingua."
-"title": "Crea e gestisci PDF con tag utilizzando Aspose.PDF per Java&#58; migliora l'accessibilità dei tuoi documenti"
+"title": "Crea e gestisci PDF con tag utilizzando Aspose.PDF per Java: migliora l'accessibilità dei tuoi documenti"
 "url": "/it/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

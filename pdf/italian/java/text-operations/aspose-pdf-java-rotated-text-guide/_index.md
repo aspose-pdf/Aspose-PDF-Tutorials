@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come creare e formattare frammenti di testo ruotati utilizzando Aspose.PDF per Java. Migliora i tuoi PDF con questa guida completa."
-"title": "Guida Java di Aspose.PDF&#58; padroneggia il testo ruotato nei PDF per una progettazione avanzata dei documenti"
+"title": "Guida Java di Aspose.PDF: padroneggia il testo ruotato nei PDF per una progettazione avanzata dei documenti"
 "url": "/it/java/text-operations/aspose-pdf-java-rotated-text-guide/"
 "weight": 1
 ---

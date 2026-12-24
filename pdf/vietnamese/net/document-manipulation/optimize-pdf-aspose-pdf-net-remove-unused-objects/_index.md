@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tối ưu hóa tệp PDF bằng cách loại bỏ các đối tượng không sử dụng với Aspose.PDF cho .NET, cải thiện kích thước tệp và hiệu suất."
-"title": "Tối ưu hóa PDF hiệu quả&#58; Xóa các đối tượng không sử dụng bằng Aspose.PDF cho .NET"
+"title": "Tối ưu hóa PDF hiệu quả: Xóa các đối tượng không sử dụng bằng Aspose.PDF cho .NET"
 "url": "/vi/net/document-manipulation/optimize-pdf-aspose-pdf-net-remove-unused-objects/"
 "weight": 1
 ---

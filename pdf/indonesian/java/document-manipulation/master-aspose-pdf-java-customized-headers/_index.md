@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara menambahkan dan menyesuaikan tajuk dalam PDF menggunakan Aspose.PDF dengan Java. Panduan ini mencakup penyelarasan, penskalaan, rotasi, dan banyak lagi untuk presentasi dokumen profesional."
-"title": "Menguasai Java Aspose.PDF untuk Header PDF yang Disesuaikan&#58; Panduan Lengkap"
+"title": "Menguasai Java Aspose.PDF untuk Header PDF yang Disesuaikan: Panduan Lengkap"
 "url": "/id/java/document-manipulation/master-aspose-pdf-java-customized-headers/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak PDF dosyalarındaki resimleri nasıl küçülteceğinizi öğrenin, kaliteyi korurken dosya boyutlarını azaltın. Daha hızlı yükleme ve verimli depolama için mükemmeldir."
-"title": "Aspose.PDF .NET&#58; ile PDF'lerde Hızlı Görüntü Küçültme Görüntüleri Verimli Şekilde Optimize Edin ve Sıkıştırın"
+"title": "Aspose.PDF .NET: ile PDF'lerde Hızlı Görüntü Küçültme Görüntüleri Verimli Şekilde Optimize Edin ve Sıkıştırın"
 "url": "/tr/net/images-graphics/optimize-pdf-images-aspose-net-fast-compression/"
 "weight": 1
 ---

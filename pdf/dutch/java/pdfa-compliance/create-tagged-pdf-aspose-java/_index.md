@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u toegankelijke, getagde PDF's maakt met Aspose.PDF voor Java. Verbeter de toegankelijkheid van documenten en navigeer efficiënt met deze stapsgewijze handleiding."
-"title": "Hoe u een getagde PDF maakt met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "Hoe u een getagde PDF maakt met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/pdfa-compliance/create-tagged-pdf-aspose-java/"
 "weight": 1
 ---

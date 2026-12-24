@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.PDF .NET&#58; Set Font for PDF Form Fields Easily"
+title: "Master Aspose.PDF .NET: Set Font for PDF Form Fields Easily"
 description: "Learn how to customize fonts in PDF form fields using Aspose.PDF for .NET with this detailed guide."
 date: "2025-04-10"
 weight: 1

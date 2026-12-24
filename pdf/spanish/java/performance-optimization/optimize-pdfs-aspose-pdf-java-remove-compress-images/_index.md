@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a optimizar archivos PDF con Aspose.PDF para Java. Elimine objetos innecesarios y comprima imágenes para mejorar el rendimiento."
-"title": "Tutorial de Java de Aspose.PDF&#58; Optimización de archivos PDF eliminando objetos y comprimiendo imágenes"
+"title": "Tutorial de Java de Aspose.PDF: Optimización de archivos PDF eliminando objetos y comprimiendo imágenes"
 "url": "/es/java/performance-optimization/optimize-pdfs-aspose-pdf-java-remove-compress-images/"
 "weight": 1
 ---

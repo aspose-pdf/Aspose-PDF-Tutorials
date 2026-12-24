@@ -1,5 +1,5 @@
 ---
-title: "How to Convert PDF to EPUB with Aspose.PDF for .NET&#58; Developer's Guide"
+title: "How to Convert PDF to EPUB with Aspose.PDF for .NET: Developer's Guide"
 description: "Learn how to convert PDF files to EPUB format using Aspose.PDF for .NET. Follow this step-by-step guide to enhance digital publishing and content accessibility."
 date: "2025-04-10"
 weight: 1

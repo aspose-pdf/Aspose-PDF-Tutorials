@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF를 사용하여 .NET 애플리케이션에서 PDF의 특정 페이지를 효율적으로 추출하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 사용 사례를 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 페이지 추출하기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 페이지 추출하기: 종합 가이드"
 "url": "/ko/net/document-manipulation/extract-pages-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDFs in interaktive HTML-Formate konvertieren – mit Echtzeit-Fortschrittsaktualisierungen. Ideal für digitale Vermarkter und E-Learning-Plattformen."
-"title": "Umfassender Leitfaden&#58; PDF-zu-HTML-Konvertierung mit Echtzeit-Fortschrittsaktualisierungen mit Aspose.PDF für .NET"
+"title": "Umfassender Leitfaden: PDF-zu-HTML-Konvertierung mit Echtzeit-Fortschrittsaktualisierungen mit Aspose.PDF für .NET"
 "url": "/de/net/conversion-export/pdf-to-html-conversion-progress-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 以程式設計方式選擇 PDF 中的單選按鈕。本指南涵蓋設定、程式碼範例和實際應用。"
-"title": "如何使用 Aspose.PDF .NET&#58; 在 PDF 中選擇單選按鈕綜合指南"
+"title": "如何使用 Aspose.PDF .NET: 在 PDF 中選擇單選按鈕綜合指南"
 "url": "/zh-hant/net/forms-annotations/select-radio-button-aspose-pdf-net/"
 "weight": 1
 ---

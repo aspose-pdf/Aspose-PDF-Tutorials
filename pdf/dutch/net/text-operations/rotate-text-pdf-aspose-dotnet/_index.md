@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u tekst in PDF-documenten kunt roteren met Aspose.PDF voor .NET. Deze uitgebreide handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "Roterende tekst in PDF's onder de knie krijgen met Aspose.PDF voor .NET&#58; een complete handleiding"
+"title": "Roterende tekst in PDF's onder de knie krijgen met Aspose.PDF voor .NET: een complete handleiding"
 "url": "/nl/net/text-operations/rotate-text-pdf-aspose-dotnet/"
 "weight": 1
 ---

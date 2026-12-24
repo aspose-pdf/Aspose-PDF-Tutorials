@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "เรียนรู้วิธีสร้างหนังสือ PDF แบบมืออาชีพโดยใช้ Aspose.PDF สำหรับ .NET และ C# คู่มือนี้ครอบคลุมถึงการตั้งค่า การใช้งาน และแนวทางปฏิบัติที่ดีที่สุด"
-"title": "วิธีการสร้าง PDF Booklets ด้วย Aspose.PDF .NET ใน C#&#58; คำแนะนำทีละขั้นตอน"
+"title": "วิธีการสร้าง PDF Booklets ด้วย Aspose.PDF .NET ใน C#: คำแนะนำทีละขั้นตอน"
 "url": "/th/net/document-creation/create-pdf-booklets-aspose-pdf-net-csharp-guide/"
 "weight": 1
 ---

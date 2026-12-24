@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Erfahren Sie, wie Sie mit Aspose.PDF für .NET interaktive JavaScript-Links zu PDFs hinzufügen. Diese Anleitung behandelt Einrichtung, Implementierung und praktische Anwendungen."
-"title": "Verbessern Sie die PDF-Interaktivität&#58; Fügen Sie JavaScript-Links mit Aspose.PDF für .NET in C# hinzu"
+"title": "Verbessern Sie die PDF-Interaktivität: Fügen Sie JavaScript-Links mit Aspose.PDF für .NET in C# hinzu"
 "url": "/de/net/forms-annotations/interactive-pdf-javascript-aspose-dotnet/"
 "weight": 1
 ---

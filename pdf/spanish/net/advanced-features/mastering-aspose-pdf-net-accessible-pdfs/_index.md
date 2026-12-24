@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a usar Aspose.PDF para .NET para validar y procesar documentos PDF accesibles según el estándar PDF/UA-1. Mejore la usabilidad de sus documentos digitales con esta guía completa."
-"title": "Domine Aspose.PDF .NET para PDF accesibles&#58; valide y procese documentos PDF/UA-1"
+"title": "Domine Aspose.PDF .NET para PDF accesibles: valide y procese documentos PDF/UA-1"
 "url": "/es/net/advanced-features/mastering-aspose-pdf-net-accessible-pdfs/"
 "weight": 1
 ---

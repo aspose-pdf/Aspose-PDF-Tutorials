@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara memodifikasi bookmark PDF secara efisien dengan Aspose.PDF for .NET menggunakan C#. Ikuti panduan pengembang ini untuk mendapatkan petunjuk langkah demi langkah, kiat pengaturan, dan aplikasi praktis."
-"title": "Cara Memodifikasi Bookmark PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Pengembang"
+"title": "Cara Memodifikasi Bookmark PDF Menggunakan Aspose.PDF untuk .NET: Panduan Pengembang"
 "url": "/id/net/bookmarks-navigation/modify-pdf-bookmarks-aspose-pdf-dotnet/"
 "weight": 1
 ---

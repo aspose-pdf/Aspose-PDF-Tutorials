@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách chuyển đổi biểu mẫu XFA động thành AcroForms chuẩn bằng Aspose.PDF cho .NET. Hướng dẫn từng bước này bao gồm thiết lập, quy trình chuyển đổi và mẹo khắc phục sự cố."
-"title": "Chuyển đổi XFA Forms sang AcroForms bằng Aspose.PDF cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Chuyển đổi XFA Forms sang AcroForms bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/forms-annotations/convert-xfa-to-acroforms-aspose-pdf-net/"
 "weight": 1
 ---

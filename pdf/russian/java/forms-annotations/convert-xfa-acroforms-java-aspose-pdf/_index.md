@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Узнайте, как легко преобразовать формы XFA в AcroForms с помощью Aspose.PDF для Java. Это руководство охватывает настройку, реализацию и оптимизацию."
-"title": "Конвертируйте XFA в AcroForms в Java с помощью Aspose.PDF&#58; Подробное руководство"
+"title": "Конвертируйте XFA в AcroForms в Java с помощью Aspose.PDF: Подробное руководство"
 "url": "/ru/java/forms-annotations/convert-xfa-acroforms-java-aspose-pdf/"
 "weight": 1
 ---

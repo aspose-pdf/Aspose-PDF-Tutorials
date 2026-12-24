@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a configurar y recuperar factores de zoom en documentos PDF con Aspose.PDF Java. Mejore la experiencia del usuario con la configuración automatizada de presentación de documentos."
-"title": "Aspose.PDF Java&#58; Cómo configurar y obtener niveles de zoom de PDF para una mejor presentación de documentos"
+"title": "Aspose.PDF Java: Cómo configurar y obtener niveles de zoom de PDF para una mejor presentación de documentos"
 "url": "/es/java/printing-rendering/aspose-pdf-java-set-get-zoom-factor/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Convert and Annotate PDFs with Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Convert and Annotate PDFs with Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to convert PDFs to images and highlight text using Aspose.PDF for .NET. This guide covers installation, code examples, and best practices."
 date: "2025-04-11"
 weight: 1

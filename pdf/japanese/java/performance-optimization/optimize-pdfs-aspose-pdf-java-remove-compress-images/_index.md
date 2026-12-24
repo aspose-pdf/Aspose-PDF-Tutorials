@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Javaを使用してPDFファイルを最適化する方法を学びましょう。不要なオブジェクトを削除し、画像を圧縮してパフォーマンスを向上させます。"
-"title": "Aspose.PDF Javaチュートリアル&#58; オブジェクトの削除と画像の圧縮によるPDFの最適化"
+"title": "Aspose.PDF Javaチュートリアル: オブジェクトの削除と画像の圧縮によるPDFの最適化"
 "url": "/ja/java/performance-optimization/optimize-pdfs-aspose-pdf-java-remove-compress-images/"
 "weight": 1
 ---

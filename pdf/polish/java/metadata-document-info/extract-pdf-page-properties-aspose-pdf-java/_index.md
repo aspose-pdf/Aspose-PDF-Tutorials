@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak wyodrębnić właściwości strony z dokumentu PDF za pomocą Aspose.PDF dla Java. Ten przewodnik obejmuje konfigurację, przykłady kodu i praktyczne zastosowania."
-"title": "Wyodrębnij właściwości strony PDF za pomocą Aspose.PDF dla Java&#58; Kompletny przewodnik"
+"title": "Wyodrębnij właściwości strony PDF za pomocą Aspose.PDF dla Java: Kompletny przewodnik"
 "url": "/pl/java/metadata-document-info/extract-pdf-page-properties-aspose-pdf-java/"
 "weight": 1
 ---

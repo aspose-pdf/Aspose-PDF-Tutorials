@@ -1,5 +1,5 @@
 ---
-title: "Export PDF Form Data to XFDF Using Aspose.PDF .NET&#58; A Complete Guide"
+title: "Export PDF Form Data to XFDF Using Aspose.PDF .NET: A Complete Guide"
 description: "Learn how to efficiently export data from PDF forms into XFDF format using Aspose.PDF for .NET. This guide covers setup, step-by-step instructions, and real-world applications."
 date: "2025-04-13"
 weight: 1

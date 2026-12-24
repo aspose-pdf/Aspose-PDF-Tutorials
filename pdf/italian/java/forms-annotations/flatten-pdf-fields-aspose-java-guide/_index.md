@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come appiattire tutti i campi di un documento PDF con Aspose.PDF per Java, rendendoli non modificabili e sicuri. Perfetto per migliorare le tue competenze nella gestione dei PDF in Java."
-"title": "Come appiattire i campi PDF usando Aspose.PDF per Java&#58; una guida completa"
+"title": "Come appiattire i campi PDF usando Aspose.PDF per Java: una guida completa"
 "url": "/it/java/forms-annotations/flatten-pdf-fields-aspose-java-guide/"
 "weight": 1
 ---

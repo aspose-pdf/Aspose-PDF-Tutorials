@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách trích xuất văn bản hiệu quả từ các tệp PDF nhiều cột trong các ứng dụng .NET của bạn bằng Aspose.PDF. Thực hiện theo hướng dẫn toàn diện này để thiết lập, triển khai và tối ưu hóa trích xuất văn bản cột."
-"title": "Trích xuất văn bản từ các cột PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất văn bản từ các cột PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/text-operations/pdf-column-text-extraction-aspose-dotnet/"
 "weight": 1
 ---

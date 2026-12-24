@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengambil dan mengubah jumlah halaman PDF secara efisien menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup pengaturan, penerapan, dan aplikasi praktis."
-"title": "Kuasai Manipulasi Jumlah Halaman PDF dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Kuasai Manipulasi Jumlah Halaman PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/document-manipulation/mastering-pdf-manipulation-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak łączyć strumienie PDF za pomocą Aspose.PDF dla .NET dzięki temu kompleksowemu przewodnikowi. Poznaj instrukcje krok po kroku, wymagania wstępne i praktyczne zastosowania."
-"title": "Jak łączyć strumienie PDF za pomocą Aspose.PDF dla .NET&#58; Kompletny przewodnik"
+"title": "Jak łączyć strumienie PDF za pomocą Aspose.PDF dla .NET: Kompletny przewodnik"
 "url": "/pl/net/document-manipulation/aspose-pdf-net-stream-concatenation-guide/"
 "weight": 1
 ---

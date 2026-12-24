@@ -1,5 +1,5 @@
 ---
-title: "Aspose.PDF Java&#58; Add Image Stamp to PDF - Guide for Document Manipulation"
+title: "Aspose.PDF Java: Add Image Stamp to PDF - Guide for Document Manipulation"
 description: "Learn how to add image stamps to your PDFs using Aspose.PDF for Java. This guide covers setup, implementation, and practical applications with code examples."
 date: "2025-04-14"
 weight: 1

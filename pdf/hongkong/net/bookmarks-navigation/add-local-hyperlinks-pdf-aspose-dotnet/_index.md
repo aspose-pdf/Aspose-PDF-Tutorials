@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何透過使用 Aspose.PDF for .NET 新增本機超連結來增強您的 PDF 文件。本逐步指南涵蓋了從設定到實施的所有內容，改善了導航和互動性。"
-"title": "使用 Aspose.PDF for .NET&#58; 將本機超連結新增至 PDF綜合指南"
+"title": "使用 Aspose.PDF for .NET: 將本機超連結新增至 PDF綜合指南"
 "url": "/zh-hant/net/bookmarks-navigation/add-local-hyperlinks-pdf-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuat dan memutar teks dalam dokumen PDF menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup inisialisasi, konfigurasi teks, dan tata letak kreatif dengan C#."
-"title": "Membuat & Memutar Teks dalam PDF Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap untuk Pengembang"
+"title": "Membuat & Memutar Teks dalam PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap untuk Pengembang"
 "url": "/id/net/text-operations/create-rotate-text-aspose-pdf-net/"
 "weight": 1
 ---

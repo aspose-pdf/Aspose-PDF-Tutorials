@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u uw PDF-documenten kunt verbeteren door gekleurde lijnlagen toe te voegen met Aspose.PDF voor .NET. Deze handleiding biedt stapsgewijze instructies en praktische toepassingen."
-"title": "Voeg gekleurde lijnlagen toe aan PDF's met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Voeg gekleurde lijnlagen toe aan PDF's met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/"
 "weight": 1
 ---

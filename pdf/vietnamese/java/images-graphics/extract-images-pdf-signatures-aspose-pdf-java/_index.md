@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách tự động trích xuất hình ảnh từ các trường chữ ký PDF bằng Aspose.PDF trong Java. Hợp lý hóa quy trình làm việc tài liệu của bạn với hướng dẫn từng bước này."
-"title": "Trích xuất hình ảnh từ chữ ký PDF bằng Aspose.PDF Java&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất hình ảnh từ chữ ký PDF bằng Aspose.PDF Java: Hướng dẫn toàn diện"
 "url": "/vi/java/images-graphics/extract-images-pdf-signatures-aspose-pdf-java/"
 "weight": 1
 ---

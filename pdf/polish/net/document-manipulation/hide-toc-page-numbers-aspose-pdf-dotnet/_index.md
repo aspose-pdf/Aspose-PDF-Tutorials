@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak usunąć numery stron ze spisu treści w plikach PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik oferuje instrukcje krok po kroku i kluczowe opcje konfiguracji."
-"title": "Ukryj numery stron spisu treści w plikach PDF za pomocą Aspose.PDF dla .NET&#58; Przewodnik krok po kroku"
+"title": "Ukryj numery stron spisu treści w plikach PDF za pomocą Aspose.PDF dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/document-manipulation/hide-toc-page-numbers-aspose-pdf-dotnet/"
 "weight": 1
 ---

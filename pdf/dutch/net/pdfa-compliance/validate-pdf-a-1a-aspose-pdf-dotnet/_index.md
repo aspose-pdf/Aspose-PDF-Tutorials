@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u PDF/A-1a-compliance kunt valideren met Aspose.PDF voor .NET. Deze handleiding biedt stapsgewijze instructies, codevoorbeelden en integratietips."
-"title": "PDF/A-1a valideren met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "PDF/A-1a valideren met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/pdfa-compliance/validate-pdf-a-1a-aspose-pdf-dotnet/"
 "weight": 1
 ---

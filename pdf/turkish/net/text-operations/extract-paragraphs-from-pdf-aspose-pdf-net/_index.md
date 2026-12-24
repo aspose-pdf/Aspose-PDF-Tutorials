@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak PDF belgelerinden paragrafları nasıl verimli bir şekilde çıkaracağınızı öğrenin. Bu kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.PDF .NET&#58;i kullanarak PDF'den Paragrafları Çıkarın Metin İşlemleri için Eksiksiz Bir Kılavuz"
+"title": "Aspose.PDF .NET:i kullanarak PDF'den Paragrafları Çıkarın Metin İşlemleri için Eksiksiz Bir Kılavuz"
 "url": "/tr/net/text-operations/extract-paragraphs-from-pdf-aspose-pdf-net/"
 "weight": 1
 ---

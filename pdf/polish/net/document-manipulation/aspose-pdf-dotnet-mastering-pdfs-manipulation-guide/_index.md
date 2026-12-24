@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Naucz się manipulować plikami PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje ładowanie dokumentów, wyszukiwanie tekstu i stosowanie adnotacji, takich jak przekreślenia."
-"title": "Opanuj manipulację plikami PDF za pomocą Aspose.PDF .NET&#58; Przewodnik ładowania, wyszukiwania i adnotacji"
+"title": "Opanuj manipulację plikami PDF za pomocą Aspose.PDF .NET: Przewodnik ładowania, wyszukiwania i adnotacji"
 "url": "/pl/net/document-manipulation/aspose-pdf-dotnet-mastering-pdfs-manipulation-guide/"
 "weight": 1
 ---

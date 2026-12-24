@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách cập nhật liên kết PDF động bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và khắc phục sự cố để sửa đổi siêu liên kết trong C#."
-"title": "Thiết lập đích liên kết PDF với Aspose.PDF cho .NET&#58; Hướng dẫn đầy đủ về cách cập nhật siêu liên kết trong PDF"
+"title": "Thiết lập đích liên kết PDF với Aspose.PDF cho .NET: Hướng dẫn đầy đủ về cách cập nhật siêu liên kết trong PDF"
 "url": "/vi/net/bookmarks-navigation/set-pdf-link-destinations-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 在 PDF 文件中新增自由文字註解。本指南涵蓋設定、程式碼範例和實際應用。"
-"title": "如何使用 Aspose.PDF for Java 為 PDF 新增自由文字註解&#58;綜合指南"
+"title": "如何使用 Aspose.PDF for Java 為 PDF 新增自由文字註解:綜合指南"
 "url": "/zh-hant/java/forms-annotations/aspose-pdf-java-free-text-annotations/"
 "weight": 1
 ---

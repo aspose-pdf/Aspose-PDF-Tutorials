@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u PDF-links dynamisch kunt bijwerken met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en probleemoplossing voor het wijzigen van hyperlinks in C#."
-"title": "PDF-linkbestemmingen instellen met Aspose.PDF voor .NET&#58; een complete handleiding voor het bijwerken van hyperlinks in PDF's"
+"title": "PDF-linkbestemmingen instellen met Aspose.PDF voor .NET: een complete handleiding voor het bijwerken van hyperlinks in PDF's"
 "url": "/nl/net/bookmarks-navigation/set-pdf-link-destinations-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come estrarre in modo efficiente il testo dai documenti PDF utilizzando Aspose.PDF per Java. Scopri istruzioni dettagliate, best practice e ottimizza il flusso di lavoro di elaborazione dei documenti."
-"title": "Padroneggia l'estrazione di testo dai PDF con Aspose.PDF Java&#58; una guida completa"
+"title": "Padroneggia l'estrazione di testo dai PDF con Aspose.PDF Java: una guida completa"
 "url": "/it/java/text-operations/master-text-extraction-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara menambahkan gambar ke dokumen PDF dengan mudah menggunakan Aspose.PDF untuk Java. Sempurnakan konten digital Anda dengan panduan lengkap ini."
-"title": "Menguasai Integrasi Gambar dalam PDF&#58; Panduan Langkah demi Langkah Menggunakan Aspose.PDF untuk Java"
+"title": "Menguasai Integrasi Gambar dalam PDF: Panduan Langkah demi Langkah Menggunakan Aspose.PDF untuk Java"
 "url": "/id/java/images-graphics/add-images-to-pdfs-using-aspose-pdf-for-java/"
 "weight": 1
 ---

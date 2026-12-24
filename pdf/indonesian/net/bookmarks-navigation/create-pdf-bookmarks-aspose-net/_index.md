@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara membuat halaman penanda di dokumen PDF Anda menggunakan Aspose.PDF for .NET. Tingkatkan navigasi dan kegunaan dengan contoh pengodean langkah demi langkah."
-"title": "Cara Membuat Halaman Bookmark di PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat Halaman Bookmark di PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/bookmarks-navigation/create-pdf-bookmarks-aspose-net/"
 "weight": 1
 ---

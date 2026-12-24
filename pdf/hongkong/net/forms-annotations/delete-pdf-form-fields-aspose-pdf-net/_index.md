@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 從 PDF 文件中刪除表單欄位。本實用指南涵蓋設定、實施和最佳實務。"
-"title": "如何在 .NET&#58; 中使用 Aspose.PDF 刪除 PDF 表單欄位逐步指南"
+"title": "如何在 .NET: 中使用 Aspose.PDF 刪除 PDF 表單欄位逐步指南"
 "url": "/zh-hant/net/forms-annotations/delete-pdf-form-fields-aspose-pdf-net/"
 "weight": 1
 ---

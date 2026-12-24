@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u PDF-bestanden converteert naar XPS-formaat met Aspose.PDF voor .NET. Volg onze stapsgewijze handleiding, inclusief installatie- en optimalisatietips."
-"title": "PDF naar XPS converteren met Aspose.PDF voor .NET&#58; een handleiding voor ontwikkelaars"
+"title": "PDF naar XPS converteren met Aspose.PDF voor .NET: een handleiding voor ontwikkelaars"
 "url": "/nl/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/"
 "weight": 1
 ---

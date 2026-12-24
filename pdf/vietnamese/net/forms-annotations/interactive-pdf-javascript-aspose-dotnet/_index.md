@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách thêm liên kết JavaScript tương tác vào PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Tăng cường tính tương tác của PDF&#58; Thêm liên kết JavaScript bằng Aspose.PDF cho .NET trong C#"
+"title": "Tăng cường tính tương tác của PDF: Thêm liên kết JavaScript bằng Aspose.PDF cho .NET trong C#"
 "url": "/vi/net/forms-annotations/interactive-pdf-javascript-aspose-dotnet/"
 "weight": 1
 ---

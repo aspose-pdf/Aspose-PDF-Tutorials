@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara menambahkan penanda anak dalam dokumen PDF menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Tambahkan Bookmark Anak dalam PDF dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Tambahkan Bookmark Anak dalam PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/bookmarks-navigation/add-child-bookmarks-aspose-pdf-net-guide/"
 "weight": 1
 ---

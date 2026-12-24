@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u toegankelijke, goed gestructureerde, getagde PDF's maakt met Aspose.PDF voor .NET. Zorg voor naleving van toegankelijkheidsnormen en verbeter de navigatie in uw documenten."
-"title": "Maak getagde PDF's met Aspose.PDF voor .NET&#58; een complete gids voor het verbeteren van de toegankelijkheid en documentstructuur"
+"title": "Maak getagde PDF's met Aspose.PDF voor .NET: een complete gids voor het verbeteren van de toegankelijkheid en documentstructuur"
 "url": "/nl/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

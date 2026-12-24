@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách chỉnh sửa, chuyển đổi và quản lý PDF theo chương trình với Aspose.PDF cho Java. Tối ưu hóa quy trình làm việc tài liệu của bạn một cách hiệu quả."
-"title": "Làm chủ thao tác PDF trong Java bằng Aspose.PDF&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Làm chủ thao tác PDF trong Java bằng Aspose.PDF: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/java/document-manipulation/master-pdf-manipulation-java-aspose-pdf-guide/"
 "weight": 1
 ---

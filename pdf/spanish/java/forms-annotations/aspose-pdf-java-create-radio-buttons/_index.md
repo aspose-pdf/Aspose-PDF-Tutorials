@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a crear formularios PDF dinámicos con Aspose.PDF para Java. Esta guía explica cómo añadir y aplicar estilos a botones de opción para que sus documentos sean interactivos."
-"title": "Creación de archivos PDF con Aspose.PDF para Java&#58; Agregar y aplicar estilo a botones de opción en formularios"
+"title": "Creación de archivos PDF con Aspose.PDF para Java: Agregar y aplicar estilo a botones de opción en formularios"
 "url": "/es/java/forms-annotations/aspose-pdf-java-create-radio-buttons/"
 "weight": 1
 ---

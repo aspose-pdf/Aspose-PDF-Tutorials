@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF의 텍스트를 바꾸는 방법(정규식 검색 및 글꼴 사용자 지정 포함)을 알아보세요. 문서 처리를 자동화하는 개발자에게 이상적입니다."
-"title": "Java용 Aspose.PDF&#58; PDF 텍스트 교체에 대한 포괄적인 가이드"
+"title": "Java용 Aspose.PDF: PDF 텍스트 교체에 대한 포괄적인 가이드"
 "url": "/ko/java/text-operations/aspose-pdf-java-text-replacement-guide/"
 "weight": 1
 ---

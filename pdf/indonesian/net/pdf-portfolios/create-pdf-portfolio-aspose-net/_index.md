@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuat portofolio PDF menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, penambahan file seperti Excel dan Word, serta praktik terbaik untuk manajemen dokumen yang efisien."
-"title": "Cara Membuat Portofolio PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Membuat Portofolio PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/pdf-portfolios/create-pdf-portfolio-aspose-net/"
 "weight": 1
 ---

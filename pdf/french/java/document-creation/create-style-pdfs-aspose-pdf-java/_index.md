@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Apprenez à créer, mettre en forme et manipuler des documents PDF avec Aspose.PDF pour Java. Ce guide couvre tous les aspects, de la configuration à l'ajout de pages et au traçage de lignes."
-"title": "Guide complet &#58; Créer et mettre en forme des PDF avec Aspose.PDF pour Java"
+"title": "Guide complet: Créer et mettre en forme des PDF avec Aspose.PDF pour Java"
 "url": "/fr/java/document-creation/create-style-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

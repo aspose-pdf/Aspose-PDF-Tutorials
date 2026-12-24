@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a mejorar sus formularios PDF con Aspose.PDF para .NET personalizando la apariencia y las fuentes de los campos. Siga nuestra guía para crear documentos profesionales."
-"title": "Cómo personalizar campos de formulario PDF con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Cómo personalizar campos de formulario PDF con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/forms-annotations/customize-pdf-form-fields-aspose-dotnet/"
 "weight": 1
 ---

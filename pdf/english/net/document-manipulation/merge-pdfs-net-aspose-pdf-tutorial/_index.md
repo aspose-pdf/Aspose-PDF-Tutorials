@@ -1,5 +1,5 @@
 ---
-title: "Merge PDFs in .NET Using Aspose.PDF&#58; A Comprehensive Guide"
+title: "Merge PDFs in .NET Using Aspose.PDF: A Comprehensive Guide"
 description: "Learn how to seamlessly merge PDF files using Aspose.PDF for .NET. This step-by-step guide covers setup, implementation, and practical applications."
 date: "2025-04-12"
 weight: 1

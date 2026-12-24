@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách trích xuất các thuộc tính trang như kích thước và số đo hộp từ PDF bằng Aspose.PDF cho .NET. Nâng cao quy trình xử lý tài liệu của bạn với hướng dẫn toàn diện này."
-"title": "Cách trích xuất thuộc tính trang PDF bằng Aspose.PDF .NET&#58; Hướng dẫn từng bước"
+"title": "Cách trích xuất thuộc tính trang PDF bằng Aspose.PDF .NET: Hướng dẫn từng bước"
 "url": "/vi/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/"
 "weight": 1
 ---

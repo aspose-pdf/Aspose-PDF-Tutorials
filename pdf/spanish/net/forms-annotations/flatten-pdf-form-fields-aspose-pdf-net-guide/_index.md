@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a usar Aspose.PDF para .NET para simplificar los campos de formularios PDF y garantizar la integridad y seguridad de los datos. Siga esta guía paso a paso con ejemplos de código."
-"title": "Cómo aplanar campos de formulario PDF con Aspose.PDF para .NET&#58; Guía para desarrolladores"
+"title": "Cómo aplanar campos de formulario PDF con Aspose.PDF para .NET: Guía para desarrolladores"
 "url": "/es/net/forms-annotations/flatten-pdf-form-fields-aspose-pdf-net-guide/"
 "weight": 1
 ---

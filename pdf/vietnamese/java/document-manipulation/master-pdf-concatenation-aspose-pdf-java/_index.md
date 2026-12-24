@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Học cách nối các tệp PDF hiệu quả với Aspose.PDF cho Java. Hướng dẫn này bao gồm thiết lập, triển khai mã và ứng dụng thực tế."
-"title": "Ghép nối PDF hiệu quả bằng Aspose.PDF Java&#58; Hướng dẫn toàn diện"
+"title": "Ghép nối PDF hiệu quả bằng Aspose.PDF Java: Hướng dẫn toàn diện"
 "url": "/vi/java/document-manipulation/master-pdf-concatenation-aspose-pdf-java/"
 "weight": 1
 ---

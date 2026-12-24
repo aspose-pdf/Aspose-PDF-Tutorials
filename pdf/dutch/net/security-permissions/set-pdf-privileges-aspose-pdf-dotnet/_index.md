@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u PDF-machtigingen instelt en beheert met Aspose.PDF voor .NET, zodat u uw documenten veilig kunt delen. Volg onze stapsgewijze handleiding voor een efficiënte implementatie."
-"title": "PDF-machtigingen instellen met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "PDF-machtigingen instellen met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/security-permissions/set-pdf-privileges-aspose-pdf-dotnet/"
 "weight": 1
 ---

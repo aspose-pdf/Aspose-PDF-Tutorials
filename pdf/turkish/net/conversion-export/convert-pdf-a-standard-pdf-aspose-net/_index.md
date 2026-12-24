@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Bu adım adım kılavuzla Aspose.PDF for .NET'i kullanarak PDF/A belgelerini sorunsuz bir şekilde standart PDF'lere nasıl dönüştüreceğinizi öğrenin."
-"title": "Aspose.PDF .NET&#58;i Kullanarak PDF/A'yı Standart PDF'ye Dönüştürme Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF .NET:i Kullanarak PDF/A'yı Standart PDF'ye Dönüştürme Kapsamlı Bir Kılavuz"
 "url": "/tr/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u programmatisch tekst in PDF-bestanden kunt vervangen met Aspose.PDF voor Java. Deze stapsgewijze handleiding behandelt de installatie, implementatie en aanbevolen procedures."
-"title": "Programmatisch tekst vervangen in PDF's met Aspose.PDF Java&#58; een complete handleiding"
+"title": "Programmatisch tekst vervangen in PDF's met Aspose.PDF Java: een complete handleiding"
 "url": "/nl/java/text-operations/replace-text-aspose-pdf-java-guide/"
 "weight": 1
 ---

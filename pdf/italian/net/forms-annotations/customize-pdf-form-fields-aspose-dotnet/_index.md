@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come migliorare i tuoi moduli PDF utilizzando Aspose.PDF per .NET personalizzando l'aspetto e i font dei campi modulo. Segui la nostra guida per creare documenti professionali."
-"title": "Come personalizzare i campi dei moduli PDF con Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Come personalizzare i campi dei moduli PDF con Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/forms-annotations/customize-pdf-form-fields-aspose-dotnet/"
 "weight": 1
 ---

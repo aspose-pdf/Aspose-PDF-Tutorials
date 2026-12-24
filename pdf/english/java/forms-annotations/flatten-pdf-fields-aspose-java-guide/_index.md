@@ -1,5 +1,5 @@
 ---
-title: "Flatten PDF Fields Using Aspose.PDF for Java&#58; A Comprehensive Guide"
+title: "Flatten PDF Fields Using Aspose.PDF for Java: A Comprehensive Guide"
 description: "Learn how to flatten all fields in a PDF document with Aspose.PDF for Java, making them non-editable and secure. Perfect for enhancing your Java PDF handling skills."
 date: "2025-04-14"
 weight: 1

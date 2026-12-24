@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tạo và xoay văn bản trong tài liệu PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm khởi tạo, cấu hình văn bản và bố cục sáng tạo bằng C#."
-"title": "Tạo & Xoay Văn Bản Trong PDF Sử Dụng Aspose.PDF .NET&#58; Hướng Dẫn Toàn Diện Cho Nhà Phát Triển"
+"title": "Tạo & Xoay Văn Bản Trong PDF Sử Dụng Aspose.PDF .NET: Hướng Dẫn Toàn Diện Cho Nhà Phát Triển"
 "url": "/vi/net/text-operations/create-rotate-text-aspose-pdf-net/"
 "weight": 1
 ---

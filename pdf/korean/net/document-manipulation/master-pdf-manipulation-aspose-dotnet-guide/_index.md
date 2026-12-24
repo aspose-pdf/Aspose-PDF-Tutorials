@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aspose.PDF for .NET을 사용하여 파일 연결, 페이지 추가, 텍스트 스탬프 삽입, 링크 생성 등 PDF 작업을 자동화하는 방법을 알아보세요."
-"title": "Aspose.PDF .NET을 활용한 PDF 조작 마스터하기&#58; 문서 자동화에 대한 포괄적인 가이드"
+"title": "Aspose.PDF .NET을 활용한 PDF 조작 마스터하기: 문서 자동화에 대한 포괄적인 가이드"
 "url": "/ko/net/document-manipulation/master-pdf-manipulation-aspose-dotnet-guide/"
 "weight": 1
 ---

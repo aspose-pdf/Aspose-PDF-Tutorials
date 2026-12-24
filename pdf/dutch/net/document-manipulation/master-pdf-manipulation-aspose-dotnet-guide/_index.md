@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Leer hoe u PDF-taken kunt automatiseren met Aspose.PDF voor .NET, zoals het samenvoegen van bestanden, het toevoegen van pagina's, het invoegen van tekststempels en het maken van koppelingen."
-"title": "Word een meester in PDF-manipulatie met Aspose.PDF .NET&#58; een uitgebreide gids voor documentautomatisering"
+"title": "Word een meester in PDF-manipulatie met Aspose.PDF .NET: een uitgebreide gids voor documentautomatisering"
 "url": "/nl/net/document-manipulation/master-pdf-manipulation-aspose-dotnet-guide/"
 "weight": 1
 ---

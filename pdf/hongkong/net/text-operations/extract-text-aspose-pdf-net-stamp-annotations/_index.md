@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 從 PDF 文件中的印章註釋中有效地提取文字。本教程涵蓋設定、實作和實際應用。"
-"title": "使用 Aspose.PDF .NET 從印章註釋中提取文字&#58; C# 開發人員綜合指南"
+"title": "使用 Aspose.PDF .NET 從印章註釋中提取文字: C# 開發人員綜合指南"
 "url": "/zh-hant/net/text-operations/extract-text-aspose-pdf-net-stamp-annotations/"
 "weight": 1
 ---

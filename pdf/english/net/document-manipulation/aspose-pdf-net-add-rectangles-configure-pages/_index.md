@@ -1,5 +1,5 @@
 ---
-title: "Add Rectangles & Configure PDF Pages with Aspose.PDF .NET&#58; A Comprehensive Guide"
+title: "Add Rectangles & Configure PDF Pages with Aspose.PDF .NET: A Comprehensive Guide"
 description: "Master adding rectangles and configuring pages in PDFs using Aspose.PDF for .NET. Follow this guide to learn document manipulation techniques effectively."
 date: "2025-04-11"
 weight: 1

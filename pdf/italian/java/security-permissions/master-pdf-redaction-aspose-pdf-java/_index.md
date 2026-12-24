@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come oscurare le informazioni sensibili nei PDF utilizzando Aspose.PDF per Java. Questa guida illustra passaggi dettagliati, best practice e suggerimenti per le prestazioni."
-"title": "Padroneggia la redazione dei PDF con Aspose.PDF in Java&#58; una guida completa per la sicurezza e le autorizzazioni"
+"title": "Padroneggia la redazione dei PDF con Aspose.PDF in Java: una guida completa per la sicurezza e le autorizzazioni"
 "url": "/it/java/security-permissions/master-pdf-redaction-aspose-pdf-java/"
 "weight": 1
 ---

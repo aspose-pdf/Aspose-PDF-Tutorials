@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak tworzyć profesjonalne broszury PDF za pomocą Aspose.PDF dla .NET i C#. Ten przewodnik obejmuje konfigurację, implementację i najlepsze praktyki."
-"title": "Jak tworzyć broszury PDF za pomocą Aspose.PDF .NET w C#&#58; Przewodnik krok po kroku"
+"title": "Jak tworzyć broszury PDF za pomocą Aspose.PDF .NET w C#: Przewodnik krok po kroku"
 "url": "/pl/net/document-creation/create-pdf-booklets-aspose-pdf-net-csharp-guide/"
 "weight": 1
 ---

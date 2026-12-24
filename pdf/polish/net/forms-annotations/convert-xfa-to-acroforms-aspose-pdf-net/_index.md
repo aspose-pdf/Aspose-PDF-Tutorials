@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak konwertować dynamiczne formularze XFA na standardowe formularze AcroForms przy użyciu Aspose.PDF dla .NET. Ten przewodnik krok po kroku obejmuje konfigurację, proces konwersji i wskazówki dotyczące rozwiązywania problemów."
-"title": "Konwersja formularzy XFA do AcroForms przy użyciu Aspose.PDF dla .NET&#58; Kompletny przewodnik"
+"title": "Konwersja formularzy XFA do AcroForms przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik"
 "url": "/pl/net/forms-annotations/convert-xfa-to-acroforms-aspose-pdf-net/"
 "weight": 1
 ---

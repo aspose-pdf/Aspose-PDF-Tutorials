@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Μάθετε πώς να ισοπεδώνετε όλα τα πεδία σε ένα έγγραφο PDF με το Aspose.PDF για Java, καθιστώντας τα μη επεξεργάσιμα και ασφαλή. Ιδανικό για τη βελτίωση των δεξιοτήτων σας στον χειρισμό PDF σε Java."
-"title": "Ισοπέδωση πεδίων PDF χρησιμοποιώντας το Aspose.PDF για Java&#58; Ένας πλήρης οδηγός"
+"title": "Ισοπέδωση πεδίων PDF χρησιμοποιώντας το Aspose.PDF για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/forms-annotations/flatten-pdf-fields-aspose-java-guide/"
 "weight": 1
 ---

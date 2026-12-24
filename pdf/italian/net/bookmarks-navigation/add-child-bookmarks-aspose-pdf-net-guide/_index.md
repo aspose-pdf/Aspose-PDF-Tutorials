@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Scopri come aggiungere segnalibri secondari nei documenti PDF utilizzando Aspose.PDF per .NET. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Aggiungere segnalibri figlio nei PDF con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Aggiungere segnalibri figlio nei PDF con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/bookmarks-navigation/add-child-bookmarks-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come automatizzare e semplificare la gestione dei metadati PDF utilizzando Aspose.PDF per .NET. Questa guida illustra configurazione, implementazione e best practice."
-"title": "Gestire i metadati PDF con Aspose.PDF per .NET&#58; una guida completa per gli sviluppatori"
+"title": "Gestire i metadati PDF con Aspose.PDF per .NET: una guida completa per gli sviluppatori"
 "url": "/it/net/metadata-document-info/manage-pdf-metadata-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

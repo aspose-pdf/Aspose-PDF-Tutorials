@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Lär dig hur du skapar tillgängliga, välstrukturerade taggade PDF-filer med Aspose.PDF för .NET. Säkerställ att tillgänglighetsstandarder följs och förbättra din dokumentnavigering."
-"title": "Skapa taggade PDF-filer med Aspose.PDF för .NET &#5; En komplett guide till att förbättra tillgänglighet och dokumentstruktur"
+"title": "Skapa taggade PDF-filer med Aspose.PDF för .NET: En komplett guide till att förbättra tillgänglighet och dokumentstruktur"
 "url": "/sv/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

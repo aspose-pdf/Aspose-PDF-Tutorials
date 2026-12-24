@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u formuliervelden uit PDF's kunt extraheren met Aspose.PDF voor Java. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Hoe u PDF-formuliervelden kunt extraheren met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "Hoe u PDF-formuliervelden kunt extraheren met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/forms-annotations/extract-pdf-form-fields-aspose-pdf-java/"
 "weight": 1
 ---

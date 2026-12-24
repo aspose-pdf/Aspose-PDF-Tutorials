@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tự động hóa và hợp lý hóa việc quản lý siêu dữ liệu PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Quản lý siêu dữ liệu PDF với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện dành cho nhà phát triển"
+"title": "Quản lý siêu dữ liệu PDF với Aspose.PDF cho .NET: Hướng dẫn toàn diện dành cho nhà phát triển"
 "url": "/vi/net/metadata-document-info/manage-pdf-metadata-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

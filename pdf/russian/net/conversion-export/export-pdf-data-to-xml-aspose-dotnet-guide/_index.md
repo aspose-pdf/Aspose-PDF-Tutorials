@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Узнайте, как эффективно экспортировать данные PDF-форм в структурированный XML с помощью Aspose.PDF для .NET — мощной библиотеки, предназначенной для работы с PDF-файлами."
-"title": "Экспорт данных PDF в XML с помощью Aspose.PDF для .NET&#58; Пошаговое руководство"
+"title": "Экспорт данных PDF в XML с помощью Aspose.PDF для .NET: Пошаговое руководство"
 "url": "/ru/net/conversion-export/export-pdf-data-to-xml-aspose-dotnet-guide/"
 "weight": 1
 ---

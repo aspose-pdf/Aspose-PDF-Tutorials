@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come aggiornare programmaticamente le annotazioni PDF utilizzando Aspose.PDF per .NET. Questa guida include suggerimenti su configurazione, implementazione e prestazioni."
-"title": "Aggiornare le annotazioni PDF con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Aggiornare le annotazioni PDF con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/forms-annotations/update-pdf-annotations-aspose-pdf-dotnet/"
 "weight": 1
 ---

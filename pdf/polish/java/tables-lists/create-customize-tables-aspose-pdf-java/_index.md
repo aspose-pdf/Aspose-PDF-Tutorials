@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Naucz się tworzyć i dostosowywać tabele PDF za pomocą Aspose.PDF dla Java. Ten przewodnik obejmuje konfigurację, tworzenie tabel, dostosowywanie i praktyczne zastosowania."
-"title": "Tworzenie i dostosowywanie tabel PDF za pomocą Aspose.PDF dla Java&#58; Kompletny przewodnik"
+"title": "Tworzenie i dostosowywanie tabel PDF za pomocą Aspose.PDF dla Java: Kompletny przewodnik"
 "url": "/pl/java/tables-lists/create-customize-tables-aspose-pdf-java/"
 "weight": 1
 ---

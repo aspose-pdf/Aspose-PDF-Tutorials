@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Un tutoriel de code pour Aspose.PDF Net"
-"title": "Maîtriser la manipulation PDF .NET &#58; chargement et suppression de tableaux"
+"title": "Maîtriser la manipulation PDF .NET: chargement et suppression de tableaux"
 "url": "/fr/net/tables-lists/master-dotnet-pdf-manipulation-load-remove-tables/"
 "weight": 1
 ---

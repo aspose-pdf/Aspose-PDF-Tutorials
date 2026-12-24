@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "掌握使用 Aspose.PDF for .NET 新增和擷取 PDF 表單欄位。本指南提供了帶有程式碼範例、最佳實踐和效能提示的逐步說明。"
-"title": "如何使用 Aspose.PDF for .NET&#58; 新增和提取 PDF 表單欄位綜合指南"
+"title": "如何使用 Aspose.PDF for .NET: 新增和提取 PDF 表單欄位綜合指南"
 "url": "/zh-hant/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/"
 "weight": 1
 ---

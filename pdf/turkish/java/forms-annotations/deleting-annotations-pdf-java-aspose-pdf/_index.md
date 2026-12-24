@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Bu kapsamlı kılavuzla Java için Aspose.PDF'yi kullanarak PDF'lerden açıklamaların nasıl silineceğini öğrenin. Belge otomasyonu üzerinde çalışan geliştiriciler için mükemmeldir."
-"title": "Aspose.PDF&#58; Kullanarak Java'da PDF Açıklamaları Nasıl Silinir Adım Adım Kılavuz"
+"title": "Aspose.PDF: Kullanarak Java'da PDF Açıklamaları Nasıl Silinir Adım Adım Kılavuz"
 "url": "/tr/java/forms-annotations/deleting-annotations-pdf-java-aspose-pdf/"
 "weight": 1
 ---

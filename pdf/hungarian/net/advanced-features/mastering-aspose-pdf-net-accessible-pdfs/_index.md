@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Ismerje meg, hogyan használható az Aspose.PDF for .NET az akadálymentes PDF dokumentumok PDF/UA-1 szabvány szerinti validálására és feldolgozására. Fokozza a digitális dokumentumok használhatóságát ezzel az átfogó útmutatóval."
-"title": "Master Aspose.PDF .NET akadálymentes PDF-ekhez&#58; PDF/UA-1 dokumentumok validálása és feldolgozása"
+"title": "Master Aspose.PDF .NET akadálymentes PDF-ekhez: PDF/UA-1 dokumentumok validálása és feldolgozása"
 "url": "/hu/net/advanced-features/mastering-aspose-pdf-net-accessible-pdfs/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengoptimalkan dokumen PDF menggunakan Aspose.PDF .NET untuk meningkatkan kinerja web dan waktu pemuatan yang lebih cepat. Tingkatkan keterlibatan pengguna dengan file PDF yang efisien."
-"title": "Mengoptimalkan PDF untuk Performa Web Menggunakan Aspose.PDF .NET&#58; Panduan Langkah demi Langkah"
+"title": "Mengoptimalkan PDF untuk Performa Web Menggunakan Aspose.PDF .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/performance-optimization/optimize-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

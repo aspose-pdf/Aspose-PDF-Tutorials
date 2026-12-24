@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 建立和設計具有專業外觀的 PDF 表格。本指南涵蓋設定、表格樣式和儲存文件。"
-"title": "如何使用 Aspose.PDF for Java 建立和設定 PDF 表格樣式&#58;逐步指南"
+"title": "如何使用 Aspose.PDF for Java 建立和設定 PDF 表格樣式:逐步指南"
 "url": "/zh-hant/java/tables-lists/create-style-pdf-tables-aspose-pdf-java/"
 "weight": 1
 ---

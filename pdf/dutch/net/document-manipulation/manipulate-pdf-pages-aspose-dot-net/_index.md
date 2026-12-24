@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u PDF-pagina's efficiënt kunt bewerken met Aspose.PDF voor .NET. Deze handleiding behandelt roteren, zoomen en het instellen van beginpunten zonder Adobe Acrobat."
-"title": "Efficiënte PDF-paginamanipulatie met Aspose.PDF voor .NET&#58; een handleiding voor ontwikkelaars"
+"title": "Efficiënte PDF-paginamanipulatie met Aspose.PDF voor .NET: een handleiding voor ontwikkelaars"
 "url": "/nl/net/document-manipulation/manipulate-pdf-pages-aspose-dot-net/"
 "weight": 1
 ---

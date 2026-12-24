@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u PDF-tabellen kunt maken en aanpassen met Aspose.PDF voor Java. Deze handleiding behandelt de installatie, het maken van tabellen, het aanpassen ervan en praktische toepassingen."
-"title": "Maak en pas PDF-tabellen aan met Aspose.PDF voor Java&#58; een complete gids"
+"title": "Maak en pas PDF-tabellen aan met Aspose.PDF voor Java: een complete gids"
 "url": "/nl/java/tables-lists/create-customize-tables-aspose-pdf-java/"
 "weight": 1
 ---

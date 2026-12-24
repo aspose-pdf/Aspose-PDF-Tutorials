@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF 문서의 특정 페이지에 있는 텍스트를 효율적으로 바꾸는 방법을 알아보세요. 문서 편집 작업을 쉽고 정확하게 자동화하세요."
-"title": "Aspose.PDF for Java를 사용하여 특정 PDF 페이지의 텍스트 바꾸기&#58; 종합 가이드"
+"title": "Aspose.PDF for Java를 사용하여 특정 PDF 페이지의 텍스트 바꾸기: 종합 가이드"
 "url": "/ko/java/text-operations/replace-text-page-specific-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": ".NET için Aspose.PDF kullanarak PDF belgelerine sayfa sonları eklemeyi öğrenin. Kurulum, ayarlama ve uygulama konusunda adım adım kılavuzumuzu izleyin."
-"title": ".NET için Aspose.PDF Kullanarak PDF'ye Sayfa Sonları Ekleyin&#58; Tam Bir Kılavuz"
+"title": ".NET için Aspose.PDF Kullanarak PDF'ye Sayfa Sonları Ekleyin: Tam Bir Kılavuz"
 "url": "/tr/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/"
 "weight": 1
 ---

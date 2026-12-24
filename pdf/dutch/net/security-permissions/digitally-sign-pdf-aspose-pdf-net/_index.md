@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u PDF-documenten digitaal kunt ondertekenen en verifiëren met Aspose.PDF voor .NET, met stapsgewijze instructies, aanbevolen procedures en technische inzichten."
-"title": "PDF's digitaal ondertekenen met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "PDF's digitaal ondertekenen met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/"
 "weight": 1
 ---

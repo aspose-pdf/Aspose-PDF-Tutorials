@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u PDF-documenten kunt converteren naar HTML-formaat met Aspose.PDF voor .NET, inclusief het aanpassen van afbeeldings-URL's en het implementeren van een op maat gemaakte strategie voor besparing van bronnen."
-"title": "Converteer PDF naar HTML met aangepaste afbeeldings-URL's met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "Converteer PDF naar HTML met aangepaste afbeeldings-URL's met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/conversion-export/convert-pdf-html-custom-image-urls-aspose-pdf-net/"
 "weight": 1
 ---

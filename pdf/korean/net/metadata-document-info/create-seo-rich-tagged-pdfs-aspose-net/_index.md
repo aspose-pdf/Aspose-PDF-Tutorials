@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 접근성이 뛰어나고 SEO 친화적인 태그가 지정된 PDF를 만드는 방법을 알아보세요. 문서 접근성을 높이고, 검색 엔진 색인을 개선하고, 검색 가능성을 높여 보세요."
-"title": "Aspose.PDF for .NET을 사용하여 SEO에 최적화된 태그가 지정된 PDF 만들기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 SEO에 최적화된 태그가 지정된 PDF 만들기: 종합 가이드"
 "url": "/ko/net/metadata-document-info/create-seo-rich-tagged-pdfs-aspose-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a eliminar elementos de lista en formularios PDF de forma eficiente con Aspose.PDF para .NET. Esta guía completa abarca la configuración, ejemplos de código y prácticas recomendadas."
-"title": "Cómo eliminar elementos de lista de archivos PDF con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Cómo eliminar elementos de lista de archivos PDF con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/tables-lists/delete-list-item-pdf-aspose-net-guide/"
 "weight": 1
 ---

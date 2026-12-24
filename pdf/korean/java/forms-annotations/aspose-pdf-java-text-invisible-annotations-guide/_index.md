@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF에 텍스트와 보이지 않는 주석을 추가하는 방법을 알아보세요. 단계별 가이드를 통해 효율적으로 문서를 개선해 보세요."
-"title": "Aspose.PDF for Java를 사용하여 PDF에 텍스트 및 보이지 않는 주석 추가하기&#58; 종합 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF에 텍스트 및 보이지 않는 주석 추가하기: 종합 가이드"
 "url": "/ko/java/forms-annotations/aspose-pdf-java-text-invisible-annotations-guide/"
 "weight": 1
 ---

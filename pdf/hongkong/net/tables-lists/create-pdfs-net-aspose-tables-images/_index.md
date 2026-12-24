@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "學習使用 Aspose.PDF for .NET 建立具有表格和圖像的專業外觀 PDF。本教程涵蓋了從基本設定到高級功能的所有內容。"
-"title": "使用 Aspose&#58; 在 .NET 中建立 PDF輕鬆新增表格和圖像"
+"title": "使用 Aspose: 在 .NET 中建立 PDF輕鬆新增表格和圖像"
 "url": "/zh-hant/net/tables-lists/create-pdfs-net-aspose-tables-images/"
 "weight": 1
 ---

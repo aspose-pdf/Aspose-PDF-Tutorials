@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Erfahren Sie, wie Sie PDFs mit Aspose.PDF für .NET bearbeiten. Diese Anleitung behandelt das Laden, Speichern und Ersetzen von Text in PDFs – ideal für Entwickler, die Wert auf Effizienz legen."
-"title": "Ultimativer Leitfaden zur PDF-Manipulation mit Aspose.PDF .NET&#58; Text effizient laden, speichern und ersetzen"
+"title": "Ultimativer Leitfaden zur PDF-Manipulation mit Aspose.PDF .NET: Text effizient laden, speichern und ersetzen"
 "url": "/de/net/document-manipulation/master-pdf-manipulation-aspose-pdf-net/"
 "weight": 1
 ---

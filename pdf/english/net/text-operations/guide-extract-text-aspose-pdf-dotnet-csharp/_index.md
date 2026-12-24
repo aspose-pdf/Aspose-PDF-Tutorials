@@ -1,5 +1,5 @@
 ---
-title: "Mastering Text Extraction from PDFs&#58; A Complete Guide Using Aspose.PDF for .NET in C#"
+title: "Mastering Text Extraction from PDFs: A Complete Guide Using Aspose.PDF for .NET in C#"
 description: "Learn how to seamlessly extract text from PDF files using Aspose.PDF for .NET. This comprehensive guide covers setup, implementation, and best practices."
 date: "2025-04-13"
 weight: 1

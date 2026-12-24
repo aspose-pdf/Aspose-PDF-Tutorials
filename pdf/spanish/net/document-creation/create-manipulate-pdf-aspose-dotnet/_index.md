@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a crear, manipular y mejorar documentos PDF con Aspose.PDF para .NET. Domine la adición de gráficos y texto transparente en sus PDF."
-"title": "Cómo crear y manipular archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo crear y manipular archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/document-creation/create-manipulate-pdf-aspose-dotnet/"
 "weight": 1
 ---

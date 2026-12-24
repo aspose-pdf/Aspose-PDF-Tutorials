@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF의 특정 영역에서 텍스트를 추출하는 방법을 알아보세요. 이 단계별 가이드를 따라 문서 처리 작업을 향상시켜 보세요."
-"title": "Aspose.PDF for Java를 사용하여 PDF 영역에서 텍스트 추출하기&#58; 종합 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF 영역에서 텍스트 추출하기: 종합 가이드"
 "url": "/ko/java/text-operations/extract-text-region-aspose-pdf-java/"
 "weight": 1
 ---

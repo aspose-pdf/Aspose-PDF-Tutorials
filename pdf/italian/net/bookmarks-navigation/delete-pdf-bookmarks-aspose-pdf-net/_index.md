@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Scopri come eliminare in modo efficiente i segnalibri dai tuoi PDF utilizzando Aspose.PDF per .NET. Questa guida passo passo illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Eliminare i segnalibri PDF utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Eliminare i segnalibri PDF utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/bookmarks-navigation/delete-pdf-bookmarks-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Μάθετε πώς να χρησιμοποιείτε το Aspose.PDF για .NET για την επικύρωση και την επεξεργασία προσβάσιμων εγγράφων PDF σύμφωνα με το πρότυπο PDF/UA-1. Βελτιώστε την χρηστικότητα των ψηφιακών εγγράφων με αυτόν τον ολοκληρωμένο οδηγό."
-"title": "Master Aspose.PDF .NET για προσβάσιμα PDF&#58; Επικύρωση και επεξεργασία εγγράφων PDF/UA-1"
+"title": "Master Aspose.PDF .NET για προσβάσιμα PDF: Επικύρωση και επεξεργασία εγγράφων PDF/UA-1"
 "url": "/el/net/advanced-features/mastering-aspose-pdf-net-accessible-pdfs/"
 "weight": 1
 ---

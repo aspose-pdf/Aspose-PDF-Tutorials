@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF 문서에서 표를 만들고, 스타일을 지정하고, 관리하는 방법을 알아보세요. 단계별 지침을 통해 문서 자동화에 필수적인 기술을 익혀보세요."
-"title": "Aspose.PDF for Java를 사용하여 PDF에서 표 만들기 및 스타일 지정하기&#58; 종합 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF에서 표 만들기 및 스타일 지정하기: 종합 가이드"
 "url": "/ko/java/tables-lists/aspose-pdf-java-create-style-tables/"
 "weight": 1
 ---

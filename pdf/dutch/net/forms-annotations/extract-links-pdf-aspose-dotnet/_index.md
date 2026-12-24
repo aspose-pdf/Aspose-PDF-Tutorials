@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u links uit PDF's kunt extraheren met Aspose.PDF voor .NET met deze stapsgewijze handleiding. Verbeter uw vaardigheden in documentverwerking."
-"title": "Links uit PDF's extraheren met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Links uit PDF's extraheren met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/forms-annotations/extract-links-pdf-aspose-dotnet/"
 "weight": 1
 ---

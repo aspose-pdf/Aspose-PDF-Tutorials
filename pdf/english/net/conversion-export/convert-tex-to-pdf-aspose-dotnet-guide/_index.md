@@ -1,5 +1,5 @@
 ---
-title: "Convert TeX to PDF Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "Convert TeX to PDF Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to seamlessly convert TeX files to PDFs using Aspose.PDF for .NET with this detailed guide. Discover tips and best practices for efficient conversion."
 date: "2025-04-10"
 weight: 1

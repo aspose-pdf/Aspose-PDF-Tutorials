@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara mengatur dan mengelola izin PDF dengan Aspose.PDF untuk .NET, guna memastikan pembagian dokumen yang aman. Ikuti panduan langkah demi langkah kami untuk penerapan yang efisien."
-"title": "Cara Mengatur Izin PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengatur Izin PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/security-permissions/set-pdf-privileges-aspose-pdf-dotnet/"
 "weight": 1
 ---

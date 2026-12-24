@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách triển khai chữ ký số an toàn trên tệp PDF bằng Aspose.PDF cho .NET, bao gồm cả việc loại bỏ các trường tùy chọn."
-"title": "Cách triển khai chữ ký số trong .NET với Aspose.PDF&#58; Hướng dẫn toàn diện"
+"title": "Cách triển khai chữ ký số trong .NET với Aspose.PDF: Hướng dẫn toàn diện"
 "url": "/vi/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/"
 "weight": 1
 ---

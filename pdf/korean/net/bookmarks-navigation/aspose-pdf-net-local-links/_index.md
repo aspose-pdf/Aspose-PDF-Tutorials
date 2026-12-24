@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 로컬 링크를 추가하여 PDF 문서를 개선하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에 로컬 링크 추가하기&#58; 개발자 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에 로컬 링크 추가하기: 개발자 가이드"
 "url": "/ko/net/bookmarks-navigation/aspose-pdf-net-local-links/"
 "weight": 1
 ---

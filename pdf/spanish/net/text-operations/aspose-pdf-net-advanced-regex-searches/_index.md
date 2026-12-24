@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a realizar búsquedas avanzadas de expresiones regulares en documentos PDF utilizando Aspose.PDF para .NET, cubriendo coincidencias exactas, distinción entre mayúsculas y minúsculas y extracción de hipervínculos."
-"title": "Búsquedas avanzadas de expresiones regulares en archivos PDF con Aspose.PDF .NET&#58; una guía completa"
+"title": "Búsquedas avanzadas de expresiones regulares en archivos PDF con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/text-operations/aspose-pdf-net-advanced-regex-searches/"
 "weight": 1
 ---

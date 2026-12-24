@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara mengonversi dokumen HTML secara efisien menjadi PDF yang tampak profesional menggunakan Aspose.PDF .NET. Temukan teknik untuk menangani sumber daya eksternal dan merender konten yang kompleks."
-"title": "Cara Mengonversi HTML ke PDF dengan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Cara Mengonversi HTML ke PDF dengan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/conversion-export/convert-html-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

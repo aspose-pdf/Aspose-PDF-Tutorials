@@ -1,5 +1,5 @@
 ---
-title: "How to Select a RadioButton in PDF using Aspose.PDF .NET&#58; A Comprehensive Guide"
+title: "How to Select a RadioButton in PDF using Aspose.PDF .NET: A Comprehensive Guide"
 description: "Learn how to programmatically select radio buttons within PDFs using Aspose.PDF for .NET. This guide covers setup, code examples, and practical applications."
 date: "2025-04-10"
 weight: 1

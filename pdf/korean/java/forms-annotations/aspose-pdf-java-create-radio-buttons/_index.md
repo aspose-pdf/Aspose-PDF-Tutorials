@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 동적 PDF 양식을 만드는 방법을 알아보세요. 이 가이드에서는 라디오 버튼을 추가하고 스타일을 지정하여 문서를 인터랙티브하게 만드는 방법을 다룹니다."
-"title": "Aspose.PDF for Java를 사용하여 PDF 만들기&#58; 양식에 라디오 버튼 추가 및 스타일 지정"
+"title": "Aspose.PDF for Java를 사용하여 PDF 만들기: 양식에 라디오 버튼 추가 및 스타일 지정"
 "url": "/ko/java/forms-annotations/aspose-pdf-java-create-radio-buttons/"
 "weight": 1
 ---

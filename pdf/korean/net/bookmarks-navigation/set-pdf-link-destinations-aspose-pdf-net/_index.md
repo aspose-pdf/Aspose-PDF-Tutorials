@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 링크를 동적으로 업데이트하는 방법을 알아보세요. 이 가이드에서는 C#에서 하이퍼링크를 수정하기 위한 설정, 구현 및 문제 해결 방법을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 링크 대상 설정하기&#58; PDF의 하이퍼링크 업데이트를 위한 완벽한 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 링크 대상 설정하기: PDF의 하이퍼링크 업데이트를 위한 완벽한 가이드"
 "url": "/ko/net/bookmarks-navigation/set-pdf-link-destinations-aspose-pdf-net/"
 "weight": 1
 ---

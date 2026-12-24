@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come sostituire in modo efficiente le immagini nei documenti PDF utilizzando Aspose.PDF per .NET. Questa guida completa illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Come sostituire le immagini nei PDF utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Come sostituire le immagini nei PDF utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/images-graphics/replace-images-aspose-pdf-net-tutorial/"
 "weight": 1
 ---

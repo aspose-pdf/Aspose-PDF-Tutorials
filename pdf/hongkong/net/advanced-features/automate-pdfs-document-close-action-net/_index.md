@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何透過新增互動式文件關閉操作使用 Aspose.PDF for .NET 自動化 PDF 工作流程。增強使用者參與度並簡化流程。"
-"title": "在 .NET 中自動化 PDF&#58;使用 Aspose.PDF 實現文件關閉操作"
+"title": "在 .NET 中自動化 PDF:使用 Aspose.PDF 實現文件關閉操作"
 "url": "/zh-hant/net/advanced-features/automate-pdfs-document-close-action-net/"
 "weight": 1
 ---

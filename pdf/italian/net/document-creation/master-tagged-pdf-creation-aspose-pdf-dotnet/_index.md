@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come creare PDF accessibili e ben strutturati con tag utilizzando Aspose.PDF per .NET. Questa guida illustra come impostare le proprietà del documento, aggiungere link e incorporare immagini."
-"title": "Padroneggia la creazione di PDF con tag con Aspose.PDF per .NET&#58; una guida completa all'accessibilità e alla SEO"
+"title": "Padroneggia la creazione di PDF con tag con Aspose.PDF per .NET: una guida completa all'accessibilità e alla SEO"
 "url": "/it/net/document-creation/master-tagged-pdf-creation-aspose-pdf-dotnet/"
 "weight": 1
 ---

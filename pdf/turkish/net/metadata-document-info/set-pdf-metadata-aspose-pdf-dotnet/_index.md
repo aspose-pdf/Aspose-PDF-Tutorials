@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aspose.PDF for .NET kullanarak PDF'lerde yazar, başlık ve anahtar kelimeler gibi meta verileri etkili bir şekilde nasıl ayarlayacağınızı öğrenin. Bu kapsamlı kılavuzla belge yönetimi iş akışınızı basitleştirin."
-"title": "Aspose.PDF for .NET Kullanarak PDF Belge Meta Verilerini Ayarlama&#58; Bir Geliştiricinin Kılavuzu"
+"title": "Aspose.PDF for .NET Kullanarak PDF Belge Meta Verilerini Ayarlama: Bir Geliştiricinin Kılavuzu"
 "url": "/tr/net/metadata-document-info/set-pdf-metadata-aspose-pdf-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Padroneggia la manipolazione di PDF in Java con Aspose.PDF. Scopri come aprire, caricare e accedere ai campi modulo nei PDF in modo efficace."
-"title": "Manipolazione PDF Java con Aspose.PDF&#58; una guida completa all'elaborazione dei documenti"
+"title": "Manipolazione PDF Java con Aspose.PDF: una guida completa all'elaborazione dei documenti"
 "url": "/it/java/document-manipulation/java-pdf-manipulation-aspose-pdf-guide/"
 "weight": 1
 ---

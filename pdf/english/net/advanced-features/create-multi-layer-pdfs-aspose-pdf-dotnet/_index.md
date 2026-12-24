@@ -1,5 +1,5 @@
 ---
-title: "How to Create Multi-Layer PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "How to Create Multi-Layer PDFs Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to create dynamic and interactive multi-layered PDF documents using Aspose.PDF for .NET with this step-by-step guide."
 date: "2025-04-11"
 weight: 1

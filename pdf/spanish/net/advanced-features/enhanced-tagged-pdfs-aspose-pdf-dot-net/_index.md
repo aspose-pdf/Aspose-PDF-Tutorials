@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a crear archivos PDF etiquetados y accesibles con Aspose.PDF para .NET. Configure títulos, texto alternativo y atributos de diseño como BBox con C#. Mejore la accesibilidad de los documentos."
-"title": "Cree archivos PDF etiquetados accesibles con Aspose.PDF para .NET&#58; mejore títulos, texto alternativo y diseño"
+"title": "Cree archivos PDF etiquetados accesibles con Aspose.PDF para .NET: mejore títulos, texto alternativo y diseño"
 "url": "/es/net/advanced-features/enhanced-tagged-pdfs-aspose-pdf-dot-net/"
 "weight": 1
 ---

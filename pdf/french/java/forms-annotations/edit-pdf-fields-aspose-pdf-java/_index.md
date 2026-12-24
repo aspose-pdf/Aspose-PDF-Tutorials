@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Apprenez à modifier et gérer par programmation les champs de formulaire PDF avec Aspose.PDF pour Java. Maîtrisez l'ouverture, la modification et l'accès aux documents PDF."
-"title": "Modifier les champs PDF avec Aspose.PDF pour Java &#58; un guide étape par étape"
+"title": "Modifier les champs PDF avec Aspose.PDF pour Java: un guide étape par étape"
 "url": "/fr/java/forms-annotations/edit-pdf-fields-aspose-pdf-java/"
 "weight": 1
 ---

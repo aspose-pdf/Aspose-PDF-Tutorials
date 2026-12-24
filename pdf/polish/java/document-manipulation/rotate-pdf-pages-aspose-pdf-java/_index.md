@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak obracać strony PDF z pionowego na poziomy za pomocą Aspose.PDF dla Java. Ten przewodnik obejmuje instalację, implementację kodu i rzeczywiste zastosowania."
-"title": "Obróć strony PDF do orientacji poziomej za pomocą Aspose.PDF dla Java&#58; Kompleksowy przewodnik"
+"title": "Obróć strony PDF do orientacji poziomej za pomocą Aspose.PDF dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/document-manipulation/rotate-pdf-pages-aspose-pdf-java/"
 "weight": 1
 ---

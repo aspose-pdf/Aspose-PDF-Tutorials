@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách biên tập thông tin nhạy cảm trong PDF bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm các bước chi tiết, các biện pháp thực hành tốt nhất và mẹo về hiệu suất."
-"title": "Làm chủ việc biên tập PDF với Aspose.PDF trong Java&#58; Hướng dẫn toàn diện về bảo mật và quyền"
+"title": "Làm chủ việc biên tập PDF với Aspose.PDF trong Java: Hướng dẫn toàn diện về bảo mật và quyền"
 "url": "/vi/java/security-permissions/master-pdf-redaction-aspose-pdf-java/"
 "weight": 1
 ---

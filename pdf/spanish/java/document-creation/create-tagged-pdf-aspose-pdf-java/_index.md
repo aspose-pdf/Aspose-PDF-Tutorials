@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a crear y configurar documentos PDF etiquetados utilizando Aspose.PDF para Java, mejorando la accesibilidad para todos los usuarios."
-"title": "Cree archivos PDF etiquetados accesibles con Aspose.PDF para Java&#58; guía paso a paso"
+"title": "Cree archivos PDF etiquetados accesibles con Aspose.PDF para Java: guía paso a paso"
 "url": "/es/java/document-creation/create-tagged-pdf-aspose-pdf-java/"
 "weight": 1
 ---

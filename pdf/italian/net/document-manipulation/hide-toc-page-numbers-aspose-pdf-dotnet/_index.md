@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come rimuovere i numeri di pagina da un indice nei tuoi file PDF utilizzando Aspose.PDF per .NET. Questa guida offre istruzioni dettagliate e opzioni di configurazione chiave."
-"title": "Nascondere i numeri di pagina del sommario nei PDF utilizzando Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Nascondere i numeri di pagina del sommario nei PDF utilizzando Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/document-manipulation/hide-toc-page-numbers-aspose-pdf-dotnet/"
 "weight": 1
 ---

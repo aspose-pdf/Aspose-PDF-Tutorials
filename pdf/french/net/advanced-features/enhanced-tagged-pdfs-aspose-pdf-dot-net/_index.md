@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Apprenez à créer des PDF balisés accessibles avec Aspose.PDF pour .NET. Définissez des titres, du texte alternatif et des attributs de mise en page comme BBox en C#. Améliorez l'accessibilité de vos documents."
-"title": "Créez des PDF balisés accessibles à l'aide d'Aspose.PDF pour .NET &#58; améliorez les titres, le texte alternatif et la mise en page"
+"title": "Créez des PDF balisés accessibles à l'aide d'Aspose.PDF pour .NET: améliorez les titres, le texte alternatif et la mise en page"
 "url": "/fr/net/advanced-features/enhanced-tagged-pdfs-aspose-pdf-dot-net/"
 "weight": 1
 ---

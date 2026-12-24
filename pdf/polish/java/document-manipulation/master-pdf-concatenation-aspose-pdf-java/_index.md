@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Naucz się efektywnie łączyć pliki PDF za pomocą Aspose.PDF dla Java. Ten przewodnik obejmuje konfigurację, implementację kodu i praktyczne zastosowania."
-"title": "Efektywne łączenie plików PDF przy użyciu Aspose.PDF Java&#58; Kompleksowy przewodnik"
+"title": "Efektywne łączenie plików PDF przy użyciu Aspose.PDF Java: Kompleksowy przewodnik"
 "url": "/pl/java/document-manipulation/master-pdf-concatenation-aspose-pdf-java/"
 "weight": 1
 ---

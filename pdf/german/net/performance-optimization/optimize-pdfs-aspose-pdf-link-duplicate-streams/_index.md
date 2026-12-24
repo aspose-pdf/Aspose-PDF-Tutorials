@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Erfahren Sie, wie Sie die PDF-Dateigröße reduzieren und die Leistung verbessern, indem Sie doppelte Streams mit Aspose.PDF für .NET verknüpfen. Folgen Sie unserer einfachen Anleitung zur Optimierung Ihrer Dokumente."
-"title": "PDFs effizient optimieren&#58; Verknüpfen Sie doppelte Streams mit Aspose.PDF für .NET"
+"title": "PDFs effizient optimieren: Verknüpfen Sie doppelte Streams mit Aspose.PDF für .NET"
 "url": "/de/net/performance-optimization/optimize-pdfs-aspose-pdf-link-duplicate-streams/"
 "weight": 1
 ---

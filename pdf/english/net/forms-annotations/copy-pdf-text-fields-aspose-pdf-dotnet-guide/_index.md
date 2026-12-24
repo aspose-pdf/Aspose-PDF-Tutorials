@@ -1,5 +1,5 @@
 ---
-title: "How to Copy PDF Text Fields Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "How to Copy PDF Text Fields Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently copy text fields between PDF documents using Aspose.PDF for .NET. Follow this comprehensive guide with step-by-step instructions and best practices."
 date: "2025-04-12"
 weight: 1

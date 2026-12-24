@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u afbeeldingen in PDF's efficiënt kunt vervangen met Aspose.PDF voor Java. Deze stapsgewijze handleiding behandelt de installatie, implementatie en aanbevolen procedures."
-"title": "Een afbeelding in een PDF vervangen met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "Een afbeelding in een PDF vervangen met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/images-graphics/replace-image-aspose-pdf-java-guide/"
 "weight": 1
 ---

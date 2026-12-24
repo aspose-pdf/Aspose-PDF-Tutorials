@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a usar Aspose.PDF para Java para automatizar fácilmente el redimensionamiento de páginas PDF. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cambiar el tamaño de páginas PDF con Aspose.PDF Java&#58; Guía para desarrolladores sobre gestión automatizada de diseño"
+"title": "Cambiar el tamaño de páginas PDF con Aspose.PDF Java: Guía para desarrolladores sobre gestión automatizada de diseño"
 "url": "/es/java/document-manipulation/resize-pdf-pages-aspose-pdf-java-guide/"
 "weight": 1
 ---

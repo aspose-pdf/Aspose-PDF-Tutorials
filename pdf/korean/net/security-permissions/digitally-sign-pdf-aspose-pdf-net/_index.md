@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "단계별 지침, 모범 사례 및 기술적 통찰력을 통해 Aspose.PDF for .NET을 사용하여 PDF 문서에 디지털 서명하고 확인하는 방법을 알아보세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에 디지털 서명하는 방법&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에 디지털 서명하는 방법: 종합 가이드"
 "url": "/ko/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/"
 "weight": 1
 ---

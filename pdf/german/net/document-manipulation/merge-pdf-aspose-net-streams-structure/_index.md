@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Erfahren Sie, wie Sie PDF-Dateien mit Aspose.PDF für .NET verketten und dabei die logische Struktur für Barrierefreiheit beibehalten. Dieser Leitfaden behandelt Stream-Verkettung, Leistungsoptimierung und praktische Anwendungen."
-"title": "So führen Sie PDF-Dateien mit Aspose.PDF für .NET zusammen&#58; Stream-Verkettung und Beibehaltung der logischen Struktur"
+"title": "So führen Sie PDF-Dateien mit Aspose.PDF für .NET zusammen: Stream-Verkettung und Beibehaltung der logischen Struktur"
 "url": "/de/net/document-manipulation/merge-pdf-aspose-net-streams-structure/"
 "weight": 1
 ---

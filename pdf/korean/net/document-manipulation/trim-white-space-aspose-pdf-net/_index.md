@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 문서의 공백을 효율적으로 제거하는 방법을 알아보세요. 이 가이드에서는 설정, 기술 및 최적화 팁을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에서 공백을 제거하는 방법&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에서 공백을 제거하는 방법: 종합 가이드"
 "url": "/ko/net/document-manipulation/trim-white-space-aspose-pdf-net/"
 "weight": 1
 ---

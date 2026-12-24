@@ -1,6 +1,6 @@
 ---
 "date": "2025-04-14"
-"description": "Aspose.PDF for Java kullanarak PDF dosyalarından 'pdfaid&#58;part' ve 'dc&#58;format' gibi belirli meta veri girişlerini nasıl kaldıracağınızı öğrenin. Verimli PDF yönetimi için bu adım adım kılavuzu izleyin."
+"description": "Aspose.PDF for Java kullanarak PDF dosyalarından 'pdfaid:part' ve 'dc:format' gibi belirli meta veri girişlerini nasıl kaldıracağınızı öğrenin. Verimli PDF yönetimi için bu adım adım kılavuzu izleyin."
 "title": "Aspose.PDF for Java Kullanarak PDF'lerden Belirli Meta Verileri Nasıl Kaldırılır? Kapsamlı Bir Kılavuz"
 "url": "/tr/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/"
 "weight": 1

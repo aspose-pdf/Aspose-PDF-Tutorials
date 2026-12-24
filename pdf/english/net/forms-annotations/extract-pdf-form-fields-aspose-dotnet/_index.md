@@ -1,5 +1,5 @@
 ---
-title: "Extract PDF Form Fields Using Aspose.PDF .NET&#58; A Comprehensive Guide"
+title: "Extract PDF Form Fields Using Aspose.PDF .NET: A Comprehensive Guide"
 description: "Learn how to efficiently extract data from PDF forms using Aspose.PDF for .NET. This guide covers setup, field retrieval, and practical applications."
 date: "2025-04-12"
 weight: 1

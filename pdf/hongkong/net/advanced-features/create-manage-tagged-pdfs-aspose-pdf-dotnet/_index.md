@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 .NET 中的 Aspose.PDF 建立可存取的、帶有標籤的 PDF 文件。按照本綜合指南，提高文件可存取性和搜尋引擎索引。"
-"title": "使用 Aspose.PDF for .NET&#58; 建立和管理標籤的 PDF增強可存取性和 SEO"
+"title": "使用 Aspose.PDF for .NET: 建立和管理標籤的 PDF增強可存取性和 SEO"
 "url": "/zh-hant/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

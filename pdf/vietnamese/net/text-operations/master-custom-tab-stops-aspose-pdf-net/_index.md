@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách làm chủ việc tùy chỉnh các điểm dừng tab trong tài liệu PDF bằng Aspose.PDF cho .NET, nâng cao kỹ năng định dạng và trình bày tài liệu của bạn."
-"title": "Làm chủ các điểm dừng tab tùy chỉnh trong PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ các điểm dừng tab tùy chỉnh trong PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/text-operations/master-custom-tab-stops-aspose-pdf-net/"
 "weight": 1
 ---

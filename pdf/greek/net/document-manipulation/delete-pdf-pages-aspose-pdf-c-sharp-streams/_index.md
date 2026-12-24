@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Μάθετε πώς να διαγράφετε αποτελεσματικά συγκεκριμένες σελίδες από ένα PDF χρησιμοποιώντας το Aspose.PDF για .NET με αυτό το βήμα προς βήμα σεμινάριο σε C#."
-"title": "Διαγραφή σελίδων PDF χρησιμοποιώντας Aspose.PDF και C# Streams&#58; Ένας πλήρης οδηγός"
+"title": "Διαγραφή σελίδων PDF χρησιμοποιώντας Aspose.PDF και C# Streams: Ένας πλήρης οδηγός"
 "url": "/el/net/document-manipulation/delete-pdf-pages-aspose-pdf-c-sharp-streams/"
 "weight": 1
 ---

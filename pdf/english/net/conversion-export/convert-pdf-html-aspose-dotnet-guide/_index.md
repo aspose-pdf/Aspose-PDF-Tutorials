@@ -1,5 +1,5 @@
 ---
-title: "Convert PDF to HTML Using Aspose.PDF for .NET&#58; Stream Output Guide"
+title: "Convert PDF to HTML Using Aspose.PDF for .NET: Stream Output Guide"
 description: "Learn how to convert PDF files to HTML with Aspose.PDF for .NET using stream output. Enhance your web integration and accessibility."
 date: "2025-04-10"
 weight: 1

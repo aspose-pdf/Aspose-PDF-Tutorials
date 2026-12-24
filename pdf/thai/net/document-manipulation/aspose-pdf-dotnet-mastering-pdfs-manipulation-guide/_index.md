@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "เรียนรู้การจัดการ PDF อย่างเชี่ยวชาญโดยใช้ Aspose.PDF สำหรับ .NET คู่มือนี้ครอบคลุมถึงการโหลดเอกสาร การค้นหาข้อความ และการใช้คำอธิบายประกอบ เช่น การขีดฆ่า"
-"title": "เชี่ยวชาญการจัดการ PDF ด้วย Aspose.PDF .NET&#58; คำแนะนำการโหลด ค้นหา และใส่คำอธิบายประกอบ"
+"title": "เชี่ยวชาญการจัดการ PDF ด้วย Aspose.PDF .NET: คำแนะนำการโหลด ค้นหา และใส่คำอธิบายประกอบ"
 "url": "/th/net/document-manipulation/aspose-pdf-dotnet-mastering-pdfs-manipulation-guide/"
 "weight": 1
 ---

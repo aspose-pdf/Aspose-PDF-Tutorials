@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak osadzać łącza do aplikacji w plikach PDF za pomocą Aspose.PDF dla platformy .NET, zwiększając w ten sposób interakcję użytkownika i użyteczność dokumentu."
-"title": "Osadzanie łączy aplikacji w plikach PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Osadzanie łączy aplikacji w plikach PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/bookmarks-navigation/embed-application-links-aspose-pdf-net/"
 "weight": 1
 ---

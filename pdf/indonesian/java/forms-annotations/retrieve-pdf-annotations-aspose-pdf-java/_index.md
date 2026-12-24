@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara mengambil dan memanipulasi anotasi PDF secara efisien menggunakan Aspose.PDF untuk Java. Panduan ini mencakup penyiapan, contoh kode, dan praktik terbaik."
-"title": "Cara Mengambil Anotasi PDF Menggunakan Aspose.PDF untuk Java&#58; Panduan Lengkap"
+"title": "Cara Mengambil Anotasi PDF Menggunakan Aspose.PDF untuk Java: Panduan Lengkap"
 "url": "/id/java/forms-annotations/retrieve-pdf-annotations-aspose-pdf-java/"
 "weight": 1
 ---

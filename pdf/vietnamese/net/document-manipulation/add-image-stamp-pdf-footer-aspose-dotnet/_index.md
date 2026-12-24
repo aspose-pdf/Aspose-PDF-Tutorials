@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thêm tem hình ảnh, chẳng hạn như logo hoặc hình mờ, vào chân trang tài liệu PDF của bạn bằng Aspose.PDF cho .NET với hướng dẫn toàn diện này."
-"title": "Thêm Image Stamp vào PDF Footer bằng Aspose.PDF .NET&#58; Hướng dẫn từng bước"
+"title": "Thêm Image Stamp vào PDF Footer bằng Aspose.PDF .NET: Hướng dẫn từng bước"
 "url": "/vi/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/"
 "weight": 1
 ---

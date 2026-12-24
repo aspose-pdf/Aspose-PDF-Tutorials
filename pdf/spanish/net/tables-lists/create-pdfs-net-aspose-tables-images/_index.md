@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a crear archivos PDF de aspecto profesional con tablas e imágenes usando Aspose.PDF para .NET. Este tutorial abarca desde la configuración básica hasta las funciones avanzadas."
-"title": "Cree archivos PDF en .NET con Aspose&#58; agregue tablas e imágenes fácilmente"
+"title": "Cree archivos PDF en .NET con Aspose: agregue tablas e imágenes fácilmente"
 "url": "/es/net/tables-lists/create-pdfs-net-aspose-tables-images/"
 "weight": 1
 ---

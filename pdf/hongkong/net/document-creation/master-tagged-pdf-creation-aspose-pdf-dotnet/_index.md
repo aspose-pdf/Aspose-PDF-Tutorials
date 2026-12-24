@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 建立可存取、結構良好的標記 PDF。本指南涵蓋設定文件屬性、新增連結和嵌入圖像。"
-"title": "使用 Aspose.PDF for .NET 掌握標記 PDF 創建&#58;可訪問性和 SEO 綜合指南"
+"title": "使用 Aspose.PDF for .NET 掌握標記 PDF 創建:可訪問性和 SEO 綜合指南"
 "url": "/zh-hant/net/document-creation/master-tagged-pdf-creation-aspose-pdf-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menambahkan header gambar ke dokumen PDF Anda menggunakan Aspose.PDF untuk .NET dengan panduan langkah demi langkah yang komprehensif ini."
-"title": "Cara Menambahkan Header Gambar ke PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menambahkan Header Gambar ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/images-graphics/add-image-header-pdf-aspose-dotnet/"
 "weight": 1
 ---

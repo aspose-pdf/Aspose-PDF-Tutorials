@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengenkripsi dan mendekripsi dokumen PDF menggunakan Aspose.PDF untuk .NET. Tingkatkan keamanan dokumen dengan enkripsi RC4x128."
-"title": "Enkripsi dan Dekripsi PDF Menggunakan Aspose.PDF untuk .NET&#58; Amankan Dokumen Anda dengan Mudah"
+"title": "Enkripsi dan Dekripsi PDF Menggunakan Aspose.PDF untuk .NET: Amankan Dokumen Anda dengan Mudah"
 "url": "/id/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

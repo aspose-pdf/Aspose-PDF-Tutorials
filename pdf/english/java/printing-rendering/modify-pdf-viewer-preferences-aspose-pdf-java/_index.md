@@ -1,5 +1,5 @@
 ---
-title: "How to Change PDF Viewer Preferences Using Aspose.PDF for Java&#58; A Comprehensive Guide"
+title: "How to Change PDF Viewer Preferences Using Aspose.PDF for Java: A Comprehensive Guide"
 description: "Learn how to modify PDF viewer preferences in Java using Aspose.PDF. Customize PDF displays, center windows, hide menus, and disable page modes with ease."
 date: "2025-04-14"
 weight: 1

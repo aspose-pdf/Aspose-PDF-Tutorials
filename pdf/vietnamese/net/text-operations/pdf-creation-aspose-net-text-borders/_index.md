@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tạo và tùy chỉnh tài liệu PDF có đường viền văn bản bằng Aspose.PDF cho .NET, giúp cải thiện báo cáo, hóa đơn và tờ rơi của bạn."
-"title": "Tạo PDF có viền văn bản bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tạo PDF có viền văn bản bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/text-operations/pdf-creation-aspose-net-text-borders/"
 "weight": 1
 ---

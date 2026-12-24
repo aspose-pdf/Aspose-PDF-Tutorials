@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Μάθετε πώς να ενσωματώνετε απρόσκοπτα JavaScript στα PDF σας χρησιμοποιώντας το Aspose.PDF για Java. Βελτιώστε τις υποβολές φορμών και τις αλληλεπιδράσεις των χρηστών με αυτό το λεπτομερές σεμινάριο."
-"title": "Ενσωμάτωση JavaScript σε PDF με το Aspose.PDF για Java&#58; Ένας ολοκληρωμένος οδηγός"
+"title": "Ενσωμάτωση JavaScript σε PDF με το Aspose.PDF για Java: Ένας ολοκληρωμένος οδηγός"
 "url": "/el/java/forms-annotations/master-javascript-integration-aspose-pdf-java/"
 "weight": 1
 ---

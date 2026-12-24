@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak zmniejszyć rozmiar plików PDF za pomocą kompresji FlateDecode z Aspose.PDF dla .NET. Postępuj zgodnie z tym przewodnikiem, aby zoptymalizować obrazy, poprawić wydajność i utrzymać jakość."
-"title": "Optymalizacja plików PDF za pomocą Aspose.PDF .NET&#58; Master FlateDecode Compression Techniques"
+"title": "Optymalizacja plików PDF za pomocą Aspose.PDF .NET: Master FlateDecode Compression Techniques"
 "url": "/pl/net/performance-optimization/aspose-pdf-net-flatedecode-compression-guide/"
 "weight": 1
 ---

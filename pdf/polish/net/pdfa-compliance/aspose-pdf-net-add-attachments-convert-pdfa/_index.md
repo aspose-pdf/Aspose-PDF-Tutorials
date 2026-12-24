@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Samouczek dotyczący kodu dla Aspose.PDF Net"
-"title": "Aspose.PDF .NET&#58; Dodaj załączniki i przekonwertuj do PDF/A"
+"title": "Aspose.PDF .NET: Dodaj załączniki i przekonwertuj do PDF/A"
 "url": "/pl/net/pdfa-compliance/aspose-pdf-net-add-attachments-convert-pdfa/"
 "weight": 1
 ---

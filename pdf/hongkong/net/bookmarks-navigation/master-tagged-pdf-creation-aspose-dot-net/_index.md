@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF .NET 建立可存取的標籤的 PDF。本指南涵蓋設定、標記技術、合規性檢查以及增強文件可存取性的實際應用。"
-"title": "使用 Aspose.PDF .NET&#58; 掌握標記 PDF 建立增強可存取性和導航"
+"title": "使用 Aspose.PDF .NET: 掌握標記 PDF 建立增強可存取性和導航"
 "url": "/zh-hant/net/bookmarks-navigation/master-tagged-pdf-creation-aspose-dot-net/"
 "weight": 1
 ---

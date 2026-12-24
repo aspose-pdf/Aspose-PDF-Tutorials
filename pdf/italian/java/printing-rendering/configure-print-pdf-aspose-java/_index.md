@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come configurare e stampare documenti PDF senza problemi con Aspose.PDF per Java. Questa guida illustra la configurazione dell'ambiente, la creazione di oggetti PdfViewer e la stampa senza intervento manuale."
-"title": "Come configurare e stampare PDF utilizzando Aspose.PDF per Java&#58; una guida completa"
+"title": "Come configurare e stampare PDF utilizzando Aspose.PDF per Java: una guida completa"
 "url": "/it/java/printing-rendering/configure-print-pdf-aspose-java/"
 "weight": 1
 ---

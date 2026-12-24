@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách chuyển đổi tài liệu PDF sang định dạng HTML bằng Aspose.PDF cho .NET, bao gồm tùy chỉnh URL hình ảnh và triển khai chiến lược tiết kiệm tài nguyên phù hợp."
-"title": "Chuyển đổi PDF sang HTML với URL hình ảnh tùy chỉnh bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi PDF sang HTML với URL hình ảnh tùy chỉnh bằng Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/conversion-export/convert-pdf-html-custom-image-urls-aspose-pdf-net/"
 "weight": 1
 ---

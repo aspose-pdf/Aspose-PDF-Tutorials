@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "जानें कि Java के लिए Aspose.PDF का उपयोग करके PDF फ़ाइलों से आयाम और संपीड़न विवरण जैसे छवि गुण कैसे निकालें। यह मार्गदर्शिका सेटअप, कार्यान्वयन और वास्तविक दुनिया के अनुप्रयोगों को कवर करती है।"
-"title": "Java के लिए Aspose.PDF का उपयोग करके PDF से छवि गुण कैसे निकालें&#58; एक व्यापक गाइड"
+"title": "Java के लिए Aspose.PDF का उपयोग करके PDF से छवि गुण कैसे निकालें: एक व्यापक गाइड"
 "url": "/hi/java/images-graphics/extract-image-properties-pdf-aspose-java/"
 "weight": 1
 ---

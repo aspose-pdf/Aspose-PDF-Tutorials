@@ -1,5 +1,5 @@
 ---
-title: "Convert PS to PDF in C# using Aspose.PDF .NET&#58; A Step-by-Step Guide"
+title: "Convert PS to PDF in C# using Aspose.PDF .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently convert PostScript files to PDFs within your .NET applications using Aspose.PDF. Follow this comprehensive guide with code examples."
 date: "2025-04-10"
 weight: 1

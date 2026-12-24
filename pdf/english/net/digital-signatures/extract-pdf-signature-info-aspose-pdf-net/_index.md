@@ -1,5 +1,5 @@
 ---
-title: "How to Extract PDF Signature Information Using Aspose.PDF .NET&#58; A Step-by-Step Guide"
+title: "How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step-by-Step Guide"
 description: "Learn how to extract digital signature information from PDFs using Aspose.PDF for .NET. This step-by-step guide covers installation, implementation, and practical applications."
 date: "2025-04-11"
 weight: 1

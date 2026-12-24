@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Naučte se, jak spravovat vlastní vlastnosti v PDF dokumentech pomocí Aspose.PDF pro .NET a vylepšit tak aplikace založené na metadatech, jako je digitální archivace a správa dokumentů."
-"title": "Zvládnutí uživatelských vlastností v PDF s Aspose.PDF pro .NET&#58; Komplexní průvodce"
+"title": "Zvládnutí uživatelských vlastností v PDF s Aspose.PDF pro .NET: Komplexní průvodce"
 "url": "/cs/net/metadata-document-info/aspose-pdf-master-custom-properties/"
 "weight": 1
 ---

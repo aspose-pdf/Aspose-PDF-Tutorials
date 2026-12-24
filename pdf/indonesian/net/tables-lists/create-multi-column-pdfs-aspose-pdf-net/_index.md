@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuat dokumen PDF multi-kolom profesional menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup pengaturan, penyesuaian, dan aplikasi praktis."
-"title": "Buat PDF Multi-Kolom dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Buat PDF Multi-Kolom dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/tables-lists/create-multi-column-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

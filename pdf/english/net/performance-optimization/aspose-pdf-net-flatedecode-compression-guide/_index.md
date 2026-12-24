@@ -1,5 +1,5 @@
 ---
-title: "Optimize PDFs with Aspose.PDF .NET&#58; Master FlateDecode Compression Techniques"
+title: "Optimize PDFs with Aspose.PDF .NET: Master FlateDecode Compression Techniques"
 description: "Learn how to reduce PDF file sizes using FlateDecode compression with Aspose.PDF for .NET. Follow this guide to optimize images, improve performance, and maintain quality."
 date: "2025-04-11"
 weight: 1

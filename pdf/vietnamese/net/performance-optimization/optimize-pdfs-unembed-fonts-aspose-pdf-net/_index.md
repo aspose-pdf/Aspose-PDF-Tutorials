@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách bỏ nhúng phông chữ khỏi tệp PDF của bạn bằng Aspose.PDF cho .NET. Tối ưu hóa hiệu suất PDF, giảm kích thước tệp và cải thiện thời gian tải với hướng dẫn từng bước này."
-"title": "Bỏ nhúng phông chữ trong PDF bằng Aspose.PDF cho .NET&#58; Giảm kích thước tệp và cải thiện hiệu suất"
+"title": "Bỏ nhúng phông chữ trong PDF bằng Aspose.PDF cho .NET: Giảm kích thước tệp và cải thiện hiệu suất"
 "url": "/vi/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Ontdek hoe u naadloos een inhoudsopgave (TOC) aan uw PDF-documenten kunt toevoegen met Aspose.PDF .NET. Zo verbetert u de navigatie in uw documenten en ziet u er professioneler uit."
-"title": "Hoe u een inhoudsopgave aan PDF's toevoegt met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u een inhoudsopgave aan PDF's toevoegt met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/bookmarks-navigation/add-toc-pdf-aspose-pdf-net/"
 "weight": 1
 ---

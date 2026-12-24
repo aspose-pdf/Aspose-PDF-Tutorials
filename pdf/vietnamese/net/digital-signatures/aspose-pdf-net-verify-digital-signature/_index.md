@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách xác minh chữ ký số trong tệp PDF bằng Aspose.PDF cho .NET. Đảm bảo tính toàn vẹn và xác thực của tài liệu với hướng dẫn từng bước của chúng tôi."
-"title": "Làm chủ Aspose.PDF .NET&#58; Cách xác minh chữ ký số trong tệp PDF"
+"title": "Làm chủ Aspose.PDF .NET: Cách xác minh chữ ký số trong tệp PDF"
 "url": "/vi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/"
 "weight": 1
 ---

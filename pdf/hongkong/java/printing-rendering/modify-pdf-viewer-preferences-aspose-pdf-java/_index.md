@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF 在 Java 中修改 PDF 檢視器首選項。輕鬆自訂 PDF 顯示、居中視窗、隱藏選單和停用頁面模式。"
-"title": "如何使用 Aspose.PDF for Java 變更 PDF 檢視器首選項&#58;綜合指南"
+"title": "如何使用 Aspose.PDF for Java 變更 PDF 檢視器首選項:綜合指南"
 "url": "/zh-hant/java/printing-rendering/modify-pdf-viewer-preferences-aspose-pdf-java/"
 "weight": 1
 ---

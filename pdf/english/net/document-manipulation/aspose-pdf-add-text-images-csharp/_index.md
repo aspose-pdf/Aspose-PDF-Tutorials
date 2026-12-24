@@ -1,5 +1,5 @@
 ---
-title: "Aspose.PDF for .NET&#58; Add Text and Images to PDFs using C# (Tutorial)"
+title: "Aspose.PDF for .NET: Add Text and Images to PDFs using C# (Tutorial)"
 description: "Learn how to add text fragments and images to PDF documents programmatically with Aspose.PDF for .NET using C#. This tutorial covers all necessary steps from setup to implementation."
 date: "2025-04-11"
 weight: 1

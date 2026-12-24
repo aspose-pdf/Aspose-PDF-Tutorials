@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Узнайте, как эффективно удалять определенные страницы из PDF-файла с помощью Aspose.PDF для .NET, из этого пошагового руководства на языке C#."
-"title": "Удаление страниц PDF с помощью Aspose.PDF и C# Streams&#58; Полное руководство"
+"title": "Удаление страниц PDF с помощью Aspose.PDF и C# Streams: Полное руководство"
 "url": "/ru/net/document-manipulation/delete-pdf-pages-aspose-pdf-c-sharp-streams/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách trích xuất hình ảnh được nhúng trong các trường chữ ký PDF bằng Aspose.PDF cho .NET. Thực hiện theo hướng dẫn toàn diện này để hợp lý hóa các tác vụ xử lý tài liệu của bạn."
-"title": "Cách trích xuất hình ảnh từ các trường chữ ký PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách trích xuất hình ảnh từ các trường chữ ký PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/"
 "weight": 1
 ---

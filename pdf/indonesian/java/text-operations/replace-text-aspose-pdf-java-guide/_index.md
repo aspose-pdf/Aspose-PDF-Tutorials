@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara mengganti teks dalam file PDF secara terprogram menggunakan Aspose.PDF untuk Java. Panduan langkah demi langkah ini mencakup penyiapan, penerapan, dan praktik terbaik."
-"title": "Mengganti Teks dalam PDF Secara Terprogram Menggunakan Aspose.PDF Java&#58; Panduan Lengkap"
+"title": "Mengganti Teks dalam PDF Secara Terprogram Menggunakan Aspose.PDF Java: Panduan Lengkap"
 "url": "/id/java/text-operations/replace-text-aspose-pdf-java-guide/"
 "weight": 1
 ---

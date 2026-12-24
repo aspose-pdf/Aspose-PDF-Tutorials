@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak bez wysiłku dodawać i modyfikować obrazy w plikach PDF za pomocą Aspose.PDF dla Java. Ten przewodnik obejmuje tworzenie, wstawianie i optymalizację obrazów w dokumentach."
-"title": "Dodawanie i zmiana obrazów w plikach PDF za pomocą Aspose.PDF dla Java&#58; Kompleksowy przewodnik"
+"title": "Dodawanie i zmiana obrazów w plikach PDF za pomocą Aspose.PDF dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/images-graphics/add-change-images-aspose-pdf-java/"
 "weight": 1
 ---

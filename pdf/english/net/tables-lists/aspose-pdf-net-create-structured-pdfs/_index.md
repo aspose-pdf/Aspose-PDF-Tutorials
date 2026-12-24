@@ -1,5 +1,5 @@
 ---
-title: "Mastering Structured PDFs with Aspose.PDF for .NET&#58; A Developer's Guide to Accessibility and SEO"
+title: "Mastering Structured PDFs with Aspose.PDF for .NET: A Developer's Guide to Accessibility and SEO"
 description: "Learn how to create accessible, structured PDF documents using Aspose.PDF for .NET. Enhance your PDFs' accessibility and SEO with this comprehensive developer guide."
 date: "2025-04-11"
 weight: 1

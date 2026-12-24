@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara memperbarui anotasi tautan dalam PDF menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup modifikasi tautan internal dan eksternal, memastikan dokumen Anda berfungsi dengan lancar."
-"title": "Cara Memperbarui Anotasi Tautan PDF dengan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Memperbarui Anotasi Tautan PDF dengan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/forms-annotations/update-pdf-link-annotations-aspose-dotnet/"
 "weight": 1
 ---

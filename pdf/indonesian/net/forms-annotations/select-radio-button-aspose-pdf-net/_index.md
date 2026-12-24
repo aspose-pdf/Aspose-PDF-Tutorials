@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara memilih tombol radio secara terprogram dalam PDF menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup pengaturan, contoh kode, dan aplikasi praktis."
-"title": "Cara Memilih Tombol Radio di PDF menggunakan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Cara Memilih Tombol Radio di PDF menggunakan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/forms-annotations/select-radio-button-aspose-pdf-net/"
 "weight": 1
 ---

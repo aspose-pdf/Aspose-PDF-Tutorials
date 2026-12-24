@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Lär dig hur du effektivt extraherar text från stämpelanteckningar i PDF-dokument med hjälp av Aspose.PDF för .NET. Den här handledningen täcker installation, implementering och praktiska tillämpningar."
-"title": "Extrahera text från stämpelannoteringar med Aspose.PDF .NET&#58; En omfattande guide för C#-utvecklare"
+"title": "Extrahera text från stämpelannoteringar med Aspose.PDF .NET: En omfattande guide för C#-utvecklare"
 "url": "/sv/net/text-operations/extract-text-aspose-pdf-net-stamp-annotations/"
 "weight": 1
 ---

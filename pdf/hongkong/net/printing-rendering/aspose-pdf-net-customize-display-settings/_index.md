@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "使用 Aspose.PDF for .NET 掌握 PDF 顯示設定。學習如何使視窗居中、調整閱讀方向以及管理 PDF 中的 UI 元素。"
-"title": "使用 Aspose.PDF for .NET&#58; 自訂 PDF 顯示設定綜合指南"
+"title": "使用 Aspose.PDF for .NET: 自訂 PDF 顯示設定綜合指南"
 "url": "/zh-hant/net/printing-rendering/aspose-pdf-net-customize-display-settings/"
 "weight": 1
 ---

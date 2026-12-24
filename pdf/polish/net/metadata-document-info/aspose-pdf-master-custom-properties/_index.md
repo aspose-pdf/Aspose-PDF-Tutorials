@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Dowiedz się, jak zarządzać niestandardowymi właściwościami w dokumentach PDF za pomocą Aspose.PDF dla platformy .NET, usprawniając tym samym działanie aplikacji opartych na metadanych, takich jak archiwizacja cyfrowa i zarządzanie dokumentami."
-"title": "Opanowanie niestandardowych właściwości w plikach PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Opanowanie niestandardowych właściwości w plikach PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/metadata-document-info/aspose-pdf-master-custom-properties/"
 "weight": 1
 ---

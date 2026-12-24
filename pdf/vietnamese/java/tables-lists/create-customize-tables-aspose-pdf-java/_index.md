@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Học cách tạo và tùy chỉnh bảng PDF bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm thiết lập, tạo bảng, tùy chỉnh và ứng dụng thực tế."
-"title": "Tạo và tùy chỉnh bảng PDF với Aspose.PDF cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Tạo và tùy chỉnh bảng PDF với Aspose.PDF cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/tables-lists/create-customize-tables-aspose-pdf-java/"
 "weight": 1
 ---

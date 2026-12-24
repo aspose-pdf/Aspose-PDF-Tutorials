@@ -1,5 +1,5 @@
 ---
-title: "Extract Paragraphs from PDF using Aspose.PDF .NET&#58; A Complete Guide for Text Operations"
+title: "Extract Paragraphs from PDF using Aspose.PDF .NET: A Complete Guide for Text Operations"
 description: "Learn how to efficiently extract paragraphs from PDF documents using Aspose.PDF for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-04-11"
 weight: 1

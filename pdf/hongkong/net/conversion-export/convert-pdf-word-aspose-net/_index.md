@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 將 PDF 檔案無縫轉換為 DOC 和 DOCX 格式。透過我們的逐步指南掌握高階轉換技術。"
-"title": "使用 Aspose.PDF .NET&#58; 將 PDF 轉換為 Word綜合指南"
+"title": "使用 Aspose.PDF .NET: 將 PDF 轉換為 Word綜合指南"
 "url": "/zh-hant/net/conversion-export/convert-pdf-word-aspose-net/"
 "weight": 1
 ---

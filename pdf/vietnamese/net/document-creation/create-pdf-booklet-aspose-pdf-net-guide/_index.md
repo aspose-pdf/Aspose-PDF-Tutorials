@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách tự động tạo sách PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm các mẹo thiết lập, triển khai và tối ưu hóa."
-"title": "Tạo một tập sách PDF với Aspose.PDF .NET&#58; Hướng dẫn từng bước hợp lý"
+"title": "Tạo một tập sách PDF với Aspose.PDF .NET: Hướng dẫn từng bước hợp lý"
 "url": "/vi/net/document-creation/create-pdf-booklet-aspose-pdf-net-guide/"
 "weight": 1
 ---

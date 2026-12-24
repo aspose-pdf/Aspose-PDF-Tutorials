@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 建立動態 PDF 表單。本指南介紹如何新增和設定單選按鈕的樣式，使您的文件具有互動性。"
-"title": "使用 Aspose.PDF for Java&#58; 建立 PDF在表單中新增單選按鈕並設定其樣式"
+"title": "使用 Aspose.PDF for Java: 建立 PDF在表單中新增單選按鈕並設定其樣式"
 "url": "/zh-hant/java/forms-annotations/aspose-pdf-java-create-radio-buttons/"
 "weight": 1
 ---

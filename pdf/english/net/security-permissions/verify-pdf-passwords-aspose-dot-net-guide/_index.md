@@ -1,5 +1,5 @@
 ---
-title: "Verify PDF Passwords with Aspose.PDF .NET&#58; A Step-by-Step Guide for Security & Permissions"
+title: "Verify PDF Passwords with Aspose.PDF .NET: A Step-by-Step Guide for Security & Permissions"
 description: "Learn how to verify PDF passwords using Aspose.PDF for .NET in C#. This comprehensive guide simplifies document security and access control."
 date: "2025-04-11"
 weight: 1

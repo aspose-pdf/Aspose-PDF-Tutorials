@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF 從 .NET 應用程式中的多列 PDF 中高效提取文字。請依照本綜合指南來設定、實作和最佳化列文字擷取。"
-"title": "使用 Aspose.PDF for .NET 從 PDF 列中擷取文字&#58;綜合指南"
+"title": "使用 Aspose.PDF for .NET 從 PDF 列中擷取文字:綜合指南"
 "url": "/zh-hant/net/text-operations/pdf-column-text-extraction-aspose-dotnet/"
 "weight": 1
 ---

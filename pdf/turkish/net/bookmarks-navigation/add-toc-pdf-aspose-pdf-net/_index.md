@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF .NET kullanarak PDF belgelerinize sorunsuz bir şekilde içerik tablosu (TOC) eklemeyi öğrenin, belge gezinme özelliğini ve profesyonelliği artırın."
-"title": "Aspose.PDF .NET&#58;i Kullanarak PDF'lere İçindekiler Tablosu Nasıl Eklenir Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF .NET:i Kullanarak PDF'lere İçindekiler Tablosu Nasıl Eklenir Kapsamlı Bir Kılavuz"
 "url": "/tr/net/bookmarks-navigation/add-toc-pdf-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "透過這個詳細的 C# 教學學習如何使用 Aspose.PDF for .NET 在 PDF 文件的每一頁上新增和自訂不同的頁首。"
-"title": "如何使用 Aspose.PDF for .NET 在 PDF 中新增不同的頁首&#58;逐步指南"
+"title": "如何使用 Aspose.PDF for .NET 在 PDF 中新增不同的頁首:逐步指南"
 "url": "/zh-hant/net/document-manipulation/add-different-headers-aspose-pdf-net/"
 "weight": 1
 ---

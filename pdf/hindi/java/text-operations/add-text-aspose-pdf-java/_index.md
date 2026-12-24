@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "जानें कि Java के लिए Aspose.PDF का उपयोग करके PDF में फ़ॉर्मेट किया गया टेक्स्ट कैसे जोड़ें। यह गाइड सेटअप, कार्यान्वयन और सर्वोत्तम अभ्यासों को कवर करती है।"
-"title": "Aspose.PDF for Java के साथ PDF में टेक्स्ट जोड़ें&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "Aspose.PDF for Java के साथ PDF में टेक्स्ट जोड़ें: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/text-operations/add-text-aspose-pdf-java/"
 "weight": 1
 ---

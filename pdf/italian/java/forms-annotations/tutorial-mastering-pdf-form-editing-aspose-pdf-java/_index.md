@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come modificare e salvare moduli PDF utilizzando Aspose.PDF per Java. Questa guida illustra come caricare, modificare i campi e salvare le modifiche in modo efficiente."
-"title": "Padroneggia la modifica dei moduli PDF con Aspose.PDF per Java&#58; una guida completa"
+"title": "Padroneggia la modifica dei moduli PDF con Aspose.PDF per Java: una guida completa"
 "url": "/it/java/forms-annotations/tutorial-mastering-pdf-form-editing-aspose-pdf-java/"
 "weight": 1
 ---

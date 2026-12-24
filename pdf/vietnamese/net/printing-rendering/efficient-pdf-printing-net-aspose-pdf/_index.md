@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Học cách in PDF trong .NET bằng Aspose.PDF để quản lý tài liệu liền mạch. Khám phá cài đặt máy in mặc định và hộp thoại tùy chỉnh để có giải pháp in tối ưu."
-"title": "Làm chủ việc in PDF .NET với Aspose.PDF&#58; Cài đặt máy in mặc định và tùy chỉnh"
+"title": "Làm chủ việc in PDF .NET với Aspose.PDF: Cài đặt máy in mặc định và tùy chỉnh"
 "url": "/vi/net/printing-rendering/efficient-pdf-printing-net-aspose-pdf/"
 "weight": 1
 ---

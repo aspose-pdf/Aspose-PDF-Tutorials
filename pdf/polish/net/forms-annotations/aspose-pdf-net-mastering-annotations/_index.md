@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak skutecznie ładować, uzyskiwać dostęp i manipulować adnotacjami PDF przy użyciu Aspose.PDF dla .NET. Idealne dla programistów pracujących nad systemami zarządzania dokumentami."
-"title": "Opanuj adnotacje PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj adnotacje PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik"
 "url": "/pl/net/forms-annotations/aspose-pdf-net-mastering-annotations/"
 "weight": 1
 ---

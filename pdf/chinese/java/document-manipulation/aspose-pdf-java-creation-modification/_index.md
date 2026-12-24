@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "学习如何使用 Aspose.PDF for Java 创建、修改和增强 PDF 文档。按照本指南操作，即可轻松集成到您的 Java 项目中。"
-"title": "Aspose.PDF for Java&#58; 掌握项目中的PDF创建和修改"
+"title": "Aspose.PDF for Java: 掌握项目中的PDF创建和修改"
 "url": "/zh/java/document-manipulation/aspose-pdf-java-creation-modification/"
 "weight": 1
 ---

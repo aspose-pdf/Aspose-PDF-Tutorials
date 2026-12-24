@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách trích xuất văn bản hiệu quả từ chú thích tem trong tài liệu PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Trích xuất văn bản từ chú thích tem bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện cho nhà phát triển C#"
+"title": "Trích xuất văn bản từ chú thích tem bằng Aspose.PDF .NET: Hướng dẫn toàn diện cho nhà phát triển C#"
 "url": "/vi/net/text-operations/extract-text-aspose-pdf-net-stamp-annotations/"
 "weight": 1
 ---

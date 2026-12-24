@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak PDF belgelerinde dikdörtgenler oluşturmayı ve doldurmayı öğrenin. Bu adım adım kılavuz, kurulumdan C# ile uygulamaya kadar her şeyi kapsar."
-"title": "Aspose.PDF for .NET Kullanarak PDF'lerde Dikdörtgenler Oluşturma ve Doldurma&#58; Adım Adım Kılavuz"
+"title": "Aspose.PDF for .NET Kullanarak PDF'lerde Dikdörtgenler Oluşturma ve Doldurma: Adım Adım Kılavuz"
 "url": "/tr/net/images-graphics/create-fill-rectangle-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aspose.PDF for .NET kullanarak uygulamalardan PDF'ye verileri verimli bir şekilde nasıl aktaracağınızı öğrenin. Bu kılavuz, kurulumu, C# dilindeki kod örneklerini ve temel özellikleri kapsar."
-"title": ".NET için Aspose.PDF Kullanarak Verileri PDF'ye Aktarma&#58; Tam Bir Kılavuz"
+"title": ".NET için Aspose.PDF Kullanarak Verileri PDF'ye Aktarma: Tam Bir Kılavuz"
 "url": "/tr/net/conversion-export/export-data-pdf-aspose-net-guide/"
 "weight": 1
 ---

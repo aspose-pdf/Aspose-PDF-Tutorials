@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET kullanarak PDF'leri Excel'e dönüştürmek için gelişmiş teknikleri öğrenin, veri çıkarmayı kolaylaştırın ve üretkenliği optimize edin."
-"title": "Gelişmiş PDF'den Excel'e Dönüştürme&#58; .NET Teknikleri için Aspose.PDF'de Ustalaşın"
+"title": "Gelişmiş PDF'den Excel'e Dönüştürme: .NET Teknikleri için Aspose.PDF'de Ustalaşın"
 "url": "/tr/net/conversion-export/aspose-pdf-net-convert-pdfs-to-excel/"
 "weight": 1
 ---

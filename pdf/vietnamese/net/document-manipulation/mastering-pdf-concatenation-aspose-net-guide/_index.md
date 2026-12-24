@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách nối liền mạch nhiều tệp PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, nối và xử lý các tệp bị hỏng."
-"title": "Làm chủ việc ghép nối PDF với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc ghép nối PDF với Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/document-manipulation/mastering-pdf-concatenation-aspose-net-guide/"
 "weight": 1
 ---

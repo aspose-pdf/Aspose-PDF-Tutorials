@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "C#을 사용하여 Aspose.PDF for .NET으로 PDF 북마크를 효율적으로 수정하는 방법을 알아보세요. 단계별 지침, 설정 팁, 그리고 실용적인 활용법을 제공하는 이 개발자 가이드를 참조하세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 북마크를 수정하는 방법&#58; 개발자 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 북마크를 수정하는 방법: 개발자 가이드"
 "url": "/ko/net/bookmarks-navigation/modify-pdf-bookmarks-aspose-pdf-dotnet/"
 "weight": 1
 ---

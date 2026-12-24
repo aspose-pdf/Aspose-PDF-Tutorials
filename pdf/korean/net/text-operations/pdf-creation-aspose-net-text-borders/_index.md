@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 텍스트 테두리가 있는 PDF 문서를 만들고 사용자 지정하는 방법을 알아보고 보고서, 송장 및 브로셔를 향상시키세요."
-"title": "Aspose.PDF for .NET을 사용하여 텍스트 테두리가 있는 PDF 만들기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 텍스트 테두리가 있는 PDF 만들기: 종합 가이드"
 "url": "/ko/net/text-operations/pdf-creation-aspose-net-text-borders/"
 "weight": 1
 ---

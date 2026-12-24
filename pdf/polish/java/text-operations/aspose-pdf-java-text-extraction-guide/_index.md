@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak zautomatyzować ekstrakcję tekstu z dokumentów PDF za pomocą Aspose.PDF dla Java. Ten przewodnik obejmuje konfigurację, ekstrakcję tekstu z całych dokumentów lub określonych stron oraz najlepsze praktyki."
-"title": "Przewodnik po ekstrakcji tekstu z plików PDF przy użyciu Aspose.PDF Java&#58;"
+"title": "Przewodnik po ekstrakcji tekstu z plików PDF przy użyciu Aspose.PDF Java:"
 "url": "/pl/java/text-operations/aspose-pdf-java-text-extraction-guide/"
 "weight": 1
 ---

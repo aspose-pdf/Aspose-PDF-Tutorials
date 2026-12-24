@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u de PDF-bestandsgrootte kunt verkleinen en de prestaties kunt verbeteren door dubbele streams te koppelen met Aspose.PDF voor .NET. Volg onze eenvoudige handleiding om uw documenten te optimaliseren."
-"title": "Optimaliseer PDF's efficiënt&#58; koppel dubbele streams met Aspose.PDF voor .NET"
+"title": "Optimaliseer PDF's efficiënt: koppel dubbele streams met Aspose.PDF voor .NET"
 "url": "/nl/net/performance-optimization/optimize-pdfs-aspose-pdf-link-duplicate-streams/"
 "weight": 1
 ---

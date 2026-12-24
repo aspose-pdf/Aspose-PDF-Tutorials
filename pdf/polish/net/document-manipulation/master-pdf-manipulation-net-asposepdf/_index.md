@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Dowiedz się, jak skutecznie zarządzać plikami PDF za pomocą Aspose.PDF dla .NET. Bezproblemowo dołączaj, wyodrębniaj i dziel pliki PDF dzięki temu szczegółowemu przewodnikowi."
-"title": "Opanuj manipulację plikami PDF w .NET przy użyciu Aspose.PDF&#58; Kompleksowy przewodnik"
+"title": "Opanuj manipulację plikami PDF w .NET przy użyciu Aspose.PDF: Kompleksowy przewodnik"
 "url": "/pl/net/document-manipulation/master-pdf-manipulation-net-asposepdf/"
 "weight": 1
 ---

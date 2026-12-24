@@ -1,5 +1,5 @@
 ---
-title: "Extract Fonts from PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Extract Fonts from PDFs Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently extract fonts from PDF documents using Aspose.PDF for .NET. Perfect for document auditing and digital preservation."
 date: "2025-04-11"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Scopri come gestire i PDF a livello di codice in .NET utilizzando Aspose.PDF. Questa guida illustra come caricare documenti, accedere ai campi dei moduli e scorrere le opzioni."
-"title": "Padroneggia la manipolazione dei PDF in .NET con Aspose.PDF&#58; una guida completa"
+"title": "Padroneggia la manipolazione dei PDF in .NET con Aspose.PDF: una guida completa"
 "url": "/it/net/document-manipulation/aspose-pdf-net-tutorial/"
 "weight": 1
 ---

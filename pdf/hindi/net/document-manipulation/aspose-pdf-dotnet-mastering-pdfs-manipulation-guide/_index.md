@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": ".NET के लिए Aspose.PDF का उपयोग करके PDF में हेरफेर करना सीखें। यह गाइड दस्तावेज़ लोड करना, टेक्स्ट खोजना और स्ट्राइकआउट जैसे एनोटेशन लागू करना सिखाता है।"
-"title": "Aspose.PDF .NET&#58; लोड, खोज, एनोटेट गाइड के साथ मास्टर पीडीएफ हेरफेर"
+"title": "Aspose.PDF .NET: लोड, खोज, एनोटेट गाइड के साथ मास्टर पीडीएफ हेरफेर"
 "url": "/hi/net/document-manipulation/aspose-pdf-dotnet-mastering-pdfs-manipulation-guide/"
 "weight": 1
 ---

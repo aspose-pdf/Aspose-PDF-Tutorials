@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u moeiteloos afbeeldingen aan PDF's kunt toevoegen en wijzigen met Aspose.PDF voor Java. Deze handleiding behandelt het maken, invoegen en optimaliseren van afbeeldingen in uw documenten."
-"title": "Afbeeldingen toevoegen en wijzigen in PDF's met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "Afbeeldingen toevoegen en wijzigen in PDF's met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/images-graphics/add-change-images-aspose-pdf-java/"
 "weight": 1
 ---

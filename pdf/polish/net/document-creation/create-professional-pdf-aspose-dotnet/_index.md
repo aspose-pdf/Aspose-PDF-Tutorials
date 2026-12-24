@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak tworzyć profesjonalne dokumenty PDF z precyzyjnymi układami za pomocą Aspose.PDF dla .NET. Odkryj konfigurację strony, ruchome pola i ponumerowane nagłówki."
-"title": "Tworzenie profesjonalnych plików PDF przy użyciu Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Tworzenie profesjonalnych plików PDF przy użyciu Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/document-creation/create-professional-pdf-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Naučte se, jak programově přidávat fragmenty textu a obrázky do PDF dokumentů pomocí Aspose.PDF pro .NET s využitím C#. Tento tutoriál zahrnuje všechny potřebné kroky od nastavení až po implementaci."
-"title": "Aspose.PDF pro .NET&#58; Přidávání textu a obrázků do PDF pomocí C# (Výukový program)"
+"title": "Aspose.PDF pro .NET: Přidávání textu a obrázků do PDF pomocí C# (Výukový program)"
 "url": "/cs/net/document-manipulation/aspose-pdf-add-text-images-csharp/"
 "weight": 1
 ---

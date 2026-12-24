@@ -1,5 +1,5 @@
 ---
-title: "How to Add Page Stamps in PDFs Using Aspose.PDF for .NET&#58; A Complete Guide"
+title: "How to Add Page Stamps in PDFs Using Aspose.PDF for .NET: A Complete Guide"
 description: "Learn how to add customized page stamps or watermarks to PDF documents using Aspose.PDF for .NET. Follow this step-by-step guide for effective integration and enhanced document functionality."
 date: "2025-04-12"
 weight: 1

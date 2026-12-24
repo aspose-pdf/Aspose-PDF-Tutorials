@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 無縫連接多個 PDF 檔案。本指南涵蓋設定、連接和處理損壞的檔案。"
-"title": "使用 Aspose.PDF for .NET 掌握 PDF 連線&#58;綜合指南"
+"title": "使用 Aspose.PDF for .NET 掌握 PDF 連線:綜合指南"
 "url": "/zh-hant/net/document-manipulation/mastering-pdf-concatenation-aspose-net-guide/"
 "weight": 1
 ---

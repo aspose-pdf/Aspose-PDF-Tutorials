@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak wyodrębnić tekst z określonych obszarów pliku PDF za pomocą Aspose.PDF dla Java. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby usprawnić zadania związane z przetwarzaniem dokumentów."
-"title": "Wyodrębnij tekst z regionu PDF za pomocą Aspose.PDF dla Java&#58; Kompleksowy przewodnik"
+"title": "Wyodrębnij tekst z regionu PDF za pomocą Aspose.PDF dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/text-operations/extract-text-region-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Domine la rotación de texto en archivos PDF con Aspose.PDF para .NET con esta guía completa. Aprenda a mejorar el diseño de sus documentos con texto rotado de forma eficiente."
-"title": "Cómo rotar texto en archivos PDF con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Cómo rotar texto en archivos PDF con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/text-operations/rotate-text-aspose-pdf-net-guide/"
 "weight": 1
 ---

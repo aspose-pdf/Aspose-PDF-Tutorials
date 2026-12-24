@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak wyodrębnić i zarządzać osadzonymi plikami w dokumentach PDF przy użyciu Aspose.PDF dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby zapewnić bezproblemową implementację."
-"title": "Wyodrębnij osadzone pliki z plików PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik"
+"title": "Wyodrębnij osadzone pliki z plików PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik"
 "url": "/pl/net/attachments-embedded-files/extract-embedded-files-aspose-pdf-net/"
 "weight": 1
 ---

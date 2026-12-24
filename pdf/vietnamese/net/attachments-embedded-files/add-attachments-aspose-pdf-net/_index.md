@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách dễ dàng thêm tệp đính kèm vào tệp PDF của bạn bằng Aspose.PDF .NET. Hướng dẫn từng bước này bao gồm cài đặt, triển khai và ứng dụng thực tế."
-"title": "Cách Thêm Tệp Đính Kèm Vào PDF Sử Dụng Aspose.PDF .NET&#58; Hướng Dẫn Hoàn Chỉnh Cho Nhà Phát Triển"
+"title": "Cách Thêm Tệp Đính Kèm Vào PDF Sử Dụng Aspose.PDF .NET: Hướng Dẫn Hoàn Chỉnh Cho Nhà Phát Triển"
 "url": "/vi/net/attachments-embedded-files/add-attachments-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Kuasai cara menambahkan persegi panjang dan mengonfigurasi halaman dalam PDF menggunakan Aspose.PDF untuk .NET. Ikuti panduan ini untuk mempelajari teknik manipulasi dokumen secara efektif."
-"title": "Tambahkan Persegi Panjang & Konfigurasikan Halaman PDF dengan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Tambahkan Persegi Panjang & Konfigurasikan Halaman PDF dengan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/document-manipulation/aspose-pdf-net-add-rectangles-configure-pages/"
 "weight": 1
 ---

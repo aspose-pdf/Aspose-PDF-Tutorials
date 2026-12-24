@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách mã hóa tệp PDF bằng mật khẩu người dùng và chủ sở hữu bằng Aspose.PDF cho .NET. Bảo mật tài liệu của bạn bằng mã hóa AES 256-bit trong hướng dẫn từng bước chi tiết này."
-"title": "Mã hóa tệp PDF bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện về bảo mật và quyền"
+"title": "Mã hóa tệp PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện về bảo mật và quyền"
 "url": "/vi/net/security-permissions/encrypt-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

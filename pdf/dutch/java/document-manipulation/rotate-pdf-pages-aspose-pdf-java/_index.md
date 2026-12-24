@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u PDF-pagina's van staand naar liggend kunt roteren met Aspose.PDF voor Java. Deze handleiding behandelt de installatie, code-implementatie en praktische toepassingen."
-"title": "PDF-pagina's naar liggend formaat roteren met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "PDF-pagina's naar liggend formaat roteren met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/document-manipulation/rotate-pdf-pages-aspose-pdf-java/"
 "weight": 1
 ---

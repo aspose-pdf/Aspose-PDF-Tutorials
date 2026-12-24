@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a automatizar la lectura, adición, modificación y eliminación de campos en archivos PDF con Aspose.PDF para .NET. Ideal para desarrolladores que buscan optimizar sus flujos de trabajo con documentos."
-"title": "Domine la manipulación de campos PDF con Aspose.PDF para .NET&#58; una guía completa para desarrolladores"
+"title": "Domine la manipulación de campos PDF con Aspose.PDF para .NET: una guía completa para desarrolladores"
 "url": "/es/net/forms-annotations/aspose-pdf-net-mastering-field-manipulation-guide/"
 "weight": 1
 ---

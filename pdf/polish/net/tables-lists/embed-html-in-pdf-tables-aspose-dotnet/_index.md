@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak bezproblemowo osadzać kod HTML w tabelach za pomocą Aspose.PDF dla platformy .NET. Twórz dynamiczne pliki PDF w formacie RTF bez wysiłku."
-"title": "Osadzanie kodu HTML w tabelach PDF przy użyciu Aspose.PDF dla .NET&#58; Kompletny przewodnik"
+"title": "Osadzanie kodu HTML w tabelach PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik"
 "url": "/pl/net/tables-lists/embed-html-in-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

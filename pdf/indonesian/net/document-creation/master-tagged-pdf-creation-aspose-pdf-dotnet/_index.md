@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuat PDF bertag yang mudah diakses dan terstruktur dengan baik menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup pengaturan properti dokumen, penambahan tautan, dan penyematan gambar."
-"title": "Kuasai Pembuatan PDF Bertag dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap tentang Aksesibilitas dan SEO"
+"title": "Kuasai Pembuatan PDF Bertag dengan Aspose.PDF untuk .NET: Panduan Lengkap tentang Aksesibilitas dan SEO"
 "url": "/id/net/document-creation/master-tagged-pdf-creation-aspose-pdf-dotnet/"
 "weight": 1
 ---

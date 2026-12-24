@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a automatizar la extracción y gestión de marcadores PDF con Aspose.PDF para .NET. Esta guía abarca la configuración, la lectura de los detalles de los marcadores y sus aplicaciones prácticas."
-"title": "Administrar marcadores PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Administrar marcadores PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-dotnet/"
 "weight": 1
 ---

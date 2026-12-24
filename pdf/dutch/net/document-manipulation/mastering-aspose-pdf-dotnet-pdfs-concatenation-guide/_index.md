@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Leer hoe u PDF's kunt samenvoegen met Aspose.PDF voor .NET met deze uitgebreide handleiding. Stroomlijn uw documentverwerkingstaken eenvoudig."
-"title": "Master Aspose.PDF voor .NET&#58; efficiënte PDF-samenvoegingshandleiding"
+"title": "Master Aspose.PDF voor .NET: efficiënte PDF-samenvoegingshandleiding"
 "url": "/nl/net/document-manipulation/mastering-aspose-pdf-dotnet-pdfs-concatenation-guide/"
 "weight": 1
 ---

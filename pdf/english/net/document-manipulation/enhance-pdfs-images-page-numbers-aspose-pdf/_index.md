@@ -1,5 +1,5 @@
 ---
-title: "Add Images & Page Numbers to PDFs Using Aspose.PDF for .NET&#58; A Complete Guide"
+title: "Add Images & Page Numbers to PDFs Using Aspose.PDF for .NET: A Complete Guide"
 description: "Learn how to enhance your PDF documents by adding images and page numbers using Aspose.PDF for .NET. Follow this step-by-step guide to create professional-looking reports, newsletters, or business documents."
 date: "2025-04-11"
 weight: 1

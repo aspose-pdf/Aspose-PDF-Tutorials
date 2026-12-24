@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Pelajari cara mendeteksi teks dan gambar dalam file PDF secara efisien menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, teknik ekstraksi, dan aplikasi praktis."
-"title": "Cara Mendeteksi Teks dan Gambar dalam PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mendeteksi Teks dan Gambar dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/text-operations/detect-text-images-pdf-aspose-pdf-net/"
 "weight": 1
 ---

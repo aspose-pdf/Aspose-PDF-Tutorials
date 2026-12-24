@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF kullanarak bir PDF'nin belirli bölgelerinden metin çıkarmayı öğrenin. Belge işleme görevlerinizi geliştirmek için bu adım adım kılavuzu izleyin."
-"title": "Aspose.PDF for Java ile PDF Bölgesinden Metin Çıkarın&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF for Java ile PDF Bölgesinden Metin Çıkarın: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/text-operations/extract-text-region-aspose-pdf-java/"
 "weight": 1
 ---

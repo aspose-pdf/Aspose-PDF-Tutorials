@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Ein Code-Tutorial für Aspose.PDF Net"
-"title": "Aspose.PDF .NET&#58; Anhänge hinzufügen und in PDF/A konvertieren"
+"title": "Aspose.PDF .NET: Anhänge hinzufügen und in PDF/A konvertieren"
 "url": "/de/net/pdfa-compliance/aspose-pdf-net-add-attachments-convert-pdfa/"
 "weight": 1
 ---

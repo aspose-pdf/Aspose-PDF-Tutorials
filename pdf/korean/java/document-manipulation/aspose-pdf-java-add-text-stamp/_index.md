@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF에 텍스트 스탬프를 추가하는 방법을 알아보세요. 이 가이드에서는 설정부터 모든 페이지에 적용까지 단계별 구현 방법을 다룹니다."
-"title": "Aspose.PDF for Java를 사용하여 PDF에 텍스트 스탬프를 추가하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF에 텍스트 스탬프를 추가하는 방법: 포괄적인 가이드"
 "url": "/ko/java/document-manipulation/aspose-pdf-java-add-text-stamp/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách quản lý siêu dữ liệu PDF hiệu quả bằng Aspose.PDF cho Java. Thực hiện theo hướng dẫn chi tiết này để tạo, sửa đổi và lưu các thuộc tính siêu dữ liệu một cách liền mạch."
-"title": "Quản lý siêu dữ liệu PDF chuyên nghiệp với Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Quản lý siêu dữ liệu PDF chuyên nghiệp với Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/metadata-document-info/master-pdf-metadata-management-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF의 표 스타일을 지정하는 방법을 알아보세요. PDF/UA 표준을 준수하는 동시에 접근성과 미적 감각을 향상시켜 보세요."
-"title": "Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF의 테이블 스타일링 마스터하기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF의 테이블 스타일링 마스터하기: 종합 가이드"
 "url": "/ko/net/tables-lists/mastering-table-styling-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

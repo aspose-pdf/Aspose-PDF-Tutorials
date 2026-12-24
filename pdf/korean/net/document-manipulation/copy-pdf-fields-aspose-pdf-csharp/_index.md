@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "C#에서 Aspose.PDF를 사용하여 PDF 내 필드를 효율적으로 복사하는 방법을 알아보세요. 이 가이드에서는 설정, 코드 구현 및 실제 적용 사례를 다룹니다."
-"title": "C#에서 Aspose.PDF를 사용하여 PDF 필드 복사하기&#58; 종합 가이드"
+"title": "C#에서 Aspose.PDF를 사용하여 PDF 필드 복사하기: 종합 가이드"
 "url": "/ko/net/document-manipulation/copy-pdf-fields-aspose-pdf-csharp/"
 "weight": 1
 ---

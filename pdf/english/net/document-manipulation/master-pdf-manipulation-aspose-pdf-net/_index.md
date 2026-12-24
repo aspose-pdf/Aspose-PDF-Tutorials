@@ -1,5 +1,5 @@
 ---
-title: "Ultimate Guide to PDF Manipulation with Aspose.PDF .NET&#58; Load, Save & Replace Text Efficiently"
+title: "Ultimate Guide to PDF Manipulation with Aspose.PDF .NET: Load, Save & Replace Text Efficiently"
 description: "Learn how to master PDF manipulation using Aspose.PDF for .NET. This guide covers loading, saving, and replacing text in PDFs, ideal for developers seeking efficiency."
 date: "2025-04-11"
 weight: 1

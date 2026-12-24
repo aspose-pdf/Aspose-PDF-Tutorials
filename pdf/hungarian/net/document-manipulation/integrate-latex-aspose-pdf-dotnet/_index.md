@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tanuld meg, hogyan integrálhatod a LaTeX-et PDF-ekbe az Aspose.PDF for .NET segítségével. Dobd fel dokumentumaidat professzionális matematikai kifejezésekkel és tudományos képletekkel."
-"title": "Az Aspose.PDF .NET elsajátítása&#58; zökkenőmentesen integrálhatja a LaTeX-et PDF táblázatokba és cellákba"
+"title": "Az Aspose.PDF .NET elsajátítása: zökkenőmentesen integrálhatja a LaTeX-et PDF táblázatokba és cellákba"
 "url": "/hu/net/document-manipulation/integrate-latex-aspose-pdf-dotnet/"
 "weight": 1
 ---

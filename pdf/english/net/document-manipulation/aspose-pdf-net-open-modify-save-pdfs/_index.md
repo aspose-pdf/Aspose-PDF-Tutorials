@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.PDF for .NET&#58; Modify PDFs Effortlessly"
+title: "Mastering Aspose.PDF for .NET: Modify PDFs Effortlessly"
 description: "A code tutorial for Aspose.PDF Net"
 date: "2025-04-12"
 weight: 1

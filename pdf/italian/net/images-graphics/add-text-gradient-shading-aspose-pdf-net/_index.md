@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come aggiungere testo sfumato ai PDF utilizzando Aspose.PDF per .NET. Segui questa guida per migliorare l'estetica e la leggibilità dei documenti."
-"title": "Aggiungere testo con sfumatura in Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Aggiungere testo con sfumatura in Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/images-graphics/add-text-gradient-shading-aspose-pdf-net/"
 "weight": 1
 ---

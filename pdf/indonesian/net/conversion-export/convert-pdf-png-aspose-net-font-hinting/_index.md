@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara mengonversi dokumen PDF menjadi gambar PNG berkualitas tinggi menggunakan Aspose.PDF .NET, yang memastikan tampilan teks tajam melalui petunjuk font."
-"title": "Konversi PDF ke PNG dengan Aspose.PDF .NET&#58; Tingkatkan Petunjuk Font untuk Rendering Teks yang Tajam"
+"title": "Konversi PDF ke PNG dengan Aspose.PDF .NET: Tingkatkan Petunjuk Font untuk Rendering Teks yang Tajam"
 "url": "/id/net/conversion-export/convert-pdf-png-aspose-net-font-hinting/"
 "weight": 1
 ---

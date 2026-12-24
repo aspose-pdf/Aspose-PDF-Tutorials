@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come creare, formattare e manipolare documenti PDF utilizzando Aspose.PDF per Java. Questa guida copre tutto, dalla configurazione all'aggiunta di pagine e al disegno di linee."
-"title": "Guida completa&#58; creare e formattare PDF con Aspose.PDF per Java"
+"title": "Guida completa: creare e formattare PDF con Aspose.PDF per Java"
 "url": "/it/java/document-creation/create-style-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

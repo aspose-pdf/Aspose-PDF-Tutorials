@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara merender skrip LaTeX yang kompleks menjadi dokumen PDF menggunakan Aspose.PDF untuk .NET, termasuk kiat penyiapan, penerapan, dan pengoptimalan."
-"title": "Render LaTeX dalam PDF dengan Aspose.PDF .NET&#58; Panduan Langkah demi Langkah"
+"title": "Render LaTeX dalam PDF dengan Aspose.PDF .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/images-graphics/render-latex-aspose-pdf-net-guide/"
 "weight": 1
 ---

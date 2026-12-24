@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a crear documentos PDF profesionales con diseños precisos con Aspose.PDF para .NET. Descubra la configuración de página, los cuadros flotantes y los encabezados numerados."
-"title": "Cree archivos PDF profesionales con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cree archivos PDF profesionales con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/document-creation/create-professional-pdf-aspose-dotnet/"
 "weight": 1
 ---

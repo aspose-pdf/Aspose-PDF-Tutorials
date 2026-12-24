@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF kullanarak dinamik PDF formları oluşturmayı öğrenin. Bu kılavuz, radyo düğmeleri eklemeyi ve biçimlendirmeyi, belgelerinizi etkileşimli hale getirmeyi kapsar."
-"title": "Java için Aspose.PDF ile PDF Oluşturma&#58; Formlarda Radyo Düğmeleri Ekleme ve Stil Verme"
+"title": "Java için Aspose.PDF ile PDF Oluşturma: Formlarda Radyo Düğmeleri Ekleme ve Stil Verme"
 "url": "/tr/java/forms-annotations/aspose-pdf-java-create-radio-buttons/"
 "weight": 1
 ---

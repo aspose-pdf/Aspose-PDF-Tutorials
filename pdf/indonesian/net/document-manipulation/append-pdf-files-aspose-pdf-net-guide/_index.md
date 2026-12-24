@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menambahkan file PDF secara efisien menggunakan Aspose.PDF untuk .NET dengan panduan terperinci ini, sempurna untuk menyederhanakan alur kerja dokumen di C#."
-"title": "Cara Menambahkan File PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menambahkan File PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/"
 "weight": 1
 ---

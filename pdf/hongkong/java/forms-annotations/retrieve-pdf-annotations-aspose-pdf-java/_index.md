@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 有效率地檢索和操作 PDF 註解。本指南涵蓋設定、程式碼範例和最佳實踐。"
-"title": "如何使用 Aspose.PDF for Java 檢索 PDF 註解&#58;完整指南"
+"title": "如何使用 Aspose.PDF for Java 檢索 PDF 註解:完整指南"
 "url": "/zh-hant/java/forms-annotations/retrieve-pdf-annotations-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 시각적으로 매력적이고 스타일이 적용된 PDF 표를 만드는 방법을 알아보세요. 이 가이드에서는 설정부터 사용자 지정까지 모든 것을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 테이블 만들기 및 스타일 지정하기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 테이블 만들기 및 스타일 지정하기: 종합 가이드"
 "url": "/ko/net/tables-lists/create-style-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

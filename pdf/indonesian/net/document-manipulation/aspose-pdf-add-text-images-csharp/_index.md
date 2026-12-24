@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menambahkan fragmen teks dan gambar ke dokumen PDF secara terprogram dengan Aspose.PDF for .NET menggunakan C#. Tutorial ini mencakup semua langkah yang diperlukan mulai dari penyiapan hingga penerapan."
-"title": "Aspose.PDF untuk .NET&#58; Menambahkan Teks dan Gambar ke PDF menggunakan C# (Tutorial)"
+"title": "Aspose.PDF untuk .NET: Menambahkan Teks dan Gambar ke PDF menggunakan C# (Tutorial)"
 "url": "/id/net/document-manipulation/aspose-pdf-add-text-images-csharp/"
 "weight": 1
 ---

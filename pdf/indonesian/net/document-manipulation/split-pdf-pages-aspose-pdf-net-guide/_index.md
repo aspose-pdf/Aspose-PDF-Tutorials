@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara membagi halaman PDF menggunakan Aspose.PDF untuk .NET dengan panduan lengkap ini. Kuasai manipulasi dokumen dalam C# dan optimalkan alur kerja Anda."
-"title": "Cara Membagi Halaman PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membagi Halaman PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/document-manipulation/split-pdf-pages-aspose-pdf-net-guide/"
 "weight": 1
 ---

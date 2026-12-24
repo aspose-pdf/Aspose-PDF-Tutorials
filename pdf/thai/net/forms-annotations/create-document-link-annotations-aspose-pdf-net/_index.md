@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "เรียนรู้วิธีสร้างคำอธิบายลิงก์เอกสารโดยใช้ Aspose.PDF สำหรับ .NET เพื่อปรับปรุงการนำทางและประสบการณ์ผู้ใช้ในไฟล์ PDF ของคุณ ทำตามคำแนะนำทีละขั้นตอนของเรา"
-"title": "สร้างคำอธิบายลิงก์เอกสารใน PDF โดยใช้ Aspose.PDF สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "สร้างคำอธิบายลิงก์เอกสารใน PDF โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/forms-annotations/create-document-link-annotations-aspose-pdf-net/"
 "weight": 1
 ---

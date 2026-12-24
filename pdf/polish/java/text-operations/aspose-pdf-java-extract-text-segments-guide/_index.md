@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak skutecznie wyszukiwać i wyodrębniać segmenty tekstu z plików PDF za pomocą Aspose.PDF dla Java. Ulepsz swoje przepływy pracy przetwarzania danych dzięki temu kompleksowemu przewodnikowi."
-"title": "Wyodrębnij segmenty tekstu z plików PDF za pomocą Aspose.PDF dla Java&#58; Przewodnik krok po kroku"
+"title": "Wyodrębnij segmenty tekstu z plików PDF za pomocą Aspose.PDF dla Java: Przewodnik krok po kroku"
 "url": "/pl/java/text-operations/aspose-pdf-java-extract-text-segments-guide/"
 "weight": 1
 ---

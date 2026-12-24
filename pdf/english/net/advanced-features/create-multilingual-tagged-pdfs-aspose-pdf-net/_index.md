@@ -1,5 +1,5 @@
 ---
-title: "Create Multilingual Tagged PDFs with Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Create Multilingual Tagged PDFs with Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to create accessible multilingual tagged PDF documents using Aspose.PDF for .NET, enhancing user experience and accessibility."
 date: "2025-04-11"
 weight: 1

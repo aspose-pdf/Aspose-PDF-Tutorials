@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come appiattire le annotazioni nei PDF utilizzando Aspose.PDF per .NET. Questa guida fornisce istruzioni dettagliate e best practice per garantire una distribuzione pulita e professionale dei documenti."
-"title": "Come appiattire le annotazioni PDF usando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Come appiattire le annotazioni PDF usando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/forms-annotations/aspose-pdf-net-flatten-annotations/"
 "weight": 1
 ---

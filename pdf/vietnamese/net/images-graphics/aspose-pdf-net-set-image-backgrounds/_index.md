@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách cải thiện tài liệu PDF của bạn bằng cách thiết lập hình nền bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm các mẹo thiết lập, triển khai và tối ưu hóa."
-"title": "Đặt hình nền ảnh trong PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Đặt hình nền ảnh trong PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/images-graphics/aspose-pdf-net-set-image-backgrounds/"
 "weight": 1
 ---

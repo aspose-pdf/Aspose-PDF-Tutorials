@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Scopri come manipolare in modo efficiente i moduli XFA utilizzando Aspose.PDF per .NET. Questa guida illustra come caricare, modificare e salvare i PDF con facilità."
-"title": "Padroneggiare la manipolazione dei moduli XFA con Aspose.PDF .NET&#58; una guida completa"
+"title": "Padroneggiare la manipolazione dei moduli XFA con Aspose.PDF .NET: una guida completa"
 "url": "/it/net/forms-annotations/aspose-pdf-net-xfa-form-manipulation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Учебник по коду для Aspose.PDF Net"
-"title": "Освоение аннотаций PDF&#58; свободный текст с Aspose.PDF .NET"
+"title": "Освоение аннотаций PDF: свободный текст с Aspose.PDF .NET"
 "url": "/ru/net/forms-annotations/aspose-pdf-net-free-text-annotations/"
 "weight": 1
 ---

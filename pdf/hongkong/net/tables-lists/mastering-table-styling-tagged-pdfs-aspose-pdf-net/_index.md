@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "學習使用 Aspose.PDF for .NET 設定標籤的 PDF 中的表格樣式。確保符合 PDF/UA 標準的同時，增強可訪問性和美觀性。"
-"title": "使用 Aspose.PDF for .NET&#58; 掌握標籤的 PDF 中的表格樣式綜合指南"
+"title": "使用 Aspose.PDF for .NET: 掌握標籤的 PDF 中的表格樣式綜合指南"
 "url": "/zh-hant/net/tables-lists/mastering-table-styling-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

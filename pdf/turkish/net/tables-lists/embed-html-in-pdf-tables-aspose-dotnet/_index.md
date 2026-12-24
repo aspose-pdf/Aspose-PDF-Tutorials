@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET ile HTML'yi tablolara sorunsuz bir şekilde nasıl yerleştireceğinizi öğrenin. Dinamik, zengin metin biçimli PDF'leri zahmetsizce oluşturun."
-"title": ".NET için Aspose.PDF Kullanarak PDF Tablolarına HTML Gömme&#58; Tam Bir Kılavuz"
+"title": ".NET için Aspose.PDF Kullanarak PDF Tablolarına HTML Gömme: Tam Bir Kılavuz"
 "url": "/tr/net/tables-lists/embed-html-in-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

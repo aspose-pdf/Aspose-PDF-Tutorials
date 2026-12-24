@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Naučte se, jak otáčet stránky PDF pomocí Aspose.PDF pro .NET. Tato příručka se zabývá otáčením konkrétních stránek o stupně a obsahuje příklady kódu pro efektivní manipulaci s dokumenty."
-"title": "Otáčení stránek PDF pomocí Aspose.PDF v .NET&#58; Průvodce vývojáře"
+"title": "Otáčení stránek PDF pomocí Aspose.PDF v .NET: Průvodce vývojáře"
 "url": "/cs/net/document-manipulation/rotate-pdf-pages-aspose-pdf-dotnet/"
 "weight": 1
 ---

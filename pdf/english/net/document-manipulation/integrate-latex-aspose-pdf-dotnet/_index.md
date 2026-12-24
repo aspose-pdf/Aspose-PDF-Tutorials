@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.PDF .NET&#58; Seamlessly Integrate LaTeX in PDF Tables & Cells"
+title: "Mastering Aspose.PDF .NET: Seamlessly Integrate LaTeX in PDF Tables & Cells"
 description: "Learn to integrate LaTeX into PDFs using Aspose.PDF for .NET. Enhance your documents with professional mathematical expressions and scientific formulas."
 date: "2025-04-11"
 weight: 1

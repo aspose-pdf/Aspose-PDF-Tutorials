@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u complexe wiskundige notaties naadloos in uw PDF-documenten kunt integreren met Aspose.PDF voor Java. Deze handleiding behandelt de installatie, het insluiten van LaTeX-scripts en het optimaliseren van PDF-prestaties."
-"title": "LaTeX in PDF's insluiten met Aspose.PDF voor Java&#58; een uitgebreide handleiding voor ontwikkelaars"
+"title": "LaTeX in PDF's insluiten met Aspose.PDF voor Java: een uitgebreide handleiding voor ontwikkelaars"
 "url": "/nl/java/text-operations/embed-latex-in-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

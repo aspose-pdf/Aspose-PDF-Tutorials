@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a extraer y administrar archivos incrustados en documentos PDF con Aspose.PDF para .NET. Siga esta guía paso a paso para una implementación fluida."
-"title": "Extraer archivos incrustados de archivos PDF con Aspose.PDF .NET&#58; una guía completa"
+"title": "Extraer archivos incrustados de archivos PDF con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/attachments-embedded-files/extract-embedded-files-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "TrueType (TTF) ve Web Açık Yazı Tipi Biçimi'ndeki (WOFF) yazı tiplerini koruyarak Aspose.PDF for .NET kullanarak PDF'leri HTML'ye nasıl dönüştüreceğinizi öğrenin. Kod örnekleriyle adım adım kılavuz."
-"title": "PDF'yi Aspose.PDF for .NET ile HTML'ye dönüştürün&#58; TTF ve WOFF Formatlarındaki Yazı Tiplerini Koruyun"
+"title": "PDF'yi Aspose.PDF for .NET ile HTML'ye dönüştürün: TTF ve WOFF Formatlarındaki Yazı Tiplerini Koruyun"
 "url": "/tr/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF의 민감한 정보를 삭제하는 방법을 알아보세요. 이 가이드에서는 자세한 단계, 모범 사례 및 성능 향상 팁을 다룹니다."
-"title": "Java에서 Aspose.PDF를 활용한 PDF 편집 마스터하기&#58; 보안 및 권한에 대한 포괄적인 가이드"
+"title": "Java에서 Aspose.PDF를 활용한 PDF 편집 마스터하기: 보안 및 권한에 대한 포괄적인 가이드"
 "url": "/ko/java/security-permissions/master-pdf-redaction-aspose-pdf-java/"
 "weight": 1
 ---

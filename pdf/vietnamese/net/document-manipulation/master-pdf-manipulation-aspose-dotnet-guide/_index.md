@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Tìm hiểu cách tự động hóa các tác vụ PDF bằng Aspose.PDF cho .NET, bao gồm nối tệp, thêm trang, chèn dấu văn bản và tạo liên kết."
-"title": "Làm chủ thao tác PDF với Aspose.PDF .NET&#58; Hướng dẫn toàn diện về tự động hóa tài liệu"
+"title": "Làm chủ thao tác PDF với Aspose.PDF .NET: Hướng dẫn toàn diện về tự động hóa tài liệu"
 "url": "/vi/net/document-manipulation/master-pdf-manipulation-aspose-dotnet-guide/"
 "weight": 1
 ---

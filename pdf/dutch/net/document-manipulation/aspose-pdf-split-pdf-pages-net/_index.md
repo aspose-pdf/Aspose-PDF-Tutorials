@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u PDF-pagina's kunt splitsen in afzonderlijke bestanden met Aspose.PDF voor .NET. Deze uitgebreide handleiding behandelt tips voor installatie, implementatie en optimalisatie."
-"title": "Splits PDF-pagina's in afzonderlijke bestanden met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Splits PDF-pagina's in afzonderlijke bestanden met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/document-manipulation/aspose-pdf-split-pdf-pages-net/"
 "weight": 1
 ---

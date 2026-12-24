@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET ile akış çıktısını kullanarak PDF dosyalarını HTML'ye nasıl dönüştüreceğinizi öğrenin. Web entegrasyonunuzu ve erişilebilirliğinizi geliştirin."
-"title": ".NET için Aspose.PDF Kullanarak PDF'yi HTML'ye Dönüştürme&#58; Akış Çıktı Kılavuzu"
+"title": ".NET için Aspose.PDF Kullanarak PDF'yi HTML'ye Dönüştürme: Akış Çıktı Kılavuzu"
 "url": "/tr/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/"
 "weight": 1
 ---

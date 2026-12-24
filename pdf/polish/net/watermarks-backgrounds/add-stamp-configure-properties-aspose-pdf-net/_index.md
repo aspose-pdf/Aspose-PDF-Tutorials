@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak dodawać stemple i konfigurować właściwości dokumentu w plikach PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje instalację, konfigurację i praktyczne zastosowania."
-"title": "Dodaj pieczątkę i skonfiguruj właściwości PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Dodaj pieczątkę i skonfiguruj właściwości PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/watermarks-backgrounds/add-stamp-configure-properties-aspose-pdf-net/"
 "weight": 1
 ---

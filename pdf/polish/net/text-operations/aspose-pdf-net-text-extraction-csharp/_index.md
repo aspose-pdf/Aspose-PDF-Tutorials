@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak wydajnie wyodrębniać tekst z plików PDF za pomocą Aspose.PDF dla .NET dzięki temu samouczkowi C# krok po kroku. Ulepsz swoje przepływy pracy przetwarzania dokumentów już dziś."
-"title": "Wyodrębnij tekst z plików PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik po języku C#"
+"title": "Wyodrębnij tekst z plików PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik po języku C#"
 "url": "/pl/net/text-operations/aspose-pdf-net-text-extraction-csharp/"
 "weight": 1
 ---

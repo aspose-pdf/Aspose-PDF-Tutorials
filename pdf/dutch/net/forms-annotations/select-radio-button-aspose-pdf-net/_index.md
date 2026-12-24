@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u programmatisch keuzerondjes in PDF's kunt selecteren met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "Hoe u een keuzerondje in een PDF selecteert met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u een keuzerondje in een PDF selecteert met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/forms-annotations/select-radio-button-aspose-pdf-net/"
 "weight": 1
 ---

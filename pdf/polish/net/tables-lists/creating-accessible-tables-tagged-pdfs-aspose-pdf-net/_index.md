@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak tworzyć i stylizować dostępne tabele w oznaczonych plikach PDF przy użyciu Aspose.PDF dla .NET. Zapewnij zgodność ze standardami dostępności."
-"title": "Tworzenie dostępnych tabel w oznaczonych plikach PDF za pomocą Aspose.PDF dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Tworzenie dostępnych tabel w oznaczonych plikach PDF za pomocą Aspose.PDF dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/tables-lists/creating-accessible-tables-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

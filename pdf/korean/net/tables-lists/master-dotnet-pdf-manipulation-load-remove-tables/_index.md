@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF Net에 대한 코드 튜토리얼"
-"title": ".NET PDF 조작 마스터하기&#58; 테이블 로드 및 제거"
+"title": ".NET PDF 조작 마스터하기: 테이블 로드 및 제거"
 "url": "/ko/net/tables-lists/master-dotnet-pdf-manipulation-load-remove-tables/"
 "weight": 1
 ---

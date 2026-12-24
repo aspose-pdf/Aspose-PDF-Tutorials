@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách trích xuất đoạn văn hiệu quả từ tài liệu PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Trích xuất đoạn văn từ PDF bằng Aspose.PDF .NET&#58; Hướng dẫn đầy đủ về thao tác văn bản"
+"title": "Trích xuất đoạn văn từ PDF bằng Aspose.PDF .NET: Hướng dẫn đầy đủ về thao tác văn bản"
 "url": "/vi/net/text-operations/extract-paragraphs-from-pdf-aspose-pdf-net/"
 "weight": 1
 ---

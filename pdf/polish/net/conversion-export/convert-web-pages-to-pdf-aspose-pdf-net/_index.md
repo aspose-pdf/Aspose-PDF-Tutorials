@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak konwertować strony internetowe do plików PDF za pomocą Aspose.PDF dla .NET dzięki temu samouczkowi krok po kroku. Idealne do zarządzania dokumentami i dostępu offline."
-"title": "Jak konwertować strony internetowe do formatu PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik"
+"title": "Jak konwertować strony internetowe do formatu PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik"
 "url": "/pl/net/conversion-export/convert-web-pages-to-pdf-aspose-pdf-net/"
 "weight": 1
 ---

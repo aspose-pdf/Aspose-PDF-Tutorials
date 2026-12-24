@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak wyodrębnić i zarządzać metadanymi XMP w plikach PDF przy użyciu Aspose.PDF dla Java. Ten przewodnik obejmuje konfigurację, przykłady kodu i praktyczne zastosowania."
-"title": "Wyodrębnij metadane XMP z plików PDF za pomocą Aspose.PDF dla Java&#58; Kompleksowy przewodnik"
+"title": "Wyodrębnij metadane XMP z plików PDF za pomocą Aspose.PDF dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/metadata-document-info/extract-xmp-metadata-pdf-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF'yi kullanarak PDF'lerden metni etkili bir şekilde nasıl çıkaracağınızı öğrenin. Sütunları işleme, yazı tipi boyutlarını ayarlama ve performansı optimize etme tekniklerini keşfedin."
-"title": "Java için Aspose.PDF Kullanarak PDF Metin Çıkarmada Ustalaşın&#58; Teknikleri ve İpuçları"
+"title": "Java için Aspose.PDF Kullanarak PDF Metin Çıkarmada Ustalaşın: Teknikleri ve İpuçları"
 "url": "/tr/java/text-operations/mastering-pdf-text-extraction-aspose-java/"
 "weight": 1
 ---

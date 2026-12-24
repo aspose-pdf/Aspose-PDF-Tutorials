@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come unire più file PDF utilizzando Aspose.PDF per .NET. Questa guida completa illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Come concatenare i PDF con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Come concatenare i PDF con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/document-manipulation/concatenate-pdfs-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

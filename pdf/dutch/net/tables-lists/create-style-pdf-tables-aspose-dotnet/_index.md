@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u visueel aantrekkelijke, stijlvolle PDF-tabellen maakt met Aspose.PDF voor .NET. Deze handleiding behandelt alles, van installatie tot aanpassing."
-"title": "PDF-tabellen maken en opmaken met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "PDF-tabellen maken en opmaken met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/tables-lists/create-style-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

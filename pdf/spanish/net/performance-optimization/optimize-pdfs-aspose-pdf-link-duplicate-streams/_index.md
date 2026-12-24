@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a reducir el tamaño de sus archivos PDF y a mejorar su rendimiento vinculando secuencias duplicadas con Aspose.PDF para .NET. Siga nuestra sencilla guía para optimizar sus documentos."
-"title": "Optimice archivos PDF de forma eficiente&#58; vincule secuencias duplicadas con Aspose.PDF para .NET"
+"title": "Optimice archivos PDF de forma eficiente: vincule secuencias duplicadas con Aspose.PDF para .NET"
 "url": "/es/net/performance-optimization/optimize-pdfs-aspose-pdf-link-duplicate-streams/"
 "weight": 1
 ---

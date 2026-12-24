@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Узнайте, как эффективно преобразовать рабочие листы Excel в таблицы PDF с помощью Aspose.PDF для .NET. Это руководство содержит пошаговые инструкции и основные советы."
-"title": "Преобразование таблиц Excel в PDF с помощью Aspose.PDF для .NET&#58; Пошаговое руководство"
+"title": "Преобразование таблиц Excel в PDF с помощью Aspose.PDF для .NET: Пошаговое руководство"
 "url": "/ru/net/conversion-export/convert-excel-to-pdf-aspose-dotnet/"
 "weight": 1
 ---

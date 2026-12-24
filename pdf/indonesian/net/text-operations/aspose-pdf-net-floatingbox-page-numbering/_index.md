@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menambahkan nomor halaman menggunakan Aspose.PDF untuk .NET dengan panduan langkah demi langkah tentang penerapan fitur FloatingBox. Tingkatkan navigasi dan profesionalisme dokumen Anda."
-"title": "Aspose.PDF .NET&#58; Menambahkan Nomor Halaman ke PDF Menggunakan FloatingBox"
+"title": "Aspose.PDF .NET: Menambahkan Nomor Halaman ke PDF Menggunakan FloatingBox"
 "url": "/id/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/"
 "weight": 1
 ---

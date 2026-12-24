@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách trích xuất hiệu quả các trang cụ thể từ PDF trong ứng dụng .NET của bạn bằng Aspose.PDF. Hướng dẫn này bao gồm thiết lập, triển khai và các trường hợp sử dụng thực tế."
-"title": "Trích xuất các trang bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất các trang bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/document-manipulation/extract-pages-aspose-pdf-net/"
 "weight": 1
 ---

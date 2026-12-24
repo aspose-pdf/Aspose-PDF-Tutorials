@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 접근성이 높고 태그가 지정된 PDF 문서를 만드는 방법을 알아보세요. 이 튜토리얼에서는 제목 설정, 머리글 추가, 텍스트 블록 생성을 통해 문서 접근성을 향상시키는 방법을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 액세스 가능한 태그가 지정된 PDF 만들기&#58; 헤더 및 텍스트 블록 마스터링"
+"title": "Aspose.PDF for .NET을 사용하여 액세스 가능한 태그가 지정된 PDF 만들기: 헤더 및 텍스트 블록 마스터링"
 "url": "/ko/net/bookmarks-navigation/aspose-pdf-net-create-tagged-pdfs/"
 "weight": 1
 ---

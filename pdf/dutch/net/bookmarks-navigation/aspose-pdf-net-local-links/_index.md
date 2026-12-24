@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u uw PDF-documenten kunt verbeteren door lokale links toe te voegen met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Lokale links toevoegen in PDF's met Aspose.PDF voor .NET&#58; een handleiding voor ontwikkelaars"
+"title": "Lokale links toevoegen in PDF's met Aspose.PDF voor .NET: een handleiding voor ontwikkelaars"
 "url": "/nl/net/bookmarks-navigation/aspose-pdf-net-local-links/"
 "weight": 1
 ---

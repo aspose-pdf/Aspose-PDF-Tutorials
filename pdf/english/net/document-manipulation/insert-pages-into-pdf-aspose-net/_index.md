@@ -1,5 +1,5 @@
 ---
-title: "How to Insert Pages into a PDF Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "How to Insert Pages into a PDF Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to insert specific pages from one PDF into another using Aspose.PDF for .NET. Follow this step-by-step guide to enhance your document manipulation skills."
 date: "2025-04-12"
 weight: 1

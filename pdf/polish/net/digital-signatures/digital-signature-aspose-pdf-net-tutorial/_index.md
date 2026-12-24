@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak implementować podpisy cyfrowe w plikach PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, procesy podpisywania i zarządzanie wyglądem podpisów."
-"title": "Podpisy cyfrowe w plikach PDF z Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Podpisy cyfrowe w plikach PDF z Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/"
 "weight": 1
 ---

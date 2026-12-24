@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Lär dig hur du anpassar PDF-sidor med Aspose.PDF för .NET. Justera justering, storlek, rotation och mer i dina C#-projekt."
-"title": "Anpassa PDF-sidor med Aspose.PDF för .NET &#58; En omfattande guide till dokumenthantering"
+"title": "Anpassa PDF-sidor med Aspose.PDF för .NET: En omfattande guide till dokumenthantering"
 "url": "/sv/net/document-manipulation/customize-pdf-pages-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak konwertować strony PDF na wysokiej jakości obrazy TIFF przy użyciu Aspose.PDF dla platformy .NET, korzystając z tego samouczka krok po kroku."
-"title": "Konwertuj PDF do TIFF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik"
+"title": "Konwertuj PDF do TIFF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik"
 "url": "/pl/net/conversion-export/convert-pdf-page-to-tiff-aspose-net/"
 "weight": 1
 ---

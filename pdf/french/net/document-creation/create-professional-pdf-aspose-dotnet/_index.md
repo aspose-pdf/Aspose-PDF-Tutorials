@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Apprenez à créer des documents PDF professionnels avec des mises en page précises grâce à Aspose.PDF pour .NET. Découvrez la mise en page, les zones flottantes et les titres numérotés."
-"title": "Créez des PDF professionnels avec Aspose.PDF pour .NET &#58; un guide complet"
+"title": "Créez des PDF professionnels avec Aspose.PDF pour .NET: un guide complet"
 "url": "/fr/net/document-creation/create-professional-pdf-aspose-dotnet/"
 "weight": 1
 ---

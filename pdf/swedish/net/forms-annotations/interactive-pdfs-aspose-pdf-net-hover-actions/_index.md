@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Lär dig hur du skapar interaktiva PDF-filer med Aspose.PDF för .NET genom att lägga till muspekarfunktioner. Förbättra användarengagemang och förståelse i dokument som rapporter, formulär och manualer."
-"title": "Skapa interaktiva PDF-filer med Aspose.PDF .NET &#5; Implementera muspekaråtgärder för förbättrat engagemang"
+"title": "Skapa interaktiva PDF-filer med Aspose.PDF .NET: Implementera muspekaråtgärder för förbättrat engagemang"
 "url": "/sv/net/forms-annotations/interactive-pdfs-aspose-pdf-net-hover-actions/"
 "weight": 1
 ---

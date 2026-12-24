@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 조작을 마스터하세요. 치수를 로드, 저장, 추출하고 확대/축소 설정을 효율적으로 구성하는 방법을 알아보세요."
-"title": "PDF 조작을 더욱 간편하게&#58; Aspose.PDF .NET 로딩, 저장 및 확대/축소 구성 가이드"
+"title": "PDF 조작을 더욱 간편하게: Aspose.PDF .NET 로딩, 저장 및 확대/축소 구성 가이드"
 "url": "/ko/net/document-manipulation/master-pdf-manipulation-aspose-dotnet-load-save-configure-page-zoom/"
 "weight": 1
 ---

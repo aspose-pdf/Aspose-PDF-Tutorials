@@ -1,5 +1,5 @@
 ---
-title: "Programmatically Replace Text in PDFs Using Aspose.PDF Java&#58; A Complete Guide"
+title: "Programmatically Replace Text in PDFs Using Aspose.PDF Java: A Complete Guide"
 description: "Learn how to programmatically replace text in PDF files using Aspose.PDF for Java. This step-by-step guide covers setup, implementation, and best practices."
 date: "2025-04-14"
 weight: 1

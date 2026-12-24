@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u stringbreedtes nauwkeurig kunt meten met Aspose.PDF voor .NET met Font- en TextState-objecten. Deze handleiding behandelt gedetailleerde implementatiestappen, praktische toepassingen en prestatietips."
-"title": "Hoe de breedte van een tekenreeks te meten in Aspose.PDF voor .NET&#58; een handleiding voor het gebruik van lettertypen en TextState"
+"title": "Hoe de breedte van een tekenreeks te meten in Aspose.PDF voor .NET: een handleiding voor het gebruik van lettertypen en TextState"
 "url": "/nl/net/text-operations/measuring-string-width-aspose-pdf-net/"
 "weight": 1
 ---

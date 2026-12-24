@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Lär dig hur du ställer in PDF-dokumentbehörigheter med Aspose.PDF för Java. Den här guiden beskriver hur du ställer in behörigheter, krypterar filer och bästa praxis för säker dokumentdelning."
-"title": "Så här ställer du in PDF-behörigheter med Aspose.PDF Java &#50; En säker guide för dokumenthantering"
+"title": "Så här ställer du in PDF-behörigheter med Aspose.PDF Java: En säker guide för dokumenthantering"
 "url": "/sv/java/security-permissions/set-pdf-privileges-aspose-pdf-java-guide/"
 "weight": 1
 ---

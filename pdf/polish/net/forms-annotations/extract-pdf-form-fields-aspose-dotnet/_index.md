@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak wydajnie wyodrębniać dane z formularzy PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, pobieranie pól i praktyczne zastosowania."
-"title": "Wyodrębnij pola formularza PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik"
+"title": "Wyodrębnij pola formularza PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik"
 "url": "/pl/net/forms-annotations/extract-pdf-form-fields-aspose-dotnet/"
 "weight": 1
 ---

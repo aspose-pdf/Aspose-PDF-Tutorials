@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a convertir archivos PDF a formatos DOC y DOCX sin problemas con Aspose.PDF para .NET. Domine las técnicas avanzadas de conversión con nuestra guía paso a paso."
-"title": "Convertir PDF a Word con Aspose.PDF .NET&#58; una guía completa"
+"title": "Convertir PDF a Word con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/conversion-export/convert-pdf-word-aspose-net/"
 "weight": 1
 ---

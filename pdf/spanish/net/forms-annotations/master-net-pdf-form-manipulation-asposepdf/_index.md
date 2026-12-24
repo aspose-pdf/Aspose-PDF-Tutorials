@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Descubra cómo abrir, editar y guardar formularios PDF de forma eficiente con Aspose.PDF para .NET. Ideal para desarrolladores que optimizan el procesamiento de documentos."
-"title": "Domine la manipulación de formularios PDF en .NET con Aspose.PDF&#58; una guía completa"
+"title": "Domine la manipulación de formularios PDF en .NET con Aspose.PDF: una guía completa"
 "url": "/es/net/forms-annotations/master-net-pdf-form-manipulation-asposepdf/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Delete PDF Annotations Using Aspose.PDF for Java&#58; A Step-by-Step Guide"
+title: "How to Delete PDF Annotations Using Aspose.PDF for Java: A Step-by-Step Guide"
 description: "Learn how to efficiently remove annotations from a PDF page using Aspose.PDF for Java. Follow this step-by-step guide to clean up your documents with ease."
 date: "2025-04-14"
 weight: 1

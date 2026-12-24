@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.PDF .NET&#58; How to Verify Digital Signatures in PDF Files"
+title: "Mastering Aspose.PDF .NET: How to Verify Digital Signatures in PDF Files"
 description: "Learn how to verify digital signatures in PDF files using Aspose.PDF for .NET. Ensure document integrity and authenticity with our step-by-step guide."
 date: "2025-04-12"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a determinar el tipo de color de cada página de un PDF con Aspose.PDF para .NET. Este tutorial paso a paso abarca la instalación, la configuración y las aplicaciones prácticas."
-"title": "Cómo detectar colores de página PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo detectar colores de página PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/images-graphics/detect-pdf-page-color-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a crear y aplicar estilos a tablas accesibles en archivos PDF etiquetados con Aspose.PDF para .NET. Asegúrese de cumplir con los estándares de accesibilidad."
-"title": "Creación de tablas accesibles en archivos PDF etiquetados con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Creación de tablas accesibles en archivos PDF etiquetados con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/tables-lists/creating-accessible-tables-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

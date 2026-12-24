@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET と C# を使用して、プログラム的に PDF ドキュメントにテキストや画像を追加する方法を学びます。このチュートリアルでは、セットアップから実装まで必要なすべての手順を網羅しています。"
-"title": "Aspose.PDF for .NET&#58; C# を使用して PDF にテキストと画像を追加する (チュートリアル)"
+"title": "Aspose.PDF for .NET: C# を使用して PDF にテキストと画像を追加する (チュートリアル)"
 "url": "/ja/net/document-manipulation/aspose-pdf-add-text-images-csharp/"
 "weight": 1
 ---

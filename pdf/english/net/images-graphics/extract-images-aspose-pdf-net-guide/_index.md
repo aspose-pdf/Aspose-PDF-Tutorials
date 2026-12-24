@@ -1,5 +1,5 @@
 ---
-title: "How to Extract Images from PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "How to Extract Images from PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to extract images from PDF documents using Aspose.PDF for .NET with this comprehensive guide. Perfect for developers looking to enhance document processing capabilities."
 date: "2025-04-11"
 weight: 1

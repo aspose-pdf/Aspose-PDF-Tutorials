@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u bladwijzers uit PDF-bestanden kunt extraheren en beheren met Aspose.PDF voor .NET. Deze handleiding biedt een uitgebreide tutorial met codevoorbeelden en praktische toepassingen."
-"title": "PDF-bladwijzers extraheren met Aspose.PDF in C#&#58; een stapsgewijze handleiding"
+"title": "PDF-bladwijzers extraheren met Aspose.PDF in C#: een stapsgewijze handleiding"
 "url": "/nl/net/bookmarks-navigation/extract-pdf-bookmarks-aspose-pdf-csharp-guide/"
 "weight": 1
 ---

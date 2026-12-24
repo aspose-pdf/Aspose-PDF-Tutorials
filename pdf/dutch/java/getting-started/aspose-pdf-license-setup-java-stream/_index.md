@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u een Aspose.PDF-licentie instelt met behulp van een stream voor uw Java-applicaties, zodat u verzekerd bent van naadloos PDF-beheer en -integratie."
-"title": "Hoe u een Aspose.PDF-licentie instelt met behulp van een stream in Java&#58; een uitgebreide handleiding"
+"title": "Hoe u een Aspose.PDF-licentie instelt met behulp van een stream in Java: een uitgebreide handleiding"
 "url": "/nl/java/getting-started/aspose-pdf-license-setup-java-stream/"
 "weight": 1
 ---

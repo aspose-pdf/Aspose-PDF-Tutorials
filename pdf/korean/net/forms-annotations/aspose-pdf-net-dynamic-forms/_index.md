@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 대화형 PDF 양식을 만들고 사용자 지정하는 방법을 알아보세요. 기능과 사용자 경험을 손쉽게 향상시켜 보세요."
-"title": "Aspose.PDF for .NET을 사용한 동적 PDF 양식 마스터하기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용한 동적 PDF 양식 마스터하기: 종합 가이드"
 "url": "/ko/net/forms-annotations/aspose-pdf-net-dynamic-forms/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u naadloos afbeeldingen aan uw PDF-documenten kunt toevoegen met Aspose.PDF voor .NET. Deze stapsgewijze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Afbeeldingen toevoegen aan PDF's met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "Afbeeldingen toevoegen aan PDF's met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/images-graphics/aspose-pdf-net-add-images-pdfs/"
 "weight": 1
 ---

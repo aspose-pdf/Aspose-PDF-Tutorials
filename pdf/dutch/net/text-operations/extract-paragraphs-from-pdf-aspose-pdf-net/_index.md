@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u efficiënt alinea's uit PDF-documenten kunt extraheren met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Alinea's uit een PDF extraheren met Aspose.PDF .NET&#58; een complete handleiding voor tekstbewerkingen"
+"title": "Alinea's uit een PDF extraheren met Aspose.PDF .NET: een complete handleiding voor tekstbewerkingen"
 "url": "/nl/net/text-operations/extract-paragraphs-from-pdf-aspose-pdf-net/"
 "weight": 1
 ---

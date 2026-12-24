@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF를 사용하여 Java에서 이미지가 포함된 접근성 높고 태그가 지정된 PDF 문서를 만드는 방법을 알아보세요. 접근성을 높이고 콘텐츠의 포용성을 확보하세요."
-"title": "Aspose.PDF for Java를 사용하여 이미지가 포함된 접근 가능한 PDF 만들기&#58; 태그가 지정된 PDF 생성을 위한 완벽한 가이드"
+"title": "Aspose.PDF for Java를 사용하여 이미지가 포함된 접근 가능한 PDF 만들기: 태그가 지정된 PDF 생성을 위한 완벽한 가이드"
 "url": "/ko/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/"
 "weight": 1
 ---

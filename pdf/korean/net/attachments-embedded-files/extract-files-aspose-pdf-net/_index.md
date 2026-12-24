@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 포트폴리오에서 내장된 파일을 효율적으로 추출하는 방법을 알아보고, 작업 흐름을 간소화하고 시간을 절약하세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 포트폴리오에서 파일 추출하기&#58; 완벽한 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 포트폴리오에서 파일 추출하기: 완벽한 가이드"
 "url": "/ko/net/attachments-embedded-files/extract-files-aspose-pdf-net/"
 "weight": 1
 ---

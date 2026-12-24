@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF 在 .NET 應用程式中解密 PDF 檔案。本指南涵蓋設定、實施和實際應用。"
-"title": "如何使用 Aspose.PDF for .NET 解密 PDF&#58;完整指南"
+"title": "如何使用 Aspose.PDF for .NET 解密 PDF:完整指南"
 "url": "/zh-hant/net/security-permissions/decrypt-pdf-aspose-pdf-net-guide/"
 "weight": 1
 ---

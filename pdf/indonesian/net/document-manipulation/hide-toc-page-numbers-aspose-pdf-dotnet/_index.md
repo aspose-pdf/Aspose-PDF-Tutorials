@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menghapus nomor halaman dari Daftar Isi di file PDF Anda menggunakan Aspose.PDF untuk .NET. Panduan ini menawarkan petunjuk langkah demi langkah dan opsi konfigurasi utama."
-"title": "Menyembunyikan Nomor Halaman Daftar Isi dalam PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Menyembunyikan Nomor Halaman Daftar Isi dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/document-manipulation/hide-toc-page-numbers-aspose-pdf-dotnet/"
 "weight": 1
 ---

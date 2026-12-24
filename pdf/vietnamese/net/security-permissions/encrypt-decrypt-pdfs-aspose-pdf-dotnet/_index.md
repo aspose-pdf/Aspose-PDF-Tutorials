@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách mã hóa và giải mã tài liệu PDF bằng Aspose.PDF cho .NET. Tăng cường bảo mật tài liệu bằng mã hóa RC4x128."
-"title": "Mã hóa và giải mã PDF bằng Aspose.PDF cho .NET&#58; Bảo mật tài liệu của bạn dễ dàng"
+"title": "Mã hóa và giải mã PDF bằng Aspose.PDF cho .NET: Bảo mật tài liệu của bạn dễ dàng"
 "url": "/vi/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

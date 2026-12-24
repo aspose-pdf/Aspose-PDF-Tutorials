@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tải, lưu và thêm JavaScript tương tác vào PDF bằng Aspose.PDF cho .NET. Hoàn hảo cho các nhà phát triển muốn nâng cao chức năng của tài liệu."
-"title": "Cải thiện PDF bằng JavaScript bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Cải thiện PDF bằng JavaScript bằng Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/forms-annotations/aspose-pdf-net-javascript-manipulation/"
 "weight": 1
 ---

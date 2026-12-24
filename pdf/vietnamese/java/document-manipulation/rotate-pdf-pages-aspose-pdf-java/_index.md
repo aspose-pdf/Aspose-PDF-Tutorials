@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách xoay trang PDF từ dọc sang ngang bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm cài đặt, triển khai mã và ứng dụng thực tế."
-"title": "Xoay trang PDF theo chiều ngang với Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Xoay trang PDF theo chiều ngang với Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/document-manipulation/rotate-pdf-pages-aspose-pdf-java/"
 "weight": 1
 ---

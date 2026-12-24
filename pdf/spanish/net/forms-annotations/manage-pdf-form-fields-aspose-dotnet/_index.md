@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Domine la adición y extracción de campos de formularios PDF con Aspose.PDF para .NET. Esta guía proporciona instrucciones paso a paso con ejemplos de código, prácticas recomendadas y consejos de rendimiento."
-"title": "Cómo agregar y extraer campos de formulario PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo agregar y extraer campos de formulario PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u PDF's converteert naar interactieve HTML-formaten met Aspose.PDF voor .NET, met realtime updates over de voortgang. Ideaal voor digitale marketeers en e-learningplatforms."
-"title": "Uitgebreide handleiding&#58; PDF naar HTML-conversie met realtime voortgangsupdates met Aspose.PDF voor .NET"
+"title": "Uitgebreide handleiding: PDF naar HTML-conversie met realtime voortgangsupdates met Aspose.PDF voor .NET"
 "url": "/nl/net/conversion-export/pdf-to-html-conversion-progress-aspose-pdf-net/"
 "weight": 1
 ---

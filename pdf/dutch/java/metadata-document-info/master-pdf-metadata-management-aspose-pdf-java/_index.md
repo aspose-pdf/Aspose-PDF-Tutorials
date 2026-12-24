@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u PDF-metadata efficiënt kunt beheren met Aspose.PDF voor Java. Volg deze gedetailleerde handleiding om naadloos metadata-eigenschappen te maken, te wijzigen en op te slaan."
-"title": "Beheer PDF-metadatabeheer met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "Beheer PDF-metadatabeheer met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/metadata-document-info/master-pdf-metadata-management-aspose-pdf-java/"
 "weight": 1
 ---

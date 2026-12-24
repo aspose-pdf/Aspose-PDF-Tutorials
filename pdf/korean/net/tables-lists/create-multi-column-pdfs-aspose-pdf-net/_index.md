@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 전문적인 다중 열 PDF 문서를 만드는 방법을 알아보세요. 이 가이드에서는 설정, 사용자 지정 및 실제 적용 방법을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 다중 열 PDF 만들기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 다중 열 PDF 만들기: 종합 가이드"
 "url": "/ko/net/tables-lists/create-multi-column-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

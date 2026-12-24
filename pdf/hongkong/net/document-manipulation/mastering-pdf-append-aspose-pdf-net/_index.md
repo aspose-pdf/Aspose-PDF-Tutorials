@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "透過本詳細指南了解如何使用 Aspose.PDF for .NET 有效率地附加 PDF 檔案。掌握文件操作以簡化工作流程。"
-"title": "如何在 .NET 中使用 Aspose.PDF 附加 PDF&#58;綜合指南"
+"title": "如何在 .NET 中使用 Aspose.PDF 附加 PDF:綜合指南"
 "url": "/zh-hant/net/document-manipulation/mastering-pdf-append-aspose-pdf-net/"
 "weight": 1
 ---

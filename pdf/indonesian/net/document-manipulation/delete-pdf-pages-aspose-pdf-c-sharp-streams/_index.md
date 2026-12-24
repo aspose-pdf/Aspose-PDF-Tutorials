@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menghapus halaman tertentu dari PDF secara efisien menggunakan Aspose.PDF untuk .NET dengan tutorial langkah demi langkah dalam C# ini."
-"title": "Hapus Halaman PDF Menggunakan Aspose.PDF dan C# Streams&#58; Panduan Lengkap"
+"title": "Hapus Halaman PDF Menggunakan Aspose.PDF dan C# Streams: Panduan Lengkap"
 "url": "/id/net/document-manipulation/delete-pdf-pages-aspose-pdf-c-sharp-streams/"
 "weight": 1
 ---

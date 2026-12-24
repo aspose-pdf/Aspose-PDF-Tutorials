@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Tìm hiểu cách tùy chỉnh các trang PDF bằng Aspose.PDF cho .NET. Điều chỉnh căn chỉnh, kích thước, xoay và nhiều hơn nữa trong các dự án C# của bạn."
-"title": "Tùy chỉnh các trang PDF với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện về thao tác tài liệu"
+"title": "Tùy chỉnh các trang PDF với Aspose.PDF cho .NET: Hướng dẫn toàn diện về thao tác tài liệu"
 "url": "/vi/net/document-manipulation/customize-pdf-pages-aspose-pdf-net/"
 "weight": 1
 ---

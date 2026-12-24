@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come creare tabelle PDF accessibili e taggate utilizzando Aspose.PDF per .NET. Questa guida copre tutto, dalla creazione di tabelle di base all'aggiunta di intestazioni, piè di pagina e attributi di riepilogo."
-"title": "Creazione di tabelle PDF con tag con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Creazione di tabelle PDF con tag con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/tables-lists/tagged-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách thêm nhiều tệp PDF vào một tài liệu duy nhất một cách hiệu quả bằng Aspose.PDF cho .NET, với các bước chi tiết và ví dụ mã."
-"title": "Cách Thêm Nhiều Tệp PDF Sử Dụng Aspose.PDF cho .NET&#58; Hướng Dẫn Từng Bước"
+"title": "Cách Thêm Nhiều Tệp PDF Sử Dụng Aspose.PDF cho .NET: Hướng Dẫn Từng Bước"
 "url": "/vi/net/document-manipulation/append-multiple-pdf-files-aspose-net/"
 "weight": 1
 ---

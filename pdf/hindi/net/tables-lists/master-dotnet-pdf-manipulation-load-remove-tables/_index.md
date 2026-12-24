@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF नेट के लिए एक कोड ट्यूटोरियल"
-"title": "मास्टर .NET PDF मैनिपुलेशन&#58; टेबल लोड करें और निकालें"
+"title": "मास्टर .NET PDF मैनिपुलेशन: टेबल लोड करें और निकालें"
 "url": "/hi/net/tables-lists/master-dotnet-pdf-manipulation-load-remove-tables/"
 "weight": 1
 ---

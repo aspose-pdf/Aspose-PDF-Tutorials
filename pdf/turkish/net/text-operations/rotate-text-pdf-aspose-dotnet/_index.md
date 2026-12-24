@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET ile PDF belgelerindeki metni nasıl döndüreceğinizi öğrenin. Bu kapsamlı kılavuz kurulumu, kod örneklerini ve pratik uygulamaları kapsar."
-"title": "Aspose.PDF for .NET Kullanarak PDF'lerde Dönen Metni Ustalaştırın&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.PDF for .NET Kullanarak PDF'lerde Dönen Metni Ustalaştırın: Eksiksiz Bir Kılavuz"
 "url": "/tr/net/text-operations/rotate-text-pdf-aspose-dotnet/"
 "weight": 1
 ---

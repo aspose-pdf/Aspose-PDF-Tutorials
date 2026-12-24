@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u PDF-annotaties effectief kunt beheren met Aspose.PDF voor Java. Deze handleiding behandelt het naadloos openen, doorlopen en bewerken van PDF-annotaties."
-"title": "PDF-annotatieverwerking onder de knie krijgen met Aspose.PDF Java&#58; een uitgebreide handleiding"
+"title": "PDF-annotatieverwerking onder de knie krijgen met Aspose.PDF Java: een uitgebreide handleiding"
 "url": "/nl/java/forms-annotations/mastering-pdf-annotation-aspose-java/"
 "weight": 1
 ---

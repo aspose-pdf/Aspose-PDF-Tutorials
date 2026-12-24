@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u efficiënt annotaties van PDF-pagina's verwijdert met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, code-implementatie en praktische toepassingen."
-"title": "Annotaties uit PDF's verwijderen met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Annotaties uit PDF's verwijderen met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/forms-annotations/delete-annotations-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara mengekstrak bookmark dari file PDF secara efisien menggunakan Aspose.PDF for .NET. Panduan ini mencakup petunjuk langkah demi langkah, cuplikan kode, dan aplikasi praktis."
-"title": "Cara Mengekstrak Bookmark dari PDF menggunakan Aspose.PDF .NET&#58; Panduan Pengembang"
+"title": "Cara Mengekstrak Bookmark dari PDF menggunakan Aspose.PDF .NET: Panduan Pengembang"
 "url": "/id/net/bookmarks-navigation/extract-bookmarks-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "เรียนรู้วิธีการรวมไฟล์ PDF และเพิ่มหน้าว่างโดยใช้ Aspose.PDF สำหรับ .NET ปรับปรุงเวิร์กโฟลว์การจัดการเอกสารของคุณอย่างมีประสิทธิภาพ"
-"title": "วิธีเชื่อมโยงไฟล์ PDF กับหน้าว่างโดยใช้ Aspose.PDF สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีเชื่อมโยงไฟล์ PDF กับหน้าว่างโดยใช้ Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/document-manipulation/concatenate-pdfs-blank-pages-aspose-pdf-net/"
 "weight": 1
 ---

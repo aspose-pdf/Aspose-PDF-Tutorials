@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 문서의 글꼴 대체를 원활하게 처리하는 방법을 알아보세요. 이 튜토리얼은 효과적인 솔루션을 설정하고 구현하는 방법에 대한 단계별 지침을 제공합니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에서 글꼴 대체 마스터하기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에서 글꼴 대체 마스터하기: 종합 가이드"
 "url": "/ko/net/text-operations/mastering-font-substitution-aspose-pdf-net/"
 "weight": 1
 ---

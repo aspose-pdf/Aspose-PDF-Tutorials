@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u toegankelijke, goed gestructureerde, getagde PDF's maakt met Aspose.PDF voor .NET. Deze handleiding behandelt het instellen van documenteigenschappen, het toevoegen van links en het insluiten van afbeeldingen."
-"title": "Beheers het maken van PDF-bestanden met Aspose.PDF voor .NET&#58; een uitgebreide gids voor toegankelijkheid en SEO"
+"title": "Beheers het maken van PDF-bestanden met Aspose.PDF voor .NET: een uitgebreide gids voor toegankelijkheid en SEO"
 "url": "/nl/net/document-creation/master-tagged-pdf-creation-aspose-pdf-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a eliminar acciones no deseadas de archivos PDF con Aspose.PDF para .NET en C#. Mejore sus habilidades de manipulación de PDF con este tutorial detallado."
-"title": "Eliminar acciones de archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Eliminar acciones de archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/forms-annotations/remove-actions-pdf-aspose-dotnet-csharp/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Convert PDF RGB to Grayscale Using Aspose.PDF for Java&#58; A Step-by-Step Guide"
+title: "Convert PDF RGB to Grayscale Using Aspose.PDF for Java: A Step-by-Step Guide"
 description: "Learn how to convert colorful PDF documents to grayscale using Aspose.PDF for Java. Follow this step-by-step guide to reduce file size and optimize your documents."
 date: "2025-04-14"
 weight: 1

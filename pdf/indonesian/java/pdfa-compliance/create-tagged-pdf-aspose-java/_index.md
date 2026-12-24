@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara membuat PDF bertag yang mudah diakses menggunakan Aspose.PDF untuk Java. Tingkatkan aksesibilitas dokumen dan navigasikan secara efisien dengan panduan langkah demi langkah ini."
-"title": "Cara Membuat PDF Berlabel dengan Aspose.PDF untuk Java&#58; Panduan Lengkap"
+"title": "Cara Membuat PDF Berlabel dengan Aspose.PDF untuk Java: Panduan Lengkap"
 "url": "/id/java/pdfa-compliance/create-tagged-pdf-aspose-java/"
 "weight": 1
 ---

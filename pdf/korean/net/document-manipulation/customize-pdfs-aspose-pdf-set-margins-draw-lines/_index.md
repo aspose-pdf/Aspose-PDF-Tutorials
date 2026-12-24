@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 페이지 여백을 설정하고 선을 그리는 등 PDF를 사용자 지정하는 방법을 알아보세요. 문서 서식을 개선하려는 개발자에게 적합합니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF를 사용자 지정하는 방법&#58; 페이지 여백 설정 및 선 그리기"
+"title": "Aspose.PDF for .NET을 사용하여 PDF를 사용자 지정하는 방법: 페이지 여백 설정 및 선 그리기"
 "url": "/ko/net/document-manipulation/customize-pdfs-aspose-pdf-set-margins-draw-lines/"
 "weight": 1
 ---

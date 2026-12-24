@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u PDF-metadata efficiënt kunt beheren en wijzigen met Aspose.PDF voor Java. Deze handleiding behandelt het instellen van auteur, titel, trefwoorden en meer."
-"title": "PDF-metagegevens instellen met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "PDF-metagegevens instellen met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/metadata-document-info/set-pdf-metadata-aspose-java/"
 "weight": 1
 ---

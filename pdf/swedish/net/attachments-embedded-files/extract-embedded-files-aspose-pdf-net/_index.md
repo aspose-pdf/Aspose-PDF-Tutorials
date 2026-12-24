@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Lär dig hur du extraherar och hanterar inbäddade filer i PDF-dokument med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden för smidig implementering."
-"title": "Extrahera inbäddade filer från PDF-filer med Aspose.PDF .NET &#50; En omfattande guide"
+"title": "Extrahera inbäddade filer från PDF-filer med Aspose.PDF .NET: En omfattande guide"
 "url": "/sv/net/attachments-embedded-files/extract-embedded-files-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Extract Text from Specific Pages in PDFs Using Aspose.PDF .NET&#58; A Comprehensive Guide"
+title: "Extract Text from Specific Pages in PDFs Using Aspose.PDF .NET: A Comprehensive Guide"
 description: "Learn how to efficiently extract text from specific pages of a PDF using Aspose.PDF .NET. Follow this detailed guide for setup, implementation, and optimization tips."
 date: "2025-04-13"
 weight: 1

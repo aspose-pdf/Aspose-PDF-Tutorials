@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Apprenez à créer des documents PDF accessibles et balisés avec Aspose.PDF dans .NET. Améliorez l'accessibilité de vos documents et leur indexation dans les moteurs de recherche en suivant ce guide complet."
-"title": "Créez et gérez des PDF balisés avec Aspose.PDF pour .NET &#58; améliorez l'accessibilité et le référencement"
+"title": "Créez et gérez des PDF balisés avec Aspose.PDF pour .NET: améliorez l'accessibilité et le référencement"
 "url": "/fr/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

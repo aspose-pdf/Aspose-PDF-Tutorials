@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 有效地從 PDF 中刪除所有影像，增強檔案隱私並縮小檔案尺寸。請按照本逐步指南進行操作。"
-"title": "如何使用 Aspose.PDF for .NET 從 PDF 中刪除圖像&#58;綜合指南"
+"title": "如何使用 Aspose.PDF for .NET 從 PDF 中刪除圖像:綜合指南"
 "url": "/zh-hant/net/images-graphics/delete-images-from-pdf-aspose-dotnet/"
 "weight": 1
 ---

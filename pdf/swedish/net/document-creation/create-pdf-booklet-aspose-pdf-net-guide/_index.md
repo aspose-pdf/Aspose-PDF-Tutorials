@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Lär dig hur du automatiserar skapandet av PDF-häfter med Aspose.PDF för .NET. Den här guiden behandlar tips för installation, implementering och optimering."
-"title": "Skapa ett PDF-häfte med Aspose.PDF .NET&#58; Strömlinjeformad steg-för-steg-guide"
+"title": "Skapa ett PDF-häfte med Aspose.PDF .NET: Strömlinjeformad steg-för-steg-guide"
 "url": "/sv/net/document-creation/create-pdf-booklet-aspose-pdf-net-guide/"
 "weight": 1
 ---

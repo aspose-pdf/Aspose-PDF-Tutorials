@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thêm văn bản đổ bóng gradient vào PDF bằng Aspose.PDF cho .NET. Thực hiện theo hướng dẫn này để tăng tính thẩm mỹ và khả năng đọc của tài liệu."
-"title": "Thêm văn bản với Gradient Shading trong Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Thêm văn bản với Gradient Shading trong Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/images-graphics/add-text-gradient-shading-aspose-pdf-net/"
 "weight": 1
 ---

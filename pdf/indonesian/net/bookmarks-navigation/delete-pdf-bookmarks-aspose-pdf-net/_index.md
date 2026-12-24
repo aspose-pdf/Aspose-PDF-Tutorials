@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara menghapus bookmark dari PDF Anda secara efisien menggunakan Aspose.PDF untuk .NET. Panduan langkah demi langkah ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Hapus Bookmark PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Hapus Bookmark PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/bookmarks-navigation/delete-pdf-bookmarks-aspose-pdf-net/"
 "weight": 1
 ---

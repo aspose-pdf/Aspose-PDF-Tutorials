@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF 문서의 글꼴을 바꾸는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.PDF for Java를 사용하여 PDF의 글꼴을 바꾸는 방법&#58; 완벽한 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF의 글꼴을 바꾸는 방법: 완벽한 가이드"
 "url": "/ko/java/text-operations/master-font-replacement-aspose-pdf-java/"
 "weight": 1
 ---

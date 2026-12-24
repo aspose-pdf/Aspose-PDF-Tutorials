@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak tworzyć dostępne, ustrukturyzowane dokumenty PDF za pomocą Aspose.PDF dla platformy .NET. Zwiększ dostępność i popraw SEO swoich plików PDF dzięki temu kompleksowemu przewodnikowi dla programistów."
-"title": "Opanowanie strukturalnych plików PDF z Aspose.PDF dla .NET&#58; Podręcznik programisty dotyczący dostępności i SEO"
+"title": "Opanowanie strukturalnych plików PDF z Aspose.PDF dla .NET: Podręcznik programisty dotyczący dostępności i SEO"
 "url": "/pl/net/tables-lists/aspose-pdf-net-create-structured-pdfs/"
 "weight": 1
 ---

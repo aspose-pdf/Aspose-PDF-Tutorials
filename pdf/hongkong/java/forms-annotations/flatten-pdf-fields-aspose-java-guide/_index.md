@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 展平 PDF 文件中的所有字段，使其不可編輯且安全。非常適合增強您的 Java PDF 處理技能。"
-"title": "使用 Aspose.PDF for Java 扁平化 PDF 欄位&#58;綜合指南"
+"title": "使用 Aspose.PDF for Java 扁平化 PDF 欄位:綜合指南"
 "url": "/zh-hant/java/forms-annotations/flatten-pdf-fields-aspose-java-guide/"
 "weight": 1
 ---

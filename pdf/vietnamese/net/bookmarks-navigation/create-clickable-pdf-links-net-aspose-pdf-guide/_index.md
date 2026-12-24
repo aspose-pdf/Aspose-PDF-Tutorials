@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách cải thiện PDF bằng các liên kết có thể nhấp bằng Aspose.PDF trong .NET. Cải thiện khả năng điều hướng và trải nghiệm người dùng trong các tài liệu kỹ thuật số."
-"title": "Tạo liên kết PDF có thể nhấp trong .NET bằng Aspose.PDF&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Tạo liên kết PDF có thể nhấp trong .NET bằng Aspose.PDF: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/bookmarks-navigation/create-clickable-pdf-links-net-aspose-pdf-guide/"
 "weight": 1
 ---

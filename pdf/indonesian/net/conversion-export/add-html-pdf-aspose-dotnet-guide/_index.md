@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menambahkan konten HTML ke dokumen PDF dengan mudah menggunakan Aspose.PDF .NET. Panduan ini mencakup pengaturan, penerapan, dan aplikasi praktis untuk pembuatan dokumen dinamis."
-"title": "Cara Menambahkan Konten HTML ke PDF Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Cara Menambahkan Konten HTML ke PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/conversion-export/add-html-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

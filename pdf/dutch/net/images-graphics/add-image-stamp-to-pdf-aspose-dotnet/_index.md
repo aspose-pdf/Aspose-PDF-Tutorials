@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u naadloos beeldstempels, zoals logo's, aan elke pagina van een PDF kunt toevoegen met Aspose.PDF voor .NET. Verfraai uw documenten met professionele branding."
-"title": "Voeg afbeeldingenstempels toe aan PDF's met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Voeg afbeeldingenstempels toe aan PDF's met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/images-graphics/add-image-stamp-to-pdf-aspose-dotnet/"
 "weight": 1
 ---

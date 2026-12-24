@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tạo danh mục PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, thêm các tệp như Excel và Word và các biện pháp tốt nhất để quản lý tài liệu hiệu quả."
-"title": "Cách tạo danh mục PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách tạo danh mục PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/pdf-portfolios/create-pdf-portfolio-aspose-net/"
 "weight": 1
 ---

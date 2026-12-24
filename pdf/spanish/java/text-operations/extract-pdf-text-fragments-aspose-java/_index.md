@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a extraer eficientemente fragmentos de texto específicos de documentos PDF con Aspose.PDF para Java. Esta guía abarca la configuración, el uso y las aplicaciones prácticas."
-"title": "Cómo extraer fragmentos de texto PDF con Aspose.PDF para Java&#58; una guía completa"
+"title": "Cómo extraer fragmentos de texto PDF con Aspose.PDF para Java: una guía completa"
 "url": "/es/java/text-operations/extract-pdf-text-fragments-aspose-java/"
 "weight": 1
 ---

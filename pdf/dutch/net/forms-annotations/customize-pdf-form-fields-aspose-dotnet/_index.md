@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u uw PDF-formulieren kunt verbeteren met Aspose.PDF voor .NET door de weergave en lettertypen van formuliervelden aan te passen. Volg onze handleiding om professionele documenten te maken."
-"title": "Hoe u PDF-formuliervelden kunt aanpassen met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u PDF-formuliervelden kunt aanpassen met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/forms-annotations/customize-pdf-form-fields-aspose-dotnet/"
 "weight": 1
 ---

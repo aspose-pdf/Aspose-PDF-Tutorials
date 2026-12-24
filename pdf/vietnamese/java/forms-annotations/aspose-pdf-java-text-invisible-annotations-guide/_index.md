@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách thêm văn bản và chú thích ẩn vào PDF bằng Aspose.PDF cho Java. Cải thiện tài liệu của bạn một cách hiệu quả với hướng dẫn từng bước của chúng tôi."
-"title": "Thêm văn bản và chú thích ẩn vào PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Thêm văn bản và chú thích ẩn vào PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/forms-annotations/aspose-pdf-java-text-invisible-annotations-guide/"
 "weight": 1
 ---

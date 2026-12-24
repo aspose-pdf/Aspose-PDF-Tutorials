@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "透過本詳細指南了解如何使用 Aspose.PDF for .NET 將 EPUB 檔案轉換為 PDF。非常適合需要無縫文件轉換的開發人員。"
-"title": "如何使用 Aspose.PDF .NET&#58; 將 EPUB 轉換為 PDF逐步指南"
+"title": "如何使用 Aspose.PDF .NET: 將 EPUB 轉換為 PDF逐步指南"
 "url": "/zh-hant/net/conversion-export/convert-epub-pdf-aspose-pdf-net-guide/"
 "weight": 1
 ---

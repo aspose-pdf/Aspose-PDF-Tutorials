@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": ".NET için Aspose.PDF kullanarak bir PDF belgesinde hem sahip hem de kullanıcı parolalarını nasıl değiştireceğinizi öğrenin. Bu kılavuz, güvenli PDF yönetimi için kurulumu, uygulamayı ve pratik uygulamaları kapsar."
-"title": "Aspose.PDF for .NET Kullanarak PDF Parolaları Nasıl Değiştirilir&#58; Belgelerinizi Kolayca Güvende Tutun"
+"title": "Aspose.PDF for .NET Kullanarak PDF Parolaları Nasıl Değiştirilir: Belgelerinizi Kolayca Güvende Tutun"
 "url": "/tr/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/"
 "weight": 1
 ---

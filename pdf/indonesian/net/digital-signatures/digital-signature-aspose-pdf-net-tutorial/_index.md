@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menerapkan tanda tangan digital dalam PDF menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, proses penandatanganan, dan pengelolaan tampilan tanda tangan."
-"title": "Tanda Tangan Digital dalam PDF dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Tanda Tangan Digital dalam PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/"
 "weight": 1
 ---

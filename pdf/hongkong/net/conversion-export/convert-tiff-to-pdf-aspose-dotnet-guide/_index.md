@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 將多個 TIFF 影像有效率地轉換為一個 PDF 文件。本指南涵蓋設定、實作和效能最佳化。"
-"title": "如何使用 Aspose.PDF for .NET 將多個 TIFF 影像轉換為單一 PDF&#58;綜合指南"
+"title": "如何使用 Aspose.PDF for .NET 將多個 TIFF 影像轉換為單一 PDF:綜合指南"
 "url": "/zh-hant/net/conversion-export/convert-tiff-to-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

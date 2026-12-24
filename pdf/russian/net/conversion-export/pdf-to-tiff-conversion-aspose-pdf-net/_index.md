@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Узнайте, как преобразовывать документы PDF в изображения TIFF с помощью Aspose.PDF для .NET. Освойте пользовательские глубины цвета и передовые методы обработки изображений."
-"title": "Преобразование PDF в TIFF в .NET с помощью Aspose.PDF&#58; Пошаговое руководство"
+"title": "Преобразование PDF в TIFF в .NET с помощью Aspose.PDF: Пошаговое руководство"
 "url": "/ru/net/conversion-export/pdf-to-tiff-conversion-aspose-pdf-net/"
 "weight": 1
 ---

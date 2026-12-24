@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Lär dig hur du anpassar PDF-filer med Aspose.PDF för .NET genom att ställa in sidmarginaler och rita linjer. Perfekt för utvecklare som vill förbättra dokumentformateringen."
-"title": "Hur man anpassar PDF-filer med Aspose.PDF för .NET &#5; Ställ in sidmarginaler och rita linjer"
+"title": "Hur man anpassar PDF-filer med Aspose.PDF för .NET: Ställ in sidmarginaler och rita linjer"
 "url": "/sv/net/document-manipulation/customize-pdfs-aspose-pdf-set-margins-draw-lines/"
 "weight": 1
 ---

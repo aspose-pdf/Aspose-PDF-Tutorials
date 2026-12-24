@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak dodawać numery stron za pomocą Aspose.PDF dla .NET dzięki przewodnikowi krok po kroku dotyczącemu implementacji funkcji FloatingBox. Ulepsz nawigację i profesjonalizm w dokumencie."
-"title": "Aspose.PDF .NET&#58; Dodawanie numerów stron do plików PDF za pomocą FloatingBox"
+"title": "Aspose.PDF .NET: Dodawanie numerów stron do plików PDF za pomocą FloatingBox"
 "url": "/pl/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/"
 "weight": 1
 ---

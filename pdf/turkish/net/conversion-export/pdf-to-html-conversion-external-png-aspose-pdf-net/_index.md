@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET kullanarak PDF belgelerini harici PNG görüntüleriyle HTML'ye nasıl dönüştüreceğinizi öğrenin. Bu kılavuz düzenin korunmasını ve web performansı optimizasyonunu sağlar."
-"title": "Aspose.PDF .NET&#58; Kullanarak PDF'yi HTML'ye Dönüştürme Görüntüleri Harici PNG'ler Olarak Kaydetme"
+"title": "Aspose.PDF .NET: Kullanarak PDF'yi HTML'ye Dönüştürme Görüntüleri Harici PNG'ler Olarak Kaydetme"
 "url": "/tr/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/"
 "weight": 1
 ---

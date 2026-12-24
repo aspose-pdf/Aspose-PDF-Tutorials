@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Узнайте, как эффективно преобразовывать HTML-документы в профессионально выглядящие PDF-файлы с помощью Aspose.PDF .NET. Узнайте о методах обработки внешних ресурсов и рендеринга сложного контента."
-"title": "Как преобразовать HTML в PDF с помощью Aspose.PDF .NET&#58; Полное руководство"
+"title": "Как преобразовать HTML в PDF с помощью Aspose.PDF .NET: Полное руководство"
 "url": "/ru/net/conversion-export/convert-html-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

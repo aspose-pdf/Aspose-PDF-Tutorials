@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak łączyć pliki PDF za pomocą Aspose.PDF dla .NET, zachowując logiczną strukturę dla ułatwienia dostępu. Ten przewodnik obejmuje łączenie strumieni, optymalizację wydajności i praktyczne zastosowania."
-"title": "Jak scalać pliki PDF za pomocą Aspose.PDF do łączenia strumieni .NET&#58; i zachowania logicznej struktury"
+"title": "Jak scalać pliki PDF za pomocą Aspose.PDF do łączenia strumieni .NET: i zachowania logicznej struktury"
 "url": "/pl/net/document-manipulation/merge-pdf-aspose-net-streams-structure/"
 "weight": 1
 ---

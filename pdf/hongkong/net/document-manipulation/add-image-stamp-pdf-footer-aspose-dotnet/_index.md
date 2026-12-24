@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "透過本綜合指南了解如何使用 Aspose.PDF for .NET 在 PDF 文件頁腳中新增圖像印章（例如標誌或浮水印）。"
-"title": "使用 Aspose.PDF .NET&#58; 將影像印章新增至 PDF 頁腳逐步指南"
+"title": "使用 Aspose.PDF .NET: 將影像印章新增至 PDF 頁腳逐步指南"
 "url": "/zh-hant/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/"
 "weight": 1
 ---

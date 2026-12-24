@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come aggiungere timbri di testo ai PDF utilizzando Aspose.PDF per Java. Questa guida illustra l'implementazione passo passo, dalla configurazione all'applicazione su tutte le pagine."
-"title": "Come aggiungere un timbro di testo a un PDF utilizzando Aspose.PDF per Java&#58; una guida completa"
+"title": "Come aggiungere un timbro di testo a un PDF utilizzando Aspose.PDF per Java: una guida completa"
 "url": "/it/java/document-manipulation/aspose-pdf-java-add-text-stamp/"
 "weight": 1
 ---

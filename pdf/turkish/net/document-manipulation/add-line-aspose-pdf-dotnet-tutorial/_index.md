@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": ".NET için Aspose.PDF kullanarak PDF'lere satır nesnelerinin nasıl ekleneceğini öğrenin. Bu kılavuz kurulum, kodlama örnekleri ve pratik uygulamaları kapsar."
-"title": ".NET için Aspose.PDF Kullanarak PDF'ye Satır Nesnesi Nasıl Eklenir&#58; Adım Adım Kılavuz"
+"title": ".NET için Aspose.PDF Kullanarak PDF'ye Satır Nesnesi Nasıl Eklenir: Adım Adım Kılavuz"
 "url": "/tr/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/"
 "weight": 1
 ---

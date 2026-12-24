@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách chuyển đổi PDF sang HTML bằng các chiến lược tùy chỉnh sử dụng Aspose.PDF cho .NET. Duy trì độ trung thực cao, xử lý hình ảnh, phông chữ và CSS hiệu quả."
-"title": "Hướng dẫn toàn diện&#58; Chuyển đổi PDF sang HTML bằng Aspose.PDF .NET với các chiến lược tùy chỉnh"
+"title": "Hướng dẫn toàn diện: Chuyển đổi PDF sang HTML bằng Aspose.PDF .NET với các chiến lược tùy chỉnh"
 "url": "/vi/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/"
 "weight": 1
 ---

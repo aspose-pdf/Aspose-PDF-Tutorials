@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java के लिए Aspose.PDF का उपयोग करके गतिशील PDF पृष्ठ बनाना और ग्राफ़ एम्बेड करना सीखें। रिपोर्ट निर्माण, डेटा विज़ुअलाइज़ेशन और बहुत कुछ के लिए आदर्श।"
-"title": "Aspose.PDF Java&#58; प्रोग्रामेटिक रूप से PDF पेज और ग्राफ़ कैसे बनाएं"
+"title": "Aspose.PDF Java: प्रोग्रामेटिक रूप से PDF पेज और ग्राफ़ कैसे बनाएं"
 "url": "/hi/java/images-graphics/aspose-pdf-java-create-pages-graphs-pdfs/"
 "weight": 1
 ---

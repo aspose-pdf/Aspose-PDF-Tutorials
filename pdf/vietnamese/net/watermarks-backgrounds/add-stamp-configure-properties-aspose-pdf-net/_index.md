@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thêm tem và cấu hình thuộc tính tài liệu trong PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm cài đặt, thiết lập và ứng dụng thực tế."
-"title": "Thêm Stamp & Cấu hình Thuộc tính PDF với Aspose.PDF cho .NET&#58; Hướng dẫn Toàn diện"
+"title": "Thêm Stamp & Cấu hình Thuộc tính PDF với Aspose.PDF cho .NET: Hướng dẫn Toàn diện"
 "url": "/vi/net/watermarks-backgrounds/add-stamp-configure-properties-aspose-pdf-net/"
 "weight": 1
 ---

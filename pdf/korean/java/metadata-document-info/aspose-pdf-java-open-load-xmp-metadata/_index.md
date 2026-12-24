@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 XMP 메타데이터에 접근하면서 PDF 문서를 열고 로드하는 방법을 알아보세요. 포괄적인 가이드를 통해 문서 조작을 마스터하세요."
-"title": "Aspose.PDF Java 튜토리얼&#58; PDF 열기, 로드 및 XMP 메타데이터에 효과적으로 액세스"
+"title": "Aspose.PDF Java 튜토리얼: PDF 열기, 로드 및 XMP 메타데이터에 효과적으로 액세스"
 "url": "/ko/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/"
 "weight": 1
 ---

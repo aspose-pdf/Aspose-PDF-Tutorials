@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak skutecznie odczytywać i manipulować właściwościami adnotacji linii w plikach PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, implementację i rzeczywiste zastosowania."
-"title": "Opanowanie adnotacji wierszy w plikach PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik po języku C#"
+"title": "Opanowanie adnotacji wierszy w plikach PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik po języku C#"
 "url": "/pl/net/forms-annotations/aspose-pdf-net-line-annotations-csharp-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come incorporare perfettamente codice HTML nelle tabelle con Aspose.PDF per .NET. Crea PDF dinamici e formattati con testo avanzato senza sforzo."
-"title": "Incorpora HTML nelle tabelle PDF utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Incorpora HTML nelle tabelle PDF utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/tables-lists/embed-html-in-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

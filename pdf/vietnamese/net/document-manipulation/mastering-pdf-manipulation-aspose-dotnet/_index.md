@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách làm chủ việc tải, điều hướng và sửa đổi tài liệu PDF bằng thư viện Aspose.PDF .NET mạnh mẽ. Nâng cao ứng dụng của bạn ngay hôm nay!"
-"title": "Làm chủ thao tác PDF với Aspose.PDF .NET&#58; Tải và chỉnh sửa tài liệu dễ dàng"
+"title": "Làm chủ thao tác PDF với Aspose.PDF .NET: Tải và chỉnh sửa tài liệu dễ dàng"
 "url": "/vi/net/document-manipulation/mastering-pdf-manipulation-aspose-dotnet/"
 "weight": 1
 ---

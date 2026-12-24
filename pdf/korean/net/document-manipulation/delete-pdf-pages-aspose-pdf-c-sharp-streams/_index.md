@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "C#으로 작성된 단계별 튜토리얼을 통해 Aspose.PDF for .NET을 사용하여 PDF에서 특정 페이지를 효율적으로 삭제하는 방법을 알아보세요."
-"title": "Aspose.PDF 및 C# Streams를 사용하여 PDF 페이지 삭제하기&#58; 완벽한 가이드"
+"title": "Aspose.PDF 및 C# Streams를 사용하여 PDF 페이지 삭제하기: 완벽한 가이드"
 "url": "/ko/net/document-manipulation/delete-pdf-pages-aspose-pdf-c-sharp-streams/"
 "weight": 1
 ---

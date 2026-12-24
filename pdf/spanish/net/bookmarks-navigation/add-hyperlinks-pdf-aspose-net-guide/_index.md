@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a añadir anotaciones de hipervínculos e hipervínculos de texto libre en archivos PDF con Aspose.PDF para .NET. Mejore sus documentos con enlaces interactivos."
-"title": "Cómo agregar hipervínculos en archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo agregar hipervínculos en archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/"
 "weight": 1
 ---

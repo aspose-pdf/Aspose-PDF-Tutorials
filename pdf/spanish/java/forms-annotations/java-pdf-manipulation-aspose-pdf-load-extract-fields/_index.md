@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a cargar y extraer campos de archivos PDF en Java con Aspose.PDF. Domine el procesamiento de formularios, la extracción de datos y la automatización con esta guía completa."
-"title": "Manipulación de PDF en Java&#58; Cargar y extraer campos con Aspose.PDF para Java"
+"title": "Manipulación de PDF en Java: Cargar y extraer campos con Aspose.PDF para Java"
 "url": "/es/java/forms-annotations/java-pdf-manipulation-aspose-pdf-load-extract-fields/"
 "weight": 1
 ---

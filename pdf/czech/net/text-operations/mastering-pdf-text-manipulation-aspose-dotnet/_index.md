@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Naučte se, jak přidávat a upravovat text v PDF pomocí Aspose.PDF pro .NET. Tato příručka se zabývá nastavením, stylingem, hypertextovými odkazy a praktickými aplikacemi."
-"title": "Manipulace s textem v PDF pomocí Aspose.PDF pro .NET&#58; Komplexní průvodce"
+"title": "Manipulace s textem v PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce"
 "url": "/cs/net/text-operations/mastering-pdf-text-manipulation-aspose-dotnet/"
 "weight": 1
 ---

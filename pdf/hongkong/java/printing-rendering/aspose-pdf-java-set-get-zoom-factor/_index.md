@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF Java 設定和檢索 PDF 文件中的縮放比例。透過自動化文件演示設定增強使用者體驗。"
-"title": "Aspose.PDF Java&#58;如何設定和取得 PDF 縮放等級以增強文件簡報效果"
+"title": "Aspose.PDF Java:如何設定和取得 PDF 縮放等級以增強文件簡報效果"
 "url": "/zh-hant/java/printing-rendering/aspose-pdf-java-set-get-zoom-factor/"
 "weight": 1
 ---

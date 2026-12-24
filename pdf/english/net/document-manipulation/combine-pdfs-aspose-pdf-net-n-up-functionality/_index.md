@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.PDF for .NET&#58; Seamlessly Combine PDFs Using N-Up Functionality"
+title: "Master Aspose.PDF for .NET: Seamlessly Combine PDFs Using N-Up Functionality"
 description: "Learn how to use Aspose.PDF for .NET to efficiently combine multiple PDF files using N-Up functionality. Ideal for developers looking to streamline document manipulation."
 date: "2025-04-12"
 weight: 1

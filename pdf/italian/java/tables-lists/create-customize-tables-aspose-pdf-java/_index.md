@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Impara a creare e personalizzare tabelle PDF utilizzando Aspose.PDF per Java. Questa guida illustra la configurazione, la creazione di tabelle, la personalizzazione e le applicazioni pratiche."
-"title": "Crea e personalizza tabelle PDF con Aspose.PDF per Java&#58; una guida completa"
+"title": "Crea e personalizza tabelle PDF con Aspose.PDF per Java: una guida completa"
 "url": "/it/java/tables-lists/create-customize-tables-aspose-pdf-java/"
 "weight": 1
 ---

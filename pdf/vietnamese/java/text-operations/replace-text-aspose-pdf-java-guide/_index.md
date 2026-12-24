@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách thay thế văn bản theo chương trình trong tệp PDF bằng Aspose.PDF cho Java. Hướng dẫn từng bước này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Thay thế văn bản theo chương trình trong PDF bằng Aspose.PDF Java&#58; Hướng dẫn đầy đủ"
+"title": "Thay thế văn bản theo chương trình trong PDF bằng Aspose.PDF Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/text-operations/replace-text-aspose-pdf-java-guide/"
 "weight": 1
 ---

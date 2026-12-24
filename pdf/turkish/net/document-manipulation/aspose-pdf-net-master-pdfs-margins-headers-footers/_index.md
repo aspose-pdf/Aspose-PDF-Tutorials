@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET ile PDF'lerinizdeki sayfa kenar boşluklarını ayarlama ve üstbilgileri/altbilgileri özelleştirme sanatında ustalaşın. Belge düzeni tutarlılığını artırmak için bu ayrıntılı kılavuzu izleyin."
-"title": "Aspose.PDF .NET&#58; PDF Kenar Boşluklarını Ayarlayın ve Başlıkları/Altbilgileri Özelleştirin"
+"title": "Aspose.PDF .NET: PDF Kenar Boşluklarını Ayarlayın ve Başlıkları/Altbilgileri Özelleştirin"
 "url": "/tr/net/document-manipulation/aspose-pdf-net-master-pdfs-margins-headers-footers/"
 "weight": 1
 ---

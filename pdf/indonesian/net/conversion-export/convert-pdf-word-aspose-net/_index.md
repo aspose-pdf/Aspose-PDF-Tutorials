@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara mengonversi file PDF ke format DOC dan DOCX dengan mudah menggunakan Aspose.PDF untuk .NET. Kuasai teknik konversi tingkat lanjut dengan panduan langkah demi langkah kami."
-"title": "Konversi PDF ke Word Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Konversi PDF ke Word Menggunakan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/conversion-export/convert-pdf-word-aspose-net/"
 "weight": 1
 ---

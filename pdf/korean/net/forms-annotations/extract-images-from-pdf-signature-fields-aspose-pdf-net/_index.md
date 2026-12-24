@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 서명 필드에 포함된 이미지를 추출하는 방법을 알아보세요. 이 종합 가이드를 따라 문서 처리 작업을 간소화하세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 서명 필드에서 이미지를 추출하는 방법&#58; 단계별 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 서명 필드에서 이미지를 추출하는 방법: 단계별 가이드"
 "url": "/ko/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/"
 "weight": 1
 ---

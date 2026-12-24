@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java के लिए Aspose.PDF का उपयोग करके PDF के विशिष्ट क्षेत्रों से टेक्स्ट निकालने का तरीका जानें। अपने दस्तावेज़ प्रसंस्करण कार्यों को बेहतर बनाने के लिए इस चरण-दर-चरण मार्गदर्शिका का पालन करें।"
-"title": "Java के लिए Aspose.PDF के साथ PDF क्षेत्र से पाठ निकालें&#58; एक व्यापक गाइड"
+"title": "Java के लिए Aspose.PDF के साथ PDF क्षेत्र से पाठ निकालें: एक व्यापक गाइड"
 "url": "/hi/java/text-operations/extract-text-region-aspose-pdf-java/"
 "weight": 1
 ---

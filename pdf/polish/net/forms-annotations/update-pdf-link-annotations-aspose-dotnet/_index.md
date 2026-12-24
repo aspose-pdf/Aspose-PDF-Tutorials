@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak aktualizować adnotacje linków w plikach PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje modyfikowanie linków wewnętrznych i zewnętrznych, zapewniając bezproblemowe działanie dokumentów."
-"title": "Jak zaktualizować adnotacje linków PDF za pomocą Aspose.PDF dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak zaktualizować adnotacje linków PDF za pomocą Aspose.PDF dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/forms-annotations/update-pdf-link-annotations-aspose-dotnet/"
 "weight": 1
 ---

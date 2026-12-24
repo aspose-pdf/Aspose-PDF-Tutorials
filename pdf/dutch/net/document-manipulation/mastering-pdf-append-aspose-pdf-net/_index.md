@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u efficiënt PDF-bestanden kunt toevoegen met Aspose.PDF voor .NET met deze gedetailleerde handleiding. Beheers documentmanipulatie voor gestroomlijnde workflows."
-"title": "PDF's toevoegen met Aspose.PDF in .NET&#58; een uitgebreide handleiding"
+"title": "PDF's toevoegen met Aspose.PDF in .NET: een uitgebreide handleiding"
 "url": "/nl/net/document-manipulation/mastering-pdf-append-aspose-pdf-net/"
 "weight": 1
 ---

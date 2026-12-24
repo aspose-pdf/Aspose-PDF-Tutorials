@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Bemästra hanteringen av PDF-annoteringar med Aspose.PDF för .NET. Lär dig att ladda, komma åt och manipulera PDF-annoteringar effektivt."
-"title": "Effektiv hantering av PDF-annoteringar med Aspose.PDF .NET&#5; En utvecklarguide"
+"title": "Effektiv hantering av PDF-annoteringar med Aspose.PDF .NET: En utvecklarguide"
 "url": "/sv/net/forms-annotations/master-aspose-pdf-dotnet-annotation-handling/"
 "weight": 1
 ---

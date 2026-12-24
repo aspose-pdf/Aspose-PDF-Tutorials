@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java 애플리케이션에 대한 스트림을 사용하여 Aspose.PDF 라이선스를 설정하는 방법을 알아보고 원활한 PDF 관리 및 통합을 보장하세요."
-"title": "Java에서 스트림을 사용하여 Aspose.PDF 라이선스를 설정하는 방법&#58; 포괄적인 가이드"
+"title": "Java에서 스트림을 사용하여 Aspose.PDF 라이선스를 설정하는 방법: 포괄적인 가이드"
 "url": "/ko/java/getting-started/aspose-pdf-license-setup-java-stream/"
 "weight": 1
 ---

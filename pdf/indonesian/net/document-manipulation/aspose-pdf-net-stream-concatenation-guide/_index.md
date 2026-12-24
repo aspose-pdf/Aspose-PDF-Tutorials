@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menggabungkan aliran PDF menggunakan Aspose.PDF untuk .NET dengan panduan lengkap ini. Jelajahi petunjuk langkah demi langkah, prasyarat, dan aplikasi praktis."
-"title": "Cara Menggabungkan Aliran PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menggabungkan Aliran PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/document-manipulation/aspose-pdf-net-stream-concatenation-guide/"
 "weight": 1
 ---

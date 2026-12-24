@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a extraer fácilmente archivos adjuntos de archivos PDF con Aspose.PDF para .NET. Esta guía completa abarca la configuración, la implementación de código y sus aplicaciones prácticas."
-"title": "Cómo extraer archivos PDF adjuntos con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Cómo extraer archivos PDF adjuntos con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/attachments-embedded-files/extract-pdf-attachments-aspose-pdf-dotnet/"
 "weight": 1
 ---

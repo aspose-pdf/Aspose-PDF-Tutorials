@@ -1,5 +1,5 @@
 ---
-title: "Advanced Regex Searches in PDFs with Aspose.PDF .NET&#58; A Comprehensive Guide"
+title: "Advanced Regex Searches in PDFs with Aspose.PDF .NET: A Comprehensive Guide"
 description: "Learn how to perform advanced regex searches in PDF documents using Aspose.PDF for .NET, covering exact matches, case-insensitivity, and hyperlink extraction."
 date: "2025-04-11"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Apprenez à créer des pages PDF dynamiques et à intégrer des graphiques avec Aspose.PDF pour Java. Idéal pour la génération de rapports, la visualisation de données, etc."
-"title": "Aspose.PDF Java &#58; Comment créer des pages et des graphiques PDF par programmation"
+"title": "Aspose.PDF Java: Comment créer des pages et des graphiques PDF par programmation"
 "url": "/fr/java/images-graphics/aspose-pdf-java-create-pages-graphs-pdfs/"
 "weight": 1
 ---

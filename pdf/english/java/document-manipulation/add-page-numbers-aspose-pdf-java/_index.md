@@ -1,5 +1,5 @@
 ---
-title: "How to Add Page Numbers to PDFs Using Aspose.PDF for Java&#58; A Complete Guide"
+title: "How to Add Page Numbers to PDFs Using Aspose.PDF for Java: A Complete Guide"
 description: "Learn how to automate adding page numbers to your PDF documents using Aspose.PDF for Java. This guide covers setup, implementation, and customization."
 date: "2025-04-14"
 weight: 1

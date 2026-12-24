@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "了解如何使用 Aspose.PDF for .NET 自訂 PDF 頁面。在您的 C# 專案中調整對齊、大小、旋轉等。"
-"title": "使用 Aspose.PDF for .NET&#58; 自訂 PDF 頁面文件操作綜合指南"
+"title": "使用 Aspose.PDF for .NET: 自訂 PDF 頁面文件操作綜合指南"
 "url": "/zh-hant/net/document-manipulation/customize-pdf-pages-aspose-pdf-net/"
 "weight": 1
 ---

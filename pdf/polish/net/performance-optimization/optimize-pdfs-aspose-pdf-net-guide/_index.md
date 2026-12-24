@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak optymalizować dokumenty PDF za pomocą Aspose.PDF .NET, aby poprawić wydajność sieci i skrócić czas ładowania. Zwiększ zaangażowanie użytkowników dzięki uproszczonym plikom PDF."
-"title": "Optymalizacja plików PDF pod kątem wydajności w sieci Web za pomocą Aspose.PDF .NET&#58; Przewodnik krok po kroku"
+"title": "Optymalizacja plików PDF pod kątem wydajności w sieci Web za pomocą Aspose.PDF .NET: Przewodnik krok po kroku"
 "url": "/pl/net/performance-optimization/optimize-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

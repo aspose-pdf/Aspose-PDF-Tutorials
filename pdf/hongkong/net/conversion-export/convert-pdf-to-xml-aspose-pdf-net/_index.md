@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "了解如何使用 Aspose.PDF for .NET 將 PDF 檔案轉換為 XML 格式。增強資料整合和處理能力。"
-"title": "使用 Aspose.PDF for .NET&#58; 將 PDF 轉換為 XML逐步指南"
+"title": "使用 Aspose.PDF for .NET: 將 PDF 轉換為 XML逐步指南"
 "url": "/zh-hant/net/conversion-export/convert-pdf-to-xml-aspose-pdf-net/"
 "weight": 1
 ---

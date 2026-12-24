@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "เรียนรู้วิธีสร้างหน้า PDF แบบไดนามิกและฝังกราฟโดยใช้ Aspose.PDF สำหรับ Java เหมาะสำหรับการสร้างรายงาน การแสดงข้อมูล และอื่นๆ อีกมากมาย"
-"title": "Aspose.PDF Java&#58; วิธีการสร้างหน้า PDF และกราฟด้วยโปรแกรม"
+"title": "Aspose.PDF Java: วิธีการสร้างหน้า PDF และกราฟด้วยโปรแกรม"
 "url": "/th/java/images-graphics/aspose-pdf-java-create-pages-graphs-pdfs/"
 "weight": 1
 ---

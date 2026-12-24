@@ -1,5 +1,5 @@
 ---
-title: "How to Set PDF Metadata Using Aspose.PDF for Java&#58; A Comprehensive Guide"
+title: "How to Set PDF Metadata Using Aspose.PDF for Java: A Comprehensive Guide"
 description: "Learn how to efficiently manage and modify PDF metadata using Aspose.PDF for Java. This guide covers setting author, title, keywords, and more."
 date: "2025-04-14"
 weight: 1

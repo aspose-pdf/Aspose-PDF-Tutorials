@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come firmare digitalmente un PDF con aspetto personalizzato utilizzando Aspose.PDF per .NET. Questa guida illustra la configurazione, la personalizzazione e le applicazioni pratiche delle firme digitali nei tuoi documenti."
-"title": "Firmare digitalmente un PDF con aspetto personalizzato utilizzando Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Firmare digitalmente un PDF con aspetto personalizzato utilizzando Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/"
 "weight": 1
 ---

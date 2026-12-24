@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak wyodrębnić wartości pól z plików PDF za pomocą Aspose.PDF dla .NET w języku C#. Ten przewodnik obejmuje instalację, implementację i najlepsze praktyki."
-"title": "Wyodrębnij wartości pól PDF za pomocą Aspose.PDF dla .NET&#58; Przewodnik krok po kroku"
+"title": "Wyodrębnij wartości pól PDF za pomocą Aspose.PDF dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "जानें कि Aspose.PDF for Java के साथ XFA फ़ॉर्म को AcroForms में कैसे आसानी से बदला जाए। यह गाइड सेटअप, कार्यान्वयन और अनुकूलन को कवर करती है।"
-"title": "Aspose.PDF का उपयोग करके Java में XFA को AcroForms में बदलें&#58; एक व्यापक गाइड"
+"title": "Aspose.PDF का उपयोग करके Java में XFA को AcroForms में बदलें: एक व्यापक गाइड"
 "url": "/hi/java/forms-annotations/convert-xfa-acroforms-java-aspose-pdf/"
 "weight": 1
 ---

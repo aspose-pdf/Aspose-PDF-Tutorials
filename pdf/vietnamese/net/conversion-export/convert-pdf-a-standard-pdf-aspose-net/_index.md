@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách chuyển đổi dễ dàng các tài liệu PDF/A sang PDF chuẩn bằng Aspose.PDF cho .NET với hướng dẫn từng bước này."
-"title": "Chuyển đổi PDF/A sang PDF chuẩn bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi PDF/A sang PDF chuẩn bằng Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/"
 "weight": 1
 ---

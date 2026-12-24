@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara mengonversi dokumen PDF yang rumit ke dalam format TeX yang dapat diedit menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penginstalan, langkah konversi, dan pengoptimalan kinerja."
-"title": "Konversi PDF ke TeX Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Konversi PDF ke TeX Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/conversion-export/convert-pdf-to-tex-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Học cách mở, truy xuất và hiển thị các thuộc tính tài liệu PDF bằng Aspose.PDF cho .NET. Nâng cao trải nghiệm xem PDF của bạn trên nhiều ứng dụng."
-"title": "Quản lý PDF chuyên nghiệp&#58; Mở và quản lý thuộc tính tài liệu với Aspose.PDF cho .NET"
+"title": "Quản lý PDF chuyên nghiệp: Mở và quản lý thuộc tính tài liệu với Aspose.PDF cho .NET"
 "url": "/vi/net/document-manipulation/aspose-pdf-dotnet-open-manage-properties/"
 "weight": 1
 ---

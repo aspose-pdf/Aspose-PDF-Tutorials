@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 擷取嵌入在 PDF 簽章欄位中的影像。遵循本綜合指南可以簡化您的文件處理任務。"
-"title": "如何使用 Aspose.PDF for .NET 從 PDF 簽章欄位中擷取影像&#58;逐步指南"
+"title": "如何使用 Aspose.PDF for .NET 從 PDF 簽章欄位中擷取影像:逐步指南"
 "url": "/zh-hant/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/"
 "weight": 1
 ---

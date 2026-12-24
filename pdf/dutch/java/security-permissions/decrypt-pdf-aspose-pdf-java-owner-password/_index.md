@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u wachtwoordbeveiligde PDF-bestanden efficiënt kunt decoderen met het eigenaarswachtwoord in Aspose.PDF voor Java. Volg deze stapsgewijze handleiding om volledige toegang tot uw documenten te krijgen."
-"title": "PDF-bestanden decoderen met behulp van het eigenaarswachtwoord met Aspose.PDF voor Java&#58; een complete handleiding"
+"title": "PDF-bestanden decoderen met behulp van het eigenaarswachtwoord met Aspose.PDF voor Java: een complete handleiding"
 "url": "/nl/java/security-permissions/decrypt-pdf-aspose-pdf-java-owner-password/"
 "weight": 1
 ---

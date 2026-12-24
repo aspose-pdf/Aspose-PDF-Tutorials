@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 有效讀取和操作 PDF 中的行註解屬性。本指南涵蓋設定、實施和實際應用。"
-"title": "使用 Aspose.PDF .NET 掌握 PDF 中的行註解&#58;全面的 C# 指南"
+"title": "使用 Aspose.PDF .NET 掌握 PDF 中的行註解:全面的 C# 指南"
 "url": "/zh-hant/net/forms-annotations/aspose-pdf-net-line-annotations-csharp-guide/"
 "weight": 1
 ---

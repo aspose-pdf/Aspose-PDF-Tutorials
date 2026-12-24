@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak PDF dosyalarından açıklamaları etkili bir şekilde nasıl çıkaracağınızı öğrenin. Bu kılavuz kurulum, uygulama ve en iyi uygulamaları kapsar."
-"title": ".NET için Aspose.PDF Kullanarak PDF Açıklamalarını Çıkarın&#58; Bir Geliştiricinin Kılavuzu"
+"title": ".NET için Aspose.PDF Kullanarak PDF Açıklamalarını Çıkarın: Bir Geliştiricinin Kılavuzu"
 "url": "/tr/net/forms-annotations/extract-annotations-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

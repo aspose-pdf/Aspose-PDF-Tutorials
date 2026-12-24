@@ -1,5 +1,5 @@
 ---
-title: "Optimize PDF Images with Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Optimize PDF Images with Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to compress and optimize images in PDF documents using Aspose.PDF for .NET, reducing file size while maintaining quality. Ideal for developers and document managers."
 date: "2025-04-11"
 weight: 1

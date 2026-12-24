@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách trích xuất hiệu quả các trang cụ thể từ tài liệu PDF bằng Aspose.PDF cho Java. Đơn giản hóa quy trình làm việc tài liệu của bạn với hướng dẫn từng bước này."
-"title": "Trích xuất các trang cụ thể từ PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất các trang cụ thể từ PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/document-manipulation/extract-specific-page-aspose-pdf-java/"
 "weight": 1
 ---

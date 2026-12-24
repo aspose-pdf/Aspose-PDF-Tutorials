@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak wykonywać manipulację tekstem w plikach PDF Java przy użyciu Aspose.PDF. Ten przewodnik obejmuje efektywne ładowanie, wyszukiwanie, wyodrębnianie i zastępowanie tekstu."
-"title": "Manipulacja tekstem w formacie PDF w Javie za pomocą Aspose.PDF&#58; Kompletny przewodnik"
+"title": "Manipulacja tekstem w formacie PDF w Javie za pomocą Aspose.PDF: Kompletny przewodnik"
 "url": "/pl/java/text-operations/java-aspose-pdf-text-manipulation/"
 "weight": 1
 ---

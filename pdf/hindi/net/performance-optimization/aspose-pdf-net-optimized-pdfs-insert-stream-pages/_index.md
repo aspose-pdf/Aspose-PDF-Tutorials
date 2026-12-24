@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "जानें कि Aspose.PDF के साथ .NET में PDF प्रबंधन को कैसे अनुकूलित किया जाए। यह मार्गदर्शिका निर्बाध दस्तावेज़ हेरफेर के लिए पृष्ठों को सम्मिलित करना, स्ट्रीम हैंडलिंग और प्रदर्शन अनुकूलन तकनीकों को कवर करती है।"
-"title": "Aspose.PDF&#58; इन्सर्ट और स्ट्रीम पेजेस का उपयोग करके .NET में कुशल PDF प्रबंधन"
+"title": "Aspose.PDF: इन्सर्ट और स्ट्रीम पेजेस का उपयोग करके .NET में कुशल PDF प्रबंधन"
 "url": "/hi/net/performance-optimization/aspose-pdf-net-optimized-pdfs-insert-stream-pages/"
 "weight": 1
 ---

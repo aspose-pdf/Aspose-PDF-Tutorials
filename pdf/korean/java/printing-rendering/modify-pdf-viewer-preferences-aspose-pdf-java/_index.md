@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF를 사용하여 Java에서 PDF 뷰어 환경 설정을 수정하는 방법을 알아보세요. PDF 표시 방식을 사용자 지정하고, 창을 가운데 정렬하고, 메뉴를 숨기고, 페이지 모드를 비활성화하는 등 간편하게 작업을 수행할 수 있습니다."
-"title": "Aspose.PDF for Java를 사용하여 PDF 뷰어 환경 설정을 변경하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF 뷰어 환경 설정을 변경하는 방법: 포괄적인 가이드"
 "url": "/ko/java/printing-rendering/modify-pdf-viewer-preferences-aspose-pdf-java/"
 "weight": 1
 ---

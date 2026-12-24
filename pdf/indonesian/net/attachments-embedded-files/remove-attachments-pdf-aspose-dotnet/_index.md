@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menghapus semua lampiran dari PDF secara efisien menggunakan Aspose.PDF .NET dengan panduan langkah demi langkah ini, yang memastikan keamanan data dan manajemen dokumen yang efisien."
-"title": "Cara Menghapus Semua Lampiran dari PDF Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Cara Menghapus Semua Lampiran dari PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/"
 "weight": 1
 ---

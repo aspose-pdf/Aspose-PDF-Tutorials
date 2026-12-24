@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuat tabel PDF yang menarik secara visual dengan menggunakan Aspose.PDF for .NET. Panduan ini mencakup semuanya, mulai dari pengaturan hingga penyesuaian."
-"title": "Membuat dan Menata Tabel PDF dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Membuat dan Menata Tabel PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/tables-lists/create-style-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

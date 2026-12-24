@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara membuat bookmark dalam file PDF menggunakan Aspose.PDF for .NET. Tingkatkan navigasi dan kegunaan dengan panduan langkah demi langkah ini."
-"title": "Membuat Bookmark PDF di .NET Menggunakan Aspose.PDF&#58; Panduan Lengkap"
+"title": "Membuat Bookmark PDF di .NET Menggunakan Aspose.PDF: Panduan Lengkap"
 "url": "/id/net/bookmarks-navigation/create-pdf-bookmarks-aspose-dotnet-guide/"
 "weight": 1
 ---

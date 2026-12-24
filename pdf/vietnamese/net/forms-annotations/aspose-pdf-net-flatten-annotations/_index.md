@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách làm phẳng chú thích trong PDF bằng Aspose.PDF cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước và các biện pháp thực hành tốt nhất để đảm bảo phân phối tài liệu sạch và chuyên nghiệp."
-"title": "Làm phẳng chú thích PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm phẳng chú thích PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/forms-annotations/aspose-pdf-net-flatten-annotations/"
 "weight": 1
 ---

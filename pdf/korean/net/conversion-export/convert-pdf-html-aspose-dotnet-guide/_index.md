@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET을 사용하여 스트림 출력을 사용하여 PDF 파일을 HTML로 변환하는 방법을 알아보세요. 웹 통합 및 접근성을 향상시켜 보세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF를 HTML로 변환&#58; 스트림 출력 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF를 HTML로 변환: 스트림 출력 가이드"
 "url": "/ko/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/"
 "weight": 1
 ---

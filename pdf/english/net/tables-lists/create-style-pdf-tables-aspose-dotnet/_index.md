@@ -1,5 +1,5 @@
 ---
-title: "Create and Style PDF Tables with Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Create and Style PDF Tables with Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to create visually appealing, styled PDF tables using Aspose.PDF for .NET. This guide covers everything from setup to customization."
 date: "2025-04-11"
 weight: 1

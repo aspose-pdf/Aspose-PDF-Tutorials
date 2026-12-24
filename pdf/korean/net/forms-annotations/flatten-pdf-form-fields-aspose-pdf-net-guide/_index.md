@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 양식 필드를 병합하고 데이터 무결성과 보안을 보장하는 방법을 알아보세요. 코드 예제와 함께 단계별 가이드를 따라해 보세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 양식 필드를 평면화하는 방법&#58; 개발자 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 양식 필드를 평면화하는 방법: 개발자 가이드"
 "url": "/ko/net/forms-annotations/flatten-pdf-form-fields-aspose-pdf-net-guide/"
 "weight": 1
 ---

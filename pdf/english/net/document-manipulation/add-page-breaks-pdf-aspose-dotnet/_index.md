@@ -1,5 +1,5 @@
 ---
-title: "Add Page Breaks in PDF Using Aspose.PDF for .NET&#58; A Complete Guide"
+title: "Add Page Breaks in PDF Using Aspose.PDF for .NET: A Complete Guide"
 description: "Learn how to add page breaks in PDF documents using Aspose.PDF for .NET. Follow our step-by-step guide on installation, setup, and implementation."
 date: "2025-04-13"
 weight: 1

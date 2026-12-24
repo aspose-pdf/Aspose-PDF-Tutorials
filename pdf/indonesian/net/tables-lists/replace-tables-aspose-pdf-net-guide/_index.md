@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengganti tabel dalam dokumen PDF menggunakan Aspose.PDF untuk .NET dengan panduan langkah demi langkah ini. Sederhanakan tugas pengeditan dokumen Anda secara efisien."
-"title": "Mengganti Tabel dalam PDF dengan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Mengganti Tabel dalam PDF dengan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/tables-lists/replace-tables-aspose-pdf-net-guide/"
 "weight": 1
 ---

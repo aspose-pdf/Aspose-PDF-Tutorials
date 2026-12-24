@@ -1,5 +1,5 @@
 ---
-title: "Aspose.PDF Java&#58; How to Create PDF Pages and Graphs Programmatically"
+title: "Aspose.PDF Java: How to Create PDF Pages and Graphs Programmatically"
 description: "Learn how to create dynamic PDF pages and embed graphs using Aspose.PDF for Java. Ideal for report generation, data visualization, and more."
 date: "2025-04-14"
 weight: 1

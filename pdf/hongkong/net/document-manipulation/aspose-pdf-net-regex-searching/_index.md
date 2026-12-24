@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 在 PDF 文件中載入、操作和執行正規表示式搜尋。有效率地自動化您的文件處理任務。"
-"title": "掌握 PDF 操作&#58; Aspose.PDF .NET 用於正規表示式搜尋和文件處理"
+"title": "掌握 PDF 操作: Aspose.PDF .NET 用於正規表示式搜尋和文件處理"
 "url": "/zh-hant/net/document-manipulation/aspose-pdf-net-regex-searching/"
 "weight": 1
 ---

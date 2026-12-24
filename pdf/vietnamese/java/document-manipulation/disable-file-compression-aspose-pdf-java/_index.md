@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách vô hiệu hóa nén tệp cho các tài nguyên nhúng trong PDF bằng Aspose.PDF cho Java. Thực hiện theo hướng dẫn toàn diện này để đảm bảo tính toàn vẹn và khả năng tương thích của dữ liệu."
-"title": "Tắt tính năng nén tệp trong PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn từng bước"
+"title": "Tắt tính năng nén tệp trong PDF bằng Aspose.PDF cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/document-manipulation/disable-file-compression-aspose-pdf-java/"
 "weight": 1
 ---

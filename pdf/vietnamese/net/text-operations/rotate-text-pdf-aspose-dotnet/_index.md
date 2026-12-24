@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách xoay văn bản trong tài liệu PDF bằng Aspose.PDF cho .NET. Hướng dẫn toàn diện này bao gồm thiết lập, ví dụ mã và ứng dụng thực tế."
-"title": "Làm chủ việc xoay văn bản trong PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Làm chủ việc xoay văn bản trong PDF bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/text-operations/rotate-text-pdf-aspose-dotnet/"
 "weight": 1
 ---

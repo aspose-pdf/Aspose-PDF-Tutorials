@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a medir con precisión el ancho de las cadenas usando Aspose.PDF para .NET con objetos Font y TextState. Esta guía explica los pasos de implementación detallados, las aplicaciones prácticas y los consejos de rendimiento."
-"title": "Cómo medir el ancho de una cadena en Aspose.PDF para .NET&#58; una guía sobre el uso de fuentes y TextState"
+"title": "Cómo medir el ancho de una cadena en Aspose.PDF para .NET: una guía sobre el uso de fuentes y TextState"
 "url": "/es/net/text-operations/measuring-string-width-aspose-pdf-net/"
 "weight": 1
 ---

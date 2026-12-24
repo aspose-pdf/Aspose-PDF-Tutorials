@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 在 PDF 中新增超連結註解和自由文字超連結。使用可點擊的連結增強您的文件。"
-"title": "如何使用 Aspose.PDF for .NET 在 PDF 中新增超連結&#58;綜合指南"
+"title": "如何使用 Aspose.PDF for .NET 在 PDF 中新增超連結:綜合指南"
 "url": "/zh-hant/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/"
 "weight": 1
 ---

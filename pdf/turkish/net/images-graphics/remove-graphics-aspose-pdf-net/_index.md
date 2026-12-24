@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET kullanarak PDF'lerden grafikleri etkili bir şekilde nasıl kaldıracağınızı öğrenin. Belgelerinizi düzenlemek ve dosya boyutlarını optimize etmek için bu adım adım kılavuzu izleyin."
-"title": "Aspose.PDF .NET&#58;i Kullanarak PDF'lerden Grafikler Nasıl Kaldırılır? Tam Bir Kılavuz"
+"title": "Aspose.PDF .NET:i Kullanarak PDF'lerden Grafikler Nasıl Kaldırılır? Tam Bir Kılavuz"
 "url": "/tr/net/images-graphics/remove-graphics-aspose-pdf-net/"
 "weight": 1
 ---

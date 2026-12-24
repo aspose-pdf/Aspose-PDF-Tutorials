@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara menyunting PDF dengan aman menggunakan Aspose.PDF .NET. Panduan ini mencakup pendekatan berbasis anotasi dan fasad, yang memastikan dokumen Anda tetap patuh."
-"title": "Menguasai Redaksi PDF dengan Aspose.PDF .NET&#58; Panduan Lengkap untuk Penanganan Dokumen yang Aman"
+"title": "Menguasai Redaksi PDF dengan Aspose.PDF .NET: Panduan Lengkap untuk Penanganan Dokumen yang Aman"
 "url": "/id/net/security-permissions/mastering-pdf-redaction-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách thêm văn bản, hộp kiểm, hộp kết hợp, hộp danh sách và trường nhiều dòng vào PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, ví dụ về mã và mẹo tích hợp."
-"title": "Thêm trường biểu mẫu vào PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Thêm trường biểu mẫu vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/forms-annotations/add-pdf-form-fields-aspose-pdf-dotnet/"
 "weight": 1
 ---

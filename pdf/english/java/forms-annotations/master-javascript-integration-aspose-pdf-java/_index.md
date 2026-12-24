@@ -1,5 +1,5 @@
 ---
-title: "Master JavaScript Integration in PDFs with Aspose.PDF for Java&#58; A Comprehensive Guide"
+title: "Master JavaScript Integration in PDFs with Aspose.PDF for Java: A Comprehensive Guide"
 description: "Learn how to seamlessly integrate JavaScript into your PDFs using Aspose.PDF for Java. Enhance form submissions and user interactions with this detailed tutorial."
 date: "2025-04-14"
 weight: 1

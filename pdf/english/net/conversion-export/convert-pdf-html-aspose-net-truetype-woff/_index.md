@@ -1,5 +1,5 @@
 ---
-title: "Convert PDF to HTML with Aspose.PDF for .NET&#58; Preserve Fonts in TTF and WOFF Formats"
+title: "Convert PDF to HTML with Aspose.PDF for .NET: Preserve Fonts in TTF and WOFF Formats"
 description: "Learn how to convert PDFs to HTML using Aspose.PDF for .NET while preserving fonts in TrueType (TTF) and Web Open Font Format (WOFF). Step-by-step guide with code examples."
 date: "2025-04-10"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Ismerje meg, hogyan lehet hatékonyan kinyerni szöveget egy PDF egyes oldalairól az Aspose.PDF for Java használatával. Ez az útmutató a beállítást, a megvalósítást és a gyakorlati alkalmazásokat ismerteti."
-"title": "Szöveg kinyerése PDF oldalakból az Aspose.PDF Java használatával&#58; Átfogó útmutató"
+"title": "Szöveg kinyerése PDF oldalakból az Aspose.PDF Java használatával: Átfogó útmutató"
 "url": "/hu/java/text-operations/aspose-pdf-java-extract-text-from-pages/"
 "weight": 1
 ---

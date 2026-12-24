@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak konwertować pliki PDF do HTML za pomocą niestandardowych strategii przy użyciu Aspose.PDF dla .NET. Utrzymuj wysoką wierność, skutecznie obsługuj obrazy, czcionki i CSS."
-"title": "Kompleksowy przewodnik&#58; Konwersja PDF do HTML przy użyciu Aspose.PDF .NET ze strategiami niestandardowymi"
+"title": "Kompleksowy przewodnik: Konwersja PDF do HTML przy użyciu Aspose.PDF .NET ze strategiami niestandardowymi"
 "url": "/pl/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come creare e gestire segnalibri nei PDF utilizzando Aspose.PDF per .NET. Questa guida illustra la configurazione della libreria, la creazione di segnalibri principali e secondari e la modifica di quelli esistenti."
-"title": "Crea e modifica segnalibri PDF con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Crea e modifica segnalibri PDF con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/bookmarks-navigation/create-edit-pdf-bookmarks-aspose-pdf-net/"
 "weight": 1
 ---

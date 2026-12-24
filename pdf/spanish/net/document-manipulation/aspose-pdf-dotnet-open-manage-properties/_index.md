@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a abrir, recuperar y mostrar las propiedades de documentos PDF con Aspose.PDF para .NET. Mejore su experiencia de visualización de PDF en todas sus aplicaciones."
-"title": "Domine la gestión de PDF&#58; abra y administre las propiedades de documentos con Aspose.PDF para .NET"
+"title": "Domine la gestión de PDF: abra y administre las propiedades de documentos con Aspose.PDF para .NET"
 "url": "/es/net/document-manipulation/aspose-pdf-dotnet-open-manage-properties/"
 "weight": 1
 ---

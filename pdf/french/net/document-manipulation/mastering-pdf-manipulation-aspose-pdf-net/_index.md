@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Découvrez comment récupérer et modifier efficacement le nombre de pages d'un PDF avec Aspose.PDF pour .NET. Ce guide couvre la configuration, la mise en œuvre et les applications pratiques."
-"title": "Maîtrisez la manipulation du nombre de pages PDF avec Aspose.PDF pour .NET &#58; un guide complet"
+"title": "Maîtrisez la manipulation du nombre de pages PDF avec Aspose.PDF pour .NET: un guide complet"
 "url": "/fr/net/document-manipulation/mastering-pdf-manipulation-aspose-pdf-net/"
 "weight": 1
 ---

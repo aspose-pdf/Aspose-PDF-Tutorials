@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a convertir archivos PDF estándar en formatos PDF/A compatibles utilizando Aspose.PDF para Java, garantizando la accesibilidad y el cumplimiento a largo plazo."
-"title": "Cómo convertir archivos PDF a PDF/A con Aspose.PDF para Java&#58; guía paso a paso"
+"title": "Cómo convertir archivos PDF a PDF/A con Aspose.PDF para Java: guía paso a paso"
 "url": "/es/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/"
 "weight": 1
 ---

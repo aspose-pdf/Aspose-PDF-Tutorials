@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET kullanarak PDF dosyalarından yer imlerini nasıl çıkaracağınızı ve yöneteceğinizi öğrenin. Bu kılavuz, kod örnekleri ve pratik uygulamalarla kapsamlı bir eğitim sunar."
-"title": "C#&#58;te Aspose.PDF Kullanarak PDF Yer İşaretlerini Çıkarma Adım Adım Kılavuz"
+"title": "C#:te Aspose.PDF Kullanarak PDF Yer İşaretlerini Çıkarma Adım Adım Kılavuz"
 "url": "/tr/net/bookmarks-navigation/extract-pdf-bookmarks-aspose-pdf-csharp-guide/"
 "weight": 1
 ---

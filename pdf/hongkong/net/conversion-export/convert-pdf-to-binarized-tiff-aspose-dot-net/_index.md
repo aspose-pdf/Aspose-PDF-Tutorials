@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 將 PDF 文件轉換為二值化 TIFF 影像。本教程涵蓋設定、配置和實際應用。"
-"title": "如何使用 Aspose.PDF .NET&#58; 將 PDF 轉換為二值化 TIFF綜合指南"
+"title": "如何使用 Aspose.PDF .NET: 將 PDF 轉換為二值化 TIFF綜合指南"
 "url": "/zh-hant/net/conversion-export/convert-pdf-to-binarized-tiff-aspose-dot-net/"
 "weight": 1
 ---

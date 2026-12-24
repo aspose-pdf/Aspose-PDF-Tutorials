@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u PDF's kunt verbeteren met klikbare links met Aspose.PDF in .NET. Verbeter de navigatie en gebruikerservaring in digitale documenten."
-"title": "Klikbare PDF-koppelingen maken in .NET met behulp van Aspose.PDF&#58; een handleiding voor ontwikkelaars"
+"title": "Klikbare PDF-koppelingen maken in .NET met behulp van Aspose.PDF: een handleiding voor ontwikkelaars"
 "url": "/nl/net/bookmarks-navigation/create-clickable-pdf-links-net-aspose-pdf-guide/"
 "weight": 1
 ---

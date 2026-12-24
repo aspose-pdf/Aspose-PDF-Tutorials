@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Узнайте, как объединять PDF-файлы с помощью Aspose.PDF для .NET с помощью этого всеобъемлющего руководства. Оптимизируйте свои задачи по обработке документов легко."
-"title": "Master Aspose.PDF для .NET&#58; Эффективное руководство по конкатенации PDF"
+"title": "Master Aspose.PDF для .NET: Эффективное руководство по конкатенации PDF"
 "url": "/ru/net/document-manipulation/mastering-aspose-pdf-dotnet-pdfs-concatenation-guide/"
 "weight": 1
 ---

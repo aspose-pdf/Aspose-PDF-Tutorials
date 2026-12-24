@@ -1,5 +1,5 @@
 ---
-title: "How to Convert PDFs to PDF/A Using Aspose.PDF for Java&#58; A Step-by-Step Guide"
+title: "How to Convert PDFs to PDF/A Using Aspose.PDF for Java: A Step-by-Step Guide"
 description: "Learn how to convert standard PDFs into compliant PDF/A formats using Aspose.PDF for Java, ensuring long-term accessibility and compliance."
 date: "2025-04-14"
 weight: 1

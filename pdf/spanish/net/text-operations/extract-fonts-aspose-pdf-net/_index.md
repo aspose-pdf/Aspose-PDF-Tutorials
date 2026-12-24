@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a extraer fuentes de documentos PDF de forma eficiente con Aspose.PDF para .NET. Ideal para la auditoría de documentos y la preservación digital."
-"title": "Extraer fuentes de archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Extraer fuentes de archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/text-operations/extract-fonts-aspose-pdf-net/"
 "weight": 1
 ---

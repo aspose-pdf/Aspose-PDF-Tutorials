@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a crear anotaciones de enlaces a documentos con Aspose.PDF para .NET, optimizando la navegación y la experiencia de usuario en sus archivos PDF. Siga nuestra guía paso a paso."
-"title": "Cree anotaciones de vínculos a documentos en archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cree anotaciones de vínculos a documentos en archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/forms-annotations/create-document-link-annotations-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Update PDF Link Text Color Using Aspose.PDF .NET&#58; A Complete Guide"
+title: "How to Update PDF Link Text Color Using Aspose.PDF .NET: A Complete Guide"
 description: "Learn how to change the text color of links in PDFs with ease using Aspose.PDF for .NET. This comprehensive guide covers installation, implementation, and optimization tips."
 date: "2025-04-11"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Узнайте, как эффективно создавать, изменять, объединять и извлекать данные из PDF-файлов с помощью Aspose.PDF для .NET. Улучшите свои рабочие процессы с документами и повысьте производительность."
-"title": "Мастер манипуляций с PDF с помощью Aspose.PDF для .NET&#58; Подробное руководство"
+"title": "Мастер манипуляций с PDF с помощью Aspose.PDF для .NET: Подробное руководство"
 "url": "/ru/net/document-manipulation/mastering-pdf-manipulation-aspose-pdf-net-guide/"
 "weight": 1
 ---

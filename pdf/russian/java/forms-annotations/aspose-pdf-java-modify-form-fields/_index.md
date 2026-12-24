@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Узнайте, как эффективно изменять поля формы PDF с помощью Aspose.PDF для Java. Это руководство охватывает настройку, примеры кода и практические приложения."
-"title": "Изменение полей формы PDF в Java с помощью Aspose.PDF&#58; Подробное руководство"
+"title": "Изменение полей формы PDF в Java с помощью Aspose.PDF: Подробное руководство"
 "url": "/ru/java/forms-annotations/aspose-pdf-java-modify-form-fields/"
 "weight": 1
 ---

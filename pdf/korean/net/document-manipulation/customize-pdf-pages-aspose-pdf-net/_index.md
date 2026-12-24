@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 페이지를 사용자 지정하는 방법을 알아보세요. C# 프로젝트에서 정렬, 크기, 회전 등을 조정해 보세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 페이지 사용자 지정&#58; 문서 조작에 대한 포괄적인 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 페이지 사용자 지정: 문서 조작에 대한 포괄적인 가이드"
 "url": "/ko/net/document-manipulation/customize-pdf-pages-aspose-pdf-net/"
 "weight": 1
 ---

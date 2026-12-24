@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u toegankelijke tabellen in getagde PDF's kunt maken en vormgeven met Aspose.PDF voor .NET. Zorg voor naleving van toegankelijkheidsnormen."
-"title": "Toegankelijke tabellen maken in gelabelde PDF's met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Toegankelijke tabellen maken in gelabelde PDF's met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/tables-lists/creating-accessible-tables-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

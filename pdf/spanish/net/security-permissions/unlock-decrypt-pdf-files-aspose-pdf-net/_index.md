@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a desbloquear y descifrar archivos PDF protegidos con Aspose.PDF para .NET en C#. Esta guía explica la configuración, los pasos de descifrado y las prácticas recomendadas."
-"title": "Desbloquear y descifrar archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Desbloquear y descifrar archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/security-permissions/unlock-decrypt-pdf-files-aspose-pdf-net/"
 "weight": 1
 ---

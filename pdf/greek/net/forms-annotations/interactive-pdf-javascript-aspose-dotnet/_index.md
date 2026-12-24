@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Μάθετε πώς να προσθέτετε διαδραστικούς συνδέσμους JavaScript σε PDF χρησιμοποιώντας το Aspose.PDF για .NET. Αυτός ο οδηγός καλύπτει την εγκατάσταση, την υλοποίηση και τις πρακτικές εφαρμογές."
-"title": "Βελτιώστε την διαδραστικότητα PDF&#58; Προσθήκη συνδέσμων JavaScript χρησιμοποιώντας το Aspose.PDF για .NET σε C#"
+"title": "Βελτιώστε την διαδραστικότητα PDF: Προσθήκη συνδέσμων JavaScript χρησιμοποιώντας το Aspose.PDF για .NET σε C#"
 "url": "/el/net/forms-annotations/interactive-pdf-javascript-aspose-dotnet/"
 "weight": 1
 ---

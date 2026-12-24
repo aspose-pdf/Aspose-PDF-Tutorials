@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tạo tài liệu PDF chuyên nghiệp bằng LaTeX bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, ví dụ mã và ứng dụng thực tế."
-"title": "Cách tạo PDF bằng LaTeX bằng Aspose.PDF .NET&#58; Hướng dẫn từng bước"
+"title": "Cách tạo PDF bằng LaTeX bằng Aspose.PDF .NET: Hướng dẫn từng bước"
 "url": "/vi/net/document-creation/create-pdf-latex-aspose-dotnet-guide/"
 "weight": 1
 ---

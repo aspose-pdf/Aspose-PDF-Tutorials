@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a añadir imágenes a sus archivos PDF sin problemas con Aspose.PDF para .NET. Esta guía explica cómo añadir imágenes a archivos PDF existentes y crear nuevos a partir de archivos DICOM."
-"title": "Cómo agregar imágenes a archivos PDF con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Cómo agregar imágenes a archivos PDF con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách quản lý PDF theo chương trình trong .NET bằng Aspose.PDF. Hướng dẫn này bao gồm việc tải tài liệu, truy cập các trường biểu mẫu và lặp lại các tùy chọn."
-"title": "Làm chủ thao tác PDF trong .NET với Aspose.PDF&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ thao tác PDF trong .NET với Aspose.PDF: Hướng dẫn toàn diện"
 "url": "/vi/net/document-manipulation/aspose-pdf-net-tutorial/"
 "weight": 1
 ---

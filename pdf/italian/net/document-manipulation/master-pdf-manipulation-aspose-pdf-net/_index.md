@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come padroneggiare la manipolazione dei PDF utilizzando Aspose.PDF per .NET. Questa guida illustra come caricare, salvare e sostituire il testo nei PDF, ideale per gli sviluppatori che cercano efficienza."
-"title": "Guida definitiva alla manipolazione di PDF con Aspose.PDF .NET&#58; carica, salva e sostituisci il testo in modo efficiente"
+"title": "Guida definitiva alla manipolazione di PDF con Aspose.PDF .NET: carica, salva e sostituisci il testo in modo efficiente"
 "url": "/it/net/document-manipulation/master-pdf-manipulation-aspose-pdf-net/"
 "weight": 1
 ---

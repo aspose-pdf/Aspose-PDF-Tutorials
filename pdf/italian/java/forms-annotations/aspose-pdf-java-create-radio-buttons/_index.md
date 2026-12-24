@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come creare moduli PDF dinamici utilizzando Aspose.PDF per Java. Questa guida illustra come aggiungere e personalizzare pulsanti di opzione, rendendo i tuoi documenti interattivi."
-"title": "Creazione di PDF con Aspose.PDF per Java&#58; aggiungere e definire lo stile dei pulsanti di scelta nei moduli"
+"title": "Creazione di PDF con Aspose.PDF per Java: aggiungere e definire lo stile dei pulsanti di scelta nei moduli"
 "url": "/it/java/forms-annotations/aspose-pdf-java-create-radio-buttons/"
 "weight": 1
 ---

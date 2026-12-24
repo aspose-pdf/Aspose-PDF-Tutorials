@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java के लिए Aspose.PDF का उपयोग करके टैग किए गए PDF दस्तावेज़ों को बनाना और कॉन्फ़िगर करना सीखें, जिससे सभी उपयोगकर्ताओं के लिए पहुँच क्षमता में वृद्धि हो।"
-"title": "Aspose.PDF for Java के साथ सुलभ टैग किए गए PDF बनाएं&#58; चरण-दर-चरण मार्गदर्शिका"
+"title": "Aspose.PDF for Java के साथ सुलभ टैग किए गए PDF बनाएं: चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/document-creation/create-tagged-pdf-aspose-pdf-java/"
 "weight": 1
 ---

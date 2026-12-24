@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 建立 PDF 作品集。本指南涵蓋設定、新增 Excel 和 Word 等文件以及高效文件管理的最佳實踐。"
-"title": "如何使用 Aspose.PDF for .NET&#58; 建立 PDF 組合綜合指南"
+"title": "如何使用 Aspose.PDF for .NET: 建立 PDF 組合綜合指南"
 "url": "/zh-hant/net/pdf-portfolios/create-pdf-portfolio-aspose-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a integrar JavaScript sin problemas en sus archivos PDF con Aspose.PDF para Java. Mejore el envío de formularios y la interacción con los usuarios con este tutorial detallado."
-"title": "Domine la integración de JavaScript en archivos PDF con Aspose.PDF para Java&#58; una guía completa"
+"title": "Domine la integración de JavaScript en archivos PDF con Aspose.PDF para Java: una guía completa"
 "url": "/es/java/forms-annotations/master-javascript-integration-aspose-pdf-java/"
 "weight": 1
 ---

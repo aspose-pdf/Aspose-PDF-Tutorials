@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tanuld meg, hogyan kinyerhetsz hatékonyan betűtípusokat PDF-ből az Aspose.PDF for Java segítségével. Ezzel a lépésről lépésre szóló útmutatóval biztosíthatod a betűtípusok egységességét és a tervelemzést."
-"title": "Betűtípusok kinyerése PDF-ből az Aspose.PDF Java használatával&#58; Átfogó útmutató"
+"title": "Betűtípusok kinyerése PDF-ből az Aspose.PDF Java használatával: Átfogó útmutató"
 "url": "/hu/java/text-operations/extract-fonts-aspose-pdf-java-guide/"
 "weight": 1
 ---

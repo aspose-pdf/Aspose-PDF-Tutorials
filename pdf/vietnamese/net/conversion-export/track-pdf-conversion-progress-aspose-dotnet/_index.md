@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách theo dõi hiệu quả tiến trình chuyển đổi PDF bằng Aspose.PDF cho .NET. Thực hiện theo hướng dẫn từng bước này để cải thiện quy trình làm việc của tài liệu và cải thiện phản hồi của người dùng."
-"title": "Cách theo dõi tiến trình chuyển đổi PDF với Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách theo dõi tiến trình chuyển đổi PDF với Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/"
 "weight": 1
 ---

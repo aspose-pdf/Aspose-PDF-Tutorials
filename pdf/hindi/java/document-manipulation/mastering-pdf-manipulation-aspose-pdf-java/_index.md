@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java का उपयोग करके PDF में हेरफेर करना सीखें। यह गाइड PDF को कुशलतापूर्वक खोलने, संशोधित करने और सहेजने के बारे में बताती है।"
-"title": "Aspose.PDF for Java के साथ PDF मैनिपुलेशन में महारत हासिल करें&#58; एक व्यापक गाइड"
+"title": "Aspose.PDF for Java के साथ PDF मैनिपुलेशन में महारत हासिल करें: एक व्यापक गाइड"
 "url": "/hi/java/document-manipulation/mastering-pdf-manipulation-aspose-pdf-java/"
 "weight": 1
 ---

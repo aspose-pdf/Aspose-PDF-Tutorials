@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 有效地替換 PDF 中的影像。本逐步指南涵蓋設定、實施和最佳實務。"
-"title": "如何使用 Aspose.PDF for Java 取代 PDF 中的圖片&#58;綜合指南"
+"title": "如何使用 Aspose.PDF for Java 取代 PDF 中的圖片:綜合指南"
 "url": "/zh-hant/java/images-graphics/replace-image-aspose-pdf-java-guide/"
 "weight": 1
 ---

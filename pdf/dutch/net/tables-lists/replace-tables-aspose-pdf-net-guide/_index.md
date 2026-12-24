@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u tabellen in PDF-documenten kunt vervangen met Aspose.PDF voor .NET met deze stapsgewijze handleiding. Stroomlijn uw documentbewerkingstaken efficiënt."
-"title": "Vervang tabellen in PDF's met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "Vervang tabellen in PDF's met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/tables-lists/replace-tables-aspose-pdf-net-guide/"
 "weight": 1
 ---

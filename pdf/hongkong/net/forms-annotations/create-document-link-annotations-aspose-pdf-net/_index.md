@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 建立文件連結註釋，增強 PDF 文件中的導航和使用者體驗。請按照我們的逐步指南進行操作。"
-"title": "使用 Aspose.PDF for .NET 在 PDF 中建立文件連結註解&#58;完整指南"
+"title": "使用 Aspose.PDF for .NET 在 PDF 中建立文件連結註解:完整指南"
 "url": "/zh-hant/net/forms-annotations/create-document-link-annotations-aspose-pdf-net/"
 "weight": 1
 ---

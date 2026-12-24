@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a validar la conformidad con PDF/A-1a con Aspose.PDF para .NET. Esta guía ofrece instrucciones paso a paso, ejemplos de código y consejos de integración."
-"title": "Cómo validar PDF/A-1a con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo validar PDF/A-1a con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/pdfa-compliance/validate-pdf-a-1a-aspose-pdf-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Tìm hiểu cách tạo, sửa đổi, hợp nhất và trích xuất dữ liệu hiệu quả từ PDF bằng Aspose.PDF cho .NET. Cải thiện quy trình làm việc tài liệu của bạn và nâng cao năng suất."
-"title": "Làm chủ thao tác PDF với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ thao tác PDF với Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/document-manipulation/mastering-pdf-manipulation-aspose-pdf-net-guide/"
 "weight": 1
 ---

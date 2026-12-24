@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a modificar y administrar eficientemente los campos de formularios PDF con Aspose.PDF para .NET. Esta guía abarca la instalación, la edición de valores de campo, la configuración de propiedades de solo lectura y mucho más."
-"title": "Cómo modificar campos de formulario PDF con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Cómo modificar campos de formulario PDF con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/forms-annotations/modify-pdf-form-fields-aspose-dotnet-tutorial/"
 "weight": 1
 ---

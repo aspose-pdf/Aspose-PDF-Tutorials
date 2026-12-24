@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a rotar páginas PDF de vertical a horizontal con Aspose.PDF para Java. Esta guía abarca la instalación, la implementación de código y aplicaciones prácticas."
-"title": "Girar páginas PDF en horizontal con Aspose.PDF para Java&#58; una guía completa"
+"title": "Girar páginas PDF en horizontal con Aspose.PDF para Java: una guía completa"
 "url": "/es/java/document-manipulation/rotate-pdf-pages-aspose-pdf-java/"
 "weight": 1
 ---

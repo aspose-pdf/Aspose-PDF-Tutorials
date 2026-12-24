@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a dominar las tabulaciones personalizadas en documentos PDF utilizando Aspose.PDF para .NET, mejorando sus habilidades de formato y presentación de documentos."
-"title": "Domine las tabulaciones personalizadas en archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Domine las tabulaciones personalizadas en archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/text-operations/master-custom-tab-stops-aspose-pdf-net/"
 "weight": 1
 ---

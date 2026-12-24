@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Opanuj sztukę ustawiania marginesów stron i dostosowywania nagłówków/stopek w plikach PDF za pomocą Aspose.PDF dla .NET. Postępuj zgodnie z tym szczegółowym przewodnikiem, aby zwiększyć spójność układu dokumentu."
-"title": "Aspose.PDF .NET&#58; Ustaw marginesy PDF i dostosuj nagłówki/stopki"
+"title": "Aspose.PDF .NET: Ustaw marginesy PDF i dostosuj nagłówki/stopki"
 "url": "/pl/net/document-manipulation/aspose-pdf-net-master-pdfs-margins-headers-footers/"
 "weight": 1
 ---

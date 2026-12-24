@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer geavanceerde technieken voor het converteren van PDF's naar Excel met Aspose.PDF voor .NET, stroomlijn het extraheren van gegevens en optimaliseer de productiviteit."
-"title": "Geavanceerde PDF naar Excel-conversie&#58; Master Aspose.PDF voor .NET-technieken"
+"title": "Geavanceerde PDF naar Excel-conversie: Master Aspose.PDF voor .NET-technieken"
 "url": "/nl/net/conversion-export/aspose-pdf-net-convert-pdfs-to-excel/"
 "weight": 1
 ---

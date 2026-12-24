@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u uw PDF-documenten kunt verbeteren door afbeeldingsachtergronden in te stellen met Aspose.PDF voor .NET. Deze handleiding behandelt tips voor installatie, implementatie en optimalisatie."
-"title": "Afbeeldingsachtergronden instellen in PDF's met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Afbeeldingsachtergronden instellen in PDF's met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/images-graphics/aspose-pdf-net-set-image-backgrounds/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Bu ayrıntılı kılavuzla Aspose.PDF for .NET kullanarak PDF belgelerinden köprü metinlerini nasıl etkili bir şekilde çıkaracağınızı öğrenin. Sorunsuz uygulama için gereken araçları ve adımları keşfedin."
-"title": "Aspose.PDF for .NET Kullanarak PDF'lerden Köprü Bağlantıları Nasıl Çıkarılır&#58; Adım Adım Kılavuz"
+"title": "Aspose.PDF for .NET Kullanarak PDF'lerden Köprü Bağlantıları Nasıl Çıkarılır: Adım Adım Kılavuz"
 "url": "/tr/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/"
 "weight": 1
 ---

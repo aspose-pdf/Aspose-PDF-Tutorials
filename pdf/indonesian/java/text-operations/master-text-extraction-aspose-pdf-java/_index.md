@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara mengekstrak teks dari dokumen PDF secara efisien menggunakan Aspose.PDF untuk Java. Temukan petunjuk langkah demi langkah, praktik terbaik, dan optimalkan alur kerja pemrosesan dokumen Anda."
-"title": "Menguasai Ekstraksi Teks dari PDF dengan Aspose.PDF Java&#58; Panduan Lengkap"
+"title": "Menguasai Ekstraksi Teks dari PDF dengan Aspose.PDF Java: Panduan Lengkap"
 "url": "/id/java/text-operations/master-text-extraction-aspose-pdf-java/"
 "weight": 1
 ---

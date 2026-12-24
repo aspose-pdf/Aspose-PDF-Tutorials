@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u efficiënt tekst uit PDF-bestanden kunt extraheren met Aspose.PDF voor .NET met deze stapsgewijze C#-tutorial. Verbeter uw documentverwerkingsworkflows vandaag nog."
-"title": "Tekst uit PDF-bestanden extraheren met Aspose.PDF voor .NET&#58; een uitgebreide C#-handleiding"
+"title": "Tekst uit PDF-bestanden extraheren met Aspose.PDF voor .NET: een uitgebreide C#-handleiding"
 "url": "/nl/net/text-operations/aspose-pdf-net-text-extraction-csharp/"
 "weight": 1
 ---

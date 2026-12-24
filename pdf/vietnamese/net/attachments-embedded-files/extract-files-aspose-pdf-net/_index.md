@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách trích xuất hiệu quả các tệp nhúng từ danh mục PDF bằng Aspose.PDF cho .NET, giúp hợp lý hóa quy trình làm việc và tiết kiệm thời gian."
-"title": "Trích xuất các tập tin từ PDF Portfolio bằng Aspose.PDF cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Trích xuất các tập tin từ PDF Portfolio bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/attachments-embedded-files/extract-files-aspose-pdf-net/"
 "weight": 1
 ---

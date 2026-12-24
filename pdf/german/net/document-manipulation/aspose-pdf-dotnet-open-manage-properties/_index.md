@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Erfahren Sie, wie Sie PDF-Dokumenteigenschaften mit Aspose.PDF für .NET öffnen, abrufen und anzeigen. Verbessern Sie Ihr PDF-Anzeigeerlebnis in allen Anwendungen."
-"title": "PDF-Verwaltung meistern&#58; Öffnen und verwalten Sie Dokumenteigenschaften mit Aspose.PDF für .NET"
+"title": "PDF-Verwaltung meistern: Öffnen und verwalten Sie Dokumenteigenschaften mit Aspose.PDF für .NET"
 "url": "/de/net/document-manipulation/aspose-pdf-dotnet-open-manage-properties/"
 "weight": 1
 ---

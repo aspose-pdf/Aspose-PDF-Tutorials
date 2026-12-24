@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak bezproblemowo tworzyć i wyodrębniać zawartość dokumentów PDF przy użyciu Aspose.PDF dla platformy .NET. Ulepsz zarządzanie dokumentami dzięki temu kompleksowemu przewodnikowi."
-"title": "Master Aspose.PDF dla .NET&#58; Twórz i wyodrębniaj pliki PDF w łatwy sposób"
+"title": "Master Aspose.PDF dla .NET: Twórz i wyodrębniaj pliki PDF w łatwy sposób"
 "url": "/pl/net/document-creation/master-aspose-pdf-net-create-extract-pdfs/"
 "weight": 1
 ---

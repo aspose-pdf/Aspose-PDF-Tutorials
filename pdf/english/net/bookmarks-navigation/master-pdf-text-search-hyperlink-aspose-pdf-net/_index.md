@@ -1,5 +1,5 @@
 ---
-title: "Master PDF Text Search & Hyperlinking with Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Master PDF Text Search & Hyperlinking with Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently search and hyperlink text in PDFs using Aspose.PDF for .NET. This guide covers regular expressions, hyperlinks, setup, and practical applications."
 date: "2025-04-11"
 weight: 1

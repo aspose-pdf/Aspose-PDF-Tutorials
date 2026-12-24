@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách thêm hình ảnh và văn bản vào PDF bằng Aspose.PDF cho .NET. Hướng dẫn toàn diện này bao gồm mọi thứ từ thiết lập đến triển khai, hoàn hảo để nâng cao kỹ năng chỉnh sửa tài liệu của bạn."
-"title": "Cách Thêm Hình Ảnh và Văn Bản vào PDF bằng Aspose.PDF cho .NET&#58; Hướng Dẫn từng Bước"
+"title": "Cách Thêm Hình Ảnh và Văn Bản vào PDF bằng Aspose.PDF cho .NET: Hướng Dẫn từng Bước"
 "url": "/vi/net/images-graphics/adding-images-text-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak wydajnie wyodrębniać tekst z dokumentów PDF za pomocą Aspose.PDF dla Java. Ten przewodnik obejmuje konfigurację, przykłady kodu i najlepsze praktyki."
-"title": "Wyodrębnij tekst z plików PDF za pomocą Aspose.PDF Java&#58; Kompleksowy przewodnik dla programistów"
+"title": "Wyodrębnij tekst z plików PDF za pomocą Aspose.PDF Java: Kompleksowy przewodnik dla programistów"
 "url": "/pl/java/text-operations/aspose-pdf-java-extract-text-pdfs/"
 "weight": 1
 ---

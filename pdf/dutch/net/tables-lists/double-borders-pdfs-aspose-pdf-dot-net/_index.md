@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u uw PDF-documenten kunt verbeteren met dubbele randen in tabellen met Aspose.PDF voor .NET. Volg deze uitgebreide handleiding om de leesbaarheid en professionaliteit te verbeteren."
-"title": "Dubbele randen implementeren in PDF-tabellen met Aspose.PDF voor .NET&#58; een complete handleiding"
+"title": "Dubbele randen implementeren in PDF-tabellen met Aspose.PDF voor .NET: een complete handleiding"
 "url": "/nl/net/tables-lists/double-borders-pdfs-aspose-pdf-dot-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u ervoor kunt zorgen dat uw PDF-documenten voldoen aan de toegankelijkheidsnormen met Aspose.PDF voor .NET. Deze handleiding behandelt validatiestappen, installatie en praktische toepassingen."
-"title": "PDF's valideren tegen de PDF/UA-standaard met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "PDF's valideren tegen de PDF/UA-standaard met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/advanced-features/validate-pdf-ua-standard-aspose-dotnet/"
 "weight": 1
 ---

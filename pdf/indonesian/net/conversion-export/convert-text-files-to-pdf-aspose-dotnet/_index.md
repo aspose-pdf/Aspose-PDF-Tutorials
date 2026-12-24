@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara mengonversi file teks menjadi dokumen PDF profesional dengan mudah menggunakan Aspose.PDF for .NET. Ikuti panduan langkah demi langkah ini dengan contoh kode dan kiat pengoptimalan."
-"title": "Konversi File Teks ke PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Konversi File Teks ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/conversion-export/convert-text-files-to-pdf-aspose-dotnet/"
 "weight": 1
 ---

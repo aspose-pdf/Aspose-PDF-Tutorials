@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "學習使用 Aspose.PDF for .NET 將 PDF 轉換為 Excel 的高級技術，簡化資料擷取並優化生產力。"
-"title": "進階 PDF 到 Excel 轉換&#58;掌握 Aspose.PDF for .NET 技術"
+"title": "進階 PDF 到 Excel 轉換:掌握 Aspose.PDF for .NET 技術"
 "url": "/zh-hant/net/conversion-export/aspose-pdf-net-convert-pdfs-to-excel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come migliorare i tuoi documenti PDF aggiungendo linee tratteggiate utilizzando Aspose.PDF per .NET. Segui questa guida passo passo per ottenere un aspetto curato e professionale."
-"title": "Come creare linee tratteggiate nei PDF utilizzando Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Come creare linee tratteggiate nei PDF utilizzando Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/images-graphics/create-dashed-lines-aspose-pdf-net/"
 "weight": 1
 ---

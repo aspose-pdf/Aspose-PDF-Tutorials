@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF의 이미지 품질을 제어하는 방법을 알아보세요. 이 가이드에서는 DOM과 Facades 접근 방식을 모두 다루어 고품질 시각적 콘텐츠를 보장합니다."
-"title": "Aspose.PDF Java를 사용한 PDF 이미지 품질 관리 마스터하기&#58; 종합 가이드"
+"title": "Aspose.PDF Java를 사용한 PDF 이미지 품질 관리 마스터하기: 종합 가이드"
 "url": "/ko/java/images-graphics/aspose-pdf-java-image-quality-control/"
 "weight": 1
 ---

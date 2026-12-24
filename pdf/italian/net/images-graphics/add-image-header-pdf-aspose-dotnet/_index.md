@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come aggiungere intestazioni di immagini ai tuoi documenti PDF utilizzando Aspose.PDF per .NET con questa guida completa passo dopo passo."
-"title": "Come aggiungere un'intestazione immagine ai PDF utilizzando Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Come aggiungere un'intestazione immagine ai PDF utilizzando Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/images-graphics/add-image-header-pdf-aspose-dotnet/"
 "weight": 1
 ---

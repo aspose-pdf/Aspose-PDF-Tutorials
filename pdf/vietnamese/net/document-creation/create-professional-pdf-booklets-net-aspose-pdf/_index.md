@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách tự động tạo tập sách PDF chuyên nghiệp bằng Aspose.PDF cho .NET với hướng dẫn từng bước của chúng tôi."
-"title": "Tạo tập sách PDF chuyên nghiệp trong .NET bằng Aspose.PDF&#58; Hướng dẫn toàn diện"
+"title": "Tạo tập sách PDF chuyên nghiệp trong .NET bằng Aspose.PDF: Hướng dẫn toàn diện"
 "url": "/vi/net/document-creation/create-professional-pdf-booklets-net-aspose-pdf/"
 "weight": 1
 ---

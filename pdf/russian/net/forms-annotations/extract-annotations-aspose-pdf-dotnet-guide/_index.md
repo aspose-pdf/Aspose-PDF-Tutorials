@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Узнайте, как эффективно извлекать аннотации из файлов PDF с помощью Aspose.PDF для .NET. Это руководство охватывает настройку, реализацию и лучшие практики."
-"title": "Извлечение аннотаций PDF с помощью Aspose.PDF для .NET&#58; Руководство разработчика"
+"title": "Извлечение аннотаций PDF с помощью Aspose.PDF для .NET: Руководство разработчика"
 "url": "/ru/net/forms-annotations/extract-annotations-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

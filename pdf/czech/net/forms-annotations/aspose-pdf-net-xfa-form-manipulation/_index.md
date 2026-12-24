@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Naučte se, jak efektivně manipulovat s formuláři XFA pomocí Aspose.PDF pro .NET. Tato příručka se zabývá snadným načítáním, úpravou a ukládáním PDF souborů."
-"title": "Zvládnutí manipulace s formuláři XFA pomocí Aspose.PDF .NET&#58; Komplexní průvodce"
+"title": "Zvládnutí manipulace s formuláři XFA pomocí Aspose.PDF .NET: Komplexní průvodce"
 "url": "/cs/net/forms-annotations/aspose-pdf-net-xfa-form-manipulation/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Convert PDF to PDF/A Using Aspose.PDF .NET&#58; A Step-by-Step Guide for Compliance"
+title: "Convert PDF to PDF/A Using Aspose.PDF .NET: A Step-by-Step Guide for Compliance"
 description: "Learn how to convert regular PDFs into PDF/A-1b compliant documents with Aspose.PDF .NET. Ensure archival quality and compliance through this detailed, step-by-step guide."
 date: "2025-04-10"
 weight: 1

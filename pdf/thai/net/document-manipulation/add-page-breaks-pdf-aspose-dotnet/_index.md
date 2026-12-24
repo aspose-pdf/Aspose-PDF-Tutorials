@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "เรียนรู้วิธีเพิ่มตัวแบ่งหน้าในเอกสาร PDF โดยใช้ Aspose.PDF สำหรับ .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนของเราเกี่ยวกับการติดตั้ง การตั้งค่า และการใช้งาน"
-"title": "เพิ่มตัวแบ่งหน้าใน PDF โดยใช้ Aspose.PDF สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "เพิ่มตัวแบ่งหน้าใน PDF โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/"
 "weight": 1
 ---

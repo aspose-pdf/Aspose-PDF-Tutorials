@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.PDF .NET&#58; Check Print Job Status and Use Impersonation for Secure Printing"
+title: "Master Aspose.PDF .NET: Check Print Job Status and Use Impersonation for Secure Printing"
 description: "Learn how to use Aspose.PDF .NET to check print job status and execute secure printing with impersonation. This guide covers setup, implementation, and practical applications."
 date: "2025-04-12"
 weight: 1

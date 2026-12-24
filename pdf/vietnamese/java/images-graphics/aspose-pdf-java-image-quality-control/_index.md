@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách kiểm soát chất lượng hình ảnh trong PDF bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm cả phương pháp DOM và Facades, đảm bảo nội dung trực quan chất lượng cao."
-"title": "Kiểm soát chất lượng hình ảnh trong PDF với Aspose.PDF Java&#58; Hướng dẫn toàn diện"
+"title": "Kiểm soát chất lượng hình ảnh trong PDF với Aspose.PDF Java: Hướng dẫn toàn diện"
 "url": "/vi/java/images-graphics/aspose-pdf-java-image-quality-control/"
 "weight": 1
 ---

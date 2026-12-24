@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a crear y configurar tablas PDF dinámicas con Aspose.PDF para .NET. Esta guía abarca todo, desde la configuración de su entorno hasta la configuración avanzada de tablas."
-"title": "Cómo crear y configurar tablas PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo crear y configurar tablas PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/tables-lists/create-configure-pdf-tables-asposepdf-net/"
 "weight": 1
 ---

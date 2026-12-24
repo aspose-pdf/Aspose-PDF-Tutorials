@@ -1,5 +1,5 @@
 ---
-title: "Master Rotating Text in PDFs Using Aspose.PDF for .NET&#58; A Complete Guide"
+title: "Master Rotating Text in PDFs Using Aspose.PDF for .NET: A Complete Guide"
 description: "Learn how to rotate text in PDF documents with Aspose.PDF for .NET. This comprehensive guide covers setup, code examples, and practical applications."
 date: "2025-04-11"
 weight: 1

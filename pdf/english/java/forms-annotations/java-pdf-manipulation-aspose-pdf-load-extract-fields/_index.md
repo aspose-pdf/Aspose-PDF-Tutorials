@@ -1,5 +1,5 @@
 ---
-title: "Java PDF Manipulation&#58; Load & Extract Fields Using Aspose.PDF for Java"
+title: "Java PDF Manipulation: Load & Extract Fields Using Aspose.PDF for Java"
 description: "Learn how to load and extract fields from PDFs in Java using Aspose.PDF. Master form processing, data extraction, and automation with this comprehensive guide."
 date: "2025-04-14"
 weight: 1

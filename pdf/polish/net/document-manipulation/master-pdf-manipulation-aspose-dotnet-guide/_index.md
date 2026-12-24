@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Dowiedz się, jak automatyzować zadania związane z plikami PDF za pomocą Aspose.PDF dla platformy .NET, w tym łączenie plików, dodawanie stron, wstawianie znaczników tekstowych i tworzenie łączy."
-"title": "Opanuj manipulację plikami PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik po automatyzacji dokumentów"
+"title": "Opanuj manipulację plikami PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik po automatyzacji dokumentów"
 "url": "/pl/net/document-manipulation/master-pdf-manipulation-aspose-dotnet-guide/"
 "weight": 1
 ---

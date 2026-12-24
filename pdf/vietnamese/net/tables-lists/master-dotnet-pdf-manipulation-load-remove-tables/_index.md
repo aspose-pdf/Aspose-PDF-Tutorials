@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Hướng dẫn mã cho Aspose.PDF Net"
-"title": "Master .NET PDF Manipulation&#58; Tải & Xóa Bảng"
+"title": "Master .NET PDF Manipulation: Tải & Xóa Bảng"
 "url": "/vi/net/tables-lists/master-dotnet-pdf-manipulation-load-remove-tables/"
 "weight": 1
 ---

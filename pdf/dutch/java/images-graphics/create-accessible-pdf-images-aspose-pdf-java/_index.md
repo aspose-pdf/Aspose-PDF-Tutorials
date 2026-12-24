@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u toegankelijke, getagde PDF-documenten met afbeeldingen in Java maakt met Aspose.PDF. Verbeter de toegankelijkheid en zorg ervoor dat uw content inclusief is."
-"title": "Maak toegankelijke PDF's met afbeeldingen met Aspose.PDF voor Java&#58; een complete gids voor het maken van PDF's met tags"
+"title": "Maak toegankelijke PDF's met afbeeldingen met Aspose.PDF voor Java: een complete gids voor het maken van PDF's met tags"
 "url": "/nl/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u tekst in PDF-documenten kunt maken en roteren met Aspose.PDF voor .NET. Deze handleiding behandelt initialisatie, tekstconfiguratie en creatieve lay-outs met C#."
-"title": "Tekst in PDF's maken en roteren met Aspose.PDF .NET&#58; een uitgebreide handleiding voor ontwikkelaars"
+"title": "Tekst in PDF's maken en roteren met Aspose.PDF .NET: een uitgebreide handleiding voor ontwikkelaars"
 "url": "/nl/net/text-operations/create-rotate-text-aspose-pdf-net/"
 "weight": 1
 ---

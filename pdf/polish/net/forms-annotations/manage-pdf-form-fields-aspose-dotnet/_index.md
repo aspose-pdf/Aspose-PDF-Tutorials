@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Opanuj dodawanie i wyodrębnianie pól formularzy PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik zawiera instrukcje krok po kroku z przykładami kodu, najlepszymi praktykami i wskazówkami dotyczącymi wydajności."
-"title": "Jak dodawać i wyodrębniać pola formularzy PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak dodawać i wyodrębniać pola formularzy PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/"
 "weight": 1
 ---

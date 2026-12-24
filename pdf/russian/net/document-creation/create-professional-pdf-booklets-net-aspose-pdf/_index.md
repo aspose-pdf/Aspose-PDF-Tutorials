@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Узнайте, как автоматизировать создание профессиональных PDF-буклетов с помощью Aspose.PDF для .NET, следуя нашему пошаговому руководству."
-"title": "Создавайте профессиональные PDF-буклеты в .NET с помощью Aspose.PDF&#58; Полное руководство"
+"title": "Создавайте профессиональные PDF-буклеты в .NET с помощью Aspose.PDF: Полное руководство"
 "url": "/ru/net/document-creation/create-professional-pdf-booklets-net-aspose-pdf/"
 "weight": 1
 ---

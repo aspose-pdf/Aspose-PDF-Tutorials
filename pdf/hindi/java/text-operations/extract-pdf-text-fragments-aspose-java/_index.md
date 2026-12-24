@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "जानें कि Aspose.PDF for Java का उपयोग करके PDF दस्तावेज़ों से विशिष्ट टेक्स्ट अंशों को कुशलतापूर्वक कैसे निकाला जाए। यह मार्गदर्शिका सेटअप, उपयोग और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "Aspose.PDF for Java के साथ PDF टेक्स्ट के टुकड़े कैसे निकालें&#58; एक व्यापक गाइड"
+"title": "Aspose.PDF for Java के साथ PDF टेक्स्ट के टुकड़े कैसे निकालें: एक व्यापक गाइड"
 "url": "/hi/java/text-operations/extract-pdf-text-fragments-aspose-java/"
 "weight": 1
 ---

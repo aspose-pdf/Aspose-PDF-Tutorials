@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a crear folletos PDF profesionales con Aspose.PDF para .NET y C#. Esta guía abarca la configuración, la implementación y las prácticas recomendadas."
-"title": "Cómo crear folletos PDF con Aspose.PDF .NET en C#&#58; guía paso a paso"
+"title": "Cómo crear folletos PDF con Aspose.PDF .NET en C#: guía paso a paso"
 "url": "/es/net/document-creation/create-pdf-booklets-aspose-pdf-net-csharp-guide/"
 "weight": 1
 ---

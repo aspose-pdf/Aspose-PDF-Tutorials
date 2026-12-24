@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "透過本綜合指南了解如何使用 Aspose.PDF for .NET 有效地縮小 PDF 檔案大小。輕鬆優化您的文件並提高儲存效率。"
-"title": "如何使用 Aspose.PDF for .NET&#58; 縮小 PDF 大小逐步指南"
+"title": "如何使用 Aspose.PDF for .NET: 縮小 PDF 大小逐步指南"
 "url": "/zh-hant/net/performance-optimization/shrink-pdf-size-aspose-pdf-net/"
 "weight": 1
 ---

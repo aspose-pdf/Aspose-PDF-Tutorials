@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 변환 진행 상황을 효율적으로 추적하는 방법을 알아보세요. 이 단계별 가이드를 따라 문서 워크플로를 개선하고 사용자 피드백을 개선해 보세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 변환 진행 상황을 추적하는 방법&#58; 단계별 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 변환 진행 상황을 추적하는 방법: 단계별 가이드"
 "url": "/ko/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/"
 "weight": 1
 ---

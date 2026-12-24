@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Naučte se, jak automatizovat pracovní postupy s PDF pomocí Aspose.PDF pro .NET přidáním interaktivních akcí zavření dokumentu. Zvyšte zapojení uživatelů a zefektivnite procesy."
-"title": "Automatizace PDF v .NET&#58; Implementace akce zavření dokumentu pomocí Aspose.PDF"
+"title": "Automatizace PDF v .NET: Implementace akce zavření dokumentu pomocí Aspose.PDF"
 "url": "/cs/net/advanced-features/automate-pdfs-document-close-action-net/"
 "weight": 1
 ---

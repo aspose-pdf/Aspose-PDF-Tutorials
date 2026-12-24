@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 將 XFDF 資料無縫匯入 PDF 表單。本指南涵蓋安裝、程式碼範例和實際應用。"
-"title": "如何使用 Aspose.PDF .NET&#58; 將 XFDF 資料匯入 PDF綜合指南"
+"title": "如何使用 Aspose.PDF .NET: 將 XFDF 資料匯入 PDF綜合指南"
 "url": "/zh-hant/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 和 LaTeX 建立專業的 PDF 文件。本指南涵蓋設定、程式碼範例和實際應用。"
-"title": "如何使用 Aspose.PDF .NET&#58; 使用 LaTeX 建立 PDF逐步指南"
+"title": "如何使用 Aspose.PDF .NET: 使用 LaTeX 建立 PDF逐步指南"
 "url": "/zh-hant/net/document-creation/create-pdf-latex-aspose-dotnet-guide/"
 "weight": 1
 ---

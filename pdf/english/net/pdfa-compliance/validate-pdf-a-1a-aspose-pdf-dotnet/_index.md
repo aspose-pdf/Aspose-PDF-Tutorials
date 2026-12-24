@@ -1,5 +1,5 @@
 ---
-title: "How to Validate PDF/A-1a with Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "How to Validate PDF/A-1a with Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to validate PDF/A-1a compliance using Aspose.PDF for .NET. This guide offers step-by-step instructions, code examples, and integration tips."
 date: "2025-04-11"
 weight: 1

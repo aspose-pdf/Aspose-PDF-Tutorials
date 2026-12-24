@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách cải thiện tài liệu PDF của bạn bằng cách thêm các lớp đường màu bằng Aspose.PDF cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước và các ứng dụng thực tế."
-"title": "Thêm các lớp đường màu vào PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Thêm các lớp đường màu vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/"
 "weight": 1
 ---

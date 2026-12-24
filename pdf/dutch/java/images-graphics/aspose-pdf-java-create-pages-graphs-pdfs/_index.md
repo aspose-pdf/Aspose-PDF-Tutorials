@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u dynamische PDF-pagina's maakt en grafieken insluit met Aspose.PDF voor Java. Ideaal voor rapportgeneratie, datavisualisatie en meer."
-"title": "Aspose.PDF Java&#58; PDF-pagina's en grafieken programmatisch maken"
+"title": "Aspose.PDF Java: PDF-pagina's en grafieken programmatisch maken"
 "url": "/nl/java/images-graphics/aspose-pdf-java-create-pages-graphs-pdfs/"
 "weight": 1
 ---

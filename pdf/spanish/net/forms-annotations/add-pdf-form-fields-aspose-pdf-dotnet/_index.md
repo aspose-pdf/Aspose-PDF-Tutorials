@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a agregar texto, casillas de verificación, cuadros combinados, cuadros de lista y campos multilínea a archivos PDF con Aspose.PDF para .NET. Esta guía abarca la configuración, ejemplos de código y consejos de integración."
-"title": "Agregar campos de formulario a archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Agregar campos de formulario a archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/forms-annotations/add-pdf-form-fields-aspose-pdf-dotnet/"
 "weight": 1
 ---

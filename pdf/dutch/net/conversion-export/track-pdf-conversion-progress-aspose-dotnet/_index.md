@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u de voortgang van uw PDF-conversie efficiënt kunt volgen met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding om documentworkflows te verbeteren en de feedback van gebruikers te verbeteren."
-"title": "Hoe u de voortgang van PDF-conversie kunt volgen met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u de voortgang van PDF-conversie kunt volgen met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/"
 "weight": 1
 ---

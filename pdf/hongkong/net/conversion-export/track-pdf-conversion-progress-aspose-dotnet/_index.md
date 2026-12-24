@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 有效追蹤 PDF 轉換進度。請按照本逐步指南來增強文件工作流程並改善使用者回饋。"
-"title": "如何使用 Aspose.PDF for .NET&#58; 追蹤 PDF 轉換進度逐步指南"
+"title": "如何使用 Aspose.PDF for .NET: 追蹤 PDF 轉換進度逐步指南"
 "url": "/zh-hant/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/"
 "weight": 1
 ---

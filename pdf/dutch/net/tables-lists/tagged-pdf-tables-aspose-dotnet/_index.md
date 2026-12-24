@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u toegankelijke en getagde PDF-tabellen maakt met Aspose.PDF voor .NET. Deze handleiding behandelt alles van het maken van eenvoudige tabellen tot het toevoegen van kopteksten, voetteksten en samenvattingskenmerken."
-"title": "Het maken van gelabelde PDF-tabellen met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Het maken van gelabelde PDF-tabellen met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/tables-lists/tagged-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF에 글꼴을 임베드하여 모든 플랫폼에서 일관된 모양을 유지하는 방법을 알아보세요. 이 튜토리얼에서는 설정, 임베드 기법 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.PDF for Java를 사용하여 PDF 파일에 글꼴을 포함하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF 파일에 글꼴을 포함하는 방법: 포괄적인 가이드"
 "url": "/ko/java/text-operations/embed-fonts-pdf-aspose-java-tutorial/"
 "weight": 1
 ---

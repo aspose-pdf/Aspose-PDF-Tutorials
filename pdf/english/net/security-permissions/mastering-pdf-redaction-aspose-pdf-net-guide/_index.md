@@ -1,5 +1,5 @@
 ---
-title: "Mastering PDF Redaction with Aspose.PDF .NET&#58; A Comprehensive Guide for Secure Document Handling"
+title: "Mastering PDF Redaction with Aspose.PDF .NET: A Comprehensive Guide for Secure Document Handling"
 description: "Learn how to securely redact PDFs using Aspose.PDF .NET. This guide covers annotation-based and facades approaches, ensuring your documents remain compliant."
 date: "2025-04-10"
 weight: 1

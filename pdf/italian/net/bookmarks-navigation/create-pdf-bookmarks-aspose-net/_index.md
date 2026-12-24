@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come creare pagine di segnalibri nei tuoi documenti PDF utilizzando Aspose.PDF per .NET. Migliora la navigazione e l'usabilità con esempi di codice passo passo."
-"title": "Come creare pagine di segnalibri nei PDF utilizzando Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Come creare pagine di segnalibri nei PDF utilizzando Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/bookmarks-navigation/create-pdf-bookmarks-aspose-net/"
 "weight": 1
 ---

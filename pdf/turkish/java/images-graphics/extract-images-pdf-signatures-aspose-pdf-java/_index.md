@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java'da Aspose.PDF ile PDF imza alanlarından görüntü çıkarmayı nasıl otomatikleştireceğinizi öğrenin. Bu adım adım kılavuzla belge iş akışlarınızı kolaylaştırın."
-"title": "Aspose.PDF Java&#58;yı Kullanarak PDF İmzalarından Görüntüleri Çıkarın Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF Java:yı Kullanarak PDF İmzalarından Görüntüleri Çıkarın Kapsamlı Bir Kılavuz"
 "url": "/tr/java/images-graphics/extract-images-pdf-signatures-aspose-pdf-java/"
 "weight": 1
 ---

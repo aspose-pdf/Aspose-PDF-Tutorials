@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF .NET 來縮小 PDF 檔案大小。探索刪除重複項、壓縮影像和提高儲存效率的技術。"
-"title": "綜合指南&#58;使用 Aspose.PDF .NET 優化 PDF 檔案大小，實現更快的共享和儲存效率"
+"title": "綜合指南:使用 Aspose.PDF .NET 優化 PDF 檔案大小，實現更快的共享和儲存效率"
 "url": "/zh-hant/net/performance-optimization/optimize-pdf-file-size-aspose-pdf-dotnet/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Trim White Space from PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "How to Trim White Space from PDFs Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently trim white space from PDF documents using Aspose.PDF for .NET. This guide covers setup, techniques, and optimization tips."
 date: "2025-04-11"
 weight: 1

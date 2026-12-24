@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara memanipulasi PDF secara efisien dengan Aspose.PDF untuk .NET. Dari pengaturan hingga fitur lanjutan, panduan ini mencakup semua yang Anda butuhkan untuk otomatisasi dokumen."
-"title": "Menguasai Manipulasi PDF&#58; Panduan Lengkap Menggunakan Aspose.PDF untuk .NET"
+"title": "Menguasai Manipulasi PDF: Panduan Lengkap Menggunakan Aspose.PDF untuk .NET"
 "url": "/id/net/document-manipulation/aspose-pdf-net-manipulation-guide/"
 "weight": 1
 ---

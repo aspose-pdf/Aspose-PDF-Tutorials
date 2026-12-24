@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u PDF-documenten kunt laden, navigeren en wijzigen met de krachtige Aspose.PDF .NET-bibliotheek. Verbeter uw applicaties vandaag nog!"
-"title": "Beheers PDF-manipulatie met Aspose.PDF .NET&#58; laad en wijzig documenten eenvoudig"
+"title": "Beheers PDF-manipulatie met Aspose.PDF .NET: laad en wijzig documenten eenvoudig"
 "url": "/nl/net/document-manipulation/mastering-pdf-manipulation-aspose-dotnet/"
 "weight": 1
 ---

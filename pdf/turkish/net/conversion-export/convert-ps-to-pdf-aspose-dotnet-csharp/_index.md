@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF kullanarak .NET uygulamalarınızda PostScript dosyalarını PDF'lere nasıl verimli bir şekilde dönüştüreceğinizi öğrenin. Kod örnekleriyle bu kapsamlı kılavuzu izleyin."
-"title": "Aspose.PDF .NET&#58;i kullanarak C#'ta PS'yi PDF'ye dönüştürme Adım Adım Kılavuz"
+"title": "Aspose.PDF .NET:i kullanarak C#'ta PS'yi PDF'ye dönüştürme Adım Adım Kılavuz"
 "url": "/tr/net/conversion-export/convert-ps-to-pdf-aspose-dotnet-csharp/"
 "weight": 1
 ---

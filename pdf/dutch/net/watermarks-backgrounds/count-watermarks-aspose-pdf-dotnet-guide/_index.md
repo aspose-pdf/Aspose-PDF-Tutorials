@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u watermerken in PDF-bestanden kunt tellen met Aspose.PDF voor .NET. Deze uitgebreide handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures."
-"title": "Watermerken tellen in PDF's met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Watermerken tellen in PDF's met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/watermarks-backgrounds/count-watermarks-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

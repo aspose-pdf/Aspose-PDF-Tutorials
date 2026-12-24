@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 輕鬆管理 PDF 元資料。本指南涵蓋設定和檢索文件屬性，如作者、建立日期、關鍵字、主題和標題。"
-"title": "Java 中的 PDF 元資料管理&#58; Aspose.PDF 使用綜合指南"
+"title": "Java 中的 PDF 元資料管理: Aspose.PDF 使用綜合指南"
 "url": "/zh-hant/java/metadata-document-info/master-pdf-metadata-management-java-aspose-pdf/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 自動填入 PDF 中複雜的 XFA 表單。本逐步指南包括程式碼範例和最佳實踐。"
-"title": "使用 Aspose.PDF for .NET 掌握 PDF 中的 XFA 表單自動化&#58;綜合指南"
+"title": "使用 Aspose.PDF for .NET 掌握 PDF 中的 XFA 表單自動化:綜合指南"
 "url": "/zh-hant/net/forms-annotations/automate-xfa-form-filling-aspose-pdf-net/"
 "weight": 1
 ---

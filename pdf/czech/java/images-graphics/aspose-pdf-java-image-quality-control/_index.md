@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Naučte se, jak ovládat kvalitu obrázků v PDF pomocí Aspose.PDF pro Javu. Tato příručka se zabývá přístupy DOM i Facades a zajišťuje tak vysoce kvalitní vizuální obsah."
-"title": "Zvládněte kontrolu kvality obrazu v PDF s Aspose.PDF Javou&#58; Komplexní průvodce"
+"title": "Zvládněte kontrolu kvality obrazu v PDF s Aspose.PDF Javou: Komplexní průvodce"
 "url": "/cs/java/images-graphics/aspose-pdf-java-image-quality-control/"
 "weight": 1
 ---

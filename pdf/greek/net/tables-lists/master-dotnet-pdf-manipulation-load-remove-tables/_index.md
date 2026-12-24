@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Ένα σεμινάριο κώδικα για το Aspose.PDF Net"
-"title": "Master .NET PDF Manipulation&#58; Φόρτωση & Αφαίρεση Πινάκων"
+"title": "Master .NET PDF Manipulation: Φόρτωση & Αφαίρεση Πινάκων"
 "url": "/el/net/tables-lists/master-dotnet-pdf-manipulation-load-remove-tables/"
 "weight": 1
 ---

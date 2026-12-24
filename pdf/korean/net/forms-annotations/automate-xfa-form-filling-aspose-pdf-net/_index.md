@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET을 사용하여 PDF의 복잡한 XFA 양식 작성을 자동화하는 방법을 알아보세요. 이 단계별 가이드에는 코드 예제와 모범 사례가 포함되어 있습니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에서 XFA 양식 자동화 마스터하기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에서 XFA 양식 자동화 마스터하기: 종합 가이드"
 "url": "/ko/net/forms-annotations/automate-xfa-form-filling-aspose-pdf-net/"
 "weight": 1
 ---

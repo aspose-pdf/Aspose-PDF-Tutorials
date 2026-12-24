@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u efficiënt gegevens uit PDF-formulieren kunt extraheren met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, het ophalen van velden en praktische toepassingen."
-"title": "PDF-formuliervelden extraheren met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "PDF-formuliervelden extraheren met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/forms-annotations/extract-pdf-form-fields-aspose-dotnet/"
 "weight": 1
 ---

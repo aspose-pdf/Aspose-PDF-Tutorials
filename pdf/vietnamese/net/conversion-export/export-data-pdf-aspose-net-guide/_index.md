@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Tìm hiểu cách xuất dữ liệu hiệu quả từ ứng dụng sang PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, ví dụ mã trong C# và các tính năng chính."
-"title": "Xuất dữ liệu sang PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Xuất dữ liệu sang PDF bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/conversion-export/export-data-pdf-aspose-net-guide/"
 "weight": 1
 ---

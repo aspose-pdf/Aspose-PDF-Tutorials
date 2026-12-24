@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Sorunsuz belge yönetimi için Aspose.PDF kullanarak .NET'te PDF yazdırmayı öğrenin. En iyi yazdırma çözümleri için varsayılan yazıcı ayarlarını ve özel iletişim kutularını keşfedin."
-"title": "Aspose.PDF&#58; Varsayılan ve Özel Yazıcı Ayarları ile .NET PDF Yazdırmada Ustalaşın"
+"title": "Aspose.PDF: Varsayılan ve Özel Yazıcı Ayarları ile .NET PDF Yazdırmada Ustalaşın"
 "url": "/tr/net/printing-rendering/efficient-pdf-printing-net-aspose-pdf/"
 "weight": 1
 ---

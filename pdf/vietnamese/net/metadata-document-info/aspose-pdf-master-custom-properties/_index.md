@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Tìm hiểu cách quản lý các thuộc tính tùy chỉnh trong tài liệu PDF bằng Aspose.PDF cho .NET, cải tiến các ứng dụng dựa trên siêu dữ liệu như lưu trữ kỹ thuật số và quản lý tài liệu."
-"title": "Làm chủ các thuộc tính tùy chỉnh trong PDF với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ các thuộc tính tùy chỉnh trong PDF với Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/metadata-document-info/aspose-pdf-master-custom-properties/"
 "weight": 1
 ---

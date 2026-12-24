@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách chuyển đổi PDF sang định dạng HTML tương tác bằng Aspose.PDF cho .NET, có tính năng cập nhật tiến độ theo thời gian thực. Lý tưởng cho các nhà tiếp thị kỹ thuật số và nền tảng học trực tuyến."
-"title": "Hướng dẫn toàn diện&#58; Chuyển đổi PDF sang HTML với Cập nhật tiến độ thời gian thực bằng Aspose.PDF cho .NET"
+"title": "Hướng dẫn toàn diện: Chuyển đổi PDF sang HTML với Cập nhật tiến độ thời gian thực bằng Aspose.PDF cho .NET"
 "url": "/vi/net/conversion-export/pdf-to-html-conversion-progress-aspose-pdf-net/"
 "weight": 1
 ---

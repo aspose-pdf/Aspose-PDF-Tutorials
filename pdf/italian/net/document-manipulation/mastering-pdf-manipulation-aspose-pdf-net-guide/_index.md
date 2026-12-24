@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Scopri come creare, modificare, unire ed estrarre dati dai PDF in modo efficiente utilizzando Aspose.PDF per .NET. Ottimizza i flussi di lavoro dei tuoi documenti e aumenta la produttività."
-"title": "Padroneggia la manipolazione dei PDF con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Padroneggia la manipolazione dei PDF con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/document-manipulation/mastering-pdf-manipulation-aspose-pdf-net-guide/"
 "weight": 1
 ---

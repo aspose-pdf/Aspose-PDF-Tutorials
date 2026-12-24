@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak wyłączyć kompresję plików w plikach PDF za pomocą Aspose.PDF dla .NET dzięki temu kompleksowemu przewodnikowi. Popraw swoje umiejętności obsługi dokumentów już dziś."
-"title": "Jak wyłączyć kompresję plików w Aspose.PDF dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak wyłączyć kompresję plików w Aspose.PDF dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/document-manipulation/disable-file-compression-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "C#에서 Aspose.PDF for .NET을 사용하여 PDF 파일에서 원치 않는 동작을 제거하는 방법을 알아보세요. 이 자세한 튜토리얼을 통해 PDF 조작 기술을 향상시켜 보세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에서 작업 제거하기&#58; 포괄적인 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에서 작업 제거하기: 포괄적인 가이드"
 "url": "/ko/net/forms-annotations/remove-actions-pdf-aspose-dotnet-csharp/"
 "weight": 1
 ---

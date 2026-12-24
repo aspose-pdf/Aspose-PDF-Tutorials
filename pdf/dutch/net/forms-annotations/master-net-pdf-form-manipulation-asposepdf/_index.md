@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Ontdek hoe u PDF-formulieren efficiënt kunt openen, bewerken en opslaan met Aspose.PDF voor .NET. Perfect voor ontwikkelaars die documentverwerking willen stroomlijnen."
-"title": "Beheers PDF-formuliermanipulatie in .NET met Aspose.PDF&#58; een complete gids"
+"title": "Beheers PDF-formuliermanipulatie in .NET met Aspose.PDF: een complete gids"
 "url": "/nl/net/forms-annotations/master-net-pdf-form-manipulation-asposepdf/"
 "weight": 1
 ---

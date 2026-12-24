@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "透過本逐步指南了解如何使用 Aspose.PDF for .NET 將 PDF/A 文件無縫轉換為標準 PDF。"
-"title": "使用 Aspose.PDF .NET&#58; 將 PDF/A 轉換為標準 PDF綜合指南"
+"title": "使用 Aspose.PDF .NET: 將 PDF/A 轉換為標準 PDF綜合指南"
 "url": "/zh-hant/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/"
 "weight": 1
 ---

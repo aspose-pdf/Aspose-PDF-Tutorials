@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách thêm tem trang hoặc hình mờ tùy chỉnh vào tài liệu PDF bằng Aspose.PDF cho .NET. Thực hiện theo hướng dẫn từng bước này để tích hợp hiệu quả và nâng cao chức năng tài liệu."
-"title": "Cách Thêm Dấu Trang Vào PDF Sử Dụng Aspose.PDF Cho .NET&#58; Hướng Dẫn Đầy Đủ"
+"title": "Cách Thêm Dấu Trang Vào PDF Sử Dụng Aspose.PDF Cho .NET: Hướng Dẫn Đầy Đủ"
 "url": "/vi/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

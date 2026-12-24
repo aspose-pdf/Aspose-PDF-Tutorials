@@ -1,5 +1,5 @@
 ---
-title: "Aspose.PDF .NET&#58; Add Page Numbers to PDFs Using FloatingBox"
+title: "Aspose.PDF .NET: Add Page Numbers to PDFs Using FloatingBox"
 description: "Learn how to add page numbers using Aspose.PDF for .NET with a step-by-step guide on implementing the FloatingBox feature. Enhance your document navigation and professionalism."
 date: "2025-04-11"
 weight: 1

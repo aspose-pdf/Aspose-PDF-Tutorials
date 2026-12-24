@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a incrustar fuentes en archivos PDF con Aspose.PDF para Java para garantizar una apariencia uniforme en todas las plataformas. Este tutorial abarca la configuración, las técnicas de incrustación y sus aplicaciones prácticas."
-"title": "Cómo incrustar fuentes en archivos PDF con Aspose.PDF para Java&#58; una guía completa"
+"title": "Cómo incrustar fuentes en archivos PDF con Aspose.PDF para Java: una guía completa"
 "url": "/es/java/text-operations/embed-fonts-pdf-aspose-java-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Domine la manipulación de PDF con Aspose.PDF para .NET. Aprenda a cargar, guardar, extraer dimensiones y configurar el zoom de forma eficiente."
-"title": "Manipulación de PDF simplificada&#58; Guía de Aspose.PDF .NET para cargar, guardar y configurar el zoom"
+"title": "Manipulación de PDF simplificada: Guía de Aspose.PDF .NET para cargar, guardar y configurar el zoom"
 "url": "/es/net/document-manipulation/master-pdf-manipulation-aspose-dotnet-load-save-configure-page-zoom/"
 "weight": 1
 ---

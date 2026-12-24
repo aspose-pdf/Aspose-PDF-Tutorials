@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Naučte se, jak šifrovat soubory PDF pomocí hesel uživatelů a vlastníků pomocí Aspose.PDF pro .NET. V tomto podrobném návodu krok za krokem zabezpečte své dokumenty 256bitovým šifrováním AES."
-"title": "Šifrování PDF souborů pomocí Aspose.PDF .NET&#58; Komplexní průvodce zabezpečením a oprávněními"
+"title": "Šifrování PDF souborů pomocí Aspose.PDF .NET: Komplexní průvodce zabezpečením a oprávněními"
 "url": "/cs/net/security-permissions/encrypt-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

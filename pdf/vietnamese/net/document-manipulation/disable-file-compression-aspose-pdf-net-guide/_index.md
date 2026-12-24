@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách vô hiệu hóa nén tệp trong PDF bằng Aspose.PDF cho .NET với hướng dẫn toàn diện này. Nâng cao kỹ năng xử lý tài liệu của bạn ngay hôm nay."
-"title": "Cách vô hiệu hóa nén tệp trong Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách vô hiệu hóa nén tệp trong Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/document-manipulation/disable-file-compression-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách làm chủ thao tác PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm việc tải, lưu và thay thế văn bản trong PDF, lý tưởng cho các nhà phát triển tìm kiếm hiệu quả."
-"title": "Hướng dẫn tối ưu về thao tác PDF với Aspose.PDF .NET&#58; Tải, Lưu & Thay thế Văn bản Hiệu quả"
+"title": "Hướng dẫn tối ưu về thao tác PDF với Aspose.PDF .NET: Tải, Lưu & Thay thế Văn bản Hiệu quả"
 "url": "/vi/net/document-manipulation/master-pdf-manipulation-aspose-pdf-net/"
 "weight": 1
 ---

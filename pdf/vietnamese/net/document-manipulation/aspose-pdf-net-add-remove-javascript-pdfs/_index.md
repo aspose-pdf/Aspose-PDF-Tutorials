@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thêm và xóa các hàm JavaScript trong tài liệu PDF của bạn bằng Aspose.PDF cho .NET. Tăng cường tính tương tác và chức năng của tài liệu với hướng dẫn từng bước của chúng tôi."
-"title": "Cách Thêm và Xóa JavaScript trong PDF Sử dụng Aspose.PDF .NET&#58; Hướng dẫn Toàn diện"
+"title": "Cách Thêm và Xóa JavaScript trong PDF Sử dụng Aspose.PDF .NET: Hướng dẫn Toàn diện"
 "url": "/vi/net/document-manipulation/aspose-pdf-net-add-remove-javascript-pdfs/"
 "weight": 1
 ---

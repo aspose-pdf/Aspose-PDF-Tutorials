@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thay thế hình ảnh hiệu quả trong tài liệu PDF bằng Aspose.PDF cho .NET. Đơn giản hóa việc cập nhật tài liệu của bạn với hướng dẫn dành cho nhà phát triển toàn diện này."
-"title": "Cách thay thế hình ảnh trong PDF bằng Aspose.PDF .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Cách thay thế hình ảnh trong PDF bằng Aspose.PDF .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/images-graphics/replace-images-pdf-aspose-net-guide/"
 "weight": 1
 ---

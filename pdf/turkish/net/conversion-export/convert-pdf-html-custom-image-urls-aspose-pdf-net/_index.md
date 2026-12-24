@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET kullanarak PDF belgelerini HTML formatına nasıl dönüştüreceğinizi, resim URL'lerini nasıl özelleştireceğinizi ve özel bir kaynak tasarrufu stratejisi nasıl uygulayacağınızı öğrenin."
-"title": "Aspose.PDF .NET&#58;i Kullanarak Özel Görüntü URL'leriyle PDF'yi HTML'ye Dönüştürme Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF .NET:i Kullanarak Özel Görüntü URL'leriyle PDF'yi HTML'ye Dönüştürme Kapsamlı Bir Kılavuz"
 "url": "/tr/net/conversion-export/convert-pdf-html-custom-image-urls-aspose-pdf-net/"
 "weight": 1
 ---

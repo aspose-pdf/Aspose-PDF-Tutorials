@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Lernen Sie, mit Aspose.PDF für .NET barrierefreie, formatierte und getaggte PDF-Dokumente zu erstellen. Meistern Sie die Erstellung konformer PDFs mit strukturierten Tabellen und verbesserter Barrierefreiheit."
-"title": "Barrierefreie PDF-Erstellung mit Aspose.PDF .NET meistern&#58; Erstellen getaggter PDFs mit formatierten Tabellen"
+"title": "Barrierefreie PDF-Erstellung mit Aspose.PDF .NET meistern: Erstellen getaggter PDFs mit formatierten Tabellen"
 "url": "/de/net/advanced-features/aspose-pdf-net-tagged-pdfs-styled-tables/"
 "weight": 1
 ---

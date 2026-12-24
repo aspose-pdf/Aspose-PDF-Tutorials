@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Pelajari cara mengatur metadata seperti penulis, judul, dan kata kunci dalam PDF secara efisien menggunakan Aspose.PDF untuk .NET. Sederhanakan alur kerja manajemen dokumen Anda dengan panduan lengkap ini."
-"title": "Mengatur Metadata Dokumen PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Pengembang"
+"title": "Mengatur Metadata Dokumen PDF Menggunakan Aspose.PDF untuk .NET: Panduan Pengembang"
 "url": "/id/net/metadata-document-info/set-pdf-metadata-aspose-pdf-dotnet/"
 "weight": 1
 ---

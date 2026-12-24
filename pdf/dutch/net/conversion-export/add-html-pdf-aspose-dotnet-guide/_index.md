@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u naadloos HTML-inhoud toevoegt aan PDF-documenten met Aspose.PDF .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen voor dynamische documentgeneratie."
-"title": "HTML-inhoud toevoegen aan PDF's met Aspose.PDF .NET&#58; een complete handleiding"
+"title": "HTML-inhoud toevoegen aan PDF's met Aspose.PDF .NET: een complete handleiding"
 "url": "/nl/net/conversion-export/add-html-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

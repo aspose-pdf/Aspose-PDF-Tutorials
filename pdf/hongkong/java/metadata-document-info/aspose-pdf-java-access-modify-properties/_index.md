@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 存取和修改 PDF 屬性。本指南涵蓋文件元資料、視窗設定、閱讀順序等。"
-"title": "如何使用 Aspose.PDF for Java 存取和修改 PDF 屬性&#58;綜合指南"
+"title": "如何使用 Aspose.PDF for Java 存取和修改 PDF 屬性:綜合指南"
 "url": "/zh-hant/java/metadata-document-info/aspose-pdf-java-access-modify-properties/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a incrustar y crear subconjuntos de fuentes en archivos PDF con Aspose.PDF para .NET. Esta guía explica la instalación, las estrategias de incrustación de fuentes y la optimización del tamaño del documento."
-"title": "Cómo incrustar y crear subconjuntos de fuentes en archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo incrustar y crear subconjuntos de fuentes en archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/text-operations/embed-subset-fonts-aspose-pdf-net/"
 "weight": 1
 ---

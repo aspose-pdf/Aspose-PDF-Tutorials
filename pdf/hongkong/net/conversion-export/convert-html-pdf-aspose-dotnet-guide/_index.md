@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF .NET 有效率地將 HTML 文件轉換為具有專業外觀的 PDF。探索處理外部資源和呈現複雜內容的技術。"
-"title": "如何使用 Aspose.PDF .NET&#58; 將 HTML 轉換為 PDF完整指南"
+"title": "如何使用 Aspose.PDF .NET: 將 HTML 轉換為 PDF完整指南"
 "url": "/zh-hant/net/conversion-export/convert-html-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

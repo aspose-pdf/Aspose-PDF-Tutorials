@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u de beeldkwaliteit in PDF's kunt regelen met Aspose.PDF voor Java. Deze handleiding behandelt zowel DOM- als Facades-benaderingen, waarmee u visuele content van hoge kwaliteit kunt garanderen."
-"title": "Beheers de beeldkwaliteit in PDF's met Aspose.PDF Java&#58; een uitgebreide handleiding"
+"title": "Beheers de beeldkwaliteit in PDF's met Aspose.PDF Java: een uitgebreide handleiding"
 "url": "/nl/java/images-graphics/aspose-pdf-java-image-quality-control/"
 "weight": 1
 ---

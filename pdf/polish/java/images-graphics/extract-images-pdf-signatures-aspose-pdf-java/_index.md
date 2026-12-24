@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak zautomatyzować ekstrakcję obrazu z pól podpisu PDF za pomocą Aspose.PDF w Javie. Usprawnij przepływy pracy nad dokumentami dzięki temu przewodnikowi krok po kroku."
-"title": "Wyodrębnij obrazy z podpisów PDF za pomocą Aspose.PDF Java&#58; Kompleksowy przewodnik"
+"title": "Wyodrębnij obrazy z podpisów PDF za pomocą Aspose.PDF Java: Kompleksowy przewodnik"
 "url": "/pl/java/images-graphics/extract-images-pdf-signatures-aspose-pdf-java/"
 "weight": 1
 ---

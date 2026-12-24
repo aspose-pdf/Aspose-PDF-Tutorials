@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara memastikan dokumen PDF Anda memenuhi standar aksesibilitas dengan Aspose.PDF untuk .NET. Panduan ini mencakup langkah-langkah validasi, pengaturan, dan aplikasi di dunia nyata."
-"title": "Cara Memvalidasi PDF terhadap Standar PDF/UA Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Memvalidasi PDF terhadap Standar PDF/UA Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/advanced-features/validate-pdf-ua-standard-aspose-dotnet/"
 "weight": 1
 ---

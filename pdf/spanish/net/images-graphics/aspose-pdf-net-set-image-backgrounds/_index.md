@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a mejorar sus documentos PDF configurando fondos de imagen con Aspose.PDF para .NET. Esta guía incluye consejos de configuración, implementación y optimización."
-"title": "Establecer fondos de imagen en archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Establecer fondos de imagen en archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/images-graphics/aspose-pdf-net-set-image-backgrounds/"
 "weight": 1
 ---

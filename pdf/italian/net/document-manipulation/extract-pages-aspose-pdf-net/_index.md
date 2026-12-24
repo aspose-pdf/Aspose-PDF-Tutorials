@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come estrarre in modo efficiente pagine specifiche dai PDF nelle tue applicazioni .NET utilizzando Aspose.PDF. Questa guida illustra la configurazione, l'implementazione e casi d'uso pratici."
-"title": "Estrarre pagine utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Estrarre pagine utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/document-manipulation/extract-pages-aspose-pdf-net/"
 "weight": 1
 ---

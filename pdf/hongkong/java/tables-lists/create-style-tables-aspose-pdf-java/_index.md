@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 輕鬆在 PDF 中建立和設定表格樣式。本指南涵蓋設定、垂直分隔符號、標題樣式等。"
-"title": "使用 Aspose.PDF for Java&#58; 建立和設定 PDF 表格樣式綜合指南"
+"title": "使用 Aspose.PDF for Java: 建立和設定 PDF 表格樣式綜合指南"
 "url": "/zh-hant/java/tables-lists/create-style-tables-aspose-pdf-java/"
 "weight": 1
 ---

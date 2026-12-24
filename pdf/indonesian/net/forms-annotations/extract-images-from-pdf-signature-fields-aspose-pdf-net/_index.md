@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengekstrak gambar yang disematkan di kolom tanda tangan PDF dengan Aspose.PDF untuk .NET. Ikuti panduan lengkap ini untuk menyederhanakan tugas pemrosesan dokumen Anda."
-"title": "Cara Mengekstrak Gambar dari Kolom Tanda Tangan PDF menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengekstrak Gambar dari Kolom Tanda Tangan PDF menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/"
 "weight": 1
 ---

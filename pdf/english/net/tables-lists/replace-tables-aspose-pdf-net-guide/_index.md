@@ -1,5 +1,5 @@
 ---
-title: "Replace Tables in PDFs with Aspose.PDF .NET&#58; A Comprehensive Guide"
+title: "Replace Tables in PDFs with Aspose.PDF .NET: A Comprehensive Guide"
 description: "Learn how to replace tables in PDF documents using Aspose.PDF for .NET with this step-by-step guide. Streamline your document editing tasks efficiently."
 date: "2025-04-11"
 weight: 1

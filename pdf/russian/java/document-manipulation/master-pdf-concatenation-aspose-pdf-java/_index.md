@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Научитесь эффективно объединять файлы PDF с помощью Aspose.PDF для Java. Это руководство охватывает настройку, реализацию кода и практические приложения."
-"title": "Эффективное объединение PDF-файлов с помощью Aspose.PDF Java&#58; Подробное руководство"
+"title": "Эффективное объединение PDF-файлов с помощью Aspose.PDF Java: Подробное руководство"
 "url": "/ru/java/document-manipulation/master-pdf-concatenation-aspose-pdf-java/"
 "weight": 1
 ---

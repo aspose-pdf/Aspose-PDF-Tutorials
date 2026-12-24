@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mencari dan membuat hyperlink teks dalam PDF secara efisien menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup ekspresi reguler, hyperlink, pengaturan, dan aplikasi praktis."
-"title": "Kuasai Pencarian Teks PDF & Hyperlinking dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Kuasai Pencarian Teks PDF & Hyperlinking dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/bookmarks-navigation/master-pdf-text-search-hyperlink-aspose-pdf-net/"
 "weight": 1
 ---

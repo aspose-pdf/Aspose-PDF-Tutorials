@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Узнайте, как улучшить ваши PDF-документы, добавив интерактивный JavaScript в поля кнопок с помощью Aspose.PDF для .NET. Это руководство охватывает настройку, реализацию и практические приложения."
-"title": "Добавление JavaScript в кнопки PDF с помощью Aspose.PDF для .NET&#58; Подробное руководство"
+"title": "Добавление JavaScript в кнопки PDF с помощью Aspose.PDF для .NET: Подробное руководство"
 "url": "/ru/net/document-manipulation/add-javascript-to-pdf-buttons-aspose-pdf-net/"
 "weight": 1
 ---

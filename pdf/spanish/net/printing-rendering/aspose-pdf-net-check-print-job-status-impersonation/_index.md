@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a usar Aspose.PDF .NET para comprobar el estado de los trabajos de impresión y ejecutar la impresión segura con suplantación de identidad. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Master Aspose.PDF .NET&#58; comprobar el estado del trabajo de impresión y usar la suplantación para una impresión segura"
+"title": "Master Aspose.PDF .NET: comprobar el estado del trabajo de impresión y usar la suplantación para una impresión segura"
 "url": "/es/net/printing-rendering/aspose-pdf-net-check-print-job-status-impersonation/"
 "weight": 1
 ---

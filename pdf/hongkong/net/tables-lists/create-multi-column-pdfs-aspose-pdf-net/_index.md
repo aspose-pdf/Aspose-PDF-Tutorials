@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "學習使用 Aspose.PDF for .NET 建立專業的多列 PDF 文件。本指南涵蓋設定、客製化和實際應用。"
-"title": "使用 Aspose.PDF for .NET&#58; 建立多列 PDF綜合指南"
+"title": "使用 Aspose.PDF for .NET: 建立多列 PDF綜合指南"
 "url": "/zh-hant/net/tables-lists/create-multi-column-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

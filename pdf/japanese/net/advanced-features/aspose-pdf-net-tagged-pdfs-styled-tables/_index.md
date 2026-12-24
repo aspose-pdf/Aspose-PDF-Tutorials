@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET を使用して、アクセシビリティ対応でスタイル設定されたタグ付きPDFドキュメントを作成する方法を学びます。構造化されたテーブルと強化されたアクセシビリティを備えた、準拠したPDFの作成をマスターしましょう。"
-"title": "Aspose.PDF .NET でアクセシブルな PDF 作成をマスターする&#58; スタイル付きテーブルを使用したタグ付き PDF の作成"
+"title": "Aspose.PDF .NET でアクセシブルな PDF 作成をマスターする: スタイル付きテーブルを使用したタグ付き PDF の作成"
 "url": "/ja/net/advanced-features/aspose-pdf-net-tagged-pdfs-styled-tables/"
 "weight": 1
 ---

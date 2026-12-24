@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 C# 中的 Aspose.PDF for .NET 解鎖和解密受保護的 PDF 檔案。本指南涵蓋設定、解密步驟和最佳實務。"
-"title": "使用 Aspose.PDF for .NET&#58; 解鎖並解密 PDF 檔案完整指南"
+"title": "使用 Aspose.PDF for .NET: 解鎖並解密 PDF 檔案完整指南"
 "url": "/zh-hant/net/security-permissions/unlock-decrypt-pdf-files-aspose-pdf-net/"
 "weight": 1
 ---

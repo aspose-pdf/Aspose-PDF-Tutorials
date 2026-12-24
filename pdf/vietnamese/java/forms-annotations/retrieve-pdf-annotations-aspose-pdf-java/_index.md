@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách truy xuất và thao tác hiệu quả các chú thích PDF bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm thiết lập, ví dụ mã và các biện pháp thực hành tốt nhất."
-"title": "Cách lấy chú thích PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách lấy chú thích PDF bằng Aspose.PDF cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/forms-annotations/retrieve-pdf-annotations-aspose-pdf-java/"
 "weight": 1
 ---

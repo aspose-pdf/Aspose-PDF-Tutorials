@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": ".NET ve C# için Aspose.PDF kullanarak HTML içeriğini profesyonel PDF'lere nasıl dönüştüreceğinizi öğrenin. Bu kılavuz, kimliği doğrulanmış HTTP isteklerini, dönüştürme süreçlerini ve kimlik bilgilerini ayarlamayı kapsar."
-"title": "Aspose.PDF&#58; kullanarak C# ile HTML'yi PDF'ye dönüştürme Tam Kılavuz"
+"title": "Aspose.PDF: kullanarak C# ile HTML'yi PDF'ye dönüştürme Tam Kılavuz"
 "url": "/tr/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/"
 "weight": 1
 ---

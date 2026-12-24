@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak skutecznie modyfikować pola formularza PDF za pomocą Aspose.PDF dla Java. Ten przewodnik obejmuje konfigurację, przykłady kodu i praktyczne zastosowania."
-"title": "Modyfikuj pola formularza PDF w Javie za pomocą Aspose.PDF&#58; Kompleksowy przewodnik"
+"title": "Modyfikuj pola formularza PDF w Javie za pomocą Aspose.PDF: Kompleksowy przewodnik"
 "url": "/pl/java/forms-annotations/aspose-pdf-java-modify-form-fields/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come cercare ed estrarre in modo efficiente segmenti di testo dai PDF utilizzando Aspose.PDF per Java. Migliora i tuoi flussi di lavoro di elaborazione dati con questa guida completa."
-"title": "Estrarre segmenti di testo dai PDF utilizzando Aspose.PDF per Java&#58; una guida passo passo"
+"title": "Estrarre segmenti di testo dai PDF utilizzando Aspose.PDF per Java: una guida passo passo"
 "url": "/it/java/text-operations/aspose-pdf-java-extract-text-segments-guide/"
 "weight": 1
 ---

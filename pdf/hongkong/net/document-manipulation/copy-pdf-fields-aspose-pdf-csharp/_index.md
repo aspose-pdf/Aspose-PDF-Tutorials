@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 C# 中的 Aspose.PDF 有效率地複製 PDF 中的欄位。本指南涵蓋設定、程式碼實作和實際應用。"
-"title": "使用 C# 中的 Aspose.PDF 複製 PDF 欄位&#58;綜合指南"
+"title": "使用 C# 中的 Aspose.PDF 複製 PDF 欄位:綜合指南"
 "url": "/zh-hant/net/document-manipulation/copy-pdf-fields-aspose-pdf-csharp/"
 "weight": 1
 ---

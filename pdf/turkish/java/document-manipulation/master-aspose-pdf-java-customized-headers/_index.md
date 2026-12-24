@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java ile Aspose.PDF kullanarak PDF'lere başlık eklemeyi ve özelleştirmeyi öğrenin. Bu kılavuz, profesyonel belge sunumu için hizalama, ölçekleme, döndürme ve daha fazlasını kapsar."
-"title": "Özelleştirilmiş PDF Başlıkları için Aspose.PDF Java'da Ustalaşma&#58; Kapsamlı Bir Kılavuz"
+"title": "Özelleştirilmiş PDF Başlıkları için Aspose.PDF Java'da Ustalaşma: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/document-manipulation/master-aspose-pdf-java-customized-headers/"
 "weight": 1
 ---

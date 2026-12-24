@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a añadir sellos de imagen a sus archivos PDF con Aspose.PDF para Java. Esta guía abarca la configuración, la implementación y aplicaciones prácticas con ejemplos de código."
-"title": "Aspose.PDF Java&#58; Agregar sello de imagen a PDF - Guía para la manipulación de documentos"
+"title": "Aspose.PDF Java: Agregar sello de imagen a PDF - Guía para la manipulación de documentos"
 "url": "/es/java/document-manipulation/aspose-pdf-java-add-image-stamp-pdf/"
 "weight": 1
 ---

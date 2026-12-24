@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Découvrez comment simplifier la personnalisation des champs PDF avec Aspose.PDF pour .NET. Ce guide couvre les techniques de configuration, d'édition et de décoration."
-"title": "Améliorez les champs PDF avec Aspose.PDF Facades dans .NET &#58; un guide étape par étape"
+"title": "Améliorez les champs PDF avec Aspose.PDF Facades dans .NET: un guide étape par étape"
 "url": "/fr/net/forms-annotations/aspose-pdf-facades-net-guide/"
 "weight": 1
 ---

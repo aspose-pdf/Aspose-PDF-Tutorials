@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Bu kapsamlı kılavuzda kod örnekleri ve en iyi uygulamalarla Aspose.PDF for .NET kullanarak PDF dosyalarından görüntüleri etkili bir şekilde nasıl çıkaracağınızı öğrenin."
-"title": "Aspose.PDF for .NET Kullanarak PDF'lerden Görüntüler Nasıl Çıkarılır&#58; Adım Adım Kılavuz"
+"title": "Aspose.PDF for .NET Kullanarak PDF'lerden Görüntüler Nasıl Çıkarılır: Adım Adım Kılavuz"
 "url": "/tr/net/images-graphics/extract-images-aspose-pdf-dot-net-guide/"
 "weight": 1
 ---

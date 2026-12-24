@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách sử dụng Aspose.PDF cho Java để mở và tải tài liệu PDF trong khi truy cập siêu dữ liệu XMP. Làm chủ thao tác tài liệu với hướng dẫn toàn diện của chúng tôi."
-"title": "Hướng dẫn sử dụng Java Aspose.PDF&#58; Mở, Tải PDF & Truy cập Siêu dữ liệu XMP Hiệu quả"
+"title": "Hướng dẫn sử dụng Java Aspose.PDF: Mở, Tải PDF & Truy cập Siêu dữ liệu XMP Hiệu quả"
 "url": "/vi/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/"
 "weight": 1
 ---

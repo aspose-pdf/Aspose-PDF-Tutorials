@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Naučte se, jak bez problémů přidávat a upravovat tabulky v PDF dokumentech pomocí Aspose.PDF v Javě. Zlepšete si své dovednosti v manipulaci s PDF dokumenty efektivně."
-"title": "Zvládněte přidávání tabulek do PDF pomocí Aspose.PDF v Javě&#58; Komplexní průvodce"
+"title": "Zvládněte přidávání tabulek do PDF pomocí Aspose.PDF v Javě: Komplexní průvodce"
 "url": "/cs/java/tables-lists/aspose-pdf-java-add-tables/"
 "weight": 1
 ---

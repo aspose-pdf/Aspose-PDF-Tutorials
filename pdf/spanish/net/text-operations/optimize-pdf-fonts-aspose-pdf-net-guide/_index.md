@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a optimizar las fuentes PDF con Aspose.PDF .NET, agilice sus documentos eliminando las fuentes no utilizadas y reemplazándolas con Arial Bold."
-"title": "Optimice fuentes PDF con Aspose.PDF .NET&#58; una guía completa para operaciones de texto"
+"title": "Optimice fuentes PDF con Aspose.PDF .NET: una guía completa para operaciones de texto"
 "url": "/es/net/text-operations/optimize-pdf-fonts-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak weryfikować hasła PDF za pomocą Aspose.PDF dla .NET w C#. Ten kompleksowy przewodnik upraszcza bezpieczeństwo dokumentów i kontrolę dostępu."
-"title": "Weryfikuj hasła PDF za pomocą Aspose.PDF .NET&#58; Przewodnik krok po kroku dotyczący bezpieczeństwa i uprawnień"
+"title": "Weryfikuj hasła PDF za pomocą Aspose.PDF .NET: Przewodnik krok po kroku dotyczący bezpieczeństwa i uprawnień"
 "url": "/pl/net/security-permissions/verify-pdf-passwords-aspose-dot-net-guide/"
 "weight": 1
 ---

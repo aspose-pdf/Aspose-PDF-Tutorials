@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 從 PDF 中高效提取字體。透過本逐步指南確保字體一致性和設計分析。"
-"title": "使用 Aspose.PDF Java 從 PDF 擷取字型&#58;綜合指南"
+"title": "使用 Aspose.PDF Java 從 PDF 擷取字型:綜合指南"
 "url": "/zh-hant/java/text-operations/extract-fonts-aspose-pdf-java-guide/"
 "weight": 1
 ---

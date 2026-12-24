@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak tworzyć atrakcyjne wizualnie dokumenty PDF, wyodrębniając i wyróżniając akapity za pomocą Aspose.PDF .NET. Popraw czytelność dokumentu dzięki niestandardowym obramowaniom."
-"title": "Tworzenie plików PDF z wyróżnionymi obramowaniami przy użyciu Aspose.PDF .NET&#58; Kompleksowy przewodnik dla programistów"
+"title": "Tworzenie plików PDF z wyróżnionymi obramowaniami przy użyciu Aspose.PDF .NET: Kompleksowy przewodnik dla programistów"
 "url": "/pl/net/images-graphics/create-pdf-borders-highlight-aspose-pdf-net/"
 "weight": 1
 ---

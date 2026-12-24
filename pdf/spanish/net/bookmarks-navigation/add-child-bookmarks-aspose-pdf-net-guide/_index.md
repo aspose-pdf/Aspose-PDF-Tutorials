@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a agregar marcadores secundarios en documentos PDF con Aspose.PDF para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Agregar marcadores secundarios en archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Agregar marcadores secundarios en archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/bookmarks-navigation/add-child-bookmarks-aspose-pdf-net-guide/"
 "weight": 1
 ---

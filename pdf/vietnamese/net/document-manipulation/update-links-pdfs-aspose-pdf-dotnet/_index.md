@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách cập nhật liên kết theo chương trình trong tệp PDF bằng Aspose.PDF cho .NET. Tự động cập nhật liên kết hiệu quả với hướng dẫn từng bước này."
-"title": "Cách cập nhật liên kết trong tệp PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách cập nhật liên kết trong tệp PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/document-manipulation/update-links-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

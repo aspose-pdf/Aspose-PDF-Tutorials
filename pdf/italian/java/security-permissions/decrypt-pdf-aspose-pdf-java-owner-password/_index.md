@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come decrittografare in modo efficiente i file PDF protetti da password utilizzando la password del proprietario in Aspose.PDF per Java. Segui questa guida passo passo per sbloccare l'accesso completo ai tuoi documenti."
-"title": "Decrittografare file PDF utilizzando la password del proprietario con Aspose.PDF per Java&#58; una guida completa"
+"title": "Decrittografare file PDF utilizzando la password del proprietario con Aspose.PDF per Java: una guida completa"
 "url": "/it/java/security-permissions/decrypt-pdf-aspose-pdf-java-owner-password/"
 "weight": 1
 ---

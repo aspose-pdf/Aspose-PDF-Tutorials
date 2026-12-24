@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thêm tiêu đề văn bản vào tệp PDF một cách liền mạch bằng Aspose.PDF cho .NET, giúp tăng khả năng đọc và sắp xếp tài liệu."
-"title": "Cách Thêm Tiêu đề vào PDF Sử dụng Aspose.PDF cho .NET&#58; Hướng dẫn Toàn diện"
+"title": "Cách Thêm Tiêu đề vào PDF Sử dụng Aspose.PDF cho .NET: Hướng dẫn Toàn diện"
 "url": "/vi/net/document-manipulation/add-headers-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

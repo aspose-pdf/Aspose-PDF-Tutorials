@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Làm chủ cài đặt hiển thị PDF bằng Aspose.PDF cho .NET. Học cách căn giữa cửa sổ, điều chỉnh hướng đọc và quản lý các thành phần UI trong PDF của bạn."
-"title": "Tùy chỉnh cài đặt hiển thị PDF với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tùy chỉnh cài đặt hiển thị PDF với Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/printing-rendering/aspose-pdf-net-customize-display-settings/"
 "weight": 1
 ---

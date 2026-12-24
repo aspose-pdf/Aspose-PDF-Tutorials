@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak ustawiać i pobierać współczynniki powiększenia w dokumentach PDF za pomocą Aspose.PDF Java. Ulepsz wrażenia użytkownika dzięki automatycznym ustawieniom prezentacji dokumentów."
-"title": "Aspose.PDF Java&#58; Jak ustawić i uzyskać poziomy powiększenia PDF w celu udoskonalenia prezentacji dokumentu"
+"title": "Aspose.PDF Java: Jak ustawić i uzyskać poziomy powiększenia PDF w celu udoskonalenia prezentacji dokumentu"
 "url": "/pl/java/printing-rendering/aspose-pdf-java-set-get-zoom-factor/"
 "weight": 1
 ---

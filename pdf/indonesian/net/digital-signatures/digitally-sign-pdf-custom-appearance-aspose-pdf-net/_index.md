@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menandatangani PDF secara digital dengan tampilan khusus menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup pengaturan, penyesuaian, dan aplikasi praktis tanda tangan digital dalam dokumen Anda."
-"title": "Menandatangani PDF Secara Digital dengan Tampilan Kustom Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Menandatangani PDF Secara Digital dengan Tampilan Kustom Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/"
 "weight": 1
 ---

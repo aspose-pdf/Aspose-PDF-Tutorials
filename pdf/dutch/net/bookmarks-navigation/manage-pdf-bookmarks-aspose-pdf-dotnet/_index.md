@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u de extractie en het beheer van PDF-bladwijzers kunt automatiseren met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, details over het lezen van bladwijzers en praktische toepassingen."
-"title": "PDF-bladwijzers beheren met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "PDF-bladwijzers beheren met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-dotnet/"
 "weight": 1
 ---

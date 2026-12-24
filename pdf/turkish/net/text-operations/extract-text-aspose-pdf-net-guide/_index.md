@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Bu kapsamlı kılavuzla Aspose.PDF for .NET kullanarak PDF'lerden metin çıkarmayı öğrenin. .NET uygulamalarınızda metin çıkarma, arama ve analizde ustalaşın."
-"title": "Aspose.PDF for .NET Kullanarak PDF'lerden Metin Çıkarma&#58; Tam Bir Kılavuz"
+"title": "Aspose.PDF for .NET Kullanarak PDF'lerden Metin Çıkarma: Tam Bir Kılavuz"
 "url": "/tr/net/text-operations/extract-text-aspose-pdf-net-guide/"
 "weight": 1
 ---

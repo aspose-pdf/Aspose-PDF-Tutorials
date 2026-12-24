@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tanuld meg, hogyan másolhatsz hatékonyan mezőket PDF-eken belül az Aspose.PDF segítségével C#-ban. Ez az útmutató a beállítást, a kód megvalósítását és a gyakorlati alkalmazásokat ismerteti."
-"title": "PDF mezők másolása Aspose.PDF használatával C##-ben&#58; Átfogó útmutató"
+"title": "PDF mezők másolása Aspose.PDF használatával C##-ben: Átfogó útmutató"
 "url": "/hu/net/document-manipulation/copy-pdf-fields-aspose-pdf-csharp/"
 "weight": 1
 ---

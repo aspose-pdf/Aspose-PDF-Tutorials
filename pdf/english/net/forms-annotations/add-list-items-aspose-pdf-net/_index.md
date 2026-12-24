@@ -1,5 +1,5 @@
 ---
-title: "Add List Items to PDF Forms Using Aspose.PDF .NET&#58; A Complete Guide"
+title: "Add List Items to PDF Forms Using Aspose.PDF .NET: A Complete Guide"
 description: "Learn how to add list items to existing PDF forms using Aspose.PDF for .NET with step-by-step instructions and practical examples. Streamline your document workflows today."
 date: "2025-04-12"
 weight: 1

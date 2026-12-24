@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "जानें कि Java के लिए Aspose.PDF का उपयोग करके PDF फ़ाइलों को कुशलतापूर्वक कैसे अनुकूलित किया जाए। यह मार्गदर्शिका एकीकरण, अनुकूलन तकनीकों और अनुकूलित दस्तावेज़ों को सहेजने के बारे में बताती है।"
-"title": "Aspose.PDF for Java के साथ PDF फ़ाइलों को शीघ्रता से अनुकूलित करें&#58; एक व्यापक गाइड"
+"title": "Aspose.PDF for Java के साथ PDF फ़ाइलों को शीघ्रता से अनुकूलित करें: एक व्यापक गाइड"
 "url": "/hi/java/performance-optimization/master-aspose-pdf-java-optimization/"
 "weight": 1
 ---

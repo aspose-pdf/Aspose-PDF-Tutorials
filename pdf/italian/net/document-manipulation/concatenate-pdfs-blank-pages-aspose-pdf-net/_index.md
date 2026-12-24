@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come unire file PDF e aggiungere pagine vuote utilizzando Aspose.PDF per .NET. Semplifica il flusso di lavoro di gestione dei documenti in modo efficiente."
-"title": "Come concatenare PDF con pagine vuote utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Come concatenare PDF con pagine vuote utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/document-manipulation/concatenate-pdfs-blank-pages-aspose-pdf-net/"
 "weight": 1
 ---

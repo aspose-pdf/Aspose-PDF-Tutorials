@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 .NET 中的 Aspose.PDF 透過可點擊連結來增強 PDF。改善數位文件的導航和使用者體驗。"
-"title": "使用 Aspose.PDF 在 .NET 中建立可點擊的 PDF 連結&#58;開發者指南"
+"title": "使用 Aspose.PDF 在 .NET 中建立可點擊的 PDF 連結:開發者指南"
 "url": "/zh-hant/net/bookmarks-navigation/create-clickable-pdf-links-net-aspose-pdf-guide/"
 "weight": 1
 ---

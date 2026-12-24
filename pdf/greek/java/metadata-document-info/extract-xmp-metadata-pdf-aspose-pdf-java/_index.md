@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Μάθετε πώς να εξάγετε και να διαχειρίζεστε μεταδεδομένα XMP σε αρχεία PDF χρησιμοποιώντας το Aspose.PDF για Java. Αυτός ο οδηγός καλύπτει την εγκατάσταση, παραδείγματα κώδικα και πρακτικές εφαρμογές."
-"title": "Εξαγωγή μεταδεδομένων XMP από PDF χρησιμοποιώντας το Aspose.PDF για Java&#58; Ένας πλήρης οδηγός"
+"title": "Εξαγωγή μεταδεδομένων XMP από PDF χρησιμοποιώντας το Aspose.PDF για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/metadata-document-info/extract-xmp-metadata-pdf-aspose-pdf-java/"
 "weight": 1
 ---

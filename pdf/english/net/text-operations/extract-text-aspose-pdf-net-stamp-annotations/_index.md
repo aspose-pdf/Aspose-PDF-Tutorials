@@ -1,5 +1,5 @@
 ---
-title: "Extract Text from Stamp Annotations Using Aspose.PDF .NET&#58; A Comprehensive Guide for C# Developers"
+title: "Extract Text from Stamp Annotations Using Aspose.PDF .NET: A Comprehensive Guide for C# Developers"
 description: "Learn how to efficiently extract text from stamp annotations in PDF documents using Aspose.PDF for .NET. This tutorial covers setup, implementation, and practical applications."
 date: "2025-04-11"
 weight: 1

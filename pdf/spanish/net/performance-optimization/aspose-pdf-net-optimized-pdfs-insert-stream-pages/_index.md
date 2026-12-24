@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a optimizar la gestión de PDF en .NET con Aspose.PDF. Esta guía abarca la inserción de páginas, la gestión de flujos y las técnicas de optimización del rendimiento para una manipulación fluida de documentos."
-"title": "Gestión eficiente de PDF en .NET con Aspose.PDF&#58; Insertar y transmitir páginas"
+"title": "Gestión eficiente de PDF en .NET con Aspose.PDF: Insertar y transmitir páginas"
 "url": "/es/net/performance-optimization/aspose-pdf-net-optimized-pdfs-insert-stream-pages/"
 "weight": 1
 ---

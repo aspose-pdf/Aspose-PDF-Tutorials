@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET ile PDF'lerde varsayılan yazı tiplerini nasıl ayarlayacağınızı öğrenin. Belgeler arasında tutarlılığı zahmetsizce sağlayın."
-"title": "Master PDF Font Yönetimi&#58; Aspose.PDF for .NET Kullanarak Belgelerde Varsayılan Fontları Ayarlama"
+"title": "Master PDF Font Yönetimi: Aspose.PDF for .NET Kullanarak Belgelerde Varsayılan Fontları Ayarlama"
 "url": "/tr/net/text-operations/master-pdf-font-management-aspose-pdf-net/"
 "weight": 1
 ---

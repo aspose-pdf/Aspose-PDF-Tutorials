@@ -1,5 +1,5 @@
 ---
-title: "Create PDFs from XML and XSLT Using Aspose.PDF .NET&#58; A Step-by-Step Guide"
+title: "Create PDFs from XML and XSLT Using Aspose.PDF .NET: A Step-by-Step Guide"
 description: "Learn how to convert XML data into PDF format using Aspose.PDF for .NET with XSLT transformations. This guide covers setup, binding, and customization."
 date: "2025-04-11"
 weight: 1

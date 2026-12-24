@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "เรียนรู้วิธีการส่งออกข้อมูลจากแบบฟอร์ม PDF ไปยังรูปแบบ XFDF อย่างมีประสิทธิภาพโดยใช้ Aspose.PDF สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า คำแนะนำทีละขั้นตอน และการใช้งานจริง"
-"title": "ส่งออกข้อมูลแบบฟอร์ม PDF ไปยัง XFDF โดยใช้ Aspose.PDF .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "ส่งออกข้อมูลแบบฟอร์ม PDF ไปยัง XFDF โดยใช้ Aspose.PDF .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/forms-annotations/aspose-pdf-net-export-form-data-to-xfdf/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Add Headers to PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "How to Add Headers to PDFs Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to seamlessly add headers, including text and images, to your PDF documents using Aspose.PDF for .NET. Perfect for enhancing document branding."
 date: "2025-04-11"
 weight: 1

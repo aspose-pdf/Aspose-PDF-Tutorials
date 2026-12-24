@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuat dokumen PDF yang mudah diakses dan diberi tag menggunakan Aspose.PDF dalam .NET. Tingkatkan aksesibilitas dokumen dan pengindeksan mesin pencari dengan mengikuti panduan lengkap ini."
-"title": "Buat dan Kelola PDF yang Ditandai dengan Aspose.PDF untuk .NET&#58; Tingkatkan Aksesibilitas dan SEO"
+"title": "Buat dan Kelola PDF yang Ditandai dengan Aspose.PDF untuk .NET: Tingkatkan Aksesibilitas dan SEO"
 "url": "/id/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

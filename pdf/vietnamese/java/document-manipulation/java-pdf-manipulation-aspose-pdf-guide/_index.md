@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Làm chủ thao tác PDF Java bằng Aspose.PDF. Tìm hiểu cách mở, tải và truy cập các trường biểu mẫu trong PDF hiệu quả."
-"title": "Thao tác PDF bằng Java với Aspose.PDF&#58; Hướng dẫn toàn diện về xử lý tài liệu"
+"title": "Thao tác PDF bằng Java với Aspose.PDF: Hướng dẫn toàn diện về xử lý tài liệu"
 "url": "/vi/java/document-manipulation/java-pdf-manipulation-aspose-pdf-guide/"
 "weight": 1
 ---

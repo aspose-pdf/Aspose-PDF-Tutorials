@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Учебник по коду для Aspose.PDF Net"
-"title": "Освоение Aspose.PDF для .NET&#58; Изменение PDF-файлов без усилий"
+"title": "Освоение Aspose.PDF для .NET: Изменение PDF-файлов без усилий"
 "url": "/ru/net/document-manipulation/aspose-pdf-net-open-modify-save-pdfs/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come aggiungere e personalizzare i campi TextBox nei documenti PDF utilizzando Aspose.PDF per .NET. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Come aggiungere campi TextBox nei PDF utilizzando Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Come aggiungere campi TextBox nei PDF utilizzando Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/forms-annotations/add-textbox-field-aspose-pdf-net/"
 "weight": 1
 ---

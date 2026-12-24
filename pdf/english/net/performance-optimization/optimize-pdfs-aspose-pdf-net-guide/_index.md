@@ -1,5 +1,5 @@
 ---
-title: "Optimize PDFs for Web Performance Using Aspose.PDF .NET&#58; A Step-by-Step Guide"
+title: "Optimize PDFs for Web Performance Using Aspose.PDF .NET: A Step-by-Step Guide"
 description: "Learn how to optimize PDF documents using Aspose.PDF .NET for improved web performance and faster load times. Enhance user engagement with streamlined PDF files."
 date: "2025-04-11"
 weight: 1

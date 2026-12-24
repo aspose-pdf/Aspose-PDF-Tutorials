@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u efficiënt PDF-paginaaantallen kunt ophalen en wijzigen met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Beheers het manipuleren van PDF-pagina's met Aspose.PDF voor .NET&#58; een complete handleiding"
+"title": "Beheers het manipuleren van PDF-pagina's met Aspose.PDF voor .NET: een complete handleiding"
 "url": "/nl/net/document-manipulation/mastering-pdf-manipulation-aspose-pdf-net/"
 "weight": 1
 ---

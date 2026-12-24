@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak konwertować pliki PDF do SVG za pomocą Aspose.PDF dla .NET. Ten kompleksowy przewodnik obejmuje konfigurację, kroki konwersji i wskazówki dotyczące optymalizacji."
-"title": "Konwertuj PDF do SVG za pomocą Aspose.PDF dla .NET&#58; Przewodnik krok po kroku"
+"title": "Konwertuj PDF do SVG za pomocą Aspose.PDF dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/conversion-export/aspose-pdf-net-pdf-to-svg-conversion/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách sử dụng Aspose.PDF .NET để kiểm tra trạng thái công việc in và thực hiện in an toàn với tính năng mạo danh. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Master Aspose.PDF .NET&#58; Kiểm tra trạng thái công việc in và sử dụng tính năng mạo danh để in an toàn"
+"title": "Master Aspose.PDF .NET: Kiểm tra trạng thái công việc in và sử dụng tính năng mạo danh để in an toàn"
 "url": "/vi/net/printing-rendering/aspose-pdf-net-check-print-job-status-impersonation/"
 "weight": 1
 ---

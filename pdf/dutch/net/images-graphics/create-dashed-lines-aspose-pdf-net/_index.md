@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u uw PDF-documenten kunt verbeteren door stippellijnen toe te voegen met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding voor een gepolijste, professionele uitstraling."
-"title": "Hoe u stippellijnen in PDF's maakt met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u stippellijnen in PDF's maakt met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/images-graphics/create-dashed-lines-aspose-pdf-net/"
 "weight": 1
 ---

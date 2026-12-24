@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET kullanarak PDF dosyalarındaki dijital imzaların nasıl doğrulanacağını öğrenin. Adım adım kılavuzumuzla belge bütünlüğünü ve özgünlüğünü sağlayın."
-"title": "Aspose.PDF .NET&#58;te Ustalaşma PDF Dosyalarındaki Dijital İmzalar Nasıl Doğrulanır"
+"title": "Aspose.PDF .NET:te Ustalaşma PDF Dosyalarındaki Dijital İmzalar Nasıl Doğrulanır"
 "url": "/tr/net/digital-signatures/aspose-pdf-net-verify-digital-signature/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách thêm chú thích văn bản tự do vào tài liệu PDF bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm thiết lập, ví dụ mã và ứng dụng thực tế."
-"title": "Cách thêm chú thích văn bản miễn phí vào PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách thêm chú thích văn bản miễn phí vào PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/forms-annotations/aspose-pdf-java-free-text-annotations/"
 "weight": 1
 ---

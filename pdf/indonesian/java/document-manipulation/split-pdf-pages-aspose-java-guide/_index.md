@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara membagi halaman PDF menjadi beberapa file individual dengan Aspose.PDF untuk Java. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Cara Membagi Halaman PDF Menggunakan Aspose.PDF untuk Java&#58; Panduan Lengkap"
+"title": "Cara Membagi Halaman PDF Menggunakan Aspose.PDF untuk Java: Panduan Lengkap"
 "url": "/id/java/document-manipulation/split-pdf-pages-aspose-java-guide/"
 "weight": 1
 ---

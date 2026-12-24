@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak erişilebilir, biçimlendirilmiş etiketli PDF belgeleri oluşturmayı öğrenin. Yapılandırılmış tablolar ve gelişmiş erişilebilirlikle uyumlu PDF'ler oluşturmada ustalaşın."
-"title": "Aspose.PDF .NET&#58; ile Erişilebilir PDF Oluşturmada Ustalaşma Biçimlendirilmiş Tablolarla Etiketli PDF'ler Oluşturma"
+"title": "Aspose.PDF .NET: ile Erişilebilir PDF Oluşturmada Ustalaşma Biçimlendirilmiş Tablolarla Etiketli PDF'ler Oluşturma"
 "url": "/tr/net/advanced-features/aspose-pdf-net-tagged-pdfs-styled-tables/"
 "weight": 1
 ---

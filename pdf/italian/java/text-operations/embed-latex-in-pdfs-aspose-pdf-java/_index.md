@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come integrare perfettamente notazioni matematiche complesse nei tuoi documenti PDF con Aspose.PDF per Java. Questa guida illustra l'installazione, l'incorporamento di script LaTeX e l'ottimizzazione delle prestazioni dei PDF."
-"title": "Come incorporare LaTeX nei PDF usando Aspose.PDF per Java&#58; una guida completa per sviluppatori"
+"title": "Come incorporare LaTeX nei PDF usando Aspose.PDF per Java: una guida completa per sviluppatori"
 "url": "/it/java/text-operations/embed-latex-in-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

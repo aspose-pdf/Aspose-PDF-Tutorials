@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak tworzyć i obracać tekst w dokumentach PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje inicjalizację, konfigurację tekstu i kreatywne układy za pomocą C#."
-"title": "Tworzenie i obracanie tekstu w plikach PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik dla programistów"
+"title": "Tworzenie i obracanie tekstu w plikach PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik dla programistów"
 "url": "/pl/net/text-operations/create-rotate-text-aspose-pdf-net/"
 "weight": 1
 ---

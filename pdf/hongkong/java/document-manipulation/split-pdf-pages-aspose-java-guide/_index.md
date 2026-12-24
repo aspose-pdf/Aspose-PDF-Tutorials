@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 將 PDF 頁面分割為單獨的檔案。本指南涵蓋設定、實施和實際應用。"
-"title": "如何使用 Aspose.PDF for Java 分割 PDF 頁面&#58;綜合指南"
+"title": "如何使用 Aspose.PDF for Java 分割 PDF 頁面:綜合指南"
 "url": "/zh-hant/java/document-manipulation/split-pdf-pages-aspose-java-guide/"
 "weight": 1
 ---

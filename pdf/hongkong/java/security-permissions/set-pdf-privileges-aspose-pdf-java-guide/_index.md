@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 設定 PDF 文件權限。本指南涵蓋設定權限、加密檔案以及安全文件共享的最佳實務。"
-"title": "如何使用 Aspose.PDF Java&#58; 設定 PDF 權限文件管理安全指南"
+"title": "如何使用 Aspose.PDF Java: 設定 PDF 權限文件管理安全指南"
 "url": "/zh-hant/java/security-permissions/set-pdf-privileges-aspose-pdf-java-guide/"
 "weight": 1
 ---

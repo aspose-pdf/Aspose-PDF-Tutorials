@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u PDF-pagina's kunt opsplitsen in afzonderlijke bestanden met Aspose.PDF voor Java. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Hoe u PDF-pagina's kunt splitsen met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "Hoe u PDF-pagina's kunt splitsen met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/document-manipulation/split-pdf-pages-aspose-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak zoptymalizować czcionki PDF za pomocą Aspose.PDF .NET, uprościć swoje dokumenty poprzez usuwanie nieużywanych czcionek i zastępowanie ich czcionkami Arial Bold."
-"title": "Optymalizacja czcionek PDF za pomocą Aspose.PDF .NET&#58; Kompletny przewodnik po operacjach tekstowych"
+"title": "Optymalizacja czcionek PDF za pomocą Aspose.PDF .NET: Kompletny przewodnik po operacjach tekstowych"
 "url": "/pl/net/text-operations/optimize-pdf-fonts-aspose-pdf-net-guide/"
 "weight": 1
 ---

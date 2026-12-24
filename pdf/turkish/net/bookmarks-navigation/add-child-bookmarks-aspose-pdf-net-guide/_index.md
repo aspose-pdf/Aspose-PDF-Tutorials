@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": ".NET için Aspose.PDF kullanarak PDF belgelerine alt yer imlerinin nasıl ekleneceğini öğrenin. Bu kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.PDF for .NET ile PDF'lere Çocuk Yer İşaretleri Ekleyin&#58; Tam Bir Kılavuz"
+"title": "Aspose.PDF for .NET ile PDF'lere Çocuk Yer İşaretleri Ekleyin: Tam Bir Kılavuz"
 "url": "/tr/net/bookmarks-navigation/add-child-bookmarks-aspose-pdf-net-guide/"
 "weight": 1
 ---

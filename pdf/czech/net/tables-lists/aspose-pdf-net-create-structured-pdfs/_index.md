@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Naučte se, jak vytvářet přístupné a strukturované dokumenty PDF pomocí Aspose.PDF pro .NET. Vylepšete přístupnost a SEO svých PDF souborů s touto komplexní příručkou pro vývojáře."
-"title": "Zvládání strukturovaných PDF souborů s Aspose.PDF pro .NET&#58; Průvodce vývojáře k přístupnosti a SEO"
+"title": "Zvládání strukturovaných PDF souborů s Aspose.PDF pro .NET: Průvodce vývojáře k přístupnosti a SEO"
 "url": "/cs/net/tables-lists/aspose-pdf-net-create-structured-pdfs/"
 "weight": 1
 ---

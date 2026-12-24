@@ -1,5 +1,5 @@
 ---
-title: "Efficient PDF Annotation Handling with Aspose.PDF .NET&#58; A Developer's Guide"
+title: "Efficient PDF Annotation Handling with Aspose.PDF .NET: A Developer's Guide"
 description: "Master handling PDF annotations using Aspose.PDF for .NET. Learn to load, access, and manipulate PDF annotations efficiently."
 date: "2025-04-10"
 weight: 1

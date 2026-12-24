@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 동적이고 수학적으로 풍부한 PDF 문서를 만드는 방법을 알아보세요. 이 가이드에서는 설정부터 LaTeX 스크립트 삽입까지 모든 것을 다룹니다."
-"title": "Aspose.PDF for Java를 사용하여 LaTeX 기반 PDF 생성하기&#58; 종합 가이드"
+"title": "Aspose.PDF for Java를 사용하여 LaTeX 기반 PDF 생성하기: 종합 가이드"
 "url": "/ko/java/document-creation/generate-latex-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

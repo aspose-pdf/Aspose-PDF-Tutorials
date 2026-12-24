@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách xác thực sự tuân thủ PDF/A-1a bằng Aspose.PDF cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước, ví dụ về mã và mẹo tích hợp."
-"title": "Cách xác thực PDF/A-1a với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách xác thực PDF/A-1a với Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/pdfa-compliance/validate-pdf-a-1a-aspose-pdf-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Apprenez à créer des brochures PDF professionnelles avec Aspose.PDF pour .NET. Ce tutoriel couvre la configuration, la mise en œuvre et les applications pratiques."
-"title": "Créer des brochures PDF avec Aspose.PDF pour .NET &#58; un guide étape par étape"
+"title": "Créer des brochures PDF avec Aspose.PDF pour .NET: un guide étape par étape"
 "url": "/fr/net/document-creation/aspose-pdf-net-create-booklets-tutorial/"
 "weight": 1
 ---

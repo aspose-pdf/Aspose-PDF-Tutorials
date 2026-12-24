@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 為 PDF 新增漸層陰影文字。遵循本指南可以增強文件的美觀性和可讀性。"
-"title": "在 Aspose.PDF for .NET 中加入漸層陰影的文字&#58;逐步指南"
+"title": "在 Aspose.PDF for .NET 中加入漸層陰影的文字:逐步指南"
 "url": "/zh-hant/net/images-graphics/add-text-gradient-shading-aspose-pdf-net/"
 "weight": 1
 ---

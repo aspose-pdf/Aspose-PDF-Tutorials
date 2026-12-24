@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a convertir fácilmente archivos MHT a PDF con Aspose.PDF para .NET. Esta guía explica la configuración, los pasos de conversión y las prácticas recomendadas."
-"title": "Cómo convertir archivos MHT a PDF con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Cómo convertir archivos MHT a PDF con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/"
 "weight": 1
 ---

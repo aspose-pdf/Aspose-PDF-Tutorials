@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 展平 PDF 中的註解。本指南提供了逐步說明和最佳實踐，以確保乾淨、專業的文件分發。"
-"title": "使用 Aspose.PDF for .NET&#58; 扁平化 PDF 註解綜合指南"
+"title": "使用 Aspose.PDF for .NET: 扁平化 PDF 註解綜合指南"
 "url": "/zh-hant/net/forms-annotations/aspose-pdf-net-flatten-annotations/"
 "weight": 1
 ---

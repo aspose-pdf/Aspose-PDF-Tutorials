@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengekstrak tanda air dari berkas PDF dengan mudah menggunakan Aspose.PDF untuk .NET. Panduan langkah demi langkah ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Cara Mengekstrak Tanda Air dari PDF Menggunakan Aspose.PDF .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengekstrak Tanda Air dari PDF Menggunakan Aspose.PDF .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/watermarks-backgrounds/extract-pdf-watermarks-aspose-pdf-net/"
 "weight": 1
 ---

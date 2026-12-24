@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak tworzyć profesjonalne dokumenty PDF z tabelami w Javie przy użyciu Aspose.PDF. Ten przewodnik obejmuje konfigurację, konfigurację i implementację."
-"title": "Tworzenie plików PDF z tabelami w języku Java przy użyciu Aspose.PDF&#58; Kompleksowy przewodnik"
+"title": "Tworzenie plików PDF z tabelami w języku Java przy użyciu Aspose.PDF: Kompleksowy przewodnik"
 "url": "/pl/java/tables-lists/create-pdfs-tables-aspose-pdf-java/"
 "weight": 1
 ---

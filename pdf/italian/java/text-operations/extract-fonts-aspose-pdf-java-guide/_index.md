@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come estrarre in modo efficiente i font da un PDF utilizzando Aspose.PDF per Java. Garantisci la coerenza dei font e l'analisi del design con questa guida passo passo."
-"title": "Estrarre i font dai PDF utilizzando Aspose.PDF Java&#58; una guida completa"
+"title": "Estrarre i font dai PDF utilizzando Aspose.PDF Java: una guida completa"
 "url": "/it/java/text-operations/extract-fonts-aspose-pdf-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Làm chủ việc thêm và trích xuất các trường biểu mẫu PDF bằng Aspose.PDF cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước với các ví dụ về mã, các phương pháp hay nhất và mẹo về hiệu suất."
-"title": "Cách Thêm và Trích xuất Trường Biểu mẫu PDF Sử dụng Aspose.PDF cho .NET&#58; Hướng dẫn Toàn diện"
+"title": "Cách Thêm và Trích xuất Trường Biểu mẫu PDF Sử dụng Aspose.PDF cho .NET: Hướng dẫn Toàn diện"
 "url": "/vi/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/"
 "weight": 1
 ---

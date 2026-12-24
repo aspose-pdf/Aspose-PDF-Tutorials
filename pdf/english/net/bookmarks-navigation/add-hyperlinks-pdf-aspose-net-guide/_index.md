@@ -1,5 +1,5 @@
 ---
-title: "How to Add Hyperlinks in PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "How to Add Hyperlinks in PDFs Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to add hyperlink annotations and free text hyperlinks in PDFs using Aspose.PDF for .NET. Enhance your documents with clickable links."
 date: "2025-04-11"
 weight: 1

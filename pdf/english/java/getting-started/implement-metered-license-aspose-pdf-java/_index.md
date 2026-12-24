@@ -1,5 +1,5 @@
 ---
-title: "Implement Metered Licensing in Aspose.PDF for Java&#58; Step-by-Step Guide"
+title: "Implement Metered Licensing in Aspose.PDF for Java: Step-by-Step Guide"
 description: "Learn how to implement a metered license using Aspose.PDF for Java. This guide covers setup, configuration, and troubleshooting to optimize your Java applications."
 date: "2025-04-14"
 weight: 1

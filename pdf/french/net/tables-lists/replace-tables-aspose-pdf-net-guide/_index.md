@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Apprenez à remplacer des tableaux dans vos documents PDF avec Aspose.PDF pour .NET grâce à ce guide étape par étape. Simplifiez efficacement vos tâches d'édition de documents."
-"title": "Remplacer les tableaux dans les PDF avec Aspose.PDF .NET&#58; Un guide complet"
+"title": "Remplacer les tableaux dans les PDF avec Aspose.PDF .NET: Un guide complet"
 "url": "/fr/net/tables-lists/replace-tables-aspose-pdf-net-guide/"
 "weight": 1
 ---

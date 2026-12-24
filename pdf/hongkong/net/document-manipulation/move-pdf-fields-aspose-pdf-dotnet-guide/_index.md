@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 輕鬆移動和重新定位 PDF 表單欄位。本指南涵蓋設定、逐步說明和故障排除提示。"
-"title": "使用 Aspose.PDF&#58; 在 .NET 中移動 PDF 表單欄位逐步指南"
+"title": "使用 Aspose.PDF: 在 .NET 中移動 PDF 表單欄位逐步指南"
 "url": "/zh-hant/net/document-manipulation/move-pdf-fields-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

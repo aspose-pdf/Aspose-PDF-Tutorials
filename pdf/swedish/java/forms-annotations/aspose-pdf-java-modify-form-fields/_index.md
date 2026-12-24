@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Lär dig hur du effektivt modifierar PDF-formulärfält med Aspose.PDF för Java. Den här guiden behandlar installation, kodexempel och praktiska tillämpningar."
-"title": "Ändra PDF-formulärfält i Java med hjälp av Aspose.PDF &#55; En omfattande guide"
+"title": "Ändra PDF-formulärfält i Java med hjälp av Aspose.PDF: En omfattande guide"
 "url": "/sv/java/forms-annotations/aspose-pdf-java-modify-form-fields/"
 "weight": 1
 ---

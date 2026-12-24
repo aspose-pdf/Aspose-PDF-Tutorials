@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET ile N-Up yöntemini kullanarak PDF sayfalarını etkili bir şekilde nasıl birleştireceğinizi öğrenin. Bu kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.PDF for .NET&#58; N-Up Yöntemi Kılavuzunu Kullanarak PDF Sayfalarını Verimli Şekilde Birleştirin"
+"title": "Aspose.PDF for .NET: N-Up Yöntemi Kılavuzunu Kullanarak PDF Sayfalarını Verimli Şekilde Birleştirin"
 "url": "/tr/net/document-manipulation/combine-pdf-pages-aspose-net-nup-method/"
 "weight": 1
 ---

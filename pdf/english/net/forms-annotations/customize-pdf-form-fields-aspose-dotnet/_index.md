@@ -1,5 +1,5 @@
 ---
-title: "How to Customize PDF Form Fields with Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "How to Customize PDF Form Fields with Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to enhance your PDF forms using Aspose.PDF for .NET by customizing form field appearances and fonts. Follow our guide to create professional documents."
 date: "2025-04-12"
 weight: 1

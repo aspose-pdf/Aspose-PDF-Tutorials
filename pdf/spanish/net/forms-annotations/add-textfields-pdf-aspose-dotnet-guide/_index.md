@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aprenda a agregar dinámicamente campos de texto a formularios PDF existentes utilizando Aspose.PDF para .NET, mejorando la gestión de sus documentos con facilidad y precisión."
-"title": "Cómo agregar campos de texto a formularios PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo agregar campos de texto a formularios PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/forms-annotations/add-textfields-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-"description": "Converti i PDF in immagini SVG utilizzando Aspose.PDF per Java&#58; guida dettagliata per una conversione senza problemi da PDF a SVG con Aspose.PDF per Java."
+"description": "Converti i PDF in immagini SVG utilizzando Aspose.PDF per Java: guida dettagliata per una conversione senza problemi da PDF a SVG con Aspose.PDF per Java."
 "linktitle": "Convertire i PDF in immagini SVG"
 "second_title": "API di elaborazione PDF Java Aspose.PDF"
 "title": "Convertire i PDF in immagini SVG"

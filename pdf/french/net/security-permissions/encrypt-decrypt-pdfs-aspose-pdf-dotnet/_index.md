@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Apprenez à chiffrer et déchiffrer des documents PDF avec Aspose.PDF pour .NET. Améliorez la sécurité de vos documents grâce au chiffrement RC4x128."
-"title": "Crypter et décrypter des PDF avec Aspose.PDF pour .NET &#58; sécurisez facilement vos documents"
+"title": "Crypter et décrypter des PDF avec Aspose.PDF pour .NET: sécurisez facilement vos documents"
 "url": "/fr/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách truy cập và sửa đổi các thuộc tính PDF bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm siêu dữ liệu tài liệu, cài đặt cửa sổ, thứ tự đọc và nhiều hơn nữa."
-"title": "Cách truy cập và sửa đổi thuộc tính PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách truy cập và sửa đổi thuộc tính PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/metadata-document-info/aspose-pdf-java-access-modify-properties/"
 "weight": 1
 ---

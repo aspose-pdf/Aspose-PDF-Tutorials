@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u geavanceerde regex-zoekopdrachten uitvoert in PDF-documenten met Aspose.PDF voor .NET. Hierbij komen exacte overeenkomsten, hoofdlettergevoeligheid en hyperlinkextractie aan bod."
-"title": "Geavanceerde Regex-zoekopdrachten in PDF's met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "Geavanceerde Regex-zoekopdrachten in PDF's met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/text-operations/aspose-pdf-net-advanced-regex-searches/"
 "weight": 1
 ---

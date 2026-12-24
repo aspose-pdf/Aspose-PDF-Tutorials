@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 輕鬆設定和列印 PDF 文件。本指南涵蓋設定您的環境、建立 PdfViewer 物件以及無需人工幹預的列印。"
-"title": "如何使用 Aspose.PDF for Java&#58; 設定和列印 PDF完整指南"
+"title": "如何使用 Aspose.PDF for Java: 設定和列印 PDF完整指南"
 "url": "/zh-hant/java/printing-rendering/configure-print-pdf-aspose-java/"
 "weight": 1
 ---

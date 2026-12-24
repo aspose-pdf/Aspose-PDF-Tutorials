@@ -1,5 +1,5 @@
 ---
-title: "Enhance PDF Interactivity&#58; Add JavaScript Links Using Aspose.PDF for .NET in C#"
+title: "Enhance PDF Interactivity: Add JavaScript Links Using Aspose.PDF for .NET in C#"
 description: "Learn how to add interactive JavaScript links to PDFs using Aspose.PDF for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-04-12"
 weight: 1

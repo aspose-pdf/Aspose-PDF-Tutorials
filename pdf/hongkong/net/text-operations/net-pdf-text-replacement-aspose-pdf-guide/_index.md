@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "了解如何使用 Aspose.PDF for .NET 有效地替換 PDF 檔案中的文字。使用本綜合指南簡化您的文件工作流程。"
-"title": "使用 Aspose.PDF&#58; 在 .NET 中高效率地取代 PDF 文字逐步指南"
+"title": "使用 Aspose.PDF: 在 .NET 中高效率地取代 PDF 文字逐步指南"
 "url": "/zh-hant/net/text-operations/net-pdf-text-replacement-aspose-pdf-guide/"
 "weight": 1
 ---

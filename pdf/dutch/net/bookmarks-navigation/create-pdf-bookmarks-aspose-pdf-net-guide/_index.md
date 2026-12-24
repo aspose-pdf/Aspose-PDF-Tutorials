@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u eenvoudig bladwijzers in PDF's kunt maken en beheren met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding voor verbeterde documentnavigatie."
-"title": "PDF-bladwijzers maken met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "PDF-bladwijzers maken met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/bookmarks-navigation/create-pdf-bookmarks-aspose-pdf-net-guide/"
 "weight": 1
 ---

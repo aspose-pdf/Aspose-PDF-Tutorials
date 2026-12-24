@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u veldwaarden uit PDF's kunt extraheren met Aspose.PDF voor .NET in C#. Deze handleiding behandelt de installatie, implementatie en aanbevolen procedures."
-"title": "PDF-veldwaarden extraheren met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "PDF-veldwaarden extraheren met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/"
 "weight": 1
 ---

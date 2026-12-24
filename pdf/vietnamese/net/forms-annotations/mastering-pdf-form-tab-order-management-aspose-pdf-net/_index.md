@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách quản lý và tối ưu hóa thứ tự tab biểu mẫu PDF bằng Aspose.PDF cho .NET. Hợp lý hóa quy trình làm việc tài liệu của bạn với hướng dẫn từng bước của chúng tôi."
-"title": "Tối ưu hóa thứ tự tab biểu mẫu PDF với Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Tối ưu hóa thứ tự tab biểu mẫu PDF với Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/forms-annotations/mastering-pdf-form-tab-order-management-aspose-pdf-net/"
 "weight": 1
 ---

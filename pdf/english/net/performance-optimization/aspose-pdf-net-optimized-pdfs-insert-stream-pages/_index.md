@@ -1,5 +1,5 @@
 ---
-title: "Efficient PDF Management in .NET using Aspose.PDF&#58; Insert and Stream Pages"
+title: "Efficient PDF Management in .NET using Aspose.PDF: Insert and Stream Pages"
 description: "Learn how to optimize PDF management in .NET with Aspose.PDF. This guide covers inserting pages, stream handling, and performance optimization techniques for seamless document manipulation."
 date: "2025-04-12"
 weight: 1

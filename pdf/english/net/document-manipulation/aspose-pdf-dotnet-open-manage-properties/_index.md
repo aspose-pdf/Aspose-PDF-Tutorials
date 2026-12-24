@@ -1,5 +1,5 @@
 ---
-title: "Master PDF Management&#58; Open and Manage Document Properties with Aspose.PDF for .NET"
+title: "Master PDF Management: Open and Manage Document Properties with Aspose.PDF for .NET"
 description: "Learn to open, retrieve, and display PDF document properties using Aspose.PDF for .NET. Enhance your PDF viewing experience across applications."
 date: "2025-04-11"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a añadir sellos y configurar las propiedades de documentos en archivos PDF con Aspose.PDF para .NET. Esta guía abarca la instalación, la configuración y las aplicaciones prácticas."
-"title": "Agregar sellos y configurar propiedades de PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Agregar sellos y configurar propiedades de PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/watermarks-backgrounds/add-stamp-configure-properties-aspose-pdf-net/"
 "weight": 1
 ---

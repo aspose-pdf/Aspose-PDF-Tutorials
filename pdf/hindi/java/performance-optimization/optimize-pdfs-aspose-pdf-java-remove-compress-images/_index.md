@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java के लिए Aspose.PDF का उपयोग करके PDF फ़ाइलों को ऑप्टिमाइज़ करना सीखें। प्रदर्शन को बेहतर बनाने के लिए अनावश्यक ऑब्जेक्ट्स को हटाएँ और छवियों को संपीड़ित करें।"
-"title": "Aspose.PDF जावा ट्यूटोरियल&#58; ऑब्जेक्ट्स को हटाकर और छवियों को संपीड़ित करके PDF को अनुकूलित करें"
+"title": "Aspose.PDF जावा ट्यूटोरियल: ऑब्जेक्ट्स को हटाकर और छवियों को संपीड़ित करके PDF को अनुकूलित करें"
 "url": "/hi/java/performance-optimization/optimize-pdfs-aspose-pdf-java-remove-compress-images/"
 "weight": 1
 ---

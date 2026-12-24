@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 新增頁碼，並逐步指導如何實現 FloatingBox 功能。增強您的文件導航和專業性。"
-"title": "Aspose.PDF .NET&#58;使用 FloatingBox 為 PDF 新增頁碼"
+"title": "Aspose.PDF .NET:使用 FloatingBox 為 PDF 新增頁碼"
 "url": "/zh-hant/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 透過表格中的雙邊框增強 PDF 文件。遵循本綜合指南可以提高可讀性和專業性。"
-"title": "使用 Aspose.PDF for .NET 在 PDF 表格中實作雙邊框&#58;完整指南"
+"title": "使用 Aspose.PDF for .NET 在 PDF 表格中實作雙邊框:完整指南"
 "url": "/zh-hant/net/tables-lists/double-borders-pdfs-aspose-pdf-dot-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "透過本逐步教學學習如何使用 Aspose.PDF for .NET 從 PDF 文件的每一頁有效地提取文字。"
-"title": "使用 Aspose.PDF for .NET 從每個頁面擷取文字&#58;綜合指南"
+"title": "使用 Aspose.PDF for .NET 從每個頁面擷取文字:綜合指南"
 "url": "/zh-hant/net/text-operations/aspose-pdf-net-extract-text-by-page/"
 "weight": 1
 ---

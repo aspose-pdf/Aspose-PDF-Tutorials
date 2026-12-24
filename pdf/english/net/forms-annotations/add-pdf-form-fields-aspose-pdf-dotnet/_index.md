@@ -1,5 +1,5 @@
 ---
-title: "Add Form Fields to PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Add Form Fields to PDFs Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to add text, checkbox, combo box, list box, and multi-line fields to PDFs using Aspose.PDF for .NET. This guide covers setup, code examples, and integration tips."
 date: "2025-04-12"
 weight: 1

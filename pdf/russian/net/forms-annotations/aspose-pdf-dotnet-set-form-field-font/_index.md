@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Узнайте, как настраивать шрифты в полях форм PDF с помощью Aspose.PDF для .NET, из этого подробного руководства."
-"title": "Мастер Aspose.PDF .NET&#58; Легко устанавливайте шрифт для полей форм PDF"
+"title": "Мастер Aspose.PDF .NET: Легко устанавливайте шрифт для полей форм PDF"
 "url": "/ru/net/forms-annotations/aspose-pdf-dotnet-set-form-field-font/"
 "weight": 1
 ---

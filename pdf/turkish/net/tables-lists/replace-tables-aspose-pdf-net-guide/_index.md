@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Bu adım adım kılavuzla Aspose.PDF for .NET kullanarak PDF belgelerindeki tabloları nasıl değiştireceğinizi öğrenin. Belge düzenleme görevlerinizi verimli bir şekilde kolaylaştırın."
-"title": "PDF'lerdeki Tabloları Aspose.PDF .NET&#58; ile Değiştirin Kapsamlı Bir Kılavuz"
+"title": "PDF'lerdeki Tabloları Aspose.PDF .NET: ile Değiştirin Kapsamlı Bir Kılavuz"
 "url": "/tr/net/tables-lists/replace-tables-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF/A-1a 준수 여부를 확인하는 방법을 알아보세요. 이 가이드에서는 단계별 지침, 코드 예제 및 통합 팁을 제공합니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF/A-1a를 검증하는 방법&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF/A-1a를 검증하는 방법: 종합 가이드"
 "url": "/ko/net/pdfa-compliance/validate-pdf-a-1a-aspose-pdf-dotnet/"
 "weight": 1
 ---

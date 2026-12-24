@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Узнайте, как без усилий извлекать вложения из PDF-файлов с помощью Aspose.PDF для .NET. Это всеобъемлющее руководство охватывает настройку, реализацию кода и практические приложения."
-"title": "Как извлечь PDF-вложения с помощью Aspose.PDF для .NET&#58; Пошаговое руководство"
+"title": "Как извлечь PDF-вложения с помощью Aspose.PDF для .NET: Пошаговое руководство"
 "url": "/ru/net/attachments-embedded-files/extract-pdf-attachments-aspose-pdf-dotnet/"
 "weight": 1
 ---

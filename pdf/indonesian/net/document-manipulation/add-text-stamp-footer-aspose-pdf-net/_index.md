@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menambahkan cap teks pada setiap halaman dokumen PDF Anda menggunakan Aspose.PDF untuk .NET dengan panduan langkah demi langkah kami. Sederhanakan pemrosesan dokumen secara efisien."
-"title": "Cara Menambahkan Cap Teks di Bagian Bawah PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menambahkan Cap Teks di Bagian Bawah PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengganti gambar dalam dokumen PDF secara efisien menggunakan Aspose.PDF untuk .NET. Sederhanakan pembaruan dokumen Anda dengan panduan pengembang yang komprehensif ini."
-"title": "Cara Mengganti Gambar dalam PDF Menggunakan Aspose.PDF .NET&#58; Panduan Pengembang"
+"title": "Cara Mengganti Gambar dalam PDF Menggunakan Aspose.PDF .NET: Panduan Pengembang"
 "url": "/id/net/images-graphics/replace-images-pdf-aspose-net-guide/"
 "weight": 1
 ---

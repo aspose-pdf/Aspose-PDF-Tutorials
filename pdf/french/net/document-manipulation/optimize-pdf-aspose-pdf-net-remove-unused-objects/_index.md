@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Découvrez comment optimiser les PDF en supprimant les objets inutilisés avec Aspose.PDF pour .NET, améliorant ainsi la taille et les performances des fichiers."
-"title": "Optimisation PDF efficace &#58; suppression des objets inutilisés avec Aspose.PDF pour .NET"
+"title": "Optimisation PDF efficace: suppression des objets inutilisés avec Aspose.PDF pour .NET"
 "url": "/fr/net/document-manipulation/optimize-pdf-aspose-pdf-net-remove-unused-objects/"
 "weight": 1
 ---

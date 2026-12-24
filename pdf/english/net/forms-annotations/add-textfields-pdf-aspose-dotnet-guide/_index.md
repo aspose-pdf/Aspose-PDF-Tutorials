@@ -1,5 +1,5 @@
 ---
-title: "Add TextFields to PDF Forms Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Add TextFields to PDF Forms Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to dynamically add text fields to existing PDF forms using Aspose.PDF for .NET, enhancing your document management with ease and precision."
 date: "2025-04-13"
 weight: 1

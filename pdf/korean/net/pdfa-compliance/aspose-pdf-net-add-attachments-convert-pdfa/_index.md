@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF Net에 대한 코드 튜토리얼"
-"title": "Aspose.PDF .NET&#58; 첨부 파일 추가 및 PDF/A로 변환"
+"title": "Aspose.PDF .NET: 첨부 파일 추가 및 PDF/A로 변환"
 "url": "/ko/net/pdfa-compliance/aspose-pdf-net-add-attachments-convert-pdfa/"
 "weight": 1
 ---

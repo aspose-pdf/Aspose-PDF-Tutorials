@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 파일을 연결하고, 접근성을 위해 논리적 구조를 유지하는 방법을 알아보세요. 이 가이드에서는 스트림 연결, 성능 최적화 및 실제 적용 사례를 다룹니다."
-"title": ".NET용 Aspose.PDF를 사용하여 PDF 파일을 병합하는 방법&#58; 스트림 연결 및 논리 구조 보존"
+"title": ".NET용 Aspose.PDF를 사용하여 PDF 파일을 병합하는 방법: 스트림 연결 및 논리 구조 보존"
 "url": "/ko/net/document-manipulation/merge-pdf-aspose-net-streams-structure/"
 "weight": 1
 ---

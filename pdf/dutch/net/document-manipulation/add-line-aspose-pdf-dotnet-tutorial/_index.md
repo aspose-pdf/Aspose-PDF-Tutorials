@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u lijnobjecten toevoegt aan PDF's met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "Een lijnobject toevoegen aan een PDF met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Een lijnobject toevoegen aan een PDF met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/"
 "weight": 1
 ---

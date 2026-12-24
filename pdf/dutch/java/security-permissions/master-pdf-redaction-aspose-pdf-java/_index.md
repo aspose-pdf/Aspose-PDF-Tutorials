@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u gevoelige informatie in pdf's kunt redigeren met Aspose.PDF voor Java. Deze handleiding beschrijft gedetailleerde stappen, best practices en prestatietips."
-"title": "Beheers PDF-redactie met Aspose.PDF in Java&#58; een uitgebreide handleiding voor beveiliging en machtigingen"
+"title": "Beheers PDF-redactie met Aspose.PDF in Java: een uitgebreide handleiding voor beveiliging en machtigingen"
 "url": "/nl/java/security-permissions/master-pdf-redaction-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thêm và tùy chỉnh các tiêu đề khác nhau trên mỗi trang của tài liệu PDF bằng Aspose.PDF cho .NET với hướng dẫn C# chi tiết này."
-"title": "Cách Thêm Các Tiêu Đề Khác Nhau Trong PDF Sử Dụng Aspose.PDF Cho .NET&#58; Hướng Dẫn Từng Bước"
+"title": "Cách Thêm Các Tiêu Đề Khác Nhau Trong PDF Sử Dụng Aspose.PDF Cho .NET: Hướng Dẫn Từng Bước"
 "url": "/vi/net/document-manipulation/add-different-headers-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF에 기본 글꼴을 설정하는 방법을 알아보세요. 문서 전체에서 일관성을 손쉽게 유지할 수 있습니다."
-"title": "PDF 글꼴 관리 마스터하기&#58; Aspose.PDF for .NET을 사용하여 문서의 기본 글꼴 설정"
+"title": "PDF 글꼴 관리 마스터하기: Aspose.PDF for .NET을 사용하여 문서의 기본 글꼴 설정"
 "url": "/ko/net/text-operations/master-pdf-font-management-aspose-pdf-net/"
 "weight": 1
 ---

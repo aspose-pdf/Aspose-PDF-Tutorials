@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thêm và định dạng văn bản trong PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, định dạng, siêu liên kết và ứng dụng thực tế."
-"title": "Làm chủ thao tác văn bản PDF với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ thao tác văn bản PDF với Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/text-operations/mastering-pdf-text-manipulation-aspose-dotnet/"
 "weight": 1
 ---

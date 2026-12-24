@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Lernen Sie, Metadaten zu extrahieren und die Verschlüsselung in PDFs mit Aspose.PDF für Java zu validieren. Perfektionieren Sie Ihre Dokumentenverwaltung mit diesem umfassenden Leitfaden."
-"title": "PDF-Manipulation meistern&#58; Metadaten extrahieren und Verschlüsselung validieren mit Aspose.PDF für Java"
+"title": "PDF-Manipulation meistern: Metadaten extrahieren und Verschlüsselung validieren mit Aspose.PDF für Java"
 "url": "/de/java/security-permissions/pdf-manipulation-metadata-encryption-validation-aspose-pdf-java/"
 "weight": 1
 ---

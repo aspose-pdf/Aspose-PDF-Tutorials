@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Lär dig hur du effektivt extraherar teckensnitt från en PDF med Aspose.PDF för Java. Säkerställ teckensnittskonsekvens och designanalys med den här steg-för-steg-guiden."
-"title": "Extrahera teckensnitt från PDF med Aspose.PDF Java &#50; En omfattande guide"
+"title": "Extrahera teckensnitt från PDF med Aspose.PDF Java: En omfattande guide"
 "url": "/sv/java/text-operations/extract-fonts-aspose-pdf-java-guide/"
 "weight": 1
 ---

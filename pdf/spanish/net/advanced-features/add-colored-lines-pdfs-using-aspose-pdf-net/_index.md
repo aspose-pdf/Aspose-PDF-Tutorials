@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a mejorar sus documentos PDF añadiendo capas de líneas de color con Aspose.PDF para .NET. Esta guía ofrece instrucciones paso a paso y aplicaciones prácticas."
-"title": "Cómo agregar capas de líneas de colores a archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo agregar capas de líneas de colores a archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/"
 "weight": 1
 ---

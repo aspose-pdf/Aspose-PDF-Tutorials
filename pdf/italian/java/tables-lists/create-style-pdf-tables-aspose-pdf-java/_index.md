@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come creare e formattare tabelle PDF dall'aspetto professionale con Aspose.PDF per Java. Questa guida illustra la configurazione, la formattazione delle tabelle e il salvataggio del documento."
-"title": "Come creare e formattare tabelle PDF utilizzando Aspose.PDF per Java&#58; una guida passo passo"
+"title": "Come creare e formattare tabelle PDF utilizzando Aspose.PDF per Java: una guida passo passo"
 "url": "/it/java/tables-lists/create-style-pdf-tables-aspose-pdf-java/"
 "weight": 1
 ---

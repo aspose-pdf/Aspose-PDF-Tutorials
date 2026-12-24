@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come aggiornare programmaticamente i link nei file PDF utilizzando Aspose.PDF per .NET. Automatizza gli aggiornamenti dei link in modo efficiente con questa guida passo passo."
-"title": "Come aggiornare i collegamenti nei file PDF utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Come aggiornare i collegamenti nei file PDF utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/document-manipulation/update-links-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

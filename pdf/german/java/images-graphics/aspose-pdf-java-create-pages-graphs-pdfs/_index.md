@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Erfahren Sie, wie Sie mit Aspose.PDF für Java dynamische PDF-Seiten erstellen und Diagramme einbetten. Ideal für Berichterstellung, Datenvisualisierung und mehr."
-"title": "Aspose.PDF Java&#58; So erstellen Sie programmgesteuert PDF-Seiten und Diagramme"
+"title": "Aspose.PDF Java: So erstellen Sie programmgesteuert PDF-Seiten und Diagramme"
 "url": "/de/java/images-graphics/aspose-pdf-java-create-pages-graphs-pdfs/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách tạo, định dạng và quản lý bảng trong tài liệu PDF bằng Aspose.PDF cho Java. Nắm vững kỹ năng thiết yếu này để tự động hóa tài liệu với hướng dẫn từng bước."
-"title": "Tạo và định dạng bảng trong PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Tạo và định dạng bảng trong PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/tables-lists/aspose-pdf-java-create-style-tables/"
 "weight": 1
 ---

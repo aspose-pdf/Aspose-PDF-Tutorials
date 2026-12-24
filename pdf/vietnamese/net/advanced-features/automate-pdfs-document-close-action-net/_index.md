@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách tự động hóa quy trình làm việc PDF bằng Aspose.PDF cho .NET bằng cách thêm các hành động đóng tài liệu tương tác. Tăng cường sự tham gia của người dùng và hợp lý hóa quy trình."
-"title": "Tự động hóa PDF trong .NET&#58; Triển khai Hành động Đóng Tài liệu với Aspose.PDF"
+"title": "Tự động hóa PDF trong .NET: Triển khai Hành động Đóng Tài liệu với Aspose.PDF"
 "url": "/vi/net/advanced-features/automate-pdfs-document-close-action-net/"
 "weight": 1
 ---

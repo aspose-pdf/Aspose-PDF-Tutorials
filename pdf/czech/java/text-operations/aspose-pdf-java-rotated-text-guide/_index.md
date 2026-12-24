@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Naučte se, jak vytvářet a upravovat rotované textové fragmenty pomocí Aspose.PDF pro Javu. Vylepšete své návrhy PDF pomocí tohoto komplexního průvodce."
-"title": "Průvodce Aspose.PDF v Javě&#58; Zvládnutí otočeného textu v PDF pro vylepšený návrh dokumentů"
+"title": "Průvodce Aspose.PDF v Javě: Zvládnutí otočeného textu v PDF pro vylepšený návrh dokumentů"
 "url": "/cs/java/text-operations/aspose-pdf-java-rotated-text-guide/"
 "weight": 1
 ---

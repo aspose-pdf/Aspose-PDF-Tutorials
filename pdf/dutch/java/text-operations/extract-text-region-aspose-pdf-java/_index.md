@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u tekst uit specifieke delen van een PDF kunt extraheren met Aspose.PDF voor Java. Volg deze stapsgewijze handleiding om uw documentverwerking te verbeteren."
-"title": "Tekst uit een PDF-regio extraheren met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "Tekst uit een PDF-regio extraheren met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/text-operations/extract-text-region-aspose-pdf-java/"
 "weight": 1
 ---

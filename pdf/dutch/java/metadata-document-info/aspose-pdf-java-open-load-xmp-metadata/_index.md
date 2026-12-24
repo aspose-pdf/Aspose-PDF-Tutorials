@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe je Aspose.PDF voor Java gebruikt om PDF-documenten te openen en te laden met toegang tot XMP-metadata. Beheers documentmanipulatie met onze uitgebreide gids."
-"title": "Aspose.PDF Java Tutorial&#58; PDF's openen, laden en effectief toegang krijgen tot XMP-metagegevens"
+"title": "Aspose.PDF Java Tutorial: PDF's openen, laden en effectief toegang krijgen tot XMP-metagegevens"
 "url": "/nl/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/"
 "weight": 1
 ---

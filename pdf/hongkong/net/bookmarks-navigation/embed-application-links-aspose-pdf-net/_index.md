@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 在 PDF 中嵌入應用程式鏈接，增強使用者互動和文件可用性。"
-"title": "使用 Aspose.PDF for .NET 在 PDF 中嵌入應用程式連結&#58;綜合指南"
+"title": "使用 Aspose.PDF for .NET 在 PDF 中嵌入應用程式連結:綜合指南"
 "url": "/zh-hant/net/bookmarks-navigation/embed-application-links-aspose-pdf-net/"
 "weight": 1
 ---

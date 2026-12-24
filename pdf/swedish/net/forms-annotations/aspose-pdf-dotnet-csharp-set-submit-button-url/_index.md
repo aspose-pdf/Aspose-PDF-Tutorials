@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
-"description": "Lär dig hur du automatiserar formulärinlämningar från en PDF med Aspose.PDF .NET med C#. Förbättra dina dokumentarbetsflöden genom att effektivt konfigurera URL&#58;er för inlämningsknappar."
-"title": "Så här ställer du in URL&#58;er för PDF-knappar för att skicka filer med Aspose.PDF .NET i C#"
+"description": "Lär dig hur du automatiserar formulärinlämningar från en PDF med Aspose.PDF .NET med C#. Förbättra dina dokumentarbetsflöden genom att effektivt konfigurera URL:er för inlämningsknappar."
+"title": "Så här ställer du in URL:er för PDF-knappar för att skicka filer med Aspose.PDF .NET i C#"
 "url": "/sv/net/forms-annotations/aspose-pdf-dotnet-csharp-set-submit-button-url/"
 "weight": 1
 ---

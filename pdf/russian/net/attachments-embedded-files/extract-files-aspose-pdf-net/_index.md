@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Узнайте, как эффективно извлекать встроенные файлы из портфолио PDF с помощью Aspose.PDF для .NET, оптимизируя рабочий процесс и экономя время."
-"title": "Извлечение файлов из PDF-портфолио с помощью Aspose.PDF для .NET&#58; Полное руководство"
+"title": "Извлечение файлов из PDF-портфолио с помощью Aspose.PDF для .NET: Полное руководство"
 "url": "/ru/net/attachments-embedded-files/extract-files-aspose-pdf-net/"
 "weight": 1
 ---

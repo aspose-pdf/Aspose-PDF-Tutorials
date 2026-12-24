@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách chuyển các tập lệnh LaTeX phức tạp thành tài liệu PDF bằng Aspose.PDF cho .NET, bao gồm các mẹo thiết lập, triển khai và tối ưu hóa."
-"title": "Kết xuất LaTeX trong PDF với Aspose.PDF .NET&#58; Hướng dẫn từng bước"
+"title": "Kết xuất LaTeX trong PDF với Aspose.PDF .NET: Hướng dẫn từng bước"
 "url": "/vi/net/images-graphics/render-latex-aspose-pdf-net-guide/"
 "weight": 1
 ---

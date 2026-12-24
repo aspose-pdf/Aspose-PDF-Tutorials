@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come creare tabelle PDF accattivanti e stilizzate utilizzando Aspose.PDF per .NET. Questa guida copre tutto, dalla configurazione alla personalizzazione."
-"title": "Crea e personalizza tabelle PDF con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Crea e personalizza tabelle PDF con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/tables-lists/create-style-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

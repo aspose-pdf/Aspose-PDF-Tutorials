@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET kullanarak PDF'lere resim ve metin eklemeyi öğrenin. Bu kapsamlı kılavuz, kurulumdan uygulamaya kadar her şeyi kapsar ve belge düzenleme becerilerinizi geliştirmek için mükemmeldir."
-"title": "Aspose.PDF for .NET ile PDF'lere Resim ve Metin Nasıl Eklenir&#58; Adım Adım Kılavuz"
+"title": "Aspose.PDF for .NET ile PDF'lere Resim ve Metin Nasıl Eklenir: Adım Adım Kılavuz"
 "url": "/tr/net/images-graphics/adding-images-text-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

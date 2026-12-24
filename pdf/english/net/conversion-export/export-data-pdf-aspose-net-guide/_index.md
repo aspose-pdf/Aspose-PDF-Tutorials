@@ -1,5 +1,5 @@
 ---
-title: "Export Data to PDF Using Aspose.PDF for .NET&#58; A Complete Guide"
+title: "Export Data to PDF Using Aspose.PDF for .NET: A Complete Guide"
 description: "Learn how to efficiently export data from applications to PDF using Aspose.PDF for .NET. This guide covers setup, code examples in C#, and key features."
 date: "2025-04-13"
 weight: 1

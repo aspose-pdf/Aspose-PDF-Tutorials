@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara mengotomatiskan alur kerja PDF menggunakan Aspose.PDF untuk .NET dengan menambahkan tindakan penutupan dokumen yang interaktif. Tingkatkan keterlibatan pengguna dan sederhanakan proses."
-"title": "Otomatiskan PDF di .NET&#58; Terapkan Tindakan Penutupan Dokumen dengan Aspose.PDF"
+"title": "Otomatiskan PDF di .NET: Terapkan Tindakan Penutupan Dokumen dengan Aspose.PDF"
 "url": "/id/net/advanced-features/automate-pdfs-document-close-action-net/"
 "weight": 1
 ---

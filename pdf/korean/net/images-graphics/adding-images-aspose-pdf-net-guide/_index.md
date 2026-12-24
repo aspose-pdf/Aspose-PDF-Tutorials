@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "이 상세 가이드를 통해 Aspose.PDF for .NET을 사용하여 PDF 문서에 이미지를 추가하는 방법을 알아보세요. XImage 컬렉션과 행렬 변환을 마스터하여 보고서와 브로셔를 더욱 풍성하게 만들어 보세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에 이미지 추가하기&#58; 단계별 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에 이미지 추가하기: 단계별 가이드"
 "url": "/ko/net/images-graphics/adding-images-aspose-pdf-net-guide/"
 "weight": 1
 ---

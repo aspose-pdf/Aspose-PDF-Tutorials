@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Kód oktatóanyag az Aspose.PDF Nethez"
-"title": "Aspose.PDF .NET&#58; Mellékletek hozzáadása és PDF/A formátumba konvertálás"
+"title": "Aspose.PDF .NET: Mellékletek hozzáadása és PDF/A formátumba konvertálás"
 "url": "/hu/net/pdfa-compliance/aspose-pdf-net-add-attachments-convert-pdfa/"
 "weight": 1
 ---

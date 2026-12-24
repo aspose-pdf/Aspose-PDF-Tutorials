@@ -1,5 +1,5 @@
 ---
-title: "Create and Customize PDF Tables with Aspose.PDF for Java&#58; A Complete Guide"
+title: "Create and Customize PDF Tables with Aspose.PDF for Java: A Complete Guide"
 description: "Learn to create and customize PDF tables using Aspose.PDF for Java. This guide covers setup, table creation, customization, and practical applications."
 date: "2025-04-14"
 weight: 1

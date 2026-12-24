@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Узнайте, как извлекать поля форм из PDF-файлов с помощью Aspose.PDF для Java. Это руководство охватывает настройку, реализацию и практическое применение."
-"title": "Как извлечь поля формы PDF с помощью Aspose.PDF для Java&#58; Подробное руководство"
+"title": "Как извлечь поля формы PDF с помощью Aspose.PDF для Java: Подробное руководство"
 "url": "/ru/java/forms-annotations/extract-pdf-form-fields-aspose-pdf-java/"
 "weight": 1
 ---

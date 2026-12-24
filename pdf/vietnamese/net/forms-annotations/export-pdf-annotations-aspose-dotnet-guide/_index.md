@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách xuất chú thích văn bản từ PDF bằng Aspose.PDF cho .NET. Hướng dẫn toàn diện này bao gồm các đoạn mã C#, hướng dẫn thiết lập và các biện pháp thực hành tốt nhất."
-"title": "Xuất chú thích PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Xuất chú thích PDF bằng Aspose.PDF cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/forms-annotations/export-pdf-annotations-aspose-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a añadir sellos de página o marcas de agua personalizados a documentos PDF con Aspose.PDF para .NET. Siga esta guía paso a paso para una integración eficaz y una funcionalidad mejorada de los documentos."
-"title": "Cómo añadir sellos de página en archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo añadir sellos de página en archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

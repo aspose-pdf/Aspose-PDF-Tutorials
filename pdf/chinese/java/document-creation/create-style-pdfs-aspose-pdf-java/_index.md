@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "学习如何使用 Aspose.PDF for Java 创建、设置样式和操作 PDF 文档。本指南涵盖从设置到添加页面和绘制线条的所有内容。"
-"title": "综合指南&#58;使用 Aspose.PDF for Java 创建和设置 PDF 样式"
+"title": "综合指南:使用 Aspose.PDF for Java 创建和设置 PDF 样式"
 "url": "/zh/java/document-creation/create-style-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

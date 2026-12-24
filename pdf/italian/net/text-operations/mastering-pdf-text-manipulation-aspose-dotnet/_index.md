@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come aggiungere e formattare il testo nei PDF utilizzando Aspose.PDF per .NET. Questa guida illustra la configurazione, lo stile, i collegamenti ipertestuali e le applicazioni pratiche."
-"title": "Padroneggia la manipolazione del testo PDF con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Padroneggia la manipolazione del testo PDF con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/text-operations/mastering-pdf-text-manipulation-aspose-dotnet/"
 "weight": 1
 ---

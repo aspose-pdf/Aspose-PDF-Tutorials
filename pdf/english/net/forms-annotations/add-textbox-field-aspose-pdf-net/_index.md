@@ -1,5 +1,5 @@
 ---
-title: "How to Add TextBox Fields in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "How to Add TextBox Fields in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to add and customize TextBox fields in PDF documents using Aspose.PDF for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-04-11"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java के लिए Aspose.PDF का उपयोग करके PDF से टेक्स्ट निकालने का तरीका जानें। डेटा प्रोसेसिंग को आसानी से स्वचालित करने के लिए इस डेवलपर गाइड का पालन करें।"
-"title": "Java के लिए Aspose.PDF का उपयोग करके PDF से टेक्स्ट निकालें&#58; एक डेवलपर गाइड"
+"title": "Java के लिए Aspose.PDF का उपयोग करके PDF से टेक्स्ट निकालें: एक डेवलपर गाइड"
 "url": "/hi/java/text-operations/extract-text-from-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

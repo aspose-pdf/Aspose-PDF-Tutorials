@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menambahkan stempel halaman atau tanda air yang disesuaikan ke dokumen PDF menggunakan Aspose.PDF untuk .NET. Ikuti panduan langkah demi langkah ini untuk integrasi yang efektif dan fungsionalitas dokumen yang ditingkatkan."
-"title": "Cara Menambahkan Stempel Halaman dalam PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menambahkan Stempel Halaman dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

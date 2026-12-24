@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": ".NET için Aspose.PDF kullanarak PDF'lere etkileşimli JavaScript bağlantıları eklemeyi öğrenin. Bu kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "PDF Etkileşimini Geliştirin&#58; .NET için Aspose.PDF'yi C# ile Kullanarak JavaScript Bağlantıları Ekleyin"
+"title": "PDF Etkileşimini Geliştirin: .NET için Aspose.PDF'yi C# ile Kullanarak JavaScript Bağlantıları Ekleyin"
 "url": "/tr/net/forms-annotations/interactive-pdf-javascript-aspose-dotnet/"
 "weight": 1
 ---

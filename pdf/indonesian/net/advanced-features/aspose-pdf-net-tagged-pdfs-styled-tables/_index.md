@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuat dokumen PDF yang mudah diakses dan diberi tag dengan gaya menggunakan Aspose.PDF for .NET. Kuasai pembuatan PDF yang sesuai dengan tabel terstruktur dan aksesibilitas yang ditingkatkan."
-"title": "Menguasai Pembuatan PDF yang Mudah Diakses dengan Aspose.PDF .NET&#58; Membuat PDF yang Ditandai dengan Tabel Bergaya"
+"title": "Menguasai Pembuatan PDF yang Mudah Diakses dengan Aspose.PDF .NET: Membuat PDF yang Ditandai dengan Tabel Bergaya"
 "url": "/id/net/advanced-features/aspose-pdf-net-tagged-pdfs-styled-tables/"
 "weight": 1
 ---

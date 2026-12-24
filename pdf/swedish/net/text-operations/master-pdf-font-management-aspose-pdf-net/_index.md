@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Lär dig hur du ställer in standardteckensnitt i PDF-filer med Aspose.PDF för .NET. Säkerställ enhetlighet i alla dokument utan problem."
-"title": "Master PDF-teckensnittshantering &#55; Ange standardteckensnitt i dokument med Aspose.PDF för .NET"
+"title": "Master PDF-teckensnittshantering: Ange standardteckensnitt i dokument med Aspose.PDF för .NET"
 "url": "/sv/net/text-operations/master-pdf-font-management-aspose-pdf-net/"
 "weight": 1
 ---

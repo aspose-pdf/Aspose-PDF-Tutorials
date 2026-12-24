@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Lär dig hur du effektivt läser och manipulerar radanteckningsegenskaper i PDF-filer med Aspose.PDF för .NET. Den här guiden täcker installation, implementering och verkliga tillämpningar."
-"title": "Bemästra radanteckningar i PDF-filer med Aspose.PDF .NET&#50; En omfattande C#-guide"
+"title": "Bemästra radanteckningar i PDF-filer med Aspose.PDF .NET: En omfattande C#-guide"
 "url": "/sv/net/forms-annotations/aspose-pdf-net-line-annotations-csharp-guide/"
 "weight": 1
 ---

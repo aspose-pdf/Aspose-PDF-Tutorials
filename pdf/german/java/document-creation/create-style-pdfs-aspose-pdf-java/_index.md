@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Erfahren Sie, wie Sie PDF-Dokumente mit Aspose.PDF für Java erstellen, formatieren und bearbeiten. Diese Anleitung deckt alles ab, von der Einrichtung über das Hinzufügen von Seiten bis hin zum Zeichnen von Linien."
-"title": "Umfassender Leitfaden&#58; Erstellen und Formatieren von PDFs mit Aspose.PDF für Java"
+"title": "Umfassender Leitfaden: Erstellen und Formatieren von PDFs mit Aspose.PDF für Java"
 "url": "/de/java/document-creation/create-style-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET에서 N-Up 방식을 사용하여 PDF 페이지를 효율적으로 결합하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.PDF for .NET&#58; N-Up 방식을 사용하여 PDF 페이지를 효율적으로 결합하는 방법 가이드"
+"title": "Aspose.PDF for .NET: N-Up 방식을 사용하여 PDF 페이지를 효율적으로 결합하는 방법 가이드"
 "url": "/ko/net/document-manipulation/combine-pdf-pages-aspose-net-nup-method/"
 "weight": 1
 ---

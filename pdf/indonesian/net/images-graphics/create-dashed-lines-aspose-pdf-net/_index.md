@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menyempurnakan dokumen PDF Anda dengan menambahkan garis putus-putus menggunakan Aspose.PDF untuk .NET. Ikuti panduan langkah demi langkah ini untuk mendapatkan tampilan yang profesional dan memukau."
-"title": "Cara Membuat Garis Putus-putus dalam PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat Garis Putus-putus dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/images-graphics/create-dashed-lines-aspose-pdf-net/"
 "weight": 1
 ---

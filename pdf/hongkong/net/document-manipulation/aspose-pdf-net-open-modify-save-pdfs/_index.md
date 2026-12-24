@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF Net 程式碼教學"
-"title": "掌握 Aspose.PDF for .NET&#58;輕鬆修改 PDF"
+"title": "掌握 Aspose.PDF for .NET:輕鬆修改 PDF"
 "url": "/zh-hant/net/document-manipulation/aspose-pdf-net-open-modify-save-pdfs/"
 "weight": 1
 ---

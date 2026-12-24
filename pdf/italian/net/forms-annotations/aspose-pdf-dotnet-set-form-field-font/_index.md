@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Scopri come personalizzare i font nei campi dei moduli PDF utilizzando Aspose.PDF per .NET con questa guida dettagliata."
-"title": "Master Aspose.PDF .NET&#58; imposta facilmente il font per i campi del modulo PDF"
+"title": "Master Aspose.PDF .NET: imposta facilmente il font per i campi del modulo PDF"
 "url": "/it/net/forms-annotations/aspose-pdf-dotnet-set-form-field-font/"
 "weight": 1
 ---

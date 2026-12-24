@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Leer hoe u met Aspose.PDF voor .NET efficiënt tekst uit elke pagina van een PDF-document kunt extraheren met deze stapsgewijze zelfstudie."
-"title": "Tekst uit elke pagina halen met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Tekst uit elke pagina halen met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/text-operations/aspose-pdf-net-extract-text-by-page/"
 "weight": 1
 ---

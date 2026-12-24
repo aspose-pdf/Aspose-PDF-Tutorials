@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Học cách tạo các tài liệu PDF có gắn thẻ và có thể truy cập được bằng Aspose.PDF cho .NET. Làm chủ việc tạo các tệp PDF tuân thủ với các bảng có cấu trúc và khả năng truy cập được cải thiện."
-"title": "Làm chủ việc tạo PDF có thể truy cập được với Aspose.PDF .NET&#58; Tạo PDF được gắn thẻ với các bảng có kiểu"
+"title": "Làm chủ việc tạo PDF có thể truy cập được với Aspose.PDF .NET: Tạo PDF được gắn thẻ với các bảng có kiểu"
 "url": "/vi/net/advanced-features/aspose-pdf-net-tagged-pdfs-styled-tables/"
 "weight": 1
 ---

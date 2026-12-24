@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 將一個 PDF 中的特定頁面插入到另一個 PDF 中。請按照本逐步指南來提升您的文件處理技能。"
-"title": "如何使用 Aspose.PDF for .NET&#58; 將頁面插入 PDF逐步指南"
+"title": "如何使用 Aspose.PDF for .NET: 將頁面插入 PDF逐步指南"
 "url": "/zh-hant/net/document-manipulation/insert-pages-into-pdf-aspose-net/"
 "weight": 1
 ---

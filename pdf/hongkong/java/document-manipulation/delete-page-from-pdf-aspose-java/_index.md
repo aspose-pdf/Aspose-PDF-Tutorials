@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 從 PDF 文件中刪除特定頁面。本指南涵蓋設定、程式碼範例和故障排除技巧。"
-"title": "使用 Aspose.PDF for Java 從 PDF 中刪除頁面&#58;綜合指南"
+"title": "使用 Aspose.PDF for Java 從 PDF 中刪除頁面:綜合指南"
 "url": "/zh-hant/java/document-manipulation/delete-page-from-pdf-aspose-java/"
 "weight": 1
 ---

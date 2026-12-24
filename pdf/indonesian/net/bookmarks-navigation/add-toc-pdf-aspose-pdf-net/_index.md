@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menambahkan daftar isi (TOC) dengan mudah ke dokumen PDF Anda menggunakan Aspose.PDF .NET, meningkatkan navigasi dokumen dan profesionalisme."
-"title": "Cara Menambahkan Daftar Isi ke PDF Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Cara Menambahkan Daftar Isi ke PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/bookmarks-navigation/add-toc-pdf-aspose-pdf-net/"
 "weight": 1
 ---

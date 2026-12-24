@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách sử dụng Aspose.PDF cho Java để tự động thay đổi kích thước các trang PDF một cách dễ dàng. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Thay đổi kích thước trang PDF bằng Aspose.PDF Java&#58; Hướng dẫn dành cho nhà phát triển về quản lý bố cục tự động"
+"title": "Thay đổi kích thước trang PDF bằng Aspose.PDF Java: Hướng dẫn dành cho nhà phát triển về quản lý bố cục tự động"
 "url": "/vi/java/document-manipulation/resize-pdf-pages-aspose-pdf-java-guide/"
 "weight": 1
 ---

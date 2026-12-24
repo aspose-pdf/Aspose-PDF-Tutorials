@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u efficiënt tekst uit PDF's kunt extraheren en doorzoeken met Aspose.PDF voor .NET. Volg deze handleiding voor praktische implementatiestappen."
-"title": "Leer PDF-tekst extraheren in .NET met Aspose.PDF&#58; een uitgebreide handleiding"
+"title": "Leer PDF-tekst extraheren in .NET met Aspose.PDF: een uitgebreide handleiding"
 "url": "/nl/net/text-operations/mastering-pdf-text-extraction-dotnet-asposepdf/"
 "weight": 1
 ---

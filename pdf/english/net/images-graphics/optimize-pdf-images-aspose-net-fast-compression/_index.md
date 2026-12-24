@@ -1,5 +1,5 @@
 ---
-title: "Fast Image Shrinking in PDFs with Aspose.PDF .NET&#58; Optimize and Compress Images Efficiently"
+title: "Fast Image Shrinking in PDFs with Aspose.PDF .NET: Optimize and Compress Images Efficiently"
 description: "Learn how to shrink images within PDF files using Aspose.PDF for .NET, reducing file sizes while maintaining quality. Perfect for faster loading and efficient storage."
 date: "2025-04-11"
 weight: 1

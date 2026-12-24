@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Узнайте, как преобразовать стандартные PDF-документы в профессиональные брошюры с помощью Aspose.PDF .NET, следуя этому пошаговому руководству."
-"title": "Как создать PDF-буклет с помощью Aspose.PDF .NET&#58; Подробное руководство"
+"title": "Как создать PDF-буклет с помощью Aspose.PDF .NET: Подробное руководство"
 "url": "/ru/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/"
 "weight": 1
 ---

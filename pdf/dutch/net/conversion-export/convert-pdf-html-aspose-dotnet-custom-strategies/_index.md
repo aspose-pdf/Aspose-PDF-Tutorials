@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u PDF's naar HTML converteert met aangepaste strategieën met Aspose.PDF voor .NET. Behoud een hoge beeldkwaliteit en werk effectief met afbeeldingen, lettertypen en CSS."
-"title": "Uitgebreide handleiding&#58; PDF naar HTML converteren met Aspose.PDF .NET met aangepaste strategieën"
+"title": "Uitgebreide handleiding: PDF naar HTML converteren met Aspose.PDF .NET met aangepaste strategieën"
 "url": "/nl/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Узнайте, как удалить поля формы из документа PDF с помощью Aspose.PDF для .NET. Это практическое руководство охватывает настройку, реализацию и лучшие практики."
-"title": "Как удалить поля формы PDF с помощью Aspose.PDF в .NET&#58; Пошаговое руководство"
+"title": "Как удалить поля формы PDF с помощью Aspose.PDF в .NET: Пошаговое руководство"
 "url": "/ru/net/forms-annotations/delete-pdf-form-fields-aspose-pdf-net/"
 "weight": 1
 ---

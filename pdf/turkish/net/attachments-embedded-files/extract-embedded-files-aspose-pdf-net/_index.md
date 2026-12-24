@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET kullanarak PDF belgelerindeki gömülü dosyaları nasıl çıkaracağınızı ve yöneteceğinizi öğrenin. Sorunsuz uygulama için bu adım adım kılavuzu izleyin."
-"title": "Aspose.PDF .NET&#58;i Kullanarak PDF'lerden Gömülü Dosyaları Çıkarın Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF .NET:i Kullanarak PDF'lerden Gömülü Dosyaları Çıkarın Kapsamlı Bir Kılavuz"
 "url": "/tr/net/attachments-embedded-files/extract-embedded-files-aspose-pdf-net/"
 "weight": 1
 ---

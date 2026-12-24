@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thêm hình ảnh vào PDF của bạn một cách liền mạch bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm cách thêm hình ảnh vào PDF hiện có và tạo hình ảnh mới từ tệp DICOM."
-"title": "Cách Thêm Hình Ảnh Vào PDF Sử Dụng Aspose.PDF Cho .NET&#58; Hướng Dẫn Từng Bước"
+"title": "Cách Thêm Hình Ảnh Vào PDF Sử Dụng Aspose.PDF Cho .NET: Hướng Dẫn Từng Bước"
 "url": "/vi/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

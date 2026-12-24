@@ -1,5 +1,5 @@
 ---
-title: "Add Colored Line Layers to PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Add Colored Line Layers to PDFs Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to enhance your PDF documents by adding colored line layers using Aspose.PDF for .NET. This guide provides step-by-step instructions and practical applications."
 date: "2025-04-11"
 weight: 1

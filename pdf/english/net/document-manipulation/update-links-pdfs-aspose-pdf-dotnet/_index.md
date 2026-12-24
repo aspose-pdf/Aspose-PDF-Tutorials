@@ -1,5 +1,5 @@
 ---
-title: "How to Update Links in PDF Files Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "How to Update Links in PDF Files Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to programmatically update links in PDF files using Aspose.PDF for .NET. Automate link updates efficiently with this step-by-step guide."
 date: "2025-04-11"
 weight: 1

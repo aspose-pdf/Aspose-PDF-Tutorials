@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 編輯並儲存 PDF 表單。本指南涵蓋如何有效地載入、修改欄位以及儲存變更。"
-"title": "使用 Aspose.PDF for Java 掌握 PDF 表單編輯&#58;綜合指南"
+"title": "使用 Aspose.PDF for Java 掌握 PDF 表單編輯:綜合指南"
 "url": "/zh-hant/java/forms-annotations/tutorial-mastering-pdf-form-editing-aspose-pdf-java/"
 "weight": 1
 ---

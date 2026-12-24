@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Узнайте, как легко встраивать HTML в таблицы с помощью Aspose.PDF для .NET. Создавайте динамические PDF-файлы в формате Rich Text без усилий."
-"title": "Внедрение HTML в таблицы PDF с помощью Aspose.PDF для .NET&#58; Полное руководство"
+"title": "Внедрение HTML в таблицы PDF с помощью Aspose.PDF для .NET: Полное руководство"
 "url": "/ru/net/tables-lists/embed-html-in-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

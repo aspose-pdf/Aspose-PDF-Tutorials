@@ -1,6 +1,6 @@
 ---
 "date": "2025-04-14"
-"description": "Lär dig hur du tar bort specifika metadataposter som 'pdfaid&#58;part' och 'dc&#58;format' från PDF-filer med Aspose.PDF för Java. Följ den här steg-för-steg-guiden för effektiv PDF-hantering."
+"description": "Lär dig hur du tar bort specifika metadataposter som 'pdfaid:part' och 'dc:format' från PDF-filer med Aspose.PDF för Java. Följ den här steg-för-steg-guiden för effektiv PDF-hantering."
 "title": "Så här tar du bort specifika metadata från PDF-filer med Aspose.PDF för Java - En omfattande guide"
 "url": "/sv/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/"
 "weight": 1

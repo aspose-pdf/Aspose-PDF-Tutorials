@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "PDF'lerde erişilebilir etiketleme için Aspose.PDF .NET'i nasıl kullanacağınızı öğrenin. Başlıkları, dilleri ve mantıksal yapıları kolayca ayarlayın."
-"title": "Aspose.PDF .NET&#58; Etiketleme Yoluyla PDF Erişilebilirliğini Geliştirme"
+"title": "Aspose.PDF .NET: Etiketleme Yoluyla PDF Erişilebilirliğini Geliştirme"
 "url": "/tr/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak PDF belgelerindeki damga açıklamalarından metni etkili bir şekilde nasıl çıkaracağınızı öğrenin. Bu eğitim, kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.PDF .NET&#58; Kullanarak Damga Açıklamalarından Metin Çıkarma C# Geliştiricileri İçin Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF .NET: Kullanarak Damga Açıklamalarından Metin Çıkarma C# Geliştiricileri İçin Kapsamlı Bir Kılavuz"
 "url": "/tr/net/text-operations/extract-text-aspose-pdf-net-stamp-annotations/"
 "weight": 1
 ---

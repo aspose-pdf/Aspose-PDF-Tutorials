@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 문서를 만들고, 조작하고, 개선하는 방법을 알아보세요. PDF에 그래픽과 투명한 텍스트를 추가하는 방법을 익혀보세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF를 만들고 조작하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF를 만들고 조작하는 방법: 포괄적인 가이드"
 "url": "/ko/net/document-creation/create-manipulate-pdf-aspose-dotnet/"
 "weight": 1
 ---

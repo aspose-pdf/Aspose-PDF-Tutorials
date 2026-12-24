@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak cyfrowo podpisać plik PDF o niestandardowym wyglądzie za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, dostosowywanie i praktyczne zastosowania podpisów cyfrowych w dokumentach."
-"title": "Cyfrowe podpisywanie plików PDF z niestandardowym wyglądem przy użyciu Aspose.PDF dla .NET&#58; Przewodnik krok po kroku"
+"title": "Cyfrowe podpisywanie plików PDF z niestandardowym wyglądem przy użyciu Aspose.PDF dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/"
 "weight": 1
 ---

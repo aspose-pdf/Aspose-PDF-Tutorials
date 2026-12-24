@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách giảm kích thước tệp PDF bằng cách sử dụng nén FlateDecode với Aspose.PDF cho .NET. Thực hiện theo hướng dẫn này để tối ưu hóa hình ảnh, cải thiện hiệu suất và duy trì chất lượng."
-"title": "Tối ưu hóa PDF với Aspose.PDF .NET&#58; Kỹ thuật nén FlateDecode Master"
+"title": "Tối ưu hóa PDF với Aspose.PDF .NET: Kỹ thuật nén FlateDecode Master"
 "url": "/vi/net/performance-optimization/aspose-pdf-net-flatedecode-compression-guide/"
 "weight": 1
 ---

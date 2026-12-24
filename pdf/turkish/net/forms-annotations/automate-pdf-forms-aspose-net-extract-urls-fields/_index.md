@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET kullanarak PDF formlarından veri çıkarmayı otomatikleştirmeyi öğrenin. Bu kılavuz, alan değerlerini çıkarmayı ve gönder düğmesi URL'lerini etkili bir şekilde almayı kapsar."
-"title": "Aspose.PDF for .NET ile PDF Formlarını Otomatikleştirin&#58; Alanları ve URL'leri Ayıklama Kılavuzu"
+"title": "Aspose.PDF for .NET ile PDF Formlarını Otomatikleştirin: Alanları ve URL'leri Ayıklama Kılavuzu"
 "url": "/tr/net/forms-annotations/automate-pdf-forms-aspose-net-extract-urls-fields/"
 "weight": 1
 ---

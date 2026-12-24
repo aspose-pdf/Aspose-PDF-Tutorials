@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 在 PDF 上實現安全數位簽名，包括抑制選用欄位。"
-"title": "如何使用 Aspose.PDF 在 .NET 中實現數位簽章&#58;綜合指南"
+"title": "如何使用 Aspose.PDF 在 .NET 中實現數位簽章:綜合指南"
 "url": "/zh-hant/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/"
 "weight": 1
 ---

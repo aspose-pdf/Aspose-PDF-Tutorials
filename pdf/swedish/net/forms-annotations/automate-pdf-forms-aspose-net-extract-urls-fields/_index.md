@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
-"description": "Lär dig hur du automatiserar dataextraktion från PDF-formulär med Aspose.PDF för .NET. Den här guiden beskriver hur du extraherar fältvärden och effektivt hämtar URL&#58;er för sändningsknappar."
-"title": "Automatisera PDF-formulär med Aspose.PDF för .NET - Guide för extrahering av fält och URL&#58;er"
+"description": "Lär dig hur du automatiserar dataextraktion från PDF-formulär med Aspose.PDF för .NET. Den här guiden beskriver hur du extraherar fältvärden och effektivt hämtar URL:er för sändningsknappar."
+"title": "Automatisera PDF-formulär med Aspose.PDF för .NET - Guide för extrahering av fält och URL:er"
 "url": "/sv/net/forms-annotations/automate-pdf-forms-aspose-net-extract-urls-fields/"
 "weight": 1
 ---

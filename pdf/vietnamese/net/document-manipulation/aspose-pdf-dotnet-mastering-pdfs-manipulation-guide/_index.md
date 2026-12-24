@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Học cách thành thạo thao tác PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm tải tài liệu, tìm kiếm văn bản và áp dụng chú thích như gạch bỏ."
-"title": "Hướng dẫn về cách thao tác PDF với Aspose.PDF .NET&#58; Tải, Tìm kiếm, Chú thích"
+"title": "Hướng dẫn về cách thao tác PDF với Aspose.PDF .NET: Tải, Tìm kiếm, Chú thích"
 "url": "/vi/net/document-manipulation/aspose-pdf-dotnet-mastering-pdfs-manipulation-guide/"
 "weight": 1
 ---

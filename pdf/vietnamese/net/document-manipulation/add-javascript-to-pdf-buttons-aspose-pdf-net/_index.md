@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách cải thiện tài liệu PDF của bạn bằng cách thêm JavaScript tương tác vào các trường nút nhấn bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Thêm JavaScript vào các nút PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Thêm JavaScript vào các nút PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/document-manipulation/add-javascript-to-pdf-buttons-aspose-pdf-net/"
 "weight": 1
 ---

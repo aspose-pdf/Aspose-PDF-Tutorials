@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách trích xuất thuộc tính trang từ tài liệu PDF bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm thiết lập, ví dụ mã và ứng dụng thực tế."
-"title": "Trích xuất Thuộc tính Trang PDF Sử dụng Aspose.PDF cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Trích xuất Thuộc tính Trang PDF Sử dụng Aspose.PDF cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/metadata-document-info/extract-pdf-page-properties-aspose-pdf-java/"
 "weight": 1
 ---

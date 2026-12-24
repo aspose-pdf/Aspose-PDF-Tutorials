@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara mengamankan dokumen PDF Anda menggunakan enkripsi AES-256 di Java dengan Aspose.PDF. Ikuti panduan lengkap ini untuk meningkatkan keamanan dokumen dan melindungi informasi sensitif."
-"title": "Cara Mengenkripsi PDF Menggunakan AES-256 dengan Aspose.PDF untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengenkripsi PDF Menggunakan AES-256 dengan Aspose.PDF untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/security-permissions/encrypt-pdf-aes-256-aspose-java/"
 "weight": 1
 ---

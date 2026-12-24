@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách chuyển đổi PDF thành sách nhỏ chuyên nghiệp bằng Aspose.PDF cho .NET. Thực hiện theo hướng dẫn từng bước này để hợp lý hóa việc tạo tài liệu trong các ứng dụng .NET của bạn."
-"title": "Cách tạo tập sách chuyên nghiệp bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách tạo tập sách chuyên nghiệp bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/document-creation/creating-booklets-aspose-pdf-net-tutorial/"
 "weight": 1
 ---

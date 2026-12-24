@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 以程式設計方式更新 PDF 註解。本指南涵蓋設定、實作和效能技巧。"
-"title": "使用 Aspose.PDF for .NET 更新 PDF 註解&#58;綜合指南"
+"title": "使用 Aspose.PDF for .NET 更新 PDF 註解:綜合指南"
 "url": "/zh-hant/net/forms-annotations/update-pdf-annotations-aspose-pdf-dotnet/"
 "weight": 1
 ---

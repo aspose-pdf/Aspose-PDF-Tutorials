@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a crear documentos PDF accesibles, con estilo y etiquetas usando Aspose.PDF para .NET. Domine la creación de PDF compatibles con tablas estructuradas y accesibilidad mejorada."
-"title": "Dominando la creación de PDF accesibles con Aspose.PDF .NET&#58; Creación de PDF etiquetados con tablas con estilos"
+"title": "Dominando la creación de PDF accesibles con Aspose.PDF .NET: Creación de PDF etiquetados con tablas con estilos"
 "url": "/es/net/advanced-features/aspose-pdf-net-tagged-pdfs-styled-tables/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u een Aspose.PDF-licentie toepast en PDF's converteert naar HTML met aangepaste CSS in C#. Ontgrendel vandaag nog de volledige mogelijkheden voor documentverwerking."
-"title": "Master Aspose.PDF .NET&#58; Converteer PDF naar HTML met aangepaste CSS"
+"title": "Master Aspose.PDF .NET: Converteer PDF naar HTML met aangepaste CSS"
 "url": "/nl/net/conversion-export/aspose-pdf-net-license-html-conversion-custom-css/"
 "weight": 1
 ---

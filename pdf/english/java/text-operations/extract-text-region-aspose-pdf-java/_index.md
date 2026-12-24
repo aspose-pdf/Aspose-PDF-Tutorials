@@ -1,5 +1,5 @@
 ---
-title: "Extract Text from PDF Region with Aspose.PDF for Java&#58; A Comprehensive Guide"
+title: "Extract Text from PDF Region with Aspose.PDF for Java: A Comprehensive Guide"
 description: "Learn how to extract text from specific regions of a PDF using Aspose.PDF for Java. Follow this step-by-step guide to enhance your document processing tasks."
 date: "2025-04-14"
 weight: 1

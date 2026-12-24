@@ -1,5 +1,5 @@
 ---
-title: "How to Remove a Specific Image from a PDF Page Using Aspose.PDF for Java&#58; A Step-by-Step Guide"
+title: "How to Remove a Specific Image from a PDF Page Using Aspose.PDF for Java: A Step-by-Step Guide"
 description: "Learn how to efficiently remove specific images from PDF pages using Aspose.PDF for Java. This step-by-step guide covers setup, implementation, and best practices."
 date: "2025-04-14"
 weight: 1

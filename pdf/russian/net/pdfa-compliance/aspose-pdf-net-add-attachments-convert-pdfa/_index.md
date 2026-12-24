@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Учебник по коду для Aspose.PDF Net"
-"title": "Aspose.PDF .NET&#58; Добавить вложения и преобразовать в PDF/A"
+"title": "Aspose.PDF .NET: Добавить вложения и преобразовать в PDF/A"
 "url": "/ru/net/pdfa-compliance/aspose-pdf-net-add-attachments-convert-pdfa/"
 "weight": 1
 ---

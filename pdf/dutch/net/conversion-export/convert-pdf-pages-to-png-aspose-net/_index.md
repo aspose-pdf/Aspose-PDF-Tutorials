@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u PDF-pagina's kunt converteren naar hoogwaardige PNG-afbeeldingen met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding om het conversieproces efficiënt te automatiseren."
-"title": "Converteer PDF-pagina's naar PNG met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "Converteer PDF-pagina's naar PNG met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/conversion-export/convert-pdf-pages-to-png-aspose-net/"
 "weight": 1
 ---

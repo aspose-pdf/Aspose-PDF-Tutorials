@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come creare moduli PDF interattivi utilizzando Aspose.PDF per Java. Questa guida illustra come aggiungere caselle di testo, pulsanti di opzione, caselle combinate e altro ancora."
-"title": "Crea moduli PDF interattivi con Aspose.PDF Java&#58; una guida completa"
+"title": "Crea moduli PDF interattivi con Aspose.PDF Java: una guida completa"
 "url": "/it/java/forms-annotations/interactive-pdf-forms-asposepdf-java/"
 "weight": 1
 ---

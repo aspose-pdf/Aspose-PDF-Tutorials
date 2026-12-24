@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara menambahkan anotasi callout dan mengimpor anotasi XFDF ke dalam dokumen PDF Anda menggunakan Aspose.PDF untuk .NET. Tingkatkan kejelasan dan keterlibatan dalam PDF Anda dengan mudah."
-"title": "Meningkatkan PDF dengan Anotasi Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Meningkatkan PDF dengan Anotasi Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/forms-annotations/aspose-pdf-net-annotations-pdfs/"
 "weight": 1
 ---

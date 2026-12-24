@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Scopri come modificare i campi dei moduli PDF utilizzando Aspose.PDF per .NET. Questa guida illustra l'installazione, esempi di codice e applicazioni pratiche."
-"title": "Modificare i campi del modulo PDF con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Modificare i campi del modulo PDF con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/forms-annotations/modify-pdf-form-fields-aspose-pdf-net/"
 "weight": 1
 ---

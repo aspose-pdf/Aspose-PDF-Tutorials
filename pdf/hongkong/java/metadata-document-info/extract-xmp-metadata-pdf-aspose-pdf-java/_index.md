@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 提取和管理 PDF 檔案中的 XMP 元資料。本指南涵蓋設定、程式碼範例和實際應用。"
-"title": "使用 Aspose.PDF for Java 從 PDF 擷取 XMP 元資料&#58;綜合指南"
+"title": "使用 Aspose.PDF for Java 從 PDF 擷取 XMP 元資料:綜合指南"
 "url": "/zh-hant/java/metadata-document-info/extract-xmp-metadata-pdf-aspose-pdf-java/"
 "weight": 1
 ---

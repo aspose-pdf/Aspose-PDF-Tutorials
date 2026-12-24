@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a extraer propiedades de imagen, como dimensiones y detalles de compresión, de archivos PDF con Aspose.PDF para Java. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo extraer propiedades de imágenes de archivos PDF con Aspose.PDF para Java&#58; una guía completa"
+"title": "Cómo extraer propiedades de imágenes de archivos PDF con Aspose.PDF para Java: una guía completa"
 "url": "/es/java/images-graphics/extract-image-properties-pdf-aspose-java/"
 "weight": 1
 ---

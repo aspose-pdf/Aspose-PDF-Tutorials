@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara mengekstrak metadata dan memvalidasi enkripsi dalam PDF menggunakan Aspose.PDF untuk Java. Sempurnakan keterampilan manajemen dokumen Anda dengan panduan lengkap ini."
-"title": "Menguasai Manipulasi PDF&#58; Ekstrak Metadata & Validasi Enkripsi Menggunakan Aspose.PDF untuk Java"
+"title": "Menguasai Manipulasi PDF: Ekstrak Metadata & Validasi Enkripsi Menggunakan Aspose.PDF untuk Java"
 "url": "/id/java/security-permissions/pdf-manipulation-metadata-encryption-validation-aspose-pdf-java/"
 "weight": 1
 ---

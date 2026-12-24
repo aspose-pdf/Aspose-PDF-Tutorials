@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u efficiënt tekst uit PDF's kunt extraheren met Aspose.PDF voor .NET, zelfs met complexe lay-outs. Deze handleiding behandelt het laden, parseren en optimaliseren van extractieprocessen."
-"title": "Leer PDF-tekst extraheren met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Leer PDF-tekst extraheren met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/text-operations/mastering-pdf-extraction-aspose-pdf-net-guide/"
 "weight": 1
 ---

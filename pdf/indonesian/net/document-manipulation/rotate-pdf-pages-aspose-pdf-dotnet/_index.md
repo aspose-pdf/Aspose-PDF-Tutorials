@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Pelajari cara memutar halaman PDF dengan Aspose.PDF untuk .NET. Panduan ini mencakup cara memutar halaman tertentu secara bertahap dan menyertakan contoh kode untuk manipulasi dokumen yang efisien."
-"title": "Memutar Halaman PDF Menggunakan Aspose.PDF di .NET&#58; Panduan Pengembang"
+"title": "Memutar Halaman PDF Menggunakan Aspose.PDF di .NET: Panduan Pengembang"
 "url": "/id/net/document-manipulation/rotate-pdf-pages-aspose-pdf-dotnet/"
 "weight": 1
 ---

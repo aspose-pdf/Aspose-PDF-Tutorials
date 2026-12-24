@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Lär dig hur du effektivt exporterar anteckningar från PDF-filer med Aspose.PDF för .NET. Den här guiden behandlar installation, implementering och bästa praxis."
-"title": "Exportera PDF-anteckningar med Aspose.PDF .NET &#5; En omfattande guide"
+"title": "Exportera PDF-anteckningar med Aspose.PDF .NET: En omfattande guide"
 "url": "/sv/net/conversion-export/export-annotations-aspose-pdf-net/"
 "weight": 1
 ---

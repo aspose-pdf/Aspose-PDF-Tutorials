@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u interactieve JavaScript-bestanden kunt laden, opslaan en toevoegen met Aspose.PDF voor .NET. Perfect voor ontwikkelaars die de functionaliteit van hun documenten willen verbeteren."
-"title": "Verbeter PDF's met JavaScript met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "Verbeter PDF's met JavaScript met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/forms-annotations/aspose-pdf-net-javascript-manipulation/"
 "weight": 1
 ---

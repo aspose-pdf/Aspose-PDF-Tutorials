@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a crear documentos PDF visualmente atractivos extrayendo y resaltando párrafos con Aspose.PDF .NET. Mejore la legibilidad de sus documentos con bordes personalizados."
-"title": "Cree archivos PDF con bordes resaltados con Aspose.PDF .NET&#58; una guía completa para desarrolladores"
+"title": "Cree archivos PDF con bordes resaltados con Aspose.PDF .NET: una guía completa para desarrolladores"
 "url": "/es/net/images-graphics/create-pdf-borders-highlight-aspose-pdf-net/"
 "weight": 1
 ---

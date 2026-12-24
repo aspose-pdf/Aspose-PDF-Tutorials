@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "เรียนรู้วิธีการฝัง HTML ลงในตารางอย่างราบรื่นด้วย Aspose.PDF สำหรับ .NET สร้าง PDF แบบไดนามิกที่มีรูปแบบข้อความที่หลากหลายได้อย่างง่ายดาย"
-"title": "ฝัง HTML ในตาราง PDF โดยใช้ Aspose.PDF สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "ฝัง HTML ในตาราง PDF โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/tables-lists/embed-html-in-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

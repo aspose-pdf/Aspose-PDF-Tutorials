@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Erfahren Sie, wie Sie mit Aspose.PDF für Java dynamische PDF-Formulare erstellen. Diese Anleitung beschreibt das Hinzufügen und Gestalten von Optionsfeldern, um Ihre Dokumente interaktiv zu gestalten."
-"title": "Erstellen von PDFs mit Aspose.PDF für Java&#58; Hinzufügen und Formatieren von Optionsfeldern in Formularen"
+"title": "Erstellen von PDFs mit Aspose.PDF für Java: Hinzufügen und Formatieren von Optionsfeldern in Formularen"
 "url": "/de/java/forms-annotations/aspose-pdf-java-create-radio-buttons/"
 "weight": 1
 ---

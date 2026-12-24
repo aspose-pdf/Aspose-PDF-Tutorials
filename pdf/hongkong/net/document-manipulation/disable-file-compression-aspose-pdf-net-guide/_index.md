@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "透過本綜合指南了解如何使用 Aspose.PDF for .NET 停用 PDF 中的檔案壓縮。今天就提升您的文件處理技能。"
-"title": "如何在 Aspose.PDF for .NET 中停用檔案壓縮&#58;逐步指南"
+"title": "如何在 Aspose.PDF for .NET 中停用檔案壓縮:逐步指南"
 "url": "/zh-hant/net/document-manipulation/disable-file-compression-aspose-pdf-net-guide/"
 "weight": 1
 ---

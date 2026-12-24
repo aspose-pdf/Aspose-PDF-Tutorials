@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a extraer imágenes incrustadas en firmas PDF con Aspose.PDF para .NET. Esta guía ofrece instrucciones paso a paso y aplicaciones prácticas."
-"title": "Extraer imágenes de firmas PDF con Aspose.PDF .NET&#58; una guía completa"
+"title": "Extraer imágenes de firmas PDF con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/images-graphics/extract-images-pdf-signatures-aspose-pdf-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách thêm tem hình ảnh, chẳng hạn như logo, vào mọi trang PDF một cách liền mạch bằng Aspose.PDF cho .NET. Nâng cao tài liệu của bạn bằng thương hiệu chuyên nghiệp."
-"title": "Thêm tem hình ảnh vào PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Thêm tem hình ảnh vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/images-graphics/add-image-stamp-to-pdf-aspose-dotnet/"
 "weight": 1
 ---

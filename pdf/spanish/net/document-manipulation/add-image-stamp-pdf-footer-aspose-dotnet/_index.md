@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a agregar un sello de imagen, como un logotipo o una marca de agua, al pie de página de sus documentos PDF usando Aspose.PDF para .NET con esta guía completa."
-"title": "Cómo añadir un sello de imagen al pie de página de un PDF con Aspose.PDF .NET&#58; guía paso a paso"
+"title": "Cómo añadir un sello de imagen al pie de página de un PDF con Aspose.PDF .NET: guía paso a paso"
 "url": "/es/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/"
 "weight": 1
 ---

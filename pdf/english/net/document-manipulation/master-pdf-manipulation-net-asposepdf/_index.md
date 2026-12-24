@@ -1,5 +1,5 @@
 ---
-title: "Master PDF Manipulation in .NET using Aspose.PDF&#58; A Comprehensive Guide"
+title: "Master PDF Manipulation in .NET using Aspose.PDF: A Comprehensive Guide"
 description: "Learn how to efficiently manage PDFs with Aspose.PDF for .NET. Append, extract, and split PDF files seamlessly with this detailed guide."
 date: "2025-04-13"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara mengimpor data secara efisien ke dalam formulir PDF menggunakan C# dengan Aspose.PDF untuk .NET. Sederhanakan alur kerja Anda dan tingkatkan manajemen data."
-"title": "Cara Mengimpor Data Formulir PDF Menggunakan C# dan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengimpor Data Formulir PDF Menggunakan C# dan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/"
 "weight": 1
 ---

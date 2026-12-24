@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengekstrak properti halaman seperti dimensi dan ukuran kotak dari PDF menggunakan Aspose.PDF untuk .NET. Tingkatkan alur kerja pemrosesan dokumen Anda dengan panduan lengkap ini."
-"title": "Cara Mengekstrak Properti Halaman PDF Menggunakan Aspose.PDF .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengekstrak Properti Halaman PDF Menggunakan Aspose.PDF .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/"
 "weight": 1
 ---

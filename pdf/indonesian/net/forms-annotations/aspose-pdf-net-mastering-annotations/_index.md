@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara memuat, mengakses, dan memanipulasi anotasi PDF secara efisien menggunakan Aspose.PDF for .NET. Ideal untuk pengembang yang bekerja pada sistem manajemen dokumen."
-"title": "Kuasai Anotasi PDF dengan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Kuasai Anotasi PDF dengan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/forms-annotations/aspose-pdf-net-mastering-annotations/"
 "weight": 1
 ---

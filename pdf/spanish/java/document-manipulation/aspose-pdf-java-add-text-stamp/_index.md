@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a añadir sellos de texto a archivos PDF con Aspose.PDF para Java. Esta guía explica la implementación paso a paso, desde la configuración hasta la aplicación en todas las páginas."
-"title": "Cómo añadir un sello de texto a un PDF con Aspose.PDF para Java&#58; una guía completa"
+"title": "Cómo añadir un sello de texto a un PDF con Aspose.PDF para Java: una guía completa"
 "url": "/es/java/document-manipulation/aspose-pdf-java-add-text-stamp/"
 "weight": 1
 ---

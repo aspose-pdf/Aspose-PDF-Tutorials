@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come estrarre in modo efficiente i collegamenti ipertestuali dai documenti PDF utilizzando Aspose.PDF per .NET con questa guida dettagliata. Scopri gli strumenti e i passaggi necessari per un'implementazione impeccabile."
-"title": "Come estrarre collegamenti ipertestuali dai PDF utilizzando Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Come estrarre collegamenti ipertestuali dai PDF utilizzando Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/"
 "weight": 1
 ---

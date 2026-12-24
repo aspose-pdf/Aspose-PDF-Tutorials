@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Scopri come aggiungere interruzioni di pagina nei documenti PDF utilizzando Aspose.PDF per .NET. Segui la nostra guida passo passo su installazione, configurazione e implementazione."
-"title": "Aggiungere interruzioni di pagina in un PDF utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Aggiungere interruzioni di pagina in un PDF utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/"
 "weight": 1
 ---

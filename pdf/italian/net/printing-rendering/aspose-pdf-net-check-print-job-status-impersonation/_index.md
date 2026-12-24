@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come utilizzare Aspose.PDF .NET per verificare lo stato dei processi di stampa ed eseguire la stampa sicura con impersonificazione. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Master Aspose.PDF .NET&#58; Controlla lo stato del processo di stampa e usa l'impersonificazione per la stampa sicura"
+"title": "Master Aspose.PDF .NET: Controlla lo stato del processo di stampa e usa l'impersonificazione per la stampa sicura"
 "url": "/it/net/printing-rendering/aspose-pdf-net-check-print-job-status-impersonation/"
 "weight": 1
 ---

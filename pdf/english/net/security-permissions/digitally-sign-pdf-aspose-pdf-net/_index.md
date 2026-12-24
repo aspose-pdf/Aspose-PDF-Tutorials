@@ -1,5 +1,5 @@
 ---
-title: "How to Digitally Sign PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "How to Digitally Sign PDFs Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to digitally sign and verify PDF documents using Aspose.PDF for .NET with step-by-step instructions, best practices, and technical insights."
 date: "2025-04-11"
 weight: 1

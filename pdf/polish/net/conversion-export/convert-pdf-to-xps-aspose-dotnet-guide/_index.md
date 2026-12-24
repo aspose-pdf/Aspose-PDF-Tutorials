@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak konwertować pliki PDF do formatu XPS za pomocą Aspose.PDF dla .NET. Postępuj zgodnie z naszym przewodnikiem krok po kroku, w tym wskazówkami dotyczącymi konfiguracji i optymalizacji."
-"title": "Jak przekonwertować PDF do XPS za pomocą Aspose.PDF dla .NET&#58; Podręcznik programisty"
+"title": "Jak przekonwertować PDF do XPS za pomocą Aspose.PDF dla .NET: Podręcznik programisty"
 "url": "/pl/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/"
 "weight": 1
 ---

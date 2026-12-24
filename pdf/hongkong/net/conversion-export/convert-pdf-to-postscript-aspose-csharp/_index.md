@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "透過本逐步指南了解如何使用 Aspose.PDF for .NET 將 PDF 檔案轉換為 PostScript 格式。非常適合高品質的列印需求。"
-"title": "如何使用 Aspose.PDF&#58; 在 C# 中將 PDF 轉換為 PostScript綜合指南"
+"title": "如何使用 Aspose.PDF: 在 C# 中將 PDF 轉換為 PostScript綜合指南"
 "url": "/zh-hant/net/conversion-export/convert-pdf-to-postscript-aspose-csharp/"
 "weight": 1
 ---

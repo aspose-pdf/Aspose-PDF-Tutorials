@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何透過新增滑鼠懸停操作使用 Aspose.PDF for .NET 建立互動式 PDF。增強使用者對報告、表格和手冊等文件的參與度和理解。"
-"title": "使用 Aspose.PDF .NET&#58; 建立互動式 PDF實作懸停操作以增強參與度"
+"title": "使用 Aspose.PDF .NET: 建立互動式 PDF實作懸停操作以增強參與度"
 "url": "/zh-hant/net/forms-annotations/interactive-pdfs-aspose-pdf-net-hover-actions/"
 "weight": 1
 ---

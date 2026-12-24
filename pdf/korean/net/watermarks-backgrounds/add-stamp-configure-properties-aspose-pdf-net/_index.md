@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF에 스탬프를 추가하고 문서 속성을 구성하는 방법을 알아보세요. 이 가이드에서는 설치, 설정 및 실제 활용 방법을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 스탬프 추가 및 PDF 속성 구성&#58; 포괄적인 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 스탬프 추가 및 PDF 속성 구성: 포괄적인 가이드"
 "url": "/ko/net/watermarks-backgrounds/add-stamp-configure-properties-aspose-pdf-net/"
 "weight": 1
 ---

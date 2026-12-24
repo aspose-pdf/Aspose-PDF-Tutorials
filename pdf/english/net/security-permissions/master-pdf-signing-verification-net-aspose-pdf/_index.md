@@ -1,5 +1,5 @@
 ---
-title: "Master PDF Signing & Verification in .NET using Aspose.PDF&#58; A Comprehensive Guide"
+title: "Master PDF Signing & Verification in .NET using Aspose.PDF: A Comprehensive Guide"
 description: "Learn how to implement secure digital signatures and verification for PDFs in .NET with Aspose.PDF. Master signing, verifying, and optimizing your document workflows."
 date: "2025-04-13"
 weight: 1

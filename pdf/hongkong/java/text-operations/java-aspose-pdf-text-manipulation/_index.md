@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF 在 Java PDF 中執行文字操作。本指南涵蓋如何有效地載入、搜尋、提取和取代文字。"
-"title": "使用 Aspose.PDF&#58; 進行 Java PDF 文字操作完整指南"
+"title": "使用 Aspose.PDF: 進行 Java PDF 文字操作完整指南"
 "url": "/zh-hant/java/text-operations/java-aspose-pdf-text-manipulation/"
 "weight": 1
 ---

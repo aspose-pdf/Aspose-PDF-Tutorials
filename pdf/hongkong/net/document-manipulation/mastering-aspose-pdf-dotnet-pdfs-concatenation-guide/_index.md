@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "透過本綜合指南了解如何使用 Aspose.PDF for .NET 連接 PDF。輕鬆簡化您的文件處理任務。"
-"title": "掌握 Aspose.PDF for .NET&#58;高效率PDF連線指南"
+"title": "掌握 Aspose.PDF for .NET:高效率PDF連線指南"
 "url": "/zh-hant/net/document-manipulation/mastering-aspose-pdf-dotnet-pdfs-concatenation-guide/"
 "weight": 1
 ---

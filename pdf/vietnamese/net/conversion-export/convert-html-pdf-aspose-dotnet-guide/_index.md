@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách chuyển đổi hiệu quả các tài liệu HTML thành PDF chuyên nghiệp bằng Aspose.PDF .NET. Khám phá các kỹ thuật xử lý tài nguyên bên ngoài và hiển thị nội dung phức tạp."
-"title": "Cách chuyển đổi HTML sang PDF bằng Aspose.PDF .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách chuyển đổi HTML sang PDF bằng Aspose.PDF .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/conversion-export/convert-html-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

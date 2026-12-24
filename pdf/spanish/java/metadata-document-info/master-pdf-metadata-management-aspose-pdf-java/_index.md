@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a gestionar metadatos PDF de forma eficiente con Aspose.PDF para Java. Siga esta guía detallada para crear, modificar y guardar propiedades de metadatos sin problemas."
-"title": "Domine la gestión de metadatos PDF con Aspose.PDF para Java&#58; una guía completa"
+"title": "Domine la gestión de metadatos PDF con Aspose.PDF para Java: una guía completa"
 "url": "/es/java/metadata-document-info/master-pdf-metadata-management-aspose-pdf-java/"
 "weight": 1
 ---

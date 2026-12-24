@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara memverifikasi kata sandi PDF menggunakan Aspose.PDF untuk .NET dalam C#. Panduan lengkap ini menyederhanakan keamanan dokumen dan kontrol akses."
-"title": "Verifikasi Kata Sandi PDF dengan Aspose.PDF .NET&#58; Panduan Langkah demi Langkah untuk Keamanan & Izin"
+"title": "Verifikasi Kata Sandi PDF dengan Aspose.PDF .NET: Panduan Langkah demi Langkah untuk Keamanan & Izin"
 "url": "/id/net/security-permissions/verify-pdf-passwords-aspose-dot-net-guide/"
 "weight": 1
 ---

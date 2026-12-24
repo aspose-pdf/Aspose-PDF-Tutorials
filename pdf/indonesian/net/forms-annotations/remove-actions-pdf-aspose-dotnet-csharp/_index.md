@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menghapus tindakan yang tidak diinginkan dari file PDF menggunakan Aspose.PDF for .NET di C#. Tingkatkan keterampilan manipulasi PDF Anda dengan tutorial terperinci ini."
-"title": "Hapus Tindakan dari PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Hapus Tindakan dari PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/forms-annotations/remove-actions-pdf-aspose-dotnet-csharp/"
 "weight": 1
 ---

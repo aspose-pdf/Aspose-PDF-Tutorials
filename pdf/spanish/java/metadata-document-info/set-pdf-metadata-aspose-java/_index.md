@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a gestionar y modificar metadatos PDF de forma eficiente con Aspose.PDF para Java. Esta guía explica cómo configurar el autor, el título, las palabras clave y más."
-"title": "Cómo configurar metadatos de PDF con Aspose.PDF para Java&#58; una guía completa"
+"title": "Cómo configurar metadatos de PDF con Aspose.PDF para Java: una guía completa"
 "url": "/es/java/metadata-document-info/set-pdf-metadata-aspose-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF kullanarak PDF tabloları oluşturmayı ve özelleştirmeyi öğrenin. Bu kılavuz kurulum, tablo oluşturma, özelleştirme ve pratik uygulamaları kapsar."
-"title": "Java için Aspose.PDF ile PDF Tabloları Oluşturun ve Özelleştirin&#58; Eksiksiz Bir Kılavuz"
+"title": "Java için Aspose.PDF ile PDF Tabloları Oluşturun ve Özelleştirin: Eksiksiz Bir Kılavuz"
 "url": "/tr/java/tables-lists/create-customize-tables-aspose-pdf-java/"
 "weight": 1
 ---

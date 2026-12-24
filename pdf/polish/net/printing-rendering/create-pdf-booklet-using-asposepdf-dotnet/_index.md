@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak za pomocą Aspose.PDF .NET przekształcić standardowe dokumenty PDF w profesjonalne broszury, korzystając z tego przewodnika krok po kroku."
-"title": "Jak utworzyć broszurę PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik"
+"title": "Jak utworzyć broszurę PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik"
 "url": "/pl/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/"
 "weight": 1
 ---

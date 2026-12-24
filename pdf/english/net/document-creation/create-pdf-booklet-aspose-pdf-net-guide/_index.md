@@ -1,5 +1,5 @@
 ---
-title: "Create a PDF Booklet with Aspose.PDF .NET&#58; Streamlined Step-by-Step Guide"
+title: "Create a PDF Booklet with Aspose.PDF .NET: Streamlined Step-by-Step Guide"
 description: "Learn how to automate PDF booklet creation using Aspose.PDF for .NET. This guide covers setup, implementation, and optimization tips."
 date: "2025-04-12"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a reducir eficazmente el tamaño de sus archivos PDF con Aspose.PDF para .NET con esta guía completa. Optimice sus documentos fácilmente y mejore la eficiencia del almacenamiento."
-"title": "Cómo reducir el tamaño de un PDF con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Cómo reducir el tamaño de un PDF con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/performance-optimization/shrink-pdf-size-aspose-pdf-net/"
 "weight": 1
 ---

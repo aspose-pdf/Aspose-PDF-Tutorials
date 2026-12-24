@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách cải thiện biểu mẫu PDF của bạn bằng Aspose.PDF cho .NET bằng cách tùy chỉnh giao diện và phông chữ của trường biểu mẫu. Làm theo hướng dẫn của chúng tôi để tạo tài liệu chuyên nghiệp."
-"title": "Cách tùy chỉnh các trường biểu mẫu PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách tùy chỉnh các trường biểu mẫu PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/forms-annotations/customize-pdf-form-fields-aspose-dotnet/"
 "weight": 1
 ---

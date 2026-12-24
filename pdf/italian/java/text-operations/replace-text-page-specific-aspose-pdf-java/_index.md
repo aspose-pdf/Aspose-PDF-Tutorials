@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come sostituire in modo efficiente il testo su pagine specifiche di un documento PDF utilizzando Aspose.PDF per Java. Automatizza le tue attività di modifica dei documenti con facilità e precisione."
-"title": "Sostituisci il testo su pagine PDF specifiche utilizzando Aspose.PDF per Java&#58; una guida completa"
+"title": "Sostituisci il testo su pagine PDF specifiche utilizzando Aspose.PDF per Java: una guida completa"
 "url": "/it/java/text-operations/replace-text-page-specific-aspose-pdf-java/"
 "weight": 1
 ---

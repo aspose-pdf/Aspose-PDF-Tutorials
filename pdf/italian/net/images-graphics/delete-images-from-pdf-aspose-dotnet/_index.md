@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come eliminare in modo efficiente tutte le immagini da un PDF utilizzando Aspose.PDF per .NET, migliorando la privacy dei file e riducendone le dimensioni. Segui questa guida passo passo."
-"title": "Come eliminare le immagini da un PDF utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Come eliminare le immagini da un PDF utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/images-graphics/delete-images-from-pdf-aspose-dotnet/"
 "weight": 1
 ---

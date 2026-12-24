@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "了解如何使用 Aspose.PDF for .NET 動態地將文字欄位新增至現有 PDF 表單，輕鬆、精確地增強文件管理。"
-"title": "使用 Aspose.PDF for .NET&#58; 將文字欄位新增至 PDF 表單綜合指南"
+"title": "使用 Aspose.PDF for .NET: 將文字欄位新增至 PDF 表單綜合指南"
 "url": "/zh-hant/net/forms-annotations/add-textfields-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

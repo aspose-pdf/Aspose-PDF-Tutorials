@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 建立具有精確佈局的專業 PDF 文件。發現頁面設定、浮動框和編號標題。"
-"title": "使用 Aspose.PDF for .NET&#58; 建立專業 PDF綜合指南"
+"title": "使用 Aspose.PDF for .NET: 建立專業 PDF綜合指南"
 "url": "/zh-hant/net/document-creation/create-professional-pdf-aspose-dotnet/"
 "weight": 1
 ---

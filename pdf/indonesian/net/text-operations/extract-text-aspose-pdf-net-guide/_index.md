@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengekstrak teks dari PDF menggunakan Aspose.PDF untuk .NET dengan panduan lengkap ini. Kuasai ekstraksi, pencarian, dan analisis teks dalam aplikasi .NET Anda."
-"title": "Ekstrak Teks dari PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Ekstrak Teks dari PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/text-operations/extract-text-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tạo tài liệu PDF có cấu trúc, dễ truy cập bằng Aspose.PDF cho .NET. Nâng cao khả năng truy cập và SEO của PDF của bạn bằng hướng dẫn dành cho nhà phát triển toàn diện này."
-"title": "Làm chủ PDF có cấu trúc với Aspose.PDF cho .NET&#58; Hướng dẫn dành cho nhà phát triển về khả năng truy cập và SEO"
+"title": "Làm chủ PDF có cấu trúc với Aspose.PDF cho .NET: Hướng dẫn dành cho nhà phát triển về khả năng truy cập và SEO"
 "url": "/vi/net/tables-lists/aspose-pdf-net-create-structured-pdfs/"
 "weight": 1
 ---

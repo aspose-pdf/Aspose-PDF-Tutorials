@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Tìm hiểu cách thêm văn bản có định dạng vào tệp PDF của bạn bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm cách mở, chỉnh sửa và định dạng tệp PDF dễ dàng."
-"title": "Cách chỉnh sửa PDF bằng Aspose.PDF cho .NET&#58; Thêm văn bản được định dạng dễ dàng"
+"title": "Cách chỉnh sửa PDF bằng Aspose.PDF cho .NET: Thêm văn bản được định dạng dễ dàng"
 "url": "/vi/net/text-operations/edit-pdfs-aspose-pdf-net-formatted-text/"
 "weight": 1
 ---

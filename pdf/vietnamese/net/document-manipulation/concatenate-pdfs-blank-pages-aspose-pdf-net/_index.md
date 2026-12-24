@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách hợp nhất các tệp PDF và thêm các trang trống bằng Aspose.PDF cho .NET. Tối ưu hóa quy trình quản lý tài liệu của bạn một cách hiệu quả."
-"title": "Cách nối các tệp PDF với các trang trống bằng Aspose.PDF cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách nối các tệp PDF với các trang trống bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/document-manipulation/concatenate-pdfs-blank-pages-aspose-pdf-net/"
 "weight": 1
 ---

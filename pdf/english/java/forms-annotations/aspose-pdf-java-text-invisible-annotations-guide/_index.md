@@ -1,5 +1,5 @@
 ---
-title: "Add Text & Invisible Annotations in PDFs Using Aspose.PDF for Java&#58; A Comprehensive Guide"
+title: "Add Text & Invisible Annotations in PDFs Using Aspose.PDF for Java: A Comprehensive Guide"
 description: "Learn how to add text and invisible annotations in PDFs with Aspose.PDF for Java. Enhance your documents efficiently with our step-by-step guide."
 date: "2025-04-14"
 weight: 1

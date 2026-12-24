@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Узнайте, как оптимизировать шрифты PDF с помощью Aspose.PDF .NET, оптимизируйте свои документы, удалив неиспользуемые шрифты и заменив их на Arial Bold."
-"title": "Оптимизируйте шрифты PDF с помощью Aspose.PDF .NET&#58; Полное руководство по текстовым операциям"
+"title": "Оптимизируйте шрифты PDF с помощью Aspose.PDF .NET: Полное руководство по текстовым операциям"
 "url": "/ru/net/text-operations/optimize-pdf-fonts-aspose-pdf-net-guide/"
 "weight": 1
 ---

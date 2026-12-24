@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Bu detaylı C# eğitimiyle Aspose.PDF for .NET kullanarak bir PDF belgesinin her sayfasına farklı başlıkların nasıl ekleneceğini ve özelleştirileceğini öğrenin."
-"title": "Aspose.PDF for .NET Kullanarak PDF'ye Farklı Başlıklar Nasıl Eklenir&#58; Adım Adım Kılavuz"
+"title": "Aspose.PDF for .NET Kullanarak PDF'ye Farklı Başlıklar Nasıl Eklenir: Adım Adım Kılavuz"
 "url": "/tr/net/document-manipulation/add-different-headers-aspose-pdf-net/"
 "weight": 1
 ---

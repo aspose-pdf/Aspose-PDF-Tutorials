@@ -1,5 +1,5 @@
 ---
-title: "Creating Tagged PDF Tables with Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Creating Tagged PDF Tables with Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to create accessible and tagged PDF tables using Aspose.PDF for .NET. This guide covers everything from basic table creation to adding headers, footers, and summary attributes."
 date: "2025-04-11"
 weight: 1

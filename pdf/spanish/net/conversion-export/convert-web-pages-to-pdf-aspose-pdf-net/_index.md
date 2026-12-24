@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a convertir páginas web a PDF con Aspose.PDF para .NET con este tutorial paso a paso. Ideal para la gestión de documentos y el acceso sin conexión."
-"title": "Cómo convertir páginas web a PDF con Aspose.PDF .NET&#58; una guía completa"
+"title": "Cómo convertir páginas web a PDF con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/conversion-export/convert-web-pages-to-pdf-aspose-pdf-net/"
 "weight": 1
 ---

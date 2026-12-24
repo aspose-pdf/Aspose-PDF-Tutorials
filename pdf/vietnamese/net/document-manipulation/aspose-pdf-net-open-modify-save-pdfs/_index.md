@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Hướng dẫn mã cho Aspose.PDF Net"
-"title": "Làm chủ Aspose.PDF cho .NET&#58; Sửa đổi PDF dễ dàng"
+"title": "Làm chủ Aspose.PDF cho .NET: Sửa đổi PDF dễ dàng"
 "url": "/vi/net/document-manipulation/aspose-pdf-net-open-modify-save-pdfs/"
 "weight": 1
 ---

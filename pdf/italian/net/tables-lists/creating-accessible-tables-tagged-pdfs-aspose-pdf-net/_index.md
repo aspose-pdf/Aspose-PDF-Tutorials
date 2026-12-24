@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come creare e formattare tabelle accessibili nei PDF con tag utilizzando Aspose.PDF per .NET. Garantisci la conformità agli standard di accessibilità."
-"title": "Creazione di tabelle accessibili in PDF con tag con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Creazione di tabelle accessibili in PDF con tag con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/tables-lists/creating-accessible-tables-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

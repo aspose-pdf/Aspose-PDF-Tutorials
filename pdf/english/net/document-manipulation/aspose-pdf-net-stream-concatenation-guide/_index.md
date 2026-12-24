@@ -1,5 +1,5 @@
 ---
-title: "How to Concatenate PDF Streams Using Aspose.PDF for .NET&#58; A Complete Guide"
+title: "How to Concatenate PDF Streams Using Aspose.PDF for .NET: A Complete Guide"
 description: "Learn how to concatenate PDF streams using Aspose.PDF for .NET with this comprehensive guide. Explore step-by-step instructions, prerequisites, and practical applications."
 date: "2025-04-12"
 weight: 1

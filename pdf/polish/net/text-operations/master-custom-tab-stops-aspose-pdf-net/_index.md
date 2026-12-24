@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak korzystać z niestandardowych tabulatorów w dokumentach PDF za pomocą Aspose.PDF dla platformy .NET, co pozwoli Ci udoskonalić umiejętności formatowania dokumentów i prezentacji."
-"title": "Opanuj niestandardowe tabulatory w plikach PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj niestandardowe tabulatory w plikach PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/text-operations/master-custom-tab-stops-aspose-pdf-net/"
 "weight": 1
 ---

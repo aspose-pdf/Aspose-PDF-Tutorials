@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u door PDF-bladwijzers kunt itereren met Aspose.PDF voor .NET. Verbeter uw documentbeheer met deze stapsgewijze handleiding."
-"title": "PDF-bladwijzers herhalen in .NET met Aspose.PDF&#58; een uitgebreide handleiding"
+"title": "PDF-bladwijzers herhalen in .NET met Aspose.PDF: een uitgebreide handleiding"
 "url": "/nl/net/bookmarks-navigation/iterate-pdf-bookmarks-aspose-pdf-dotnet/"
 "weight": 1
 ---

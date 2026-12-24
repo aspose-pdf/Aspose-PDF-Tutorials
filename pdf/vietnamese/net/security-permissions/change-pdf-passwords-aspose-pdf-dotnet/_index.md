@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách thay đổi cả mật khẩu chủ sở hữu và người dùng trong tài liệu PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế để quản lý PDF an toàn."
-"title": "Cách thay đổi mật khẩu PDF bằng Aspose.PDF cho .NET&#58; Bảo mật tài liệu của bạn dễ dàng"
+"title": "Cách thay đổi mật khẩu PDF bằng Aspose.PDF cho .NET: Bảo mật tài liệu của bạn dễ dàng"
 "url": "/vi/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/"
 "weight": 1
 ---

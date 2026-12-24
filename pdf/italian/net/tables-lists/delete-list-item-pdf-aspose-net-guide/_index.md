@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come eliminare in modo efficiente gli elementi di un elenco nei moduli PDF utilizzando Aspose.PDF per .NET. Questa guida completa illustra la configurazione, gli esempi di codice e le best practice."
-"title": "Come eliminare elementi di elenco dai PDF utilizzando Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Come eliminare elementi di elenco dai PDF utilizzando Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/tables-lists/delete-list-item-pdf-aspose-net-guide/"
 "weight": 1
 ---

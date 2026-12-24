@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Naučte se, jak efektivně spravovat anotace PDF pomocí nástroje Aspose.PDF pro Javu. Tato příručka se zabývá bezproblémovým otevíráním, procházením a manipulací s anotacemi PDF."
-"title": "Zvládnutí práce s anotacemi PDF pomocí Aspose.PDF v Javě&#58; Komplexní průvodce"
+"title": "Zvládnutí práce s anotacemi PDF pomocí Aspose.PDF v Javě: Komplexní průvodce"
 "url": "/cs/java/forms-annotations/mastering-pdf-annotation-aspose-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": ".NET için Aspose.PDF kullanarak PDF'ler içindeki radyo düğmelerini programatik olarak nasıl seçeceğinizi öğrenin. Bu kılavuz kurulumu, kod örneklerini ve pratik uygulamaları kapsar."
-"title": "Aspose.PDF .NET&#58;i Kullanarak PDF'de Bir Radyo Düğmesi Nasıl Seçilir Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF .NET:i Kullanarak PDF'de Bir Radyo Düğmesi Nasıl Seçilir Kapsamlı Bir Kılavuz"
 "url": "/tr/net/forms-annotations/select-radio-button-aspose-pdf-net/"
 "weight": 1
 ---

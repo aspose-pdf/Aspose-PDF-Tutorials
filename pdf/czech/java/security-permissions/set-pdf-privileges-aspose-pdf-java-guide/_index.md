@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Naučte se, jak nastavit oprávnění pro PDF dokumenty pomocí Aspose.PDF pro Javu. Tato příručka popisuje nastavení oprávnění, šifrování souborů a osvědčené postupy pro bezpečné sdílení dokumentů."
-"title": "Jak nastavit oprávnění PDF pomocí Aspose.PDF v Javě&#58; Bezpečný průvodce správou dokumentů"
+"title": "Jak nastavit oprávnění PDF pomocí Aspose.PDF v Javě: Bezpečný průvodce správou dokumentů"
 "url": "/cs/java/security-permissions/set-pdf-privileges-aspose-pdf-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách bảo mật tài liệu PDF của bạn bằng mã hóa AES-256 trong Java với Aspose.PDF. Thực hiện theo hướng dẫn toàn diện này để tăng cường bảo mật tài liệu và bảo vệ thông tin nhạy cảm."
-"title": "Cách mã hóa PDF bằng AES-256 với Aspose.PDF cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách mã hóa PDF bằng AES-256 với Aspose.PDF cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/security-permissions/encrypt-pdf-aes-256-aspose-java/"
 "weight": 1
 ---

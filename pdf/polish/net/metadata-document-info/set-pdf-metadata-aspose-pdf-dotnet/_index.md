@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Dowiedz się, jak skutecznie ustawiać metadane, takie jak autor, tytuł i słowa kluczowe w plikach PDF, korzystając z Aspose.PDF dla .NET. Uprość swój przepływ pracy w zakresie zarządzania dokumentami dzięki temu kompleksowemu przewodnikowi."
-"title": "Ustawianie metadanych dokumentu PDF za pomocą Aspose.PDF dla .NET&#58; Podręcznik programisty"
+"title": "Ustawianie metadanych dokumentu PDF za pomocą Aspose.PDF dla .NET: Podręcznik programisty"
 "url": "/pl/net/metadata-document-info/set-pdf-metadata-aspose-pdf-dotnet/"
 "weight": 1
 ---

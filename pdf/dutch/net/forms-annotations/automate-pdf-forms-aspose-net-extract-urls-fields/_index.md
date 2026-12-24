@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u de gegevensextractie uit PDF-formulieren kunt automatiseren met Aspose.PDF voor .NET. Deze handleiding behandelt het efficiënt extraheren van veldwaarden en het ophalen van URL's van verzendknoppen."
-"title": "PDF-formulieren automatiseren met Aspose.PDF voor .NET&#58; handleiding voor het extraheren van velden en URL's"
+"title": "PDF-formulieren automatiseren met Aspose.PDF voor .NET: handleiding voor het extraheren van velden en URL's"
 "url": "/nl/net/forms-annotations/automate-pdf-forms-aspose-net-extract-urls-fields/"
 "weight": 1
 ---

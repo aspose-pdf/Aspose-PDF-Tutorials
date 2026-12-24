@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用串流輸出透過 Aspose.PDF for .NET 將 PDF 檔案轉換為 HTML。增強您的網路整合和可存取性。"
-"title": "使用 Aspose.PDF for .NET&#58; 將 PDF 轉換為 HTML流輸出指南"
+"title": "使用 Aspose.PDF for .NET: 將 PDF 轉換為 HTML流輸出指南"
 "url": "/zh-hant/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/"
 "weight": 1
 ---

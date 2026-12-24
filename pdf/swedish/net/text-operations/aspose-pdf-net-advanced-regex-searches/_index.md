@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Lär dig hur du utför avancerade regex-sökningar i PDF-dokument med Aspose.PDF för .NET, inklusive exakta matchningar, skiftlägeskänslighet och hyperlänkextraktion."
-"title": "Avancerade Regex-sökningar i PDF-filer med Aspose.PDF .NET &#5; En omfattande guide"
+"title": "Avancerade Regex-sökningar i PDF-filer med Aspose.PDF .NET: En omfattande guide"
 "url": "/sv/net/text-operations/aspose-pdf-net-advanced-regex-searches/"
 "weight": 1
 ---

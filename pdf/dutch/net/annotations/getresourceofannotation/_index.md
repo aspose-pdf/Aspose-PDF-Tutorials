@@ -1,5 +1,5 @@
 ---
-"description": "Ontdek de kracht van PDF-beheer met Aspose.PDF voor .NET&#58; uw go-to-bibliotheek voor naadloze PDF-annotatie en -manipulatie."
+"description": "Ontdek de kracht van PDF-beheer met Aspose.PDF voor .NET: uw go-to-bibliotheek voor naadloze PDF-annotatie en -manipulatie."
 "linktitle": "Ontvang bron van annotatie"
 "second_title": "Aspose.PDF voor .NET API-referentie"
 "title": "Ontvang bron van annotatie"

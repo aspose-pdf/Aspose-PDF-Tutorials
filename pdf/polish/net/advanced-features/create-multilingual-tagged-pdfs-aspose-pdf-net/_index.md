@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak tworzyć dostępne wielojęzyczne, oznaczone dokumenty PDF przy użyciu Aspose.PDF dla platformy .NET, zwiększając w ten sposób komfort użytkowania i dostępność."
-"title": "Tworzenie wielojęzycznych oznaczonych plików PDF za pomocą Aspose.PDF dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Tworzenie wielojęzycznych oznaczonych plików PDF za pomocą Aspose.PDF dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/advanced-features/create-multilingual-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

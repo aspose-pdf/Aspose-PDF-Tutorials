@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u onderliggende bladwijzers toevoegt aan PDF-documenten met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Voeg kinderbladwijzers toe aan PDF's met Aspose.PDF voor .NET&#58; een complete handleiding"
+"title": "Voeg kinderbladwijzers toe aan PDF's met Aspose.PDF voor .NET: een complete handleiding"
 "url": "/nl/net/bookmarks-navigation/add-child-bookmarks-aspose-pdf-net-guide/"
 "weight": 1
 ---

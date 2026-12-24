@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "學習使用 Aspose.PDF for .NET 無縫處理 PDF 文件中的字型替換。本教程提供了有關設定和實施有效解決方案的逐步指導。"
-"title": "使用 Aspose.PDF for .NET&#58; 掌握 PDF 中的字體替換綜合指南"
+"title": "使用 Aspose.PDF for .NET: 掌握 PDF 中的字體替換綜合指南"
 "url": "/zh-hant/net/text-operations/mastering-font-substitution-aspose-pdf-net/"
 "weight": 1
 ---

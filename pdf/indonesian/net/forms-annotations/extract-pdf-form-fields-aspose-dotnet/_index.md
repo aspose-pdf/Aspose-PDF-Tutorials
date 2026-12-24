@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara mengekstrak data dari formulir PDF secara efisien menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, pengambilan data di lapangan, dan aplikasi praktis."
-"title": "Ekstrak Bidang Formulir PDF Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Ekstrak Bidang Formulir PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/forms-annotations/extract-pdf-form-fields-aspose-dotnet/"
 "weight": 1
 ---

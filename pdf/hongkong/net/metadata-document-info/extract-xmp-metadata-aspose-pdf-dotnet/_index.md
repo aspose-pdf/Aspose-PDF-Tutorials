@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 從 PDF 文件中高效提取 XMP 元資料。請按照本詳細指南中的逐步說明和實際應用進行操作。"
-"title": "如何使用 Aspose.PDF for .NET 從 PDF 擷取 XMP 元資料&#58;完整指南"
+"title": "如何使用 Aspose.PDF for .NET 從 PDF 擷取 XMP 元資料:完整指南"
 "url": "/zh-hant/net/metadata-document-info/extract-xmp-metadata-aspose-pdf-dotnet/"
 "weight": 1
 ---

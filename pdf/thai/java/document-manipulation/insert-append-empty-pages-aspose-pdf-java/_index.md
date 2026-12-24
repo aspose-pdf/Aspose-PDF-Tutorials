@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "เรียนรู้วิธีการแทรกและผนวกหน้าว่างในเอกสาร PDF โดยใช้ Aspose.PDF สำหรับ Java คู่มือนี้ครอบคลุมถึงการตั้งค่า การใช้งาน และแนวทางปฏิบัติที่ดีที่สุด"
-"title": "แทรกหรือผนวกหน้าว่างใน PDF โดยใช้ Aspose.PDF Java&#58; คู่มือฉบับสมบูรณ์"
+"title": "แทรกหรือผนวกหน้าว่างใน PDF โดยใช้ Aspose.PDF Java: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/document-manipulation/insert-append-empty-pages-aspose-pdf-java/"
 "weight": 1
 ---

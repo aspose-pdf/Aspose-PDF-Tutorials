@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u moeiteloos tabellen in PDF's kunt maken en vormgeven met Aspose.PDF voor Java. Deze handleiding behandelt de installatie, verticale onderbrekingen, koptekstopmaak en meer."
-"title": "PDF-tabellen maken en stylen met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "PDF-tabellen maken en stylen met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/tables-lists/create-style-tables-aspose-pdf-java/"
 "weight": 1
 ---

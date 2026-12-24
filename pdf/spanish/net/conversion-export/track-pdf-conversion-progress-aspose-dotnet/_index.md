@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a supervisar eficientemente el progreso de la conversión de PDF con Aspose.PDF para .NET. Siga esta guía paso a paso para optimizar los flujos de trabajo de documentos y mejorar la experiencia de los usuarios."
-"title": "Cómo seguir el progreso de la conversión de PDF con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Cómo seguir el progreso de la conversión de PDF con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/"
 "weight": 1
 ---

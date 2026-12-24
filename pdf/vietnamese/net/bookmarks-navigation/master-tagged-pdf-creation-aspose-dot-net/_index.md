@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tạo PDF có gắn thẻ có thể truy cập bằng Aspose.PDF .NET. Hướng dẫn này bao gồm thiết lập, kỹ thuật gắn thẻ, kiểm tra tuân thủ và các ứng dụng thực tế để tăng cường khả năng truy cập tài liệu."
-"title": "Master Tagged PDF Creation với Aspose.PDF .NET&#58; Nâng cao khả năng truy cập và điều hướng"
+"title": "Master Tagged PDF Creation với Aspose.PDF .NET: Nâng cao khả năng truy cập và điều hướng"
 "url": "/vi/net/bookmarks-navigation/master-tagged-pdf-creation-aspose-dot-net/"
 "weight": 1
 ---

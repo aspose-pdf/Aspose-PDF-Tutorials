@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "जावा के लिए Aspose.PDF का उपयोग करके गतिशील, गणितीय रूप से समृद्ध PDF दस्तावेज़ बनाना सीखें। यह गाइड सेटअप से लेकर LaTeX स्क्रिप्ट एम्बेड करने तक सब कुछ कवर करती है।"
-"title": "Aspose.PDF for Java का उपयोग करके LaTeX-संचालित PDF उत्पन्न करें&#58; एक व्यापक गाइड"
+"title": "Aspose.PDF for Java का उपयोग करके LaTeX-संचालित PDF उत्पन्न करें: एक व्यापक गाइड"
 "url": "/hi/java/document-creation/generate-latex-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

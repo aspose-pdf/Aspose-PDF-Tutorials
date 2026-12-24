@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u dynamische en interactieve PDF-documenten met meerdere lagen maakt met Aspose.PDF voor .NET met deze stapsgewijze handleiding."
-"title": "Hoe u PDF's met meerdere lagen maakt met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u PDF's met meerdere lagen maakt met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

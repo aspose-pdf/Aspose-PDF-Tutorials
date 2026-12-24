@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menambahkan dan menata teks dalam PDF menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup pengaturan, penataan, hyperlink, dan aplikasi praktis."
-"title": "Kuasai Manipulasi Teks PDF dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Kuasai Manipulasi Teks PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/text-operations/mastering-pdf-text-manipulation-aspose-dotnet/"
 "weight": 1
 ---

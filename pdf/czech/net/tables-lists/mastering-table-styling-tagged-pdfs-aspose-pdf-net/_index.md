@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Naučte se stylovat tabulky v tagovaných PDF souborech pomocí Aspose.PDF pro .NET. Zlepšete přístupnost a estetiku a zároveň zajistěte soulad se standardy PDF/UA."
-"title": "Zvládnutí stylingu tabulek v tagovaných PDF souborech s Aspose.PDF pro .NET&#58; Komplexní průvodce"
+"title": "Zvládnutí stylingu tabulek v tagovaných PDF souborech s Aspose.PDF pro .NET: Komplexní průvodce"
 "url": "/cs/net/tables-lists/mastering-table-styling-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

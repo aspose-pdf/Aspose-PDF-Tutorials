@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara meratakan bidang formulir PDF menggunakan Aspose.PDF untuk .NET. Pastikan dokumen Anda tetap tidak dapat diedit dengan panduan pengembang yang komprehensif ini."
-"title": "Cara Meratakan Kolom Formulir PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Pengembang"
+"title": "Cara Meratakan Kolom Formulir PDF Menggunakan Aspose.PDF untuk .NET: Panduan Pengembang"
 "url": "/id/net/forms-annotations/flatten-pdf-form-fields-aspose-net/"
 "weight": 1
 ---

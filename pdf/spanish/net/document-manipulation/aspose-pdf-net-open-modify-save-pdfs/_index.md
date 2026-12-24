@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Un tutorial de código para Aspose.PDF Net"
-"title": "Dominando Aspose.PDF para .NET&#58; Modifique archivos PDF sin esfuerzo"
+"title": "Dominando Aspose.PDF para .NET: Modifique archivos PDF sin esfuerzo"
 "url": "/es/net/document-manipulation/aspose-pdf-net-open-modify-save-pdfs/"
 "weight": 1
 ---

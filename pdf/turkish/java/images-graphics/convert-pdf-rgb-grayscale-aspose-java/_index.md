@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java kullanarak renkli PDF belgelerini gri tonlamalıya nasıl dönüştüreceğinizi öğrenin. Dosya boyutunu küçültmek ve belgelerinizi optimize etmek için bu adım adım kılavuzu izleyin."
-"title": "Aspose.PDF for Java Kullanarak PDF RGB'yi Gri Tonlamaya Dönüştürme&#58; Adım Adım Kılavuz"
+"title": "Aspose.PDF for Java Kullanarak PDF RGB'yi Gri Tonlamaya Dönüştürme: Adım Adım Kılavuz"
 "url": "/tr/java/images-graphics/convert-pdf-rgb-grayscale-aspose-java/"
 "weight": 1
 ---

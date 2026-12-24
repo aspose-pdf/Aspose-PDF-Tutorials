@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak bezpiecznie redagować pliki PDF za pomocą Aspose.PDF .NET. Ten przewodnik obejmuje podejścia oparte na adnotacjach i fasadach, zapewniając zgodność dokumentów."
-"title": "Opanowanie redakcji PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik po bezpiecznym przetwarzaniu dokumentów"
+"title": "Opanowanie redakcji PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik po bezpiecznym przetwarzaniu dokumentów"
 "url": "/pl/net/security-permissions/mastering-pdf-redaction-aspose-pdf-net-guide/"
 "weight": 1
 ---

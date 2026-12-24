@@ -1,5 +1,5 @@
 ---
-title: "How to Retrieve PDF Page Count Using Aspose.PDF Java&#58; A Step-by-Step Guide"
+title: "How to Retrieve PDF Page Count Using Aspose.PDF Java: A Step-by-Step Guide"
 description: "Learn how to efficiently retrieve the page count of a PDF document using Aspose.PDF for Java. This guide covers setup, implementation, and practical applications."
 date: "2025-04-14"
 weight: 1

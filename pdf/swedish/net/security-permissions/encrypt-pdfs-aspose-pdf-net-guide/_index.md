@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Lär dig hur du krypterar PDF-filer med användar- och ägarlösenord med Aspose.PDF för .NET. Säkra dina dokument med AES 256-bitars kryptering i den här detaljerade steg-för-steg-guiden."
-"title": "Kryptera PDF-filer med Aspose.PDF .NET &#58; En omfattande guide till säkerhet och behörigheter"
+"title": "Kryptera PDF-filer med Aspose.PDF .NET: En omfattande guide till säkerhet och behörigheter"
 "url": "/sv/net/security-permissions/encrypt-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a reemplazar la primera aparición de texto en un PDF con Aspose.PDF para .NET. Esta guía abarca la configuración, ejemplos de código y aplicaciones prácticas."
-"title": "Reemplazar el primer texto en un PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Reemplazar el primer texto en un PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/document-manipulation/replace-first-text-occurrence-aspose-pdf-net/"
 "weight": 1
 ---

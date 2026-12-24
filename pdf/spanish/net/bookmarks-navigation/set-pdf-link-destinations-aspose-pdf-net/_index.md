@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a actualizar dinámicamente enlaces PDF con Aspose.PDF para .NET. Esta guía abarca la configuración, la implementación y la resolución de problemas para modificar hipervínculos en C#."
-"title": "Establecer destinos de enlaces PDF con Aspose.PDF para .NET&#58; una guía completa para actualizar hipervínculos en archivos PDF"
+"title": "Establecer destinos de enlaces PDF con Aspose.PDF para .NET: una guía completa para actualizar hipervínculos en archivos PDF"
 "url": "/es/net/bookmarks-navigation/set-pdf-link-destinations-aspose-pdf-net/"
 "weight": 1
 ---

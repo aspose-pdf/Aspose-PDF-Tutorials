@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a cambiar fácilmente el color del texto de los enlaces en archivos PDF con Aspose.PDF para .NET. Esta guía completa incluye consejos de instalación, implementación y optimización."
-"title": "Cómo actualizar el color del texto del enlace PDF con Aspose.PDF .NET&#58; una guía completa"
+"title": "Cómo actualizar el color del texto del enlace PDF con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/document-manipulation/update-pdf-link-text-color-aspose-net/"
 "weight": 1
 ---

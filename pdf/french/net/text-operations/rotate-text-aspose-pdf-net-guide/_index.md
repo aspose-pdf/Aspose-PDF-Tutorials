@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Maîtrisez la rotation de texte dans vos PDF avec Aspose.PDF pour .NET grâce à ce guide complet. Découvrez comment améliorer efficacement la mise en page de vos documents grâce à la rotation du texte."
-"title": "Comment faire pivoter du texte dans un fichier PDF à l'aide d'Aspose.PDF pour .NET &#58; un guide étape par étape"
+"title": "Comment faire pivoter du texte dans un fichier PDF à l'aide d'Aspose.PDF pour .NET: un guide étape par étape"
 "url": "/fr/net/text-operations/rotate-text-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF 문서에 사용자 지정 글꼴을 삽입하고 여러 플랫폼에서 일관된 타이포그래피를 유지하는 방법을 알아보세요. 코드 예제와 함께 단계별 가이드를 따라해 보세요."
-"title": "Aspose.PDF for Java를 사용하여 PDF에 사용자 정의 글꼴 삽입하기&#58; 완벽한 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF에 사용자 정의 글꼴 삽입하기: 완벽한 가이드"
 "url": "/ko/java/text-operations/embed-custom-fonts-aspose-pdf-java/"
 "weight": 1
 ---

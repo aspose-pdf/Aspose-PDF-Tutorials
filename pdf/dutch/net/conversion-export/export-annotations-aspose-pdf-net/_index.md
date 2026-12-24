@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u efficiënt annotaties uit PDF's kunt exporteren met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en aanbevolen procedures."
-"title": "PDF-annotaties exporteren met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "PDF-annotaties exporteren met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/conversion-export/export-annotations-aspose-pdf-net/"
 "weight": 1
 ---

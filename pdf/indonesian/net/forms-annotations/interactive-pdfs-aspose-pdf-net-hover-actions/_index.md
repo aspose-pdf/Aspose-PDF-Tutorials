@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuat PDF interaktif menggunakan Aspose.PDF untuk .NET dengan menambahkan tindakan mengarahkan kursor tetikus. Tingkatkan keterlibatan dan pemahaman pengguna dalam dokumen seperti laporan, formulir, dan manual."
-"title": "Membuat PDF Interaktif dengan Aspose.PDF .NET&#58; Menerapkan Tindakan Hover untuk Keterlibatan yang Ditingkatkan"
+"title": "Membuat PDF Interaktif dengan Aspose.PDF .NET: Menerapkan Tindakan Hover untuk Keterlibatan yang Ditingkatkan"
 "url": "/id/net/forms-annotations/interactive-pdfs-aspose-pdf-net-hover-actions/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "C# dilinde yazılmış bu adım adım eğitimle Aspose.PDF for .NET'i kullanarak PDF'den belirli sayfaları etkili bir şekilde nasıl sileceğinizi öğrenin."
-"title": "Aspose.PDF ve C# Streams Kullanarak PDF Sayfalarını Silin&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.PDF ve C# Streams Kullanarak PDF Sayfalarını Silin: Eksiksiz Bir Kılavuz"
 "url": "/tr/net/document-manipulation/delete-pdf-pages-aspose-pdf-c-sharp-streams/"
 "weight": 1
 ---

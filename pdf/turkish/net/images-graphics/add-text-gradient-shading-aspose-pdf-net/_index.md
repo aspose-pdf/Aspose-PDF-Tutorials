@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak PDF'lere degradeli gölgeli metin eklemeyi öğrenin. Belge estetiğini ve okunabilirliğini geliştirmek için bu kılavuzu izleyin."
-"title": "Aspose.PDF for .NET&#58;te Gradient Gölgelendirmeli Metin Ekleme Adım Adım Kılavuz"
+"title": "Aspose.PDF for .NET:te Gradient Gölgelendirmeli Metin Ekleme Adım Adım Kılavuz"
 "url": "/tr/net/images-graphics/add-text-gradient-shading-aspose-pdf-net/"
 "weight": 1
 ---

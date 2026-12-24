@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách thay thế hình ảnh hiệu quả trong PDF bằng Aspose.PDF cho Java. Hướng dẫn từng bước này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Cách thay thế hình ảnh trong PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách thay thế hình ảnh trong PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/images-graphics/replace-image-aspose-pdf-java-guide/"
 "weight": 1
 ---

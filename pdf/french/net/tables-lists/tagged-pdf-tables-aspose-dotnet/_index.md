@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Apprenez à créer des tableaux PDF accessibles et balisés avec Aspose.PDF pour .NET. Ce guide couvre tous les aspects, de la création de tableaux de base à l'ajout d'en-têtes, de pieds de page et d'attributs de résumé."
-"title": "Création de tableaux PDF balisés avec Aspose.PDF pour .NET &#58; un guide complet"
+"title": "Création de tableaux PDF balisés avec Aspose.PDF pour .NET: un guide complet"
 "url": "/fr/net/tables-lists/tagged-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

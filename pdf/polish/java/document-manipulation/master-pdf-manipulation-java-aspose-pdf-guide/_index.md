@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak programowo edytować, konwertować i zarządzać plikami PDF za pomocą Aspose.PDF dla Java. Usprawnij skutecznie przepływy pracy nad dokumentami."
-"title": "Opanuj manipulację plikami PDF w Javie za pomocą Aspose.PDF&#58; Podręcznik programisty"
+"title": "Opanuj manipulację plikami PDF w Javie za pomocą Aspose.PDF: Podręcznik programisty"
 "url": "/pl/java/document-manipulation/master-pdf-manipulation-java-aspose-pdf-guide/"
 "weight": 1
 ---

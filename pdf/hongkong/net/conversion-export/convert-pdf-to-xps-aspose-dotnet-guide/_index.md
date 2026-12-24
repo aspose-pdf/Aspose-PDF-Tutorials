@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 將 PDF 檔案轉換為 XPS 格式。按照我們的逐步指南，包括設定和優化提示。"
-"title": "如何使用 Aspose.PDF for .NET&#58; 將 PDF 轉換為 XPS開發者指南"
+"title": "如何使用 Aspose.PDF for .NET: 將 PDF 轉換為 XPS開發者指南"
 "url": "/zh-hant/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/"
 "weight": 1
 ---

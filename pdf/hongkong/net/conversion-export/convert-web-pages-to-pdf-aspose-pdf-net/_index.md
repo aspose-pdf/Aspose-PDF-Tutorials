@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "透過本逐步教學了解如何使用 Aspose.PDF for .NET 將網頁轉換為 PDF。非常適合文件管理和離線存取。"
-"title": "如何使用 Aspose.PDF .NET&#58; 將網頁轉換為 PDF綜合指南"
+"title": "如何使用 Aspose.PDF .NET: 將網頁轉換為 PDF綜合指南"
 "url": "/zh-hant/net/conversion-export/convert-web-pages-to-pdf-aspose-pdf-net/"
 "weight": 1
 ---

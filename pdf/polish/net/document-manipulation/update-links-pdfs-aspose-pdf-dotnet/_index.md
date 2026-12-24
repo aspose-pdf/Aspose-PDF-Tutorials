@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak programowo aktualizować łącza w plikach PDF za pomocą Aspose.PDF dla .NET. Automatyzuj aktualizacje łączy efektywnie dzięki temu przewodnikowi krok po kroku."
-"title": "Jak aktualizować łącza w plikach PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak aktualizować łącza w plikach PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/document-manipulation/update-links-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

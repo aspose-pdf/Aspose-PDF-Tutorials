@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Ismerje meg, hogyan ellenőrizheti a digitális aláírásokat PDF fájlokban az Aspose.PDF for .NET segítségével. Biztosítsa a dokumentumok integritását és hitelességét lépésről lépésre bemutató útmutatónkkal."
-"title": "Az Aspose.PDF .NET elsajátítása&#58; Digitális aláírások ellenőrzése PDF fájlokban"
+"title": "Az Aspose.PDF .NET elsajátítása: Digitális aláírások ellenőrzése PDF fájlokban"
 "url": "/hu/net/digital-signatures/aspose-pdf-net-verify-digital-signature/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thu nhỏ hình ảnh trong tệp PDF bằng Aspose.PDF cho .NET, giảm kích thước tệp trong khi vẫn duy trì chất lượng. Hoàn hảo để tải nhanh hơn và lưu trữ hiệu quả."
-"title": "Thu nhỏ hình ảnh nhanh chóng trong PDF với Aspose.PDF .NET&#58; Tối ưu hóa và nén hình ảnh hiệu quả"
+"title": "Thu nhỏ hình ảnh nhanh chóng trong PDF với Aspose.PDF .NET: Tối ưu hóa và nén hình ảnh hiệu quả"
 "url": "/vi/net/images-graphics/optimize-pdf-images-aspose-net-fast-compression/"
 "weight": 1
 ---

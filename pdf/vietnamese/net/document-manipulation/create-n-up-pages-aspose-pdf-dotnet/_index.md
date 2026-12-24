@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách tạo tài liệu PDF nhiều trang (N-Up) từ các trang đơn lẻ bằng Aspose.PDF cho .NET. Tối ưu hóa quy trình xử lý tài liệu của bạn một cách hiệu quả."
-"title": "Tạo trang N-Up trong .NET bằng Aspose.PDF&#58; Hướng dẫn toàn diện"
+"title": "Tạo trang N-Up trong .NET bằng Aspose.PDF: Hướng dẫn toàn diện"
 "url": "/vi/net/document-manipulation/create-n-up-pages-aspose-pdf-dotnet/"
 "weight": 1
 ---

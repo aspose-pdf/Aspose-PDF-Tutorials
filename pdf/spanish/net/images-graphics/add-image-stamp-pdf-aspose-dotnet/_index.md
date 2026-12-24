@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a añadir sellos de imagen, como logotipos o marcas de agua, a sus archivos PDF con Aspose.PDF para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo añadir un sello de imagen a un PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo añadir un sello de imagen a un PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/"
 "weight": 1
 ---

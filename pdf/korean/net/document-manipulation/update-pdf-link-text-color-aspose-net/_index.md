@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 링크의 텍스트 색상을 쉽게 변경하는 방법을 알아보세요. 이 종합 가이드에서는 설치, 구현 및 최적화 팁을 다룹니다."
-"title": "Aspose.PDF .NET을 사용하여 PDF 링크 텍스트 색상을 업데이트하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.PDF .NET을 사용하여 PDF 링크 텍스트 색상을 업데이트하는 방법: 완벽한 가이드"
 "url": "/ko/net/document-manipulation/update-pdf-link-text-color-aspose-net/"
 "weight": 1
 ---

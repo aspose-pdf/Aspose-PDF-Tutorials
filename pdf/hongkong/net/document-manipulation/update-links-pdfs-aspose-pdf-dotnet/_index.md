@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 以程式設計方式更新 PDF 檔案中的連結。請按照本逐步指南有效地自動更新連結。"
-"title": "如何使用 Aspose.PDF for .NET 更新 PDF 檔案中的連結&#58;綜合指南"
+"title": "如何使用 Aspose.PDF for .NET 更新 PDF 檔案中的連結:綜合指南"
 "url": "/zh-hant/net/document-manipulation/update-links-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak bez wysiłku wyodrębniać obrazy z dokumentów PDF za pomocą Aspose.PDF dla .NET dzięki temu kompleksowemu przewodnikowi dla programistów. Ulepsz swój przepływ pracy przetwarzania dokumentów już dziś."
-"title": "Jak wyodrębnić obrazy z plików PDF za pomocą Aspose.PDF dla .NET&#58; Podręcznik programisty"
+"title": "Jak wyodrębnić obrazy z plików PDF za pomocą Aspose.PDF dla .NET: Podręcznik programisty"
 "url": "/pl/net/images-graphics/extract-images-from-pdf-aspose-net-guide/"
 "weight": 1
 ---

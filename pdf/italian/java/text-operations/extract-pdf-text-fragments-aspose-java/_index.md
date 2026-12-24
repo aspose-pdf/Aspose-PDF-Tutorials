@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come estrarre in modo efficiente frammenti di testo specifici da documenti PDF utilizzando Aspose.PDF per Java. Questa guida illustra la configurazione, l'utilizzo e le applicazioni pratiche."
-"title": "Come estrarre frammenti di testo PDF con Aspose.PDF per Java&#58; una guida completa"
+"title": "Come estrarre frammenti di testo PDF con Aspose.PDF per Java: una guida completa"
 "url": "/it/java/text-operations/extract-pdf-text-fragments-aspose-java/"
 "weight": 1
 ---

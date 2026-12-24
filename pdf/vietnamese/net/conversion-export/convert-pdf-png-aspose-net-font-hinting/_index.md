@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách chuyển đổi tài liệu PDF thành hình ảnh PNG chất lượng cao bằng Aspose.PDF .NET, đảm bảo hiển thị văn bản sắc nét thông qua gợi ý phông chữ."
-"title": "Chuyển đổi PDF sang PNG với Aspose.PDF .NET&#58; Tăng cường gợi ý phông chữ để hiển thị văn bản sắc nét"
+"title": "Chuyển đổi PDF sang PNG với Aspose.PDF .NET: Tăng cường gợi ý phông chữ để hiển thị văn bản sắc nét"
 "url": "/vi/net/conversion-export/convert-pdf-png-aspose-net-font-hinting/"
 "weight": 1
 ---

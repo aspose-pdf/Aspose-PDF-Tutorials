@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java के लिए Aspose.PDF का उपयोग करके PDF में मेटाडेटा निकालना और एन्क्रिप्शन को मान्य करना सीखें। इस व्यापक गाइड के साथ अपने दस्तावेज़ प्रबंधन कौशल को बेहतर बनाएँ।"
-"title": "PDF मैनिपुलेशन में महारत हासिल करें&#58; Java के लिए Aspose.PDF का उपयोग करके मेटाडेटा निकालें और एन्क्रिप्शन को मान्य करें"
+"title": "PDF मैनिपुलेशन में महारत हासिल करें: Java के लिए Aspose.PDF का उपयोग करके मेटाडेटा निकालें और एन्क्रिप्शन को मान्य करें"
 "url": "/hi/java/security-permissions/pdf-manipulation-metadata-encryption-validation-aspose-pdf-java/"
 "weight": 1
 ---

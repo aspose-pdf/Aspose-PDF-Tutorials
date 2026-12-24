@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 建立可存取的多語言標記 PDF 文檔，以增強使用者體驗和可訪問性。"
-"title": "使用 Aspose.PDF for .NET&#58; 建立多語言標記 PDF綜合指南"
+"title": "使用 Aspose.PDF for .NET: 建立多語言標記 PDF綜合指南"
 "url": "/zh-hant/net/advanced-features/create-multilingual-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

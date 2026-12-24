@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 新增虛線來增強您的 PDF 文件。請按照本逐步指南操作，即可獲得精緻、專業的外觀。"
-"title": "如何使用 Aspose.PDF for .NET 在 PDF 中建立虛線&#58;逐步指南"
+"title": "如何使用 Aspose.PDF for .NET 在 PDF 中建立虛線:逐步指南"
 "url": "/zh-hant/net/images-graphics/create-dashed-lines-aspose-pdf-net/"
 "weight": 1
 ---

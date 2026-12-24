@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 복잡한 PDF 문서를 만드는 방법을 알아보세요. 이 가이드에서는 중첩된 표 만들기, 반복되는 열 추가 등의 방법을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용한 PDF 생성 및 조작 마스터하기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용한 PDF 생성 및 조작 마스터하기: 종합 가이드"
 "url": "/ko/net/document-creation/master-pdf-creation-aspose-pdf-net/"
 "weight": 1
 ---

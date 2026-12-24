@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u efficiënt tekst uit PDF-documenten kunt extraheren met Aspose.PDF voor Java. Ontdek stapsgewijze instructies, best practices en optimaliseer uw documentverwerkingsworkflow."
-"title": "Beheers tekstextractie uit PDF's met Aspose.PDF Java&#58; een complete gids"
+"title": "Beheers tekstextractie uit PDF's met Aspose.PDF Java: een complete gids"
 "url": "/nl/java/text-operations/master-text-extraction-aspose-pdf-java/"
 "weight": 1
 ---

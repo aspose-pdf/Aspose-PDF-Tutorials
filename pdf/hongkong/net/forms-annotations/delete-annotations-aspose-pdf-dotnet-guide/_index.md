@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 從 PDF 頁面有效地刪除註解。本指南涵蓋設定、程式碼實作和實際應用。"
-"title": "使用 Aspose.PDF for .NET 從 PDF 中刪除註解&#58;逐步指南"
+"title": "使用 Aspose.PDF for .NET 從 PDF 中刪除註解:逐步指南"
 "url": "/zh-hant/net/forms-annotations/delete-annotations-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

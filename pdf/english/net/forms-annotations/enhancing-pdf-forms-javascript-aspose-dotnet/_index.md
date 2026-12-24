@@ -1,5 +1,5 @@
 ---
-title: "Enhance PDF Forms with JavaScript Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Enhance PDF Forms with JavaScript Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to enhance your PDF forms using JavaScript and Aspose.PDF for .NET. This guide covers setting up, applying actions, and troubleshooting to make your documents interactive."
 date: "2025-04-10"
 weight: 1

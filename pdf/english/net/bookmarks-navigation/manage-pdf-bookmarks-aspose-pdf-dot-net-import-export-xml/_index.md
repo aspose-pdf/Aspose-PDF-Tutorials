@@ -1,5 +1,5 @@
 ---
-title: "Master PDF Bookmark Management with Aspose.PDF .NET&#58; Import and Export XML Bookmarks"
+title: "Master PDF Bookmark Management with Aspose.PDF .NET: Import and Export XML Bookmarks"
 description: "Learn how to efficiently import and export bookmarks in PDFs using Aspose.PDF for .NET. This guide covers setup, implementation, and best practices for seamless bookmark management."
 date: "2025-04-12"
 weight: 1

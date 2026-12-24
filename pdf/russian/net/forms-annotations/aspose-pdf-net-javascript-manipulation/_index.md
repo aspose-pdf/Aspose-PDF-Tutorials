@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Узнайте, как загружать, сохранять и добавлять интерактивный JavaScript в PDF-файлы с помощью Aspose.PDF для .NET. Идеально подходит для разработчиков, желающих улучшить функциональность документа."
-"title": "Улучшение PDF-файлов с помощью JavaScript с помощью Aspose.PDF .NET&#58; Подробное руководство"
+"title": "Улучшение PDF-файлов с помощью JavaScript с помощью Aspose.PDF .NET: Подробное руководство"
 "url": "/ru/net/forms-annotations/aspose-pdf-net-javascript-manipulation/"
 "weight": 1
 ---

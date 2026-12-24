@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u uw PDF-documenten kunt verbeteren door interactief JavaScript toe te voegen aan push-buttonvelden met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "JavaScript toevoegen aan PDF-knoppen met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "JavaScript toevoegen aan PDF-knoppen met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/document-manipulation/add-javascript-to-pdf-buttons-aspose-pdf-net/"
 "weight": 1
 ---

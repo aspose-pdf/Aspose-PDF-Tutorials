@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách trích xuất dấu trang hiệu quả từ tệp PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm hướng dẫn từng bước, đoạn mã và ứng dụng thực tế."
-"title": "Cách trích xuất dấu trang từ PDF bằng Aspose.PDF .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Cách trích xuất dấu trang từ PDF bằng Aspose.PDF .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/bookmarks-navigation/extract-bookmarks-aspose-pdf-net-guide/"
 "weight": 1
 ---

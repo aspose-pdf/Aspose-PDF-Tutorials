@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a crear PDF etiquetados, accesibles y optimizados para SEO con Aspose.PDF para .NET. Mejore la accesibilidad de los documentos, la indexación en buscadores y la visibilidad."
-"title": "Cree archivos PDF etiquetados y optimizados para SEO con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cree archivos PDF etiquetados y optimizados para SEO con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/metadata-document-info/create-seo-rich-tagged-pdfs-aspose-net/"
 "weight": 1
 ---

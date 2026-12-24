@@ -1,5 +1,5 @@
 ---
-title: "How to Add a Text Stamp to PDF Using Aspose.PDF .NET&#58; Comprehensive Guide"
+title: "How to Add a Text Stamp to PDF Using Aspose.PDF .NET: Comprehensive Guide"
 description: "Learn how to add text stamps to PDF files with Aspose.PDF for .NET. Follow this step-by-step guide to enhance your document management workflow."
 date: "2025-04-12"
 weight: 1

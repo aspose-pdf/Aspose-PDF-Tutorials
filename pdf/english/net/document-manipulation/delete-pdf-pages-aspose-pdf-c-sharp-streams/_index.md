@@ -1,5 +1,5 @@
 ---
-title: "Delete PDF Pages Using Aspose.PDF and C# Streams&#58; A Complete Guide"
+title: "Delete PDF Pages Using Aspose.PDF and C# Streams: A Complete Guide"
 description: "Learn how to efficiently delete specific pages from a PDF using Aspose.PDF for .NET with this step-by-step tutorial in C#."
 date: "2025-04-12"
 weight: 1

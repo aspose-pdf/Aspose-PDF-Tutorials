@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u meerdere PDF-bestanden kunt samenvoegen tot één bestand met Aspose.PDF voor Java, hoe u overzichten kunt beheren en hoe u de documentverwerking kunt optimaliseren."
-"title": "PDF's samenvoegen met Aspose.PDF voor Java&#58; een complete handleiding"
+"title": "PDF's samenvoegen met Aspose.PDF voor Java: een complete handleiding"
 "url": "/nl/java/document-manipulation/concatenate-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

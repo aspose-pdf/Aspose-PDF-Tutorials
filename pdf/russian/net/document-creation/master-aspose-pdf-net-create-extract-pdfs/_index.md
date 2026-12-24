@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Узнайте, как создавать и извлекать содержимое из PDF-документов без проблем с помощью Aspose.PDF для .NET. Улучшите управление документами с помощью этого всеобъемлющего руководства."
-"title": "Мастер Aspose.PDF для .NET&#58; легкое создание и извлечение PDF-файлов"
+"title": "Мастер Aspose.PDF для .NET: легкое создание и извлечение PDF-файлов"
 "url": "/ru/net/document-creation/master-aspose-pdf-net-create-extract-pdfs/"
 "weight": 1
 ---

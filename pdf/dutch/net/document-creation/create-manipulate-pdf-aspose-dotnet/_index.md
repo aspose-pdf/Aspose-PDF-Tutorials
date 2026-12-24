@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u PDF-documenten kunt maken, bewerken en verbeteren met Aspose.PDF voor .NET. Leer hoe u afbeeldingen en transparante tekst aan uw PDF's kunt toevoegen."
-"title": "PDF's maken en bewerken met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "PDF's maken en bewerken met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/document-creation/create-manipulate-pdf-aspose-dotnet/"
 "weight": 1
 ---

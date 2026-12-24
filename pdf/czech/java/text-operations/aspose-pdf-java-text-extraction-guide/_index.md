@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Naučte se, jak automatizovat extrakci textu z PDF dokumentů pomocí Aspose.PDF pro Javu. Tato příručka popisuje nastavení, extrakci textu z celých dokumentů nebo konkrétních stránek a osvědčené postupy."
-"title": "Extrakce hlavního textu z PDF souborů pomocí Aspose.PDF v Javě&#58; Komplexní průvodce"
+"title": "Extrakce hlavního textu z PDF souborů pomocí Aspose.PDF v Javě: Komplexní průvodce"
 "url": "/cs/java/text-operations/aspose-pdf-java-text-extraction-guide/"
 "weight": 1
 ---

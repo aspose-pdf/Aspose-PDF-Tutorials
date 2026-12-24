@@ -1,5 +1,5 @@
 ---
-title: "Set PDF Link Destinations with Aspose.PDF for .NET&#58; A Complete Guide to Updating Hyperlinks in PDFs"
+title: "Set PDF Link Destinations with Aspose.PDF for .NET: A Complete Guide to Updating Hyperlinks in PDFs"
 description: "Learn how to dynamically update PDF links using Aspose.PDF for .NET. This guide covers setup, implementation, and troubleshooting for modifying hyperlinks in C#."
 date: "2025-04-11"
 weight: 1

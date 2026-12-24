@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Erfahren Sie, wie Sie mit Aspose.PDF für .NET Seitenzahlen hinzufügen. Die FloatingBox-Funktion wird Schritt für Schritt implementiert. Verbessern Sie die Navigation und Professionalität Ihrer Dokumente."
-"title": "Aspose.PDF .NET&#58; Seitenzahlen zu PDFs hinzufügen mit FloatingBox"
+"title": "Aspose.PDF .NET: Seitenzahlen zu PDFs hinzufügen mit FloatingBox"
 "url": "/de/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/"
 "weight": 1
 ---

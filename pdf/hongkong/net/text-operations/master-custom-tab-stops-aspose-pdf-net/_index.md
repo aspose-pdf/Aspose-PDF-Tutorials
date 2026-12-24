@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 掌握 PDF 文件中的自訂製表位，從而增強您的文件格式和簡報技巧。"
-"title": "使用 Aspose.PDF for .NET&#58; 掌握 PDF 中的自訂製表位綜合指南"
+"title": "使用 Aspose.PDF for .NET: 掌握 PDF 中的自訂製表位綜合指南"
 "url": "/zh-hant/net/text-operations/master-custom-tab-stops-aspose-pdf-net/"
 "weight": 1
 ---

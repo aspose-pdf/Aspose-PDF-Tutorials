@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Узнайте, как улучшить ваши формы PDF с помощью JavaScript и Aspose.PDF для .NET. Это руководство охватывает настройку, применение действий и устранение неполадок, чтобы сделать ваши документы интерактивными."
-"title": "Улучшение PDF-форм с помощью JavaScript с помощью Aspose.PDF для .NET&#58; Подробное руководство"
+"title": "Улучшение PDF-форм с помощью JavaScript с помощью Aspose.PDF для .NET: Подробное руководство"
 "url": "/ru/net/forms-annotations/enhancing-pdf-forms-javascript-aspose-dotnet/"
 "weight": 1
 ---

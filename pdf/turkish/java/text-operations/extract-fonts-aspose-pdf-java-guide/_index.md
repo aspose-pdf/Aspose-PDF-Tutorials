@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF'yi kullanarak bir PDF'den fontları etkili bir şekilde nasıl çıkaracağınızı öğrenin. Bu adım adım kılavuzla font tutarlılığını ve tasarım analizini sağlayın."
-"title": "Aspose.PDF Java&#58;yı Kullanarak PDF'den Fontları Çıkarın Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF Java:yı Kullanarak PDF'den Fontları Çıkarın Kapsamlı Bir Kılavuz"
 "url": "/tr/java/text-operations/extract-fonts-aspose-pdf-java-guide/"
 "weight": 1
 ---

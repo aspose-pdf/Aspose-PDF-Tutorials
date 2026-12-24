@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách di chuyển các trường biểu mẫu PDF dễ dàng bằng Aspose.PDF cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước và các biện pháp thực hành tốt nhất cho nhà phát triển."
-"title": "Cách di chuyển các trường biểu mẫu PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách di chuyển các trường biểu mẫu PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/forms-annotations/move-pdf-form-field-aspose-pdf-dotnet/"
 "weight": 1
 ---

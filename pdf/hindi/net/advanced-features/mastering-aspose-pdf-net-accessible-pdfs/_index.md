@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "PDF/UA-1 मानक के अनुसार सुलभ PDF दस्तावेज़ों को मान्य और संसाधित करने के लिए .NET के लिए Aspose.PDF का उपयोग करना सीखें। इस व्यापक गाइड के साथ डिजिटल दस्तावेज़ प्रयोज्यता को बढ़ाएँ।"
-"title": "सुलभ PDFs के लिए मास्टर Aspose.PDF .NET&#58; PDF/UA-1 दस्तावेज़ों को मान्य और संसाधित करें"
+"title": "सुलभ PDFs के लिए मास्टर Aspose.PDF .NET: PDF/UA-1 दस्तावेज़ों को मान्य और संसाधित करें"
 "url": "/hi/net/advanced-features/mastering-aspose-pdf-net-accessible-pdfs/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 포트폴리오를 만드는 방법을 알아보세요. 이 가이드에서는 설정, Excel 및 Word 등의 파일 추가, 효율적인 문서 관리를 위한 모범 사례 등을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 포트폴리오를 만드는 방법&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 포트폴리오를 만드는 방법: 종합 가이드"
 "url": "/ko/net/pdf-portfolios/create-pdf-portfolio-aspose-net/"
 "weight": 1
 ---

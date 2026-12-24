@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come convertire i PDF in opuscoli professionali utilizzando Aspose.PDF per .NET. Segui questa guida passo passo per semplificare la creazione di documenti nelle tue applicazioni .NET."
-"title": "Come creare opuscoli professionali utilizzando Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Come creare opuscoli professionali utilizzando Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/document-creation/creating-booklets-aspose-pdf-net-tutorial/"
 "weight": 1
 ---

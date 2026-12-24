@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "学习如何使用 Aspose.PDF for Java 为您的 PDF 添加图像图章。本指南涵盖设置、实现和实际应用，并附有代码示例。"
-"title": "Aspose.PDF Java&#58; 为 PDF 添加图像印章 - 文档操作指南"
+"title": "Aspose.PDF Java: 为 PDF 添加图像印章 - 文档操作指南"
 "url": "/zh/java/document-manipulation/aspose-pdf-java-add-image-stamp-pdf/"
 "weight": 1
 ---

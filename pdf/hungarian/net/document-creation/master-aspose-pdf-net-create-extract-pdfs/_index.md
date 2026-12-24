@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tanulja meg, hogyan hozhat létre és nyerhet ki tartalmat PDF dokumentumokból zökkenőmentesen az Aspose.PDF for .NET segítségével. Fejlessze dokumentumkezelését ezzel az átfogó útmutatóval."
-"title": "Master Aspose.PDF .NET-hez&#5; PDF-ek egyszerű létrehozása és kibontása"
+"title": "Master Aspose.PDF .NET-hez: PDF-ek egyszerű létrehozása és kibontása"
 "url": "/hu/net/document-creation/master-aspose-pdf-net-create-extract-pdfs/"
 "weight": 1
 ---

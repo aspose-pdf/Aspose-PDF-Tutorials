@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menyematkan font ke dalam dokumen PDF Anda menggunakan Aspose.PDF for .NET. Pastikan tipografi konsisten di berbagai platform dengan tutorial lengkap ini."
-"title": "Sematkan Font dalam PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Sematkan Font dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/text-operations/embed-fonts-aspose-pdf-net-guide/"
 "weight": 1
 ---

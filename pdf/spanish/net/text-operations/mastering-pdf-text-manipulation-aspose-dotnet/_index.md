@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a añadir y aplicar estilo a texto en archivos PDF con Aspose.PDF para .NET. Esta guía abarca la configuración, el estilo, los hipervínculos y sus aplicaciones prácticas."
-"title": "Domine la manipulación de texto PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Domine la manipulación de texto PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/text-operations/mastering-pdf-text-manipulation-aspose-dotnet/"
 "weight": 1
 ---

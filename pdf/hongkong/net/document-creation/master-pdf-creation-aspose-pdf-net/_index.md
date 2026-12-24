@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "學習使用 Aspose.PDF for .NET 建立複雜的 PDF 文件。本指南涵蓋建立巢狀表、新增重複列等內容。"
-"title": "掌握使用 Aspose.PDF for .NET&#58; 建立與操作 PDF綜合指南"
+"title": "掌握使用 Aspose.PDF for .NET: 建立與操作 PDF綜合指南"
 "url": "/zh-hant/net/document-creation/master-pdf-creation-aspose-pdf-net/"
 "weight": 1
 ---

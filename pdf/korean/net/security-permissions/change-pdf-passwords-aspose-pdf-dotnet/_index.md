@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 문서의 소유자 및 사용자 비밀번호를 변경하는 방법을 알아보세요. 이 가이드에서는 안전한 PDF 관리를 위한 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 비밀번호를 변경하는 방법&#58; 문서를 쉽게 보호하세요"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 비밀번호를 변경하는 방법: 문서를 쉽게 보호하세요"
 "url": "/ko/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/"
 "weight": 1
 ---

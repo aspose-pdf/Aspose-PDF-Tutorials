@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengonversi data XML ke format PDF menggunakan Aspose.PDF untuk .NET dengan transformasi XSLT. Panduan ini mencakup penyiapan, pengikatan, dan penyesuaian."
-"title": "Membuat PDF dari XML dan XSLT Menggunakan Aspose.PDF .NET&#58; Panduan Langkah demi Langkah"
+"title": "Membuat PDF dari XML dan XSLT Menggunakan Aspose.PDF .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/document-creation/aspose-pdf-net-xml-xslt-to-pdfs-guide/"
 "weight": 1
 ---

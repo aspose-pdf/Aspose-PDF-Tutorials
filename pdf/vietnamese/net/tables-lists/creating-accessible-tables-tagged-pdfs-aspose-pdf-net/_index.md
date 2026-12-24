@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tạo và định dạng các bảng có thể truy cập trong các tệp PDF được gắn thẻ bằng Aspose.PDF cho .NET. Đảm bảo tuân thủ các tiêu chuẩn về khả năng truy cập."
-"title": "Tạo bảng có thể truy cập trong tệp PDF được gắn thẻ với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tạo bảng có thể truy cập trong tệp PDF được gắn thẻ với Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/tables-lists/creating-accessible-tables-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

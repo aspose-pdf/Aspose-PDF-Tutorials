@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "जानें कि Aspose.PDF लाइसेंस कैसे लागू करें और C# का उपयोग करके कस्टम CSS के साथ PDF को HTML में कैसे बदलें। आज ही संपूर्ण दस्तावेज़ प्रसंस्करण क्षमताओं को अनलॉक करें।"
-"title": "मास्टर Aspose.PDF .NET&#58; कस्टम CSS के साथ PDF को HTML में बदलें"
+"title": "मास्टर Aspose.PDF .NET: कस्टम CSS के साथ PDF को HTML में बदलें"
 "url": "/hi/net/conversion-export/aspose-pdf-net-license-html-conversion-custom-css/"
 "weight": 1
 ---

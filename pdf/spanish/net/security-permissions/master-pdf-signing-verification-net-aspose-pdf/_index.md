@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aprenda a implementar firmas digitales seguras y verificación para archivos PDF en .NET con Aspose.PDF. Domine la firma, la verificación y la optimización de sus flujos de trabajo documentales."
-"title": "Domine la firma y verificación de PDF en .NET con Aspose.PDF&#58; una guía completa"
+"title": "Domine la firma y verificación de PDF en .NET con Aspose.PDF: una guía completa"
 "url": "/es/net/security-permissions/master-pdf-signing-verification-net-aspose-pdf/"
 "weight": 1
 ---

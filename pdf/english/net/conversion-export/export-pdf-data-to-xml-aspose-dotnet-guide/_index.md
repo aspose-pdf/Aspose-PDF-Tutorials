@@ -1,5 +1,5 @@
 ---
-title: "Export PDF Data to XML with Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "Export PDF Data to XML with Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently export PDF form data into structured XML using Aspose.PDF for .NET, a powerful library designed for PDF manipulation."
 date: "2025-04-12"
 weight: 1

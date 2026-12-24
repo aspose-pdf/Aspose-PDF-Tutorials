@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET を使用して、PDF をインタラクティブな HTML 形式に変換する方法を学びましょう。リアルタイムの進捗状況更新機能も備えています。デジタルマーケティング担当者や eラーニングプラットフォームに最適です。"
-"title": "包括的なガイド&#58; Aspose.PDF for .NET を使用してリアルタイムの進捗状況を更新しながら PDF から HTML に変換する"
+"title": "包括的なガイド: Aspose.PDF for .NET を使用してリアルタイムの進捗状況を更新しながら PDF から HTML に変換する"
 "url": "/ja/net/conversion-export/pdf-to-html-conversion-progress-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF Net 程式碼教學"
-"title": "掌握 PDF 註解&#58;使用 Aspose.PDF .NET 的自由文本"
+"title": "掌握 PDF 註解:使用 Aspose.PDF .NET 的自由文本"
 "url": "/zh-hant/net/forms-annotations/aspose-pdf-net-free-text-annotations/"
 "weight": 1
 ---

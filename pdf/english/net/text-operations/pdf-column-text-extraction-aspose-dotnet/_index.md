@@ -1,5 +1,5 @@
 ---
-title: "Extracting Text from PDF Columns using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Extracting Text from PDF Columns using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently extract text from multi-column PDFs in your .NET applications with Aspose.PDF. Follow this comprehensive guide to set up, implement, and optimize column text extraction."
 date: "2025-04-11"
 weight: 1

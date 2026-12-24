@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 將影像無縫地新增至您的 PDF 文件。本逐步指南涵蓋設定、實施和實際應用。"
-"title": "如何使用 Aspose.PDF for .NET&#58; 將影像新增至 PDF完整指南"
+"title": "如何使用 Aspose.PDF for .NET: 將影像新增至 PDF完整指南"
 "url": "/zh-hant/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/"
 "weight": 1
 ---

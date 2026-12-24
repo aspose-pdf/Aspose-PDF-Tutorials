@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara mengonversi file TeX ke PDF dengan mudah menggunakan Aspose.PDF for .NET dengan panduan terperinci ini. Temukan kiat dan praktik terbaik untuk konversi yang efisien."
-"title": "Konversi TeX ke PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Konversi TeX ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/conversion-export/convert-tex-to-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

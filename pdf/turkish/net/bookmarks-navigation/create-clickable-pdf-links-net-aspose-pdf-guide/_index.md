@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": ".NET'te Aspose.PDF kullanarak PDF'leri tıklanabilir bağlantılarla nasıl geliştireceğinizi öğrenin. Dijital belgelerde gezinmeyi ve kullanıcı deneyimini iyileştirin."
-"title": "Aspose.PDF&#58; Kullanarak .NET'te Tıklanabilir PDF Bağlantıları Oluşturma Geliştiricinin Kılavuzu"
+"title": "Aspose.PDF: Kullanarak .NET'te Tıklanabilir PDF Bağlantıları Oluşturma Geliştiricinin Kılavuzu"
 "url": "/tr/net/bookmarks-navigation/create-clickable-pdf-links-net-aspose-pdf-guide/"
 "weight": 1
 ---

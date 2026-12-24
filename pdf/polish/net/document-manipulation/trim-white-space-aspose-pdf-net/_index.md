@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak skutecznie przycinać białe przestrzenie z dokumentów PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, techniki i wskazówki dotyczące optymalizacji."
-"title": "Jak przyciąć odstępy w plikach PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak przyciąć odstępy w plikach PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/document-manipulation/trim-white-space-aspose-pdf-net/"
 "weight": 1
 ---

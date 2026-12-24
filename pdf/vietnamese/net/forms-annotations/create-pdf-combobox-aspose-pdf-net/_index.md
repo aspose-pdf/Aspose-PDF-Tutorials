@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách tạo tài liệu PDF tương tác với các trường ComboBox bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và khắc phục sự cố."
-"title": "Tạo một trường PDF ComboBox bằng Aspose.PDF cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Tạo một trường PDF ComboBox bằng Aspose.PDF cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/forms-annotations/create-pdf-combobox-aspose-pdf-net/"
 "weight": 1
 ---

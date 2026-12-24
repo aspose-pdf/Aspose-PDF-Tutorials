@@ -1,5 +1,5 @@
 ---
-title: "How to Retrieve Zoom Factor in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "How to Retrieve Zoom Factor in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to retrieve and manipulate the zoom factor of PDF documents using Aspose.PDF for .NET. This guide provides step-by-step instructions, code examples, and best practices."
 date: "2025-04-11"
 weight: 1

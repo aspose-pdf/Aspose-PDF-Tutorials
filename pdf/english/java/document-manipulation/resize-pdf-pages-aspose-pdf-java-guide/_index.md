@@ -1,5 +1,5 @@
 ---
-title: "Resize PDF Pages Using Aspose.PDF Java&#58; A Developer's Guide to Automated Layout Management"
+title: "Resize PDF Pages Using Aspose.PDF Java: A Developer's Guide to Automated Layout Management"
 description: "Learn how to use Aspose.PDF for Java to automate the resizing of PDF pages with ease. This guide covers setup, implementation, and practical applications."
 date: "2025-04-14"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Convert XPS to PDF Using Aspose.PDF .NET&#58; A Step-by-Step Guide"
+title: "Convert XPS to PDF Using Aspose.PDF .NET: A Step-by-Step Guide"
 description: "Learn how to convert XPS files to PDF with Aspose.PDF for .NET. This step-by-step guide covers setup, conversion process, and troubleshooting tips."
 date: "2025-04-10"
 weight: 1

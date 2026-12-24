@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách thiết lập và quản lý quyền PDF bằng Aspose.PDF cho .NET, đảm bảo chia sẻ tài liệu an toàn. Làm theo hướng dẫn từng bước của chúng tôi để triển khai hiệu quả."
-"title": "Cách thiết lập quyền PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách thiết lập quyền PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/security-permissions/set-pdf-privileges-aspose-pdf-dotnet/"
 "weight": 1
 ---

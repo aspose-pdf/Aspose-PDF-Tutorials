@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara menghapus anotasi dari halaman PDF secara efisien menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup pengaturan, penerapan kode, dan aplikasi praktis."
-"title": "Hapus Anotasi dari PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Hapus Anotasi dari PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/forms-annotations/delete-annotations-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

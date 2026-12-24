@@ -1,5 +1,5 @@
 ---
-title: "How to Concatenate PDFs with Blank Pages Using Aspose.PDF for .NET&#58; A Complete Guide"
+title: "How to Concatenate PDFs with Blank Pages Using Aspose.PDF for .NET: A Complete Guide"
 description: "Learn how to merge PDF files and add blank pages using Aspose.PDF for .NET. Streamline your document management workflow efficiently."
 date: "2025-04-12"
 weight: 1

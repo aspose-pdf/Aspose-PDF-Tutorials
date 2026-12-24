@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menghapus item daftar dalam formulir PDF secara efisien menggunakan Aspose.PDF untuk .NET. Panduan lengkap ini mencakup penyiapan, contoh kode, dan praktik terbaik."
-"title": "Cara Menghapus Item Daftar dari PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menghapus Item Daftar dari PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/tables-lists/delete-list-item-pdf-aspose-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a combinar archivos PDF sin problemas con Aspose.PDF para .NET. Esta guía paso a paso abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Fusionar archivos PDF en .NET con Aspose.PDF&#58; una guía completa"
+"title": "Fusionar archivos PDF en .NET con Aspose.PDF: una guía completa"
 "url": "/es/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/"
 "weight": 1
 ---

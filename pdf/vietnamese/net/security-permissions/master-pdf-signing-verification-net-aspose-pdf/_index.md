@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Tìm hiểu cách triển khai chữ ký số an toàn và xác minh cho PDF trong .NET với Aspose.PDF. Làm chủ việc ký, xác minh và tối ưu hóa quy trình làm việc tài liệu của bạn."
-"title": "Làm chủ việc ký và xác minh PDF trong .NET bằng Aspose.PDF&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc ký và xác minh PDF trong .NET bằng Aspose.PDF: Hướng dẫn toàn diện"
 "url": "/vi/net/security-permissions/master-pdf-signing-verification-net-aspose-pdf/"
 "weight": 1
 ---

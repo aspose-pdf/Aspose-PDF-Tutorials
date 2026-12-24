@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Lär dig hur du laddar, sparar och lägger till interaktiv JavaScript i PDF-filer med Aspose.PDF för .NET. Perfekt för utvecklare som vill förbättra dokumentfunktionaliteten."
-"title": "Förbättra PDF-filer med JavaScript med Aspose.PDF .NET &#5; En omfattande guide"
+"title": "Förbättra PDF-filer med JavaScript med Aspose.PDF .NET: En omfattande guide"
 "url": "/sv/net/forms-annotations/aspose-pdf-net-javascript-manipulation/"
 "weight": 1
 ---

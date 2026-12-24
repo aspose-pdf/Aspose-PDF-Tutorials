@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a mejorar sus documentos PDF con bordes dobles en tablas usando Aspose.PDF para .NET. Siga esta guía completa para mejorar la legibilidad y la profesionalidad."
-"title": "Implementar bordes dobles en tablas PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Implementar bordes dobles en tablas PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/tables-lists/double-borders-pdfs-aspose-pdf-dot-net/"
 "weight": 1
 ---

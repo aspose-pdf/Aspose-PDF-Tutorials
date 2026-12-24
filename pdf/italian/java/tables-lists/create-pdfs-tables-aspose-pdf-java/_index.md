@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come creare documenti PDF professionali con tabelle in Java utilizzando Aspose.PDF. Questa guida illustra installazione, configurazione e implementazione."
-"title": "Creazione di PDF con tabelle in Java utilizzando Aspose.PDF&#58; una guida completa"
+"title": "Creazione di PDF con tabelle in Java utilizzando Aspose.PDF: una guida completa"
 "url": "/it/java/tables-lists/create-pdfs-tables-aspose-pdf-java/"
 "weight": 1
 ---

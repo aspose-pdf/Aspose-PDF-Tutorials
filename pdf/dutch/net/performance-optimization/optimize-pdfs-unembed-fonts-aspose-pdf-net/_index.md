@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u lettertypen uit uw PDF-bestanden verwijdert met Aspose.PDF voor .NET. Optimaliseer de PDF-prestaties, verklein de bestandsgrootte en verkort de laadtijden met deze stapsgewijze handleiding."
-"title": "Lettertypen in PDF's verwijderen met Aspose.PDF voor .NET&#58; verklein de bestandsgrootte en verbeter de prestaties"
+"title": "Lettertypen in PDF's verwijderen met Aspose.PDF voor .NET: verklein de bestandsgrootte en verbeter de prestaties"
 "url": "/nl/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Extract Images from PDF Signature Fields using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "How to Extract Images from PDF Signature Fields using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to extract images embedded in PDF signature fields with Aspose.PDF for .NET. Follow this comprehensive guide to streamline your document processing tasks."
 date: "2025-04-11"
 weight: 1

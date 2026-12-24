@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何透過使用 Aspose.PDF for .NET 刪除未使用的物件來最佳化 PDF，從而改善檔案大小和效能。"
-"title": "高效率的 PDF 最佳化&#58;使用 Aspose.PDF for .NET 刪除未使用的對象"
+"title": "高效率的 PDF 最佳化:使用 Aspose.PDF for .NET 刪除未使用的對象"
 "url": "/zh-hant/net/document-manipulation/optimize-pdf-aspose-pdf-net-remove-unused-objects/"
 "weight": 1
 ---

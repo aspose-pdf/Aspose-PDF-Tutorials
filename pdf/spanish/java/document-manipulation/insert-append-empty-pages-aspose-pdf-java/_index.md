@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a insertar y anexar páginas en blanco en un documento PDF con Aspose.PDF para Java. Esta guía abarca la configuración, la implementación y las prácticas recomendadas."
-"title": "Insertar o anexar páginas vacías en un PDF con Aspose.PDF Java&#58; una guía completa"
+"title": "Insertar o anexar páginas vacías en un PDF con Aspose.PDF Java: una guía completa"
 "url": "/es/java/document-manipulation/insert-append-empty-pages-aspose-pdf-java/"
 "weight": 1
 ---

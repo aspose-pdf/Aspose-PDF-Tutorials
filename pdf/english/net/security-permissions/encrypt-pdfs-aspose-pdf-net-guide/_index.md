@@ -1,5 +1,5 @@
 ---
-title: "Encrypt PDF Files Using Aspose.PDF .NET&#58; A Comprehensive Guide to Security and Permissions"
+title: "Encrypt PDF Files Using Aspose.PDF .NET: A Comprehensive Guide to Security and Permissions"
 description: "Learn how to encrypt PDF files with user and owner passwords using Aspose.PDF for .NET. Secure your documents with AES 256-bit encryption in this detailed step-by-step guide."
 date: "2025-04-12"
 weight: 1

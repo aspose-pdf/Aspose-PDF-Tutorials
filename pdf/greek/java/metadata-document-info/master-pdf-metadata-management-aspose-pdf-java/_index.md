@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Μάθετε πώς να διαχειρίζεστε αποτελεσματικά τα μεταδεδομένα PDF χρησιμοποιώντας το Aspose.PDF για Java. Ακολουθήστε αυτόν τον λεπτομερή οδηγό για να δημιουργήσετε, να τροποποιήσετε και να αποθηκεύσετε ιδιότητες μεταδεδομένων απρόσκοπτα."
-"title": "Master PDF Metadata Management με Aspose.PDF για Java&#58; Ένας πλήρης οδηγός"
+"title": "Master PDF Metadata Management με Aspose.PDF για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/metadata-document-info/master-pdf-metadata-management-aspose-pdf-java/"
 "weight": 1
 ---

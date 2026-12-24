@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a mejorar archivos PDF con enlaces interactivos usando Aspose.PDF en .NET. Mejore la navegación y la experiencia del usuario en documentos digitales."
-"title": "Creación de enlaces PDF en los que se puede hacer clic en .NET con Aspose.PDF&#58; Guía para desarrolladores"
+"title": "Creación de enlaces PDF en los que se puede hacer clic en .NET con Aspose.PDF: Guía para desarrolladores"
 "url": "/es/net/bookmarks-navigation/create-clickable-pdf-links-net-aspose-pdf-guide/"
 "weight": 1
 ---

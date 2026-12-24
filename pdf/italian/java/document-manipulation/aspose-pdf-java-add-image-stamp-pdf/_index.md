@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come aggiungere timbri immagine ai tuoi PDF utilizzando Aspose.PDF per Java. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche con esempi di codice."
-"title": "Aspose.PDF Java&#58; Aggiungi timbro immagine al PDF - Guida per la manipolazione dei documenti"
+"title": "Aspose.PDF Java: Aggiungi timbro immagine al PDF - Guida per la manipolazione dei documenti"
 "url": "/it/java/document-manipulation/aspose-pdf-java-add-image-stamp-pdf/"
 "weight": 1
 ---

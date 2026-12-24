@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Узнайте, как улучшить PDF-файлы с помощью кликабельных ссылок с помощью Aspose.PDF в .NET. Улучшите навигацию и пользовательский опыт в цифровых документах."
-"title": "Создание кликабельных ссылок PDF в .NET с помощью Aspose.PDF&#58; Руководство разработчика"
+"title": "Создание кликабельных ссылок PDF в .NET с помощью Aspose.PDF: Руководство разработчика"
 "url": "/ru/net/bookmarks-navigation/create-clickable-pdf-links-net-aspose-pdf-guide/"
 "weight": 1
 ---

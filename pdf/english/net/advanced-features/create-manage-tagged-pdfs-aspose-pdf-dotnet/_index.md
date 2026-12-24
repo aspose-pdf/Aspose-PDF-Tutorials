@@ -1,5 +1,5 @@
 ---
-title: "Create and Manage Tagged PDFs with Aspose.PDF for .NET&#58; Enhance Accessibility and SEO"
+title: "Create and Manage Tagged PDFs with Aspose.PDF for .NET: Enhance Accessibility and SEO"
 description: "Learn how to create accessible, tagged PDF documents using Aspose.PDF in .NET. Improve document accessibility and search engine indexing by following this comprehensive guide."
 date: "2025-04-11"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Scopri come aggiungere annotazioni di didascalia e importare annotazioni XFDF nei tuoi documenti PDF utilizzando Aspose.PDF per .NET. Migliora la chiarezza e il coinvolgimento dei tuoi PDF senza sforzo."
-"title": "Migliorare i PDF con le annotazioni utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Migliorare i PDF con le annotazioni utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/forms-annotations/aspose-pdf-net-annotations-pdfs/"
 "weight": 1
 ---

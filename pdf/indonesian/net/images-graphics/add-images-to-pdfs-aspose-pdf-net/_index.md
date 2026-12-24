@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menambahkan gambar ke PDF Anda dengan mudah menggunakan Aspose.PDF untuk .NET. Panduan ini membahas cara menambahkan gambar ke PDF yang sudah ada dan membuat gambar baru dari file DICOM."
-"title": "Cara Menambahkan Gambar ke PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menambahkan Gambar ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

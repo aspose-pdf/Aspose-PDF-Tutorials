@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengonversi PDF menjadi gambar dan menyorot teks menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup instalasi, contoh kode, dan praktik terbaik."
-"title": "Konversi dan Beri Anotasi pada PDF dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Konversi dan Beri Anotasi pada PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/conversion-export/convert-annotate-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

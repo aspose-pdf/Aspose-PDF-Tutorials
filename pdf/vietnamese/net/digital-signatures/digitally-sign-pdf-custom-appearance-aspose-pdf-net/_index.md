@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách ký số PDF với giao diện tùy chỉnh bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, tùy chỉnh và ứng dụng thực tế của chữ ký số trong tài liệu của bạn."
-"title": "Ký số vào PDF với Giao diện tùy chỉnh bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Ký số vào PDF với Giao diện tùy chỉnh bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/"
 "weight": 1
 ---

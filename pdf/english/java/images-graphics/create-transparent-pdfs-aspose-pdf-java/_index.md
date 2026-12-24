@@ -1,5 +1,5 @@
 ---
-title: "Create Transparent PDFs with Aspose.PDF for Java&#58; A Complete Guide"
+title: "Create Transparent PDFs with Aspose.PDF for Java: A Complete Guide"
 description: "Learn how to create and customize transparent elements in PDFs using Aspose.PDF for Java, enhancing visual appeal and design."
 date: "2025-04-14"
 weight: 1

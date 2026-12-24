@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Узнайте, как создавать профессиональные PDF-буклеты с помощью Aspose.PDF для .NET и C#. Это руководство охватывает настройку, реализацию и лучшие практики."
-"title": "Как создать PDF-буклеты с помощью Aspose.PDF .NET на C#&#58; пошаговое руководство"
+"title": "Как создать PDF-буклеты с помощью Aspose.PDF .NET на C#: пошаговое руководство"
 "url": "/ru/net/document-creation/create-pdf-booklets-aspose-pdf-net-csharp-guide/"
 "weight": 1
 ---

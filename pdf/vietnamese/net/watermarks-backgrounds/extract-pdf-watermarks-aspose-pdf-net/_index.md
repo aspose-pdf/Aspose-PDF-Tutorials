@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách trích xuất hình mờ từ tệp PDF dễ dàng bằng Aspose.PDF cho .NET. Hướng dẫn từng bước này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách trích xuất hình mờ từ PDF bằng Aspose.PDF .NET&#58; Hướng dẫn từng bước"
+"title": "Cách trích xuất hình mờ từ PDF bằng Aspose.PDF .NET: Hướng dẫn từng bước"
 "url": "/vi/net/watermarks-backgrounds/extract-pdf-watermarks-aspose-pdf-net/"
 "weight": 1
 ---

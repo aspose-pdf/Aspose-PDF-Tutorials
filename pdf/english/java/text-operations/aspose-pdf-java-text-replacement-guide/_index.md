@@ -1,5 +1,5 @@
 ---
-title: "Aspose.PDF for Java&#58; Comprehensive Guide to PDF Text Replacement"
+title: "Aspose.PDF for Java: Comprehensive Guide to PDF Text Replacement"
 description: "Learn how to replace text in PDFs using Aspose.PDF for Java, including regex searches and font customization. Ideal for developers automating document processing."
 date: "2025-04-14"
 weight: 1

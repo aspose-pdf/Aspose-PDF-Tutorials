@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a concatenar archivos PDF de forma eficiente con Aspose.PDF para Java. Esta guía abarca la configuración, la implementación del código y aplicaciones prácticas."
-"title": "Concatenación eficiente de PDF con Aspose.PDF Java&#58; una guía completa"
+"title": "Concatenación eficiente de PDF con Aspose.PDF Java: una guía completa"
 "url": "/es/java/document-manipulation/master-pdf-concatenation-aspose-pdf-java/"
 "weight": 1
 ---

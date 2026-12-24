@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "PDF belgelerini açmak ve aramak için Aspose.PDF for .NET'i nasıl kullanacağınızı öğrenin. Bu kılavuz, kurulumu, belirli sayfalarda metin aramayı ve pratik uygulamaları kapsar."
-"title": ".NET için Aspose.PDF'yi Yönetin&#58; PDF Belgelerini Verimli Şekilde Açın ve Arayın"
+"title": ".NET için Aspose.PDF'yi Yönetin: PDF Belgelerini Verimli Şekilde Açın ve Arayın"
 "url": "/tr/net/text-operations/aspose-pdf-net-open-search-pdfs/"
 "weight": 1
 ---

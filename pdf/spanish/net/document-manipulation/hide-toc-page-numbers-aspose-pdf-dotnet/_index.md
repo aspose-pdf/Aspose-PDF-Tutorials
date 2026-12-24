@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a eliminar los números de página de una tabla de contenido en sus archivos PDF con Aspose.PDF para .NET. Esta guía ofrece instrucciones paso a paso y opciones de configuración clave."
-"title": "Ocultar los números de página de la tabla de contenidos en archivos PDF con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Ocultar los números de página de la tabla de contenidos en archivos PDF con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/document-manipulation/hide-toc-page-numbers-aspose-pdf-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak PDF belgelerinizi resim ve sayfa numaraları ekleyerek nasıl geliştireceğinizi öğrenin. Profesyonel görünümlü raporlar, bültenler veya iş belgeleri oluşturmak için bu adım adım kılavuzu izleyin."
-"title": "Aspose.PDF for .NET Kullanarak PDF'lere Resim ve Sayfa Numaraları Ekleyin&#58; Tam Bir Kılavuz"
+"title": "Aspose.PDF for .NET Kullanarak PDF'lere Resim ve Sayfa Numaraları Ekleyin: Tam Bir Kılavuz"
 "url": "/tr/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/"
 "weight": 1
 ---

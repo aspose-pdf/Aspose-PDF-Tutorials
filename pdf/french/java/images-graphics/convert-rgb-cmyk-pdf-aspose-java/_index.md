@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Maîtrisez la conversion des couleurs RVB en CMJN dans les fichiers PDF avec ce guide détaillé sur l'utilisation d'Aspose.PDF pour Java, garantissant que vos documents sont prêts à imprimer et aux couleurs précises."
-"title": "Convertir RVB en CMJN dans un PDF avec Aspose.PDF pour Java &#58; guide étape par étape"
+"title": "Convertir RVB en CMJN dans un PDF avec Aspose.PDF pour Java: guide étape par étape"
 "url": "/fr/java/images-graphics/convert-rgb-cmyk-pdf-aspose-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Add a Text Stamp Footer in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "How to Add a Text Stamp Footer in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to add text stamp footers to every page of your PDF documents using Aspose.PDF for .NET with our step-by-step guide. Streamline document processing efficiently."
 date: "2025-04-11"
 weight: 1

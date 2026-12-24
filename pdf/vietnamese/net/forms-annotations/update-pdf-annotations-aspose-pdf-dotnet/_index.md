@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách cập nhật chú thích PDF theo chương trình bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm các mẹo thiết lập, triển khai và hiệu suất."
-"title": "Cập nhật chú thích PDF với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cập nhật chú thích PDF với Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/forms-annotations/update-pdf-annotations-aspose-pdf-dotnet/"
 "weight": 1
 ---

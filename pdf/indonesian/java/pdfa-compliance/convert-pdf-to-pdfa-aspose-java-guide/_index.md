@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara mengonversi PDF standar ke format PDF/A yang patuh menggunakan Aspose.PDF untuk Java, memastikan aksesibilitas dan kepatuhan jangka panjang."
-"title": "Cara Mengonversi PDF ke PDF/A Menggunakan Aspose.PDF untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengonversi PDF ke PDF/A Menggunakan Aspose.PDF untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/"
 "weight": 1
 ---

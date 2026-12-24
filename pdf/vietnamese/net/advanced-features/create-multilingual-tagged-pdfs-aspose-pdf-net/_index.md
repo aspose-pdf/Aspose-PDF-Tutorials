@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tạo tài liệu PDF gắn thẻ đa ngôn ngữ có thể truy cập được bằng Aspose.PDF cho .NET, nâng cao trải nghiệm và khả năng truy cập của người dùng."
-"title": "Tạo PDF có gắn thẻ đa ngôn ngữ với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tạo PDF có gắn thẻ đa ngôn ngữ với Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/advanced-features/create-multilingual-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

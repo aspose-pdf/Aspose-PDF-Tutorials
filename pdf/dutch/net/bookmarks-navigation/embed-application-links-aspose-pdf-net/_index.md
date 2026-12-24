@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u toepassingskoppelingen in uw PDF's kunt insluiten met Aspose.PDF voor .NET. Zo verbetert u de gebruikersinteractie en de bruikbaarheid van uw documenten."
-"title": "Toepassingskoppelingen in PDF's insluiten met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Toepassingskoppelingen in PDF's insluiten met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/bookmarks-navigation/embed-application-links-aspose-pdf-net/"
 "weight": 1
 ---

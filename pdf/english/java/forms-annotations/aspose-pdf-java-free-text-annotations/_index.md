@@ -1,5 +1,5 @@
 ---
-title: "How to Add Free Text Annotations to PDFs Using Aspose.PDF for Java&#58; A Comprehensive Guide"
+title: "How to Add Free Text Annotations to PDFs Using Aspose.PDF for Java: A Comprehensive Guide"
 description: "Learn how to add free text annotations to PDF documents using Aspose.PDF for Java. This guide covers setup, code examples, and practical applications."
 date: "2025-04-14"
 weight: 1

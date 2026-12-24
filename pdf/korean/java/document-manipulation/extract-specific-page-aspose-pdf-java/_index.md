@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF 문서에서 특정 페이지를 효율적으로 추출하는 방법을 알아보세요. 이 단계별 가이드를 통해 문서 워크플로를 간소화하세요."
-"title": "Aspose.PDF for Java를 사용하여 PDF에서 특정 페이지 추출하기&#58; 종합 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF에서 특정 페이지 추출하기: 종합 가이드"
 "url": "/ko/java/document-manipulation/extract-specific-page-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Hide TOC Page Numbers in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "Hide TOC Page Numbers in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to remove page numbers from a Table of Contents in your PDF files using Aspose.PDF for .NET. This guide offers step-by-step instructions and key configuration options."
 date: "2025-04-11"
 weight: 1

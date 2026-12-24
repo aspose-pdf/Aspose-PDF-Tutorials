@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "เรียนรู้วิธีแปลงเอกสาร PDF/A เป็น PDF มาตรฐานอย่างราบรื่นโดยใช้ Aspose.PDF สำหรับ .NET ด้วยคู่มือทีละขั้นตอนนี้"
-"title": "แปลง PDF/A เป็น PDF มาตรฐานโดยใช้ Aspose.PDF .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "แปลง PDF/A เป็น PDF มาตรฐานโดยใช้ Aspose.PDF .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/"
 "weight": 1
 ---

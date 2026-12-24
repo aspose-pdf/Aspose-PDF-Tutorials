@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Scopri come estrarre e gestire i file incorporati nei documenti PDF utilizzando Aspose.PDF per .NET. Segui questa guida passo passo per un'implementazione impeccabile."
-"title": "Estrarre file incorporati da PDF utilizzando Aspose.PDF .NET&#58; una guida completa"
+"title": "Estrarre file incorporati da PDF utilizzando Aspose.PDF .NET: una guida completa"
 "url": "/it/net/attachments-embedded-files/extract-embedded-files-aspose-pdf-net/"
 "weight": 1
 ---

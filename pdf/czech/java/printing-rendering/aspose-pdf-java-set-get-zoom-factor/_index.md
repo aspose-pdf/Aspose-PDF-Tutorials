@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Naučte se, jak nastavit a načíst faktory přiblížení v dokumentech PDF pomocí Aspose.PDF v Javě. Vylepšete uživatelský zážitek pomocí automatizovaného nastavení prezentace dokumentů."
-"title": "Aspose.PDF Java&#58; Jak nastavit a získat úrovně přiblížení PDF pro vylepšenou prezentaci dokumentů"
+"title": "Aspose.PDF Java: Jak nastavit a získat úrovně přiblížení PDF pro vylepšenou prezentaci dokumentů"
 "url": "/cs/java/printing-rendering/aspose-pdf-java-set-get-zoom-factor/"
 "weight": 1
 ---

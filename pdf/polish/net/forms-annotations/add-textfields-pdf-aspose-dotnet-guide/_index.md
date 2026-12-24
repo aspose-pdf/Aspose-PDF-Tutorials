@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Dowiedz się, jak dynamicznie dodawać pola tekstowe do istniejących formularzy PDF za pomocą Aspose.PDF dla platformy .NET. Dzięki temu zarządzanie dokumentami stanie się łatwiejsze i dokładniejsze."
-"title": "Dodawanie pól tekstowych do formularzy PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Dodawanie pól tekstowych do formularzy PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/forms-annotations/add-textfields-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Узнайте, как перебирать закладки PDF с помощью Aspose.PDF для .NET. Улучшите управление документами с помощью этого пошагового руководства."
-"title": "Итерация закладок PDF в .NET с помощью Aspose.PDF&#58; Полное руководство"
+"title": "Итерация закладок PDF в .NET с помощью Aspose.PDF: Полное руководство"
 "url": "/ru/net/bookmarks-navigation/iterate-pdf-bookmarks-aspose-pdf-dotnet/"
 "weight": 1
 ---

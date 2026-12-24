@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java を使用して、回転したテキストフラグメントを作成し、スタイルを設定する方法を学びましょう。この包括的なガイドで、PDF デザインを強化しましょう。"
-"title": "Aspose.PDF Java ガイド&#58; PDF 内の回転テキストをマスターしてドキュメント デザインを強化"
+"title": "Aspose.PDF Java ガイド: PDF 内の回転テキストをマスターしてドキュメント デザインを強化"
 "url": "/ja/java/text-operations/aspose-pdf-java-rotated-text-guide/"
 "weight": 1
 ---

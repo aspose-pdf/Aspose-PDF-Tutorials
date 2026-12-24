@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u paginanummers uit een inhoudsopgave in uw PDF-bestanden verwijdert met Aspose.PDF voor .NET. Deze handleiding biedt stapsgewijze instructies en belangrijke configuratieopties."
-"title": "Verberg inhoudsopgavepaginanummers in PDF's met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Verberg inhoudsopgavepaginanummers in PDF's met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/document-manipulation/hide-toc-page-numbers-aspose-pdf-dotnet/"
 "weight": 1
 ---

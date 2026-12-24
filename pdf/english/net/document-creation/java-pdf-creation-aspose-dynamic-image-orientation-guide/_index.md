@@ -1,5 +1,5 @@
 ---
-title: "Java PDF Creation with Aspose&#58; Dynamic Image Orientation Guide for .NET Developers"
+title: "Java PDF Creation with Aspose: Dynamic Image Orientation Guide for .NET Developers"
 description: "Learn how to automate Java-based PDF creation using Aspose.PDF for .NET, dynamically adjusting image orientation based on dimensions."
 date: "2025-04-10"
 weight: 1

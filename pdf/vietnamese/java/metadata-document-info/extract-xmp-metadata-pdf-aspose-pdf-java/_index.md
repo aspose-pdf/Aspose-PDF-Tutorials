@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách trích xuất và quản lý siêu dữ liệu XMP trong tệp PDF bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm thiết lập, ví dụ mã và ứng dụng thực tế."
-"title": "Trích xuất siêu dữ liệu XMP từ PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất siêu dữ liệu XMP từ PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/metadata-document-info/extract-xmp-metadata-pdf-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u efficiënt PDF's kunt openen, bewerken en opslaan met Aspose.PDF voor Java. Deze handleiding behandelt alles van installatie tot geavanceerde bewerking van formuliervelden."
-"title": "Word een expert in PDF-manipulatie met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "Word een expert in PDF-manipulatie met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/document-manipulation/master-pdf-manipulation-aspose-pdf-java/"
 "weight": 1
 ---

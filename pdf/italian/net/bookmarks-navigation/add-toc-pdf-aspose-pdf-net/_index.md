@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come aggiungere senza problemi un indice (TOC) ai tuoi documenti PDF utilizzando Aspose.PDF .NET, migliorando la navigazione nei documenti e rendendoli più professionali."
-"title": "Come aggiungere un indice ai PDF utilizzando Aspose.PDF .NET&#58; una guida completa"
+"title": "Come aggiungere un indice ai PDF utilizzando Aspose.PDF .NET: una guida completa"
 "url": "/it/net/bookmarks-navigation/add-toc-pdf-aspose-pdf-net/"
 "weight": 1
 ---

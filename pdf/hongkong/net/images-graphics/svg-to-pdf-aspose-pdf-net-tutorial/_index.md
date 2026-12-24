@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 將 SVG 檔案無縫轉換為高品質的 PDF。遵循本綜合教程，其中包含程式碼範例和效能提示。"
-"title": "使用 Aspose.PDF for .NET&#58; 將 SVG 轉換為 PDF逐步指南"
+"title": "使用 Aspose.PDF for .NET: 將 SVG 轉換為 PDF逐步指南"
 "url": "/zh-hant/net/images-graphics/svg-to-pdf-aspose-pdf-net-tutorial/"
 "weight": 1
 ---

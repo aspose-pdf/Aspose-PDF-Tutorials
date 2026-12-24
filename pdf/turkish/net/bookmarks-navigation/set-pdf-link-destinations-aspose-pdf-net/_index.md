@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak PDF bağlantılarını dinamik olarak nasıl güncelleyeceğinizi öğrenin. Bu kılavuz, C# dilinde köprü metinlerini değiştirmek için kurulum, uygulama ve sorun gidermeyi kapsar."
-"title": ".NET için Aspose.PDF ile PDF Bağlantı Hedeflerini Ayarlama&#58; PDF'lerdeki Köprü Bağlantılarını Güncellemeye Yönelik Tam Kılavuz"
+"title": ".NET için Aspose.PDF ile PDF Bağlantı Hedeflerini Ayarlama: PDF'lerdeki Köprü Bağlantılarını Güncellemeye Yönelik Tam Kılavuz"
 "url": "/tr/net/bookmarks-navigation/set-pdf-link-destinations-aspose-pdf-net/"
 "weight": 1
 ---

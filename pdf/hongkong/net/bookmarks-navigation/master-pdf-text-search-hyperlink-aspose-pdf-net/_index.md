@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 有效率地搜尋和超連結 PDF 中的文字。本指南涵蓋正規表示式、超連結、設定和實際應用。"
-"title": "使用 Aspose.PDF for .NET&#58; 掌握 PDF 文字搜尋與超連結綜合指南"
+"title": "使用 Aspose.PDF for .NET: 掌握 PDF 文字搜尋與超連結綜合指南"
 "url": "/zh-hant/net/bookmarks-navigation/master-pdf-text-search-hyperlink-aspose-pdf-net/"
 "weight": 1
 ---

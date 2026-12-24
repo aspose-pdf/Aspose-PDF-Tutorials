@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách chuyển đổi biểu mẫu XFA sang AcroForms một cách liền mạch với Aspose.PDF cho Java. Hướng dẫn này bao gồm thiết lập, triển khai và tối ưu hóa."
-"title": "Chuyển đổi XFA sang AcroForms trong Java bằng Aspose.PDF&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi XFA sang AcroForms trong Java bằng Aspose.PDF: Hướng dẫn toàn diện"
 "url": "/vi/java/forms-annotations/convert-xfa-acroforms-java-aspose-pdf/"
 "weight": 1
 ---

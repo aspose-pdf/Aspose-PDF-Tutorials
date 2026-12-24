@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Узнайте, как эффективно объединить несколько PDF-файлов в один документ с помощью Aspose.PDF для .NET, с подробными инструкциями и примерами кода."
-"title": "Как добавить несколько PDF-файлов с помощью Aspose.PDF для .NET&#58; Пошаговое руководство"
+"title": "Как добавить несколько PDF-файлов с помощью Aspose.PDF для .NET: Пошаговое руководство"
 "url": "/ru/net/document-manipulation/append-multiple-pdf-files-aspose-net/"
 "weight": 1
 ---

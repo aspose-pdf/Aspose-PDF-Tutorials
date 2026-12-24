@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a eliminar anotaciones de una página PDF de forma eficiente con Aspose.PDF para Java. Siga esta guía paso a paso para limpiar sus documentos fácilmente."
-"title": "Cómo eliminar anotaciones de PDF con Aspose.PDF para Java&#58; guía paso a paso"
+"title": "Cómo eliminar anotaciones de PDF con Aspose.PDF para Java: guía paso a paso"
 "url": "/es/java/forms-annotations/delete-pdf-annotations-aspose-java/"
 "weight": 1
 ---

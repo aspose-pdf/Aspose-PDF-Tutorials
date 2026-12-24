@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Узнайте, как расшифровать файлы PDF в ваших приложениях .NET с помощью Aspose.PDF. Это руководство охватывает настройку, реализацию и практические приложения."
-"title": "Как расшифровать PDF-файлы с помощью Aspose.PDF для .NET&#58; Полное руководство"
+"title": "Как расшифровать PDF-файлы с помощью Aspose.PDF для .NET: Полное руководство"
 "url": "/ru/net/security-permissions/decrypt-pdf-aspose-pdf-net-guide/"
 "weight": 1
 ---

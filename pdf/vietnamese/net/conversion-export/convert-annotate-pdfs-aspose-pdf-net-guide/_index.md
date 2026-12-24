@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách chuyển đổi PDF thành hình ảnh và làm nổi bật văn bản bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm cài đặt, ví dụ về mã và các biện pháp thực hành tốt nhất."
-"title": "Chuyển đổi và chú thích PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi và chú thích PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/conversion-export/convert-annotate-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

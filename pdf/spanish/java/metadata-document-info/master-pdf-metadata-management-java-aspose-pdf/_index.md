@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a gestionar metadatos de PDF fácilmente con Aspose.PDF para Java. Esta guía explica cómo configurar y recuperar propiedades del documento, como autor, fecha de creación, palabras clave, asunto y título."
-"title": "Gestión de metadatos de PDF en Java&#58; una guía completa con Aspose.PDF"
+"title": "Gestión de metadatos de PDF en Java: una guía completa con Aspose.PDF"
 "url": "/es/java/metadata-document-info/master-pdf-metadata-management-java-aspose-pdf/"
 "weight": 1
 ---

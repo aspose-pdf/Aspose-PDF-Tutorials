@@ -1,5 +1,5 @@
 ---
-title: "Aspose.PDF Java Tutorial&#58; Open, Load PDFs & Access XMP Metadata Effectively"
+title: "Aspose.PDF Java Tutorial: Open, Load PDFs & Access XMP Metadata Effectively"
 description: "Learn how to use Aspose.PDF for Java to open and load PDF documents while accessing XMP metadata. Master document manipulation with our comprehensive guide."
 date: "2025-04-14"
 weight: 1

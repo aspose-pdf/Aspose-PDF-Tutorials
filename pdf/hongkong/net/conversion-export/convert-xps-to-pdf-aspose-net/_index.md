@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 將 XPS 檔案轉換為 PDF。本逐步指南涵蓋設定、轉換流程和故障排除提示。"
-"title": "使用 Aspose.PDF .NET&#58; 將 XPS 轉換為 PDF逐步指南"
+"title": "使用 Aspose.PDF .NET: 將 XPS 轉換為 PDF逐步指南"
 "url": "/zh-hant/net/conversion-export/convert-xps-to-pdf-aspose-net/"
 "weight": 1
 ---

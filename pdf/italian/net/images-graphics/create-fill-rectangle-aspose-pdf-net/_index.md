@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come creare e riempire rettangoli nei documenti PDF utilizzando Aspose.PDF per .NET. Questa guida passo passo copre tutto, dalla configurazione all'implementazione con C#."
-"title": "Creare e riempire rettangoli nei PDF utilizzando Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Creare e riempire rettangoli nei PDF utilizzando Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/images-graphics/create-fill-rectangle-aspose-pdf-net/"
 "weight": 1
 ---

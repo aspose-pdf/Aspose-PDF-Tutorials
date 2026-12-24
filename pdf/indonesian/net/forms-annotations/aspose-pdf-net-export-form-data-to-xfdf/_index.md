@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Pelajari cara mengekspor data dari formulir PDF ke format XFDF secara efisien menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, petunjuk langkah demi langkah, dan aplikasi di dunia nyata."
-"title": "Ekspor Data Formulir PDF ke XFDF Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Ekspor Data Formulir PDF ke XFDF Menggunakan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/forms-annotations/aspose-pdf-net-export-form-data-to-xfdf/"
 "weight": 1
 ---

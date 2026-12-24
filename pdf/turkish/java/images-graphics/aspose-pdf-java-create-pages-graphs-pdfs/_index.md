@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF kullanarak dinamik PDF sayfaları oluşturmayı ve grafikleri yerleştirmeyi öğrenin. Rapor oluşturma, veri görselleştirme ve daha fazlası için idealdir."
-"title": "Aspose.PDF Java&#58; PDF Sayfaları ve Grafikleri Programatik Olarak Nasıl Oluşturulur"
+"title": "Aspose.PDF Java: PDF Sayfaları ve Grafikleri Programatik Olarak Nasıl Oluşturulur"
 "url": "/tr/java/images-graphics/aspose-pdf-java-create-pages-graphs-pdfs/"
 "weight": 1
 ---

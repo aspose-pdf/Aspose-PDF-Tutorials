@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "透過本綜合指南了解如何使用 Aspose.PDF for .NET 連接 PDF 流。探索逐步說明、先決條件和實際應用。"
-"title": "如何使用 Aspose.PDF for .NET 連線 PDF 串流&#58;完整指南"
+"title": "如何使用 Aspose.PDF for .NET 連線 PDF 串流:完整指南"
 "url": "/zh-hant/net/document-manipulation/aspose-pdf-net-stream-concatenation-guide/"
 "weight": 1
 ---

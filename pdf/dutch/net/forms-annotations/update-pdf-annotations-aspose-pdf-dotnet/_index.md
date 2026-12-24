@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u PDF-annotaties programmatisch kunt bijwerken met Aspose.PDF voor .NET. Deze handleiding bevat tips voor installatie, implementatie en prestaties."
-"title": "PDF-annotaties bijwerken met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "PDF-annotaties bijwerken met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/forms-annotations/update-pdf-annotations-aspose-pdf-dotnet/"
 "weight": 1
 ---

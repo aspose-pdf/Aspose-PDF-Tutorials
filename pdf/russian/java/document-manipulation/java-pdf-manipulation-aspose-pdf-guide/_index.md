@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Освойте манипуляции Java PDF с помощью Aspose.PDF. Узнайте, как эффективно открывать, загружать и получать доступ к полям форм в PDF-файлах."
-"title": "Обработка Java PDF с помощью Aspose.PDF&#58; Полное руководство по обработке документов"
+"title": "Обработка Java PDF с помощью Aspose.PDF: Полное руководство по обработке документов"
 "url": "/ru/java/document-manipulation/java-pdf-manipulation-aspose-pdf-guide/"
 "weight": 1
 ---

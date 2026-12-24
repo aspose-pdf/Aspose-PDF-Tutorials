@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Naučte se, jak bezpečně redigovat PDF soubory pomocí Aspose.PDF .NET. Tato příručka se zabývá přístupy založenými na anotacích a fasádách, které zajišťují, aby vaše dokumenty zůstaly v souladu s předpisy."
-"title": "Zvládnutí redigování PDF s Aspose.PDF .NET&#58; Komplexní průvodce pro bezpečnou manipulaci s dokumenty"
+"title": "Zvládnutí redigování PDF s Aspose.PDF .NET: Komplexní průvodce pro bezpečnou manipulaci s dokumenty"
 "url": "/cs/net/security-permissions/mastering-pdf-redaction-aspose-pdf-net-guide/"
 "weight": 1
 ---

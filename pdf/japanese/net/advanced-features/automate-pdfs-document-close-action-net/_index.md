@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET を使用して、インタラクティブなドキュメントクローズアクションを追加することで、PDF ワークフローを自動化する方法を学びます。ユーザーエンゲージメントを高め、プロセスを効率化します。"
-"title": ".NET で PDF を自動化する &#58; Aspose.PDF でドキュメントを閉じるアクションを実装する"
+"title": ".NET で PDF を自動化する: Aspose.PDF でドキュメントを閉じるアクションを実装する"
 "url": "/ja/net/advanced-features/automate-pdfs-document-close-action-net/"
 "weight": 1
 ---

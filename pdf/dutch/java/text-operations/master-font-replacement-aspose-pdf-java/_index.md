@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u lettertypen in PDF-documenten kunt vervangen met Aspose.PDF voor Java. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Hoe u lettertypen in PDF's vervangt met Aspose.PDF voor Java&#58; een complete handleiding"
+"title": "Hoe u lettertypen in PDF's vervangt met Aspose.PDF voor Java: een complete handleiding"
 "url": "/nl/java/text-operations/master-font-replacement-aspose-pdf-java/"
 "weight": 1
 ---

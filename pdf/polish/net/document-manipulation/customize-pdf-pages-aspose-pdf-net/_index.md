@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Dowiedz się, jak dostosować strony PDF za pomocą Aspose.PDF dla .NET. Dostosuj wyrównanie, rozmiar, obrót i inne elementy w swoich projektach C#."
-"title": "Dostosuj strony PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik po manipulacji dokumentami"
+"title": "Dostosuj strony PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik po manipulacji dokumentami"
 "url": "/pl/net/document-manipulation/customize-pdf-pages-aspose-pdf-net/"
 "weight": 1
 ---

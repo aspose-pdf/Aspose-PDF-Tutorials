@@ -1,5 +1,5 @@
 ---
-title: "How to Add a Table of Contents to PDFs Using Aspose.PDF .NET&#58; A Comprehensive Guide"
+title: "How to Add a Table of Contents to PDFs Using Aspose.PDF .NET: A Comprehensive Guide"
 description: "Learn how to seamlessly add a table of contents (TOC) to your PDF documents using Aspose.PDF .NET, enhancing document navigation and professionalism."
 date: "2025-04-11"
 weight: 1

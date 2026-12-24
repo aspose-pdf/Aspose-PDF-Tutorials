@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menambahkan item daftar ke formulir PDF yang ada menggunakan Aspose.PDF untuk .NET dengan petunjuk langkah demi langkah dan contoh praktis. Sederhanakan alur kerja dokumen Anda hari ini."
-"title": "Menambahkan Item Daftar ke Formulir PDF Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Menambahkan Item Daftar ke Formulir PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/forms-annotations/add-list-items-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak używać Aspose.PDF dla Java, aby z łatwością automatyzować zmianę rozmiaru stron PDF. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Zmiana rozmiaru stron PDF za pomocą Aspose.PDF Java&#58; Podręcznik programisty dotyczący automatycznego zarządzania układem"
+"title": "Zmiana rozmiaru stron PDF za pomocą Aspose.PDF Java: Podręcznik programisty dotyczący automatycznego zarządzania układem"
 "url": "/pl/java/document-manipulation/resize-pdf-pages-aspose-pdf-java-guide/"
 "weight": 1
 ---

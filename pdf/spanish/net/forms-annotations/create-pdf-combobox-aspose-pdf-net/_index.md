@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a crear documentos PDF interactivos con campos ComboBox usando Aspose.PDF para .NET. Esta guía abarca la configuración, la implementación y la resolución de problemas."
-"title": "Crear un campo ComboBox de PDF con Aspose.PDF para .NET&#58; Guía para desarrolladores"
+"title": "Crear un campo ComboBox de PDF con Aspose.PDF para .NET: Guía para desarrolladores"
 "url": "/es/net/forms-annotations/create-pdf-combobox-aspose-pdf-net/"
 "weight": 1
 ---

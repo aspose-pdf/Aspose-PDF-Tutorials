@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 編輯 PDF 中的敏感資訊。本指南涵蓋詳細步驟、最佳實務和效能技巧。"
-"title": "使用 Java 中的 Aspose.PDF 掌握 PDF 編輯&#58;安全與權限綜合指南"
+"title": "使用 Java 中的 Aspose.PDF 掌握 PDF 編輯:安全與權限綜合指南"
 "url": "/zh-hant/java/security-permissions/master-pdf-redaction-aspose-pdf-java/"
 "weight": 1
 ---

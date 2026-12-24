@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "이 단계별 가이드를 통해 Aspose.PDF for .NET을 사용하여 동적이고 대화형 다중 레이어 PDF 문서를 만드는 방법을 알아보세요."
-"title": "Aspose.PDF for .NET을 사용하여 다중 레이어 PDF를 만드는 방법&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 다중 레이어 PDF를 만드는 방법: 종합 가이드"
 "url": "/ko/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

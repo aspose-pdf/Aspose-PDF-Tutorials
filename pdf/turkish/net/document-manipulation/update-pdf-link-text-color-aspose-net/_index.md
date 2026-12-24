@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak PDF'lerdeki bağlantıların metin rengini kolayca nasıl değiştireceğinizi öğrenin. Bu kapsamlı kılavuz, kurulum, uygulama ve optimizasyon ipuçlarını kapsar."
-"title": "Aspose.PDF .NET&#58; Kullanarak PDF Bağlantı Metni Rengi Nasıl Güncellenir? Tam Bir Kılavuz"
+"title": "Aspose.PDF .NET: Kullanarak PDF Bağlantı Metni Rengi Nasıl Güncellenir? Tam Bir Kılavuz"
 "url": "/tr/net/document-manipulation/update-pdf-link-text-color-aspose-net/"
 "weight": 1
 ---

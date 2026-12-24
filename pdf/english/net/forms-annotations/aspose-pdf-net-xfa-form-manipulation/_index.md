@@ -1,5 +1,5 @@
 ---
-title: "Mastering XFA Form Manipulation with Aspose.PDF .NET&#58; A Comprehensive Guide"
+title: "Mastering XFA Form Manipulation with Aspose.PDF .NET: A Comprehensive Guide"
 description: "Learn how to efficiently manipulate XFA forms using Aspose.PDF for .NET. This guide covers loading, editing, and saving PDFs with ease."
 date: "2025-04-10"
 weight: 1

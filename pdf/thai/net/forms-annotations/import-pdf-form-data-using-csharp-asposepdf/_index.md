@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "เรียนรู้วิธีการนำเข้าข้อมูลลงในแบบฟอร์ม PDF อย่างมีประสิทธิภาพโดยใช้ C# กับ Aspose.PDF สำหรับ .NET ปรับปรุงเวิร์กโฟลว์ของคุณและปรับปรุงการจัดการข้อมูล"
-"title": "วิธีนำเข้าข้อมูลแบบฟอร์ม PDF โดยใช้ C# และ Aspose.PDF สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีนำเข้าข้อมูลแบบฟอร์ม PDF โดยใช้ C# และ Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/"
 "weight": 1
 ---

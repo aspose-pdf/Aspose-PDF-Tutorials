@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách dễ dàng xóa các trang cụ thể khỏi tài liệu PDF bằng Aspose.PDF cho .NET. Hướng dẫn từng bước này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Cách xóa trang khỏi PDF bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách xóa trang khỏi PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/document-manipulation/delete-pdf-pages-aspose-net/"
 "weight": 1
 ---

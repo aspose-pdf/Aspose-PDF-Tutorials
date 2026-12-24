@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Мастер преобразования PDF в HTML с помощью Aspose.PDF для .NET. Улучшите доступность и вовлеченность документов с помощью настраиваемых параметров."
-"title": "Преобразование PDF в HTML с помощью Aspose.PDF .NET&#58; Полное руководство"
+"title": "Преобразование PDF в HTML с помощью Aspose.PDF .NET: Полное руководство"
 "url": "/ru/net/conversion-export/aspose-pdf-net-pdf-to-html-conversion/"
 "weight": 1
 ---

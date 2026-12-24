@@ -1,5 +1,5 @@
 ---
-title: "How to Import XFDF Data into PDFs Using Aspose.PDF .NET&#58; A Comprehensive Guide"
+title: "How to Import XFDF Data into PDFs Using Aspose.PDF .NET: A Comprehensive Guide"
 description: "Learn how to seamlessly import XFDF data into PDF forms using Aspose.PDF for .NET. This guide covers installation, code examples, and practical applications."
 date: "2025-04-12"
 weight: 1

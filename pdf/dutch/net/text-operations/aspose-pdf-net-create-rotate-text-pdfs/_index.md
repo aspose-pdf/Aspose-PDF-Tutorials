@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u tekst in PDF-documenten effectief kunt roteren en aanpassen met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en geavanceerde functies."
-"title": "Beheers PDF-tekstmanipulatie&#58; roteer en pas tekst in PDF's aan met Aspose.PDF voor .NET"
+"title": "Beheers PDF-tekstmanipulatie: roteer en pas tekst in PDF's aan met Aspose.PDF voor .NET"
 "url": "/nl/net/text-operations/aspose-pdf-net-create-rotate-text-pdfs/"
 "weight": 1
 ---

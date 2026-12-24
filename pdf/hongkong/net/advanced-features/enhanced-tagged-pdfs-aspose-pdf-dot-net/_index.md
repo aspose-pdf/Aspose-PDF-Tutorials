@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 建立可存取的標記 PDF。使用 C# 設定標題、替代文字和版面屬性（如 BBox）。提高文件可訪問性。"
-"title": "使用 Aspose.PDF for .NET&#58; 建立可存取的標籤的 PDF增強標題、替代文字和佈局"
+"title": "使用 Aspose.PDF for .NET: 建立可存取的標籤的 PDF增強標題、替代文字和佈局"
 "url": "/zh-hant/net/advanced-features/enhanced-tagged-pdfs-aspose-pdf-dot-net/"
 "weight": 1
 ---

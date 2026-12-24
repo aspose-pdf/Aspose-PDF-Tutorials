@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET kullanarak PDF dosyalarında yer imleri oluşturmayı öğrenin. Bu adım adım kılavuz belge gezinmesini ve kullanıcı deneyimini geliştirir."
-"title": "Aspose.PDF for .NET Kullanarak PDF'lerde Yer İşaretleri Nasıl Oluşturulur&#58; Adım Adım Kılavuz"
+"title": "Aspose.PDF for .NET Kullanarak PDF'lerde Yer İşaretleri Nasıl Oluşturulur: Adım Adım Kılavuz"
 "url": "/tr/net/bookmarks-navigation/create-bookmarks-aspose-pdf-dotnet-tutorial/"
 "weight": 1
 ---

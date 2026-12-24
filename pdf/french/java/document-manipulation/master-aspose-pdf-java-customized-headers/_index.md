@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Apprenez à ajouter et personnaliser des en-têtes dans vos PDF avec Aspose.PDF et Java. Ce guide couvre l'alignement, la mise à l'échelle, la rotation et bien plus encore pour une présentation professionnelle de vos documents."
-"title": "Maîtriser Aspose.PDF Java pour les en-têtes PDF personnalisés &#58; un guide complet"
+"title": "Maîtriser Aspose.PDF Java pour les en-têtes PDF personnalisés: un guide complet"
 "url": "/fr/java/document-manipulation/master-aspose-pdf-java-customized-headers/"
 "weight": 1
 ---

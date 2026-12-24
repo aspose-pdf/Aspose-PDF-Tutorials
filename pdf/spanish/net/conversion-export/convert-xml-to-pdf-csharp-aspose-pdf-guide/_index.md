@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a convertir archivos XML en PDF profesionales de forma eficiente con Aspose.PDF y C#. Siga esta guía paso a paso diseñada para desarrolladores .NET."
-"title": "Convertir XML a PDF en C# con Aspose.PDF&#58; una guía completa para desarrolladores .NET"
+"title": "Convertir XML a PDF en C# con Aspose.PDF: una guía completa para desarrolladores .NET"
 "url": "/es/net/conversion-export/convert-xml-to-pdf-csharp-aspose-pdf-guide/"
 "weight": 1
 ---

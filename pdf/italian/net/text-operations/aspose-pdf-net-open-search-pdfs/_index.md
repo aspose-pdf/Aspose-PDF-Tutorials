@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come utilizzare Aspose.PDF per .NET per aprire e cercare documenti PDF. Questa guida illustra la configurazione, la ricerca di testo in pagine specifiche e applicazioni pratiche."
-"title": "Master Aspose.PDF per .NET&#58; apri e cerca documenti PDF in modo efficiente"
+"title": "Master Aspose.PDF per .NET: apri e cerca documenti PDF in modo efficiente"
 "url": "/it/net/text-operations/aspose-pdf-net-open-search-pdfs/"
 "weight": 1
 ---

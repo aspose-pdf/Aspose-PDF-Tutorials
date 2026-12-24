@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Lär dig hur du sammanfogar flera PDF-formulär samtidigt som du bibehåller unika fältidentifierare med Aspose.PDF .NET. Säkerställ dataintegritet i dina applikationer."
-"title": "Hur man sammanfogar PDF-formulär med unika fält-ID&#58;n med hjälp av Aspose.PDF .NET"
+"title": "Hur man sammanfogar PDF-formulär med unika fält-ID:n med hjälp av Aspose.PDF .NET"
 "url": "/sv/net/forms-annotations/aspose-pdf-net-unique-pdf-form-concatenation/"
 "weight": 1
 ---

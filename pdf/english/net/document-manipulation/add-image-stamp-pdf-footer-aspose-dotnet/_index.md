@@ -1,5 +1,5 @@
 ---
-title: "Add Image Stamp to PDF Footer Using Aspose.PDF .NET&#58; A Step-by-Step Guide"
+title: "Add Image Stamp to PDF Footer Using Aspose.PDF .NET: A Step-by-Step Guide"
 description: "Learn how to add an image stamp, such as a logo or watermark, to the footer of your PDF documents using Aspose.PDF for .NET with this comprehensive guide."
 date: "2025-04-11"
 weight: 1

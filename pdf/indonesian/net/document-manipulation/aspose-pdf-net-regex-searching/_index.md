@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menggunakan Aspose.PDF untuk .NET guna memuat, memanipulasi, dan melakukan pencarian regex dalam dokumen PDF. Otomatiskan tugas pemrosesan dokumen Anda secara efisien."
-"title": "Menguasai Manipulasi PDF&#58; Aspose.PDF .NET untuk Pencarian Regex dan Pemrosesan Dokumen"
+"title": "Menguasai Manipulasi PDF: Aspose.PDF .NET untuk Pencarian Regex dan Pemrosesan Dokumen"
 "url": "/id/net/document-manipulation/aspose-pdf-net-regex-searching/"
 "weight": 1
 ---

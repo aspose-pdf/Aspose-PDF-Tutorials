@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET'i kullanarak PDF belge özelliklerini açmayı, almayı ve görüntülemeyi öğrenin. Uygulamalar genelinde PDF görüntüleme deneyiminizi geliştirin."
-"title": "Master PDF Yönetimi&#58; Aspose.PDF for .NET ile Belge Özelliklerini Açın ve Yönetin"
+"title": "Master PDF Yönetimi: Aspose.PDF for .NET ile Belge Özelliklerini Açın ve Yönetin"
 "url": "/tr/net/document-manipulation/aspose-pdf-dotnet-open-manage-properties/"
 "weight": 1
 ---

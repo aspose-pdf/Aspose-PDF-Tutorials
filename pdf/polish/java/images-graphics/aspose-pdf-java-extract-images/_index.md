@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak wydajnie wyodrębniać obrazy z plików PDF za pomocą potężnej biblioteki Aspose.PDF for Java. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby opanować wyodrębnianie obrazów PDF w aplikacjach Java."
-"title": "Wyodrębnianie i wyświetlanie obrazów z plików PDF za pomocą Aspose.PDF dla Java&#58; Kompleksowy przewodnik"
+"title": "Wyodrębnianie i wyświetlanie obrazów z plików PDF za pomocą Aspose.PDF dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/images-graphics/aspose-pdf-java-extract-images/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Hướng dẫn mã cho Aspose.PDF Net"
-"title": "Làm chủ chú thích PDF&#58; Văn bản tự do với Aspose.PDF .NET"
+"title": "Làm chủ chú thích PDF: Văn bản tự do với Aspose.PDF .NET"
 "url": "/vi/net/forms-annotations/aspose-pdf-net-free-text-annotations/"
 "weight": 1
 ---

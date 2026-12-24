@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak sprawnie zmieniać rozmiar zawartości PDF za pomocą Aspose.PDF dla Java. Ten przewodnik obejmuje ładowanie, manipulowanie i zapisywanie dokumentów PDF."
-"title": "Jak zmienić rozmiar zawartości pliku PDF w Javie za pomocą Aspose.PDF&#58; Przewodnik krok po kroku"
+"title": "Jak zmienić rozmiar zawartości pliku PDF w Javie za pomocą Aspose.PDF: Przewodnik krok po kroku"
 "url": "/pl/java/document-manipulation/mastering-pdf-resizing-java-aspose-pdf-guide/"
 "weight": 1
 ---

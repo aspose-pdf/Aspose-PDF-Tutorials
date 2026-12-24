@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a convertir scripts LaTeX complejos en documentos PDF utilizando Aspose.PDF para .NET, incluidos consejos de configuración, implementación y optimización."
-"title": "Renderizar LaTeX en archivos PDF con Aspose.PDF .NET&#58; una guía paso a paso"
+"title": "Renderizar LaTeX en archivos PDF con Aspose.PDF .NET: una guía paso a paso"
 "url": "/es/net/images-graphics/render-latex-aspose-pdf-net-guide/"
 "weight": 1
 ---

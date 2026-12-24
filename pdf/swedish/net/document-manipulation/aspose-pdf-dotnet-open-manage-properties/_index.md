@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Lär dig öppna, hämta och visa PDF-dokumentegenskaper med Aspose.PDF för .NET. Förbättra din PDF-visningsupplevelse i olika program."
-"title": "Master PDF Management&#59; Öppna och hantera dokumentegenskaper med Aspose.PDF för .NET"
+"title": "Master PDF Management: Öppna och hantera dokumentegenskaper med Aspose.PDF för .NET"
 "url": "/sv/net/document-manipulation/aspose-pdf-dotnet-open-manage-properties/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Comprehensive Guide&#58; Create and Style PDFs with Aspose.PDF for Java"
+title: "Comprehensive Guide: Create and Style PDFs with Aspose.PDF for Java"
 description: "Learn how to create, style, and manipulate PDF documents using Aspose.PDF for Java. This guide covers everything from setup to adding pages and drawing lines."
 date: "2025-04-14"
 weight: 1

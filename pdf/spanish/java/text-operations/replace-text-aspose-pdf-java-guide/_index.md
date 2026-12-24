@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a reemplazar texto en archivos PDF mediante programación con Aspose.PDF para Java. Esta guía paso a paso explica la configuración, la implementación y las prácticas recomendadas."
-"title": "Reemplazar texto en archivos PDF mediante programación con Aspose.PDF Java&#58; una guía completa"
+"title": "Reemplazar texto en archivos PDF mediante programación con Aspose.PDF Java: una guía completa"
 "url": "/es/java/text-operations/replace-text-aspose-pdf-java-guide/"
 "weight": 1
 ---

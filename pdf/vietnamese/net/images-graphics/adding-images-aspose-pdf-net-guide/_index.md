@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thêm hình ảnh vào tài liệu PDF bằng Aspose.PDF cho .NET với hướng dẫn chi tiết này. Cải thiện báo cáo và tài liệu quảng cáo của bạn bằng cách thành thạo bộ sưu tập XImage và chuyển đổi ma trận."
-"title": "Thêm hình ảnh vào PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Thêm hình ảnh vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/images-graphics/adding-images-aspose-pdf-net-guide/"
 "weight": 1
 ---

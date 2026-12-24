@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Узнайте, как легко импортировать данные XFDF в формы PDF с помощью Aspose.PDF для .NET. Это руководство охватывает установку, примеры кода и практические приложения."
-"title": "Как импортировать данные XFDF в PDF-файлы с помощью Aspose.PDF .NET&#58; Подробное руководство"
+"title": "Как импортировать данные XFDF в PDF-файлы с помощью Aspose.PDF .NET: Подробное руководство"
 "url": "/ru/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách chuyển đổi hiệu quả các tệp XML thành PDF chuyên nghiệp bằng Aspose.PDF và C#. Thực hiện theo hướng dẫn từng bước này dành riêng cho các nhà phát triển .NET."
-"title": "Chuyển đổi XML sang PDF trong C# bằng Aspose.PDF&#58; Hướng dẫn toàn diện dành cho nhà phát triển .NET"
+"title": "Chuyển đổi XML sang PDF trong C# bằng Aspose.PDF: Hướng dẫn toàn diện dành cho nhà phát triển .NET"
 "url": "/vi/net/conversion-export/convert-xml-to-pdf-csharp-aspose-pdf-guide/"
 "weight": 1
 ---

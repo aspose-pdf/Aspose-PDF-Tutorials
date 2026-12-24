@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET を使って、PDF のページ余白の設定やヘッダー/フッターのカスタマイズをマスターしましょう。この詳細なガイドに従って、ドキュメントレイアウトの一貫性を高めましょう。"
-"title": "Aspose.PDF .NET&#58; PDF の余白の設定とヘッダー/フッターのカスタマイズ"
+"title": "Aspose.PDF .NET: PDF の余白の設定とヘッダー/フッターのカスタマイズ"
 "url": "/ja/net/document-manipulation/aspose-pdf-net-master-pdfs-margins-headers-footers/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menyematkan tautan aplikasi dalam PDF Anda menggunakan Aspose.PDF untuk .NET, meningkatkan interaksi pengguna dan kegunaan dokumen."
-"title": "Sematkan Tautan Aplikasi dalam PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Sematkan Tautan Aplikasi dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/bookmarks-navigation/embed-application-links-aspose-pdf-net/"
 "weight": 1
 ---

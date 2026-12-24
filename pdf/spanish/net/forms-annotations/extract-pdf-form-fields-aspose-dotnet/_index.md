@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a extraer datos de formularios PDF de forma eficiente con Aspose.PDF para .NET. Esta guía abarca la configuración, la recuperación de campos y aplicaciones prácticas."
-"title": "Extraer campos de formulario PDF con Aspose.PDF .NET&#58; una guía completa"
+"title": "Extraer campos de formulario PDF con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/forms-annotations/extract-pdf-form-fields-aspose-dotnet/"
 "weight": 1
 ---

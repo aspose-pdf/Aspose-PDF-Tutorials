@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Узнайте, как эффективно управлять PDF-файлами с помощью Aspose.PDF для .NET. Легко добавляйте, извлекайте и разделяйте PDF-файлы с помощью этого подробного руководства."
-"title": "Мастер обработки PDF в .NET с помощью Aspose.PDF&#58; Подробное руководство"
+"title": "Мастер обработки PDF в .NET с помощью Aspose.PDF: Подробное руководство"
 "url": "/ru/net/document-manipulation/master-pdf-manipulation-net-asposepdf/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Delete Annotations from PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "Delete Annotations from PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently delete annotations from PDF pages using Aspose.PDF for .NET. This guide covers setup, code implementation, and practical applications."
 date: "2025-04-10"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Pelajari cara menerapkan tanda tangan digital yang aman dan verifikasi untuk PDF dalam .NET dengan Aspose.PDF. Kuasai penandatanganan, verifikasi, dan pengoptimalan alur kerja dokumen Anda."
-"title": "Menguasai Penandatanganan & Verifikasi PDF di .NET menggunakan Aspose.PDF&#58; Panduan Lengkap"
+"title": "Menguasai Penandatanganan & Verifikasi PDF di .NET menggunakan Aspose.PDF: Panduan Lengkap"
 "url": "/id/net/security-permissions/master-pdf-signing-verification-net-aspose-pdf/"
 "weight": 1
 ---

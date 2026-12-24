@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Découvrez comment combiner plusieurs fichiers PDF en un seul avec la fonctionnalité N-Up d'Aspose.PDF pour .NET. Suivez ce guide complet pour optimiser le traitement de vos documents."
-"title": "Créez efficacement des PDF N-Up à l'aide d'Aspose.PDF pour .NET &#58; un guide étape par étape"
+"title": "Créez efficacement des PDF N-Up à l'aide d'Aspose.PDF pour .NET: un guide étape par étape"
 "url": "/fr/net/document-manipulation/create-n-up-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

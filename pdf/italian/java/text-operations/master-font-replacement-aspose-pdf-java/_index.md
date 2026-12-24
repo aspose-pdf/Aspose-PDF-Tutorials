@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come sostituire i font nei documenti PDF utilizzando Aspose.PDF per Java. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Come sostituire i font nei PDF utilizzando Aspose.PDF per Java&#58; una guida completa"
+"title": "Come sostituire i font nei PDF utilizzando Aspose.PDF per Java: una guida completa"
 "url": "/it/java/text-operations/master-font-replacement-aspose-pdf-java/"
 "weight": 1
 ---

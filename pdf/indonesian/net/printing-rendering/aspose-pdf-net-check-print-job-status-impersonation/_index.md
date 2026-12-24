@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menggunakan Aspose.PDF .NET untuk memeriksa status pekerjaan cetak dan menjalankan pencetakan aman dengan peniruan identitas. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Master Aspose.PDF .NET&#58; Periksa Status Pekerjaan Cetak dan Gunakan Peniruan Identitas untuk Pencetakan Aman"
+"title": "Master Aspose.PDF .NET: Periksa Status Pekerjaan Cetak dan Gunakan Peniruan Identitas untuk Pencetakan Aman"
 "url": "/id/net/printing-rendering/aspose-pdf-net-check-print-job-status-impersonation/"
 "weight": 1
 ---

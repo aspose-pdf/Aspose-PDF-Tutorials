@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 HTML을 표에 매끄럽게 삽입하는 방법을 알아보세요. 동적이고 서식 있는 텍스트 형식의 PDF를 손쉽게 제작할 수 있습니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 표에 HTML 삽입하기&#58; 완벽한 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 표에 HTML 삽입하기: 완벽한 가이드"
 "url": "/ko/net/tables-lists/embed-html-in-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

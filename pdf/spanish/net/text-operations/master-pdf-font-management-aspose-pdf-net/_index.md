@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a configurar fuentes predeterminadas en archivos PDF con Aspose.PDF para .NET. Garantice la coherencia entre documentos sin esfuerzo."
-"title": "Domine la gestión de fuentes PDF&#58; Establezca fuentes predeterminadas en documentos con Aspose.PDF para .NET"
+"title": "Domine la gestión de fuentes PDF: Establezca fuentes predeterminadas en documentos con Aspose.PDF para .NET"
 "url": "/es/net/text-operations/master-pdf-font-management-aspose-pdf-net/"
 "weight": 1
 ---

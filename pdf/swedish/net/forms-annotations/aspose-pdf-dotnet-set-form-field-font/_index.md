@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Lär dig hur du anpassar teckensnitt i PDF-formulärfält med Aspose.PDF för .NET med den här detaljerade guiden."
-"title": "Bemästra Aspose.PDF .NET&#50; Ställ enkelt in teckensnitt för PDF-formulärfält"
+"title": "Bemästra Aspose.PDF .NET: Ställ enkelt in teckensnitt för PDF-formulärfält"
 "url": "/sv/net/forms-annotations/aspose-pdf-dotnet-set-form-field-font/"
 "weight": 1
 ---

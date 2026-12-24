@@ -1,5 +1,5 @@
 ---
-title: "How to Create Bookmark Pages in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "How to Create Bookmark Pages in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to create bookmark pages in your PDF documents using Aspose.PDF for .NET. Enhance navigation and usability with step-by-step coding examples."
 date: "2025-04-12"
 weight: 1

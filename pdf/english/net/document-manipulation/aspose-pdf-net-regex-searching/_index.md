@@ -1,5 +1,5 @@
 ---
-title: "Mastering PDF Manipulation&#58; Aspose.PDF .NET for Regex Searches and Document Processing"
+title: "Mastering PDF Manipulation: Aspose.PDF .NET for Regex Searches and Document Processing"
 description: "Learn how to use Aspose.PDF for .NET to load, manipulate, and perform regex searches in PDF documents. Automate your document processing tasks efficiently."
 date: "2025-04-11"
 weight: 1

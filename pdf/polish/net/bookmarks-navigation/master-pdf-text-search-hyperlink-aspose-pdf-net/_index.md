@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak skutecznie wyszukiwać i tworzyć hiperłącza do tekstu w plikach PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje wyrażenia regularne, hiperłącza, konfigurację i praktyczne zastosowania."
-"title": "Opanuj wyszukiwanie tekstu PDF i tworzenie hiperłączy za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj wyszukiwanie tekstu PDF i tworzenie hiperłączy za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/bookmarks-navigation/master-pdf-text-search-hyperlink-aspose-pdf-net/"
 "weight": 1
 ---

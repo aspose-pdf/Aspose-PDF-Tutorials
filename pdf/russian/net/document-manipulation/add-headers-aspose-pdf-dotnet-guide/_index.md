@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Узнайте, как легко добавлять текстовые заголовки в файлы PDF с помощью Aspose.PDF для .NET, улучшая читаемость и организацию документа."
-"title": "Как добавлять заголовки в PDF-файлы с помощью Aspose.PDF для .NET&#58; Подробное руководство"
+"title": "Как добавлять заголовки в PDF-файлы с помощью Aspose.PDF для .NET: Подробное руководство"
 "url": "/ru/net/document-manipulation/add-headers-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

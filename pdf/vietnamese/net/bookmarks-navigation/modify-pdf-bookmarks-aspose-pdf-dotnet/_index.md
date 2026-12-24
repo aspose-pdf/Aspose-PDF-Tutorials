@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách sửa đổi hiệu quả các dấu trang PDF bằng Aspose.PDF cho .NET sử dụng C#. Làm theo hướng dẫn dành cho nhà phát triển này để biết hướng dẫn từng bước, mẹo thiết lập và ứng dụng thực tế."
-"title": "Cách sửa đổi dấu trang PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Cách sửa đổi dấu trang PDF bằng Aspose.PDF cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/bookmarks-navigation/modify-pdf-bookmarks-aspose-pdf-dotnet/"
 "weight": 1
 ---

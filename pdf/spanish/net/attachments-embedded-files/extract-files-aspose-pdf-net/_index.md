@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a extraer de manera eficiente archivos incrustados de una cartera PDF utilizando Aspose.PDF para .NET, agilizando su flujo de trabajo y ahorrando tiempo."
-"title": "Extraer archivos de un portafolio PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Extraer archivos de un portafolio PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/attachments-embedded-files/extract-files-aspose-pdf-net/"
 "weight": 1
 ---

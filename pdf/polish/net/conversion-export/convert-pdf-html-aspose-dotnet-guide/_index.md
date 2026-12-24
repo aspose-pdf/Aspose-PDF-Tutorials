@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak konwertować pliki PDF do HTML za pomocą Aspose.PDF dla .NET, używając strumieniowego wyjścia. Ulepsz integrację i dostępność w sieci."
-"title": "Konwersja PDF do HTML za pomocą Aspose.PDF dla .NET&#58; Przewodnik po wyjściu strumieniowym"
+"title": "Konwersja PDF do HTML za pomocą Aspose.PDF dla .NET: Przewodnik po wyjściu strumieniowym"
 "url": "/pl/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/"
 "weight": 1
 ---

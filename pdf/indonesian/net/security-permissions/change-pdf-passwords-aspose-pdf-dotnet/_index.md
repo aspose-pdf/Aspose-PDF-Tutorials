@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara mengubah kata sandi pemilik dan pengguna dalam dokumen PDF menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup pengaturan, penerapan, dan aplikasi praktis untuk manajemen PDF yang aman."
-"title": "Cara Mengubah Kata Sandi PDF Menggunakan Aspose.PDF untuk .NET&#58; Amankan Dokumen Anda dengan Mudah"
+"title": "Cara Mengubah Kata Sandi PDF Menggunakan Aspose.PDF untuk .NET: Amankan Dokumen Anda dengan Mudah"
 "url": "/id/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/"
 "weight": 1
 ---

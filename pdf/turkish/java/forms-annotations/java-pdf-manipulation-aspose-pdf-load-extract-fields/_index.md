@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF kullanarak Java'da PDF'lerden alanların nasıl yükleneceğini ve çıkarılacağını öğrenin. Bu kapsamlı kılavuzla form işleme, veri çıkarma ve otomasyon konusunda uzmanlaşın."
-"title": "Java PDF İşleme&#58; Java için Aspose.PDF Kullanarak Alanları Yükleme ve Çıkarma"
+"title": "Java PDF İşleme: Java için Aspose.PDF Kullanarak Alanları Yükleme ve Çıkarma"
 "url": "/tr/java/forms-annotations/java-pdf-manipulation-aspose-pdf-load-extract-fields/"
 "weight": 1
 ---

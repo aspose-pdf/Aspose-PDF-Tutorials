@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "เรียนรู้วิธีลบการดำเนินการเปิดที่ไม่ต้องการจากไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET คู่มือนี้ประกอบด้วยคำแนะนำทีละขั้นตอนและแนวทางปฏิบัติที่ดีที่สุด"
-"title": "วิธีลบการดำเนินการเปิด PDF โดยใช้ Aspose.PDF สำหรับ .NET&#58; คำแนะนำฉบับสมบูรณ์"
+"title": "วิธีลบการดำเนินการเปิด PDF โดยใช้ Aspose.PDF สำหรับ .NET: คำแนะนำฉบับสมบูรณ์"
 "url": "/th/net/document-manipulation/remove-pdf-open-action-aspose-dotnet-guide/"
 "weight": 1
 ---

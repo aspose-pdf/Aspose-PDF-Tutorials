@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 접근성과 태그가 지정된 PDF 표를 만드는 방법을 알아보세요. 이 가이드에서는 기본적인 표 생성부터 머리글, 바닥글, 요약 속성 추가까지 모든 것을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF 테이블 만들기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF 테이블 만들기: 종합 가이드"
 "url": "/ko/net/tables-lists/tagged-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

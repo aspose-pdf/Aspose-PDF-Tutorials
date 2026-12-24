@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u XFA-formulieren efficiënt kunt bewerken met Aspose.PDF voor .NET. Deze handleiding behandelt het eenvoudig laden, bewerken en opslaan van PDF's."
-"title": "XFA-formuliermanipulatie onder de knie krijgen met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "XFA-formuliermanipulatie onder de knie krijgen met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/forms-annotations/aspose-pdf-net-xfa-form-manipulation/"
 "weight": 1
 ---

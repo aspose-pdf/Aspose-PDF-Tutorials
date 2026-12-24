@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come estrarre proprietà delle immagini come dimensioni e dettagli di compressione dai file PDF utilizzando Aspose.PDF per Java. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Come estrarre le proprietà delle immagini dai PDF utilizzando Aspose.PDF per Java&#58; una guida completa"
+"title": "Come estrarre le proprietà delle immagini dai PDF utilizzando Aspose.PDF per Java: una guida completa"
 "url": "/it/java/images-graphics/extract-image-properties-pdf-aspose-java/"
 "weight": 1
 ---

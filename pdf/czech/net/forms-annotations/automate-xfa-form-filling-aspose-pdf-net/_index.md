@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Naučte se, jak automatizovat vyplňování složitých formulářů XFA v PDF pomocí Aspose.PDF pro .NET. Tato podrobná příručka obsahuje příklady kódu a osvědčené postupy."
-"title": "Zvládnutí automatizace formulářů XFA v PDF s Aspose.PDF pro .NET&#58; Komplexní průvodce"
+"title": "Zvládnutí automatizace formulářů XFA v PDF s Aspose.PDF pro .NET: Komplexní průvodce"
 "url": "/cs/net/forms-annotations/automate-xfa-form-filling-aspose-pdf-net/"
 "weight": 1
 ---

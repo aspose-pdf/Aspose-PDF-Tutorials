@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF kullanarak PDF meta verilerini nasıl etkili bir şekilde yöneteceğinizi ve değiştireceğinizi öğrenin. Bu kılavuz yazar, başlık, anahtar sözcükler ve daha fazlasını ayarlamayı kapsar."
-"title": "Aspose.PDF for Java Kullanarak PDF Meta Verilerini Ayarlama&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF for Java Kullanarak PDF Meta Verilerini Ayarlama: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/metadata-document-info/set-pdf-metadata-aspose-java/"
 "weight": 1
 ---

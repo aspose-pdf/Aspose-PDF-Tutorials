@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tạo PDF có gắn thẻ dễ truy cập và thân thiện với SEO bằng Aspose.PDF cho .NET. Tăng cường khả năng truy cập tài liệu, cải thiện chỉ mục công cụ tìm kiếm và tăng khả năng khám phá."
-"title": "Tạo PDF được gắn thẻ được tối ưu hóa cho SEO với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tạo PDF được gắn thẻ được tối ưu hóa cho SEO với Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/metadata-document-info/create-seo-rich-tagged-pdfs-aspose-net/"
 "weight": 1
 ---

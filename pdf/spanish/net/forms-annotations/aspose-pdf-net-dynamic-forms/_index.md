@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a crear y personalizar formularios PDF interactivos con Aspose.PDF para .NET. Mejore la funcionalidad y la experiencia del usuario sin esfuerzo."
-"title": "Dominar formularios PDF dinámicos con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Dominar formularios PDF dinámicos con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/forms-annotations/aspose-pdf-net-dynamic-forms/"
 "weight": 1
 ---

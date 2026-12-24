@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tối ưu hóa các tệp PDF với nội dung có thể tái sử dụng bằng Aspose.PDF cho .NET. Giảm kích thước tệp, cải thiện hiệu suất và hợp lý hóa việc quản lý tài liệu."
-"title": "Tối ưu hóa PDF bằng Aspose.PDF .NET&#58; Nội dung có thể tái sử dụng để nâng cao hiệu suất"
+"title": "Tối ưu hóa PDF bằng Aspose.PDF .NET: Nội dung có thể tái sử dụng để nâng cao hiệu suất"
 "url": "/vi/net/performance-optimization/optimize-pdfs-aspose-pdf-net-reusable-content/"
 "weight": 1
 ---

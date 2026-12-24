@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak PDF dosyalarındaki filigranları nasıl sayacağınızı öğrenin. Bu kapsamlı kılavuz kurulumu, kod örneklerini ve en iyi uygulamaları kapsar."
-"title": "Aspose.PDF for .NET Kullanarak PDF'lerdeki Filigranları Sayma&#58; Adım Adım Kılavuz"
+"title": "Aspose.PDF for .NET Kullanarak PDF'lerdeki Filigranları Sayma: Adım Adım Kılavuz"
 "url": "/tr/net/watermarks-backgrounds/count-watermarks-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách tạo, định dạng và thao tác tài liệu PDF bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến thêm trang và vẽ đường."
-"title": "Hướng dẫn toàn diện&#58; Tạo và định dạng PDF bằng Aspose.PDF cho Java"
+"title": "Hướng dẫn toàn diện: Tạo và định dạng PDF bằng Aspose.PDF cho Java"
 "url": "/vi/java/document-creation/create-style-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

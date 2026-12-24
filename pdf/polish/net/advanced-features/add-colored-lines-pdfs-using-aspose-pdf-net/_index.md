@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak ulepszyć swoje dokumenty PDF, dodając kolorowe warstwy linii za pomocą Aspose.PDF dla .NET. Ten przewodnik zawiera instrukcje krok po kroku i praktyczne zastosowania."
-"title": "Dodawanie kolorowych warstw linii do plików PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Dodawanie kolorowych warstw linii do plików PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a crear y personalizar documentos PDF con bordes de texto utilizando Aspose.PDF para .NET, mejorando sus informes, facturas y folletos."
-"title": "Cree archivos PDF con bordes de texto con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cree archivos PDF con bordes de texto con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/text-operations/pdf-creation-aspose-net-text-borders/"
 "weight": 1
 ---

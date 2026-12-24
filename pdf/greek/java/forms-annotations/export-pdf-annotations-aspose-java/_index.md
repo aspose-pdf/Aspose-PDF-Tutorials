@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Μάθετε πώς να εξάγετε αποτελεσματικά σχόλια από PDF σε XFDF χρησιμοποιώντας το Aspose.PDF για Java. Αυτός ο οδηγός βήμα προς βήμα καλύπτει την εγκατάσταση, την υλοποίηση και τις πρακτικές εφαρμογές."
-"title": "Εξαγωγή σχολίων PDF σε XFDF χρησιμοποιώντας το Aspose.PDF για Java&#58; Οδηγός βήμα προς βήμα"
+"title": "Εξαγωγή σχολίων PDF σε XFDF χρησιμοποιώντας το Aspose.PDF για Java: Οδηγός βήμα προς βήμα"
 "url": "/el/java/forms-annotations/export-pdf-annotations-aspose-java/"
 "weight": 1
 ---

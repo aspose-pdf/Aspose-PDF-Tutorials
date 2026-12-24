@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách thêm tem văn bản vào PDF bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm từng bước triển khai, từ thiết lập đến ứng dụng trên tất cả các trang."
-"title": "Cách thêm tem văn bản vào PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách thêm tem văn bản vào PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/document-manipulation/aspose-pdf-java-add-text-stamp/"
 "weight": 1
 ---

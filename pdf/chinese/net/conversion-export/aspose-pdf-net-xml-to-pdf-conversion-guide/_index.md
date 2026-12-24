@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "掌握 Aspose.PDF for .NET 如何无缝地将 XML 数据转换为 PDF。通过实际示例学习高效的加载、绑定和保存技巧。"
-"title": "Aspose.PDF .NET&#58; XML 到 PDF 转换指南（面向开发人员）"
+"title": "Aspose.PDF .NET: XML 到 PDF 转换指南（面向开发人员）"
 "url": "/zh/net/conversion-export/aspose-pdf-net-xml-to-pdf-conversion-guide/"
 "weight": 1
 ---

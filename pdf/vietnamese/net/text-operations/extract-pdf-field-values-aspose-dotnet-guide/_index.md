@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách trích xuất giá trị trường từ PDF bằng Aspose.PDF cho .NET trong C#. Hướng dẫn này bao gồm cài đặt, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Trích xuất các giá trị trường PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Trích xuất các giá trị trường PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/"
 "weight": 1
 ---

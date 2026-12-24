@@ -1,5 +1,5 @@
 ---
-title: "Mastering Line Annotations in PDFs with Aspose.PDF .NET&#58; A Comprehensive C# Guide"
+title: "Mastering Line Annotations in PDFs with Aspose.PDF .NET: A Comprehensive C# Guide"
 description: "Learn how to efficiently read and manipulate line annotation properties in PDFs using Aspose.PDF for .NET. This guide covers setup, implementation, and real-world applications."
 date: "2025-04-11"
 weight: 1

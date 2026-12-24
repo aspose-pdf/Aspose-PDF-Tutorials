@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tạo chú thích liên kết tài liệu bằng Aspose.PDF cho .NET, cải thiện khả năng điều hướng và trải nghiệm người dùng trong các tệp PDF của bạn. Làm theo hướng dẫn từng bước của chúng tôi."
-"title": "Tạo chú thích liên kết tài liệu trong PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Tạo chú thích liên kết tài liệu trong PDF bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/forms-annotations/create-document-link-annotations-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuat dokumen PDF yang rumit menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup pembuatan tabel bertingkat, penambahan kolom berulang, dan banyak lagi."
-"title": "Kuasai Pembuatan dan Manipulasi PDF dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Kuasai Pembuatan dan Manipulasi PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/document-creation/master-pdf-creation-aspose-pdf-net/"
 "weight": 1
 ---

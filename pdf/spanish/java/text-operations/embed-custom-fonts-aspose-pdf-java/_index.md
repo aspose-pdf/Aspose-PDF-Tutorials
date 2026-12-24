@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a incrustar fuentes personalizadas en documentos PDF con Aspose.PDF para Java, garantizando una tipografía consistente en todas las plataformas. Siga esta guía paso a paso con ejemplos de código."
-"title": "Incrustar fuentes personalizadas en archivos PDF con Aspose.PDF para Java&#58; una guía completa"
+"title": "Incrustar fuentes personalizadas en archivos PDF con Aspose.PDF para Java: una guía completa"
 "url": "/es/java/text-operations/embed-custom-fonts-aspose-pdf-java/"
 "weight": 1
 ---

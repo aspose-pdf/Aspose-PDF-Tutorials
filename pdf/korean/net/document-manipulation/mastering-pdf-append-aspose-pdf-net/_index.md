@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "이 상세 가이드를 통해 Aspose.PDF for .NET을 사용하여 PDF 파일을 효율적으로 추가하는 방법을 알아보세요. 효율적인 워크플로를 위한 문서 조작을 마스터하세요."
-"title": ".NET에서 Aspose.PDF를 사용하여 PDF를 추가하는 방법&#58; 포괄적인 가이드"
+"title": ".NET에서 Aspose.PDF를 사용하여 PDF를 추가하는 방법: 포괄적인 가이드"
 "url": "/ko/net/document-manipulation/mastering-pdf-append-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Embed Fonts in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "Embed Fonts in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to embed fonts into your PDF documents using Aspose.PDF for .NET. Ensure consistent typography across platforms with this comprehensive tutorial."
 date: "2025-04-11"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Extract PDF Page Properties Using Aspose.PDF for Java&#58; A Complete Guide"
+title: "Extract PDF Page Properties Using Aspose.PDF for Java: A Complete Guide"
 description: "Learn how to extract page properties from a PDF document using Aspose.PDF for Java. This guide covers setup, code examples, and practical applications."
 date: "2025-04-14"
 weight: 1

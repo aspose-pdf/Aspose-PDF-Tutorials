@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come unire file PDF in modo fluido utilizzando Aspose.PDF per .NET. Questa guida passo passo illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Unire PDF in .NET utilizzando Aspose.PDF&#58; una guida completa"
+"title": "Unire PDF in .NET utilizzando Aspose.PDF: una guida completa"
 "url": "/it/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/"
 "weight": 1
 ---

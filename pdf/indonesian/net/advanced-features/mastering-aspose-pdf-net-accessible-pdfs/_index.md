@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menggunakan Aspose.PDF untuk .NET guna memvalidasi dan memproses dokumen PDF yang dapat diakses sesuai dengan standar PDF/UA-1. Tingkatkan kegunaan dokumen digital dengan panduan lengkap ini."
-"title": "Kuasai Aspose.PDF .NET untuk PDF yang Dapat Diakses&#58; Validasi & Proses Dokumen PDF/UA-1"
+"title": "Kuasai Aspose.PDF .NET untuk PDF yang Dapat Diakses: Validasi & Proses Dokumen PDF/UA-1"
 "url": "/id/net/advanced-features/mastering-aspose-pdf-net-accessible-pdfs/"
 "weight": 1
 ---

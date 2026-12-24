@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe je efficiënt lettertypen uit een PDF kunt extraheren met Aspose.PDF voor Java. Zorg voor consistente lettertypen en analyseer het ontwerp met deze stapsgewijze handleiding."
-"title": "Lettertypen uit PDF extraheren met Aspose.PDF Java&#58; een uitgebreide handleiding"
+"title": "Lettertypen uit PDF extraheren met Aspose.PDF Java: een uitgebreide handleiding"
 "url": "/nl/java/text-operations/extract-fonts-aspose-pdf-java-guide/"
 "weight": 1
 ---

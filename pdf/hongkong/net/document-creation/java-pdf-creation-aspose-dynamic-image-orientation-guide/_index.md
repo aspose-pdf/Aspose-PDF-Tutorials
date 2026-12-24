@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 自動建立基於 Java 的 PDF，並根據尺寸動態調整影像方向。"
-"title": "使用 Aspose&#58; 建立 Java PDF .NET 開發人員的動態影像入門指南"
+"title": "使用 Aspose: 建立 Java PDF .NET 開發人員的動態影像入門指南"
 "url": "/zh-hant/net/document-creation/java-pdf-creation-aspose-dynamic-image-orientation-guide/"
 "weight": 1
 ---

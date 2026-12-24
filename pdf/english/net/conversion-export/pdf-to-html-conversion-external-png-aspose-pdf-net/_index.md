@@ -1,5 +1,5 @@
 ---
-title: "PDF to HTML Conversion Using Aspose.PDF .NET&#58; Save Images as External PNGs"
+title: "PDF to HTML Conversion Using Aspose.PDF .NET: Save Images as External PNGs"
 description: "Learn how to convert PDF documents to HTML with external PNG images using Aspose.PDF for .NET. This guide ensures layout preservation and web performance optimization."
 date: "2025-04-10"
 weight: 1

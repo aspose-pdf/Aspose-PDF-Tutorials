@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u de tabbladvolgorde van PDF-formulieren kunt beheren en optimaliseren met Aspose.PDF voor .NET. Stroomlijn uw documentworkflows met onze stapsgewijze handleiding."
-"title": "Optimaliseer de tabvolgorde van PDF-formulieren met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "Optimaliseer de tabvolgorde van PDF-formulieren met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/forms-annotations/mastering-pdf-form-tab-order-management-aspose-pdf-net/"
 "weight": 1
 ---

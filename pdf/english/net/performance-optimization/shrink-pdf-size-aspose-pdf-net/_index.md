@@ -1,5 +1,5 @@
 ---
-title: "How to Reduce PDF Size Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "How to Reduce PDF Size Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to effectively reduce PDF file sizes using Aspose.PDF for .NET with this comprehensive guide. Optimize your documents effortlessly and enhance storage efficiency."
 date: "2025-04-11"
 weight: 1

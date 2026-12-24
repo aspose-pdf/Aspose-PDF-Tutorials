@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come ridimensionare in modo efficiente i contenuti PDF con Aspose.PDF per Java. Questa guida illustra come caricare, manipolare e salvare i documenti PDF."
-"title": "Come ridimensionare il contenuto PDF in Java utilizzando Aspose.PDF&#58; una guida passo passo"
+"title": "Come ridimensionare il contenuto PDF in Java utilizzando Aspose.PDF: una guida passo passo"
 "url": "/it/java/document-manipulation/mastering-pdf-resizing-java-aspose-pdf-guide/"
 "weight": 1
 ---

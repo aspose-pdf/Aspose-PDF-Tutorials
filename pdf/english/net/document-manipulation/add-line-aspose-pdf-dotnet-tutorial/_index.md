@@ -1,5 +1,5 @@
 ---
-title: "How to Add a Line Object in PDF Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "How to Add a Line Object in PDF Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to add line objects in PDFs using Aspose.PDF for .NET. This guide covers setup, coding examples, and practical applications."
 date: "2025-04-11"
 weight: 1

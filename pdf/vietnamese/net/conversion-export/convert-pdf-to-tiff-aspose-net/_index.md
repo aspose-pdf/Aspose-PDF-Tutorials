@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách chuyển đổi tệp PDF thành hình ảnh TIFF chất lượng cao bằng Aspose.PDF cho .NET. Làm theo hướng dẫn từng bước của chúng tôi với các ví dụ về mã và mẹo cấu hình."
-"title": "Cách chuyển đổi PDF sang TIFF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách chuyển đổi PDF sang TIFF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/conversion-export/convert-pdf-to-tiff-aspose-net/"
 "weight": 1
 ---

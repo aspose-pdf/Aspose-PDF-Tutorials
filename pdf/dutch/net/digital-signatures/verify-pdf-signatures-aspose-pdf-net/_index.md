@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u digitale handtekeningen in PDF-bestanden kunt verifiëren met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "PDF-handtekeningen verifiëren met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "PDF-handtekeningen verifiëren met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/"
 "weight": 1
 ---

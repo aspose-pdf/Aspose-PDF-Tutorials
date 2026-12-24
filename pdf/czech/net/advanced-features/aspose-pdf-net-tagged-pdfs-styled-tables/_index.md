@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Naučte se vytvářet přístupné, stylizované a tagované PDF dokumenty pomocí Aspose.PDF pro .NET. Zvládněte vytváření kompatibilních PDF souborů se strukturovanými tabulkami a vylepšenou přístupností."
-"title": "Zvládnutí tvorby přístupných PDF souborů s Aspose.PDF .NET&#58; Vytváření tagovaných PDF souborů se stylizovanými tabulkami"
+"title": "Zvládnutí tvorby přístupných PDF souborů s Aspose.PDF .NET: Vytváření tagovaných PDF souborů se stylizovanými tabulkami"
 "url": "/cs/net/advanced-features/aspose-pdf-net-tagged-pdfs-styled-tables/"
 "weight": 1
 ---

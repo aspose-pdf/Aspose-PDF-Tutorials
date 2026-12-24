@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a mover campos de formularios PDF fácilmente con Aspose.PDF para .NET. Esta guía ofrece instrucciones paso a paso y recomendaciones para desarrolladores."
-"title": "Cómo mover campos de formulario PDF con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Cómo mover campos de formulario PDF con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/forms-annotations/move-pdf-form-field-aspose-pdf-dotnet/"
 "weight": 1
 ---

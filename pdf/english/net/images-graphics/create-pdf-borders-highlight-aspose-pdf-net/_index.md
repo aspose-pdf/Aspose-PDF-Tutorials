@@ -1,5 +1,5 @@
 ---
-title: "Create PDFs with Border Highlights Using Aspose.PDF .NET&#58; A Comprehensive Guide for Developers"
+title: "Create PDFs with Border Highlights Using Aspose.PDF .NET: A Comprehensive Guide for Developers"
 description: "Learn how to create visually appealing PDF documents by extracting and highlighting paragraphs using Aspose.PDF .NET. Enhance your document readability with custom borders."
 date: "2025-04-11"
 weight: 1

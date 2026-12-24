@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u PDF-bestanden naadloos kunt converteren naar DOC- en DOCX-formaten met Aspose.PDF voor .NET. Leer geavanceerde conversietechnieken met onze stapsgewijze handleiding."
-"title": "PDF naar Word converteren met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "PDF naar Word converteren met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/conversion-export/convert-pdf-word-aspose-net/"
 "weight": 1
 ---

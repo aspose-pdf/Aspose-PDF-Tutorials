@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 建立具有視覺吸引力、樣式化的 PDF 表格。本指南涵蓋了從設定到客製化的所有內容。"
-"title": "使用 Aspose.PDF for .NET&#58; 建立和設定 PDF 表格樣式綜合指南"
+"title": "使用 Aspose.PDF for .NET: 建立和設定 PDF 表格樣式綜合指南"
 "url": "/zh-hant/net/tables-lists/create-style-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

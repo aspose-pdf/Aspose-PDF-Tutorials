@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Tìm hiểu cách xuất dữ liệu hiệu quả từ biểu mẫu PDF sang định dạng XFDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, hướng dẫn từng bước và ứng dụng thực tế."
-"title": "Xuất dữ liệu biểu mẫu PDF sang XFDF bằng Aspose.PDF .NET&#58; Hướng dẫn đầy đủ"
+"title": "Xuất dữ liệu biểu mẫu PDF sang XFDF bằng Aspose.PDF .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/forms-annotations/aspose-pdf-net-export-form-data-to-xfdf/"
 "weight": 1
 ---

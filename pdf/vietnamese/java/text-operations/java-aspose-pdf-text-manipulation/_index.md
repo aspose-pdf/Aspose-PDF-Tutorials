@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách thực hiện thao tác văn bản trong Java PDF bằng Aspose.PDF. Hướng dẫn này bao gồm tải, tìm kiếm, trích xuất và thay thế văn bản hiệu quả."
-"title": "Xử lý văn bản PDF Java với Aspose.PDF&#58; Hướng dẫn đầy đủ"
+"title": "Xử lý văn bản PDF Java với Aspose.PDF: Hướng dẫn đầy đủ"
 "url": "/vi/java/text-operations/java-aspose-pdf-text-manipulation/"
 "weight": 1
 ---

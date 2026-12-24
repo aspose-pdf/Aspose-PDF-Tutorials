@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara menambahkan stempel gambar, seperti logo, ke setiap halaman PDF dengan mudah menggunakan Aspose.PDF untuk .NET. Sempurnakan dokumen Anda dengan pencitraan merek profesional."
-"title": "Menambahkan Stempel Gambar ke PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Menambahkan Stempel Gambar ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/images-graphics/add-image-stamp-to-pdf-aspose-dotnet/"
 "weight": 1
 ---

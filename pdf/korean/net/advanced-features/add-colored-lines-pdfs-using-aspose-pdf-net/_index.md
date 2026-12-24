@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 색상 선 레이어를 추가하여 PDF 문서를 개선하는 방법을 알아보세요. 이 가이드에서는 단계별 지침과 실용적인 활용법을 제공합니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에 색상 선 레이어 추가하기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에 색상 선 레이어 추가하기: 종합 가이드"
 "url": "/ko/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 有效地旋轉和自訂 PDF 文件中的文字。本指南涵蓋設定、實作和進階功能。"
-"title": "掌握 PDF 文本處理&#58;使用 Aspose.PDF for .NET 旋轉和自訂 PDF 中的文本"
+"title": "掌握 PDF 文本處理:使用 Aspose.PDF for .NET 旋轉和自訂 PDF 中的文本"
 "url": "/zh-hant/net/text-operations/aspose-pdf-net-create-rotate-text-pdfs/"
 "weight": 1
 ---

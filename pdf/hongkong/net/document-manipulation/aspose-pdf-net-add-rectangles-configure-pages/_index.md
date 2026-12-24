@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "掌握使用 Aspose.PDF for .NET 在 PDF 中新增矩形和設定頁面。按照本指南可以有效地學習文件操作技術。"
-"title": "使用 Aspose.PDF .NET&#58; 新增矩形並配置 PDF 頁面綜合指南"
+"title": "使用 Aspose.PDF .NET: 新增矩形並配置 PDF 頁面綜合指南"
 "url": "/zh-hant/net/document-manipulation/aspose-pdf-net-add-rectangles-configure-pages/"
 "weight": 1
 ---

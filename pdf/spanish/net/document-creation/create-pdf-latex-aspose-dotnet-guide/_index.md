@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a crear documentos PDF profesionales con LaTeX usando Aspose.PDF para .NET. Esta guía abarca la configuración, ejemplos de código y aplicaciones prácticas."
-"title": "Cómo crear archivos PDF con LaTeX usando Aspose.PDF .NET&#58; guía paso a paso"
+"title": "Cómo crear archivos PDF con LaTeX usando Aspose.PDF .NET: guía paso a paso"
 "url": "/es/net/document-creation/create-pdf-latex-aspose-dotnet-guide/"
 "weight": 1
 ---

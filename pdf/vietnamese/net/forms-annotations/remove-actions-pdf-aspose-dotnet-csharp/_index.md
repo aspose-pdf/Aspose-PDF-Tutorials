@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách xóa các hành động không mong muốn khỏi tệp PDF bằng Aspose.PDF cho .NET trong C#. Nâng cao kỹ năng thao tác PDF của bạn với hướng dẫn chi tiết này."
-"title": "Xóa hành động khỏi PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Xóa hành động khỏi PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/forms-annotations/remove-actions-pdf-aspose-dotnet-csharp/"
 "weight": 1
 ---

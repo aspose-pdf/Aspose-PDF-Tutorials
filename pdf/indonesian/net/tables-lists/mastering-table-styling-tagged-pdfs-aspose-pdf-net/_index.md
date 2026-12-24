@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menata tabel dalam PDF yang diberi tag menggunakan Aspose.PDF untuk .NET. Tingkatkan aksesibilitas dan estetika sambil memastikan kepatuhan terhadap standar PDF/UA."
-"title": "Menguasai Penataan Tabel dalam PDF yang Ditandai dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Menguasai Penataan Tabel dalam PDF yang Ditandai dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/tables-lists/mastering-table-styling-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

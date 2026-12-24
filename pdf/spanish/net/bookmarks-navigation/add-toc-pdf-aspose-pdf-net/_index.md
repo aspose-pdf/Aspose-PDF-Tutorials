@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a agregar sin problemas una tabla de contenido (TOC) a sus documentos PDF utilizando Aspose.PDF .NET, mejorando la navegación y el profesionalismo del documento."
-"title": "Cómo agregar una tabla de contenido a archivos PDF con Aspose.PDF .NET&#58; una guía completa"
+"title": "Cómo agregar una tabla de contenido a archivos PDF con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/bookmarks-navigation/add-toc-pdf-aspose-pdf-net/"
 "weight": 1
 ---

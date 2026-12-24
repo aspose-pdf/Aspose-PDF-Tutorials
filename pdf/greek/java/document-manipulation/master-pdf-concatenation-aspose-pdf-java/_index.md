@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Μάθετε να συνενώνετε αποτελεσματικά αρχεία PDF με το Aspose.PDF για Java. Αυτός ο οδηγός καλύπτει την εγκατάσταση, την υλοποίηση κώδικα και πρακτικές εφαρμογές."
-"title": "Αποτελεσματική Συνένωση PDF με χρήση του Aspose.PDF Java&#58; Ένας Πλήρης Οδηγός"
+"title": "Αποτελεσματική Συνένωση PDF με χρήση του Aspose.PDF Java: Ένας Πλήρης Οδηγός"
 "url": "/el/java/document-manipulation/master-pdf-concatenation-aspose-pdf-java/"
 "weight": 1
 ---

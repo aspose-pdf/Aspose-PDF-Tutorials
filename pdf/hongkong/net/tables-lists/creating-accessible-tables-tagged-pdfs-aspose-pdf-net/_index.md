@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 在標籤的 PDF 中建立和設定可存取表單的樣式。確保符合無障礙標準。"
-"title": "使用 Aspose.PDF for .NET 在標籤的 PDF 中建立可存取的表格&#58;綜合指南"
+"title": "使用 Aspose.PDF for .NET 在標籤的 PDF 中建立可存取的表格:綜合指南"
 "url": "/zh-hant/net/tables-lists/creating-accessible-tables-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "जानें कि Aspose.PDF for Java का उपयोग करके PDF में एम्बेडेड संसाधनों के लिए फ़ाइल संपीड़न को कैसे अक्षम किया जाए। डेटा अखंडता और संगतता सुनिश्चित करने के लिए इस व्यापक गाइड का पालन करें।"
-"title": "Java के लिए Aspose.PDF का उपयोग करके PDF में फ़ाइल संपीड़न अक्षम करें&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "Java के लिए Aspose.PDF का उपयोग करके PDF में फ़ाइल संपीड़न अक्षम करें: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/document-manipulation/disable-file-compression-aspose-pdf-java/"
 "weight": 1
 ---

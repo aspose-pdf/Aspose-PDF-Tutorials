@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Un tutorial sul codice per Aspose.PDF Net"
-"title": "Padroneggia la manipolazione PDF .NET&#58; carica e rimuovi tabelle"
+"title": "Padroneggia la manipolazione PDF .NET: carica e rimuovi tabelle"
 "url": "/it/net/tables-lists/master-dotnet-pdf-manipulation-load-remove-tables/"
 "weight": 1
 ---

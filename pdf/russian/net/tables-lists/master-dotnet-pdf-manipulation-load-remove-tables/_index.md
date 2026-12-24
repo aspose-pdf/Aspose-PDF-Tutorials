@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Учебник по коду для Aspose.PDF Net"
-"title": "Мастер манипуляций с .NET PDF&#58; загрузка и удаление таблиц"
+"title": "Мастер манипуляций с .NET PDF: загрузка и удаление таблиц"
 "url": "/ru/net/tables-lists/master-dotnet-pdf-manipulation-load-remove-tables/"
 "weight": 1
 ---

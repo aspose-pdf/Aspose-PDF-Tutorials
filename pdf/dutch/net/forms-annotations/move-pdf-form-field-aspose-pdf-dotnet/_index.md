@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u eenvoudig PDF-formuliervelden kunt verplaatsen met Aspose.PDF voor .NET. Deze handleiding biedt stapsgewijze instructies en aanbevolen procedures voor ontwikkelaars."
-"title": "Hoe u PDF-formuliervelden verplaatst met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u PDF-formuliervelden verplaatst met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/forms-annotations/move-pdf-form-field-aspose-pdf-dotnet/"
 "weight": 1
 ---

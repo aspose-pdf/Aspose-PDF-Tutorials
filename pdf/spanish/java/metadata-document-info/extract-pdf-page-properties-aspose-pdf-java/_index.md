@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a extraer propiedades de página de un documento PDF con Aspose.PDF para Java. Esta guía abarca la configuración, ejemplos de código y aplicaciones prácticas."
-"title": "Extraer propiedades de páginas PDF con Aspose.PDF para Java&#58; una guía completa"
+"title": "Extraer propiedades de páginas PDF con Aspose.PDF para Java: una guía completa"
 "url": "/es/java/metadata-document-info/extract-pdf-page-properties-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": ".NET için Aspose.PDF'yi kullanarak PDF'lerdeki satır açıklama özelliklerini etkili bir şekilde okumayı ve düzenlemeyi öğrenin. Bu kılavuz, kurulum, uygulama ve gerçek dünya uygulamalarını kapsar."
-"title": "Aspose.PDF .NET&#58; ile PDF'lerde Satır Açıklamalarına Hakim Olma Kapsamlı Bir C# Kılavuzu"
+"title": "Aspose.PDF .NET: ile PDF'lerde Satır Açıklamalarına Hakim Olma Kapsamlı Bir C# Kılavuzu"
 "url": "/tr/net/forms-annotations/aspose-pdf-net-line-annotations-csharp-guide/"
 "weight": 1
 ---

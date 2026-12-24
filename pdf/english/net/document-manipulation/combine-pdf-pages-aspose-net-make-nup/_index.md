@@ -1,5 +1,5 @@
 ---
-title: "Combine PDF Pages in .NET with Aspose.PDF&#58; A Complete Guide to MakeNUp Layouts"
+title: "Combine PDF Pages in .NET with Aspose.PDF: A Complete Guide to MakeNUp Layouts"
 description: "Learn how to reorganize PDF pages using Aspose.PDF for .NET. This guide covers setup, coding, and practical applications of the MakeNUp feature."
 date: "2025-04-12"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách xóa đồ họa khỏi PDF hiệu quả bằng Aspose.PDF cho .NET. Thực hiện theo hướng dẫn từng bước này để dọn dẹp tài liệu và tối ưu hóa kích thước tệp."
-"title": "Cách xóa đồ họa khỏi tệp PDF bằng Aspose.PDF .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách xóa đồ họa khỏi tệp PDF bằng Aspose.PDF .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/images-graphics/remove-graphics-aspose-pdf-net/"
 "weight": 1
 ---

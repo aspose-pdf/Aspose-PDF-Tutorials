@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u alle velden in een PDF-document kunt afvlakken met Aspose.PDF voor Java, waardoor ze niet meer te bewerken en veilig zijn. Perfect om uw vaardigheden in Java PDF-verwerking te verbeteren."
-"title": "PDF-velden afvlakken met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "PDF-velden afvlakken met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/forms-annotations/flatten-pdf-fields-aspose-java-guide/"
 "weight": 1
 ---

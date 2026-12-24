@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a extraer hipervínculos de documentos PDF de forma eficiente con Aspose.PDF para .NET con esta guía detallada. Descubra las herramientas y los pasos necesarios para una implementación fluida."
-"title": "Cómo extraer hipervínculos de archivos PDF con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Cómo extraer hipervínculos de archivos PDF con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/"
 "weight": 1
 ---

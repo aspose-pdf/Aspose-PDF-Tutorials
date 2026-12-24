@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Scopri come esportare in modo efficiente i dati dalle applicazioni in PDF utilizzando Aspose.PDF per .NET. Questa guida illustra la configurazione, esempi di codice in C# e le funzionalità principali."
-"title": "Esportare dati in PDF utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Esportare dati in PDF utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/conversion-export/export-data-pdf-aspose-net-guide/"
 "weight": 1
 ---

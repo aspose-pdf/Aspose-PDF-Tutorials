@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Beheers de kunst van het converteren van PDF-documenten naar XML met Aspose.PDF voor .NET. Volg deze uitgebreide handleiding en verbeter uw documentbeheer."
-"title": "PDF naar XML converteren met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "PDF naar XML converteren met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/"
 "weight": 1
 ---

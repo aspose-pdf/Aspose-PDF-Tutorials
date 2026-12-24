@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 파일의 링크를 프로그래밍 방식으로 업데이트하는 방법을 알아보세요. 이 단계별 가이드를 통해 링크 업데이트를 효율적으로 자동화하세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 파일의 링크를 업데이트하는 방법&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 파일의 링크를 업데이트하는 방법: 종합 가이드"
 "url": "/ko/net/document-manipulation/update-links-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

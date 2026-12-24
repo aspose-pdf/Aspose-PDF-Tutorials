@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 在 PDF 中嵌入字體，以確保所有平台上的外觀一致。本教程涵蓋設定、嵌入技術和實際應用。"
-"title": "如何使用 Aspose.PDF for Java 在 PDF 檔案中嵌入字體&#58;綜合指南"
+"title": "如何使用 Aspose.PDF for Java 在 PDF 檔案中嵌入字體:綜合指南"
 "url": "/zh-hant/java/text-operations/embed-fonts-pdf-aspose-java-tutorial/"
 "weight": 1
 ---

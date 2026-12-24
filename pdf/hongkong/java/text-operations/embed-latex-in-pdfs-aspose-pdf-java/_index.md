@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 將複雜的數學符號無縫整合到您的 PDF 文件中。本指南涵蓋安裝、嵌入 LaTeX 腳本和優化 PDF 效能。"
-"title": "如何使用 Aspose.PDF for Java 將 LaTeX 嵌入 PDF 中&#58;全面的開發者指南"
+"title": "如何使用 Aspose.PDF for Java 將 LaTeX 嵌入 PDF 中:全面的開發者指南"
 "url": "/zh-hant/java/text-operations/embed-latex-in-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara memuat, menyimpan, dan menambahkan JavaScript interaktif ke PDF menggunakan Aspose.PDF untuk .NET. Sempurna bagi pengembang yang ingin meningkatkan fungsionalitas dokumen."
-"title": "Meningkatkan PDF dengan JavaScript menggunakan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Meningkatkan PDF dengan JavaScript menggunakan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/forms-annotations/aspose-pdf-net-javascript-manipulation/"
 "weight": 1
 ---

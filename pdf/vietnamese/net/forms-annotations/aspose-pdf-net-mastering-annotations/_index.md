@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách tải, truy cập và thao tác hiệu quả các chú thích PDF bằng Aspose.PDF cho .NET. Lý tưởng cho các nhà phát triển làm việc trên hệ thống quản lý tài liệu."
-"title": "Làm chủ chú thích PDF với Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ chú thích PDF với Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/forms-annotations/aspose-pdf-net-mastering-annotations/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Apprenez à extraire les métadonnées et à valider le chiffrement des PDF avec Aspose.PDF pour Java. Perfectionnez vos compétences en gestion documentaire grâce à ce guide complet."
-"title": "Maîtriser la manipulation PDF &#58; extraire les métadonnées et valider le chiffrement avec Aspose.PDF pour Java"
+"title": "Maîtriser la manipulation PDF: extraire les métadonnées et valider le chiffrement avec Aspose.PDF pour Java"
 "url": "/fr/java/security-permissions/pdf-manipulation-metadata-encryption-validation-aspose-pdf-java/"
 "weight": 1
 ---

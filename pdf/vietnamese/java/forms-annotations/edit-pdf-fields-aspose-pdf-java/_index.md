@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách chỉnh sửa và quản lý các trường biểu mẫu PDF theo chương trình bằng Aspose.PDF cho Java. Làm chủ việc mở, sửa đổi và truy cập tài liệu PDF một cách hiệu quả."
-"title": "Chỉnh sửa các trường PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn từng bước"
+"title": "Chỉnh sửa các trường PDF bằng Aspose.PDF cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/forms-annotations/edit-pdf-fields-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Узнайте, как загружать и извлекать поля из PDF-файлов в Java с помощью Aspose.PDF. Изучите обработку основных форм, извлечение данных и автоматизацию с помощью этого всеобъемлющего руководства."
-"title": "Обработка Java PDF&#58; загрузка и извлечение полей с помощью Aspose.PDF для Java"
+"title": "Обработка Java PDF: загрузка и извлечение полей с помощью Aspose.PDF для Java"
 "url": "/ru/java/forms-annotations/java-pdf-manipulation-aspose-pdf-load-extract-fields/"
 "weight": 1
 ---

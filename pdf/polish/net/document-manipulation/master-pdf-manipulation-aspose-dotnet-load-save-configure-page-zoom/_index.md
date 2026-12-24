@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Opanuj manipulację PDF za pomocą Aspose.PDF dla .NET. Dowiedz się, jak ładować, zapisywać, wyodrębniać wymiary i sprawnie konfigurować ustawienia powiększenia."
-"title": "Łatwa manipulacja plikami PDF&#58; Aspose.PDF .NET Guide to Load, Save and Zoom Configuration"
+"title": "Łatwa manipulacja plikami PDF: Aspose.PDF .NET Guide to Load, Save and Zoom Configuration"
 "url": "/pl/net/document-manipulation/master-pdf-manipulation-aspose-dotnet-load-save-configure-page-zoom/"
 "weight": 1
 ---

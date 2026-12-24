@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF에서 주석을 효율적으로 내보내는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 모범 사례를 다룹니다."
-"title": "Aspose.PDF .NET을 사용하여 PDF 주석 내보내기&#58; 종합 가이드"
+"title": "Aspose.PDF .NET을 사용하여 PDF 주석 내보내기: 종합 가이드"
 "url": "/ko/net/conversion-export/export-annotations-aspose-pdf-net/"
 "weight": 1
 ---

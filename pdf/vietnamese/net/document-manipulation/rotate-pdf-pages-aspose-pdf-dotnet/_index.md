@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Tìm hiểu cách xoay các trang PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm cách xoay các trang cụ thể theo độ và bao gồm các ví dụ mã để thao tác tài liệu hiệu quả."
-"title": "Xoay trang PDF bằng Aspose.PDF trong .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Xoay trang PDF bằng Aspose.PDF trong .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/document-manipulation/rotate-pdf-pages-aspose-pdf-dotnet/"
 "weight": 1
 ---

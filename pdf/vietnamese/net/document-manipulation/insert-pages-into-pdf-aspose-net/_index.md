@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách chèn các trang cụ thể từ một PDF vào một PDF khác bằng Aspose.PDF cho .NET. Thực hiện theo hướng dẫn từng bước này để nâng cao kỹ năng thao tác tài liệu của bạn."
-"title": "Cách chèn trang vào PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách chèn trang vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/document-manipulation/insert-pages-into-pdf-aspose-net/"
 "weight": 1
 ---

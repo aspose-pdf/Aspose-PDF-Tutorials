@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Узнайте, как преобразовать PDF-файлы в HTML с помощью Aspose.PDF для .NET, сохраняя шрифты в TrueType (TTF) и Web Open Font Format (WOFF). Пошаговое руководство с примерами кода."
-"title": "Конвертируйте PDF в HTML с помощью Aspose.PDF для .NET&#58; Сохраняйте шрифты в форматах TTF и WOFF"
+"title": "Конвертируйте PDF в HTML с помощью Aspose.PDF для .NET: Сохраняйте шрифты в форматах TTF и WOFF"
 "url": "/ru/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/"
 "weight": 1
 ---

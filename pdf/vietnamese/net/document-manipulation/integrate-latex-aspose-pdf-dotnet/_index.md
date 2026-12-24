@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Học cách tích hợp LaTeX vào PDF bằng Aspose.PDF cho .NET. Cải thiện tài liệu của bạn bằng các biểu thức toán học chuyên nghiệp và công thức khoa học."
-"title": "Làm chủ Aspose.PDF .NET&#58; Tích hợp LaTeX liền mạch vào Bảng & Ô PDF"
+"title": "Làm chủ Aspose.PDF .NET: Tích hợp LaTeX liền mạch vào Bảng & Ô PDF"
 "url": "/vi/net/document-manipulation/integrate-latex-aspose-pdf-dotnet/"
 "weight": 1
 ---

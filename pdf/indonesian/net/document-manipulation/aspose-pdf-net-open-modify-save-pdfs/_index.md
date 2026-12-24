@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tutorial kode untuk Aspose.PDF Net"
-"title": "Menguasai Aspose.PDF untuk .NET&#58; Memodifikasi PDF dengan Mudah"
+"title": "Menguasai Aspose.PDF untuk .NET: Memodifikasi PDF dengan Mudah"
 "url": "/id/net/document-manipulation/aspose-pdf-net-open-modify-save-pdfs/"
 "weight": 1
 ---

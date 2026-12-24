@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "透過本詳細指南了解如何使用 Aspose.PDF for .NET 將 TeX 檔案無縫轉換為 PDF。探索高效轉換的技巧和最佳實踐。"
-"title": "使用 Aspose.PDF for .NET&#58; 將 TeX 轉換為 PDF逐步指南"
+"title": "使用 Aspose.PDF for .NET: 將 TeX 轉換為 PDF逐步指南"
 "url": "/zh-hant/net/conversion-export/convert-tex-to-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

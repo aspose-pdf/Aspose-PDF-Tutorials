@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a crear documentos PDF dinámicos y matemáticamente ricos con Aspose.PDF para Java. Esta guía abarca todo, desde la configuración hasta la incrustación de scripts LaTeX."
-"title": "Generar archivos PDF con tecnología LaTeX usando Aspose.PDF para Java&#58; una guía completa"
+"title": "Generar archivos PDF con tecnología LaTeX usando Aspose.PDF para Java: una guía completa"
 "url": "/es/java/document-creation/generate-latex-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

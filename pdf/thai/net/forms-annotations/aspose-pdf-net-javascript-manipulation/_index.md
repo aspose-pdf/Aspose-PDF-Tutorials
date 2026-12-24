@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "เรียนรู้วิธีโหลด บันทึก และเพิ่ม JavaScript แบบโต้ตอบลงใน PDF โดยใช้ Aspose.PDF สำหรับ .NET เหมาะสำหรับนักพัฒนาที่ต้องการปรับปรุงฟังก์ชันการทำงานของเอกสาร"
-"title": "ปรับปรุง PDF ด้วย JavaScript โดยใช้ Aspose.PDF .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "ปรับปรุง PDF ด้วย JavaScript โดยใช้ Aspose.PDF .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/forms-annotations/aspose-pdf-net-javascript-manipulation/"
 "weight": 1
 ---

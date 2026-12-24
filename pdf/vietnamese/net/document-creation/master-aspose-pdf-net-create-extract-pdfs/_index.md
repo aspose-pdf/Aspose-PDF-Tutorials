@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tạo và trích xuất nội dung từ tài liệu PDF một cách liền mạch bằng Aspose.PDF cho .NET. Nâng cao khả năng quản lý tài liệu của bạn với hướng dẫn toàn diện này."
-"title": "Master Aspose.PDF cho .NET&#58; Tạo & Trích xuất PDF Dễ dàng"
+"title": "Master Aspose.PDF cho .NET: Tạo & Trích xuất PDF Dễ dàng"
 "url": "/vi/net/document-creation/master-aspose-pdf-net-create-extract-pdfs/"
 "weight": 1
 ---

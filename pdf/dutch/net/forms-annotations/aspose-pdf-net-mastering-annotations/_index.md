@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u PDF-annotaties efficiënt kunt laden, openen en bewerken met Aspose.PDF voor .NET. Ideaal voor ontwikkelaars die werken met documentbeheersystemen."
-"title": "PDF-annotaties onder de knie krijgen met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "PDF-annotaties onder de knie krijgen met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/forms-annotations/aspose-pdf-net-mastering-annotations/"
 "weight": 1
 ---

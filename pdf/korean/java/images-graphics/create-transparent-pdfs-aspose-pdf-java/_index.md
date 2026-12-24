@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java용 Aspose.PDF를 사용하여 PDF에서 투명한 요소를 만들고 사용자 정의하는 방법을 알아보고 시각적 매력과 디자인을 향상시켜 보세요."
-"title": "Aspose.PDF for Java를 사용하여 투명 PDF 만들기&#58; 완벽한 가이드"
+"title": "Aspose.PDF for Java를 사용하여 투명 PDF 만들기: 완벽한 가이드"
 "url": "/ko/java/images-graphics/create-transparent-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

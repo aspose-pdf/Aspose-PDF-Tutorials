@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membagi halaman PDF menjadi beberapa file terpisah menggunakan Aspose.PDF untuk .NET. Panduan lengkap ini mencakup kiat penyiapan, penerapan, dan pengoptimalan."
-"title": "Memisahkan Halaman PDF ke dalam File Terpisah dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Memisahkan Halaman PDF ke dalam File Terpisah dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/document-manipulation/aspose-pdf-split-pdf-pages-net/"
 "weight": 1
 ---

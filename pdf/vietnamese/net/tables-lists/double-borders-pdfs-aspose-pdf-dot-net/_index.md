@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách cải thiện tài liệu PDF của bạn bằng đường viền kép trong bảng bằng Aspose.PDF cho .NET. Thực hiện theo hướng dẫn toàn diện này để cải thiện khả năng đọc và tính chuyên nghiệp."
-"title": "Triển khai Đường viền kép trong Bảng PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Triển khai Đường viền kép trong Bảng PDF bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/tables-lists/double-borders-pdfs-aspose-pdf-dot-net/"
 "weight": 1
 ---

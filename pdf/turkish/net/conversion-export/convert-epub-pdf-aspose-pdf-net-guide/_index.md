@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Bu ayrıntılı kılavuzla Aspose.PDF for .NET kullanarak EPUB dosyalarını PDF'ye nasıl dönüştüreceğinizi öğrenin. Sorunsuz belge dönüşümüne ihtiyaç duyan geliştiriciler için mükemmeldir."
-"title": "Aspose.PDF .NET&#58;i Kullanarak EPUB'ı PDF'ye Nasıl Dönüştürebilirsiniz Adım Adım Kılavuz"
+"title": "Aspose.PDF .NET:i Kullanarak EPUB'ı PDF'ye Nasıl Dönüştürebilirsiniz Adım Adım Kılavuz"
 "url": "/tr/net/conversion-export/convert-epub-pdf-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 動態更新 PDF 連結。本指南涵蓋在 C# 中修改超連結的設定、實作和故障排除。"
-"title": "使用 Aspose.PDF for .NET&#58; 設定 PDF 連結目標PDF 中超連結更新完整指南"
+"title": "使用 Aspose.PDF for .NET: 設定 PDF 連結目標PDF 中超連結更新完整指南"
 "url": "/zh-hant/net/bookmarks-navigation/set-pdf-link-destinations-aspose-pdf-net/"
 "weight": 1
 ---

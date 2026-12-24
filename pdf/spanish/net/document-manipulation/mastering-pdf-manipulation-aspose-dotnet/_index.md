@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a dominar la carga, navegación y modificación de documentos PDF con la potente biblioteca Aspose.PDF .NET. ¡Mejore sus aplicaciones hoy mismo!"
-"title": "Domine la manipulación de PDF con Aspose.PDF .NET&#58; Cargue y modifique documentos fácilmente"
+"title": "Domine la manipulación de PDF con Aspose.PDF .NET: Cargue y modifique documentos fácilmente"
 "url": "/es/net/document-manipulation/mastering-pdf-manipulation-aspose-dotnet/"
 "weight": 1
 ---

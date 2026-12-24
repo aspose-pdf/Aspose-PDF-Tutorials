@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a crear y aplicar estilos a tablas en archivos PDF fácilmente con Aspose.PDF para Java. Esta guía abarca la configuración, los saltos verticales, el estilo de encabezados y mucho más."
-"title": "Creación y diseño de tablas PDF con Aspose.PDF para Java&#58; una guía completa"
+"title": "Creación y diseño de tablas PDF con Aspose.PDF para Java: una guía completa"
 "url": "/es/java/tables-lists/create-style-tables-aspose-pdf-java/"
 "weight": 1
 ---

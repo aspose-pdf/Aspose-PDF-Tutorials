@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak bezproblemowo dodawać zawartość HTML do dokumentów PDF za pomocą Aspose.PDF .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania dynamicznego generowania dokumentów."
-"title": "Jak dodać zawartość HTML do plików PDF za pomocą Aspose.PDF .NET&#58; Kompletny przewodnik"
+"title": "Jak dodać zawartość HTML do plików PDF za pomocą Aspose.PDF .NET: Kompletny przewodnik"
 "url": "/pl/net/conversion-export/add-html-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

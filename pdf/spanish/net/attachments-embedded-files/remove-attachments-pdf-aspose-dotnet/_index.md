@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda cómo eliminar de manera eficiente todos los archivos adjuntos de archivos PDF usando Aspose.PDF .NET con esta guía paso a paso, garantizando la seguridad de los datos y una gestión optimizada de los documentos."
-"title": "Cómo eliminar todos los archivos adjuntos de un PDF con Aspose.PDF .NET&#58; una guía completa"
+"title": "Cómo eliminar todos los archivos adjuntos de un PDF con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/"
 "weight": 1
 ---

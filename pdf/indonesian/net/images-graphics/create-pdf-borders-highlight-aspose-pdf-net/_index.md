@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuat dokumen PDF yang menarik secara visual dengan mengekstrak dan menyorot paragraf menggunakan Aspose.PDF .NET. Tingkatkan keterbacaan dokumen Anda dengan bingkai khusus."
-"title": "Membuat PDF dengan Sorotan Batas Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap untuk Pengembang"
+"title": "Membuat PDF dengan Sorotan Batas Menggunakan Aspose.PDF .NET: Panduan Lengkap untuk Pengembang"
 "url": "/id/net/images-graphics/create-pdf-borders-highlight-aspose-pdf-net/"
 "weight": 1
 ---

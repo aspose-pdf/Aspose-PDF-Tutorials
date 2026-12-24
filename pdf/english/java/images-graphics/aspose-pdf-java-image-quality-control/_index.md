@@ -1,5 +1,5 @@
 ---
-title: "Master Image Quality Control in PDFs with Aspose.PDF Java&#58; A Comprehensive Guide"
+title: "Master Image Quality Control in PDFs with Aspose.PDF Java: A Comprehensive Guide"
 description: "Learn how to control image quality in PDFs using Aspose.PDF for Java. This guide covers both DOM and Facades approaches, ensuring high-quality visual content."
 date: "2025-04-14"
 weight: 1

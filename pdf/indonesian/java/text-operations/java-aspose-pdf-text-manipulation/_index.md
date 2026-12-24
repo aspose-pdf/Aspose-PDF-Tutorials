@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara melakukan manipulasi teks dalam PDF Java menggunakan Aspose.PDF. Panduan ini mencakup pemuatan, pencarian, ekstraksi, dan penggantian teks secara efektif."
-"title": "Manipulasi Teks PDF Java dengan Aspose.PDF&#58; Panduan Lengkap"
+"title": "Manipulasi Teks PDF Java dengan Aspose.PDF: Panduan Lengkap"
 "url": "/id/java/text-operations/java-aspose-pdf-text-manipulation/"
 "weight": 1
 ---

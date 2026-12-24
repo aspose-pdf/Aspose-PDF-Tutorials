@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Dowiedz się, jak dodawać podziały stron w dokumentach PDF za pomocą Aspose.PDF dla .NET. Postępuj zgodnie z naszym przewodnikiem krok po kroku dotyczącym instalacji, konfiguracji i wdrożenia."
-"title": "Dodawanie podziałów stron w pliku PDF przy użyciu Aspose.PDF dla .NET&#58; Kompletny przewodnik"
+"title": "Dodawanie podziałów stron w pliku PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik"
 "url": "/pl/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/"
 "weight": 1
 ---

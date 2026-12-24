@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 為 PDF 新增互動式 JavaScript 連結。本指南涵蓋設定、實施和實際應用。"
-"title": "增強 PDF 互動性&#58;使用 C# 中的 Aspose.PDF for .NET 新增 JavaScript 鏈接"
+"title": "增強 PDF 互動性:使用 C# 中的 Aspose.PDF for .NET 新增 JavaScript 鏈接"
 "url": "/zh-hant/net/forms-annotations/interactive-pdf-javascript-aspose-dotnet/"
 "weight": 1
 ---

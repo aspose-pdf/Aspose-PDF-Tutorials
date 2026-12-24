@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách nhúng HTML vào bảng một cách liền mạch với Aspose.PDF cho .NET. Tạo PDF định dạng văn bản phong phú, động một cách dễ dàng."
-"title": "Nhúng HTML vào bảng PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Nhúng HTML vào bảng PDF bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/tables-lists/embed-html-in-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

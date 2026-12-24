@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 自動替換 PDF 中的文字。探索在多個頁面上替換文字、使用正規表示式以及處理非英語字體的技術。"
-"title": "使用 Aspose.PDF for Java 掌握 PDF 文字替換&#58;綜合指南"
+"title": "使用 Aspose.PDF for Java 掌握 PDF 文字替換:綜合指南"
 "url": "/zh-hant/java/text-operations/mastering-aspose-pdf-java-text-replacement/"
 "weight": 1
 ---

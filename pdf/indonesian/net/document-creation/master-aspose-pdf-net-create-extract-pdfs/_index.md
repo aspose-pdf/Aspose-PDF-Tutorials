@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membuat dan mengekstrak konten dari dokumen PDF dengan mudah menggunakan Aspose.PDF for .NET. Tingkatkan pengelolaan dokumen Anda dengan panduan lengkap ini."
-"title": "Kuasai Aspose.PDF untuk .NET&#58; Buat & Ekstrak PDF dengan Mudah"
+"title": "Kuasai Aspose.PDF untuk .NET: Buat & Ekstrak PDF dengan Mudah"
 "url": "/id/net/document-creation/master-aspose-pdf-net-create-extract-pdfs/"
 "weight": 1
 ---

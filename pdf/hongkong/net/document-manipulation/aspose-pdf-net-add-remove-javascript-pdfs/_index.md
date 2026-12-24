@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 在 PDF 文件中新增和刪除 JavaScript 函數。透過我們的逐步指南增強文件的互動性和功能。"
-"title": "如何使用 Aspose.PDF .NET 在 PDF 中新增和刪除 JavaScript&#58;綜合指南"
+"title": "如何使用 Aspose.PDF .NET 在 PDF 中新增和刪除 JavaScript:綜合指南"
 "url": "/zh-hant/net/document-manipulation/aspose-pdf-net-add-remove-javascript-pdfs/"
 "weight": 1
 ---

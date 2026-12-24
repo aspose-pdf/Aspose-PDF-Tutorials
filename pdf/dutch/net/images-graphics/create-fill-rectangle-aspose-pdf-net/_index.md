@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u rechthoeken in PDF-documenten kunt maken en vullen met Aspose.PDF voor .NET. Deze stapsgewijze handleiding behandelt alles van installatie tot implementatie met C#."
-"title": "Rechthoeken maken en vullen in PDF's met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Rechthoeken maken en vullen in PDF's met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/images-graphics/create-fill-rectangle-aspose-pdf-net/"
 "weight": 1
 ---

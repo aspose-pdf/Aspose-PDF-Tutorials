@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 PDF에 텍스트, 체크박스, 콤보 상자, 목록 상자 및 여러 줄 필드를 추가하는 방법을 알아보세요. 이 가이드에서는 설정, 코드 예제 및 통합 팁을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에 양식 필드 추가하기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에 양식 필드 추가하기: 종합 가이드"
 "url": "/ko/net/forms-annotations/add-pdf-form-fields-aspose-pdf-dotnet/"
 "weight": 1
 ---

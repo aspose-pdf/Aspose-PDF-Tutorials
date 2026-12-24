@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 從 PDF 檔案有效地提取註解。本指南涵蓋設定、實施和最佳實務。"
-"title": "使用 Aspose.PDF for .NET 擷取 PDF 註解&#58;開發者指南"
+"title": "使用 Aspose.PDF for .NET 擷取 PDF 註解:開發者指南"
 "url": "/zh-hant/net/forms-annotations/extract-annotations-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách thêm tem văn bản vào tệp PDF bằng Aspose.PDF cho .NET. Thực hiện theo hướng dẫn từng bước này để nâng cao quy trình quản lý tài liệu của bạn."
-"title": "Hướng dẫn toàn diện về cách thêm tem văn bản vào PDF bằng Aspose.PDF .NET&#58;"
+"title": "Hướng dẫn toàn diện về cách thêm tem văn bản vào PDF bằng Aspose.PDF .NET:"
 "url": "/vi/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/"
 "weight": 1
 ---

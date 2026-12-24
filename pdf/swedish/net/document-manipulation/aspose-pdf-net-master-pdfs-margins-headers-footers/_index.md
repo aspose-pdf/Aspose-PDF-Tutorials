@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Bemästra konsten att ställa in sidmarginaler och anpassa sidhuvuden/sidfot i dina PDF-filer med Aspose.PDF för .NET. Följ den här detaljerade guiden för att förbättra dokumentlayoutens enhetlighet."
-"title": "Aspose.PDF .NET&#58; Ställ in PDF-marginaler och anpassa sidhuvuden/sidfot"
+"title": "Aspose.PDF .NET: Ställ in PDF-marginaler och anpassa sidhuvuden/sidfot"
 "url": "/sv/net/document-manipulation/aspose-pdf-net-master-pdfs-margins-headers-footers/"
 "weight": 1
 ---

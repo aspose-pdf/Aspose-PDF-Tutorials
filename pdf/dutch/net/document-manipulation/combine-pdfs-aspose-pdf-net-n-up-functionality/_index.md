@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u Aspose.PDF voor .NET gebruikt om meerdere PDF-bestanden efficiënt te combineren met N-Up-functionaliteit. Ideaal voor ontwikkelaars die documentbewerking willen stroomlijnen."
-"title": "Master Aspose.PDF voor .NET&#58; combineer PDF's naadloos met behulp van N-Up-functionaliteit"
+"title": "Master Aspose.PDF voor .NET: combineer PDF's naadloos met behulp van N-Up-functionaliteit"
 "url": "/nl/net/document-manipulation/combine-pdfs-aspose-pdf-net-n-up-functionality/"
 "weight": 1
 ---

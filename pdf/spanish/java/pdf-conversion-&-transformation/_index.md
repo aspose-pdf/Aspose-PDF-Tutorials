@@ -1,5 +1,5 @@
 ---
-"description": "Descubra el poder de la conversión y transformación de PDF con Aspose.PDF para Java&#58; tutoriales completos para desarrolladores. ¡Mejore sus habilidades de procesamiento de PDF hoy mismo!"
+"description": "Descubra el poder de la conversión y transformación de PDF con Aspose.PDF para Java: tutoriales completos para desarrolladores. ¡Mejore sus habilidades de procesamiento de PDF hoy mismo!"
 "linktitle": "Conversión y transformación de PDF"
 "second_title": "API de procesamiento de PDF de Java Aspose.PDF"
 "title": "Conversión y transformación de PDF"

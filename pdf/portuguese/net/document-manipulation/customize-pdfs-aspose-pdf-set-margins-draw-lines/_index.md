@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a personalizar PDFs usando o Aspose.PDF para .NET, definindo margens de página e desenhando linhas. Perfeito para desenvolvedores que buscam aprimorar a formatação de documentos."
-"title": "Como personalizar PDFs com Aspose.PDF para .NET&#58; definir margens de página e desenhar linhas"
+"title": "Como personalizar PDFs com Aspose.PDF para .NET: definir margens de página e desenhar linhas"
 "url": "/pt/net/document-manipulation/customize-pdfs-aspose-pdf-set-margins-draw-lines/"
 "weight": 1
 ---

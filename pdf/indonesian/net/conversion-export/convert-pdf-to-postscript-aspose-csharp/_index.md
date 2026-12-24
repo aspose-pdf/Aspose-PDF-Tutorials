@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara mengonversi file PDF ke format PostScript menggunakan Aspose.PDF untuk .NET dengan panduan langkah demi langkah ini. Sempurna untuk kebutuhan pencetakan berkualitas tinggi."
-"title": "Cara Mengonversi PDF ke PostScript di C# Menggunakan Aspose.PDF&#58; Panduan Lengkap"
+"title": "Cara Mengonversi PDF ke PostScript di C# Menggunakan Aspose.PDF: Panduan Lengkap"
 "url": "/id/net/conversion-export/convert-pdf-to-postscript-aspose-csharp/"
 "weight": 1
 ---

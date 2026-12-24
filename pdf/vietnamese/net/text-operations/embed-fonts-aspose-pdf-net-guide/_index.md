@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách nhúng phông chữ vào tài liệu PDF của bạn bằng Aspose.PDF cho .NET. Đảm bảo kiểu chữ nhất quán trên nhiều nền tảng với hướng dẫn toàn diện này."
-"title": "Nhúng Phông chữ vào PDF Sử dụng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Nhúng Phông chữ vào PDF Sử dụng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/text-operations/embed-fonts-aspose-pdf-net-guide/"
 "weight": 1
 ---

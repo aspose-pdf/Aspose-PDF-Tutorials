@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF 문서에서 특정 텍스트 조각을 효율적으로 추출하는 방법을 알아보세요. 이 가이드에서는 설정, 사용법 및 실제 활용 사례를 다룹니다."
-"title": "Aspose.PDF for Java를 사용하여 PDF 텍스트 조각을 추출하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF 텍스트 조각을 추출하는 방법: 포괄적인 가이드"
 "url": "/ko/java/text-operations/extract-pdf-text-fragments-aspose-java/"
 "weight": 1
 ---

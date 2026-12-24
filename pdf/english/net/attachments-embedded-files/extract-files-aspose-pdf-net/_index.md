@@ -1,5 +1,5 @@
 ---
-title: "Extract Files from PDF Portfolio Using Aspose.PDF for .NET&#58; A Complete Guide"
+title: "Extract Files from PDF Portfolio Using Aspose.PDF for .NET: A Complete Guide"
 description: "Learn how to efficiently extract embedded files from a PDF portfolio using Aspose.PDF for .NET, streamlining your workflow and saving time."
 date: "2025-04-11"
 weight: 1

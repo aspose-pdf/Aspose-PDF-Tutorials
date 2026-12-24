@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak dodawać stemple graficzne, takie jak logo lub znaki wodne, do plików PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Jak dodać stempel graficzny do pliku PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak dodać stempel graficzny do pliku PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/"
 "weight": 1
 ---

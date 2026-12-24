@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "เรียนรู้วิธีเพิ่มภาพประทับลงในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ Java คู่มือนี้ครอบคลุมถึงการตั้งค่า การใช้งาน และแอปพลิเคชันจริงพร้อมตัวอย่างโค้ด"
-"title": "Aspose.PDF Java&#58; เพิ่มภาพลงใน PDF - คำแนะนำสำหรับการจัดการเอกสาร"
+"title": "Aspose.PDF Java: เพิ่มภาพลงใน PDF - คำแนะนำสำหรับการจัดการเอกสาร"
 "url": "/th/java/document-manipulation/aspose-pdf-java-add-image-stamp-pdf/"
 "weight": 1
 ---

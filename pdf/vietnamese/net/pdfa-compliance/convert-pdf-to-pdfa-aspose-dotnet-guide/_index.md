@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách chuyển đổi PDF thông thường thành tài liệu tuân thủ PDF/A-1b bằng Aspose.PDF .NET. Đảm bảo chất lượng lưu trữ và tuân thủ thông qua hướng dẫn chi tiết từng bước này."
-"title": "Chuyển đổi PDF sang PDF/A bằng Aspose.PDF .NET&#58; Hướng dẫn từng bước để tuân thủ"
+"title": "Chuyển đổi PDF sang PDF/A bằng Aspose.PDF .NET: Hướng dẫn từng bước để tuân thủ"
 "url": "/vi/net/pdfa-compliance/convert-pdf-to-pdfa-aspose-dotnet-guide/"
 "weight": 1
 ---

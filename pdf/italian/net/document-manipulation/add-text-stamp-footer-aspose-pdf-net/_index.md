@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come aggiungere timbri di testo a piè di pagina di ogni pagina dei tuoi documenti PDF utilizzando Aspose.PDF per .NET con la nostra guida passo passo. Semplifica l'elaborazione dei documenti in modo efficiente."
-"title": "Come aggiungere un timbro di testo a piè di pagina nei PDF utilizzando Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Come aggiungere un timbro di testo a piè di pagina nei PDF utilizzando Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/"
 "weight": 1
 ---

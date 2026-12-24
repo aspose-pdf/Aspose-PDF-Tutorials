@@ -1,5 +1,5 @@
 ---
-title: "How to Customize PDFs with Aspose.PDF for .NET&#58; Set Page Margins and Draw Lines"
+title: "How to Customize PDFs with Aspose.PDF for .NET: Set Page Margins and Draw Lines"
 description: "Learn how to customize PDFs using Aspose.PDF for .NET by setting page margins and drawing lines. Perfect for developers looking to enhance document formatting."
 date: "2025-04-11"
 weight: 1

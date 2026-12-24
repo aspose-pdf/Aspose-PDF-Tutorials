@@ -1,5 +1,5 @@
 ---
-title: "Iterate PDF Bookmarks in .NET Using Aspose.PDF&#58; A Comprehensive Guide"
+title: "Iterate PDF Bookmarks in .NET Using Aspose.PDF: A Comprehensive Guide"
 description: "Learn how to iterate through PDF bookmarks using Aspose.PDF for .NET. Enhance document management with this step-by-step guide."
 date: "2025-04-10"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách thiết lập giấy phép Aspose.PDF bằng cách sử dụng luồng cho các ứng dụng Java của bạn, đảm bảo quản lý và tích hợp PDF liền mạch."
-"title": "Cách thiết lập giấy phép Aspose.PDF bằng cách sử dụng Stream trong Java&#58; Hướng dẫn toàn diện"
+"title": "Cách thiết lập giấy phép Aspose.PDF bằng cách sử dụng Stream trong Java: Hướng dẫn toàn diện"
 "url": "/vi/java/getting-started/aspose-pdf-license-setup-java-stream/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u een PDF digitaal ondertekent met een aangepaste vormgeving met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, aanpassing en praktische toepassingen van digitale handtekeningen in uw documenten."
-"title": "Een PDF digitaal ondertekenen met een aangepast uiterlijk met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Een PDF digitaal ondertekenen met een aangepast uiterlijk met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/"
 "weight": 1
 ---

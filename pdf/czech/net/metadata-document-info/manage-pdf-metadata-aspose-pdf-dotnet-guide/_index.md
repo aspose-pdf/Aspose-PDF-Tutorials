@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Naučte se, jak automatizovat a zefektivnit správu metadat PDF pomocí Aspose.PDF pro .NET. Tato příručka se zabývá nastavením, implementací a osvědčenými postupy."
-"title": "Správa metadat PDF pomocí Aspose.PDF pro .NET&#58; Komplexní průvodce pro vývojáře"
+"title": "Správa metadat PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce pro vývojáře"
 "url": "/cs/net/metadata-document-info/manage-pdf-metadata-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

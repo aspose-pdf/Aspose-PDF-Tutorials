@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 將 PDF 中的特定頁面分割為單獨的檔案。本指南涵蓋流處理和設定。"
-"title": "如何使用 Aspose.PDF for .NET&#58; 分割 PDF 頁面綜合指南"
+"title": "如何使用 Aspose.PDF for .NET: 分割 PDF 頁面綜合指南"
 "url": "/zh-hant/net/document-manipulation/split-pdf-pages-aspose-pdf-net/"
 "weight": 1
 ---

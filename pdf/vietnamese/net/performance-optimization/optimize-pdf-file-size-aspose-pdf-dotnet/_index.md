@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách giảm kích thước tệp PDF bằng Aspose.PDF .NET. Khám phá các kỹ thuật để loại bỏ bản sao, nén hình ảnh và cải thiện hiệu quả lưu trữ."
-"title": "Hướng dẫn toàn diện&#58; Tối ưu hóa kích thước tệp PDF bằng Aspose.PDF .NET để chia sẻ nhanh hơn và lưu trữ hiệu quả"
+"title": "Hướng dẫn toàn diện: Tối ưu hóa kích thước tệp PDF bằng Aspose.PDF .NET để chia sẻ nhanh hơn và lưu trữ hiệu quả"
 "url": "/vi/net/performance-optimization/optimize-pdf-file-size-aspose-pdf-dotnet/"
 "weight": 1
 ---

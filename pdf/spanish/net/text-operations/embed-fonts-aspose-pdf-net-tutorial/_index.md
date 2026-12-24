@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a integrar fuentes personalizadas en sus documentos PDF con Aspose.PDF para .NET. Siga este completo tutorial para garantizar la coherencia de marca en todas las plataformas."
-"title": "Incrustar fuentes personalizadas en archivos PDF con Aspose.PDF para .NET&#58; Guía completa"
+"title": "Incrustar fuentes personalizadas en archivos PDF con Aspose.PDF para .NET: Guía completa"
 "url": "/es/net/text-operations/embed-fonts-aspose-pdf-net-tutorial/"
 "weight": 1
 ---

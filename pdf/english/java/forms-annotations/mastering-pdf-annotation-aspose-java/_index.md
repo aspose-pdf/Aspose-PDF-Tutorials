@@ -1,5 +1,5 @@
 ---
-title: "Mastering PDF Annotation Handling with Aspose.PDF Java&#58; A Comprehensive Guide"
+title: "Mastering PDF Annotation Handling with Aspose.PDF Java: A Comprehensive Guide"
 description: "Learn how to effectively manage PDF annotations using Aspose.PDF for Java. This guide covers opening, looping through, and manipulating PDF annotations seamlessly."
 date: "2025-04-14"
 weight: 1

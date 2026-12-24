@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 將複雜的 PDF 文件轉換為可編輯的 TeX 格式。本指南涵蓋安裝、轉換步驟和效能最佳化。"
-"title": "使用 Aspose.PDF for .NET&#58; 將 PDF 轉換為 TeX綜合指南"
+"title": "使用 Aspose.PDF for .NET: 將 PDF 轉換為 TeX綜合指南"
 "url": "/zh-hant/net/conversion-export/convert-pdf-to-tex-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "C# dilinde Aspose.PDF kullanarak PDF'lerdeki alanları verimli bir şekilde nasıl kopyalayacağınızı öğrenin. Bu kılavuz, kurulumu, kod uygulamasını ve pratik uygulamaları kapsar."
-"title": "C#&#58;te Aspose.PDF Kullanarak PDF Alanlarını Kopyalama Kapsamlı Bir Kılavuz"
+"title": "C#:te Aspose.PDF Kullanarak PDF Alanlarını Kopyalama Kapsamlı Bir Kılavuz"
 "url": "/tr/net/document-manipulation/copy-pdf-fields-aspose-pdf-csharp/"
 "weight": 1
 ---

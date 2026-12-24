@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": ".NET için Aspose.PDF kullanarak PDF'lerdeki bağlantı açıklamalarını nasıl güncelleyeceğinizi öğrenin. Bu kılavuz, belgelerinizin sorunsuz bir şekilde çalışmasını sağlayarak dahili ve harici bağlantıları değiştirmeyi kapsar."
-"title": "Aspose.PDF for .NET ile PDF Bağlantı Açıklamalarını Nasıl Güncellersiniz&#58; Adım Adım Kılavuz"
+"title": "Aspose.PDF for .NET ile PDF Bağlantı Açıklamalarını Nasıl Güncellersiniz: Adım Adım Kılavuz"
 "url": "/tr/net/forms-annotations/update-pdf-link-annotations-aspose-dotnet/"
 "weight": 1
 ---

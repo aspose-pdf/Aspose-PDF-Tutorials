@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u efficiënt lijstitems uit PDF-formulieren verwijdert met Aspose.PDF voor .NET. Deze uitgebreide handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures."
-"title": "Hoe u lijst-items uit PDF's verwijdert met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u lijst-items uit PDF's verwijdert met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/tables-lists/delete-list-item-pdf-aspose-net-guide/"
 "weight": 1
 ---

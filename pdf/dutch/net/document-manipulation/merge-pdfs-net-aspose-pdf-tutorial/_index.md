@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u PDF-bestanden naadloos kunt samenvoegen met Aspose.PDF voor .NET. Deze stapsgewijze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "PDF's samenvoegen in .NET met Aspose.PDF&#58; een uitgebreide handleiding"
+"title": "PDF's samenvoegen in .NET met Aspose.PDF: een uitgebreide handleiding"
 "url": "/nl/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/"
 "weight": 1
 ---

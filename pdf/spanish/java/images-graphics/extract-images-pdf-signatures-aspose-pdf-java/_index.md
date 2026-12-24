@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a automatizar la extracción de imágenes de los campos de firma de PDF con Aspose.PDF en Java. Optimice sus flujos de trabajo con esta guía paso a paso."
-"title": "Extraer imágenes de firmas PDF con Aspose.PDF Java&#58; una guía completa"
+"title": "Extraer imágenes de firmas PDF con Aspose.PDF Java: una guía completa"
 "url": "/es/java/images-graphics/extract-images-pdf-signatures-aspose-pdf-java/"
 "weight": 1
 ---

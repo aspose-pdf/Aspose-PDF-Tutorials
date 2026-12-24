@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come aggiungere senza problemi timbri immagine, come loghi, a ogni pagina di un PDF utilizzando Aspose.PDF per .NET. Arricchisci i tuoi documenti con un branding professionale."
-"title": "Aggiungere timbri immagine ai PDF utilizzando Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Aggiungere timbri immagine ai PDF utilizzando Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/images-graphics/add-image-stamp-to-pdf-aspose-dotnet/"
 "weight": 1
 ---

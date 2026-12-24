@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách tạo và tùy chỉnh biểu mẫu PDF tương tác bằng Aspose.PDF cho .NET. Nâng cao chức năng và trải nghiệm người dùng một cách dễ dàng."
-"title": "Làm chủ các biểu mẫu PDF động với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ các biểu mẫu PDF động với Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/forms-annotations/aspose-pdf-net-dynamic-forms/"
 "weight": 1
 ---

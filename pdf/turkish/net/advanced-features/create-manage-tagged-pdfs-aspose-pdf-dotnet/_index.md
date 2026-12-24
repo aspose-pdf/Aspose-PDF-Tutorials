@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": ".NET'te Aspose.PDF kullanarak erişilebilir, etiketli PDF belgelerinin nasıl oluşturulacağını öğrenin. Bu kapsamlı kılavuzu izleyerek belge erişilebilirliğini ve arama motoru dizinlemeyi iyileştirin."
-"title": "Aspose.PDF for .NET ile Etiketli PDF'ler Oluşturun ve Yönetin&#58; Erişilebilirliği ve SEO'yu Geliştirin"
+"title": "Aspose.PDF for .NET ile Etiketli PDF'ler Oluşturun ve Yönetin: Erişilebilirliği ve SEO'yu Geliştirin"
 "url": "/tr/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

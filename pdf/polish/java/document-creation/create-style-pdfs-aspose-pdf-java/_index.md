@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak tworzyć, stylizować i manipulować dokumentami PDF za pomocą Aspose.PDF dla Java. Ten przewodnik obejmuje wszystko, od konfiguracji po dodawanie stron i rysowanie linii."
-"title": "Kompleksowy przewodnik&#58; Tworzenie i stylizowanie plików PDF za pomocą Aspose.PDF dla języka Java"
+"title": "Kompleksowy przewodnik: Tworzenie i stylizowanie plików PDF za pomocą Aspose.PDF dla języka Java"
 "url": "/pl/java/document-creation/create-style-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

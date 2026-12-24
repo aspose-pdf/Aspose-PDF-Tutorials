@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u PDF-documenteigenschappen kunt openen, ophalen en weergeven met Aspose.PDF voor .NET. Verbeter uw PDF-weergave in verschillende applicaties."
-"title": "PDF-beheer onder de knie krijgen&#58; documenteigenschappen openen en beheren met Aspose.PDF voor .NET"
+"title": "PDF-beheer onder de knie krijgen: documenteigenschappen openen en beheren met Aspose.PDF voor .NET"
 "url": "/nl/net/document-manipulation/aspose-pdf-dotnet-open-manage-properties/"
 "weight": 1
 ---

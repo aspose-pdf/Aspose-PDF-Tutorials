@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Lär dig hur du skapar dynamiska PDF-formulär med Aspose.PDF för Java. Den här guiden beskriver hur du lägger till och utformar radioknappar, vilket gör dina dokument interaktiva."
-"title": "Skapa PDF-filer med Aspose.PDF för Java &#5; Lägg till och formatera radioknappar i formulär"
+"title": "Skapa PDF-filer med Aspose.PDF för Java: Lägg till och formatera radioknappar i formulär"
 "url": "/sv/java/forms-annotations/aspose-pdf-java-create-radio-buttons/"
 "weight": 1
 ---

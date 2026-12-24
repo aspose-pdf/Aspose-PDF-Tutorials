@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Pelajari cara mengekstrak halaman tertentu dari PDF secara efisien di aplikasi .NET Anda menggunakan Aspose.PDF. Panduan ini mencakup penyiapan, penerapan, dan kasus penggunaan praktis."
-"title": "Ekstrak Halaman Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Ekstrak Halaman Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/document-manipulation/extract-pages-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Opanuj dodawanie prostokątów i konfigurowanie stron w plikach PDF za pomocą Aspose.PDF dla .NET. Postępuj zgodnie z tym przewodnikiem, aby skutecznie poznać techniki manipulacji dokumentami."
-"title": "Dodawanie prostokątów i konfiguracja stron PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik"
+"title": "Dodawanie prostokątów i konfiguracja stron PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik"
 "url": "/pl/net/document-manipulation/aspose-pdf-net-add-rectangles-configure-pages/"
 "weight": 1
 ---

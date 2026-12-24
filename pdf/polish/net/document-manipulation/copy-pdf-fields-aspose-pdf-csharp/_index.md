@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak skutecznie kopiować pola w plikach PDF za pomocą Aspose.PDF w języku C#. Ten przewodnik obejmuje konfigurację, implementację kodu i praktyczne zastosowania."
-"title": "Kopiuj pola PDF za pomocą Aspose.PDF w C#&#58; Kompleksowy przewodnik"
+"title": "Kopiuj pola PDF za pomocą Aspose.PDF w C#: Kompleksowy przewodnik"
 "url": "/pl/net/document-manipulation/copy-pdf-fields-aspose-pdf-csharp/"
 "weight": 1
 ---

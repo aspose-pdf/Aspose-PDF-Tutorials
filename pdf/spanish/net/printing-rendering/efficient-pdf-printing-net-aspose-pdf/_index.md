@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a imprimir archivos PDF en .NET con Aspose.PDF para una gestión de documentos fluida. Explore la configuración predeterminada de la impresora y los cuadros de diálogo personalizados para obtener soluciones de impresión óptimas."
-"title": "Domine la impresión PDF .NET con Aspose.PDF&#58; configuración de impresora predeterminada y personalizada"
+"title": "Domine la impresión PDF .NET con Aspose.PDF: configuración de impresora predeterminada y personalizada"
 "url": "/es/net/printing-rendering/efficient-pdf-printing-net-aspose-pdf/"
 "weight": 1
 ---

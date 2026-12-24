@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Scopri come migliorare i tuoi moduli PDF utilizzando JavaScript e Aspose.PDF per .NET. Questa guida illustra la configurazione, l'applicazione di azioni e la risoluzione dei problemi per rendere i tuoi documenti interattivi."
-"title": "Migliorare i moduli PDF con JavaScript utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Migliorare i moduli PDF con JavaScript utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/forms-annotations/enhancing-pdf-forms-javascript-aspose-dotnet/"
 "weight": 1
 ---

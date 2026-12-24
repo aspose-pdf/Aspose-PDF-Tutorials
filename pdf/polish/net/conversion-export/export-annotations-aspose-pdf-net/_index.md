@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak wydajnie eksportować adnotacje z plików PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, implementację i najlepsze praktyki."
-"title": "Eksportuj adnotacje PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik"
+"title": "Eksportuj adnotacje PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik"
 "url": "/pl/net/conversion-export/export-annotations-aspose-pdf-net/"
 "weight": 1
 ---

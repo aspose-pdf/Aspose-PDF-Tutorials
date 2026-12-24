@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Lär dig hur du minskar PDF-filstorlekar med FlateDecode-komprimering med Aspose.PDF för .NET. Följ den här guiden för att optimera bilder, förbättra prestanda och bibehålla kvaliteten."
-"title": "Optimera PDF-filer med Aspose.PDF .NET&#55; Bemästra FlateDecode-komprimeringstekniker"
+"title": "Optimera PDF-filer med Aspose.PDF .NET: Bemästra FlateDecode-komprimeringstekniker"
 "url": "/sv/net/performance-optimization/aspose-pdf-net-flatedecode-compression-guide/"
 "weight": 1
 ---

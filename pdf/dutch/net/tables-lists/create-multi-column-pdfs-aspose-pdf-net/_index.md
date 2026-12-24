@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u professionele PDF-documenten met meerdere kolommen maakt met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, aanpassing en praktische toepassingen."
-"title": "Maak PDF's met meerdere kolommen met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Maak PDF's met meerdere kolommen met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/tables-lists/create-multi-column-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

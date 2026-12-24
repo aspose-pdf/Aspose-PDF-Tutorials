@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Pelajari cara mengekstrak teks secara efisien dari halaman tertentu PDF menggunakan Aspose.PDF .NET. Ikuti panduan terperinci ini untuk kiat penyiapan, penerapan, dan pengoptimalan."
-"title": "Ekstrak Teks dari Halaman Tertentu dalam PDF Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Ekstrak Teks dari Halaman Tertentu dalam PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/text-operations/extract-text-aspose-pdf-net-specific-pages/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u lettertypen in PDF-formuliervelden kunt aanpassen met Aspose.PDF voor .NET met deze gedetailleerde handleiding."
-"title": "Master Aspose.PDF .NET&#58; stel eenvoudig lettertypen in voor PDF-formuliervelden"
+"title": "Master Aspose.PDF .NET: stel eenvoudig lettertypen in voor PDF-formuliervelden"
 "url": "/nl/net/forms-annotations/aspose-pdf-dotnet-set-form-field-font/"
 "weight": 1
 ---

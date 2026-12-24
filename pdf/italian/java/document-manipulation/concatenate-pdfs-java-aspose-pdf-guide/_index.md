@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come unire in modo efficiente più file PDF in uno solo utilizzando Aspose.PDF per Java con questa guida passo passo. Risparmia tempo e semplifica le tue attività di gestione dei documenti."
-"title": "Come concatenare file PDF in Java usando Aspose.PDF&#58; una guida completa"
+"title": "Come concatenare file PDF in Java usando Aspose.PDF: una guida completa"
 "url": "/it/java/document-manipulation/concatenate-pdfs-java-aspose-pdf-guide/"
 "weight": 1
 ---

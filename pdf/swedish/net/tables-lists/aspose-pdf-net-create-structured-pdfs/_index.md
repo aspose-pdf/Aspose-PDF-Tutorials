@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Lär dig hur du skapar tillgängliga, strukturerade PDF-dokument med Aspose.PDF för .NET. Förbättra dina PDF-filers tillgänglighet och SEO med den här omfattande utvecklarguiden."
-"title": "Bemästra strukturerade PDF-filer med Aspose.PDF för .NET &#5; En utvecklarguide till tillgänglighet och SEO"
+"title": "Bemästra strukturerade PDF-filer med Aspose.PDF för .NET: En utvecklarguide till tillgänglighet och SEO"
 "url": "/sv/net/tables-lists/aspose-pdf-net-create-structured-pdfs/"
 "weight": 1
 ---

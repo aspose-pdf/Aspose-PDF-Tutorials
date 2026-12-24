@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak bezproblemowo dodawać i dostosowywać tabele w dokumentach PDF za pomocą Aspose.PDF Java. Popraw swoje umiejętności efektywnego manipulowania plikami PDF."
-"title": "Opanuj dodawanie tabel do plików PDF za pomocą Aspose.PDF Java&#58; Kompleksowy przewodnik"
+"title": "Opanuj dodawanie tabel do plików PDF za pomocą Aspose.PDF Java: Kompleksowy przewodnik"
 "url": "/pl/java/tables-lists/aspose-pdf-java-add-tables/"
 "weight": 1
 ---

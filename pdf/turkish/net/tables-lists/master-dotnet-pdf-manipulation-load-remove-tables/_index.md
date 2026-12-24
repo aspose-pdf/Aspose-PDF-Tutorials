@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF Net için bir kod öğreticisi"
-"title": ".NET PDF Manipülasyonunda Ustalaşın&#58; Tabloları Yükleyin ve Kaldırın"
+"title": ".NET PDF Manipülasyonunda Ustalaşın: Tabloları Yükleyin ve Kaldırın"
 "url": "/tr/net/tables-lists/master-dotnet-pdf-manipulation-load-remove-tables/"
 "weight": 1
 ---

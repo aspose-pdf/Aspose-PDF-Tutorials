@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách xuất chú thích hiệu quả từ PDF sang XFDF bằng Aspose.PDF cho Java. Hướng dẫn từng bước này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Xuất chú thích PDF sang XFDF bằng Aspose.PDF cho Java&#58; Hướng dẫn từng bước"
+"title": "Xuất chú thích PDF sang XFDF bằng Aspose.PDF cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/forms-annotations/export-pdf-annotations-aspose-java/"
 "weight": 1
 ---

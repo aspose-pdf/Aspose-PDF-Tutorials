@@ -1,5 +1,5 @@
 ---
-title: "Master PDF Page Count Manipulation with Aspose.PDF for .NET&#58; A Complete Guide"
+title: "Master PDF Page Count Manipulation with Aspose.PDF for .NET: A Complete Guide"
 description: "Learn how to efficiently retrieve and modify PDF page counts using Aspose.PDF for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-04-11"
 weight: 1

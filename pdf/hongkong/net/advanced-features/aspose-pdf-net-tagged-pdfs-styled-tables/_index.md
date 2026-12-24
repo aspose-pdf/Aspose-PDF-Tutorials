@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "學習使用 Aspose.PDF for .NET 製作可存取、帶有樣式標記的 PDF 文件。掌握如何建立具有結構化表格和增強可訪問性的兼容 PDF。"
-"title": "掌握使用 Aspose.PDF .NET 建立可存取的 PDF&#58;使用樣式表製作標籤的 PDF"
+"title": "掌握使用 Aspose.PDF .NET 建立可存取的 PDF:使用樣式表製作標籤的 PDF"
 "url": "/zh-hant/net/advanced-features/aspose-pdf-net-tagged-pdfs-styled-tables/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak wydajnie wyodrębniać i zapisywać załączniki PDF za pomocą Aspose.PDF dla .NET dzięki temu przewodnikowi krok po kroku. Udoskonal swoje umiejętności zarządzania dokumentami już dziś!"
-"title": "Jak wyodrębnić i zapisać załączniki PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik"
+"title": "Jak wyodrębnić i zapisać załączniki PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik"
 "url": "/pl/net/attachments-embedded-files/extract-pdf-attachments-aspose-pdf-net-guide/"
 "weight": 1
 ---

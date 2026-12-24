@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u PDF-formuliergegevens efficiënt kunt exporteren naar gestructureerde XML met Aspose.PDF voor .NET, een krachtige bibliotheek die is ontworpen voor PDF-manipulatie."
-"title": "PDF-gegevens exporteren naar XML met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "PDF-gegevens exporteren naar XML met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/conversion-export/export-pdf-data-to-xml-aspose-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u visueel aantrekkelijke PDF-documenten maakt door alinea's te extraheren en te markeren met Aspose.PDF .NET. Verbeter de leesbaarheid van uw document met aangepaste randen."
-"title": "PDF's maken met randmarkeringen met Aspose.PDF .NET&#58; een uitgebreide handleiding voor ontwikkelaars"
+"title": "PDF's maken met randmarkeringen met Aspose.PDF .NET: een uitgebreide handleiding voor ontwikkelaars"
 "url": "/nl/net/images-graphics/create-pdf-borders-highlight-aspose-pdf-net/"
 "weight": 1
 ---

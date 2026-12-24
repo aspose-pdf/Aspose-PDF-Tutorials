@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u PDF-bestanden effectief kunt verkleinen met Aspose.PDF voor .NET met deze uitgebreide handleiding. Optimaliseer uw documenten moeiteloos en verbeter de opslagefficiëntie."
-"title": "Hoe u de PDF-grootte kunt verkleinen met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u de PDF-grootte kunt verkleinen met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/performance-optimization/shrink-pdf-size-aspose-pdf-net/"
 "weight": 1
 ---

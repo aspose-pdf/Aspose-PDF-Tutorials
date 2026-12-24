@@ -1,5 +1,5 @@
 ---
-title: "Render LaTeX in PDFs with Aspose.PDF .NET&#58; A Step-by-Step Guide"
+title: "Render LaTeX in PDFs with Aspose.PDF .NET: A Step-by-Step Guide"
 description: "Learn how to render complex LaTeX scripts into PDF documents using Aspose.PDF for .NET, including setup, implementation, and optimization tips."
 date: "2025-04-11"
 weight: 1

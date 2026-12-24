@@ -1,5 +1,5 @@
 ---
-title: "Mastering XFA Form Automation in PDFs with Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Mastering XFA Form Automation in PDFs with Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to automate the filling of complex XFA forms in PDFs using Aspose.PDF for .NET. This step-by-step guide includes code examples and best practices."
 date: "2025-04-10"
 weight: 1

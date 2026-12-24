@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách nhập dữ liệu hiệu quả vào biểu mẫu PDF bằng C# với Aspose.PDF cho .NET. Hợp lý hóa quy trình làm việc của bạn và cải thiện quản lý dữ liệu."
-"title": "Cách nhập dữ liệu biểu mẫu PDF bằng C# và Aspose.PDF cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách nhập dữ liệu biểu mẫu PDF bằng C# và Aspose.PDF cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/"
 "weight": 1
 ---

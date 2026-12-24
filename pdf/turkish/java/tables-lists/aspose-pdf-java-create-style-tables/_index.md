@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF'yi kullanarak PDF belgelerinde tabloların nasıl oluşturulacağını, biçimlendirileceğini ve yönetileceğini öğrenin. Adım adım talimatlarla belge otomasyonu için bu temel beceride ustalaşın."
-"title": "Java için Aspose.PDF Kullanarak PDF'lerde Tablolar Oluşturun ve Biçimlendirin&#58; Kapsamlı Bir Kılavuz"
+"title": "Java için Aspose.PDF Kullanarak PDF'lerde Tablolar Oluşturun ve Biçimlendirin: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/tables-lists/aspose-pdf-java-create-style-tables/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak dodawać tekst i niewidoczne adnotacje w plikach PDF za pomocą Aspose.PDF dla Java. Ulepszaj swoje dokumenty wydajnie dzięki naszemu przewodnikowi krok po kroku."
-"title": "Dodawaj tekst i niewidoczne adnotacje w plikach PDF za pomocą Aspose.PDF dla Java&#58; Kompleksowy przewodnik"
+"title": "Dodawaj tekst i niewidoczne adnotacje w plikach PDF za pomocą Aspose.PDF dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/forms-annotations/aspose-pdf-java-text-invisible-annotations-guide/"
 "weight": 1
 ---

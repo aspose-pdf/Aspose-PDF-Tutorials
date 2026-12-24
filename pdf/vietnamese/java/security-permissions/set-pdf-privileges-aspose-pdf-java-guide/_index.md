@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách thiết lập quyền tài liệu PDF bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm thiết lập quyền, mã hóa tệp và các biện pháp tốt nhất để chia sẻ tài liệu an toàn."
-"title": "Cách thiết lập quyền PDF bằng Aspose.PDF Java&#58; Hướng dẫn an toàn để quản lý tài liệu"
+"title": "Cách thiết lập quyền PDF bằng Aspose.PDF Java: Hướng dẫn an toàn để quản lý tài liệu"
 "url": "/vi/java/security-permissions/set-pdf-privileges-aspose-pdf-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u webpagina's naar PDF's converteert met Aspose.PDF voor .NET met deze stapsgewijze tutorial. Perfect voor documentbeheer en offline toegang."
-"title": "Webpagina's naar PDF converteren met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "Webpagina's naar PDF converteren met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/conversion-export/convert-web-pages-to-pdf-aspose-pdf-net/"
 "weight": 1
 ---

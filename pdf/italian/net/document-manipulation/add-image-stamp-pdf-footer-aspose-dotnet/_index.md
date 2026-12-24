@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come aggiungere un timbro immagine, come un logo o una filigrana, al piè di pagina dei tuoi documenti PDF utilizzando Aspose.PDF per .NET con questa guida completa."
-"title": "Aggiungere un timbro immagine al piè di pagina PDF utilizzando Aspose.PDF .NET&#58; una guida passo passo"
+"title": "Aggiungere un timbro immagine al piè di pagina PDF utilizzando Aspose.PDF .NET: una guida passo passo"
 "url": "/it/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 透過 N-Up 功能高效合併多個 PDF 檔案。非常適合希望簡化文件操作的開發人員。"
-"title": "掌握 Aspose.PDF for .NET&#58;使用 N-Up 功能無縫合併 PDF"
+"title": "掌握 Aspose.PDF for .NET:使用 N-Up 功能無縫合併 PDF"
 "url": "/zh-hant/net/document-manipulation/combine-pdfs-aspose-pdf-net-n-up-functionality/"
 "weight": 1
 ---

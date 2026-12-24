@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "透過本詳細指南了解如何使用 Aspose.PDF for .NET 從 PDF 文件中高效提取超連結。發現無縫實施所需的工具和步驟。"
-"title": "如何使用 Aspose.PDF for .NET 從 PDF 中提取超連結&#58;逐步指南"
+"title": "如何使用 Aspose.PDF for .NET 從 PDF 中提取超連結:逐步指南"
 "url": "/zh-hant/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/"
 "weight": 1
 ---

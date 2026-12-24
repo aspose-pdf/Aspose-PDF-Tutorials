@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come migliorare i tuoi documenti PDF aggiungendo livelli di linee colorate utilizzando Aspose.PDF per .NET. Questa guida fornisce istruzioni dettagliate e applicazioni pratiche."
-"title": "Aggiungere livelli di linee colorate ai PDF utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Aggiungere livelli di linee colorate ai PDF utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/"
 "weight": 1
 ---

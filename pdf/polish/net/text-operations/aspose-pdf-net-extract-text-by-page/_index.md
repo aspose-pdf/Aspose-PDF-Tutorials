@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Dowiedz się, jak efektywnie wyodrębniać tekst z każdej strony dokumentu PDF za pomocą Aspose.PDF dla .NET, korzystając z tego samouczka krok po kroku."
-"title": "Wyodrębnij tekst z każdej strony za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Wyodrębnij tekst z każdej strony za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/text-operations/aspose-pdf-net-extract-text-by-page/"
 "weight": 1
 ---

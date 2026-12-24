@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak konwertować obrazy Computer Graphics Metafile (CGM) do formatu PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, kroki konwersji i wskazówki dotyczące rozwiązywania problemów."
-"title": "Jak konwertować pliki CGM do PDF za pomocą Aspose.PDF dla .NET&#58; Podręcznik programisty"
+"title": "Jak konwertować pliki CGM do PDF za pomocą Aspose.PDF dla .NET: Podręcznik programisty"
 "url": "/pl/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

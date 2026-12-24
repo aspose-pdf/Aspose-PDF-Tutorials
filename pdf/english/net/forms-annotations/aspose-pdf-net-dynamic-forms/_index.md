@@ -1,5 +1,5 @@
 ---
-title: "Mastering Dynamic PDF Forms with Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "Mastering Dynamic PDF Forms with Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to create and customize interactive PDF forms using Aspose.PDF for .NET. Enhance functionality and user experience effortlessly."
 date: "2025-04-12"
 weight: 1

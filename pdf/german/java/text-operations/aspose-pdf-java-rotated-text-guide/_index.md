@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Erfahren Sie, wie Sie mit Aspose.PDF für Java gedrehte Textfragmente erstellen und formatieren. Optimieren Sie Ihre PDF-Designs mit diesem umfassenden Leitfaden."
-"title": "Aspose.PDF Java-Handbuch&#58; Meistern Sie gedrehten Text in PDFs für ein verbessertes Dokumentdesign"
+"title": "Aspose.PDF Java-Handbuch: Meistern Sie gedrehten Text in PDFs für ein verbessertes Dokumentdesign"
 "url": "/de/java/text-operations/aspose-pdf-java-rotated-text-guide/"
 "weight": 1
 ---

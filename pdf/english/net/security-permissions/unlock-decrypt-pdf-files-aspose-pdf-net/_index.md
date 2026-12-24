@@ -1,5 +1,5 @@
 ---
-title: "Unlock and Decrypt PDF Files with Aspose.PDF for .NET&#58; A Complete Guide"
+title: "Unlock and Decrypt PDF Files with Aspose.PDF for .NET: A Complete Guide"
 description: "Learn how to unlock and decrypt protected PDF files using Aspose.PDF for .NET in C#. This guide covers setup, decryption steps, and best practices."
 date: "2025-04-12"
 weight: 1

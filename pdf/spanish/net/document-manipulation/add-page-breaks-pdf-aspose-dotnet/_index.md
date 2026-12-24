@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aprenda a añadir saltos de página en documentos PDF con Aspose.PDF para .NET. Siga nuestra guía paso a paso de instalación, configuración e implementación."
-"title": "Agregar saltos de página en PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Agregar saltos de página en PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/"
 "weight": 1
 ---

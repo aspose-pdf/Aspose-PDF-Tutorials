@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Làm chủ thao tác PDF với Aspose.PDF cho .NET. Tìm hiểu cách tải, lưu, trích xuất kích thước và cấu hình cài đặt thu phóng hiệu quả."
-"title": "Thao tác PDF dễ dàng&#58; Hướng dẫn Aspose.PDF .NET về Tải, Lưu và Thu phóng Cấu hình"
+"title": "Thao tác PDF dễ dàng: Hướng dẫn Aspose.PDF .NET về Tải, Lưu và Thu phóng Cấu hình"
 "url": "/vi/net/document-manipulation/master-pdf-manipulation-aspose-dotnet-load-save-configure-page-zoom/"
 "weight": 1
 ---

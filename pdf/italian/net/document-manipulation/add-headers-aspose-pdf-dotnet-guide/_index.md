@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come aggiungere intestazioni di testo ai tuoi file PDF in modo semplice utilizzando Aspose.PDF per .NET, migliorando la leggibilità e l'organizzazione dei documenti."
-"title": "Come aggiungere intestazioni ai PDF utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Come aggiungere intestazioni ai PDF utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/document-manipulation/add-headers-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

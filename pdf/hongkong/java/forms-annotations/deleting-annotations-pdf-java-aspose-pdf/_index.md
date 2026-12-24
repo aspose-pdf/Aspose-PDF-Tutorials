@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "透過本綜合指南了解如何使用 Aspose.PDF for Java 從 PDF 中刪除註解。非常適合從事文件自動化的開發人員。"
-"title": "如何使用 Aspose.PDF&#58; 在 Java 中刪除 PDF 註解逐步指南"
+"title": "如何使用 Aspose.PDF: 在 Java 中刪除 PDF 註解逐步指南"
 "url": "/zh-hant/java/forms-annotations/deleting-annotations-pdf-java-aspose-pdf/"
 "weight": 1
 ---

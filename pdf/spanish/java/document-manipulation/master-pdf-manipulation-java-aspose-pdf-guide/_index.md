@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a editar, convertir y gestionar archivos PDF mediante programación con Aspose.PDF para Java. Optimice sus flujos de trabajo de documentos."
-"title": "Domine la manipulación de PDF en Java con Aspose.PDF&#58; Guía para desarrolladores"
+"title": "Domine la manipulación de PDF en Java con Aspose.PDF: Guía para desarrolladores"
 "url": "/es/java/document-manipulation/master-pdf-manipulation-java-aspose-pdf-guide/"
 "weight": 1
 ---

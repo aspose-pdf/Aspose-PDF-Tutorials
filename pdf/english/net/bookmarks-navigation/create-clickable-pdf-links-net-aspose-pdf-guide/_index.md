@@ -1,5 +1,5 @@
 ---
-title: "Creating Clickable PDF Links in .NET Using Aspose.PDF&#58; A Developer's Guide"
+title: "Creating Clickable PDF Links in .NET Using Aspose.PDF: A Developer's Guide"
 description: "Learn how to enhance PDFs with clickable links using Aspose.PDF in .NET. Improve navigation and user experience in digital documents."
 date: "2025-04-11"
 weight: 1

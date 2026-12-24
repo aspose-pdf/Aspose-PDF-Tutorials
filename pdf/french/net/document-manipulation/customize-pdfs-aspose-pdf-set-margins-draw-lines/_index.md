@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Apprenez à personnaliser vos PDF avec Aspose.PDF pour .NET en définissant les marges et en traçant des lignes. Idéal pour les développeurs souhaitant améliorer la mise en forme de leurs documents."
-"title": "Comment personnaliser des PDF avec Aspose.PDF pour .NET &#58; définir les marges de page et tracer des lignes"
+"title": "Comment personnaliser des PDF avec Aspose.PDF pour .NET: définir les marges de page et tracer des lignes"
 "url": "/fr/net/document-manipulation/customize-pdfs-aspose-pdf-set-margins-draw-lines/"
 "weight": 1
 ---

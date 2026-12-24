@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Sajátítson el haladó technikákat PDF-ek Excel formátumba konvertálásához az Aspose.PDF for .NET használatával, egyszerűsítse az adatkinyerést és optimalizálja a termelékenységet."
-"title": "PDF-ből Excelbe konvertálás haladó változata&#58; Master Aspose.PDF .NET technikákhoz"
+"title": "PDF-ből Excelbe konvertálás haladó változata: Master Aspose.PDF .NET technikákhoz"
 "url": "/hu/net/conversion-export/aspose-pdf-net-convert-pdfs-to-excel/"
 "weight": 1
 ---

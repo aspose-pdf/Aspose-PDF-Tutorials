@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak konwertować strony PDF do formatu EMF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, instrukcje krok po kroku i najlepsze praktyki."
-"title": "Konwersja PDF do EMF za pomocą Aspose.PDF dla .NET&#58; Kompletny przewodnik"
+"title": "Konwersja PDF do EMF za pomocą Aspose.PDF dla .NET: Kompletny przewodnik"
 "url": "/pl/net/conversion-export/convert-pdf-emf-aspose-net-guide/"
 "weight": 1
 ---

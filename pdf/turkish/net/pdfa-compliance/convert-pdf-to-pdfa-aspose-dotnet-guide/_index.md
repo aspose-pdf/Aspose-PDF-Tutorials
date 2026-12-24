@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF .NET ile normal PDF'leri PDF/A-1b uyumlu belgelere nasıl dönüştüreceğinizi öğrenin. Bu ayrıntılı, adım adım kılavuzla arşiv kalitesini ve uyumluluğu garantileyin."
-"title": "PDF'yi Aspose.PDF .NET&#58;i Kullanarak PDF/A'ya Dönüştürme Uyumluluk İçin Adım Adım Kılavuz"
+"title": "PDF'yi Aspose.PDF .NET:i Kullanarak PDF/A'ya Dönüştürme Uyumluluk İçin Adım Adım Kılavuz"
 "url": "/tr/net/pdfa-compliance/convert-pdf-to-pdfa-aspose-dotnet-guide/"
 "weight": 1
 ---

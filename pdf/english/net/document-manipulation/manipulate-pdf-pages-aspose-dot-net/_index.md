@@ -1,5 +1,5 @@
 ---
-title: "Efficient PDF Page Manipulation with Aspose.PDF for .NET&#58; A Developer's Guide"
+title: "Efficient PDF Page Manipulation with Aspose.PDF for .NET: A Developer's Guide"
 description: "Learn to efficiently manipulate PDF pages using Aspose.PDF for .NET. This guide covers rotating, zooming, and setting origins without Adobe Acrobat."
 date: "2025-04-12"
 weight: 1

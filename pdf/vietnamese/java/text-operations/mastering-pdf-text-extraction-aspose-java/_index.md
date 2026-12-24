@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách trích xuất văn bản hiệu quả từ PDF bằng Aspose.PDF cho Java. Khám phá các kỹ thuật xử lý cột, điều chỉnh kích thước phông chữ và tối ưu hóa hiệu suất."
-"title": "Trích xuất văn bản PDF thành thạo bằng Aspose.PDF cho Java&#58; Kỹ thuật và mẹo"
+"title": "Trích xuất văn bản PDF thành thạo bằng Aspose.PDF cho Java: Kỹ thuật và mẹo"
 "url": "/vi/java/text-operations/mastering-pdf-text-extraction-aspose-java/"
 "weight": 1
 ---

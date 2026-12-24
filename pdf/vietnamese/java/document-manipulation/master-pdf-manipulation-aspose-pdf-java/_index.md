@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách mở, chỉnh sửa và lưu PDF hiệu quả bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến thao tác trường biểu mẫu nâng cao."
-"title": "Làm chủ thao tác PDF với Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ thao tác PDF với Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/document-manipulation/master-pdf-manipulation-aspose-pdf-java/"
 "weight": 1
 ---

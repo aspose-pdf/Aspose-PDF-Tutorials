@@ -1,5 +1,5 @@
 ---
-title: "How to Set PDF Permissions Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "How to Set PDF Permissions Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to set and manage PDF permissions with Aspose.PDF for .NET, ensuring secure document sharing. Follow our step-by-step guide for efficient implementation."
 date: "2025-04-12"
 weight: 1

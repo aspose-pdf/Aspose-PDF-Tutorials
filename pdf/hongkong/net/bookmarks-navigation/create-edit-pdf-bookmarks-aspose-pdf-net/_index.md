@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 在 PDF 中建立和管理書籤。本指南涵蓋設定庫、建立父書籤和子書籤以及編輯現有書籤。"
-"title": "使用 Aspose.PDF for .NET&#58; 建立和編輯 PDF 書籤綜合指南"
+"title": "使用 Aspose.PDF for .NET: 建立和編輯 PDF 書籤綜合指南"
 "url": "/zh-hant/net/bookmarks-navigation/create-edit-pdf-bookmarks-aspose-pdf-net/"
 "weight": 1
 ---

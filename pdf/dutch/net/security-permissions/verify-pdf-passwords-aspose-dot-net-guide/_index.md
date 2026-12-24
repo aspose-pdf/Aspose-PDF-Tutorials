@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u PDF-wachtwoorden kunt verifiëren met Aspose.PDF voor .NET in C#. Deze uitgebreide handleiding vereenvoudigt documentbeveiliging en toegangscontrole."
-"title": "Controleer PDF-wachtwoorden met Aspose.PDF .NET&#58; een stapsgewijze handleiding voor beveiliging en machtigingen"
+"title": "Controleer PDF-wachtwoorden met Aspose.PDF .NET: een stapsgewijze handleiding voor beveiliging en machtigingen"
 "url": "/nl/net/security-permissions/verify-pdf-passwords-aspose-dot-net-guide/"
 "weight": 1
 ---

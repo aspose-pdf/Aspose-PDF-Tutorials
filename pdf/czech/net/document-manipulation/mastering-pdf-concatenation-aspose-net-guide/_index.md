@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Naučte se, jak bezproblémově zřetězit více PDF souborů pomocí Aspose.PDF pro .NET. Tato příručka se zabývá nastavením, zřetězením a zpracováním poškozených souborů."
-"title": "Zvládnutí zřetězení PDF s Aspose.PDF pro .NET&#58; Komplexní průvodce"
+"title": "Zvládnutí zřetězení PDF s Aspose.PDF pro .NET: Komplexní průvodce"
 "url": "/cs/net/document-manipulation/mastering-pdf-concatenation-aspose-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 建立可存取且 SEO 友善的標籤的 PDF。增強文件可訪問性，改善搜尋引擎索引，並提高可發現性。"
-"title": "使用 Aspose.PDF for .NET&#58; 建立 SEO 優化的標記 PDF綜合指南"
+"title": "使用 Aspose.PDF for .NET: 建立 SEO 優化的標記 PDF綜合指南"
 "url": "/zh-hant/net/metadata-document-info/create-seo-rich-tagged-pdfs-aspose-net/"
 "weight": 1
 ---

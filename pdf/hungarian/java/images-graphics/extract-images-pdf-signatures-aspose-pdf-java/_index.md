@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Ismerje meg, hogyan automatizálhatja a képek kinyerését PDF aláírás mezőkből az Aspose.PDF segítségével Java nyelven. Egyszerűsítse dokumentum-munkafolyamatait ezzel a lépésről lépésre szóló útmutatóval."
-"title": "Képek kinyerése PDF aláírásokból az Aspose.PDF Java használatával&#58; Átfogó útmutató"
+"title": "Képek kinyerése PDF aláírásokból az Aspose.PDF Java használatával: Átfogó útmutató"
 "url": "/hu/java/images-graphics/extract-images-pdf-signatures-aspose-pdf-java/"
 "weight": 1
 ---

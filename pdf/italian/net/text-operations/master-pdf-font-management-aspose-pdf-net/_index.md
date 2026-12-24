@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come impostare i font predefiniti nei PDF con Aspose.PDF per .NET. Garantisci la coerenza tra i documenti senza sforzo."
-"title": "Padroneggia la gestione dei font PDF&#58; imposta i font predefiniti nei documenti utilizzando Aspose.PDF per .NET"
+"title": "Padroneggia la gestione dei font PDF: imposta i font predefiniti nei documenti utilizzando Aspose.PDF per .NET"
 "url": "/it/net/text-operations/master-pdf-font-management-aspose-pdf-net/"
 "weight": 1
 ---

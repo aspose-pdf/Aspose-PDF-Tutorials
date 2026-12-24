@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách tạo các trang PDF động và nhúng đồ thị bằng Aspose.PDF cho Java. Lý tưởng để tạo báo cáo, trực quan hóa dữ liệu và nhiều hơn nữa."
-"title": "Aspose.PDF Java&#58; Cách tạo trang PDF và đồ thị theo chương trình"
+"title": "Aspose.PDF Java: Cách tạo trang PDF và đồ thị theo chương trình"
 "url": "/vi/java/images-graphics/aspose-pdf-java-create-pages-graphs-pdfs/"
 "weight": 1
 ---

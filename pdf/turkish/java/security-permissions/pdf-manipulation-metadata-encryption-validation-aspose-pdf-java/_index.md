@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF'yi kullanarak PDF'lerdeki meta verileri çıkarmayı ve şifrelemeyi doğrulamayı öğrenin. Bu kapsamlı kılavuzla belge yönetimi becerilerinizi mükemmelleştirin."
-"title": "PDF Manipülasyonunda Ustalaşın&#58; Java için Aspose.PDF Kullanarak Meta Verileri Çıkarın ve Şifrelemeyi Doğrulayın"
+"title": "PDF Manipülasyonunda Ustalaşın: Java için Aspose.PDF Kullanarak Meta Verileri Çıkarın ve Şifrelemeyi Doğrulayın"
 "url": "/tr/java/security-permissions/pdf-manipulation-metadata-encryption-validation-aspose-pdf-java/"
 "weight": 1
 ---

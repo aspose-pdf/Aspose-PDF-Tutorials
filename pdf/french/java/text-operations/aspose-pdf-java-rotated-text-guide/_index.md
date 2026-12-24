@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Apprenez à créer et à styliser des fragments de texte pivotés avec Aspose.PDF pour Java. Améliorez vos conceptions PDF grâce à ce guide complet."
-"title": "Guide Java Aspose.PDF &#58; Maîtriser le texte pivoté dans les PDF pour une conception de documents améliorée"
+"title": "Guide Java Aspose.PDF: Maîtriser le texte pivoté dans les PDF pour une conception de documents améliorée"
 "url": "/fr/java/text-operations/aspose-pdf-java-rotated-text-guide/"
 "weight": 1
 ---

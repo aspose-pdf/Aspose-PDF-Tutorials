@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come estrarre testo da aree specifiche di un PDF utilizzando Aspose.PDF per Java. Segui questa guida passo passo per migliorare le tue attività di elaborazione dei documenti."
-"title": "Estrarre testo da un'area PDF con Aspose.PDF per Java&#58; una guida completa"
+"title": "Estrarre testo da un'area PDF con Aspose.PDF per Java: una guida completa"
 "url": "/it/java/text-operations/extract-text-region-aspose-pdf-java/"
 "weight": 1
 ---

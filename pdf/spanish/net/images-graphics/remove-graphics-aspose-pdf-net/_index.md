@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a eliminar gráficos de archivos PDF de forma eficiente con Aspose.PDF para .NET. Siga esta guía paso a paso para organizar sus documentos y optimizar el tamaño de los archivos."
-"title": "Cómo eliminar gráficos de archivos PDF con Aspose.PDF .NET&#58; una guía completa"
+"title": "Cómo eliminar gráficos de archivos PDF con Aspose.PDF .NET: una guía completa"
 "url": "/es/net/images-graphics/remove-graphics-aspose-pdf-net/"
 "weight": 1
 ---

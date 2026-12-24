@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF에서 주석을 효율적으로 제거하는 방법을 알아보세요. 이 단계별 가이드에서는 텍스트 노트와 같은 특정 주석을 열고 삭제하고 문서를 저장하는 방법을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 주석을 제거하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 주석을 제거하는 방법: 완벽한 가이드"
 "url": "/ko/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/"
 "weight": 1
 ---

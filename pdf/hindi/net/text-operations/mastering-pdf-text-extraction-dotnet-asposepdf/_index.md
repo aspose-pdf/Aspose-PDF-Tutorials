@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "जानें कि .NET के लिए Aspose.PDF के साथ PDF से टेक्स्ट को कुशलतापूर्वक कैसे निकालें और खोजें। व्यावहारिक कार्यान्वयन चरणों के लिए इस गाइड का पालन करें।"
-"title": "Aspose.PDF का उपयोग करके .NET में PDF टेक्स्ट एक्सट्रैक्शन में महारत हासिल करें&#58; एक व्यापक गाइड"
+"title": "Aspose.PDF का उपयोग करके .NET में PDF टेक्स्ट एक्सट्रैक्शन में महारत हासिल करें: एक व्यापक गाइड"
 "url": "/hi/net/text-operations/mastering-pdf-text-extraction-dotnet-asposepdf/"
 "weight": 1
 ---

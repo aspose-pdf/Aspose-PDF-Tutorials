@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Узнайте, как легко создавать и управлять закладками в PDF-файлах с помощью Aspose.PDF для .NET. Следуйте этому пошаговому руководству для улучшенной навигации по документам."
-"title": "Как создать закладки PDF с помощью Aspose.PDF .NET&#58; Подробное руководство"
+"title": "Как создать закладки PDF с помощью Aspose.PDF .NET: Подробное руководство"
 "url": "/ru/net/bookmarks-navigation/create-pdf-bookmarks-aspose-pdf-net-guide/"
 "weight": 1
 ---

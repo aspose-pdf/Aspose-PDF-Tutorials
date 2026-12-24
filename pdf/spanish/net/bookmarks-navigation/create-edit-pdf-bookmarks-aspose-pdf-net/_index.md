@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a crear y administrar marcadores en archivos PDF con Aspose.PDF para .NET. Esta guía explica cómo configurar la biblioteca, crear marcadores principales y secundarios, y editar los existentes."
-"title": "Cree y edite marcadores PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cree y edite marcadores PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/bookmarks-navigation/create-edit-pdf-bookmarks-aspose-pdf-net/"
 "weight": 1
 ---

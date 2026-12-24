@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Leer hoe u pagina-einden toevoegt aan PDF-documenten met Aspose.PDF voor .NET. Volg onze stapsgewijze handleiding voor installatie, configuratie en implementatie."
-"title": "Pagina-einden toevoegen in PDF met Aspose.PDF voor .NET&#58; een complete handleiding"
+"title": "Pagina-einden toevoegen in PDF met Aspose.PDF voor .NET: een complete handleiding"
 "url": "/nl/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/"
 "weight": 1
 ---

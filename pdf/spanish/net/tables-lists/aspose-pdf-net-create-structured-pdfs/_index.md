@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a crear documentos PDF accesibles y estructurados con Aspose.PDF para .NET. Mejore la accesibilidad y el SEO de sus PDF con esta completa guía para desarrolladores."
-"title": "Dominar los PDF estructurados con Aspose.PDF para .NET&#58; Guía para desarrolladores sobre accesibilidad y SEO"
+"title": "Dominar los PDF estructurados con Aspose.PDF para .NET: Guía para desarrolladores sobre accesibilidad y SEO"
 "url": "/es/net/tables-lists/aspose-pdf-net-create-structured-pdfs/"
 "weight": 1
 ---

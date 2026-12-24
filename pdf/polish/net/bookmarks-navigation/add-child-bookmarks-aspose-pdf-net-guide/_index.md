@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak dodawać zakładki podrzędne w dokumentach PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Dodawanie zakładek podrzędnych w plikach PDF za pomocą Aspose.PDF dla .NET&#58; Kompletny przewodnik"
+"title": "Dodawanie zakładek podrzędnych w plikach PDF za pomocą Aspose.PDF dla .NET: Kompletny przewodnik"
 "url": "/pl/net/bookmarks-navigation/add-child-bookmarks-aspose-pdf-net-guide/"
 "weight": 1
 ---

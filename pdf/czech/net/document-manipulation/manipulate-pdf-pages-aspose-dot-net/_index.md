@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Naučte se efektivně manipulovat se stránkami PDF pomocí Aspose.PDF pro .NET. Tato příručka se zabývá otáčením, zoomováním a nastavováním počátku bez použití Adobe Acrobatu."
-"title": "Efektivní manipulace se stránkami PDF pomocí Aspose.PDF pro .NET&#58; Průvodce vývojáře"
+"title": "Efektivní manipulace se stránkami PDF pomocí Aspose.PDF pro .NET: Průvodce vývojáře"
 "url": "/cs/net/document-manipulation/manipulate-pdf-pages-aspose-dot-net/"
 "weight": 1
 ---

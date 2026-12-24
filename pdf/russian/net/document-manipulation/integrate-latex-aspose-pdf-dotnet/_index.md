@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Научитесь интегрировать LaTeX в PDF-файлы с помощью Aspose.PDF для .NET. Улучшите свои документы профессиональными математическими выражениями и научными формулами."
-"title": "Освоение Aspose.PDF .NET&#58; Плавная интеграция LaTeX в таблицы и ячейки PDF"
+"title": "Освоение Aspose.PDF .NET: Плавная интеграция LaTeX в таблицы и ячейки PDF"
 "url": "/ru/net/document-manipulation/integrate-latex-aspose-pdf-dotnet/"
 "weight": 1
 ---

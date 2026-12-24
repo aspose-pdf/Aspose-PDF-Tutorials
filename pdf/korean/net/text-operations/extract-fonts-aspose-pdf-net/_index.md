@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 문서에서 글꼴을 효율적으로 추출하는 방법을 알아보세요. 문서 감사 및 디지털 보존에 적합합니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에서 글꼴 추출하기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에서 글꼴 추출하기: 종합 가이드"
 "url": "/ko/net/text-operations/extract-fonts-aspose-pdf-net/"
 "weight": 1
 ---

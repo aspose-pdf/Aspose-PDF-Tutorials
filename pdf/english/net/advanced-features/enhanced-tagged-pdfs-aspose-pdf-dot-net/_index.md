@@ -1,5 +1,5 @@
 ---
-title: "Create Accessible Tagged PDFs Using Aspose.PDF for .NET&#58; Enhance Titles, Alt Text, and Layout"
+title: "Create Accessible Tagged PDFs Using Aspose.PDF for .NET: Enhance Titles, Alt Text, and Layout"
 description: "Learn how to create accessible tagged PDFs with Aspose.PDF for .NET. Set titles, alt text, and layout attributes like BBox using C#. Improve document accessibility."
 date: "2025-04-11"
 weight: 1

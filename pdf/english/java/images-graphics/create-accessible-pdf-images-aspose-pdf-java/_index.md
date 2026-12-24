@@ -1,5 +1,5 @@
 ---
-title: "Create Accessible PDFs with Images Using Aspose.PDF for Java&#58; A Complete Guide to Tagged PDF Creation"
+title: "Create Accessible PDFs with Images Using Aspose.PDF for Java: A Complete Guide to Tagged PDF Creation"
 description: "Learn how to create accessible, tagged PDF documents with images in Java using Aspose.PDF. Enhance accessibility and ensure your content is inclusive."
 date: "2025-04-14"
 weight: 1

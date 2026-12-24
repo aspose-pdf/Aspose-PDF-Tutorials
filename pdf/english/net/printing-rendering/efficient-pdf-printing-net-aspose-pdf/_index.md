@@ -1,5 +1,5 @@
 ---
-title: "Master .NET PDF Printing with Aspose.PDF&#58; Default & Custom Printer Settings"
+title: "Master .NET PDF Printing with Aspose.PDF: Default & Custom Printer Settings"
 description: "Learn to print PDFs in .NET using Aspose.PDF for seamless document management. Explore default printer settings and custom dialogs for optimal printing solutions."
 date: "2025-04-12"
 weight: 1

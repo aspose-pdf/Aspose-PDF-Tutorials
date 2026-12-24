@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Naučte se, jak převádět PDF do HTML pomocí vlastních strategií pomocí Aspose.PDF pro .NET. Zachovejte vysokou věrnost, efektivně zpracovávejte obrázky, fonty a CSS."
-"title": "Komplexní průvodce&#58; Převod PDF do HTML pomocí Aspose.PDF .NET s vlastními strategiemi"
+"title": "Komplexní průvodce: Převod PDF do HTML pomocí Aspose.PDF .NET s vlastními strategiemi"
 "url": "/cs/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/"
 "weight": 1
 ---

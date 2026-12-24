@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak bezproblemowo dodawać spis treści (TOC) do dokumentów PDF za pomocą Aspose.PDF .NET, usprawniając nawigację po dokumencie i zwiększając jego profesjonalizm."
-"title": "Jak dodać spis treści do plików PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik"
+"title": "Jak dodać spis treści do plików PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik"
 "url": "/pl/net/bookmarks-navigation/add-toc-pdf-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách trích xuất hiệu quả các đoạn văn bản cụ thể từ tài liệu PDF bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm thiết lập, sử dụng và ứng dụng thực tế."
-"title": "Cách trích xuất các đoạn văn bản PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách trích xuất các đoạn văn bản PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/text-operations/extract-pdf-text-fragments-aspose-java/"
 "weight": 1
 ---

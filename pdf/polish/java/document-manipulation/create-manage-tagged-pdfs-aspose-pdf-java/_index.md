@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak tworzyć dostępne, oznaczone dokumenty PDF za pomocą Aspose.PDF dla Java. Zwiększ dostępność dokumentu dla czytników ekranu, konfigurując tytuły, akapity, notatki i ustawienia językowe."
-"title": "Twórz i zarządzaj plikami PDF z tagami za pomocą Aspose.PDF for Java&#58; Zwiększ dostępność swoich dokumentów"
+"title": "Twórz i zarządzaj plikami PDF z tagami za pomocą Aspose.PDF for Java: Zwiększ dostępność swoich dokumentów"
 "url": "/pl/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

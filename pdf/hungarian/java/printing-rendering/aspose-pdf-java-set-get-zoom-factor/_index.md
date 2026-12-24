@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Ismerje meg, hogyan állíthat be és kérhet le nagyítási tényezőket PDF dokumentumokban az Aspose.PDF Java használatával. Fokozza a felhasználói élményt az automatizált dokumentumbemutatási beállításokkal."
-"title": "Aspose.PDF Java&#58; PDF nagyítási szintek beállítása és lekérése a továbbfejlesztett dokumentumbemutatáshoz"
+"title": "Aspose.PDF Java: PDF nagyítási szintek beállítása és lekérése a továbbfejlesztett dokumentumbemutatáshoz"
 "url": "/hu/java/printing-rendering/aspose-pdf-java-set-get-zoom-factor/"
 "weight": 1
 ---

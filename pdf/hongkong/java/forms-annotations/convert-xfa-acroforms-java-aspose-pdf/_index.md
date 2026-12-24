@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 將 XFA 表單無縫轉換為 AcroForms。本指南涵蓋設定、實作和最佳化。"
-"title": "使用 Aspose.PDF&#58; 在 Java 中將 XFA 轉換為 AcroForms綜合指南"
+"title": "使用 Aspose.PDF: 在 Java 中將 XFA 轉換為 AcroForms綜合指南"
 "url": "/zh-hant/java/forms-annotations/convert-xfa-acroforms-java-aspose-pdf/"
 "weight": 1
 ---

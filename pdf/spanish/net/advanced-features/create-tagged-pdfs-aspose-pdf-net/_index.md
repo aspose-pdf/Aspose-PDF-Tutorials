@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a crear archivos PDF etiquetados, accesibles y bien estructurados con Aspose.PDF para .NET. Asegúrese de cumplir con los estándares de accesibilidad y mejore la navegación de sus documentos."
-"title": "Cree archivos PDF etiquetados con Aspose.PDF para .NET&#58; una guía completa para mejorar la accesibilidad y la estructura de los documentos"
+"title": "Cree archivos PDF etiquetados con Aspose.PDF para .NET: una guía completa para mejorar la accesibilidad y la estructura de los documentos"
 "url": "/es/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

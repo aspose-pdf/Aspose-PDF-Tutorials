@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "透過本詳細指南了解如何使用 Aspose.PDF for .NET 自訂 PDF 表單欄位中的字型。"
-"title": "掌握 Aspose.PDF .NET&#58;輕鬆設定 PDF 表單欄位的字體"
+"title": "掌握 Aspose.PDF .NET:輕鬆設定 PDF 表單欄位的字體"
 "url": "/zh-hant/net/forms-annotations/aspose-pdf-dotnet-set-form-field-font/"
 "weight": 1
 ---

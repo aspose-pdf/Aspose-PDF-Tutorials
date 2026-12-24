@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 접근성 높은 태그가 있는 PDF를 만드는 방법을 알아보세요. C#을 사용하여 제목, 대체 텍스트, BBox와 같은 레이아웃 속성을 설정하고, 문서 접근성을 개선하세요."
-"title": "Aspose.PDF for .NET을 사용하여 액세스 가능한 태그가 지정된 PDF 만들기&#58; 제목, 대체 텍스트 및 레이아웃 향상"
+"title": "Aspose.PDF for .NET을 사용하여 액세스 가능한 태그가 지정된 PDF 만들기: 제목, 대체 텍스트 및 레이아웃 향상"
 "url": "/ko/net/advanced-features/enhanced-tagged-pdfs-aspose-pdf-dot-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "जानें कि .NET के लिए Aspose.PDF के साथ अप्रयुक्त ऑब्जेक्ट्स को हटाकर PDF को कैसे अनुकूलित किया जाए, जिससे फ़ाइल का आकार और प्रदर्शन बेहतर हो।"
-"title": "कुशल PDF अनुकूलन&#58; .NET के लिए Aspose.PDF का उपयोग करके अप्रयुक्त ऑब्जेक्ट्स को हटाएं"
+"title": "कुशल PDF अनुकूलन: .NET के लिए Aspose.PDF का उपयोग करके अप्रयुक्त ऑब्जेक्ट्स को हटाएं"
 "url": "/hi/net/document-manipulation/optimize-pdf-aspose-pdf-net-remove-unused-objects/"
 "weight": 1
 ---

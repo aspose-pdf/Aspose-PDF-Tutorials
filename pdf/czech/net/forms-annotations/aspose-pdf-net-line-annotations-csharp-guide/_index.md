@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Naučte se, jak efektivně číst a manipulovat s vlastnostmi anotací řádků v PDF pomocí Aspose.PDF pro .NET. Tato příručka se zabývá nastavením, implementací a reálnými aplikacemi."
-"title": "Zvládnutí anotací řádků v PDF s Aspose.PDF .NET&#58; Komplexní průvodce C#"
+"title": "Zvládnutí anotací řádků v PDF s Aspose.PDF .NET: Komplexní průvodce C#"
 "url": "/cs/net/forms-annotations/aspose-pdf-net-line-annotations-csharp-guide/"
 "weight": 1
 ---

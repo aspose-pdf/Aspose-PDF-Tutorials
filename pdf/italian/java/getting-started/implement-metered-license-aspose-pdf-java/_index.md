@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come implementare una licenza a consumo utilizzando Aspose.PDF per Java. Questa guida illustra l'installazione, la configurazione e la risoluzione dei problemi per ottimizzare le tue applicazioni Java."
-"title": "Implementare le licenze a consumo in Aspose.PDF per Java&#58; guida passo passo"
+"title": "Implementare le licenze a consumo in Aspose.PDF per Java: guida passo passo"
 "url": "/it/java/getting-started/implement-metered-license-aspose-pdf-java/"
 "weight": 1
 ---

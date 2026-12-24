@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Leer hoe u PDF/A-documenten naadloos kunt converteren naar standaard-PDF's met Aspose.PDF voor .NET met behulp van deze stapsgewijze handleiding."
-"title": "PDF/A converteren naar standaard PDF met Aspose.PDF .NET&#58; een uitgebreide handleiding"
+"title": "PDF/A converteren naar standaard PDF met Aspose.PDF .NET: een uitgebreide handleiding"
 "url": "/nl/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/"
 "weight": 1
 ---

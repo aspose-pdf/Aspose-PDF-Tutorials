@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Lär dig hur du konverterar PDF-filer till EPUB-format med Aspose.PDF för .NET. Följ den här steg-för-steg-guiden för att förbättra digital publicering och tillgänglighet till innehåll."
-"title": "Hur man konverterar PDF till EPUB med Aspose.PDF för .NET&#50; Utvecklarguide"
+"title": "Hur man konverterar PDF till EPUB med Aspose.PDF för .NET: Utvecklarguide"
 "url": "/sv/net/conversion-export/convert-pdf-to-epub-aspose-dotnet/"
 "weight": 1
 ---

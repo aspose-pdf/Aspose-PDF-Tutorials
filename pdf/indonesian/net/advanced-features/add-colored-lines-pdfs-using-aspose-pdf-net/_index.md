@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menyempurnakan dokumen PDF Anda dengan menambahkan lapisan garis berwarna menggunakan Aspose.PDF untuk .NET. Panduan ini menyediakan petunjuk langkah demi langkah dan aplikasi praktis."
-"title": "Tambahkan Lapisan Garis Berwarna ke PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Tambahkan Lapisan Garis Berwarna ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/"
 "weight": 1
 ---

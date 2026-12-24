@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a extraer campos de formulario de archivos PDF con Aspose.PDF para Java. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo extraer campos de formularios PDF con Aspose.PDF para Java&#58; una guía completa"
+"title": "Cómo extraer campos de formularios PDF con Aspose.PDF para Java: una guía completa"
 "url": "/es/java/forms-annotations/extract-pdf-form-fields-aspose-pdf-java/"
 "weight": 1
 ---

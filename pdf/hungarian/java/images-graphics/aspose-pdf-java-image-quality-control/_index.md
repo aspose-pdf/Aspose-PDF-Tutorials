@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Ismerd meg, hogyan szabályozhatod a PDF-fájlok képminőségét az Aspose.PDF for Java segítségével. Ez az útmutató a DOM és a Facades megközelítéseket is lefedi, biztosítva a kiváló minőségű vizuális tartalmat."
-"title": "Képminőség-szabályozás mestere PDF-ekben az Aspose.PDF Java segítségével&#58; Átfogó útmutató"
+"title": "Képminőség-szabályozás mestere PDF-ekben az Aspose.PDF Java segítségével: Átfogó útmutató"
 "url": "/hu/java/images-graphics/aspose-pdf-java-image-quality-control/"
 "weight": 1
 ---

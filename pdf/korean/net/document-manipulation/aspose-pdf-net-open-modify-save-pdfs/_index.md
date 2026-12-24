@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF Net에 대한 코드 튜토리얼"
-"title": ".NET용 Aspose.PDF 마스터하기&#58; PDF를 손쉽게 수정하기"
+"title": ".NET용 Aspose.PDF 마스터하기: PDF를 손쉽게 수정하기"
 "url": "/ko/net/document-manipulation/aspose-pdf-net-open-modify-save-pdfs/"
 "weight": 1
 ---

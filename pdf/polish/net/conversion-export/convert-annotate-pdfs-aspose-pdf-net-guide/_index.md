@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak konwertować pliki PDF na obrazy i wyróżniać tekst za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje instalację, przykłady kodu i najlepsze praktyki."
-"title": "Konwertuj i dodawaj adnotacje do plików PDF za pomocą Aspose.PDF dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Konwertuj i dodawaj adnotacje do plików PDF za pomocą Aspose.PDF dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/conversion-export/convert-annotate-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

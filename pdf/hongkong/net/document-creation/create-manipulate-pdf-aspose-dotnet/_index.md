@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 建立、操作和增強 PDF 文件。掌握在 PDF 中加入圖形和透明文字的方法。"
-"title": "如何使用 Aspose.PDF for .NET&#58; 建立和操作 PDF綜合指南"
+"title": "如何使用 Aspose.PDF for .NET: 建立和操作 PDF綜合指南"
 "url": "/zh-hant/net/document-creation/create-manipulate-pdf-aspose-dotnet/"
 "weight": 1
 ---

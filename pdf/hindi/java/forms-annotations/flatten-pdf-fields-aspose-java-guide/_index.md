@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java के साथ PDF दस्तावेज़ में सभी फ़ील्ड को समतल करना सीखें, उन्हें गैर-संपादन योग्य और सुरक्षित बनाएँ। अपने Java PDF हैंडलिंग कौशल को बढ़ाने के लिए बिल्कुल सही।"
-"title": "Java के लिए Aspose.PDF का उपयोग करके PDF फ़ील्ड को समतल करें&#58; एक व्यापक गाइड"
+"title": "Java के लिए Aspose.PDF का उपयोग करके PDF फ़ील्ड को समतल करें: एक व्यापक गाइड"
 "url": "/hi/java/forms-annotations/flatten-pdf-fields-aspose-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "이 단계별 C# 튜토리얼을 통해 Aspose.PDF for .NET을 사용하여 PDF 파일에서 텍스트를 효율적으로 추출하는 방법을 알아보세요. 지금 바로 문서 처리 워크플로를 개선하세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 파일에서 텍스트 추출하기&#58; 포괄적인 C# 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 파일에서 텍스트 추출하기: 포괄적인 C# 가이드"
 "url": "/ko/net/text-operations/aspose-pdf-net-text-extraction-csharp/"
 "weight": 1
 ---

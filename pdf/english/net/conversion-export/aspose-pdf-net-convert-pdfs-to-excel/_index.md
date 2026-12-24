@@ -1,5 +1,5 @@
 ---
-title: "Advanced PDF to Excel Conversion&#58; Master Aspose.PDF for .NET Techniques"
+title: "Advanced PDF to Excel Conversion: Master Aspose.PDF for .NET Techniques"
 description: "Learn advanced techniques for converting PDFs to Excel using Aspose.PDF for .NET, streamline data extraction, and optimize productivity."
 date: "2025-04-10"
 weight: 1

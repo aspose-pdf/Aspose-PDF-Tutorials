@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Dowiedz się, jak wydajnie wyodrębniać tekst i obrazy z plików PDF za pomocą Aspose.PDF dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby ulepszyć przepływy pracy przetwarzania dokumentów."
-"title": "Poznaj techniki ekstrakcji plików PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Poznaj techniki ekstrakcji plików PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/text-operations/mastering-pdf-extraction-aspose-dotnet/"
 "weight": 1
 ---

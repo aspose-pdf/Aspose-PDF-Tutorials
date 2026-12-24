@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Lär dig hur du dynamiskt uppdaterar PDF-länkar med Aspose.PDF för .NET. Den här guiden behandlar installation, implementering och felsökning för att modifiera hyperlänkar i C#."
-"title": "Ställ in PDF-länkdestinationer med Aspose.PDF för .NET &#58; En komplett guide till att uppdatera hyperlänkar i PDF-filer"
+"title": "Ställ in PDF-länkdestinationer med Aspose.PDF för .NET: En komplett guide till att uppdatera hyperlänkar i PDF-filer"
 "url": "/sv/net/bookmarks-navigation/set-pdf-link-destinations-aspose-pdf-net/"
 "weight": 1
 ---

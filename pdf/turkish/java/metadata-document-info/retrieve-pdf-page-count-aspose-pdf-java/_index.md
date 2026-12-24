@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF kullanarak bir PDF belgesinin sayfa sayısını etkili bir şekilde nasıl alacağınızı öğrenin. Bu kılavuz, kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.PDF Java&#58;yı Kullanarak PDF Sayfa Sayısını Nasıl Alırsınız Adım Adım Kılavuz"
+"title": "Aspose.PDF Java:yı Kullanarak PDF Sayfa Sayısını Nasıl Alırsınız Adım Adım Kılavuz"
 "url": "/tr/java/metadata-document-info/retrieve-pdf-page-count-aspose-pdf-java/"
 "weight": 1
 ---

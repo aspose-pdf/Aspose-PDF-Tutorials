@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aprende a personalizar páginas PDF con Aspose.PDF para .NET. Ajusta la alineación, el tamaño, la rotación y más en tus proyectos de C#."
-"title": "Personalice páginas PDF con Aspose.PDF para .NET&#58; una guía completa para la manipulación de documentos"
+"title": "Personalice páginas PDF con Aspose.PDF para .NET: una guía completa para la manipulación de documentos"
 "url": "/es/net/document-manipulation/customize-pdf-pages-aspose-pdf-net/"
 "weight": 1
 ---

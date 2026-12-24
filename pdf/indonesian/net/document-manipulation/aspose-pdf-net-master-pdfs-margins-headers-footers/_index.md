@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Kuasai seni pengaturan margin halaman dan kustomisasi header/footer di PDF Anda dengan Aspose.PDF untuk .NET. Ikuti panduan terperinci ini untuk meningkatkan konsistensi tata letak dokumen."
-"title": "Aspose.PDF .NET&#58; Mengatur Margin PDF & Menyesuaikan Header/Footer"
+"title": "Aspose.PDF .NET: Mengatur Margin PDF & Menyesuaikan Header/Footer"
 "url": "/id/net/document-manipulation/aspose-pdf-net-master-pdfs-margins-headers-footers/"
 "weight": 1
 ---

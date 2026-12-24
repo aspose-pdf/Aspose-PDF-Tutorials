@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 從 PDF 的特定區域中提取文字。請按照本逐步指南來增強您的文件處理任務。"
-"title": "使用 Aspose.PDF for Java 從 PDF 區域提取文字&#58;綜合指南"
+"title": "使用 Aspose.PDF for Java 從 PDF 區域提取文字:綜合指南"
 "url": "/zh-hant/java/text-operations/extract-text-region-aspose-pdf-java/"
 "weight": 1
 ---

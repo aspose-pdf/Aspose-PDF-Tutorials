@@ -1,5 +1,5 @@
 ---
-title: "Efficient PDF Text Replacement in .NET Using Aspose.PDF&#58; A Step-by-Step Guide"
+title: "Efficient PDF Text Replacement in .NET Using Aspose.PDF: A Step-by-Step Guide"
 description: "Learn how to efficiently replace text in PDF files using Aspose.PDF for .NET. Streamline your document workflows with this comprehensive guide."
 date: "2025-04-13"
 weight: 1

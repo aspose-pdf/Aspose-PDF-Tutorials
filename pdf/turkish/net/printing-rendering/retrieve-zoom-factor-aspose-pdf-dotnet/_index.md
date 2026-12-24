@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak PDF belgelerinin yakınlaştırma faktörünü nasıl alacağınızı ve değiştireceğinizi öğrenin. Bu kılavuz adım adım talimatlar, kod örnekleri ve en iyi uygulamaları sağlar."
-"title": "Aspose.PDF for .NET Kullanarak PDF'lerde Yakınlaştırma Faktörü Nasıl Alınır&#58; Adım Adım Kılavuz"
+"title": "Aspose.PDF for .NET Kullanarak PDF'lerde Yakınlaştırma Faktörü Nasıl Alınır: Adım Adım Kılavuz"
 "url": "/tr/net/printing-rendering/retrieve-zoom-factor-aspose-pdf-dotnet/"
 "weight": 1
 ---

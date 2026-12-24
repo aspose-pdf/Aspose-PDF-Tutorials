@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Naučte se, jak přesně měřit šířku řetězců pomocí Aspose.PDF pro .NET s objekty Font a TextState. Tato příručka popisuje podrobné kroky implementace, praktické aplikace a tipy pro zvýšení výkonu."
-"title": "Jak měřit šířku řetězce v Aspose.PDF pro .NET&#58; Průvodce používáním fontů a TextState"
+"title": "Jak měřit šířku řetězce v Aspose.PDF pro .NET: Průvodce používáním fontů a TextState"
 "url": "/cs/net/text-operations/measuring-string-width-aspose-pdf-net/"
 "weight": 1
 ---

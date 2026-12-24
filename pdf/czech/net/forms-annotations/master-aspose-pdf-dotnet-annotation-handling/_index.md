@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Zvládněte práci s anotacemi PDF pomocí Aspose.PDF pro .NET. Naučte se efektivně načítat, přistupovat k anotacím PDF a manipulovat s nimi."
-"title": "Efektivní práce s anotacemi PDF pomocí Aspose.PDF .NET&#58; Průvodce pro vývojáře"
+"title": "Efektivní práce s anotacemi PDF pomocí Aspose.PDF .NET: Průvodce pro vývojáře"
 "url": "/cs/net/forms-annotations/master-aspose-pdf-dotnet-annotation-handling/"
 "weight": 1
 ---

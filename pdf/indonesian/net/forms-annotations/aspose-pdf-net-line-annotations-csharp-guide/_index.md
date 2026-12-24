@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara membaca dan memanipulasi properti anotasi baris dalam PDF secara efisien menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, implementasi, dan aplikasi di dunia nyata."
-"title": "Menguasai Anotasi Baris dalam PDF dengan Aspose.PDF .NET&#58; Panduan C# yang Komprehensif"
+"title": "Menguasai Anotasi Baris dalam PDF dengan Aspose.PDF .NET: Panduan C# yang Komprehensif"
 "url": "/id/net/forms-annotations/aspose-pdf-net-line-annotations-csharp-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Học cách tạo tài liệu PDF nhiều cột chuyên nghiệp bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, tùy chỉnh và ứng dụng thực tế."
-"title": "Tạo PDF nhiều cột với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tạo PDF nhiều cột với Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/tables-lists/create-multi-column-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

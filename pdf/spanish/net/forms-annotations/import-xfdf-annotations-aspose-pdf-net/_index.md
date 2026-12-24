@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a importar anotaciones de un archivo XFDF a un PDF usando Aspose.PDF para .NET, agilizando su flujo de trabajo con facilidad."
-"title": "Importar anotaciones XFDF a archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Importar anotaciones XFDF a archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/forms-annotations/import-xfdf-annotations-aspose-pdf-net/"
 "weight": 1
 ---

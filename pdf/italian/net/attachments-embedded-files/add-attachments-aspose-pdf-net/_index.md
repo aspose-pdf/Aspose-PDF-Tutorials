@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Scopri come aggiungere allegati ai tuoi PDF senza sforzo utilizzando Aspose.PDF .NET. Questa guida passo passo illustra l'installazione, l'implementazione e le applicazioni pratiche."
-"title": "Come aggiungere allegati ai PDF utilizzando Aspose.PDF .NET&#58; una guida completa per gli sviluppatori"
+"title": "Come aggiungere allegati ai PDF utilizzando Aspose.PDF .NET: una guida completa per gli sviluppatori"
 "url": "/it/net/attachments-embedded-files/add-attachments-aspose-pdf-net/"
 "weight": 1
 ---

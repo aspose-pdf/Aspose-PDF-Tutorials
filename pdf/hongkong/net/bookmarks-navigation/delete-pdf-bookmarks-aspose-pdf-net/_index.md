@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 有效地從 PDF 中刪除書籤。本逐步指南涵蓋設定、實施和實際應用。"
-"title": "使用 Aspose.PDF for .NET&#58; 刪除 PDF 書籤綜合指南"
+"title": "使用 Aspose.PDF for .NET: 刪除 PDF 書籤綜合指南"
 "url": "/zh-hant/net/bookmarks-navigation/delete-pdf-bookmarks-aspose-pdf-net/"
 "weight": 1
 ---

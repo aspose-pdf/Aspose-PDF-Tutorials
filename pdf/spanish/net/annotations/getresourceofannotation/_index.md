@@ -1,5 +1,5 @@
 ---
-"description": "Descubra el poder de la gestión de PDF con Aspose.PDF para .NET&#58; su biblioteca ideal para la anotación y manipulación de PDF sin inconvenientes."
+"description": "Descubra el poder de la gestión de PDF con Aspose.PDF para .NET: su biblioteca ideal para la anotación y manipulación de PDF sin inconvenientes."
 "linktitle": "Obtener recursos de anotación"
 "second_title": "Referencia de la API de Aspose.PDF para .NET"
 "title": "Obtener recursos de anotación"

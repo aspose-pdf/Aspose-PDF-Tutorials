@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách cải thiện tài liệu PDF của bạn bằng cách thêm liên kết cục bộ bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Thêm liên kết cục bộ vào PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Thêm liên kết cục bộ vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/bookmarks-navigation/aspose-pdf-net-local-links/"
 "weight": 1
 ---

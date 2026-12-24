@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 점선을 추가하여 PDF 문서를 개선하는 방법을 알아보세요. 세련되고 전문적인 느낌을 주는 단계별 가이드를 따라해 보세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에 점선을 만드는 방법&#58; 단계별 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에 점선을 만드는 방법: 단계별 가이드"
 "url": "/ko/net/images-graphics/create-dashed-lines-aspose-pdf-net/"
 "weight": 1
 ---

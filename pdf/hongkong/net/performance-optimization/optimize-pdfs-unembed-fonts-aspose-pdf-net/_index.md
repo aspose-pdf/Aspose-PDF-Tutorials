@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 從 PDF 檔案中取消嵌入字型。透過本逐步指南優化 PDF 效能、減小檔案大小並縮短載入時間。"
-"title": "使用 Aspose.PDF for .NET 在 PDF 中取消嵌入字體&#58;縮小檔案大小並提高效能"
+"title": "使用 Aspose.PDF for .NET 在 PDF 中取消嵌入字體:縮小檔案大小並提高效能"
 "url": "/zh-hant/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/"
 "weight": 1
 ---

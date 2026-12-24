@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Scopri come sostituire in modo efficiente le immagini nei PDF con Aspose.PDF per Java. Questa guida dettagliata illustra configurazione, implementazione e best practice."
-"title": "Come sostituire un'immagine in un PDF utilizzando Aspose.PDF per Java&#58; una guida completa"
+"title": "Come sostituire un'immagine in un PDF utilizzando Aspose.PDF per Java: una guida completa"
 "url": "/it/java/images-graphics/replace-image-aspose-pdf-java-guide/"
 "weight": 1
 ---

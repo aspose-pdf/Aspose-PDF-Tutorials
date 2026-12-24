@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách đo chính xác độ rộng chuỗi bằng Aspose.PDF cho .NET với các đối tượng Font và TextState. Hướng dẫn này bao gồm các bước triển khai chi tiết, ứng dụng thực tế và mẹo về hiệu suất."
-"title": "Cách đo chiều rộng chuỗi trong Aspose.PDF cho .NET&#58; Hướng dẫn sử dụng Font và TextState"
+"title": "Cách đo chiều rộng chuỗi trong Aspose.PDF cho .NET: Hướng dẫn sử dụng Font và TextState"
 "url": "/vi/net/text-operations/measuring-string-width-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Naucz się skutecznie manipulować plikami PDF za pomocą Aspose.PDF dla Java. Ten przewodnik obejmuje otwieranie, modyfikowanie i zapisywanie plików PDF bez wysiłku."
-"title": "Opanuj manipulację plikami PDF w Javie za pomocą Aspose.PDF&#58; Kompleksowy przewodnik"
+"title": "Opanuj manipulację plikami PDF w Javie za pomocą Aspose.PDF: Kompleksowy przewodnik"
 "url": "/pl/java/document-manipulation/java-aspose-pdf-manipulation-guide/"
 "weight": 1
 ---

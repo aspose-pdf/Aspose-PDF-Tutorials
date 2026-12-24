@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Узнайте, как оптимизировать настройку полей PDF с помощью Aspose.PDF для .NET. В этом руководстве рассматриваются методы настройки, редактирования и оформления."
-"title": "Улучшение полей PDF с помощью Aspose.PDF Facades в .NET&#58; Пошаговое руководство"
+"title": "Улучшение полей PDF с помощью Aspose.PDF Facades в .NET: Пошаговое руководство"
 "url": "/ru/net/forms-annotations/aspose-pdf-facades-net-guide/"
 "weight": 1
 ---

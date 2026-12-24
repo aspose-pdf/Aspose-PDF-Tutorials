@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "เรียนรู้วิธีการแปลงเอกสาร PDF เป็น HTML ด้วยรูปภาพ PNG ภายนอกโดยใช้ Aspose.PDF สำหรับ .NET คู่มือนี้จะช่วยรักษาเค้าโครงและเพิ่มประสิทธิภาพการทำงานของเว็บ"
-"title": "การแปลง PDF เป็น HTML โดยใช้ Aspose.PDF .NET&#58; บันทึกรูปภาพเป็น PNG ภายนอก"
+"title": "การแปลง PDF เป็น HTML โดยใช้ Aspose.PDF .NET: บันทึกรูปภาพเป็น PNG ภายนอก"
 "url": "/th/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/"
 "weight": 1
 ---

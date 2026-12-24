@@ -1,5 +1,5 @@
 ---
-title: "Efficient PDF Concatenation Using Aspose.PDF Java&#58; A Comprehensive Guide"
+title: "Efficient PDF Concatenation Using Aspose.PDF Java: A Comprehensive Guide"
 description: "Learn to efficiently concatenate PDF files with Aspose.PDF for Java. This guide covers setup, code implementation, and practical applications."
 date: "2025-04-14"
 weight: 1

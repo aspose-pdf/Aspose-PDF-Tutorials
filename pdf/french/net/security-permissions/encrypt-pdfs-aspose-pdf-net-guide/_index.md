@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Découvrez comment chiffrer des fichiers PDF avec des mots de passe utilisateur et propriétaire grâce à Aspose.PDF pour .NET. Sécurisez vos documents avec le chiffrement AES 256 bits grâce à ce guide détaillé étape par étape."
-"title": "Chiffrer les fichiers PDF avec Aspose.PDF .NET &#58; un guide complet sur la sécurité et les autorisations"
+"title": "Chiffrer les fichiers PDF avec Aspose.PDF .NET: un guide complet sur la sécurité et les autorisations"
 "url": "/fr/net/security-permissions/encrypt-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

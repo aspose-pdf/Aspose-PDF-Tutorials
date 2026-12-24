@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Erfahren Sie, wie Sie PDF-Metadaten mit Aspose.PDF für Java mühelos verwalten. Diese Anleitung behandelt das Festlegen und Abrufen von Dokumenteigenschaften wie Autor, Erstellungsdatum, Schlüsselwörtern, Betreff und Titel."
-"title": "PDF-Metadatenverwaltung in Java&#58; Ein umfassender Leitfaden mit Aspose.PDF"
+"title": "PDF-Metadatenverwaltung in Java: Ein umfassender Leitfaden mit Aspose.PDF"
 "url": "/de/java/metadata-document-info/master-pdf-metadata-management-java-aspose-pdf/"
 "weight": 1
 ---

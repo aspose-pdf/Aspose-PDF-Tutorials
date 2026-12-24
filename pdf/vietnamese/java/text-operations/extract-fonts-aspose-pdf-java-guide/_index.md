@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách trích xuất phông chữ hiệu quả từ PDF bằng Aspose.PDF cho Java. Đảm bảo tính nhất quán của phông chữ và phân tích thiết kế với hướng dẫn từng bước này."
-"title": "Trích xuất phông chữ từ PDF bằng Aspose.PDF Java&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất phông chữ từ PDF bằng Aspose.PDF Java: Hướng dẫn toàn diện"
 "url": "/vi/java/text-operations/extract-fonts-aspose-pdf-java-guide/"
 "weight": 1
 ---

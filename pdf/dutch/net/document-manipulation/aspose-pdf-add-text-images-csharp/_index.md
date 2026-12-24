@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u met Aspose.PDF voor .NET programmatisch tekstfragmenten en afbeeldingen aan PDF-documenten kunt toevoegen met C#. Deze tutorial behandelt alle noodzakelijke stappen, van installatie tot implementatie."
-"title": "Aspose.PDF voor .NET&#58; tekst en afbeeldingen toevoegen aan PDF's met C# (zelfstudie)"
+"title": "Aspose.PDF voor .NET: tekst en afbeeldingen toevoegen aan PDF's met C# (zelfstudie)"
 "url": "/nl/net/document-manipulation/aspose-pdf-add-text-images-csharp/"
 "weight": 1
 ---

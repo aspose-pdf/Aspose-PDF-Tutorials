@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 將標準 PDF 文件轉換為強大的 PDF/X-4 格式。本指南涵蓋設定、實施和故障排除。"
-"title": "如何使用 Aspose.PDF for .NET&#58; 將 PDF 轉換為 PDF/X-4逐步指南"
+"title": "如何使用 Aspose.PDF for .NET: 將 PDF 轉換為 PDF/X-4逐步指南"
 "url": "/zh-hant/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u PDF-formulieren kunt bewerken en opslaan met Aspose.PDF voor Java. Deze handleiding behandelt het efficiënt laden, wijzigen van velden en opslaan van wijzigingen."
-"title": "Word een expert in het bewerken van PDF-formulieren met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "Word een expert in het bewerken van PDF-formulieren met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/forms-annotations/tutorial-mastering-pdf-form-editing-aspose-pdf-java/"
 "weight": 1
 ---

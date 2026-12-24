@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 建立和自訂互動式 PDF 表單。輕鬆增強功能和使用者體驗。"
-"title": "使用 Aspose.PDF for .NET&#58; 掌握動態 PDF 表單綜合指南"
+"title": "使用 Aspose.PDF for .NET: 掌握動態 PDF 表單綜合指南"
 "url": "/zh-hant/net/forms-annotations/aspose-pdf-net-dynamic-forms/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak bezproblemowo łączyć wiele plików PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, łączenie i obsługę uszkodzonych plików."
-"title": "Opanowanie łączenia plików PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Opanowanie łączenia plików PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/document-manipulation/mastering-pdf-concatenation-aspose-net-guide/"
 "weight": 1
 ---

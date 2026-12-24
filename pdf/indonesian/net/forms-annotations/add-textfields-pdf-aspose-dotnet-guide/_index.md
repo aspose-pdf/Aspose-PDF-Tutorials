@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Pelajari cara menambahkan bidang teks secara dinamis ke formulir PDF yang ada menggunakan Aspose.PDF untuk .NET, meningkatkan manajemen dokumen Anda dengan mudah dan tepat."
-"title": "Tambahkan TextFields ke Formulir PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Tambahkan TextFields ke Formulir PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/forms-annotations/add-textfields-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": ".NET için Aspose.PDF kullanarak XFDF verilerini sorunsuz bir şekilde PDF formlarına nasıl aktaracağınızı öğrenin. Bu kılavuz, kurulum, kod örnekleri ve pratik uygulamaları kapsar."
-"title": "Aspose.PDF .NET&#58;i Kullanarak XFDF Verilerini PDF'lere Nasıl Aktarabilirsiniz? Kapsamlı Bir Kılavuz"
+"title": "Aspose.PDF .NET:i Kullanarak XFDF Verilerini PDF'lere Nasıl Aktarabilirsiniz? Kapsamlı Bir Kılavuz"
 "url": "/tr/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/"
 "weight": 1
 ---

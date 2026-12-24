@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u professioneel ogende PDF-tabellen kunt maken en opmaken met Aspose.PDF voor Java. Deze handleiding behandelt de installatie, tabelopmaak en het opslaan van uw document."
-"title": "PDF-tabellen maken en stylen met Aspose.PDF voor Java&#58; een stapsgewijze handleiding"
+"title": "PDF-tabellen maken en stylen met Aspose.PDF voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/tables-lists/create-style-pdf-tables-aspose-pdf-java/"
 "weight": 1
 ---

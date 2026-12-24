@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u PDF-documenten kunt optimaliseren met Aspose.PDF .NET voor betere webprestaties en snellere laadtijden. Verbeter de gebruikersbetrokkenheid met gestroomlijnde PDF-bestanden."
-"title": "PDF's optimaliseren voor webprestaties met Aspose.PDF .NET&#58; een stapsgewijze handleiding"
+"title": "PDF's optimaliseren voor webprestaties met Aspose.PDF .NET: een stapsgewijze handleiding"
 "url": "/nl/net/performance-optimization/optimize-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

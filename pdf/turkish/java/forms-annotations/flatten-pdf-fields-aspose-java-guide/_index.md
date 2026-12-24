@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java ile bir PDF belgesindeki tüm alanları nasıl düzleştireceğinizi, bunları düzenlenemez ve güvenli hale getireceğinizi öğrenin. Java PDF işleme becerilerinizi geliştirmek için mükemmeldir."
-"title": "Java için Aspose.PDF Kullanarak PDF Alanlarını Düzleştirin&#58; Kapsamlı Bir Kılavuz"
+"title": "Java için Aspose.PDF Kullanarak PDF Alanlarını Düzleştirin: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/forms-annotations/flatten-pdf-fields-aspose-java-guide/"
 "weight": 1
 ---

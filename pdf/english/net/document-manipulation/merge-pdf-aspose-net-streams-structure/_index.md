@@ -1,5 +1,5 @@
 ---
-title: "How to Merge PDF Files Using Aspose.PDF for .NET&#58; Stream Concatenation and Logical Structure Preservation"
+title: "How to Merge PDF Files Using Aspose.PDF for .NET: Stream Concatenation and Logical Structure Preservation"
 description: "Learn how to concatenate PDF files using Aspose.PDF for .NET, preserving logical structure for accessibility. This guide covers stream concatenation, performance optimization, and practical applications."
 date: "2025-04-12"
 weight: 1

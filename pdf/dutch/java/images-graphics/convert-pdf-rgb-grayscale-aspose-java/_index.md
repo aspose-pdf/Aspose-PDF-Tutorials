@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u kleurrijke PDF-documenten naar grijstinten converteert met Aspose.PDF voor Java. Volg deze stapsgewijze handleiding om de bestandsgrootte te verkleinen en uw documenten te optimaliseren."
-"title": "Converteer PDF RGB naar grijswaarden met Aspose.PDF voor Java&#58; een stapsgewijze handleiding"
+"title": "Converteer PDF RGB naar grijswaarden met Aspose.PDF voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/images-graphics/convert-pdf-rgb-grayscale-aspose-java/"
 "weight": 1
 ---

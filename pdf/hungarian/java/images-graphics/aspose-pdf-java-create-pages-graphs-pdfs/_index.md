@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tanuld meg, hogyan hozhatsz létre dinamikus PDF oldalakat és hogyan ágyazhatsz be grafikonokat az Aspose.PDF for Java használatával. Ideális jelentéskészítéshez, adatvizualizációhoz és egyebekhez."
-"title": "Aspose.PDF Java-ban&#58; PDF oldalak és grafikonok programozott létrehozása"
+"title": "Aspose.PDF Java-ban: PDF oldalak és grafikonok programozott létrehozása"
 "url": "/hu/java/images-graphics/aspose-pdf-java-create-pages-graphs-pdfs/"
 "weight": 1
 ---

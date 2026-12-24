@@ -1,5 +1,5 @@
 ---
-title: "Add Child Bookmarks in PDFs with Aspose.PDF for .NET&#58; A Complete Guide"
+title: "Add Child Bookmarks in PDFs with Aspose.PDF for .NET: A Complete Guide"
 description: "Learn how to add child bookmarks in PDF documents using Aspose.PDF for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-04-10"
 weight: 1

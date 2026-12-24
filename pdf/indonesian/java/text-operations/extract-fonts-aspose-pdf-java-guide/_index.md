@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara mengekstrak font dari PDF secara efisien menggunakan Aspose.PDF untuk Java. Pastikan konsistensi font dan analisis desain dengan panduan langkah demi langkah ini."
-"title": "Ekstrak Font dari PDF Menggunakan Aspose.PDF Java&#58; Panduan Lengkap"
+"title": "Ekstrak Font dari PDF Menggunakan Aspose.PDF Java: Panduan Lengkap"
 "url": "/id/java/text-operations/extract-fonts-aspose-pdf-java-guide/"
 "weight": 1
 ---

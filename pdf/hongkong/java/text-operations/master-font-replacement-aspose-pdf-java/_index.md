@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 取代 PDF 文件中的字型。本指南涵蓋設定、實施和實際應用。"
-"title": "如何使用 Aspose.PDF for Java 取代 PDF 中的字型&#58;完整指南"
+"title": "如何使用 Aspose.PDF for Java 取代 PDF 中的字型:完整指南"
 "url": "/zh-hant/java/text-operations/master-font-replacement-aspose-pdf-java/"
 "weight": 1
 ---

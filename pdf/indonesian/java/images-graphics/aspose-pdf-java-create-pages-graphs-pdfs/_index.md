@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara membuat halaman PDF dinamis dan menyematkan grafik menggunakan Aspose.PDF untuk Java. Ideal untuk pembuatan laporan, visualisasi data, dan banyak lagi."
-"title": "Aspose.PDF Java&#58; Cara Membuat Halaman dan Grafik PDF Secara Terprogram"
+"title": "Aspose.PDF Java: Cara Membuat Halaman dan Grafik PDF Secara Terprogram"
 "url": "/id/java/images-graphics/aspose-pdf-java-create-pages-graphs-pdfs/"
 "weight": 1
 ---

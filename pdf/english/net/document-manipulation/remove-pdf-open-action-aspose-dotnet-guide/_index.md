@@ -1,5 +1,5 @@
 ---
-title: "How to Remove PDF Open Actions Using Aspose.PDF for .NET&#58; A Complete Guide"
+title: "How to Remove PDF Open Actions Using Aspose.PDF for .NET: A Complete Guide"
 description: "Learn how to eliminate unwanted open actions from PDF files using Aspose.PDF for .NET. This guide provides step-by-step instructions and best practices."
 date: "2025-04-11"
 weight: 1

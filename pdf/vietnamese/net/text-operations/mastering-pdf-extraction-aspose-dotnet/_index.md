@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Tìm hiểu cách trích xuất văn bản và hình ảnh hiệu quả từ PDF bằng Aspose.PDF cho .NET. Thực hiện theo hướng dẫn từng bước này để nâng cao quy trình xử lý tài liệu của bạn."
-"title": "Làm chủ các kỹ thuật trích xuất PDF với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ các kỹ thuật trích xuất PDF với Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/text-operations/mastering-pdf-extraction-aspose-dotnet/"
 "weight": 1
 ---

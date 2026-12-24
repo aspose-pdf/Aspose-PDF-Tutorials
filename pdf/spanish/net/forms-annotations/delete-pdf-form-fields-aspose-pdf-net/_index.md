@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a eliminar campos de formulario de un documento PDF con Aspose.PDF para .NET. Esta guía práctica abarca la configuración, la implementación y las mejores prácticas."
-"title": "Cómo eliminar campos de formulario PDF con Aspose.PDF en .NET&#58; guía paso a paso"
+"title": "Cómo eliminar campos de formulario PDF con Aspose.PDF en .NET: guía paso a paso"
 "url": "/es/net/forms-annotations/delete-pdf-form-fields-aspose-pdf-net/"
 "weight": 1
 ---

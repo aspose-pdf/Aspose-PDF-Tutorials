@@ -1,5 +1,5 @@
 ---
-title: "Extract Fonts from PDF Using Aspose.PDF Java&#58; A Comprehensive Guide"
+title: "Extract Fonts from PDF Using Aspose.PDF Java: A Comprehensive Guide"
 description: "Learn how to efficiently extract fonts from a PDF using Aspose.PDF for Java. Ensure font consistency and design analysis with this step-by-step guide."
 date: "2025-04-14"
 weight: 1

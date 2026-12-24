@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak usuwać obrazy z plików PDF za pomocą Aspose.PDF dla .NET. Ten kompleksowy przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Jak usunąć obrazy z pliku PDF za pomocą Aspose.PDF .NET&#58; Przewodnik krok po kroku"
+"title": "Jak usunąć obrazy z pliku PDF za pomocą Aspose.PDF .NET: Przewodnik krok po kroku"
 "url": "/pl/net/images-graphics/delete-images-aspose-pdf-net-guide/"
 "weight": 1
 ---

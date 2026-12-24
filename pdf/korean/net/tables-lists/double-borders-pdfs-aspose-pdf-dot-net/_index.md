@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 표에 이중 테두리를 적용하여 PDF 문서를 더욱 돋보이게 하는 방법을 알아보세요. 이 종합 가이드를 따라 가독성과 전문성을 향상시켜 보세요."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 표에 이중 테두리 구현하기&#58; 완벽한 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 표에 이중 테두리 구현하기: 완벽한 가이드"
 "url": "/ko/net/tables-lists/double-borders-pdfs-aspose-pdf-dot-net/"
 "weight": 1
 ---

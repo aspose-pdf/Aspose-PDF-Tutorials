@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 將標題（包括文字和圖像）無縫新增至 PDF 文件。非常適合增強文檔品牌。"
-"title": "如何使用 Aspose.PDF for .NET 為 PDF 新增頁首&#58;綜合指南"
+"title": "如何使用 Aspose.PDF for .NET 為 PDF 新增頁首:綜合指南"
 "url": "/zh-hant/net/document-manipulation/add-header-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Leer hoe u metadata zoals auteur, titel en trefwoorden efficiënt in PDF's kunt instellen met Aspose.PDF voor .NET. Vereenvoudig uw documentbeheerworkflow met deze uitgebreide handleiding."
-"title": "PDF-documentmetagegevens instellen met Aspose.PDF voor .NET&#58; een handleiding voor ontwikkelaars"
+"title": "PDF-documentmetagegevens instellen met Aspose.PDF voor .NET: een handleiding voor ontwikkelaars"
 "url": "/nl/net/metadata-document-info/set-pdf-metadata-aspose-pdf-dotnet/"
 "weight": 1
 ---

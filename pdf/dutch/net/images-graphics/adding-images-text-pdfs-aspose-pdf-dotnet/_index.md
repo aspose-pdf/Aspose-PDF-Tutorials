@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u afbeeldingen en tekst aan PDF's kunt toevoegen met Aspose.PDF voor .NET. Deze uitgebreide handleiding behandelt alles van installatie tot implementatie, perfect om uw vaardigheden in documentbewerking te verbeteren."
-"title": "Afbeeldingen en tekst toevoegen aan PDF's met Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Afbeeldingen en tekst toevoegen aan PDF's met Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/images-graphics/adding-images-text-pdfs-aspose-pdf-dotnet/"
 "weight": 1
 ---

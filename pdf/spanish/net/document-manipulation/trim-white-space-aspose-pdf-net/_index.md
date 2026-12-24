@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a recortar eficientemente los espacios en blanco de documentos PDF con Aspose.PDF para .NET. Esta guía abarca la configuración, las técnicas y los consejos de optimización."
-"title": "Cómo eliminar espacios en blanco de archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo eliminar espacios en blanco de archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/document-manipulation/trim-white-space-aspose-pdf-net/"
 "weight": 1
 ---

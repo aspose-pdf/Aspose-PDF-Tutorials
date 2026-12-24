@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a manipular archivos PDF eficientemente con Aspose.PDF para .NET. Desde la configuración hasta las funciones avanzadas, esta guía cubre todo lo necesario para la automatización de documentos."
-"title": "Dominando la manipulación de PDF&#58; Una guía completa para usar Aspose.PDF para .NET"
+"title": "Dominando la manipulación de PDF: Una guía completa para usar Aspose.PDF para .NET"
 "url": "/es/net/document-manipulation/aspose-pdf-net-manipulation-guide/"
 "weight": 1
 ---

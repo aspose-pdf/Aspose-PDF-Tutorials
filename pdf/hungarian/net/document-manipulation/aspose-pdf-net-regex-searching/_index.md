@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Ismerje meg, hogyan használható az Aspose.PDF for .NET PDF dokumentumok betöltésére, kezelésére és reguláris kifejezések keresésére. Automatizálja hatékonyan a dokumentumfeldolgozási feladatokat."
-"title": "PDF-manipuláció elsajátítása&#5; Aspose.PDF .NET reguláris kifejezések kereséséhez és dokumentumfeldolgozáshoz"
+"title": "PDF-manipuláció elsajátítása: Aspose.PDF .NET reguláris kifejezések kereséséhez és dokumentumfeldolgozáshoz"
 "url": "/hu/net/document-manipulation/aspose-pdf-net-regex-searching/"
 "weight": 1
 ---

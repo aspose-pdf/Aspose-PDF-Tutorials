@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u Aspose.PDF voor Java kunt gebruiken om het formaat van PDF-pagina's eenvoudig te automatiseren. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "PDF-pagina's verkleinen met Aspose.PDF Java&#58; een handleiding voor ontwikkelaars voor geautomatiseerd lay-outbeheer"
+"title": "PDF-pagina's verkleinen met Aspose.PDF Java: een handleiding voor ontwikkelaars voor geautomatiseerd lay-outbeheer"
 "url": "/nl/java/document-manipulation/resize-pdf-pages-aspose-pdf-java-guide/"
 "weight": 1
 ---

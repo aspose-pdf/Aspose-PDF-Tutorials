@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u PDF-formuliervelden kunt afvlakken met Aspose.PDF voor .NET. Zorg ervoor dat uw documenten niet te bewerken zijn met deze uitgebreide handleiding voor ontwikkelaars."
-"title": "PDF-formuliervelden afvlakken met Aspose.PDF voor .NET&#58; een handleiding voor ontwikkelaars"
+"title": "PDF-formuliervelden afvlakken met Aspose.PDF voor .NET: een handleiding voor ontwikkelaars"
 "url": "/nl/net/forms-annotations/flatten-pdf-form-fields-aspose-net/"
 "weight": 1
 ---

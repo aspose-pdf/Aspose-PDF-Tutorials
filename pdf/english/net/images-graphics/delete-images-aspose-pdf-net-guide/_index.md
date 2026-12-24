@@ -1,5 +1,5 @@
 ---
-title: "How to Delete Images from PDF Using Aspose.PDF .NET&#58; A Step-by-Step Guide"
+title: "How to Delete Images from PDF Using Aspose.PDF .NET: A Step-by-Step Guide"
 description: "Learn how to delete images from PDF files using Aspose.PDF for .NET. This comprehensive guide covers setup, implementation, and practical applications."
 date: "2025-04-12"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 驗證 PDF 檔案中的數位簽章。透過我們的逐步指南確保文件的完整性和真實性。"
-"title": "掌握 Aspose.PDF .NET&#58;如何驗證 PDF 檔案中的數位簽名"
+"title": "掌握 Aspose.PDF .NET:如何驗證 PDF 檔案中的數位簽名"
 "url": "/zh-hant/net/digital-signatures/aspose-pdf-net-verify-digital-signature/"
 "weight": 1
 ---

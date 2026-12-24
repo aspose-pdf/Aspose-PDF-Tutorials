@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come estrarre in modo efficiente il testo dai file PDF utilizzando Aspose.PDF per .NET con questo tutorial C# passo passo. Migliora i tuoi flussi di lavoro di elaborazione dei documenti oggi stesso."
-"title": "Estrarre testo da file PDF utilizzando Aspose.PDF per .NET&#58; una guida completa a C#"
+"title": "Estrarre testo da file PDF utilizzando Aspose.PDF per .NET: una guida completa a C#"
 "url": "/it/net/text-operations/aspose-pdf-net-text-extraction-csharp/"
 "weight": 1
 ---

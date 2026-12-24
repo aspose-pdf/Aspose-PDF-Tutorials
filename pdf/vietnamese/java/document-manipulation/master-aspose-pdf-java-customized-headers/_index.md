@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Học cách thêm và tùy chỉnh tiêu đề trong PDF bằng Aspose.PDF với Java. Hướng dẫn này bao gồm căn chỉnh, thay đổi tỷ lệ, xoay và nhiều hơn nữa để trình bày tài liệu chuyên nghiệp."
-"title": "Làm chủ Aspose.PDF Java để tùy chỉnh tiêu đề PDF&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ Aspose.PDF Java để tùy chỉnh tiêu đề PDF: Hướng dẫn toàn diện"
 "url": "/vi/java/document-manipulation/master-aspose-pdf-java-customized-headers/"
 "weight": 1
 ---

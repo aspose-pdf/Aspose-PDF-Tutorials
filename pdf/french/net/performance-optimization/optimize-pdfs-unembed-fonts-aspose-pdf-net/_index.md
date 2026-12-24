@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Découvrez comment désincorporer les polices de vos fichiers PDF avec Aspose.PDF pour .NET. Optimisez les performances de vos PDF, réduisez la taille de vos fichiers et améliorez les temps de chargement grâce à ce guide étape par étape."
-"title": "Désintégrer les polices dans les fichiers PDF à l'aide d'Aspose.PDF pour .NET &#58; réduire la taille des fichiers et améliorer les performances"
+"title": "Désintégrer les polices dans les fichiers PDF à l'aide d'Aspose.PDF pour .NET: réduire la taille des fichiers et améliorer les performances"
 "url": "/fr/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/"
 "weight": 1
 ---

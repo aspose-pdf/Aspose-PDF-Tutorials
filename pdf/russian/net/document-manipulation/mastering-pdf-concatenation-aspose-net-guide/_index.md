@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Узнайте, как легко объединить несколько файлов PDF с помощью Aspose.PDF для .NET. Это руководство охватывает настройку, объединение и обработку поврежденных файлов."
-"title": "Освоение конкатенации PDF с помощью Aspose.PDF для .NET&#58; Подробное руководство"
+"title": "Освоение конкатенации PDF с помощью Aspose.PDF для .NET: Подробное руководство"
 "url": "/ru/net/document-manipulation/mastering-pdf-concatenation-aspose-net-guide/"
 "weight": 1
 ---

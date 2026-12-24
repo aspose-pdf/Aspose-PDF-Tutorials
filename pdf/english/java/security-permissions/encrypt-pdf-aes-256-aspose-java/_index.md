@@ -1,5 +1,5 @@
 ---
-title: "How to Encrypt PDFs Using AES-256 with Aspose.PDF for Java&#58; A Step-by-Step Guide"
+title: "How to Encrypt PDFs Using AES-256 with Aspose.PDF for Java: A Step-by-Step Guide"
 description: "Learn how to secure your PDF documents using AES-256 encryption in Java with Aspose.PDF. Follow this comprehensive guide to enhance document security and protect sensitive information."
 date: "2025-04-14"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "How to Disable File Compression in Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "How to Disable File Compression in Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to disable file compression in PDFs using Aspose.PDF for .NET with this comprehensive guide. Enhance your document handling skills today."
 date: "2025-04-10"
 weight: 1

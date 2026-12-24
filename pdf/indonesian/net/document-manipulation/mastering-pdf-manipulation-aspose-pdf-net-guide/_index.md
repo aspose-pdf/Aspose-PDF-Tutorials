@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Pelajari cara membuat, memodifikasi, menggabungkan, dan mengekstrak data dari PDF secara efisien menggunakan Aspose.PDF for .NET. Tingkatkan alur kerja dokumen Anda dan tingkatkan produktivitas."
-"title": "Kuasai Manipulasi PDF dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Kuasai Manipulasi PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/document-manipulation/mastering-pdf-manipulation-aspose-pdf-net-guide/"
 "weight": 1
 ---

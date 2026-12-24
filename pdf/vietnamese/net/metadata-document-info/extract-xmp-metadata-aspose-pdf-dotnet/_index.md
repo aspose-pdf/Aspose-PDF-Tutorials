@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách trích xuất siêu dữ liệu XMP hiệu quả từ tài liệu PDF bằng Aspose.PDF cho .NET. Thực hiện theo hướng dẫn chi tiết này với hướng dẫn từng bước và các ứng dụng thực tế."
-"title": "Cách trích xuất siêu dữ liệu XMP từ PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách trích xuất siêu dữ liệu XMP từ PDF bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/metadata-document-info/extract-xmp-metadata-aspose-pdf-dotnet/"
 "weight": 1
 ---

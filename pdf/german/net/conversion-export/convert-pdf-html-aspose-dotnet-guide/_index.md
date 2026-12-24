@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Erfahren Sie, wie Sie PDF-Dateien mit Aspose.PDF für .NET mithilfe der Stream-Ausgabe in HTML konvertieren. Verbessern Sie Ihre Webintegration und Zugänglichkeit."
-"title": "Konvertieren Sie PDF in HTML mit Aspose.PDF für .NET&#58; Stream Output Guide"
+"title": "Konvertieren Sie PDF in HTML mit Aspose.PDF für .NET: Stream Output Guide"
 "url": "/de/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/"
 "weight": 1
 ---

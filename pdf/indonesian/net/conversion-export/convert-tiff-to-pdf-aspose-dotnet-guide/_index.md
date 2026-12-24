@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Pelajari cara mengonversi beberapa gambar TIFF menjadi satu dokumen PDF secara efisien menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan pengoptimalan kinerja."
-"title": "Cara Mengonversi Beberapa Gambar TIFF ke Satu PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengonversi Beberapa Gambar TIFF ke Satu PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/conversion-export/convert-tiff-to-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

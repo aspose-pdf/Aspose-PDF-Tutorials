@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Dowiedz się, jak wydajnie wyodrębniać tekst z określonych stron pliku PDF za pomocą Aspose.PDF .NET. Postępuj zgodnie z tym szczegółowym przewodnikiem, aby uzyskać wskazówki dotyczące konfiguracji, implementacji i optymalizacji."
-"title": "Wyodrębnij tekst z określonych stron w plikach PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik"
+"title": "Wyodrębnij tekst z określonych stron w plikach PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik"
 "url": "/pl/net/text-operations/extract-text-aspose-pdf-net-specific-pages/"
 "weight": 1
 ---

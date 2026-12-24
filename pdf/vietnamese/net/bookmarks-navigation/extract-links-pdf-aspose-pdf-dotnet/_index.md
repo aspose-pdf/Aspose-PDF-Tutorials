@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách trích xuất siêu liên kết hiệu quả từ tài liệu PDF bằng Aspose.PDF cho .NET với hướng dẫn chi tiết này. Khám phá các công cụ và bước cần thiết để triển khai liền mạch."
-"title": "Cách trích xuất siêu liên kết từ PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách trích xuất siêu liên kết từ PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/"
 "weight": 1
 ---

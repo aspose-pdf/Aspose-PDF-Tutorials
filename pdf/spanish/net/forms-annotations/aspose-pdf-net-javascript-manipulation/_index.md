@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a cargar, guardar y añadir JavaScript interactivo a archivos PDF con Aspose.PDF para .NET. Ideal para desarrolladores que buscan optimizar la funcionalidad de sus documentos."
-"title": "Mejore sus archivos PDF con JavaScript usando Aspose.PDF .NET&#58; una guía completa"
+"title": "Mejore sus archivos PDF con JavaScript usando Aspose.PDF .NET: una guía completa"
 "url": "/es/net/forms-annotations/aspose-pdf-net-javascript-manipulation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u PDF-lettertypen kunt optimaliseren met Aspose.PDF .NET en hoe u uw documenten kunt stroomlijnen door ongebruikte lettertypen te verwijderen en te vervangen door Arial Bold."
-"title": "Optimaliseer PDF-lettertypen met Aspose.PDF .NET&#58; een complete handleiding voor tekstbewerkingen"
+"title": "Optimaliseer PDF-lettertypen met Aspose.PDF .NET: een complete handleiding voor tekstbewerkingen"
 "url": "/nl/net/text-operations/optimize-pdf-fonts-aspose-pdf-net-guide/"
 "weight": 1
 ---

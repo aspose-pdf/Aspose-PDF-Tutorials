@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "了解如何使用 Aspose.PDF for .NET 將 PDF 表單中的資料有效率地匯出為 XFDF 格式。本指南涵蓋設定、逐步說明和實際應用。"
-"title": "使用 Aspose.PDF .NET&#58; 將 PDF 表單資料匯出為 XFDF完整指南"
+"title": "使用 Aspose.PDF .NET: 將 PDF 表單資料匯出為 XFDF完整指南"
 "url": "/zh-hant/net/forms-annotations/aspose-pdf-net-export-form-data-to-xfdf/"
 "weight": 1
 ---

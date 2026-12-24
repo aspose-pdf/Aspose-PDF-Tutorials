@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 設定和管理 PDF 權限，確保安全的文件共用。按照我們的逐步指南進行操作，以實現高效實施。"
-"title": "如何使用 Aspose.PDF for .NET&#58; 設定 PDF 權限綜合指南"
+"title": "如何使用 Aspose.PDF for .NET: 設定 PDF 權限綜合指南"
 "url": "/zh-hant/net/security-permissions/set-pdf-privileges-aspose-pdf-dotnet/"
 "weight": 1
 ---

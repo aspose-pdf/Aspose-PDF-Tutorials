@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách xóa hiệu quả mọi tệp đính kèm khỏi tệp PDF bằng Aspose.PDF .NET với hướng dẫn từng bước này, đảm bảo an toàn dữ liệu và quản lý tài liệu hợp lý."
-"title": "Cách xóa tất cả các tệp đính kèm khỏi PDF bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách xóa tất cả các tệp đính kèm khỏi PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/"
 "weight": 1
 ---

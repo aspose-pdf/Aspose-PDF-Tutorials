@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Découvrez comment ajouter facilement des tampons d'image, tels que des logos, à chaque page d'un PDF avec Aspose.PDF pour .NET. Améliorez vos documents avec une image de marque professionnelle."
-"title": "Ajouter des tampons d'image aux fichiers PDF à l'aide d'Aspose.PDF pour .NET &#58; un guide étape par étape"
+"title": "Ajouter des tampons d'image aux fichiers PDF à l'aide d'Aspose.PDF pour .NET: un guide étape par étape"
 "url": "/fr/net/images-graphics/add-image-stamp-to-pdf-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Naučte se ovládat manipulaci s PDF pomocí Aspose.PDF pro .NET. Tato příručka se zabývá načítáním dokumentů, vyhledáváním textu a používáním anotací, jako jsou přeškrtnuté texty."
-"title": "Průvodce manipulací s PDF pomocí Aspose.PDF .NET&#58; Načítání, vyhledávání a anotace"
+"title": "Průvodce manipulací s PDF pomocí Aspose.PDF .NET: Načítání, vyhledávání a anotace"
 "url": "/cs/net/document-manipulation/aspose-pdf-dotnet-mastering-pdfs-manipulation-guide/"
 "weight": 1
 ---

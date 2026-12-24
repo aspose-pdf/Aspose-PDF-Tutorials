@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak wyodrębnić obrazy osadzone w podpisach PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik zawiera instrukcje krok po kroku i praktyczne zastosowania."
-"title": "Wyodrębnij obrazy z podpisów PDF za pomocą Aspose.PDF .NET&#58; Kompleksowy przewodnik"
+"title": "Wyodrębnij obrazy z podpisów PDF za pomocą Aspose.PDF .NET: Kompleksowy przewodnik"
 "url": "/pl/net/images-graphics/extract-images-pdf-signatures-aspose-pdf-dotnet/"
 "weight": 1
 ---

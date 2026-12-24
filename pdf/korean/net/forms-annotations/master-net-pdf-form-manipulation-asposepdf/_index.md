@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 양식을 효율적으로 열고, 편집하고, 저장하는 방법을 알아보세요. 문서 처리를 간소화하는 개발자에게 안성맞춤입니다."
-"title": "Aspose.PDF를 사용한 .NET에서의 PDF 양식 조작 마스터하기&#58; 완벽한 가이드"
+"title": "Aspose.PDF를 사용한 .NET에서의 PDF 양식 조작 마스터하기: 완벽한 가이드"
 "url": "/ko/net/forms-annotations/master-net-pdf-form-manipulation-asposepdf/"
 "weight": 1
 ---

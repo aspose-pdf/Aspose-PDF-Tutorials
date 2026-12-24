@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET kullanarak özel stratejilerle PDF'leri HTML'ye nasıl dönüştüreceğinizi öğrenin. Yüksek doğruluğu koruyun, görselleri, yazı tiplerini ve CSS'yi etkili bir şekilde işleyin."
-"title": "Kapsamlı Kılavuz&#58; Özel Stratejilerle Aspose.PDF .NET Kullanarak PDF'yi HTML'ye Dönüştürme"
+"title": "Kapsamlı Kılavuz: Özel Stratejilerle Aspose.PDF .NET Kullanarak PDF'yi HTML'ye Dönüştürme"
 "url": "/tr/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/"
 "weight": 1
 ---

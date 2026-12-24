@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF 메타데이터를 쉽게 관리하는 방법을 알아보세요. 이 가이드에서는 작성자, 생성일, 키워드, 주제, 제목 등 문서 속성을 설정하고 가져오는 방법을 다룹니다."
-"title": "Java에서 PDF 메타데이터 관리&#58; Aspose를 사용한 포괄적인 가이드.PDF"
+"title": "Java에서 PDF 메타데이터 관리: Aspose를 사용한 포괄적인 가이드.PDF"
 "url": "/ko/java/metadata-document-info/master-pdf-metadata-management-java-aspose-pdf/"
 "weight": 1
 ---

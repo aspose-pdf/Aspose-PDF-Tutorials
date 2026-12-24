@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Узнайте, как эффективно извлекать и обрабатывать аннотации PDF с помощью Aspose.PDF для Java. Это руководство охватывает настройку, примеры кода и передовые практики."
-"title": "Как извлечь аннотации PDF с помощью Aspose.PDF для Java&#58; Полное руководство"
+"title": "Как извлечь аннотации PDF с помощью Aspose.PDF для Java: Полное руководство"
 "url": "/ru/java/forms-annotations/retrieve-pdf-annotations-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Узнайте, как проверить цифровые подписи в файлах PDF с помощью Aspose.PDF для .NET. Обеспечьте целостность и подлинность документа с помощью нашего пошагового руководства."
-"title": "Освоение Aspose.PDF .NET&#58; Как проверить цифровые подписи в PDF-файлах"
+"title": "Освоение Aspose.PDF .NET: Как проверить цифровые подписи в PDF-файлах"
 "url": "/ru/net/digital-signatures/aspose-pdf-net-verify-digital-signature/"
 "weight": 1
 ---

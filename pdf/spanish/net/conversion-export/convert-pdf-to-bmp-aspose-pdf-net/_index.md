@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a convertir páginas PDF en imágenes BMP de alta calidad utilizando Aspose.PDF para .NET con esta guía completa."
-"title": "Convertir PDF a BMP con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Convertir PDF a BMP con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/conversion-export/convert-pdf-to-bmp-aspose-pdf-net/"
 "weight": 1
 ---

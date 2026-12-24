@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 自動化和簡化 PDF 元資料管理。本指南涵蓋設定、實施和最佳實務。"
-"title": "使用 Aspose.PDF for .NET&#58; 管理 PDF 元資料全面的開發者指南"
+"title": "使用 Aspose.PDF for .NET: 管理 PDF 元資料全面的開發者指南"
 "url": "/zh-hant/net/metadata-document-info/manage-pdf-metadata-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

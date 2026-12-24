@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come estrarre le immagini incorporate nei campi firma PDF con Aspose.PDF per .NET. Segui questa guida completa per semplificare l'elaborazione dei documenti."
-"title": "Come estrarre immagini dai campi di firma PDF utilizzando Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Come estrarre immagini dai campi di firma PDF utilizzando Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a extraer y guardar páginas específicas de archivos PDF de forma eficiente con Aspose.PDF para .NET en sus aplicaciones de C#. Domine la manipulación de documentos con facilidad."
-"title": "Cómo extraer y guardar páginas PDF específicas con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo extraer y guardar páginas PDF específicas con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/document-manipulation/extract-save-pdf-pages-aspose-net/"
 "weight": 1
 ---

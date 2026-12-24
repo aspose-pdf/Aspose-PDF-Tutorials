@@ -1,5 +1,5 @@
 ---
-title: "How to Append PDFs Using Aspose.PDF in .NET&#58; A Comprehensive Guide"
+title: "How to Append PDFs Using Aspose.PDF in .NET: A Comprehensive Guide"
 description: "Learn how to efficiently append PDF files using Aspose.PDF for .NET with this detailed guide. Master document manipulation for streamlined workflows."
 date: "2025-04-12"
 weight: 1

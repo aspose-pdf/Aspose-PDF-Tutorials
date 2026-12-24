@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Узнайте, как преобразовать ваши XML-данные в стилизованные PDF-файлы с помощью Aspose.PDF и XSLT в .NET. Это руководство охватывает настройку, этапы преобразования и реальные приложения."
-"title": "Конвертируйте XML в PDF с помощью Aspose.PDF для .NET&#58; Пошаговое руководство"
+"title": "Конвертируйте XML в PDF с помощью Aspose.PDF для .NET: Пошаговое руководство"
 "url": "/ru/net/conversion-export/convert-xml-pdf-aspose-dotnet/"
 "weight": 1
 ---

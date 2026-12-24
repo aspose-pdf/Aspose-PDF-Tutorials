@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET kullanarak fareyle gezinme eylemleri ekleyerek etkileşimli PDF'ler oluşturmayı öğrenin. Raporlar, formlar ve kılavuzlar gibi belgelerde kullanıcı katılımını ve anlayışını geliştirin."
-"title": "Aspose.PDF .NET ile Etkileşimli PDF'ler Oluşturma&#58; Gelişmiş Etkileşim için Hover Eylemlerini Uygulama"
+"title": "Aspose.PDF .NET ile Etkileşimli PDF'ler Oluşturma: Gelişmiş Etkileşim için Hover Eylemlerini Uygulama"
 "url": "/tr/net/forms-annotations/interactive-pdfs-aspose-pdf-net-hover-actions/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a extraer imágenes de documentos PDF fácilmente con Aspose.PDF para .NET con esta completa guía para desarrolladores. Mejore su flujo de trabajo de procesamiento de documentos hoy mismo."
-"title": "Cómo extraer imágenes de archivos PDF con Aspose.PDF para .NET&#58; Guía para desarrolladores"
+"title": "Cómo extraer imágenes de archivos PDF con Aspose.PDF para .NET: Guía para desarrolladores"
 "url": "/es/net/images-graphics/extract-images-from-pdf-aspose-net-guide/"
 "weight": 1
 ---

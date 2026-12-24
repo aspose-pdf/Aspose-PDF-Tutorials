@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak spłaszczyć wszystkie pola w dokumencie PDF za pomocą Aspose.PDF dla Java, dzięki czemu staną się nieedytowalne i bezpieczne. Idealne do doskonalenia umiejętności obsługi plików PDF w Javie."
-"title": "Spłaszczanie pól PDF za pomocą Aspose.PDF dla Java&#58; Kompleksowy przewodnik"
+"title": "Spłaszczanie pól PDF za pomocą Aspose.PDF dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/forms-annotations/flatten-pdf-fields-aspose-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara menanamkan HTML ke dalam tabel dengan mudah menggunakan Aspose.PDF untuk .NET. Buat PDF dinamis berformat rich-text dengan mudah."
-"title": "Sematkan HTML dalam Tabel PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Sematkan HTML dalam Tabel PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/tables-lists/embed-html-in-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

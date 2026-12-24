@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách tạo và định dạng các đoạn văn bản xoay bằng Aspose.PDF cho Java. Nâng cao thiết kế PDF của bạn với hướng dẫn toàn diện này."
-"title": "Hướng dẫn Java Aspose.PDF&#58; Làm chủ văn bản xoay trong PDF để thiết kế tài liệu nâng cao"
+"title": "Hướng dẫn Java Aspose.PDF: Làm chủ văn bản xoay trong PDF để thiết kế tài liệu nâng cao"
 "url": "/vi/java/text-operations/aspose-pdf-java-rotated-text-guide/"
 "weight": 1
 ---

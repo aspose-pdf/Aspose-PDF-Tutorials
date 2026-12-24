@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách chuyển đổi liền mạch giữa chế độ dùng thử và chế độ cấp phép cho Aspose.PDF trong .NET bằng cách tải tệp cấp phép, đảm bảo chức năng ứng dụng hoạt động trơn tru."
-"title": "Tải Giấy phép Aspose.PDF từ Tệp trong .NET&#58; Hướng dẫn Toàn diện"
+"title": "Tải Giấy phép Aspose.PDF từ Tệp trong .NET: Hướng dẫn Toàn diện"
 "url": "/vi/net/getting-started/load-aspose-pdf-license-file-net/"
 "weight": 1
 ---

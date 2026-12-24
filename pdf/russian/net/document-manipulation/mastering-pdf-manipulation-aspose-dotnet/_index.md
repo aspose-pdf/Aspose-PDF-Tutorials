@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Узнайте, как освоить загрузку, навигацию и изменение PDF-документов с помощью мощной библиотеки Aspose.PDF .NET. Улучшите свои приложения сегодня!"
-"title": "Мастер манипуляций с PDF с помощью Aspose.PDF .NET&#58; Простая загрузка и изменение документов"
+"title": "Мастер манипуляций с PDF с помощью Aspose.PDF .NET: Простая загрузка и изменение документов"
 "url": "/ru/net/document-manipulation/mastering-pdf-manipulation-aspose-dotnet/"
 "weight": 1
 ---

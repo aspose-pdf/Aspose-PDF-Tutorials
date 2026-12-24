@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF에 이미지 스탬프를 추가하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 방법을 코드 예제와 함께 다룹니다."
-"title": "Aspose.PDF Java&#58; PDF에 이미지 스탬프 추가 - 문서 조작 가이드"
+"title": "Aspose.PDF Java: PDF에 이미지 스탬프 추가 - 문서 조작 가이드"
 "url": "/ko/java/document-manipulation/aspose-pdf-java-add-image-stamp-pdf/"
 "weight": 1
 ---

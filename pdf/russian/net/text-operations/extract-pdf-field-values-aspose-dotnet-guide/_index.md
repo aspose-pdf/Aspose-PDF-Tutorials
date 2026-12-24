@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Узнайте, как извлекать значения полей из PDF-файлов с помощью Aspose.PDF для .NET в C#. В этом руководстве рассматриваются установка, реализация и передовые практики."
-"title": "Извлечение значений полей PDF с помощью Aspose.PDF для .NET&#58; Пошаговое руководство"
+"title": "Извлечение значений полей PDF с помощью Aspose.PDF для .NET: Пошаговое руководство"
 "url": "/ru/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 將 HTML 無縫嵌入到表格中。輕鬆建立動態、富文本格式的 PDF。"
-"title": "使用 Aspose.PDF for .NET 在 PDF 表中嵌入 HTML&#58;完整指南"
+"title": "使用 Aspose.PDF for .NET 在 PDF 表中嵌入 HTML:完整指南"
 "url": "/zh-hant/net/tables-lists/embed-html-in-pdf-tables-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 C# 中的 Aspose.PDF for .NET 從 PDF 檔案中刪除不需要的操作。透過本詳細教學提升您的 PDF 操作技能。"
-"title": "使用 Aspose.PDF for .NET 從 PDF 中刪除操作&#58;綜合指南"
+"title": "使用 Aspose.PDF for .NET 從 PDF 中刪除操作:綜合指南"
 "url": "/zh-hant/net/forms-annotations/remove-actions-pdf-aspose-dotnet-csharp/"
 "weight": 1
 ---

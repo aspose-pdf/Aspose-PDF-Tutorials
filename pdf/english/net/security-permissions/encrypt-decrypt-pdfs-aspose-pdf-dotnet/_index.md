@@ -1,5 +1,5 @@
 ---
-title: "Encrypt and Decrypt PDFs Using Aspose.PDF for .NET&#58; Secure Your Documents Easily"
+title: "Encrypt and Decrypt PDFs Using Aspose.PDF for .NET: Secure Your Documents Easily"
 description: "Learn how to encrypt and decrypt PDF documents using Aspose.PDF for .NET. Enhance document security with RC4x128 encryption."
 date: "2025-04-11"
 weight: 1

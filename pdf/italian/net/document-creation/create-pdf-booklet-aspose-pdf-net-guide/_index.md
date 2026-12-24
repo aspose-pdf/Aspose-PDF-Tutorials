@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come automatizzare la creazione di opuscoli PDF utilizzando Aspose.PDF per .NET. Questa guida include suggerimenti per la configurazione, l'implementazione e l'ottimizzazione."
-"title": "Crea un opuscolo PDF con Aspose.PDF .NET&#58; guida passo passo semplificata"
+"title": "Crea un opuscolo PDF con Aspose.PDF .NET: guida passo passo semplificata"
 "url": "/it/net/document-creation/create-pdf-booklet-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách chuyển đổi tệp Markdown thành PDF bằng Aspose.PDF cho .NET. Thực hiện theo hướng dẫn từng bước này để tích hợp chuyển đổi tài liệu liền mạch vào ứng dụng của bạn."
-"title": "Chuyển đổi Markdown sang PDF trong .NET với Aspose.PDF&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi Markdown sang PDF trong .NET với Aspose.PDF: Hướng dẫn toàn diện"
 "url": "/vi/net/conversion-export/convert-markdown-pdf-aspose-net-tutorial/"
 "weight": 1
 ---

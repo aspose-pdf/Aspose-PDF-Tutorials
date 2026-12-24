@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách sao chép hiệu quả các trường trong PDF bằng Aspose.PDF trong C#. Hướng dẫn này bao gồm thiết lập, triển khai mã và ứng dụng thực tế."
-"title": "Sao chép các trường PDF bằng Aspose.PDF trong C#&#58; Hướng dẫn toàn diện"
+"title": "Sao chép các trường PDF bằng Aspose.PDF trong C#: Hướng dẫn toàn diện"
 "url": "/vi/net/document-manipulation/copy-pdf-fields-aspose-pdf-csharp/"
 "weight": 1
 ---

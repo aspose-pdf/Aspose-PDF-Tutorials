@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a actualizar las anotaciones de enlaces en archivos PDF con Aspose.PDF para .NET. Esta guía explica cómo modificar enlaces internos y externos para garantizar el correcto funcionamiento de sus documentos."
-"title": "Cómo actualizar anotaciones de enlaces PDF con Aspose.PDF para .NET&#58; guía paso a paso"
+"title": "Cómo actualizar anotaciones de enlaces PDF con Aspose.PDF para .NET: guía paso a paso"
 "url": "/es/net/forms-annotations/update-pdf-link-annotations-aspose-dotnet/"
 "weight": 1
 ---

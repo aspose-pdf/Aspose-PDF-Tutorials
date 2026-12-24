@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "学习使用 Aspose.PDF for .NET 掌握 PDF 操作。本指南涵盖加载文档、搜索文本以及应用删除线等注释。"
-"title": "使用 Aspose.PDF .NET 掌握 PDF 操作&#58;加载、搜索、注释指南"
+"title": "使用 Aspose.PDF .NET 掌握 PDF 操作:加载、搜索、注释指南"
 "url": "/zh/net/document-manipulation/aspose-pdf-dotnet-mastering-pdfs-manipulation-guide/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Comprehensive Guide&#58; PDF to HTML Conversion with Real-Time Progress Updates Using Aspose.PDF for .NET"
+title: "Comprehensive Guide: PDF to HTML Conversion with Real-Time Progress Updates Using Aspose.PDF for .NET"
 description: "Learn how to convert PDFs to interactive HTML formats using Aspose.PDF for .NET, featuring real-time progress updates. Ideal for digital marketers and e-learning platforms."
 date: "2025-04-10"
 weight: 1

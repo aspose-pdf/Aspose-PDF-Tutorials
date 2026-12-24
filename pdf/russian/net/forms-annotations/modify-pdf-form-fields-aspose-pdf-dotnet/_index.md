@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Узнайте, как программно изменять поля форм PDF с помощью Aspose.PDF для .NET, с подробными инструкциями и передовыми методами."
-"title": "Как изменить поля формы PDF с помощью Aspose.PDF для .NET&#58; Полное руководство"
+"title": "Как изменить поля формы PDF с помощью Aspose.PDF для .NET: Полное руководство"
 "url": "/ru/net/forms-annotations/modify-pdf-form-fields-aspose-pdf-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET kullanarak Java tabanlı PDF oluşturmayı otomatikleştirmeyi öğrenin ve boyutlara göre görüntü yönünü dinamik olarak ayarlayın."
-"title": ".NET Geliştiricileri için Aspose&#58; Dinamik Görüntü Yönlendirme Kılavuzu ile Java PDF Oluşturma"
+"title": ".NET Geliştiricileri için Aspose: Dinamik Görüntü Yönlendirme Kılavuzu ile Java PDF Oluşturma"
 "url": "/tr/net/document-creation/java-pdf-creation-aspose-dynamic-image-orientation-guide/"
 "weight": 1
 ---

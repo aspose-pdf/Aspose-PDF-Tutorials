@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak tworzyć interaktywne pliki PDF za pomocą Aspose.PDF dla .NET, dodając akcje najechania kursorem myszy. Zwiększ zaangażowanie użytkowników i zrozumienie dokumentów, takich jak raporty, formularze i instrukcje."
-"title": "Tworzenie interaktywnych plików PDF za pomocą Aspose.PDF .NET&#58; Implementacja akcji najechania kursorem w celu zwiększenia zaangażowania"
+"title": "Tworzenie interaktywnych plików PDF za pomocą Aspose.PDF .NET: Implementacja akcji najechania kursorem w celu zwiększenia zaangażowania"
 "url": "/pl/net/forms-annotations/interactive-pdfs-aspose-pdf-net-hover-actions/"
 "weight": 1
 ---

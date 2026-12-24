@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Узнайте, как эффективно управлять аннотациями PDF с помощью Aspose.PDF для Java. Это руководство охватывает открытие, циклическое прохождение и управление аннотациями PDF без проблем."
-"title": "Освоение обработки аннотаций PDF с помощью Aspose.PDF Java&#58; Полное руководство"
+"title": "Освоение обработки аннотаций PDF с помощью Aspose.PDF Java: Полное руководство"
 "url": "/ru/java/forms-annotations/mastering-pdf-annotation-aspose-java/"
 "weight": 1
 ---

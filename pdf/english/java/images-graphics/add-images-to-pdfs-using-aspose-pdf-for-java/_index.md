@@ -1,5 +1,5 @@
 ---
-title: "Mastering Image Integration in PDFs&#58; A Step-by-Step Guide Using Aspose.PDF for Java"
+title: "Mastering Image Integration in PDFs: A Step-by-Step Guide Using Aspose.PDF for Java"
 description: "Learn how to seamlessly add images to PDF documents using Aspose.PDF for Java. Enhance your digital content with this comprehensive guide."
 date: "2025-04-14"
 weight: 1

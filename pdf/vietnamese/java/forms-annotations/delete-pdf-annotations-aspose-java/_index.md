@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách xóa chú thích khỏi trang PDF hiệu quả bằng Aspose.PDF cho Java. Làm theo hướng dẫn từng bước này để dọn dẹp tài liệu của bạn một cách dễ dàng."
-"title": "Cách xóa chú thích PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách xóa chú thích PDF bằng Aspose.PDF cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/forms-annotations/delete-pdf-annotations-aspose-java/"
 "weight": 1
 ---

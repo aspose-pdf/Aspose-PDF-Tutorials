@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u afbeeldingen uit PDF-bestanden verwijdert met Aspose.PDF voor .NET. Deze uitgebreide handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Afbeeldingen uit een PDF verwijderen met Aspose.PDF .NET&#58; een stapsgewijze handleiding"
+"title": "Afbeeldingen uit een PDF verwijderen met Aspose.PDF .NET: een stapsgewijze handleiding"
 "url": "/nl/net/images-graphics/delete-images-aspose-pdf-net-guide/"
 "weight": 1
 ---

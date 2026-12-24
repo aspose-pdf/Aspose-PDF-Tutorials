@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET'in N-Up özelliğiyle birden fazla PDF dosyasını nasıl birleştireceğinizi öğrenin. Belge işlemenizi kolaylaştırmak için bu kapsamlı kılavuzu izleyin."
-"title": "Aspose.PDF for .NET Kullanarak N-Up PDF'leri Verimli Şekilde Oluşturun&#58; Adım Adım Kılavuz"
+"title": "Aspose.PDF for .NET Kullanarak N-Up PDF'leri Verimli Şekilde Oluşturun: Adım Adım Kılavuz"
 "url": "/tr/net/document-manipulation/create-n-up-pdfs-aspose-pdf-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF 和 C# 有效地將 XML 檔案轉換為專業的 PDF。請按照為 .NET 開發人員量身定制的分步指南進行操作。"
-"title": "使用 Aspose.PDF&#58; 在 C# 中將 XML 轉換為 PDF .NET 開發人員綜合指南"
+"title": "使用 Aspose.PDF: 在 C# 中將 XML 轉換為 PDF .NET 開發人員綜合指南"
 "url": "/zh-hant/net/conversion-export/convert-xml-to-pdf-csharp-aspose-pdf-guide/"
 "weight": 1
 ---

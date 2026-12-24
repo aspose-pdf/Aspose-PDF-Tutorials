@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Leer hoe u PDF-formuliervelden kunt toevoegen en extraheren met Aspose.PDF voor .NET. Deze handleiding biedt stapsgewijze instructies met codevoorbeelden, best practices en prestatietips."
-"title": "PDF-formuliervelden toevoegen en extraheren met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "PDF-formuliervelden toevoegen en extraheren met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/"
 "weight": 1
 ---

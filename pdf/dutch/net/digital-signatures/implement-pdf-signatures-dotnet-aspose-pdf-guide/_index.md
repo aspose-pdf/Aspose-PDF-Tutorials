@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Leer hoe u veilige digitale handtekeningen op PDF's implementeert met Aspose.PDF voor .NET, inclusief het onderdrukken van optionele velden."
-"title": "Hoe u digitale handtekeningen implementeert in .NET met Aspose.PDF&#58; een uitgebreide handleiding"
+"title": "Hoe u digitale handtekeningen implementeert in .NET met Aspose.PDF: een uitgebreide handleiding"
 "url": "/nl/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/"
 "weight": 1
 ---

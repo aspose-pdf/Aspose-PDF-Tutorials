@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aprenda a incorporar enlaces de aplicaciones en sus archivos PDF utilizando Aspose.PDF para .NET, mejorando la interacción del usuario y la usabilidad de los documentos."
-"title": "Incrustar enlaces de aplicaciones en archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Incrustar enlaces de aplicaciones en archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/bookmarks-navigation/embed-application-links-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Apprenez à utiliser Aspose.PDF .NET pour un balisage accessible dans les PDF. Définissez facilement les titres, les langues et les structures logiques."
-"title": "Aspose.PDF .NET &#58; Amélioration de l'accessibilité des PDF grâce au balisage"
+"title": "Aspose.PDF .NET: Amélioration de l'accessibilité des PDF grâce au balisage"
 "url": "/fr/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/"
 "weight": 1
 ---

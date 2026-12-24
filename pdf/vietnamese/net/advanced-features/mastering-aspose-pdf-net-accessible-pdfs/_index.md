@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách sử dụng Aspose.PDF cho .NET để xác thực và xử lý các tài liệu PDF có thể truy cập theo tiêu chuẩn PDF/UA-1. Nâng cao khả năng sử dụng tài liệu kỹ thuật số với hướng dẫn toàn diện này."
-"title": "Master Aspose.PDF .NET cho PDF có thể truy cập được&#58; Xác thực & Xử lý Tài liệu PDF/UA-1"
+"title": "Master Aspose.PDF .NET cho PDF có thể truy cập được: Xác thực & Xử lý Tài liệu PDF/UA-1"
 "url": "/vi/net/advanced-features/mastering-aspose-pdf-net-accessible-pdfs/"
 "weight": 1
 ---

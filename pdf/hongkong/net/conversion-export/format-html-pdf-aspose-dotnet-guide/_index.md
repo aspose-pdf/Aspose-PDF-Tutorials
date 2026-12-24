@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "透過本綜合指南了解如何使用 Aspose.PDF for .NET 輕鬆格式化 PDF 中的 HTML 內容。非常適合尋求簡化轉換過程的開發人員。"
-"title": "使用 Aspose.PDF for .NET&#58; 將 HTML 格式化為 PDF逐步指南"
+"title": "使用 Aspose.PDF for .NET: 將 HTML 格式化為 PDF逐步指南"
 "url": "/zh-hant/net/conversion-export/format-html-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

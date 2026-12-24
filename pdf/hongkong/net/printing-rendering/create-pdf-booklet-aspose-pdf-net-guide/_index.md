@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "了解如何使用 Aspose.PDF for .NET 建立專業的 PDF 小冊子。請按照我們的逐步指南來簡化文件處理並增強您的簡報。"
-"title": "如何使用 Aspose.PDF for .NET&#58; 建立 PDF 小冊子逐步指南"
+"title": "如何使用 Aspose.PDF for .NET: 建立 PDF 小冊子逐步指南"
 "url": "/zh-hant/net/printing-rendering/create-pdf-booklet-aspose-pdf-net-guide/"
 "weight": 1
 ---

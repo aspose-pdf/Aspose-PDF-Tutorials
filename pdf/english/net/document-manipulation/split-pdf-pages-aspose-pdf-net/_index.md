@@ -1,5 +1,5 @@
 ---
-title: "How to Split PDF Pages Using Aspose.PDF for .NET&#58; A Comprehensive Guide"
+title: "How to Split PDF Pages Using Aspose.PDF for .NET: A Comprehensive Guide"
 description: "Learn how to split specific pages from a PDF into separate files using Aspose.PDF for .NET. This guide covers stream handling and setup."
 date: "2025-04-12"
 weight: 1

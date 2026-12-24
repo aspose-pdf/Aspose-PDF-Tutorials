@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Bemästra PDF-manipulation i Java med Aspose.PDF. Lär dig hur du öppnar, laddar och får åtkomst till formulärfält i PDF-filer effektivt."
-"title": "Java PDF-manipulation med Aspose.PDF&#58; En omfattande guide till dokumentbehandling"
+"title": "Java PDF-manipulation med Aspose.PDF: En omfattande guide till dokumentbehandling"
 "url": "/sv/java/document-manipulation/java-pdf-manipulation-aspose-pdf-guide/"
 "weight": 1
 ---

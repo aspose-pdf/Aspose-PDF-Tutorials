@@ -1,5 +1,5 @@
 ---
-title: "How to Extract PDF Page Properties Using Aspose.PDF .NET&#58; A Step-by-Step Guide"
+title: "How to Extract PDF Page Properties Using Aspose.PDF .NET: A Step-by-Step Guide"
 description: "Learn how to extract page properties like dimensions and box measurements from PDFs using Aspose.PDF for .NET. Enhance your document processing workflows with this comprehensive guide."
 date: "2025-04-11"
 weight: 1

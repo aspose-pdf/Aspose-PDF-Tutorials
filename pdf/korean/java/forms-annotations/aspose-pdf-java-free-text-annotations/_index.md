@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF 문서에 자유 텍스트 주석을 추가하는 방법을 알아보세요. 이 가이드에서는 설정, 코드 예제, 그리고 실제 활용 사례를 다룹니다."
-"title": "Aspose.PDF for Java를 사용하여 PDF에 자유 텍스트 주석을 추가하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.PDF for Java를 사용하여 PDF에 자유 텍스트 주석을 추가하는 방법: 포괄적인 가이드"
 "url": "/ko/java/forms-annotations/aspose-pdf-java-free-text-annotations/"
 "weight": 1
 ---

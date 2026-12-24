@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Scopri come spostare e riposizionare i campi dei moduli PDF senza sforzo con Aspose.PDF per .NET. Questa guida include istruzioni dettagliate per la configurazione e suggerimenti per la risoluzione dei problemi."
-"title": "Spostare i campi del modulo PDF in .NET utilizzando Aspose.PDF&#58; una guida passo passo"
+"title": "Spostare i campi del modulo PDF in .NET utilizzando Aspose.PDF: una guida passo passo"
 "url": "/it/net/document-manipulation/move-pdf-fields-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

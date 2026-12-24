@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Tìm hiểu cách trích xuất hình ảnh dễ dàng từ tài liệu PDF bằng Aspose.PDF cho .NET với hướng dẫn dành cho nhà phát triển toàn diện này. Nâng cao quy trình xử lý tài liệu của bạn ngay hôm nay."
-"title": "Cách trích xuất hình ảnh từ PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Cách trích xuất hình ảnh từ PDF bằng Aspose.PDF cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/images-graphics/extract-images-from-pdf-aspose-net-guide/"
 "weight": 1
 ---

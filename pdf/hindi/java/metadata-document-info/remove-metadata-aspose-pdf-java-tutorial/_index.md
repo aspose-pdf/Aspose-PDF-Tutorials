@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
-"description": "Java के लिए Aspose.PDF का उपयोग करके PDF फ़ाइलों से 'pdfaid&#58;part' और 'dc&#58;format' जैसी विशिष्ट मेटाडेटा प्रविष्टियों को हटाने का तरीका जानें। कुशल PDF प्रबंधन के लिए इस चरण-दर-चरण मार्गदर्शिका का पालन करें।"
-"title": "Java के लिए Aspose.PDF का उपयोग करके PDF से विशिष्ट मेटाडेटा कैसे निकालें&#58; एक व्यापक गाइड"
+"description": "Java के लिए Aspose.PDF का उपयोग करके PDF फ़ाइलों से 'pdfaid:part' और 'dc:format' जैसी विशिष्ट मेटाडेटा प्रविष्टियों को हटाने का तरीका जानें। कुशल PDF प्रबंधन के लिए इस चरण-दर-चरण मार्गदर्शिका का पालन करें।"
+"title": "Java के लिए Aspose.PDF का उपयोग करके PDF से विशिष्ट मेटाडेटा कैसे निकालें: एक व्यापक गाइड"
 "url": "/hi/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/"
 "weight": 1
 ---

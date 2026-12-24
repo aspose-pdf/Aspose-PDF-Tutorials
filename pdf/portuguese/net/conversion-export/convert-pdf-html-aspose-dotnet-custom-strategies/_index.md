@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a converter PDFs para HTML com estratégias personalizadas usando o Aspose.PDF para .NET. Mantenha alta fidelidade e gerencie imagens, fontes e CSS de forma eficaz."
-"title": "Guia completo&#58; converter PDF em HTML usando Aspose.PDF .NET com estratégias personalizadas"
+"title": "Guia completo: converter PDF em HTML usando Aspose.PDF .NET com estratégias personalizadas"
 "url": "/pt/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/"
 "weight": 1
 ---

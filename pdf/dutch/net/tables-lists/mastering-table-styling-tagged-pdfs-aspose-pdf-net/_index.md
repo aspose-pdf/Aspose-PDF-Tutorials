@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u tabellen in getagde PDF's kunt stylen met Aspose.PDF voor .NET. Verbeter de toegankelijkheid en esthetiek en zorg ervoor dat u voldoet aan de PDF/UA-standaarden."
-"title": "Het beheersen van tabelstyling in gelabelde PDF's met Aspose.PDF voor .NET&#58; een uitgebreide handleiding"
+"title": "Het beheersen van tabelstyling in gelabelde PDF's met Aspose.PDF voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/tables-lists/mastering-table-styling-tagged-pdfs-aspose-pdf-net/"
 "weight": 1
 ---

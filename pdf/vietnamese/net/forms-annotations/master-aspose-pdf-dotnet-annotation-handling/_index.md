@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Làm chủ việc xử lý chú thích PDF bằng Aspose.PDF cho .NET. Học cách tải, truy cập và thao tác chú thích PDF hiệu quả."
-"title": "Xử lý chú thích PDF hiệu quả với Aspose.PDF .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Xử lý chú thích PDF hiệu quả với Aspose.PDF .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/forms-annotations/master-aspose-pdf-dotnet-annotation-handling/"
 "weight": 1
 ---

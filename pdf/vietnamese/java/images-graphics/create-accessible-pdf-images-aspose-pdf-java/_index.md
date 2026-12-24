@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách tạo tài liệu PDF có thể truy cập, được gắn thẻ với hình ảnh trong Java bằng Aspose.PDF. Tăng cường khả năng truy cập và đảm bảo nội dung của bạn bao gồm."
-"title": "Tạo PDF có thể truy cập được với hình ảnh bằng Aspose.PDF cho Java&#58; Hướng dẫn đầy đủ về cách tạo PDF có gắn thẻ"
+"title": "Tạo PDF có thể truy cập được với hình ảnh bằng Aspose.PDF cho Java: Hướng dẫn đầy đủ về cách tạo PDF có gắn thẻ"
 "url": "/vi/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách trích xuất văn bản hiệu quả từ các trang riêng lẻ của PDF bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Trích xuất văn bản từ các trang PDF bằng Aspose.PDF Java&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất văn bản từ các trang PDF bằng Aspose.PDF Java: Hướng dẫn toàn diện"
 "url": "/vi/java/text-operations/aspose-pdf-java-extract-text-from-pages/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Dowiedz się, jak dodawać stopki tekstowe do każdej strony dokumentów PDF za pomocą Aspose.PDF dla .NET dzięki naszemu przewodnikowi krok po kroku. Usprawnij przetwarzanie dokumentów w wydajny sposób."
-"title": "Jak dodać tekstowy stempel stopki do plików PDF za pomocą Aspose.PDF dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak dodać tekstowy stempel stopki do plików PDF za pomocą Aspose.PDF dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/"
 "weight": 1
 ---

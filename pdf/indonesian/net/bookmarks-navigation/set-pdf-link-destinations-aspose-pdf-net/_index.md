@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara memperbarui tautan PDF secara dinamis menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan pemecahan masalah untuk memodifikasi hyperlink dalam C#."
-"title": "Tetapkan Tujuan Tautan PDF dengan Aspose.PDF untuk .NET&#58; Panduan Lengkap untuk Memperbarui Hyperlink dalam PDF"
+"title": "Tetapkan Tujuan Tautan PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap untuk Memperbarui Hyperlink dalam PDF"
 "url": "/id/net/bookmarks-navigation/set-pdf-link-destinations-aspose-pdf-net/"
 "weight": 1
 ---

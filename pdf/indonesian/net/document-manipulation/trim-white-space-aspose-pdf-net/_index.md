@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara memangkas spasi kosong dari dokumen PDF secara efisien menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, teknik, dan kiat pengoptimalan."
-"title": "Cara Memotong Ruang Putih dari PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Memotong Ruang Putih dari PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap"
 "url": "/id/net/document-manipulation/trim-white-space-aspose-pdf-net/"
 "weight": 1
 ---

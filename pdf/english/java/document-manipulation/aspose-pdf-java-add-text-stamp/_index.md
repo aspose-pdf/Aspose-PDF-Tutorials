@@ -1,5 +1,5 @@
 ---
-title: "How to Add a Text Stamp to PDF Using Aspose.PDF for Java&#58; A Comprehensive Guide"
+title: "How to Add a Text Stamp to PDF Using Aspose.PDF for Java: A Comprehensive Guide"
 description: "Learn how to add text stamps to PDFs using Aspose.PDF for Java. This guide covers step-by-step implementation, from setup to application across all pages."
 date: "2025-04-14"
 weight: 1

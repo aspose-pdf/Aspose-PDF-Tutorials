@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách định dạng nội dung HTML dễ dàng trong PDF bằng Aspose.PDF cho .NET với hướng dẫn toàn diện này. Hoàn hảo cho các nhà phát triển đang tìm kiếm quy trình chuyển đổi hợp lý."
-"title": "Định dạng HTML sang PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước"
+"title": "Định dạng HTML sang PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/conversion-export/format-html-pdf-aspose-dotnet-guide/"
 "weight": 1
 ---

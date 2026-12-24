@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 로컬 하이퍼링크를 추가하여 PDF 문서를 개선하는 방법을 알아보세요. 이 단계별 가이드는 설정부터 구현, 탐색 및 상호 작용 개선까지 모든 것을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF에 로컬 하이퍼링크 추가하기&#58; 종합 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF에 로컬 하이퍼링크 추가하기: 종합 가이드"
 "url": "/ko/net/bookmarks-navigation/add-local-hyperlinks-pdf-aspose-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Научитесь эффективно работать с PDF-файлами с помощью Aspose.PDF для Java. В этом руководстве описывается, как открывать, изменять и сохранять PDF-файлы без особых усилий."
-"title": "Мастер обработки PDF-файлов в Java с помощью Aspose.PDF&#58; Подробное руководство"
+"title": "Мастер обработки PDF-файлов в Java с помощью Aspose.PDF: Подробное руководство"
 "url": "/ru/java/document-manipulation/java-aspose-pdf-manipulation-guide/"
 "weight": 1
 ---

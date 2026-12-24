@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come convertire in modo efficiente i fogli di lavoro Excel in tabelle PDF utilizzando Aspose.PDF per .NET. Questa guida fornisce istruzioni dettagliate e suggerimenti essenziali."
-"title": "Convertire tabelle Excel in PDF con Aspose.PDF per .NET&#58; una guida passo passo"
+"title": "Convertire tabelle Excel in PDF con Aspose.PDF per .NET: una guida passo passo"
 "url": "/it/net/conversion-export/convert-excel-to-pdf-aspose-dotnet/"
 "weight": 1
 ---

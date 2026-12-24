@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách tạo tài liệu PDF chuyên nghiệp với bố cục chính xác bằng Aspose.PDF cho .NET. Khám phá thiết lập trang, hộp nổi và tiêu đề được đánh số."
-"title": "Tạo PDF chuyên nghiệp bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tạo PDF chuyên nghiệp bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/document-creation/create-professional-pdf-aspose-dotnet/"
 "weight": 1
 ---

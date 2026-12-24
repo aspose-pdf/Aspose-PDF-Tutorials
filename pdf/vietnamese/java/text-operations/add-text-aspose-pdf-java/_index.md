@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách thêm văn bản có định dạng vào PDF bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Thêm văn bản vào PDF bằng Aspose.PDF cho Java&#58; Hướng dẫn từng bước"
+"title": "Thêm văn bản vào PDF bằng Aspose.PDF cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/text-operations/add-text-aspose-pdf-java/"
 "weight": 1
 ---

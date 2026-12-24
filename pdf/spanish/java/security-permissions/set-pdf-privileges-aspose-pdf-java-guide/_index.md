@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Aprenda a configurar privilegios para documentos PDF con Aspose.PDF para Java. Esta guía explica cómo configurar permisos, cifrar archivos y las prácticas recomendadas para compartir documentos de forma segura."
-"title": "Cómo configurar privilegios de PDF con Aspose.PDF Java&#58; una guía segura para la gestión de documentos"
+"title": "Cómo configurar privilegios de PDF con Aspose.PDF Java: una guía segura para la gestión de documentos"
 "url": "/es/java/security-permissions/set-pdf-privileges-aspose-pdf-java-guide/"
 "weight": 1
 ---

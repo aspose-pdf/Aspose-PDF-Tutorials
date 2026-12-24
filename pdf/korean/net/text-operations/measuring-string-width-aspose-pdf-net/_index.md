@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aspose.PDF for .NET을 사용하여 Font 및 TextState 객체를 사용하여 문자열 너비를 정확하게 측정하는 방법을 알아보세요. 이 가이드에서는 자세한 구현 단계, 실제 적용 사례, 그리고 성능 향상 팁을 다룹니다."
-"title": "Aspose.PDF for .NET에서 문자열 너비를 측정하는 방법&#58; 글꼴 및 TextState 사용 가이드"
+"title": "Aspose.PDF for .NET에서 문자열 너비를 측정하는 방법: 글꼴 및 TextState 사용 가이드"
 "url": "/ko/net/text-operations/measuring-string-width-aspose-pdf-net/"
 "weight": 1
 ---

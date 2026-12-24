@@ -1,5 +1,5 @@
 ---
-title: "Extract Text from PDFs Using Aspose.PDF Java&#58; A Comprehensive Guide for Developers"
+title: "Extract Text from PDFs Using Aspose.PDF Java: A Comprehensive Guide for Developers"
 description: "Learn how to efficiently extract text from PDF documents using Aspose.PDF for Java. This guide covers setup, code examples, and best practices."
 date: "2025-04-14"
 weight: 1

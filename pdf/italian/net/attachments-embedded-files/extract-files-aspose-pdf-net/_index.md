@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come estrarre in modo efficiente i file incorporati da un portfolio PDF utilizzando Aspose.PDF per .NET, semplificando il flusso di lavoro e risparmiando tempo."
-"title": "Estrarre file da un portfolio PDF utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Estrarre file da un portfolio PDF utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/attachments-embedded-files/extract-files-aspose-pdf-net/"
 "weight": 1
 ---

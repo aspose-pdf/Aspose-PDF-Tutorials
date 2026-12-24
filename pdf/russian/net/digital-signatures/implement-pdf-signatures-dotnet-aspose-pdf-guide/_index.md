@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Узнайте, как реализовать защищенные цифровые подписи в PDF-файлах с помощью Aspose.PDF для .NET, включая подавление необязательных полей."
-"title": "Как реализовать цифровые подписи в .NET с помощью Aspose.PDF&#58; Подробное руководство"
+"title": "Как реализовать цифровые подписи в .NET с помощью Aspose.PDF: Подробное руководство"
 "url": "/ru/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/"
 "weight": 1
 ---

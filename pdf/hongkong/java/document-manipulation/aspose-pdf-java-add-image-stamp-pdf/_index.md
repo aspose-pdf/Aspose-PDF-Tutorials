@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 為您的 PDF 新增影像印章。本指南涵蓋設定、實施和實際應用以及程式碼範例。"
-"title": "Aspose.PDF Java&#58;為 PDF 新增影像印章 - 文件操作指南"
+"title": "Aspose.PDF Java:為 PDF 新增影像印章 - 文件操作指南"
 "url": "/zh-hant/java/document-manipulation/aspose-pdf-java-add-image-stamp-pdf/"
 "weight": 1
 ---

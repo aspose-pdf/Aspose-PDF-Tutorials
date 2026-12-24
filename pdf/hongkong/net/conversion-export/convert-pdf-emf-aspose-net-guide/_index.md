@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "了解如何使用 Aspose.PDF for .NET 將 PDF 頁面轉換為 EMF 格式。本指南涵蓋設定、逐步說明和最佳實踐。"
-"title": "使用 Aspose.PDF for .NET&#58; 將 PDF 轉換為 EMF完整指南"
+"title": "使用 Aspose.PDF for .NET: 將 PDF 轉換為 EMF完整指南"
 "url": "/zh-hant/net/conversion-export/convert-pdf-emf-aspose-net-guide/"
 "weight": 1
 ---

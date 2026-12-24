@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara mengoptimalkan file PDF menggunakan Aspose.PDF untuk Java. Hapus objek yang tidak diperlukan dan kompres gambar untuk meningkatkan kinerja."
-"title": "Tutorial Java Aspose.PDF&#58; Mengoptimalkan PDF dengan Menghapus Objek & Mengompresi Gambar"
+"title": "Tutorial Java Aspose.PDF: Mengoptimalkan PDF dengan Menghapus Objek & Mengompresi Gambar"
 "url": "/id/java/performance-optimization/optimize-pdfs-aspose-pdf-java-remove-compress-images/"
 "weight": 1
 ---

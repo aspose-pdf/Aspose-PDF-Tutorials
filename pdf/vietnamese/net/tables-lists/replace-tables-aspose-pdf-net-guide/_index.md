@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách thay thế bảng trong tài liệu PDF bằng Aspose.PDF cho .NET với hướng dẫn từng bước này. Đơn giản hóa các tác vụ chỉnh sửa tài liệu của bạn một cách hiệu quả."
-"title": "Thay thế các bảng trong PDF bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện"
+"title": "Thay thế các bảng trong PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/tables-lists/replace-tables-aspose-pdf-net-guide/"
 "weight": 1
 ---

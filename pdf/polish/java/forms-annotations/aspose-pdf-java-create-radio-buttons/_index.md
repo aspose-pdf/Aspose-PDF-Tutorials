@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Dowiedz się, jak tworzyć dynamiczne formularze PDF za pomocą Aspose.PDF dla Java. Ten przewodnik obejmuje dodawanie i stylizowanie przycisków radiowych, dzięki czemu Twoje dokumenty będą interaktywne."
-"title": "Tworzenie plików PDF za pomocą Aspose.PDF dla Java&#58; Dodawanie i stylizowanie przycisków radiowych w formularzach"
+"title": "Tworzenie plików PDF za pomocą Aspose.PDF dla Java: Dodawanie i stylizowanie przycisków radiowych w formularzach"
 "url": "/pl/java/forms-annotations/aspose-pdf-java-create-radio-buttons/"
 "weight": 1
 ---

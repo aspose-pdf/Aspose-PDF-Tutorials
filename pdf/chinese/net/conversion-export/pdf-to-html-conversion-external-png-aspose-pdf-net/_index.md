@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "学习如何使用 Aspose.PDF for .NET 将 PDF 文档转换为包含外部 PNG 图像的 HTML 文档。本指南可确保布局保留并优化 Web 性能。"
-"title": "使用 Aspose.PDF .NET 将 PDF 转换为 HTML &#58; 将图像保存为外部 PNG"
+"title": "使用 Aspose.PDF .NET 将 PDF 转换为 HTML: 将图像保存为外部 PNG"
 "url": "/zh/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Scopri come convertire i moduli XFA dinamici in AcroForms standard utilizzando Aspose.PDF per .NET. Questa guida dettagliata illustra la configurazione, il processo di conversione e i suggerimenti per la risoluzione dei problemi."
-"title": "Convertire i moduli XFA in AcroForms utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Convertire i moduli XFA in AcroForms utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/forms-annotations/convert-xfa-to-acroforms-aspose-pdf-net/"
 "weight": 1
 ---

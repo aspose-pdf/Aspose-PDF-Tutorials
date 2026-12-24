@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Học cách quản lý siêu dữ liệu PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm cách thêm, sửa đổi và xóa siêu dữ liệu XMP một cách hiệu quả."
-"title": "Làm chủ thao tác siêu dữ liệu XMP với Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ thao tác siêu dữ liệu XMP với Aspose.PDF cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/metadata-document-info/master-xmp-metadata-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

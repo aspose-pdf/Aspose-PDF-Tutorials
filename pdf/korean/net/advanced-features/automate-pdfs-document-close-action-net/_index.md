@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Aspose.PDF for .NET을 사용하여 대화형 문서 닫기 동작을 추가하여 PDF 워크플로를 자동화하는 방법을 알아보세요. 사용자 참여를 높이고 프로세스를 간소화하세요."
-"title": ".NET에서 PDF 자동화&#58; Aspose.PDF로 문서 닫기 동작 구현"
+"title": ".NET에서 PDF 자동화: Aspose.PDF로 문서 닫기 동작 구현"
 "url": "/ko/net/advanced-features/automate-pdfs-document-close-action-net/"
 "weight": 1
 ---

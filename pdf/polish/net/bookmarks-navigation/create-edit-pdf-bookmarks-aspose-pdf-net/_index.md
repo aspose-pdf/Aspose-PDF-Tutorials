@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Dowiedz się, jak tworzyć i zarządzać zakładkami w plikach PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurowanie biblioteki, tworzenie zakładek nadrzędnych i podrzędnych oraz edycję istniejących."
-"title": "Tworzenie i edycja zakładek PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Tworzenie i edycja zakładek PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/bookmarks-navigation/create-edit-pdf-bookmarks-aspose-pdf-net/"
 "weight": 1
 ---

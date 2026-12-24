@@ -1,5 +1,5 @@
 ---
-title: "How to Replace Images in PDFs Using Aspose.PDF for .NET&#58; A Complete Guide"
+title: "How to Replace Images in PDFs Using Aspose.PDF for .NET: A Complete Guide"
 description: "Learn how to efficiently replace images in PDF documents using Aspose.PDF for .NET. This comprehensive guide covers setup, implementation, and practical applications."
 date: "2025-04-12"
 weight: 1

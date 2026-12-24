@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a eliminar marcadores de sus archivos PDF de forma eficiente con Aspose.PDF para .NET. Esta guía paso a paso abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Eliminar marcadores PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Eliminar marcadores PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/bookmarks-navigation/delete-pdf-bookmarks-aspose-pdf-net/"
 "weight": 1
 ---

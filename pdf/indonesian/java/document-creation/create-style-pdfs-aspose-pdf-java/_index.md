@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Pelajari cara membuat, menata, dan memanipulasi dokumen PDF menggunakan Aspose.PDF untuk Java. Panduan ini mencakup semuanya mulai dari pengaturan hingga menambahkan halaman dan menggambar garis."
-"title": "Panduan Lengkap &#58; Membuat dan Menata PDF dengan Aspose.PDF untuk Java"
+"title": "Panduan Lengkap: Membuat dan Menata PDF dengan Aspose.PDF untuk Java"
 "url": "/id/java/document-creation/create-style-pdfs-aspose-pdf-java/"
 "weight": 1
 ---

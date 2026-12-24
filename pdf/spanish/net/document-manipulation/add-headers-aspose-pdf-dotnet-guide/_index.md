@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Aprenda a agregar sin problemas encabezados de texto a sus archivos PDF usando Aspose.PDF para .NET, mejorando la legibilidad y la organización del documento."
-"title": "Cómo agregar encabezados a archivos PDF con Aspose.PDF para .NET&#58; una guía completa"
+"title": "Cómo agregar encabezados a archivos PDF con Aspose.PDF para .NET: una guía completa"
 "url": "/es/net/document-manipulation/add-headers-aspose-pdf-dotnet-guide/"
 "weight": 1
 ---

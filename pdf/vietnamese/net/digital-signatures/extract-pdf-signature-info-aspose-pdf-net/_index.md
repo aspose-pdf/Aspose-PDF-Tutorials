@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Tìm hiểu cách trích xuất thông tin chữ ký số từ PDF bằng Aspose.PDF cho .NET. Hướng dẫn từng bước này bao gồm cài đặt, triển khai và ứng dụng thực tế."
-"title": "Cách trích xuất thông tin chữ ký PDF bằng Aspose.PDF .NET&#58; Hướng dẫn từng bước"
+"title": "Cách trích xuất thông tin chữ ký PDF bằng Aspose.PDF .NET: Hướng dẫn từng bước"
 "url": "/vi/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/"
 "weight": 1
 ---

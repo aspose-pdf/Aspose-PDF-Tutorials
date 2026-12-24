@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-13"
 "description": "Leer hoe u veilige digitale handtekeningen en verificatie voor PDF's in .NET implementeert met Aspose.PDF. Beheers het ondertekenen, verifiëren en optimaliseren van uw documentworkflows."
-"title": "Leer PDF-ondertekening en -verificatie in .NET met Aspose.PDF&#58; een uitgebreide handleiding"
+"title": "Leer PDF-ondertekening en -verificatie in .NET met Aspose.PDF: een uitgebreide handleiding"
 "url": "/nl/net/security-permissions/master-pdf-signing-verification-net-aspose-pdf/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF .NET 將常規 PDF 轉換為符合 PDF/A-1b 標準的文件。透過這個詳細的分步指南確保檔案品質和合規性。"
-"title": "使用 Aspose.PDF .NET&#58; 將 PDF 轉換為 PDF/A合規逐步指南"
+"title": "使用 Aspose.PDF .NET: 將 PDF 轉換為 PDF/A合規逐步指南"
 "url": "/zh-hant/net/pdfa-compliance/convert-pdf-to-pdfa-aspose-dotnet-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF'yi kullanarak bir PDF belgesinden belirli sayfaları etkili bir şekilde nasıl çıkaracağınızı öğrenin. Bu adım adım kılavuzla belge iş akışınızı kolaylaştırın."
-"title": "Java için Aspose.PDF Kullanarak PDF'den Belirli Sayfaları Çıkarın&#58; Kapsamlı Bir Kılavuz"
+"title": "Java için Aspose.PDF Kullanarak PDF'den Belirli Sayfaları Çıkarın: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/document-manipulation/extract-specific-page-aspose-pdf-java/"
 "weight": 1
 ---

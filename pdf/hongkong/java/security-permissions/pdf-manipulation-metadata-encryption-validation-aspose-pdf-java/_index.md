@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "學習使用 Aspose.PDF for Java 提取元資料並驗證 PDF 中的加密。透過本綜合指南完善您的文件管理技能。"
-"title": "掌握 PDF 操作&#58;使用 Aspose.PDF for Java 提取元資料並驗證加密"
+"title": "掌握 PDF 操作:使用 Aspose.PDF for Java 提取元資料並驗證加密"
 "url": "/zh-hant/java/security-permissions/pdf-manipulation-metadata-encryption-validation-aspose-pdf-java/"
 "weight": 1
 ---

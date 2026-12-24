@@ -1,5 +1,5 @@
 ---
-title: "Format HTML to PDF Using Aspose.PDF for .NET&#58; A Step-by-Step Guide"
+title: "Format HTML to PDF Using Aspose.PDF for .NET: A Step-by-Step Guide"
 description: "Learn how to easily format HTML content in PDFs using Aspose.PDF for .NET with this comprehensive guide. Perfect for developers seeking a streamlined conversion process."
 date: "2025-04-11"
 weight: 1

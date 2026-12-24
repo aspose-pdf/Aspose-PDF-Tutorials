@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Naučte se, jak vytvářet a upravovat interaktivní PDF formuláře pomocí Aspose.PDF pro .NET. Bez námahy vylepšete funkčnost a uživatelský komfort."
-"title": "Zvládnutí dynamických PDF formulářů s Aspose.PDF pro .NET&#58; Komplexní průvodce"
+"title": "Zvládnutí dynamických PDF formulářů s Aspose.PDF pro .NET: Komplexní průvodce"
 "url": "/cs/net/forms-annotations/aspose-pdf-net-dynamic-forms/"
 "weight": 1
 ---

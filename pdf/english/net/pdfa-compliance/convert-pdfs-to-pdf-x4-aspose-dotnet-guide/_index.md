@@ -1,5 +1,5 @@
 ---
-title: "How to Convert PDFs to PDF/X-4 Using Aspose.PDF for .NET&#58; Step-by-Step Guide"
+title: "How to Convert PDFs to PDF/X-4 Using Aspose.PDF for .NET: Step-by-Step Guide"
 description: "Learn how to convert standard PDF documents into the robust PDF/X-4 format using Aspose.PDF for .NET. This guide covers setup, implementation, and troubleshooting."
 date: "2025-04-10"
 weight: 1

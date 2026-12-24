@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come creare PDF accessibili e ottimizzati per i motori di ricerca con tag SEO utilizzando Aspose.PDF per .NET. Migliora l'accessibilità dei documenti, migliora l'indicizzazione sui motori di ricerca e aumenta la visibilità."
-"title": "Crea PDF con tag ottimizzati per SEO con Aspose.PDF per .NET&#58; una guida completa"
+"title": "Crea PDF con tag ottimizzati per SEO con Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/metadata-document-info/create-seo-rich-tagged-pdfs-aspose-net/"
 "weight": 1
 ---

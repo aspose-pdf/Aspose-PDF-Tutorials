@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Leer hoe u tekst met kleurverloop aan PDF's toevoegt met Aspose.PDF voor .NET. Volg deze handleiding om de esthetiek en leesbaarheid van uw document te verbeteren."
-"title": "Tekst met verloopschaduw toevoegen in Aspose.PDF voor .NET&#58; een stapsgewijze handleiding"
+"title": "Tekst met verloopschaduw toevoegen in Aspose.PDF voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/images-graphics/add-text-gradient-shading-aspose-pdf-net/"
 "weight": 1
 ---

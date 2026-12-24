@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aprenda a convertir archivos PDF estándar en documentos compatibles con PDF/A-1b con Aspose.PDF .NET. Garantice la calidad de archivo y el cumplimiento normativo con esta guía detallada paso a paso."
-"title": "Convertir PDF a PDF/A con Aspose.PDF .NET&#58; una guía paso a paso para el cumplimiento"
+"title": "Convertir PDF a PDF/A con Aspose.PDF .NET: una guía paso a paso para el cumplimiento"
 "url": "/es/net/pdfa-compliance/convert-pdf-to-pdfa-aspose-dotnet-guide/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Extract Bookmarks from PDF using Aspose.PDF .NET&#58; A Developer's Guide"
+title: "How to Extract Bookmarks from PDF using Aspose.PDF .NET: A Developer's Guide"
 description: "Learn how to efficiently extract bookmarks from PDF files using Aspose.PDF for .NET. This guide includes step-by-step instructions, code snippets, and practical applications."
 date: "2025-04-12"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Lär dig hur du lägger till bildstämplar i dina PDF-filer med Aspose.PDF för Java. Den här guiden täcker installation, implementering och praktiska tillämpningar med kodexempel."
-"title": "Aspose.PDF Java&#58; Lägg till bildstämpel till PDF - Guide för dokumenthantering"
+"title": "Aspose.PDF Java: Lägg till bildstämpel till PDF - Guide för dokumenthantering"
 "url": "/sv/java/document-manipulation/aspose-pdf-java-add-image-stamp-pdf/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Dowiedz się, jak programowo zarządzać plikami PDF w .NET za pomocą Aspose.PDF. Ten przewodnik obejmuje ładowanie dokumentów, dostęp do pól formularzy i iterowanie opcji."
-"title": "Opanuj manipulację plikami PDF w .NET dzięki Aspose.PDF&#58; Kompleksowy przewodnik"
+"title": "Opanuj manipulację plikami PDF w .NET dzięki Aspose.PDF: Kompleksowy przewodnik"
 "url": "/pl/net/document-manipulation/aspose-pdf-net-tutorial/"
 "weight": 1
 ---

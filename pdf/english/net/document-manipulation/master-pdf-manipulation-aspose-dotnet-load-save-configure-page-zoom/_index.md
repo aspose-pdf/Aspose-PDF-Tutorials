@@ -1,5 +1,5 @@
 ---
-title: "PDF Manipulation Made Easy&#58; Aspose.PDF .NET Guide to Loading, Saving, and Zoom Configuration"
+title: "PDF Manipulation Made Easy: Aspose.PDF .NET Guide to Loading, Saving, and Zoom Configuration"
 description: "Master PDF manipulation with Aspose.PDF for .NET. Learn how to load, save, extract dimensions, and configure zoom settings efficiently."
 date: "2025-04-11"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF नेट के लिए एक कोड ट्यूटोरियल"
-"title": "Aspose.PDF .NET&#58; अनुलग्नक जोड़ें और PDF/A में कनवर्ट करें"
+"title": "Aspose.PDF .NET: अनुलग्नक जोड़ें और PDF/A में कनवर्ट करें"
 "url": "/hi/net/pdfa-compliance/aspose-pdf-net-add-attachments-convert-pdfa/"
 "weight": 1
 ---

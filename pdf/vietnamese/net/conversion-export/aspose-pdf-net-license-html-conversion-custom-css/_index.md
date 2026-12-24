@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Tìm hiểu cách áp dụng giấy phép Aspose.PDF và chuyển đổi PDF sang HTML bằng CSS tùy chỉnh sử dụng C#. Mở khóa khả năng xử lý tài liệu đầy đủ ngay hôm nay."
-"title": "Master Aspose.PDF .NET&#58; Chuyển đổi PDF sang HTML bằng CSS tùy chỉnh"
+"title": "Master Aspose.PDF .NET: Chuyển đổi PDF sang HTML bằng CSS tùy chỉnh"
 "url": "/vi/net/conversion-export/aspose-pdf-net-license-html-conversion-custom-css/"
 "weight": 1
 ---

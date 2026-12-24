@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Scopri come estrarre in modo efficiente il testo da PDF multicolonna nelle tue applicazioni .NET con Aspose.PDF. Segui questa guida completa per configurare, implementare e ottimizzare l'estrazione del testo dalle colonne."
-"title": "Estrazione di testo da colonne PDF utilizzando Aspose.PDF per .NET&#58; una guida completa"
+"title": "Estrazione di testo da colonne PDF utilizzando Aspose.PDF per .NET: una guida completa"
 "url": "/it/net/text-operations/pdf-column-text-extraction-aspose-dotnet/"
 "weight": 1
 ---

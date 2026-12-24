@@ -1,5 +1,5 @@
 ---
-title: "Convert PDF to HTML with Custom Image URLs Using Aspose.PDF .NET&#58; A Comprehensive Guide"
+title: "Convert PDF to HTML with Custom Image URLs Using Aspose.PDF .NET: A Comprehensive Guide"
 description: "Learn how to convert PDF documents to HTML format using Aspose.PDF for .NET, including customizing image URLs and implementing a tailored resource-saving strategy."
 date: "2025-04-10"
 weight: 1

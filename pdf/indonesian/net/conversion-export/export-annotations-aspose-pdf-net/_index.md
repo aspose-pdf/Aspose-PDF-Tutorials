@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Pelajari cara mengekspor anotasi dari PDF secara efisien menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan praktik terbaik."
-"title": "Ekspor Anotasi PDF dengan Aspose.PDF .NET&#58; Panduan Lengkap"
+"title": "Ekspor Anotasi PDF dengan Aspose.PDF .NET: Panduan Lengkap"
 "url": "/id/net/conversion-export/export-annotations-aspose-pdf-net/"
 "weight": 1
 ---

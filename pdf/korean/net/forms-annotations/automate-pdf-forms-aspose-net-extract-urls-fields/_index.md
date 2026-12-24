@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET을 사용하여 PDF 양식에서 데이터 추출을 자동화하는 방법을 알아보세요. 이 가이드에서는 필드 값을 추출하고 제출 버튼 URL을 효율적으로 가져오는 방법을 다룹니다."
-"title": "Aspose.PDF for .NET을 사용하여 PDF 양식 자동화&#58; 필드 및 URL 추출 가이드"
+"title": "Aspose.PDF for .NET을 사용하여 PDF 양식 자동화: 필드 및 URL 추출 가이드"
 "url": "/ko/net/forms-annotations/automate-pdf-forms-aspose-net-extract-urls-fields/"
 "weight": 1
 ---

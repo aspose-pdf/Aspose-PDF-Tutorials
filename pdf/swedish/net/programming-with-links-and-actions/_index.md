@@ -1,5 +1,5 @@
 ---
-"description": "Aspose.PDF för .NET&#58;s handledningar om programmering med länkar och åtgärder är en omfattande resurs för att bemästra skapandet och hanteringen av interaktiva länkar i PDF-dokument."
+"description": "Aspose.PDF för .NET:s handledningar om programmering med länkar och åtgärder är en omfattande resurs för att bemästra skapandet och hanteringen av interaktiva länkar i PDF-dokument."
 "linktitle": "Programmering med länkar och åtgärder"
 "title": "Programmering med länkar och åtgärder"
 "url": "/sv/net/programming-with-links-and-actions/"

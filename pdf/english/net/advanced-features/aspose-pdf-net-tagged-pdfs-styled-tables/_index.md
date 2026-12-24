@@ -1,5 +1,5 @@
 ---
-title: "Mastering Accessible PDF Creation with Aspose.PDF .NET&#58; Crafting Tagged PDFs with Styled Tables"
+title: "Mastering Accessible PDF Creation with Aspose.PDF .NET: Crafting Tagged PDFs with Styled Tables"
 description: "Learn to craft accessible, styled tagged PDF documents using Aspose.PDF for .NET. Master creating compliant PDFs with structured tables and enhanced accessibility."
 date: "2025-04-11"
 weight: 1

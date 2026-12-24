@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-11"
 "description": "Opanuj ustawienia wyświetlania PDF za pomocą Aspose.PDF dla .NET. Naucz się centrować okna, dostosowywać kierunki czytania i zarządzać elementami interfejsu użytkownika w plikach PDF."
-"title": "Dostosuj ustawienia wyświetlania PDF za pomocą Aspose.PDF dla .NET&#58; Kompleksowy przewodnik"
+"title": "Dostosuj ustawienia wyświetlania PDF za pomocą Aspose.PDF dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/printing-rendering/aspose-pdf-net-customize-display-settings/"
 "weight": 1
 ---

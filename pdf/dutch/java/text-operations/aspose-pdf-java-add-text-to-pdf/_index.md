@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Leer hoe u naadloos tekst kunt toevoegen aan bestaande PDF-documenten met Aspose.PDF voor Java. Deze handleiding behandelt het eenvoudig laden, bewerken en opslaan van PDF-bestanden."
-"title": "Tekst toevoegen aan PDF's met Aspose.PDF voor Java&#58; een uitgebreide handleiding"
+"title": "Tekst toevoegen aan PDF's met Aspose.PDF voor Java: een uitgebreide handleiding"
 "url": "/nl/java/text-operations/aspose-pdf-java-add-text-to-pdf/"
 "weight": 1
 ---

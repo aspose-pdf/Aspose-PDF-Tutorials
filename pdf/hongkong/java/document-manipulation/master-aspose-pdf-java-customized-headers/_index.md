@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "學習使用 Java 的 Aspose.PDF 在 PDF 中新增和自訂標題。本指南涵蓋專業文件簡報的對齊、縮放、旋轉等內容。"
-"title": "掌握 Aspose.PDF Java 用於客製化 PDF 標題&#58;綜合指南"
+"title": "掌握 Aspose.PDF Java 用於客製化 PDF 標題:綜合指南"
 "url": "/zh-hant/java/document-manipulation/master-aspose-pdf-java-customized-headers/"
 "weight": 1
 ---

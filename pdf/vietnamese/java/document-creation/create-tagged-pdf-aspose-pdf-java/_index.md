@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Tìm hiểu cách tạo và cấu hình tài liệu PDF được gắn thẻ bằng Aspose.PDF cho Java, nâng cao khả năng truy cập cho tất cả người dùng."
-"title": "Tạo PDF có gắn thẻ có thể truy cập được bằng Aspose.PDF cho Java&#58; Hướng dẫn từng bước"
+"title": "Tạo PDF có gắn thẻ có thể truy cập được bằng Aspose.PDF cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/document-creation/create-tagged-pdf-aspose-pdf-java/"
 "weight": 1
 ---

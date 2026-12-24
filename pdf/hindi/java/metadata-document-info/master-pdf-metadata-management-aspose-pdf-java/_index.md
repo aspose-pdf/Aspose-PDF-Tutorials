@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java के लिए Aspose.PDF का उपयोग करके PDF मेटाडेटा को कुशलतापूर्वक प्रबंधित करना सीखें। मेटाडेटा गुणों को सहजता से बनाने, संशोधित करने और सहेजने के लिए इस विस्तृत मार्गदर्शिका का पालन करें।"
-"title": "Aspose.PDF for Java के साथ PDF मेटाडेटा प्रबंधन में महारत हासिल करें&#58; एक व्यापक गाइड"
+"title": "Aspose.PDF for Java के साथ PDF मेटाडेटा प्रबंधन में महारत हासिल करें: एक व्यापक गाइड"
 "url": "/hi/java/metadata-document-info/master-pdf-metadata-management-aspose-pdf-java/"
 "weight": 1
 ---

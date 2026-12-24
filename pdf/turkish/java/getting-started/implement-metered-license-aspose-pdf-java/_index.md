@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF kullanarak ölçülü bir lisansın nasıl uygulanacağını öğrenin. Bu kılavuz, Java uygulamalarınızı optimize etmek için kurulum, yapılandırma ve sorun gidermeyi kapsar."
-"title": "Java için Aspose.PDF'de Ölçülü Lisanslamayı Uygulama&#58; Adım Adım Kılavuz"
+"title": "Java için Aspose.PDF'de Ölçülü Lisanslamayı Uygulama: Adım Adım Kılavuz"
 "url": "/tr/java/getting-started/implement-metered-license-aspose-pdf-java/"
 "weight": 1
 ---

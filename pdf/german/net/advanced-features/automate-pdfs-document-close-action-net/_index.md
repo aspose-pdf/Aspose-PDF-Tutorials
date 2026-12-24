@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-12"
 "description": "Erfahren Sie, wie Sie PDF-Workflows mit Aspose.PDF für .NET durch interaktive Dokument-Schließaktionen automatisieren. Steigern Sie die Benutzerinteraktion und optimieren Sie Prozesse."
-"title": "Automatisieren Sie PDFs in .NET&#58; Implementieren Sie die Dokumentschließaktion mit Aspose.PDF"
+"title": "Automatisieren Sie PDFs in .NET: Implementieren Sie die Dokumentschließaktion mit Aspose.PDF"
 "url": "/de/net/advanced-features/automate-pdfs-document-close-action-net/"
 "weight": 1
 ---
