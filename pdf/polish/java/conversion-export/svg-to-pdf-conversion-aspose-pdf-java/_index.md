@@ -239,23 +239,6 @@ You now have a complete, production‑ready recipe for **generating PDF from SVG
 
 Ready to implement? Grab the library, copy the snippets, and start converting SVGs to PDFs today!
 
-## FAQ Section
-
-1. **How do I resolve 'file not found' errors when loading SVG files?**  
-   - Double‑check your file paths and ensure they are relative to the project root or use an absolute path.
-
-2. **Can Aspose.PDF handle complex SVG graphics efficiently?**  
-   - Yes, it processes intricate vector images, though extremely large files may benefit from streaming options.
-
-3. **What should I do if the PDF output looks distorted?**  
-   - Review `SvgLoadOptions` scaling and page‑size settings; adjusting `setScale` often resolves size mismatches.
-
-4. **Is there a way to batch convert multiple SVGs to PDFs?**  
-   - Absolutely—wrap the conversion code in a `for` loop that iterates over files in a directory.
-
-5. **How do I integrate Aspose.PDF with other Java libraries?**  
-   - The library follows standard Java conventions, so you can combine it with Spring, Jakarta EE, or any other framework via Maven/Gradle dependencies.
-
 ## Frequently Asked Questions
 
 **Q: Do I need a paid license for commercial use?**  
@@ -272,6 +255,21 @@ A: It resolves relative image paths during conversion; ensure those images are a
 
 **Q: Is there built‑in support for PDF/A compliance after conversion?**  
 A: Yes—after saving, call `doc.convertToPdfA(PdfAStandard.PdfA1b)` to generate a PDF/A‑1b compliant file.
+
+**Q: How do I resolve 'file not found' errors when loading SVG files?**  
+A: Double‑check your file paths and ensure they are relative to the project root or use an absolute path.
+
+**Q: Can Aspose.PDF handle complex SVG graphics efficiently?**  
+A: Yes, it processes intricate vector images, though extremely large files may benefit from streaming options.
+
+**Q: What should I do if the PDF output looks distorted?**  
+A: Review `SvgLoadOptions` scaling and page‑size settings; adjusting `setScale` often resolves size mismatches.
+
+**Q: Is there a way to batch convert multiple SVGs to PDFs?**  
+A: Absolutely—wrap the conversion code in a `for` loop that iterates over files in a directory.
+
+**Q: How do I integrate Aspose.PDF with other Java libraries?**  
+A: The library follows standard Java conventions, so you can combine it with Spring, Jakarta EE, or any other framework via Maven/Gradle dependencies.
 
 ## Resources
 

@@ -199,27 +199,25 @@ C2: 100 kalite ayarı yüksek‑kaliteli görüntüler sağlar, ancak ihtiyaçla
 C3: Akışları verimli yönetmek için try‑with‑resources kullanın, bellek kullanımını izleyin ve gerekirse işleme görevlerini bölmeyi düşünün.
 
 **S4: Aspose.PDF ile PDF'leri diğer görüntü formatlarına dönüştürebilir miyim?**  
-C5: Evet, Aspose.PDF JPEG dışındaki çeşitli görüntü formatlarını destekler. Daha fazla ayrıntı için belgeleri inceleyin.
+C4: Evet, Aspose.PDF JPEG dışındaki çeşitli görüntü formatlarını destekler. Daha fazla ayrıntı için belgeleri inceleyin.
 
 **S5: Aspose.PDF ile ilgili sorun yaşarsam nereden destek alabilirim?**  
 C5: Destek ve topluluk tartışmaları için [Aspose'un resmi forumunu](https://forum.aspose.com/) ziyaret edin.
 
-## Sıkça Sorulan Sorular
+**S6: Kütüphane Java 11 ve daha yeni sürümlerle uyumlu mu?**  
+C6: Kesinlikle. Aspose.PDF for Java, Java 11, 17 ve sonrası dahil olmak üzere JDK 8+ ortamında çalışır.
 
-**S: Kütüphane Java 11 ve daha yeni sürümlerle uyumlu mu?**  
-C: Kesinlikle. Aspose.PDF for Java, Java 11, 17 ve sonrası dahil olmak üzere JDK 8+ ortamında çalışır.
+**S7: Şifre korumalı PDF'leri dönüştürebilir miyim?**  
+C7: Evet. Dönüştürmeden önce belgeyi şifre parametresiyle (`new Document(path, password)`) yükleyin.
 
-**S: Şifre korumalı PDF'leri dönüştürebilir miyim?**  
-C: Evet. Dönüştürmeden önce belgeyi şifre parametresiyle (`new Document(path, password)`) yükleyin.
+**S8: Dönüşüm vektör grafiklerini nasıl işler?**  
+C8: Vektör öğeleri belirtilen DPI'de rasterleştirilir ve ortaya çıkan JPEG'de görsel doğruluğu korur.
 
-**S: Dönüşüm vektör grafiklerini nasıl işler?**  
-C: Vektör öğeleri belirtilen DPI'de rasterleştirilir ve ortaya çıkan JPEG'de görsel doğruluğu korur.
+**S9: Şeffaf arka planlara ihtiyacım olursa ne yapmalıyım?**  
+C9: JPEG şeffaflığı desteklemez; bir alfa kanalı gerekiyorsa PNG veya TIFF'e geçin.
 
-**S: Şeffaf arka planlara ihtiyacım olursa ne yapmalıyım?**  
-C: JPEG şeffaflığı desteklemez; bir alfa kanalı gerekiyorsa PNG veya TIFF'e geçin.
-
-**S: Deneme sürümü filigran ekliyor mu?**  
-C: Ücretsiz deneme, oluşturulan her görüntünün ilk sayfasına küçük bir filigran ekler. Lisanslı bir sürüm tüm filigranları kaldırır.
+**S10: Deneme sürümü filigran ekliyor mu?**  
+C10: Ücretsiz deneme, oluşturulan her görüntünün ilk sayfasına küçük bir filigran ekler. Lisanslı bir sürüm tüm filigranları kaldırır.
 
 **Son Güncelleme:** 2026-04-11  
 **Test Edilen Versiyon:** Aspose.PDF 25.3 for Java  

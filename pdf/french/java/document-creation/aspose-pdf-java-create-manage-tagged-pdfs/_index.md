@@ -251,23 +251,6 @@ Vous savez maintenant comment **créer des PDF en Java**, ajouter des balises d'
 - Expérimentez l'ajout d'images, de tableaux et de polices personnalisées.  
 - Intégrez le flux de génération de PDF dans un service REST ou un travail batch.  
 
-## Section FAQ
-
-1. **Comment gérer les exceptions lors de l'enregistrement d'un fichier PDF ?**  
-   - Utilisez des blocs `try‑catch` autour de `document.save(...)` pour attraper `IOException` et `Exception`, et assurez-vous de fermer tous les flux dans un bloc `finally`.  
-
-2. **Aspose.PDF pour Java peut-il être utilisé dans des applications web ?**  
-   - Oui, la bibliothèque fonctionne à la fois dans des environnements Java autonomes et basés sur le web, y compris Spring Boot et Jakarta EE.  
-
-3. **Quelle est la différence entre le contenu PDF balisé et non balisé ?**  
-   - Les PDF balisés contiennent un arbre de structure logique et des métadonnées de langue, permettant aux lecteurs d'écran d'interpréter correctement le contenu ; les PDF non balisés n'ont pas ces informations.  
-
-4. **Y a-t-il un impact sur les performances lors de l'ajout d'éléments de structure texte ?**  
-   - La surcharge est minimale ; l'ajout d'un élément paragraphe ajoute moins de 1 ms par opération sur du matériel typique.  
-
-5. **Comment garantir que mes PDF sont accessibles à tous les utilisateurs ?**  
-   - Utilisez l'API de balisage, définissez la langue du document et validez la sortie avec des outils de validation PDF/UA.  
-
 ## Questions fréquemment posées
 
 **Q : Dois-je une licence payante pour une utilisation en production ?**  
@@ -284,6 +267,21 @@ R : Passez le mot de passe au constructeur `Document` : `new Document("file.pdf"
 
 **Q : Existe-t-il un moyen de réduire la taille du fichier PDF après le balisage ?**  
 R : Utilisez `document.compress()` ou `document.optimizeResources()` pour supprimer les objets inutilisés et compresser les flux.
+
+**Q: Comment gérer les exceptions lors de l'enregistrement d'un fichier PDF ?**  
+R: Utilisez des blocs `try‑catch` autour de `document.save(...)` pour attraper `IOException` et `Exception`, et assurez-vous de fermer tous les flux dans un bloc `finally`.  
+
+**Q: Aspose.PDF pour Java peut-il être utilisé dans des applications web ?**  
+R: Oui, la bibliothèque fonctionne à la fois dans des environnements Java autonomes et basés sur le web, y compris Spring Boot et Jakarta EE.  
+
+**Q: Quelle est la différence entre le contenu PDF balisé et non balisé ?**  
+R: Les PDF balisés contiennent un arbre de structure logique et des métadonnées de langue, permettant aux lecteurs d'écran d'interpréter correctement le contenu ; les PDF non balisés n'ont pas ces informations.  
+
+**Q: Y a-t-il un impact sur les performances lors de l'ajout d'éléments de structure texte ?**  
+R: La surcharge est minimale ; l'ajout d'un élément paragraphe ajoute moins de 1 ms par opération sur du matériel typique.  
+
+**Q: Comment garantir que mes PDF sont accessibles à tous les utilisateurs ?**  
+R: Utilisez l'API de balisage, définissez la langue du document et validez la sortie avec des outils de validation PDF/UA.  
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/java/)

@@ -197,27 +197,25 @@ A2: Ein Qualitätswert von 100 sorgt für hochqualitative Bilder, Sie können je
 A3: Verwenden Sie try‑with‑resources, um Streams effizient zu verwalten, überwachen Sie die Speichernutzung und erwägen Sie, Verarbeitungsaufgaben bei Bedarf aufzuteilen.
 
 **Q4: Kann ich PDFs mit Aspose.PDF in andere Bildformate konvertieren?**  
-A5: Ja, Aspose.PDF unterstützt verschiedene Bildformate über JPEG hinaus. Weitere Details finden Sie in der Dokumentation.
+A4: Ja, Aspose.PDF unterstützt verschiedene Bildformate über JPEG hinaus. Weitere Details finden Sie in der Dokumentation.
 
 **Q5: Wo finde ich Unterstützung, wenn ich Probleme mit Aspose.PDF habe?**  
 A5: Besuchen Sie das [offizielle Aspose‑Forum](https://forum.aspose.com/) für Support und Community‑Diskussionen.
 
-## Häufig gestellte Fragen
+**Q6: Ist die Bibliothek mit Java 11 und neuer kompatibel?**  
+A6: Absolut. Aspose.PDF für Java läuft auf jeder JDK 8+ Runtime, einschließlich Java 11, 17 und später.
 
-**Q: Ist die Bibliothek mit Java 11 und neuer kompatibel?**  
-A: Absolut. Aspose.PDF für Java läuft auf jeder JDK 8+ Runtime, einschließlich Java 11, 17 und später.
+**Q7: Kann ich passwortgeschützte PDFs konvertieren?**  
+A7: Ja. Laden Sie das Dokument mit dem Passwortparameter (`new Document(path, password)`) vor der Konvertierung.
 
-**Q: Kann ich passwortgeschützte PDFs konvertieren?**  
-A: Ja. Laden Sie das Dokument mit dem Passwortparameter (`new Document(path, password)`) vor der Konvertierung.
+**Q8: Wie geht die Konvertierung mit Vektorgrafiken um?**  
+A8: Vektorelemente werden bei der angegebenen DPI gerastert, wodurch die visuelle Treue im resultierenden JPEG erhalten bleibt.
 
-**Q: Wie geht die Konvertierung mit Vektorgrafiken um?**  
-A: Vektorelemente werden bei der angegebenen DPI gerastert, wodurch die visuelle Treue im resultierenden JPEG erhalten bleibt.
+**Q9: Was, wenn ich transparente Hintergründe benötige?**  
+A9: JPEG unterstützt keine Transparenz; wechseln Sie zu PNG oder TIFF, wenn Sie einen Alphakanal benötigen.
 
-**Q: Was, wenn ich transparente Hintergründe benötige?**  
-A: JPEG unterstützt keine Transparenz; wechseln Sie zu PNG oder TIFF, wenn Sie einen Alphakanal benötigen.
-
-**Q: Fügt die Testversion Wasserzeichen hinzu?**  
-A: Die kostenlose Testversion fügt jedem erzeugten Bild ein kleines Wasserzeichen auf der ersten Seite hinzu. Eine lizenzierte Version entfernt alle Wasserzeichen.
+**Q10: Fügt die Testversion Wasserzeichen hinzu?**  
+A10: Die kostenlose Testversion fügt jedem erzeugten Bild ein kleines Wasserzeichen auf der ersten Seite hinzu. Eine lizenzierte Version entfernt alle Wasserzeichen.
 
 **Zuletzt aktualisiert:** 2026-04-11  
 **Getestet mit:** Aspose.PDF 25.3 for Java  

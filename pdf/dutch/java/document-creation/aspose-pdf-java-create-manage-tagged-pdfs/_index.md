@@ -250,23 +250,6 @@ Je weet nu hoe je **PDF in Java** kunt maken, toegankelijkheidstags kunt toevoeg
 - Experimenteer met het toevoegen van afbeeldingen, tabellen en aangepaste lettertypen.  
 - Integreer de PDF‑generatiestroom in een REST‑service of batch‑taak.
 
-## FAQ‑sectie
-
-1. **Hoe ga ik om met uitzonderingen bij het opslaan van een PDF‑bestand?**  
-   - Gebruik `try‑catch`‑blokken rond `document.save(...)` om `IOException` en `Exception` op te vangen, en zorg ervoor dat je eventuele streams sluit in een `finally`‑blok.  
-
-2. **Kan Aspose.PDF voor Java worden gebruikt in webapplicaties?**  
-   - Ja, de bibliotheek werkt zowel in zelfstandige als web‑gebaseerde Java‑omgevingen, inclusief Spring Boot en Jakarta EE.  
-
-3. **Wat is het verschil tussen getagde en ongetagde PDF‑inhoud?**  
-   - Getagde PDF's bevatten een logische structuurboom en taalmata‑gegevens, waardoor schermlezers de inhoud correct kunnen interpreteren; ongetagde PDF's missen deze informatie.  
-
-4. **Is er een prestatie‑impact bij het toevoegen van textelementen?**  
-   - De overhead is minimaal; het toevoegen van een alinea-element kost minder dan 1 ms per bewerking op typische hardware.  
-
-5. **Hoe kan ik ervoor zorgen dat mijn PDF's toegankelijk zijn voor alle gebruikers?**  
-   - Gebruik de tagging‑API, stel de documenttaal in, en valideer de output met PDF/UA‑validatietools.
-
 ## Veelgestelde vragen
 
 **V: Heb ik een betaalde licentie nodig voor productiegebruik?**  
@@ -283,6 +266,21 @@ A: Geef het wachtwoord door aan de `Document`‑constructor: `new Document("file
 
 **V: Is er een manier om de PDF‑bestandsgrootte te verkleinen na tagging?**  
 A: Gebruik `document.compress()` of `document.optimizeResources()` om ongebruikte objecten te verwijderen en streams te comprimeren.
+
+**V: Hoe ga ik om met uitzonderingen bij het opslaan van een PDF‑bestand?**  
+A: Gebruik `try‑catch`‑blokken rond `document.save(...)` om `IOException` en `Exception` op te vangen, en zorg ervoor dat je eventuele streams sluit in een `finally`‑blok.  
+
+**V: Kan Aspose.PDF voor Java worden gebruikt in webapplicaties?**  
+A: Ja, de bibliotheek werkt zowel in zelfstandige als web‑gebaseerde Java‑omgevingen, inclusief Spring Boot en Jakarta EE.  
+
+**V: Wat is het verschil tussen getagde en ongetagde PDF‑inhoud?**  
+A: Getagde PDF's bevatten een logische structuurboom en taalmata‑gegevens, waardoor schermlezers de inhoud correct kunnen interpreteren; ongetagde PDF's missen deze informatie.  
+
+**V: Is er een prestatie‑impact bij het toevoegen van textelementen?**  
+A: De overhead is minimaal; het toevoegen van een alinea-element kost minder dan 1 ms per bewerking op typische hardware.  
+
+**V: Hoe kan ik ervoor zorgen dat mijn PDF's toegankelijk zijn voor alle gebruikers?**  
+A: Gebruik de tagging‑API, stel de documenttaal in, en valideer de output met PDF/UA‑validatietools.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/java/)

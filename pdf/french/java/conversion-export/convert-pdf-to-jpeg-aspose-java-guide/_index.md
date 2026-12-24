@@ -193,26 +193,25 @@ A2: Un réglage de qualité à 100 garantit des images de haute qualité, mais v
 A3: Utilisez try‑with‑resources pour gérer les flux efficacement, surveillez l’utilisation de la mémoire et envisagez de diviser les tâches de traitement si nécessaire.
 
 **Q4: Puis‑je convertir des PDF vers d’autres formats d’image avec Aspose.PDF ?**  
-A5: Oui, Aspose.PDF prend en charge divers formats d’image au‑delà du JPEG. Consultez la documentation pour plus de détails.
+A4: Oui, Aspose.PDF prend en charge divers formats d’image au‑delà du JPEG. Consultez la documentation pour plus de détails.
 
 **Q5: Où puis‑je trouver de l’assistance si je rencontre des problèmes avec Aspose.PDF ?**  
 A5: Visitez le [forum officiel d'Aspose](https://forum.aspose.com/) pour le support et les discussions communautaires.
 
-## Questions fréquemment posées
-**Q: La bibliothèque est‑elle compatible avec Java 11 et plus récent ?**  
-A: Absolument. Aspose.PDF for Java fonctionne sur tout environnement d’exécution JDK 8+, y compris Java 11, 17 et ultérieur.
+**Q6: La bibliothèque est‑elle compatible avec Java 11 et plus récent ?**  
+A6: Absolument. Aspose.PDF for Java fonctionne sur tout environnement d’exécution JDK 8+, y compris Java 11, 17 et ultérieur.
 
-**Q: Puis‑je convertir des PDF protégés par mot de passe ?**  
-A: Oui. Chargez le document avec le paramètre de mot de passe (`new Document(path, password)`) avant la conversion.
+**Q7: Puis‑je convertir des PDF protégés par mot de passe ?**  
+A7: Oui. Chargez le document avec le paramètre de mot de passe (`new Document(path, password)`) avant la conversion.
 
-**Q: Comment la conversion gère‑t‑elle les graphiques vectoriels ?**  
-A: Les éléments vectoriels sont rasterisés à la DPI spécifiée, préservant la fidélité visuelle dans le JPEG résultant.
+**Q8: Comment la conversion gère‑t‑elle les graphiques vectoriels ?**  
+A8: Les éléments vectoriels sont rasterisés à la DPI spécifiée, préservant la fidélité visuelle dans le JPEG résultant.
 
-**Q: Que faire si j’ai besoin d’un fond transparent ?**  
-A: Le JPEG ne prend pas en charge la transparence ; passez à PNG ou TIFF si vous avez besoin d’un canal alpha.
+**Q9: Que faire si j’ai besoin d’un fond transparent ?**  
+A9: Le JPEG ne prend pas en charge la transparence ; passez à PNG ou TIFF si vous avez besoin d’un canal alpha.
 
-**Q: La version d’essai ajoute‑t‑elle des filigranes ?**  
-A: L’essai gratuit ajoute un petit filigrane sur la première page de chaque image générée. Une version sous licence supprime tous les filigranes.
+**Q10: La version d’essai ajoute‑t‑elle des filigranes ?**  
+A10: L’essai gratuit ajoute un petit filigrane sur la première page de chaque image générée. Une version sous licence supprime tous les filigranes.
 
 ---
 

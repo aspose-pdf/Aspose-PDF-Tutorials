@@ -250,23 +250,6 @@ Ahora sabes cómo **crear PDF en Java**, agregar etiquetas de accesibilidad y es
 - Experimenta agregando imágenes, tablas y fuentes personalizadas.  
 - Integra el flujo de generación de PDF en un servicio REST o trabajo por lotes.  
 
-## Sección de preguntas frecuentes
-
-1. **¿Cómo manejo excepciones al guardar un archivo PDF?**  
-   - Usa bloques `try‑catch` alrededor de `document.save(...)` para capturar `IOException` y `Exception`, y asegúrate de cerrar cualquier flujo en un bloque `finally`.
-
-2. **¿Puede Aspose.PDF for Java usarse en aplicaciones web?**  
-   - Sí, la biblioteca funciona tanto en entornos Java independientes como basados en web, incluidos Spring Boot y Jakarta EE.
-
-3. **¿Cuál es la diferencia entre contenido PDF etiquetado y no etiquetado?**  
-   - Los PDFs etiquetados contienen un árbol de estructura lógica y metadatos de idioma, lo que permite a los lectores de pantalla interpretar el contenido correctamente; los PDFs no etiquetados carecen de esta información.
-
-4. **¿Hay impacto de rendimiento al agregar elementos de estructura de texto?**  
-   - La sobrecarga es mínima; agregar un elemento de párrafo añade menos de 1 ms por operación en hardware típico.
-
-5. **¿Cómo puedo asegurar que mis PDFs sean accesibles para todos los usuarios?**  
-   - Utiliza la API de etiquetado, establece el idioma del documento y valida la salida con herramientas de validación PDF/UA.
-
 ## Preguntas frecuentes
 
 **P: ¿Necesito una licencia de pago para uso en producción?**  
@@ -283,6 +266,21 @@ R: Pasa la contraseña al constructor de `Document`: `new Document("file.pdf", n
 
 **P: ¿Hay una forma de reducir el tamaño del archivo PDF después del etiquetado?**  
 R: Usa `document.compress()` o `document.optimizeResources()` para eliminar objetos no usados y comprimir flujos.
+
+**P: ¿Cómo manejo excepciones al guardar un archivo PDF?**  
+R: Usa bloques `try‑catch` alrededor de `document.save(...)` para capturar `IOException` y `Exception`, y asegúrate de cerrar cualquier flujo en un bloque `finally`.
+
+**P: ¿Puede Aspose.PDF for Java usarse en aplicaciones web?**  
+R: Sí, la biblioteca funciona tanto en entornos Java independientes como basados en web, incluidos Spring Boot y Jakarta EE.
+
+**P: ¿Cuál es la diferencia entre contenido PDF etiquetado y no etiquetado?**  
+R: Los PDFs etiquetados contienen un árbol de estructura lógica y metadatos de idioma, lo que permite a los lectores de pantalla interpretar el contenido correctamente; los PDFs no etiquetados carecen de esta información.
+
+**P: ¿Hay impacto de rendimiento al agregar elementos de estructura de texto?**  
+R: La sobrecarga es mínima; agregar un elemento de párrafo añade menos de 1 ms por operación en hardware típico.
+
+**P: ¿Cómo puedo asegurar que mis PDFs sean accesibles para todos los usuarios?**  
+R: Utiliza la API de etiquetado, establece el idioma del documento y valida la salida con herramientas de validación PDF/UA.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/java/)

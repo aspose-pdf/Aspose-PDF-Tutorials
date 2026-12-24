@@ -249,23 +249,6 @@ document.save(outputDir + "/TextStructureElementsAdded.pdf");
 - 嘗試加入影像、表格與自訂字型。  
 - 將 PDF 產生流程整合至 REST 服務或批次作業。  
 
-## 常見問答區
-
-1. **保存 PDF 檔案時如何處理例外？**  
-   - 在 `document.save(...)` 周圍使用 `try‑catch` 區塊以捕捉 `IOException` 和 `Exception`，並確保在 `finally` 區塊中關閉任何串流。  
-
-2. **Aspose.PDF for Java 可用於 Web 應用程式嗎？**  
-   - 可以，該函式庫在獨立與基於 Web 的 Java 環境皆可使用，包含 Spring Boot 與 Jakarta EE。  
-
-3. **標記與未標記的 PDF 內容有何差異？**  
-   - 標記的 PDF 包含邏輯結構樹與語言中繼資料，使螢幕閱讀器能正確解讀內容；未標記的 PDF 則缺乏此資訊。  
-
-4. **加入文字結構元素會有效能影響嗎？**  
-   - 效能影響極小；在一般硬體上加入段落元素每次操作少於 1 ms。  
-
-5. **如何確保我的 PDF 對所有使用者皆可存取？**  
-   - 使用標記 API，設定文件語言，並使用 PDF/UA 驗證工具驗證輸出。  
-
 ## 常見問題
 
 **Q: 生產環境需要付費授權嗎？**  
@@ -282,6 +265,21 @@ A: 在 `Document` 建構子中傳入密碼：`new Document("file.pdf", new LoadO
 
 **Q: 標記後有方法減少 PDF 檔案大小嗎？**  
 A: 使用 `document.compress()` 或 `document.optimizeResources()` 以移除未使用的物件並壓縮資料流。  
+
+**Q: 保存 PDF 檔案時如何處理例外？**  
+A: 在 `document.save(...)` 周圍使用 `try‑catch` 區塊以捕捉 `IOException` 和 `Exception`，並確保在 `finally` 區塊中關閉任何串流。  
+
+**Q: Aspose.PDF for Java 可用於 Web 應用程式嗎？**  
+A: 可以，該函式庫在獨立與基於 Web 的 Java 環境皆可使用，包含 Spring Boot 與 Jakarta EE。  
+
+**Q: 標記與未標記的 PDF 內容有何差異？**  
+A: 標記的 PDF 包含邏輯結構樹與語言中繼資料，使螢幕閱讀器能正確解讀內容；未標記的 PDF 則缺乏此資訊。  
+
+**Q: 加入文字結構元素會有效能影響嗎？**  
+A: 效能影響極小；在一般硬體上加入段落元素每次操作少於 1 ms。  
+
+**Q: 如何確保我的 PDF 對所有使用者皆可存取？**  
+A: 使用標記 API，設定文件語言，並使用 PDF/UA 驗證工具驗證輸出。  
 
 ## 資源
 - [Aspose.PDF 文件](https://reference.aspose.com/pdf/java/)

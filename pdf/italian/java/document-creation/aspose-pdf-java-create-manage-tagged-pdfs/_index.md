@@ -250,23 +250,6 @@ Ora sai come **creare PDF in Java**, aggiungere tag di accessibilità e struttur
 - Sperimenta aggiungendo immagini, tabelle e font personalizzati.  
 - Integra il flusso di generazione PDF in un servizio REST o in un job batch.  
 
-## Sezione FAQ
-
-1. **Come gestisco le eccezioni durante il salvataggio di un file PDF?**  
-   - Usa blocchi `try‑catch` attorno a `document.save(...)` per catturare `IOException` e `Exception`, e assicurati di chiudere eventuali stream in un blocco `finally`.
-
-2. **Aspose.PDF per Java può essere utilizzato nelle applicazioni web?**  
-   - Sì, la libreria funziona sia in ambienti Java standalone che basati sul web, inclusi Spring Boot e Jakarta EE.
-
-3. **Qual è la differenza tra contenuto PDF taggato e non taggato?**  
-   - I PDF taggati contengono un albero di struttura logica e metadati di lingua, consentendo ai lettori di schermo di interpretare correttamente il contenuto; i PDF non taggati non hanno queste informazioni.
-
-4. **L'aggiunta di elementi di struttura del testo influisce sulle prestazioni?**  
-   - L'overhead è minimo; aggiungere un elemento paragrafo aggiunge meno di 1 ms per operazione su hardware tipico.
-
-5. **Come posso garantire che i miei PDF siano accessibili a tutti gli utenti?**  
-   - Usa l'API di tagging, imposta la lingua del documento e valida l'output con strumenti di validazione PDF/UA.
-
 ## Domande frequenti
 
 **D: Ho bisogno di una licenza a pagamento per l'uso in produzione?**  
@@ -283,6 +266,21 @@ R: Passa la password al costruttore `Document`: `new Document("file.pdf", new Lo
 
 **D: Esiste un modo per ridurre la dimensione del file PDF dopo il tagging?**  
 R: Usa `document.compress()` o `document.optimizeResources()` per rimuovere oggetti inutilizzati e comprimere gli stream.
+
+**D: Come gestisco le eccezioni durante il salvataggio di un file PDF?**  
+R: Usa blocchi `try‑catch` attorno a `document.save(...)` per catturare `IOException` e `Exception`, e assicurati di chiudere eventuali stream in un blocco `finally`.
+
+**D: Aspose.PDF per Java può essere utilizzato nelle applicazioni web?**  
+R: Sì, la libreria funziona sia in ambienti Java standalone che basati sul web, inclusi Spring Boot e Jakarta EE.
+
+**D: Qual è la differenza tra contenuto PDF taggato e non taggato?**  
+R: I PDF taggati contengono un albero di struttura logica e metadati di lingua, consentendo ai lettori di schermo di interpretare correttamente il contenuto; i PDF non taggati non hanno queste informazioni.
+
+**D: L'aggiunta di elementi di struttura del testo influisce sulle prestazioni?**  
+R: L'overhead è minimo; aggiungere un elemento paragrafo aggiunge meno di 1 ms per operazione su hardware tipico.
+
+**D: Come posso garantire che i miei PDF siano accessibili a tutti gli utenti?**  
+R: Usa l'API di tagging, imposta la lingua del documento e valida l'output con strumenti di validazione PDF/UA.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/java/)

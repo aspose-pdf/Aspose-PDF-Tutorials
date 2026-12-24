@@ -127,19 +127,6 @@ if (doc != null) {
 
 **Call-to-Action:** Δοκιμάστε να εφαρμόσετε αυτή τη λύση στο επόμενο έργο σας για να απλοποιήσετε τις μετατροπές PDF!
 
-## FAQ Section
-### Common Questions about Converting PDFs with Aspose.PDF Java
-1. **What formats can I convert a PDF into using Aspose.PDF?**  
-   - Μπορείτε να μετατρέψετε PDFs σε διάφορες μορφές συμπεριλαμβανομένων MobiXML, HTML και άλλων.  
-2. **How do I handle large files when converting to MobiXML?**  
-   - Σκεφτείτε την επεξεργασία σε παρτίδες και παρακολουθήστε στενά τους πόρους του συστήματος.  
-3. **Is it possible to convert without a license?**  
-   - Ναι, αλλά με περιορισμούς όπως υδατογραφήματα αξιολόγησης στο αποτέλεσμα.  
-4. **Can this process be automated for multiple files?**  
-   - Απόλυτα! Χρησιμοποιήστε scripts ή ενσωματώστε σε batch processes για αυτοματοποίηση.  
-5. **What if I encounter memory issues during conversion?**  
-   - Αποδεσμεύστε άμεσα τα αντικείμενα Document και βελτιστοποιήστε το περιβάλλον Java σας.
-
 ## Additional Frequently Asked Questions
 **Q: How does the temporary license aspose pdf differ from a full license?**  
 A: Η προσωρινή άδεια αφαιρεί τα υδατογραφήματα αξιολόγησης για περιορισμένο χρονικό διάστημα, επιτρέποντας απεριόριστη δοκιμή.
@@ -156,6 +143,22 @@ A: Μπορείτε να τροποποιήσετε τις ιδιότητες μ
 **Q: Which Java version provides the best performance with Aspose.PDF?**  
 A: Η Java 11 και νεότερες προσφέρουν βελτιωμένο GC και διαχείριση μνήμης, ωφελώντας την επεξεργασία μεγάλων εγγράφων.
 
+**Q: What formats can I convert a PDF into using Aspose.PDF?**  
+A: Μπορείτε να μετατρέψετε PDFs σε διάφορες μορφές συμπεριλαμβανομένων MobiXML, HTML και άλλων.  
+
+**Q: How do I handle large files when converting to MobiXML?**  
+A: Σκεφτείτε την επεξεργασία σε παρτίδες και παρακολουθήστε στενά τους πόρους του συστήματος.  
+
+**Q: Is it possible to convert without a license?**  
+A: Ναι, αλλά με περιορισμούς όπως υδατογραφήματα αξιολόγησης στο αποτέλεσμα.  
+
+**Q: Can this process be automated for multiple files?**  
+A: Απόλυτα! Χρησιμοποιήστε scripts ή ενσωματώστε σε batch processes για αυτοματοποίηση.  
+
+**Q: What if I encounter memory issues during conversion?**  
+A: Αποδεσμεύστε άμεσα τα αντικείμενα Document και βελτιστοποιήστε το περιβάλλον Java σας.
+
+### Common Questions about Converting PDFs with Aspose.PDF Java
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/java/)
 - [Download Aspose.PDF](https://releases.aspose.com/pdf/java/)

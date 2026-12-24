@@ -224,18 +224,6 @@ Ora disponi di una ricetta completa, pronta per la produzione, per **generare PD
 
 Pronto per implementare? Prendi la libreria, copia gli snippet e inizia a convertire SVG in PDF oggi stesso!
 
-## Sezione FAQ
-1. **Come risolvere gli errori 'file not found' quando si caricano file SVG?**  
-   - Verifica nuovamente i percorsi dei file e assicurati che siano relativi alla radice del progetto o utilizza un percorso assoluto.  
-2. **Aspose.PDF può gestire grafiche SVG complesse in modo efficiente?**  
-   - Sì, elabora immagini vettoriali intricate, sebbene file estremamente grandi possano trarre vantaggio dalle opzioni di streaming.  
-3. **Cosa fare se l'output PDF appare distorto?**  
-   - Rivedi le impostazioni di scaling e dimensione pagina di `SvgLoadOptions`; regolare `setScale` spesso risolve le discrepanze di dimensione.  
-4. **Esiste un modo per convertire in batch più SVG in PDF?**  
-   - Assolutamente — avvolgi il codice di conversione in un ciclo `for` che itera sui file in una directory.  
-5. **Come integrazione Aspose.PDF con altre librerie Java?**  
-   - La libreria segue le convenzioni Java standard, quindi puoi combinarla con Spring, Jakarta EE o qualsiasi altro framework tramite dipendenze Maven/Gradle.
-
 ## Domande frequenti
 **Q: È necessaria una licenza a pagamento per l'uso commerciale?**  
 A: Sì, è richiesta una licenza valida di Aspose.PDF per Java per le distribuzioni in produzione; è disponibile una prova gratuita per la valutazione.  
@@ -251,6 +239,21 @@ A: Risolve i percorsi relativi delle immagini durante la conversione; assicurati
 
 **Q: Esiste un supporto integrato per la conformità PDF/A dopo la conversione?**  
 A: Sì — dopo il salvataggio, chiama `doc.convertToPdfA(PdfAStandard.PdfA1b)` per generare un file conforme a PDF/A‑1b.
+
+**Q: Come risolvere gli errori 'file not found' quando si caricano file SVG?**  
+A: Verifica nuovamente i percorsi dei file e assicurati che siano relativi alla radice del progetto o utilizza un percorso assoluto.  
+
+**Q: Aspose.PDF può gestire grafiche SVG complesse in modo efficiente?**  
+A: Sì, elabora immagini vettoriali intricate, sebbene file estremamente grandi possano trarre vantaggio dalle opzioni di streaming.  
+
+**Q: Cosa fare se l'output PDF appare distorto?**  
+A: Rivedi le impostazioni di scaling e dimensione pagina di `SvgLoadOptions`; regolare `setScale` spesso risolve le discrepanze di dimensione.  
+
+**Q: Esiste un modo per convertire in batch più SVG in PDF?**  
+A: Assolutamente — avvolgi il codice di conversione in un ciclo `for` che itera sui file in una directory.  
+
+**Q: Come integrazione Aspose.PDF con altre librerie Java?**  
+A: La libreria segue le convenzioni Java standard, quindi puoi combinarla con Spring, Jakarta EE o qualsiasi altro framework tramite dipendenze Maven/Gradle.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/java/)

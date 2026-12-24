@@ -63,9 +63,7 @@ schemas:
 
       - Real‑world use cases for a **java pdf conversion library**
 
-
       Let''s begin by outlining the prerequisites.
-
 
       ## Quick Answers
 
@@ -247,20 +245,19 @@ doc.save(outputDir + "/renderPDFDataLayersAsSeparateHTMLLayerElement.html", html
 **Q:** أين يمكنني العثور على الدعم إذا واجهت مشكلات مع Aspose.PDF؟  
 **A:** زر [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10) للمجتمع والدعم الرسمي.
 
-## الأسئلة المتكررة
-**Q:** هل يمكنني استخدام هذا النهج لعرض طبقات PDF في تطبيق Spring Boot؟  
+**Q: هل يمكنني استخدام هذا النهج لعرض طبقات PDF في تطبيق Spring Boot؟**  
 **A:** بالتأكيد. تعمل نفس فئات Aspose.PDF في أي بيئة Java، بما في ذلك Spring Boot، طالما أن المكتبة موجودة في مسار الفئة.
 
-**Q:** هل يؤثر خيار `setConvertMarkedContentToLayers` على استخراج النص؟  
+**Q: هل يؤثر خيار `setConvertMarkedContentToLayers` على استخراج النص؟**  
 **A:** يؤثر فقط على عملية تحويل HTML. لا تتأثر واجهات برمجة استخراج النص.
 
-**Q:** ماذا لو كان PDF يحتوي على طبقات مشفرة؟  
+**Q: ماذا لو كان PDF يحتوي على طبقات مشفرة؟**  
 **A:** حمّل المستند باستخدام كلمة المرور المناسبة عبر `new Document(path, password)`، ثم طبّق نفس خيارات HTML.
 
-**Q:** هل هناك طريقة لتنسيق كل طبقة HTML على حدة؟  
+**Q: هل هناك طريقة لتنسيق كل طبقة HTML على حدة؟**  
 **A:** بعد التحويل، تُغلف كل طبقة في `<div>` منفصل بمعرف فريد، مما يتيح لك استهدافها باستخدام CSS أو JavaScript.
 
-**Q:** أي إصدار من Aspose.PDF مطلوب لعرض الطبقات؟  
+**Q: أي إصدار من Aspose.PDF مطلوب لعرض الطبقات؟**  
 **A:** ميزة `setConvertMarkedContentToLayers` متوفرة منذ الإصدار 20.9؛ يستخدم هذا الدرس الإصدار 25.3.
 
 ## الموارد

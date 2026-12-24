@@ -199,27 +199,25 @@ A2: Un valore di qualità 100 garantisce immagini ad alta qualità, ma puoi rego
 A3: Usa try‑with‑resources per gestire gli stream in modo efficiente, monitora l'uso della memoria e considera di suddividere le attività di elaborazione se necessario.
 
 **Q4: Posso convertire PDF in altri formati immagine usando Aspose.PDF?**  
-A5: Sì, Aspose.PDF supporta vari formati immagine oltre JPEG. Consulta la documentazione per maggiori dettagli.
+A4: Sì, Aspose.PDF supporta vari formati immagine oltre JPEG. Consulta la documentazione per maggiori dettagli.
 
 **Q5: Dove posso trovare supporto se incontro problemi con Aspose.PDF?**  
 A5: Visita [Aspose's official forum](https://forum.aspose.com/) per supporto e discussioni della community.
 
-## Domande frequenti
+**Q6: La libreria è compatibile con Java 11 e versioni successive?**  
+A6: Assolutamente. Aspose.PDF per Java funziona su qualsiasi runtime JDK 8+, inclusi Java 11, 17 e versioni successive.
 
-**Q: La libreria è compatibile con Java 11 e versioni successive?**  
-A: Assolutamente. Aspose.PDF per Java funziona su qualsiasi runtime JDK 8+, inclusi Java 11, 17 e versioni successive.
+**Q7: Posso convertire PDF protetti da password?**  
+A7: Sì. Carica il documento con il parametro password (`new Document(path, password)`) prima della conversione.
 
-**Q: Posso convertire PDF protetti da password?**  
-A: Sì. Carica il documento con il parametro password (`new Document(path, password)`) prima della conversione.
+**Q8: Come gestisce la conversione la grafica vettoriale?**  
+A8: Gli elementi vettoriali vengono rasterizzati alla DPI specificata, preservando la fedeltà visiva nell'immagine JPEG risultante.
 
-**Q: Come gestisce la conversione la grafica vettoriale?**  
-A: Gli elementi vettoriali vengono rasterizzati alla DPI specificata, preservando la fedeltà visiva nell'immagine JPEG risultante.
+**Q9: Cosa fare se ho bisogno di sfondi trasparenti?**  
+A9: JPEG non supporta la trasparenza; passa a PNG o TIFF se ti serve un canale alfa.
 
-**Q: Cosa fare se ho bisogno di sfondi trasparenti?**  
-A: JPEG non supporta la trasparenza; passa a PNG o TIFF se ti serve un canale alfa.
-
-**Q: La versione di prova aggiunge filigrane?**  
-A: La prova gratuita aggiunge una piccola filigrana sulla prima pagina di ogni immagine generata. Una versione con licenza rimuove tutte le filigrane.
+**Q10: La versione di prova aggiunge filigrane?**  
+A10: La prova gratuita aggiunge una piccola filigrana sulla prima pagina di ogni immagine generata. Una versione con licenza rimuove tutte le filigrane.
 
 **Last Updated:** 2026-04-11  
 **Tested With:** Aspose.PDF 25.3 for Java  

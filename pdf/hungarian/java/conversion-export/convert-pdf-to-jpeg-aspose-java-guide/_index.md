@@ -199,27 +199,25 @@ A2: A 100-as minőségi beállítás magas minőségű képeket biztosít, de ig
 A3: Használjon try‑with‑resources‑t a streamek hatékony kezeléséhez, figyelje a memóriahasználatot, és szükség esetén fontolja meg a feldolgozási feladatok szétbontását.
 
 **Q4: Konvertálhatok PDF‑eket más képformátumokra az Aspose.PDF‑vel?**  
-A5: Igen, az Aspose.PDF számos képformátumot támogat a JPEG‑en kívül is. Tekintse meg a dokumentációt a részletekért.
+A4: Igen, az Aspose.PDF számos képformátumot támogat a JPEG‑en kívül is. Tekintse meg a dokumentációt a részletekért.
 
 **Q5: Hol találok támogatást, ha problémám adódik az Aspose.PDF‑vel?**  
 A5: Látogassa meg az [Aspose hivatalos fórumát](https://forum.aspose.com/) a támogatás és a közösségi megbeszélésekért.
 
-## Gyakran Ismételt Kérdések
+**Q6: Kompatibilis a könyvtár a Java 11‑gyel és újabb verziókkal?**  
+A6: Teljesen. Az Aspose.PDF for Java bármely JDK 8+ környezeten fut, beleértve a Java 11, 17 és későbbi verziókat.
 
-**Q: Kompatibilis a könyvtár a Java 11‑gyel és újabb verziókkal?**  
-A: Teljesen. Az Aspose.PDF for Java bármely JDK 8+ környezeten fut, beleértve a Java 11, 17 és későbbi verziókat.
+**Q7: Konvertálhatok jelszóval védett PDF‑eket?**  
+A7: Igen. Töltse be a dokumentumot a jelszó paraméterrel (`new Document(path, password)`) a konvertálás előtt.
 
-**Q: Konvertálhatok jelszóval védett PDF‑eket?**  
-A: Igen. Töltse be a dokumentumot a jelszó paraméterrel (`new Document(path, password)`) a konvertálás előtt.
+**Q8: Hogyan kezeli a konvertálás a vektoros grafikákat?**  
+A8: A vektor elemek a megadott DPI‑n rasterizálódnak, megőrizve a vizuális hűséget a kapott JPEG‑ben.
 
-**Q: Hogyan kezeli a konvertálás a vektoros grafikákat?**  
-A: A vektor elemek a megadott DPI‑n rasterizálódnak, megőrizve a vizuális hűséget a kapott JPEG‑ben.
+**Q9: Mi a teendő, ha átlátszó háttérre van szükség?**  
+A9: A JPEG nem támogatja az átlátszóságot; válasszon PNG vagy TIFF formátumot, ha alfa csatornára van szükség.
 
-**Q: Mi a teendő, ha átlátszó háttérre van szükség?**  
-A: A JPEG nem támogatja az átlátszóságot; válasszon PNG vagy TIFF formátumot, ha alfa csatornára van szükség.
-
-**Q: Hozzáad a próba verzió vízjeleket?**  
-A: Az ingyenes próba egy kis vízjelet helyez az első oldalra minden generált képnél. A licencelt verzió eltávolítja az összes vízjelet.
+**Q10: Hozzáad a próba verzió vízjeleket?**  
+A10: Az ingyenes próba egy kis vízjelet helyez az első oldalra minden generált képnél. A licencelt verzió eltávolítja az összes vízjelet.
 
 ---
 

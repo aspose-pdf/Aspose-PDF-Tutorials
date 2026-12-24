@@ -235,23 +235,6 @@ document.save(outputDir + "Result.pdf");
 
 准备好实现了吗？获取库文件，复制代码片段，立即开始将 SVG 转换为 PDF 吧！
 
-## FAQ Section
-
-1. **如何解决加载 SVG 文件时的 “文件未找到” 错误？**  
-   - 再次检查文件路径，确保相对于项目根目录或使用绝对路径。  
-
-2. **Aspose.PDF 能高效处理复杂的 SVG 图形吗？**  
-   - 能，它能够处理复杂的矢量图像，极大文件可能需要启用流式选项以提升性能。  
-
-3. **如果 PDF 输出失真该怎么办？**  
-   - 检查 `SvgLoadOptions` 的缩放和页面尺寸设置；调整 `setScale` 通常可以解决尺寸不匹配问题。  
-
-4. **是否可以批量将多个 SVG 转换为 PDF？**  
-   - 当然——在遍历目录中文件的 `for` 循环中包装转换代码即可。  
-
-5. **如何将 Aspose.PDF 与其他 Java 库集成？**  
-   - 该库遵循标准 Java 约定，您可以通过 Maven/Gradle 依赖将其与 Spring、Jakarta EE 或其他框架结合使用。
-
 ## Frequently Asked Questions
 
 **问：商业使用是否需要付费许可证？**  
@@ -268,6 +251,21 @@ document.save(outputDir + "Result.pdf");
 
 **问：转换后是否内置支持 PDF/A 合规？**  
 答：是的——保存后调用 `doc.convertToPdfA(PdfAStandard.PdfA1b)` 即可生成符合 PDF/A‑1b 标准的文件。
+
+**问: 如何解决加载 SVG 文件时的 “文件未找到” 错误？**  
+答: 再次检查文件路径，确保相对于项目根目录或使用绝对路径。  
+
+**问: Aspose.PDF 能高效处理复杂的 SVG 图形吗？**  
+答: 能，它能够处理复杂的矢量图像，极大文件可能需要启用流式选项以提升性能。  
+
+**问: 如果 PDF 输出失真该怎么办？**  
+答: 检查 `SvgLoadOptions` 的缩放和页面尺寸设置；调整 `setScale` 通常可以解决尺寸不匹配问题。  
+
+**问: 是否可以批量将多个 SVG 转换为 PDF？**  
+答: 当然——在遍历目录中文件的 `for` 循环中包装转换代码即可。  
+
+**问: 如何将 Aspose.PDF 与其他 Java 库集成？**  
+答: 该库遵循标准 Java 约定，您可以通过 Maven/Gradle 依赖将其与 Spring、Jakarta EE 或其他框架结合使用。
 
 ## 资源
 

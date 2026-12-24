@@ -199,27 +199,25 @@ A2: A quality setting of 100 ensures high‑quality images, but you can adjust b
 A3: Use try‑with‑resources to manage streams efficiently, monitor memory usage, and consider splitting processing tasks if necessary.
 
 **Q4: Can I convert PDFs to other image formats using Aspose.PDF?**  
-A5: Yes, Aspose.PDF supports various image formats beyond JPEG. Check the documentation for more details.
+A4: Yes, Aspose.PDF supports various image formats beyond JPEG. Check the documentation for more details.
 
 **Q5: Where can I find support if I run into issues with Aspose.PDF?**  
 A5: Visit [Aspose's official forum](https://forum.aspose.com/) for support and community discussions.
 
-## Frequently Asked Questions
+**Q6: Is the library compatible with Java 11 and newer?**  
+A6: Absolutely. Aspose.PDF for Java runs on any JDK 8+ runtime, including Java 11, 17, and later.
 
-**Q: Is the library compatible with Java 11 and newer?**  
-A: Absolutely. Aspose.PDF for Java runs on any JDK 8+ runtime, including Java 11, 17, and later.
+**Q7: Can I convert password‑protected PDFs?**  
+A7: Yes. Load the document with the password parameter (`new Document(path, password)`) before conversion.
 
-**Q: Can I convert password‑protected PDFs?**  
-A: Yes. Load the document with the password parameter (`new Document(path, password)`) before conversion.
+**Q8: How does the conversion handle vector graphics?**  
+A8: Vector elements are rasterized at the specified DPI, preserving visual fidelity in the resulting JPEG.
 
-**Q: How does the conversion handle vector graphics?**  
-A: Vector elements are rasterized at the specified DPI, preserving visual fidelity in the resulting JPEG.
+**Q9: What if I need transparent backgrounds?**  
+A9: JPEG does not support transparency; switch to PNG or TIFF if you need an alpha channel.
 
-**Q: What if I need transparent backgrounds?**  
-A: JPEG does not support transparency; switch to PNG or TIFF if you need an alpha channel.
-
-**Q: Does the trial version add watermarks?**  
-A: The free trial adds a small watermark on the first page of each generated image. A licensed version removes all watermarks.
+**Q10: Does the trial version add watermarks?**  
+A10: The free trial adds a small watermark on the first page of each generated image. A licensed version removes all watermarks.
 
 ---
 

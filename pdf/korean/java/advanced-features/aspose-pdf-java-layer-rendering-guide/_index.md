@@ -63,9 +63,7 @@ schemas:
 
       - Real‑world use cases for a **java pdf conversion library**
 
-
       Let''s begin by outlining the prerequisites.
-
 
       ## Quick Answers
 
@@ -247,21 +245,19 @@ doc.save(outputDir + "/renderPDFDataLayersAsSeparateHTMLLayerElement.html", html
 **Q:** Aspose.PDF 사용 중 문제가 발생하면 어디서 지원을 받나요?  
 **A:** 커뮤니티 및 공식 지원을 위해 [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)을 방문하세요.
 
-## 자주 묻는 질문
-
-**Q:** 이 방법을 Spring Boot 애플리케이션에서 PDF 레이어를 렌더링하는 데 사용할 수 있나요?**  
+**Q: 이 방법을 Spring Boot 애플리케이션에서 PDF 레이어를 렌더링하는 데 사용할 수 있나요?**  
 **A:** 물론 가능합니다. 동일한 Aspose.PDF 클래스는 Spring Boot를 포함한 모든 Java 환경에서 라이브러리만 클래스패스에 있으면 동작합니다.
 
-**Q:** `setConvertMarkedContentToLayers` 옵션이 텍스트 추출에 영향을 미치나요?**  
+**Q: `setConvertMarkedContentToLayers` 옵션이 텍스트 추출에 영향을 미치나요?**  
 **A:** 이 옵션은 HTML 변환 과정에만 영향을 미칩니다. 텍스트 추출 API는 그대로 사용 가능합니다.
 
-**Q:** PDF에 암호화된 레이어가 포함되어 있으면 어떻게 하나요?**  
+**Q: PDF에 암호화된 레이어가 포함되어 있으면 어떻게 하나요?**  
 **A:** `new Document(path, password)`와 같이 적절한 비밀번호를 사용해 문서를 로드한 뒤 동일한 HTML 옵션을 적용합니다.
 
-**Q:** 각 HTML 레이어를 개별적으로 스타일링할 수 있나요?**  
+**Q: 각 HTML 레이어를 개별적으로 스타일링할 수 있나요?**  
 **A:** 변환 후 각 레이어는 고유 ID가 부여된 별도 `<div>`로 감싸지므로 CSS나 JavaScript로 개별 타깃팅이 가능합니다.
 
-**Q:** 레이어 렌더링을 지원하는 Aspose.PDF 버전은 어느 것인가요?**  
+**Q: 레이어 렌더링을 지원하는 Aspose.PDF 버전은 어느 것인가요?**  
 **A:** `setConvertMarkedContentToLayers` 기능은 버전 20.9부터 제공되며, 이 튜토리얼은 버전 25.3을 기준으로 작성되었습니다.
 
 ## 리소스

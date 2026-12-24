@@ -200,27 +200,25 @@ A2: Cài đặt chất lượng 100 đảm bảo hình ảnh chất lượng cao
 A3: Use try‑with‑resources to manage streams efficiently, monitor memory usage, and consider splitting processing tasks if necessary.
 
 **Q4: Tôi có thể chuyển đổi PDF sang các định dạng hình ảnh khác bằng Aspose.PDF không?**  
-A5: Có, Aspose.PDF hỗ trợ nhiều định dạng hình ảnh ngoài JPEG. Kiểm tra tài liệu để biết thêm chi tiết.
+A4: Có, Aspose.PDF hỗ trợ nhiều định dạng hình ảnh ngoài JPEG. Kiểm tra tài liệu để biết thêm chi tiết.
 
 **Q5: Tôi có thể tìm hỗ trợ ở đâu nếu gặp vấn đề với Aspose.PDF?**  
 A5: Visit [Aspose's official forum](https://forum.aspose.com/) for support and community discussions.
 
-## Câu hỏi thường gặp
+**Q6: Thư viện có tương thích với Java 11 và các phiên bản mới hơn không?**  
+A6: Absolutely. Aspose.PDF for Java runs on any JDK 8+ runtime, including Java 11, 17, and later.
 
-**Q: Thư viện có tương thích với Java 11 và các phiên bản mới hơn không?**  
-A: Absolutely. Aspose.PDF for Java runs on any JDK 8+ runtime, including Java 11, 17, and later.
+**Q7: Tôi có thể chuyển đổi PDF được bảo vệ bằng mật khẩu không?**  
+A7: Yes. Load the document with the password parameter (`new Document(path, password)`) before conversion.
 
-**Q: Tôi có thể chuyển đổi PDF được bảo vệ bằng mật khẩu không?**  
-A: Yes. Load the document with the password parameter (`new Document(path, password)`) before conversion.
+**Q8: Quá trình chuyển đổi xử lý đồ họa vector như thế nào?**  
+A8: Vector elements are rasterized at the specified DPI, preserving visual fidelity in the resulting JPEG.
 
-**Q: Quá trình chuyển đổi xử lý đồ họa vector như thế nào?**  
-A: Vector elements are rasterized at the specified DPI, preserving visual fidelity in the resulting JPEG.
+**Q9: Nếu tôi cần nền trong suốt thì sao?**  
+A9: JPEG does not support transparency; switch to PNG or TIFF if you need an alpha channel.
 
-**Q: Nếu tôi cần nền trong suốt thì sao?**  
-A: JPEG does not support transparency; switch to PNG or TIFF if you need an alpha channel.
-
-**Q: Phiên bản dùng thử có thêm watermark không?**  
-A: The free trial adds a small watermark on the first page of each generated image. A licensed version removes all watermarks.
+**Q10: Phiên bản dùng thử có thêm watermark không?**  
+A10: The free trial adds a small watermark on the first page of each generated image. A licensed version removes all watermarks.
 
 ---
 

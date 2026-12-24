@@ -189,37 +189,35 @@ try (OutputStream imageStream = new FileOutputStream(outputDir + "/Converted_Ima
 
 ## FAQ 部分
 
-**Q1：可以免费使用 Aspose.PDF 吗？**  
-A1：可以，免费试用提供有限功能。您可以通过购买或获取临时许可证进行升级。
+**Q1: 可以免费使用 Aspose.PDF 吗？**  
+A1: 可以，免费试用提供有限功能。您可以通过购买或获取临时许可证进行升级。
 
-**Q2：JPEG 转换应设置什么图像质量？**  
-A2：质量设为 100 可确保高质量图像，但可根据具体需求和性能考虑进行调整。
+**Q2: JPEG 转换应设置什么图像质量？**  
+A2: 质量设为 100 可确保高质量图像，但可根据具体需求和性能考虑进行调整。
 
-**Q3：如何在 Java 中使用 Aspose.PDF 处理大型 PDF 文件？**  
-A3：使用 try‑with‑resources 高效管理流，监控内存使用，并在必要时将处理任务拆分。
+**Q3: 如何在 Java 中使用 Aspose.PDF 处理大型 PDF 文件？**  
+A3: 使用 try‑with‑resources 高效管理流，监控内存使用，并在必要时将处理任务拆分。
 
-**Q4：可以使用 Aspose.PDF 将 PDF 转换为其他图像格式吗？**  
-A5：可以，Aspose.PDF 支持 JPEG 之外的多种图像格式。详情请查阅官方文档。
+**Q4: 可以使用 Aspose.PDF 将 PDF 转换为其他图像格式吗？**  
+A4: 可以，Aspose.PDF 支持 JPEG 之外的多种图像格式。详情请查阅官方文档。
 
-**Q5：如果在使用 Aspose.PDF 时遇到问题，在哪里可以获取支持？**  
-A5：访问 [Aspose 的官方论坛](https://forum.aspose.com/) 获取支持和社区讨论。
+**Q5: 如果在使用 Aspose.PDF 时遇到问题，在哪里可以获取支持？**  
+A5: 访问 [Aspose 的官方论坛](https://forum.aspose.com/) 获取支持和社区讨论。
 
-## 常见问题
+**Q6: 该库是否兼容 Java 11 及更高版本？**  
+A6: 完全兼容。Aspose.PDF for Java 可在任何 JDK 8+ 环境运行，包括 Java 11、17 及更高版本。
 
-**Q：该库是否兼容 Java 11 及更高版本？**  
-A：完全兼容。Aspose.PDF for Java 可在任何 JDK 8+ 环境运行，包括 Java 11、17 及更高版本。
+**Q7: 能否转换受密码保护的 PDF？**  
+A7: 可以。在转换前使用带密码参数的构造函数加载文档（`new Document(path, password)`）。
 
-**Q：能否转换受密码保护的 PDF？**  
-A：可以。在转换前使用带密码参数的构造函数加载文档（`new Document(path, password)`）。
+**Q8: 转换时如何处理矢量图形？**  
+A8: 矢量元素会在指定 DPI 下栅格化，保持在生成的 JPEG 中的视觉保真度。
 
-**Q：转换时如何处理矢量图形？**  
-A：矢量元素会在指定 DPI 下栅格化，保持在生成的 JPEG 中的视觉保真度。
+**Q9: 如果需要透明背景怎么办？**  
+A9: JPEG 不支持透明度；如需 alpha 通道，请改用 PNG 或 TIFF。
 
-**Q：如果需要透明背景怎么办？**  
-A：JPEG 不支持透明度；如需 alpha 通道，请改用 PNG 或 TIFF。
-
-**Q：试用版会添加水印吗？**  
-A：免费试用会在每个生成图像的第一页添加小水印。购买许可证后可去除所有水印。
+**Q10: 试用版会添加水印吗？**  
+A10: 免费试用会在每个生成图像的第一页添加小水印。购买许可证后可去除所有水印。
 
 ---
 

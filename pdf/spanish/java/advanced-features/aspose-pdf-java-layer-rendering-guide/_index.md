@@ -65,9 +65,7 @@ schemas:
 
       - Real‑world use cases for a **java pdf conversion library**
 
-
       Let''s begin by outlining the prerequisites.
-
 
       ## Quick Answers
 
@@ -249,21 +247,19 @@ Al seguir esta guía, ha aprendido a abrir y manipular archivos PDF usando Aspos
 **P:** ¿Dónde encuentro soporte si tengo problemas con Aspose.PDF?  
 **R:** Visite el [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10) para obtener ayuda de la comunidad y del soporte oficial.
 
-## Preguntas frecuentes adicionales
-
-**P:** ¿Puedo usar este enfoque para renderizar capas PDF en una aplicación Spring Boot?**  
+**P: ¿Puedo usar este enfoque para renderizar capas PDF en una aplicación Spring Boot?**  
 **R:** Absolutamente. Las mismas clases de Aspose.PDF funcionan en cualquier entorno Java, incluido Spring Boot, siempre que la biblioteca esté en el classpath.
 
-**P:** ¿Afecta la opción `setConvertMarkedContentToLayers` la extracción de texto?**  
+**P: ¿Afecta la opción `setConvertMarkedContentToLayers` la extracción de texto?**  
 **R:** Solo influye en el proceso de conversión a HTML. Las API de extracción de texto permanecen sin cambios.
 
-**P:** ¿Qué ocurre si mi PDF contiene capas encriptadas?**  
+**P: ¿Qué ocurre si mi PDF contiene capas encriptadas?**  
 **R:** Cargue el documento con la contraseña adecuada usando `new Document(path, password)`, luego aplique las mismas opciones HTML.
 
-**P:** ¿Hay forma de estilizar cada capa HTML individualmente?**  
+**P: ¿Hay forma de estilizar cada capa HTML individualmente?**  
 **R:** Después de la conversión, cada capa se envuelve en un `<div>` separado con un ID único, lo que le permite dirigirse a ellas mediante CSS o JavaScript.
 
-**P:** ¿Qué versión de Aspose.PDF se requiere para la renderización de capas?**  
+**P: ¿Qué versión de Aspose.PDF se requiere para la renderización de capas?**  
 **R:** La función `setConvertMarkedContentToLayers` está disponible desde la versión 20.9; este tutorial utiliza la versión 25.3.
 
 ## Recursos

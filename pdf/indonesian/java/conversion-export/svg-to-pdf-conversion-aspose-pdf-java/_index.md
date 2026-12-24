@@ -239,23 +239,6 @@ Anda kini memiliki resep lengkap dan siap produksi untuk **menghasilkan PDF dari
 
 Siap untuk mengimplementasikan? Dapatkan pustaka, salin potongan kode, dan mulailah mengonversi SVG ke PDF hari ini!
 
-## Bagian FAQ
-
-1. **Bagaimana cara mengatasi kesalahan 'file not found' saat memuat file SVG?**  
-   - Periksa kembali jalur file Anda dan pastikan mereka relatif terhadap akar proyek atau gunakan jalur absolut.
-
-2. **Apakah Aspose.PDF dapat menangani grafik SVG kompleks secara efisien?**  
-   - Ya, ia memproses gambar vektor rumit, meskipun file yang sangat besar mungkin mendapat manfaat dari opsi streaming.
-
-3. **Apa yang harus saya lakukan jika output PDF terlihat terdistorsi?**  
-   - Tinjau pengaturan skala dan ukuran halaman `SvgLoadOptions`; menyesuaikan `setScale` sering menyelesaikan ketidaksesuaian ukuran.
-
-4. **Apakah ada cara untuk mengonversi batch banyak SVG ke PDF?**  
-   - Tentu—bungkus kode konversi dalam loop `for` yang iterasi atas file dalam direktori.
-
-5. **Bagaimana cara mengintegrasikan Aspose.PDF dengan pustaka Java lainnya?**  
-   - Pustaka ini mengikuti konvensi Java standar, sehingga Anda dapat menggabungkannya dengan Spring, Jakarta EE, atau kerangka kerja lain melalui dependensi Maven/Gradle.
-
 ## Pertanyaan yang Sering Diajukan
 
 **T: Apakah saya memerlukan lisensi berbayar untuk penggunaan komersial?**  
@@ -272,6 +255,21 @@ J: Ia menyelesaikan jalur gambar relatif selama konversi; pastikan gambar terseb
 
 **T: Apakah ada dukungan bawaan untuk kepatuhan PDF/A setelah konversi?**  
 J: Ya—setelah menyimpan, panggil `doc.convertToPdfA(PdfAStandard.PdfA1b)` untuk menghasilkan file yang mematuhi PDF/A‑1b.
+
+**T: Bagaimana cara mengatasi kesalahan 'file not found' saat memuat file SVG?**  
+J: Periksa kembali jalur file Anda dan pastikan mereka relatif terhadap akar proyek atau gunakan jalur absolut.
+
+**T: Apakah Aspose.PDF dapat menangani grafik SVG kompleks secara efisien?**  
+J: Ya, ia memproses gambar vektor rumit, meskipun file yang sangat besar mungkin mendapat manfaat dari opsi streaming.
+
+**T: Apa yang harus saya lakukan jika output PDF terlihat terdistorsi?**  
+J: Tinjau pengaturan skala dan ukuran halaman `SvgLoadOptions`; menyesuaikan `setScale` sering menyelesaikan ketidaksesuaian ukuran.
+
+**T: Apakah ada cara untuk mengonversi batch banyak SVG ke PDF?**  
+J: Tentu—bungkus kode konversi dalam loop `for` yang iterasi atas file dalam direktori.
+
+**T: Bagaimana cara mengintegrasikan Aspose.PDF dengan pustaka Java lainnya?**  
+J: Pustaka ini mengikuti konvensi Java standar, sehingga Anda dapat menggabungkannya dengan Spring, Jakarta EE, atau kerangka kerja lain melalui dependensi Maven/Gradle.
 
 ## Sumber Daya
 

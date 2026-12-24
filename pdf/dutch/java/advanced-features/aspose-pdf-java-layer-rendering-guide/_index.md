@@ -65,9 +65,7 @@ schemas:
 
       - Real‑world use cases for a **java pdf conversion library**
 
-
       Let''s begin by outlining the prerequisites.
-
 
       ## Quick Answers
 
@@ -249,21 +247,19 @@ Door deze gids te volgen, heeft u geleerd hoe u PDF‑bestanden kunt openen en m
 **Q:** Waar vind ik ondersteuning als ik problemen ondervind met Aspose.PDF?  
 **A:** Bezoek het [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10) voor community‑ en officiële ondersteuning.
 
-## Veelgestelde vragen
-
-**Q:** Kan ik deze aanpak gebruiken om PDF‑lagen te renderen in een Spring Boot‑applicatie?**  
+**Q: Kan ik deze aanpak gebruiken om PDF‑lagen te renderen in een Spring Boot‑applicatie?**  
 **A:** Absoluut. Dezelfde Aspose.PDF‑klassen werken in elke Java‑omgeving, inclusief Spring Boot, zolang de bibliotheek op het classpath staat.
 
-**Q:** Heeft de `setConvertMarkedContentToLayers`‑optie invloed op teksteextractie?**  
+**Q: Heeft de `setConvertMarkedContentToLayers`‑optie invloed op teksteextractie?**  
 **A:** Het beïnvloedt alleen het HTML‑conversieproces. Tekst‑extractie‑API's blijven onaangetast.
 
-**Q:** Wat als mijn PDF versleutelde lagen bevat?**  
+**Q: Wat als mijn PDF versleutelde lagen bevat?**  
 **A:** Laad het document met het juiste wachtwoord via `new Document(path, password)`, en pas vervolgens dezelfde HTML‑opties toe.
 
-**Q:** Is er een manier om elke HTML‑laag individueel te stylen?**  
+**Q: Is er een manier om elke HTML‑laag individueel te stylen?**  
 **A:** Na conversie wordt elke laag omgeven door een afzonderlijk `<div>` met een unieke ID, waardoor u ze kunt targeten met CSS of JavaScript.
 
-**Q:** Welke versie van Aspose.PDF is vereist voor laagrendering?**  
+**Q: Welke versie van Aspose.PDF is vereist voor laagrendering?**  
 **A:** De `setConvertMarkedContentToLayers`‑functie is beschikbaar sinds versie 20.9; deze tutorial gebruikt versie 25.3.
 
 ## Resources

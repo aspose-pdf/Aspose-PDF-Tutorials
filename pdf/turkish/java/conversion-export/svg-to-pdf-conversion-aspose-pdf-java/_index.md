@@ -238,23 +238,6 @@ Artık Aspose.PDF for Java kullanarak **SVG'den PDF oluşturma** için eksiksiz,
 
 Uygulamaya hazır mısınız? Kütüphaneyi indirin, kod parçacıklarını kopyalayın ve bugün SVG'leri PDF'ye dönüştürmeye başlayın!
 
-## SSS Bölümü
-
-1. **SVG dosyaları yüklerken 'dosya bulunamadı' hatalarını nasıl çözerim?**  
-   - Dosya yollarınızı iki kez kontrol edin ve proje köküne göre göreli olduğundan emin olun ya da mutlak bir yol kullanın.
-
-2. **Aspose.PDF karmaşık SVG grafiklerini verimli bir şekilde işleyebilir mi?**  
-   - Evet, karmaşık vektör görüntülerini işler; ancak çok büyük dosyalar akıtma seçeneklerinden faydalanabilir.
-
-3. **PDF çıktısı bozuk görünüyorsa ne yapmalıyım?**  
-   - `SvgLoadOptions` ölçekleme ve sayfa‑boyutu ayarlarını gözden geçirin; `setScale` ayarı genellikle boyut uyumsuzluklarını çözer.
-
-4. **Birden fazla SVG'yi toplu olarak PDF'ye dönüştürmenin bir yolu var mı?**  
-   - Kesinlikle—dönüşüm kodunu bir dizindeki dosyalar üzerinde dönen bir `for` döngüsü içinde sarın.
-
-5. **Aspose.PDF'yi diğer Java kütüphaneleriyle nasıl entegre ederim?**  
-   - Kütüphane standart Java konvansiyonlarını izler; bu yüzden Maven/Gradle bağımlılıkları aracılığıyla Spring, Jakarta EE veya başka bir çerçeveyle birleştirebilirsiniz.
-
 ## Sıkça Sorulan Sorular
 
 **S: Ticari kullanım için ücretli bir lisansa ihtiyacım var mı?**  
@@ -271,6 +254,21 @@ C: Dönüşüm sırasında göreli görüntü yollarını çözer; bu görüntü
 
 **S: Dönüşüm sonrası PDF/A uyumluluğu için yerleşik destek var mı?**  
 C: Evet—kaydetme işleminden sonra `doc.convertToPdfA(PdfAStandard.PdfA1b)` çağrısı yaparak PDF/A‑1b uyumlu bir dosya oluşturabilirsiniz.
+
+**S: SVG dosyaları yüklerken 'dosya bulunamadı' hatalarını nasıl çözerim?**  
+C: Dosya yollarınızı iki kez kontrol edin ve proje köküne göre göreli olduğundan emin olun ya da mutlak bir yol kullanın.
+
+**S: Aspose.PDF karmaşık SVG grafiklerini verimli bir şekilde işleyebilir mi?**  
+C: Evet, karmaşık vektör görüntülerini işler; ancak çok büyük dosyalar akıtma seçeneklerinden faydalanabilir.
+
+**S: PDF çıktısı bozuk görünüyorsa ne yapmalıyım?**  
+C: `SvgLoadOptions` ölçekleme ve sayfa‑boyutu ayarlarını gözden geçirin; `setScale` ayarı genellikle boyut uyumsuzluklarını çözer.
+
+**S: Birden fazla SVG'yi toplu olarak PDF'ye dönüştürmenin bir yolu var mı?**  
+C: Kesinlikle—dönüşüm kodunu bir dizindeki dosyalar üzerinde dönen bir `for` döngüsü içinde sarın.
+
+**S: Aspose.PDF'yi diğer Java kütüphaneleriyle nasıl entegre ederim?**  
+C: Kütüphane standart Java konvansiyonlarını izler; bu yüzden Maven/Gradle bağımlılıkları aracılığıyla Spring, Jakarta EE veya başka bir çerçeveyle birleştirebilirsiniz.
 
 ## Kaynaklar
 

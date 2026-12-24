@@ -125,19 +125,6 @@ if (doc != null) {
 
 **Call-to-Action:** 在下一个项目中尝试实现此方案，以简化 PDF 转换流程！
 
-## FAQ Section
-### Common Questions about Converting PDFs with Aspose.PDF Java
-1. **What formats can I convert a PDF into using Aspose.PDF?**  
-   - 您可以将 PDF 转换为多种格式，包括 MobiXML、HTML 等。  
-2. **How do I handle large files when converting to MobiXML?**  
-   - 建议分批处理，并密切监控系统资源。  
-3. **Is it possible to convert without a license?**  
-   - 可以，但输出会带有评估水印等限制。  
-4. **Can this process be automated for multiple files?**  
-   - 完全可以！使用脚本或集成到批处理流程中实现自动化。  
-5. **What if I encounter memory issues during conversion?**  
-   - 及时释放 Document 对象并优化 Java 环境。
-
 ## Additional Frequently Asked Questions
 **Q: How does the temporary license aspose pdf differ from a full license?**  
 A: 临时许可证在有限期限内去除评估水印，允许无限制测试。
@@ -154,6 +141,22 @@ A: 可以在保存前操作 `Document` 对象的 metadata 属性。
 **Q: Which Java version provides the best performance with Aspose.PDF?**  
 A: Java 11 及以上版本通常提供更好的 GC 与内存管理，利于大文档处理。
 
+**Q: What formats can I convert a PDF into using Aspose.PDF?**  
+A: 您可以将 PDF 转换为多种格式，包括 MobiXML、HTML 等。  
+
+**Q: How do I handle large files when converting to MobiXML?**  
+A: 建议分批处理，并密切监控系统资源。  
+
+**Q: Is it possible to convert without a license?**  
+A: 可以，但输出会带有评估水印等限制。  
+
+**Q: Can this process be automated for multiple files?**  
+A: 完全可以！使用脚本或集成到批处理流程中实现自动化。  
+
+**Q: What if I encounter memory issues during conversion?**  
+A: 及时释放 Document 对象并优化 Java 环境。
+
+### Common Questions about Converting PDFs with Aspose.PDF Java
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/java/)
 - [Download Aspose.PDF](https://releases.aspose.com/pdf/java/)

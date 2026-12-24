@@ -282,8 +282,6 @@ If the PDF is unsigned, you’ll see the “No digital signatures detected” me
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
 ## คำถามที่พบบ่อย (FAQ)
 
 **Q: Does this work with PDFs signed using Adobe Acrobat?**  

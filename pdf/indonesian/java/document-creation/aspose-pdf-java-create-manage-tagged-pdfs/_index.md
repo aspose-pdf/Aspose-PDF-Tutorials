@@ -250,23 +250,6 @@ Anda kini tahu cara **membuat PDF di Java**, menambahkan tag aksesibilitas, dan 
 - Bereksperimen dengan menambahkan gambar, tabel, dan font khusus.  
 - Integrasikan alur pembuatan PDF ke dalam layanan REST atau pekerjaan batch.  
 
-## Bagian FAQ
-
-1. **Bagaimana cara menangani pengecualian saat menyimpan file PDF?**  
-   - Gunakan blok `try‑catch` di sekitar `document.save(...)` untuk menangkap `IOException` dan `Exception`, serta pastikan Anda menutup semua stream dalam blok `finally`.  
-
-2. **Apakah Aspose.PDF untuk Java dapat digunakan dalam aplikasi web?**  
-   - Ya, perpustakaan ini bekerja baik di lingkungan Java mandiri maupun berbasis web, termasuk Spring Boot dan Jakarta EE.  
-
-3. **Apa perbedaan antara konten PDF berpenanda dan tidak berpenanda?**  
-   - PDF berpenanda memiliki pohon struktur logis dan metadata bahasa, memungkinkan pembaca layar menafsirkan konten dengan benar; PDF tidak berpenanda tidak memiliki informasi ini.  
-
-4. **Apakah ada dampak kinerja saat menambahkan elemen struktur teks?**  
-   - Beban tambahan minimal; menambahkan elemen paragraf menambah kurang dari 1 ms per operasi pada perangkat keras tipikal.  
-
-5. **Bagaimana saya dapat memastikan PDF saya dapat diakses oleh semua pengguna?**  
-   - Gunakan API penandaan, atur bahasa dokumen, dan validasi output dengan alat validasi PDF/UA.  
-
 ## Pertanyaan yang Sering Diajukan
 
 **T: Apakah saya memerlukan lisensi berbayar untuk penggunaan produksi?**  
@@ -283,6 +266,21 @@ J: Berikan kata sandi ke konstruktor `Document`: `new Document("file.pdf", new L
 
 **T: Apakah ada cara mengurangi ukuran file PDF setelah penandaan?**  
 J: Gunakan `document.compress()` atau `document.optimizeResources()` untuk menghapus objek yang tidak terpakai dan mengompres aliran.
+
+**T: Bagaimana cara menangani pengecualian saat menyimpan file PDF?**  
+J: Gunakan blok `try‑catch` di sekitar `document.save(...)` untuk menangkap `IOException` dan `Exception`, serta pastikan Anda menutup semua stream dalam blok `finally`.  
+
+**T: Apakah Aspose.PDF untuk Java dapat digunakan dalam aplikasi web?**  
+J: Ya, perpustakaan ini bekerja baik di lingkungan Java mandiri maupun berbasis web, termasuk Spring Boot dan Jakarta EE.  
+
+**T: Apa perbedaan antara konten PDF berpenanda dan tidak berpenanda?**  
+J: PDF berpenanda memiliki pohon struktur logis dan metadata bahasa, memungkinkan pembaca layar menafsirkan konten dengan benar; PDF tidak berpenanda tidak memiliki informasi ini.  
+
+**T: Apakah ada dampak kinerja saat menambahkan elemen struktur teks?**  
+J: Beban tambahan minimal; menambahkan elemen paragraf menambah kurang dari 1 ms per operasi pada perangkat keras tipikal.  
+
+**T: Bagaimana saya dapat memastikan PDF saya dapat diakses oleh semua pengguna?**  
+J: Gunakan API penandaan, atur bahasa dokumen, dan validasi output dengan alat validasi PDF/UA.  
 
 ## Sumber Daya
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/java/)

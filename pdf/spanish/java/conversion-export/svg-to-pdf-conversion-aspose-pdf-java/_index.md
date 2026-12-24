@@ -238,23 +238,6 @@ Ahora dispone de una receta completa y lista para producción para **generar PDF
 
 ¿Listo para implementar? Obtenga la biblioteca, copie los fragmentos y comience a convertir SVGs a PDFs hoy mismo!
 
-## Sección de preguntas frecuentes
-
-1. **¿Cómo resuelvo los errores 'archivo no encontrado' al cargar archivos SVG?**  
-   - Verifique sus rutas de archivo y asegúrese de que sean relativas a la raíz del proyecto o use una ruta absoluta.
-
-2. **¿Puede Aspose.PDF manejar gráficos SVG complejos de manera eficiente?**  
-   - Sí, procesa imágenes vectoriales intrincadas, aunque los archivos extremadamente grandes pueden beneficiarse de las opciones de transmisión.
-
-3. **¿Qué debo hacer si la salida PDF se ve distorsionada?**  
-   - Revise la escala y la configuración del tamaño de página en `SvgLoadOptions`; ajustar `setScale` a menudo resuelve desajustes de tamaño.
-
-4. **¿Hay una forma de convertir por lotes varios SVGs a PDFs?**  
-   - Absolutamente—envuelva el código de conversión en un bucle `for` que itere sobre los archivos en un directorio.
-
-5. **¿Cómo integro Aspose.PDF con otras bibliotecas Java?**  
-   - La biblioteca sigue las convenciones estándar de Java, por lo que puede combinarla con Spring, Jakarta EE o cualquier otro framework mediante dependencias Maven/Gradle.
-
 ## Preguntas frecuentes
 
 **P: ¿Necesito una licencia paga para uso comercial?**  
@@ -271,6 +254,21 @@ R: Resuelve rutas de imágenes relativas durante la conversión; asegúrese de q
 
 **P: ¿Existe soporte integrado para cumplimiento PDF/A después de la conversión?**  
 R: Sí—después de guardar, llame a `doc.convertToPdfA(PdfAStandard.PdfA1b)` para generar un archivo compatible con PDF/A‑1b.
+
+**P: ¿Cómo resuelvo los errores 'archivo no encontrado' al cargar archivos SVG?**  
+R: Verifique sus rutas de archivo y asegúrese de que sean relativas a la raíz del proyecto o use una ruta absoluta.
+
+**P: ¿Puede Aspose.PDF manejar gráficos SVG complejos de manera eficiente?**  
+R: Sí, procesa imágenes vectoriales intrincadas, aunque los archivos extremadamente grandes pueden beneficiarse de las opciones de transmisión.
+
+**P: ¿Qué debo hacer si la salida PDF se ve distorsionada?**  
+R: Revise la escala y la configuración del tamaño de página en `SvgLoadOptions`; ajustar `setScale` a menudo resuelve desajustes de tamaño.
+
+**P: ¿Hay una forma de convertir por lotes varios SVGs a PDFs?**  
+R: Absolutamente—envuelva el código de conversión en un bucle `for` que itere sobre los archivos en un directorio.
+
+**P: ¿Cómo integro Aspose.PDF con otras bibliotecas Java?**  
+R: La biblioteca sigue las convenciones estándar de Java, por lo que puede combinarla con Spring, Jakarta EE o cualquier otro framework mediante dependencias Maven/Gradle.
 
 ## Recursos
 

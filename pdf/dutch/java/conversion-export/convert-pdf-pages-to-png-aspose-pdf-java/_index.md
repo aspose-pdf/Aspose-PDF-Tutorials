@@ -207,19 +207,6 @@ Je hebt nu geleerd hoe je **pdf naar png** kunt converteren met Aspose.PDF voor 
 
 ## Veelgestelde vragen
 
-1. **Wat is Aspose.PDF voor Java?**  
-   - Aspose.PDF voor Java is een robuuste bibliotheek die het maken, manipuleren, converteren en renderen van PDF‑bestanden direct vanuit Java‑applicaties mogelijk maakt.  
-2. **Hoe begin ik met een gratis proefversie van Aspose.PDF?**  
-   - Download van de [Aspose releases‑pagina](https://releases.aspose.com/pdf/java/).  
-3. **Kan ik alle pagina's naar één enkel afbeeldingsbestand converteren?**  
-   - Ja, maar je hebt extra logica nodig om de gegenereerde PNG's na de conversie samen te voegen tot één samengesteld beeld.  
-4. **Wat zijn enkele veelvoorkomende problemen tijdens PDF‑naar‑PNG conversie?**  
-   - Onjuiste paden, onvoldoende geheugen of een te hoge DPI-instelling kunnen fouten veroorzaken; zorg voor geldige paden en houd het geheugenverbruik in de gaten.  
-5. **Is Aspose.PDF compatibel met alle Java‑versies?**  
-   - Ja, het ondersteunt een breed scala aan JDK‑versies—from Java 8 tot de nieuwste LTS‑releases—raadpleeg de officiële compatibiliteitsmatrix voor details.
-
-## Veelgestelde vragen
-
 **Q: Ondersteunt deze methode wachtwoord‑beveiligde PDF's?**  
 **A:** Ja. Laad het document met de wachtwoordparameter (`new Document("file.pdf", new LoadOptions("password"))`) vóór de conversie.
 
@@ -234,6 +221,21 @@ Je hebt nu geleerd hoe je **pdf naar png** kunt converteren met Aspose.PDF voor 
 
 **Q: Kan ik PDF‑pagina's naar andere afbeeldingsformaten zoals BMP of TIFF converteren?**  
 **A:** Zeker. Vervang `PngDevice` door `BmpDevice` of `TiffDevice` en pas de bestandsnaamextensie dienovereenkomstig aan.
+
+**Q: Wat is Aspose.PDF voor Java?**  
+**A:** Aspose.PDF voor Java is een robuuste bibliotheek die het maken, manipuleren, converteren en renderen van PDF‑bestanden direct vanuit Java‑applicaties mogelijk maakt.  
+
+**Q: Hoe begin ik met een gratis proefversie van Aspose.PDF?**  
+**A:** Download van de [Aspose releases‑pagina](https://releases.aspose.com/pdf/java/).  
+
+**Q: Kan ik alle pagina's naar één enkel afbeeldingsbestand converteren?**  
+**A:** Ja, maar je hebt extra logica nodig om de gegenereerde PNG's na de conversie samen te voegen tot één samengesteld beeld.  
+
+**Q: Wat zijn enkele veelvoorkomende problemen tijdens PDF‑naar‑PNG conversie?**  
+**A:** Onjuiste paden, onvoldoende geheugen of een te hoge DPI-instelling kunnen fouten veroorzaken; zorg voor geldige paden en houd het geheugenverbruik in de gaten.  
+
+**Q: Is Aspose.PDF compatibel met alle Java‑versies?**  
+**A:** Ja, het ondersteunt een breed scala aan JDK‑versies—from Java 8 tot de nieuwste LTS‑releases—raadpleeg de officiële compatibiliteitsmatrix voor details.
 
 ## Bronnen
 

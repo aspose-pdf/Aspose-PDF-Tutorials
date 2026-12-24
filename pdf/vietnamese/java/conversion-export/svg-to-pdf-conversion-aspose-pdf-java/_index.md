@@ -235,18 +235,6 @@ Bây giờ bạn đã có một công thức hoàn chỉnh, sẵn sàng cho sả
 
 Sẵn sàng triển khai? Tải thư viện, sao chép các đoạn mã, và bắt đầu chuyển đổi SVG sang PDF ngay hôm nay!
 
-## Mục FAQ
-1. **Làm thế nào để giải quyết lỗi 'file not found' khi tải tệp SVG?**  
-   - Kiểm tra lại đường dẫn tệp và đảm bảo chúng là đường dẫn tương đối so với thư mục gốc của dự án hoặc sử dụng đường dẫn tuyệt đối.  
-2. **Aspose.PDF có thể xử lý đồ họa SVG phức tạp một cách hiệu quả không?**  
-   - Có, nó xử lý các hình ảnh vector phức tạp, mặc dù các tệp cực lớn có thể hưởng lợi từ các tùy chọn streaming.  
-3. **Nếu kết quả PDF bị biến dạng, tôi nên làm gì?**  
-   - Xem lại cài đặt scaling và kích thước trang trong `SvgLoadOptions`; điều chỉnh `setScale` thường giải quyết được sự không khớp về kích thước.  
-4. **Có cách nào để chuyển đổi hàng loạt nhiều SVG sang PDF không?**  
-   - Chắc chắn—đặt mã chuyển đổi trong một vòng lặp `for` để duyệt qua các tệp trong một thư mục.  
-5. **Làm thế nào để tích hợp Aspose.PDF với các thư viện Java khác?**  
-   - Thư viện tuân theo các quy ước chuẩn của Java, vì vậy bạn có thể kết hợp nó với Spring, Jakarta EE, hoặc bất kỳ framework nào khác thông qua các phụ thuộc Maven/Gradle.
-
 ## Câu hỏi thường gặp
 **Q: Tôi có cần giấy phép trả phí cho việc sử dụng thương mại không?**  
 A: Có, cần có giấy phép Aspose.PDF cho Java hợp lệ cho các triển khai sản xuất; bản dùng thử miễn phí có sẵn để đánh giá.  
@@ -262,6 +250,21 @@ A: Nó giải quyết các đường dẫn hình ảnh tương đối trong quá
 
 **Q: Có hỗ trợ tích hợp cho việc tuân thủ PDF/A sau khi chuyển đổi không?**  
 A: Có—sau khi lưu, gọi `doc.convertToPdfA(PdfAStandard.PdfA1b)` để tạo tệp tuân thủ PDF/A‑1b.  
+
+**Q: Làm thế nào để giải quyết lỗi 'file not found' khi tải tệp SVG?**  
+A: Kiểm tra lại đường dẫn tệp và đảm bảo chúng là đường dẫn tương đối so với thư mục gốc của dự án hoặc sử dụng đường dẫn tuyệt đối.  
+
+**Q: Aspose.PDF có thể xử lý đồ họa SVG phức tạp một cách hiệu quả không?**  
+A: Có, nó xử lý các hình ảnh vector phức tạp, mặc dù các tệp cực lớn có thể hưởng lợi từ các tùy chọn streaming.  
+
+**Q: Nếu kết quả PDF bị biến dạng, tôi nên làm gì?**  
+A: Xem lại cài đặt scaling và kích thước trang trong `SvgLoadOptions`; điều chỉnh `setScale` thường giải quyết được sự không khớp về kích thước.  
+
+**Q: Có cách nào để chuyển đổi hàng loạt nhiều SVG sang PDF không?**  
+A: Chắc chắn—đặt mã chuyển đổi trong một vòng lặp `for` để duyệt qua các tệp trong một thư mục.  
+
+**Q: Làm thế nào để tích hợp Aspose.PDF với các thư viện Java khác?**  
+A: Thư viện tuân theo các quy ước chuẩn của Java, vì vậy bạn có thể kết hợp nó với Spring, Jakarta EE, hoặc bất kỳ framework nào khác thông qua các phụ thuộc Maven/Gradle.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/java/)

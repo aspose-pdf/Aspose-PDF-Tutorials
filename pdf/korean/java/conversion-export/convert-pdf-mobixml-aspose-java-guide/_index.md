@@ -125,19 +125,6 @@ if (doc != null) {
 
 **Call-to-Action:** 다음 프로젝트에서 이 솔루션을 구현해 PDF 변환을 효율화해 보세요!
 
-## FAQ Section
-### Common Questions about Converting PDFs with Aspose.PDF Java
-1. **What formats can I convert a PDF into using Aspose.PDF?**  
-   - MobiXML, HTML 등 다양한 형식으로 변환할 수 있습니다.  
-2. **How do I handle large files when converting to MobiXML?**  
-   - 배치 처리와 시스템 자원 모니터링을 권장합니다.  
-3. **Is it possible to convert without a license?**  
-   - 가능하지만 출력에 평가 워터마크가 삽입되는 제한이 있습니다.  
-4. **Can this process be automated for multiple files?**  
-   - 물론입니다! 스크립트나 배치 프로세스에 통합해 자동화할 수 있습니다.  
-5. **What if I encounter memory issues during conversion?**  
-   - Document 객체를 즉시 해제하고 Java 환경을 최적화하십시오.
-
 ## Additional Frequently Asked Questions
 **Q: How does the temporary license aspose pdf differ from a full license?**  
 A: Temporary license는 제한된 기간 동안 평가 워터마크를 제거해 제한 없는 테스트를 가능하게 합니다.
@@ -154,6 +141,22 @@ A: 저장하기 전에 `Document` 객체의 메타데이터 속성을 조작하�
 **Q: Which Java version provides the best performance with Aspose.PDF?**  
 A: 일반적으로 Java 11 이상이 GC와 메모리 관리가 개선되어 대용량 문서 처리에 유리합니다.
 
+**Q: What formats can I convert a PDF into using Aspose.PDF?**  
+A: MobiXML, HTML 등 다양한 형식으로 변환할 수 있습니다.  
+
+**Q: How do I handle large files when converting to MobiXML?**  
+A: 배치 처리와 시스템 자원 모니터링을 권장합니다.  
+
+**Q: Is it possible to convert without a license?**  
+A: 가능하지만 출력에 평가 워터마크가 삽입되는 제한이 있습니다.  
+
+**Q: Can this process be automated for multiple files?**  
+A: 물론입니다! 스크립트나 배치 프로세스에 통합해 자동화할 수 있습니다.  
+
+**Q: What if I encounter memory issues during conversion?**  
+A: Document 객체를 즉시 해제하고 Java 환경을 최적화하십시오.
+
+### Common Questions about Converting PDFs with Aspose.PDF Java
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/java/)
 - [Download Aspose.PDF](https://releases.aspose.com/pdf/java/)

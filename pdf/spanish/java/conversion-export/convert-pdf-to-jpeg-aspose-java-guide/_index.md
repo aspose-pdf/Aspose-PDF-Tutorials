@@ -202,22 +202,20 @@ A4: Sí, Aspose.PDF soporta varios formatos de imagen más allá de JPEG. Consul
 **Q5: ¿Dónde puedo encontrar soporte si tengo problemas con Aspose.PDF?**  
 A5: Visita el [foro oficial de Aspose](https://forum.aspose.com/) para soporte y discusiones de la comunidad.
 
-## Preguntas frecuentes
+**Q6: ¿Es la biblioteca compatible con Java 11 y versiones más recientes?**  
+A6: Absolutamente. Aspose.PDF para Java se ejecuta en cualquier entorno JDK 8+, incluyendo Java 11, 17 y posteriores.
 
-**Q: ¿Es la biblioteca compatible con Java 11 y versiones más recientes?**  
-A: Absolutamente. Aspose.PDF para Java se ejecuta en cualquier entorno JDK 8+, incluyendo Java 11, 17 y posteriores.
+**Q7: ¿Puedo convertir PDFs protegidos con contraseña?**  
+A7: Sí. Carga el documento con el parámetro de contraseña (`new Document(path, password)`) antes de la conversión.
 
-**Q: ¿Puedo convertir PDFs protegidos con contraseña?**  
-A: Sí. Carga el documento con el parámetro de contraseña (`new Document(path, password)`) antes de la conversión.
+**Q8: ¿Cómo maneja la conversión los gráficos vectoriales?**  
+A8: Los elementos vectoriales se rasterizan al DPI especificado, preservando la fidelidad visual en el JPEG resultante.
 
-**Q: ¿Cómo maneja la conversión los gráficos vectoriales?**  
-A: Los elementos vectoriales se rasterizan al DPI especificado, preservando la fidelidad visual en el JPEG resultante.
+**Q9: ¿Qué pasa si necesito fondos transparentes?**  
+A9: JPEG no soporta transparencia; cambia a PNG o TIFF si necesitas un canal alfa.
 
-**Q: ¿Qué pasa si necesito fondos transparentes?**  
-A: JPEG no soporta transparencia; cambia a PNG o TIFF si necesitas un canal alfa.
-
-**Q: ¿La versión de prueba añade marcas de agua?**  
-A: La prueba gratuita añade una pequeña marca de agua en la primera página de cada imagen generada. Una versión con licencia elimina todas las marcas de agua.
+**Q10: ¿La versión de prueba añade marcas de agua?**  
+A10: La prueba gratuita añade una pequeña marca de agua en la primera página de cada imagen generada. Una versión con licencia elimina todas las marcas de agua.
 
 ---
 

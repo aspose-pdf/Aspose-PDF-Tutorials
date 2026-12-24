@@ -250,23 +250,6 @@ Artık **Java'da PDF oluşturma**, erişilebilirlik etiketleri ekleme ve Aspose.
 - Görüntüler, tablolar ve özel yazı tipleri ekleyerek deney yapın.  
 - PDF oluşturma akışını bir REST hizmetine veya toplu işine entegre edin.
 
-## SSS bölümü
-
-1. **Bir PDF dosyasını kaydederken istisnaları nasıl yönetirim?**  
-   - `document.save(...)` etrafında `try‑catch` blokları kullanarak `IOException` ve `Exception` yakalayın ve `finally` bloğunda tüm akışları kapattığınızdan emin olun.  
-
-2. **Aspose.PDF for Java web uygulamalarında kullanılabilir mi?**  
-   - Evet, kütüphane bağımsız ve web‑tabanlı Java ortamlarında, Spring Boot ve Jakarta EE dahil, çalışır.  
-
-3. **Etiketli ve etiketsiz PDF içeriği arasındaki fark nedir?**  
-   - Etiketli PDF'ler mantıksal bir yapı ağacı ve dil meta verileri içerir, bu da ekran okuyucuların içeriği doğru yorumlamasını sağlar; etiketsiz PDF'ler bu bilgilere sahip değildir.  
-
-4. **Metin yapı öğeleri eklerken performans etkisi var mı?**  
-   - Ek yük çok azdır; bir paragraf öğesi eklemek tipik donanımda işlem başına 1 ms'den az bir süre alır.  
-
-5. **PDF'lerimin tüm kullanıcılar için erişilebilir olmasını nasıl sağlayabilirim?**  
-   - Etiketleme API'sini kullanın, belge dilini ayarlayın ve çıktıyı PDF/UA doğrulama araçlarıyla test edin.
-
 ## Sıkça Sorulan Sorular
 
 **S: Üretim kullanımında ücretli bir lisansa ihtiyacım var mı?**  
@@ -283,6 +266,21 @@ C: Şifreyi `Document` yapıcısına geçirin: `new Document("file.pdf", new Loa
 
 **S: Etiketleme sonrası PDF dosya boyutunu azaltmanın bir yolu var mı?**  
 C: Kullanılmayan nesneleri kaldırmak ve akışları sıkıştırmak için `document.compress()` veya `document.optimizeResources()` kullanın.
+
+**S: Bir PDF dosyasını kaydederken istisnaları nasıl yönetirim?**  
+C: `document.save(...)` etrafında `try‑catch` blokları kullanarak `IOException` ve `Exception` yakalayın ve `finally` bloğunda tüm akışları kapattığınızdan emin olun.  
+
+**S: Aspose.PDF for Java web uygulamalarında kullanılabilir mi?**  
+C: Evet, kütüphane bağımsız ve web‑tabanlı Java ortamlarında, Spring Boot ve Jakarta EE dahil, çalışır.  
+
+**S: Etiketli ve etiketsiz PDF içeriği arasındaki fark nedir?**  
+C: Etiketli PDF'ler mantıksal bir yapı ağacı ve dil meta verileri içerir, bu da ekran okuyucuların içeriği doğru yorumlamasını sağlar; etiketsiz PDF'ler bu bilgilere sahip değildir.  
+
+**S: Metin yapı öğeleri eklerken performans etkisi var mı?**  
+C: Ek yük çok azdır; bir paragraf öğesi eklemek tipik donanımda işlem başına 1 ms'den az bir süre alır.  
+
+**S: PDF'lerimin tüm kullanıcılar için erişilebilir olmasını nasıl sağlayabilirim?**  
+C: Etiketleme API'sini kullanın, belge dilini ayarlayın ve çıktıyı PDF/UA doğrulama araçlarıyla test edin.
 
 ## Kaynaklar
 - [Aspose.PDF Dokümantasyonu](https://reference.aspose.com/pdf/java/)

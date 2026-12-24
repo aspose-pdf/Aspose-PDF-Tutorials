@@ -127,19 +127,6 @@ Ebben az útmutatóban megtanultad **how to convert mobixml**-t úgy, hogy a PDF
 
 **Call-to-Action:** Próbáld ki ezt a megoldást a következő projektedben, hogy egyszerűsítsd a PDF konverziókat!
 
-## FAQ Section
-### Common Questions about Converting PDFs with Aspose.PDF Java
-1. **Milyen formátumokra tudok PDF-et konvertálni az Aspose.PDF segítségével?**  
-   - PDF-eket különböző formátumokra konvertálhatsz, többek között MobiXML-re, HTML-re és egyebekre.  
-2. **Hogyan kezeljem a nagy fájlokat MobiXML-re konvertáláskor?**  
-   - Fontold meg a kötegelt feldolgozást, és szorosan figyeld a rendszer erőforrásait.  
-3. **Lehet konvertálni licenc nélkül?**  
-   - Igen, de korlátozásokkal, például kiértékelési vízjelek jelennek meg a kimeneten.  
-4. **Automatizálható ez a folyamat több fájlra?**  
-   - Teljes mértékben! Használj szkripteket vagy integráld batch folyamatokba az automatizáláshoz.  
-5. **Mi a teendő memória problémák esetén a konverzió során?**  
-   - Szabadítsd fel a Document objektumokat időben, és optimalizáld a Java környezetet.
-
 ## Additional Frequently Asked Questions
 **Q: Hogyan különbözik az ideiglenes licenc aspose pdf a teljes licencetől?**  
 A: Az ideiglenes licenc egy korlátozott időszakra eltávolítja a kiértékelési vízjeleket, lehetővé téve a korlát nélküli tesztelést.
@@ -156,6 +143,22 @@ A: A `Document` objektum metaadat tulajdonságait a mentés előtt módosíthato
 **Q: Mely Java verzió nyújtja a legjobb teljesítményt az Aspose.PDF használatával?**  
 A: A Java 11 és újabb verziók általában jobb GC‑t és memória kezelést biztosítanak, ami előnyös a nagy dokumentumok feldolgozásához.
 
+**Q: Milyen formátumokra tudok PDF-et konvertálni az Aspose.PDF segítségével?**  
+A: PDF-eket különböző formátumokra konvertálhatsz, többek között MobiXML-re, HTML-re és egyebekre.  
+
+**Q: Hogyan kezeljem a nagy fájlokat MobiXML-re konvertáláskor?**  
+A: Fontold meg a kötegelt feldolgozást, és szorosan figyeld a rendszer erőforrásait.  
+
+**Q: Lehet konvertálni licenc nélkül?**  
+A: Igen, de korlátozásokkal, például kiértékelési vízjelek jelennek meg a kimeneten.  
+
+**Q: Automatizálható ez a folyamat több fájlra?**  
+A: Teljes mértékben! Használj szkripteket vagy integráld batch folyamatokba az automatizáláshoz.  
+
+**Q: Mi a teendő memória problémák esetén a konverzió során?**  
+A: Szabadítsd fel a Document objektumokat időben, és optimalizáld a Java környezetet.
+
+### Common Questions about Converting PDFs with Aspose.PDF Java
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/java/)
 - [Download Aspose.PDF](https://releases.aspose.com/pdf/java/)

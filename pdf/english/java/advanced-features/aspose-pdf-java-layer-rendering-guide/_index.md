@@ -64,9 +64,7 @@ schemas:
 
       - Real‑world use cases for a **java pdf conversion library**
 
-
       Let''s begin by outlining the prerequisites.
-
 
       ## Quick Answers
 
@@ -248,21 +246,19 @@ By following this guide, you've learned how to open and manipulate PDF files usi
 **Q:** Where do I find support if I face issues with Aspose.PDF?  
 **A:** Visit the [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10) for community and official support.
 
-## Frequently asked questions
-
-**Q:** Can I use this approach to render PDF layers in a Spring Boot application?**  
+**Q: Can I use this approach to render PDF layers in a Spring Boot application?**  
 **A:** Absolutely. The same Aspose.PDF classes work in any Java environment, including Spring Boot, as long as the library is on the classpath.
 
-**Q:** Does the `setConvertMarkedContentToLayers` option affect text extraction?**  
+**Q: Does the `setConvertMarkedContentToLayers` option affect text extraction?**  
 **A:** It only influences the HTML conversion process. Text extraction APIs remain unaffected.
 
-**Q:** What if my PDF contains encrypted layers?**  
+**Q: What if my PDF contains encrypted layers?**  
 **A:** Load the document with the appropriate password using `new Document(path, password)`, then apply the same HTML options.
 
-**Q:** Is there a way to style each HTML layer individually?**  
+**Q: Is there a way to style each HTML layer individually?**  
 **A:** After conversion, each layer is wrapped in a separate `<div>` with a unique ID, allowing you to target them with CSS or JavaScript.
 
-**Q:** Which version of Aspose.PDF is required for layer rendering?**  
+**Q: Which version of Aspose.PDF is required for layer rendering?**  
 **A:** The `setConvertMarkedContentToLayers` feature has been available since version 20.9; this tutorial uses version 25.3.
 
 ## Resources

@@ -239,23 +239,6 @@ Most már egy komplett, termelés‑kész recepted van a **PDF generálásához 
 
 Készen állsz a megvalósításra? Szerezd be a könyvtárat, másold ki a kódrészleteket, és kezdj el SVG‑ket PDF‑ekké konvertálni még ma!
 
-## GYIK szekció
-
-1. **Hogyan oldjam meg a „file not found” hibákat SVG fájlok betöltésekor?**  
-   - Ellenőrizd a fájl útvonalakat, és győződj meg róla, hogy a projekt gyökérhez vagy egy abszolút útvonalhoz viszonyítva helyesek.
-
-2. **Az Aspose.PDF képes-e hatékonyan kezelni összetett SVG grafikákat?**  
-   - Igen, a könyvtár képes bonyolult vektor képeket feldolgozni, bár rendkívül nagy fájlok esetén a streaming opciók előnyösek lehetnek.
-
-3. **Mit tegyek, ha a PDF kimenet torzultnak tűnik?**  
-   - Vizsgáld felül a `SvgLoadOptions` méretezési és oldalméret beállításait; a `setScale` módosítása gyakran megoldja a méreteltéréseket.
-
-4. **Létezik-e mód több SVG egyszerre kötegelt konvertálására?**  
-   - Természetesen – csomagold a konverziós kódot egy `for` ciklusba, amely egy könyvtárban lévő fájlokon iterál.
-
-5. **Hogyan integráljam az Aspose.PDF‑t más Java könyvtárakkal?**  
-   - A könyvtár a standard Java konvenciókat követi, így könnyen kombinálható Spring, Jakarta EE vagy bármely más keretrendszerrel Maven/Gradle függőségek révén.
-
 ## Gyakran Ismételt Kérdések
 
 **Q: Szükség van-e fizetett licencre kereskedelmi felhasználáshoz?**  
@@ -272,6 +255,21 @@ A: A konverzió során a relatív képadat-útvonalakat feloldja; győződj meg 
 
 **Q: Van beépített támogatás PDF/A megfelelőséghez a konverzió után?**  
 A: Igen – mentés után hívd meg a `doc.convertToPdfA(PdfAStandard.PdfA1b)` metódust, hogy PDF/A‑1b kompatibilis fájlt kapj.
+
+**Q: Hogyan oldjam meg a „file not found” hibákat SVG fájlok betöltésekor?**  
+A: Ellenőrizd a fájl útvonalakat, és győződj meg róla, hogy a projekt gyökérhez vagy egy abszolút útvonalhoz viszonyítva helyesek.
+
+**Q: Az Aspose.PDF képes-e hatékonyan kezelni összetett SVG grafikákat?**  
+A: Igen, a könyvtár képes bonyolult vektor képeket feldolgozni, bár rendkívül nagy fájlok esetén a streaming opciók előnyösek lehetnek.
+
+**Q: Mit tegyek, ha a PDF kimenet torzultnak tűnik?**  
+A: Vizsgáld felül a `SvgLoadOptions` méretezési és oldalméret beállításait; a `setScale` módosítása gyakran megoldja a méreteltéréseket.
+
+**Q: Létezik-e mód több SVG egyszerre kötegelt konvertálására?**  
+A: Természetesen – csomagold a konverziós kódot egy `for` ciklusba, amely egy könyvtárban lévő fájlokon iterál.
+
+**Q: Hogyan integráljam az Aspose.PDF‑t más Java könyvtárakkal?**  
+A: A könyvtár a standard Java konvenciókat követi, így könnyen kombinálható Spring, Jakarta EE vagy bármely más keretrendszerrel Maven/Gradle függőségek révén.
 
 ## Erőforrások
 

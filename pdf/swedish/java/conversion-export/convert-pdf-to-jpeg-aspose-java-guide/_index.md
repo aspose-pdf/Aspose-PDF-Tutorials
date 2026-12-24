@@ -199,27 +199,25 @@ A2: En kvalitetsinställning på 100 säkerställer högkvalitativa bilder, men 
 A3: Använd try‑with‑resources för att hantera strömmar effektivt, övervaka minnesanvändning och överväg att dela upp bearbetningsuppgifter om det behövs.
 
 **Q4: Kan jag konvertera PDF‑filer till andra bildformat med Aspose.PDF?**  
-A5: Ja, Aspose.PDF stöder olika bildformat utöver JPEG. Se dokumentationen för mer information.
+A4: Ja, Aspose.PDF stöder olika bildformat utöver JPEG. Se dokumentationen för mer information.
 
 **Q5: Var kan jag hitta support om jag stöter på problem med Aspose.PDF?**  
 A5: Besök [Aspose's official forum](https://forum.aspose.com/) för support och community‑diskussioner.
 
-## Vanliga frågor
+**Q6: Är biblioteket kompatibelt med Java 11 och nyare?**  
+A6: Absolut. Aspose.PDF för Java körs på alla JDK 8+‑runtime, inklusive Java 11, 17 och senare.
 
-**Q: Är biblioteket kompatibelt med Java 11 och nyare?**  
-A: Absolut. Aspose.PDF för Java körs på alla JDK 8+‑runtime, inklusive Java 11, 17 och senare.
+**Q7: Kan jag konvertera lösenordsskyddade PDF‑filer?**  
+A7: Ja. Ladda dokumentet med lösenordsparametern (`new Document(path, password)`) innan konvertering.
 
-**Q: Kan jag konvertera lösenordsskyddade PDF‑filer?**  
-A: Ja. Ladda dokumentet med lösenordsparametern (`new Document(path, password)`) innan konvertering.
+**Q8: Hur hanterar konverteringen vektorgrafik?**  
+A8: Vektorelement rasteriseras vid den angivna DPI‑en, vilket bevarar den visuella integriteten i den resulterande JPEG‑filen.
 
-**Q: Hur hanterar konverteringen vektorgrafik?**  
-A: Vektorelement rasteriseras vid den angivna DPI‑en, vilket bevarar den visuella integriteten i den resulterande JPEG‑filen.
+**Q9: Vad gör jag om jag behöver transparent bakgrund?**  
+A9: JPEG stöder inte transparens; byt till PNG eller TIFF om du behöver en alfakanal.
 
-**Q: Vad gör jag om jag behöver transparent bakgrund?**  
-A: JPEG stöder inte transparens; byt till PNG eller TIFF om du behöver en alfakanal.
-
-**Q: Lägger provversionen till vattenstämplar?**  
-A: Den gratis provversionen lägger till en liten vattenstämpel på den första sidan av varje genererad bild. En licensierad version tar bort alla vattenstämplar.
+**Q10: Lägger provversionen till vattenstämplar?**  
+A10: Den gratis provversionen lägger till en liten vattenstämpel på den första sidan av varje genererad bild. En licensierad version tar bort alla vattenstämplar.
 
 **Senast uppdaterad:** 2026-04-11  
 **Testad med:** Aspose.PDF 25.3 for Java  

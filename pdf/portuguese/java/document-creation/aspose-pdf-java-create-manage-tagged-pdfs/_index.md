@@ -250,23 +250,6 @@ Agora você sabe como **create PDF in Java**, adicionar tags de acessibilidade e
 - Experimente adicionar imagens, tabelas e fontes personalizadas.  
 - Integre o fluxo de geração de PDF em um serviço REST ou job em lote.  
 
-## Seção de Perguntas Frequentes
-
-1. **Como eu trato exceções ao salvar um arquivo PDF?**  
-   - Use blocos `try‑catch` ao redor de `document.save(...)` para capturar `IOException` e `Exception`, e assegure-se de fechar quaisquer streams em um bloco `finally`.  
-
-2. **Aspose.PDF para Java pode ser usado em aplicações web?**  
-   - Sim, a biblioteca funciona tanto em ambientes Java independentes quanto baseados na web, incluindo Spring Boot e Jakarta EE.  
-
-3. **Qual a diferença entre conteúdo PDF marcado e não marcado?**  
-   - PDFs marcados contêm uma árvore de estrutura lógica e metadados de idioma, permitindo que leitores de tela interpretem o conteúdo corretamente; PDFs não marcados carecem dessas informações.  
-
-4. **Existe impacto de desempenho ao adicionar elementos de estrutura de texto?**  
-   - O overhead é mínimo; adicionar um elemento de parágrafo acrescenta menos de 1 ms por operação em hardware típico.  
-
-5. **Como garantir que meus PDFs sejam acessíveis a todos os usuários?**  
-   - Use a API de marcação, defina o idioma do documento e valide a saída com ferramentas de validação PDF/UA.  
-
 ## Perguntas frequentes
 
 **Q: Preciso de uma licença paga para uso em produção?**  
@@ -283,6 +266,21 @@ A: Passe a senha ao construtor `Document`: `new Document("file.pdf", new LoadOpt
 
 **Q: Existe uma forma de reduzir o tamanho do arquivo PDF após a marcação?**  
 A: Use `document.compress()` ou `document.optimizeResources()` para remover objetos não usados e comprimir fluxos.  
+
+**Q: Como eu trato exceções ao salvar um arquivo PDF?**  
+A: Use blocos `try‑catch` ao redor de `document.save(...)` para capturar `IOException` e `Exception`, e assegure-se de fechar quaisquer streams em um bloco `finally`.  
+
+**Q: Aspose.PDF para Java pode ser usado em aplicações web?**  
+A: Sim, a biblioteca funciona tanto em ambientes Java independentes quanto baseados na web, incluindo Spring Boot e Jakarta EE.  
+
+**Q: Qual a diferença entre conteúdo PDF marcado e não marcado?**  
+A: PDFs marcados contêm uma árvore de estrutura lógica e metadados de idioma, permitindo que leitores de tela interpretem o conteúdo corretamente; PDFs não marcados carecem dessas informações.  
+
+**Q: Existe impacto de desempenho ao adicionar elementos de estrutura de texto?**  
+A: O overhead é mínimo; adicionar um elemento de parágrafo acrescenta menos de 1 ms por operação em hardware típico.  
+
+**Q: Como garantir que meus PDFs sejam acessíveis a todos os usuários?**  
+A: Use a API de marcação, defina o idioma do documento e valide a saída com ferramentas de validação PDF/UA.  
 
 ## Recursos
 - [Documentação do Aspose.PDF](https://reference.aspose.com/pdf/java/)

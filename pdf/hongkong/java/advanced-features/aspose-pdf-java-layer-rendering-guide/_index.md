@@ -62,9 +62,7 @@ schemas:
 
       - Real‑world use cases for a **java pdf conversion library**
 
-
       Let''s begin by outlining the prerequisites.
-
 
       ## Quick Answers
 
@@ -246,21 +244,19 @@ doc.save(outputDir + "/renderPDFDataLayersAsSeparateHTMLLayerElement.html", html
 **Q:** 若遇到問題該向哪裡尋求支援？  
 **A:** 前往 [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10) 取得社群與官方支援。
 
-## Frequently asked questions
-
-**Q:** 能否在 Spring Boot 應用程式中使用此方法渲染 PDF 層？**  
+**Q: 能否在 Spring Boot 應用程式中使用此方法渲染 PDF 層？**  
 **A:** 完全可以。只要將 Aspose.PDF 函式庫加入 classpath，於任何 Java 環境（包括 Spring Boot）皆可使用。
 
-**Q:** `setConvertMarkedContentToLayers` 會影響文字擷取嗎？**  
+**Q: `setConvertMarkedContentToLayers` 會影響文字擷取嗎？**  
 **A:** 僅影響 HTML 轉換流程，文字擷取 API 不受影響。
 
-**Q:** 若 PDF 含有加密層級該怎麼辦？**  
+**Q: 若 PDF 含有加密層級該怎麼辦？**  
 **A:** 使用 `new Document(path, password)` 載入帶密碼的文件，然後套用相同的 HTML 選項。
 
-**Q:** 能否為每個 HTML 層單獨設定樣式？**  
+**Q: 能否為每個 HTML 層單獨設定樣式？**  
 **A:** 轉換後，每個層會被包在具有唯一 ID 的 `<div>` 中，您可以透過 CSS 或 JavaScript 針對其進行樣式設定。
 
-**Q:** 哪個版本的 Aspose.PDF 才支援層級渲染？**  
+**Q: 哪個版本的 Aspose.PDF 才支援層級渲染？**  
 **A:** `setConvertMarkedContentToLayers` 功能自 20.9 版起提供，本教學使用 25.3 版。
 
 ## 資源

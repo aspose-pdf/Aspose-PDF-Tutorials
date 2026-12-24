@@ -250,23 +250,6 @@ Teraz wiesz, jak **tworzyć PDF w Javie**, dodawać tagi dostępności i struktu
 - Eksperymentuj z dodawaniem obrazów, tabel i własnych czcionek.  
 - Zintegruj proces generowania PDF z usługą REST lub zadaniem wsadowym.  
 
-## Sekcja FAQ
-
-1. **Jak obsługiwać wyjątki przy zapisywaniu pliku PDF?**  
-   - Używaj bloków `try‑catch` wokół `document.save(...)`, aby przechwycić `IOException` i `Exception`, oraz upewnij się, że zamykasz wszystkie strumienie w bloku `finally`.  
-
-2. **Czy Aspose.PDF for Java może być używany w aplikacjach webowych?**  
-   - Tak, biblioteka działa zarówno w środowiskach samodzielnych, jak i web‑owych Java, w tym Spring Boot i Jakarta EE.  
-
-3. **Jaka jest różnica między otagowaną a nieotagowaną zawartością PDF?**  
-   - Otagowane PDF-y zawierają drzewo struktury logicznej i metadane językowe, umożliwiając czytnikom ekranu prawidłową interpretację treści; nieotagowane PDF-y nie posiadają tych informacji.  
-
-4. **Czy dodawanie elementów struktury tekstu wpływa na wydajność?**  
-   - Narzut jest minimalny; dodanie elementu akapitu zajmuje mniej niż 1 ms na operację na typowym sprzęcie.  
-
-5. **Jak zapewnić, że moje PDF-y są dostępne dla wszystkich użytkowników?**  
-   - Użyj API tagowania, ustaw język dokumentu i zweryfikuj wynik przy pomocy narzędzi do walidacji PDF/UA.  
-
 ## Najczęściej zadawane pytania
 
 **P: Czy potrzebuję płatnej licencji do użytku produkcyjnego?**  
@@ -283,6 +266,21 @@ Teraz wiesz, jak **tworzyć PDF w Javie**, dodawać tagi dostępności i struktu
 
 **P: Czy istnieje sposób na zmniejszenie rozmiaru pliku PDF po tagowaniu?**  
 **O:** Użyj `document.compress()` lub `document.optimizeResources()`, aby usunąć nieużywane obiekty i skompresować strumienie.  
+
+**P: Jak obsługiwać wyjątki przy zapisywaniu pliku PDF?**  
+**O:** Używaj bloków `try‑catch` wokół `document.save(...)`, aby przechwycić `IOException` i `Exception`, oraz upewnij się, że zamykasz wszystkie strumienie w bloku `finally`.  
+
+**P: Czy Aspose.PDF for Java może być używany w aplikacjach webowych?**  
+**O:** Tak, biblioteka działa zarówno w środowiskach samodzielnych, jak i web‑owych Java, w tym Spring Boot i Jakarta EE.  
+
+**P: Jaka jest różnica między otagowaną a nieotagowaną zawartością PDF?**  
+**O:** Otagowane PDF-y zawierają drzewo struktury logicznej i metadane językowe, umożliwiając czytnikom ekranu prawidłową interpretację treści; nieotagowane PDF-y nie posiadają tych informacji.  
+
+**P: Czy dodawanie elementów struktury tekstu wpływa na wydajność?**  
+**O:** Narzut jest minimalny; dodanie elementu akapitu zajmuje mniej niż 1 ms na operację na typowym sprzęcie.  
+
+**P: Jak zapewnić, że moje PDF-y są dostępne dla wszystkich użytkowników?**  
+**O:** Użyj API tagowania, ustaw język dokumentu i zweryfikuj wynik przy pomocy narzędzi do walidacji PDF/UA.  
 
 ## Zasoby
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/java/)

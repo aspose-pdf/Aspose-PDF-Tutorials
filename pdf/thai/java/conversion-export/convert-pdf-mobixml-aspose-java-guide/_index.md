@@ -124,19 +124,6 @@ if (doc != null) {
 
 **Call-to-Action:** ลองนำโซลูชันนี้ไปใช้ในโปรเจกต์ถัดไปของคุณเพื่อทำให้การแปลง PDF มีประสิทธิภาพมากขึ้น!
 
-## ส่วนคำถามที่พบบ่อย
-### คำถามทั่วไปเกี่ยวกับการแปลง PDF ด้วย Aspose.PDF Java
-1. **What formats can I convert a PDF into using Aspose.PDF?**  
-   - คุณสามารถแปลง PDF ไปยังหลายรูปแบบรวมถึง MobiXML, HTML, และอื่น ๆ.  
-2. **How do I handle large files when converting to MobiXML?**  
-   - พิจารณาประมวลผลเป็นชุดและตรวจสอบทรัพยากรระบบอย่างใกล้ชิด.  
-3. **Is it possible to convert without a license?**  
-   - ได้, แต่จะมีข้อจำกัดเช่นลายน้ำการประเมินผลบนผลลัพธ์.  
-4. **Can this process be automated for multiple files?**  
-   - แน่นอน! ใช้สคริปต์หรือผสานเข้ากระบวนการเป็นชุดเพื่อการอัตโนมัติ.  
-5. **What if I encounter memory issues during conversion?**  
-   - ทำลายอ็อบเจ็กต์ Document ทันทีและปรับแต่งสภาพแวดล้อม Java ของคุณ.
-
 ## คำถามที่พบบ่อยเพิ่มเติม
 **Q: How does the temporary license aspose pdf differ from a full license?**  
 A: ใบอนุญาตชั่วคราวจะลบลายน้ำการประเมินผลเป็นระยะเวลาจำกัด, ทำให้การทดสอบไม่มีข้อจำกัด.
@@ -153,6 +140,22 @@ A: คุณสามารถจัดการคุณสมบัติ meta
 **Q: Which Java version provides the best performance with Aspose.PDF?**  
 A: Java 11 และรุ่นต่อมามักให้การจัดการ GC และหน่วยความจำที่ดีขึ้น, ส่งผลดีต่อการประมวลผลเอกสารขนาดใหญ่.
 
+**Q: What formats can I convert a PDF into using Aspose.PDF?**  
+A: คุณสามารถแปลง PDF ไปยังหลายรูปแบบรวมถึง MobiXML, HTML, และอื่น ๆ.  
+
+**Q: How do I handle large files when converting to MobiXML?**  
+A: พิจารณาประมวลผลเป็นชุดและตรวจสอบทรัพยากรระบบอย่างใกล้ชิด.  
+
+**Q: Is it possible to convert without a license?**  
+A: ได้, แต่จะมีข้อจำกัดเช่นลายน้ำการประเมินผลบนผลลัพธ์.  
+
+**Q: Can this process be automated for multiple files?**  
+A: แน่นอน! ใช้สคริปต์หรือผสานเข้ากระบวนการเป็นชุดเพื่อการอัตโนมัติ.  
+
+**Q: What if I encounter memory issues during conversion?**  
+A: ทำลายอ็อบเจ็กต์ Document ทันทีและปรับแต่งสภาพแวดล้อม Java ของคุณ.
+
+### คำถามทั่วไปเกี่ยวกับการแปลง PDF ด้วย Aspose.PDF Java
 ## แหล่งข้อมูล
 - [เอกสารประกอบ](https://reference.aspose.com/pdf/java/)
 - [ดาวน์โหลด Aspose.PDF](https://releases.aspose.com/pdf/java/)

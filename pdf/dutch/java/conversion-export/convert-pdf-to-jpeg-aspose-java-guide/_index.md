@@ -207,21 +207,19 @@ Ja, Aspose.PDF ondersteunt diverse afbeeldingsformaten naast JPEG. Raadpleeg de 
 **Q5: Waar kan ik ondersteuning vinden als ik problemen ondervind met Aspose.PDF?**  
 Bezoek het [officiële forum van Aspose](https://forum.aspose.com/) voor ondersteuning en community‑discussies.
 
-## Veelgestelde vragen
-
-**Q: Is de bibliotheek compatibel met Java 11 en nieuwer?**  
+**Q6: Is de bibliotheek compatibel met Java 11 en nieuwer?**  
 Zeker. Aspose.PDF for Java draait op elke JDK 8+ runtime, inclusief Java 11, 17 en later.
 
-**Q: Kan ik wachtwoord‑beveiligde PDF's converteren?**  
+**Q7: Kan ik wachtwoord‑beveiligde PDF's converteren?**  
 Ja. Laad het document met de wachtwoordparameter (`new Document(path, password)`) vóór de conversie.
 
-**Q: Hoe gaat de conversie om met vector‑graphics?**  
+**Q8: Hoe gaat de conversie om met vector‑graphics?**  
 Vector‑elementen worden gerasterd op de opgegeven DPI, waardoor de visuele nauwkeurigheid in de resulterende JPEG behouden blijft.
 
-**Q: Wat als ik transparante achtergronden nodig heb?**  
+**Q9: Wat als ik transparante achtergronden nodig heb?**  
 JPEG ondersteunt geen transparantie; schakel over naar PNG of TIFF als je een alfakanaal nodig hebt.
 
-**Q: Voeg de proefversie watermerken toe?**  
+**Q10: Voeg de proefversie watermerken toe?**  
 De gratis proefversie voegt een klein watermerk toe op de eerste pagina van elke gegenereerde afbeelding. Een gelicentieerde versie verwijdert alle watermerken.
 
 ---

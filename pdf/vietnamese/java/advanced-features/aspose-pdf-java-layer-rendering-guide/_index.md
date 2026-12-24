@@ -65,9 +65,7 @@ schemas:
 
       - Real‑world use cases for a **java pdf conversion library**
 
-
       Let''s begin by outlining the prerequisites.
-
 
       ## Quick Answers
 
@@ -249,20 +247,19 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách mở và thao
 **Q:** Tôi tìm hỗ trợ ở đâu nếu gặp vấn đề với Aspose.PDF?  
 **A:** Truy cập [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10) để nhận hỗ trợ cộng đồng và chính thức.
 
-## Các câu hỏi thường gặp
-**Q:** Tôi có thể sử dụng cách tiếp cận này để hiển thị các lớp PDF trong ứng dụng Spring Boot không?**  
+**Q: Tôi có thể sử dụng cách tiếp cận này để hiển thị các lớp PDF trong ứng dụng Spring Boot không?**  
 **A:** Chắc chắn. Các lớp Aspose.PDF hoạt động trong bất kỳ môi trường Java nào, bao gồm Spring Boot, miễn là thư viện có trong classpath.
 
-**Q:** Tùy chọn `setConvertMarkedContentToLayers` có ảnh hưởng đến việc trích xuất văn bản không?**  
+**Q: Tùy chọn `setConvertMarkedContentToLayers` có ảnh hưởng đến việc trích xuất văn bản không?**  
 **A:** Nó chỉ ảnh hưởng đến quá trình chuyển đổi HTML. Các API trích xuất văn bản vẫn không bị ảnh hưởng.
 
-**Q:** Nếu PDF của tôi chứa các lớp được mã hoá thì sao?**  
+**Q: Nếu PDF của tôi chứa các lớp được mã hoá thì sao?**  
 **A:** Tải tài liệu với mật khẩu thích hợp bằng `new Document(path, password)`, sau đó áp dụng cùng các tùy chọn HTML.
 
-**Q:** Có cách nào để tạo kiểu cho từng lớp HTML riêng lẻ không?**  
+**Q: Có cách nào để tạo kiểu cho từng lớp HTML riêng lẻ không?**  
 **A:** Sau khi chuyển đổi, mỗi lớp được bao bọc trong một `<div>` riêng biệt với ID duy nhất, cho phép bạn nhắm mục tiêu chúng bằng CSS hoặc JavaScript.
 
-**Q:** Phiên bản Aspose.PDF nào cần thiết cho việc hiển thị lớp?**  
+**Q: Phiên bản Aspose.PDF nào cần thiết cho việc hiển thị lớp?**  
 **A:** Tính năng `setConvertMarkedContentToLayers` đã có từ phiên bản 20.9; hướng dẫn này sử dụng phiên bản 25.3.
 
 ## Tài nguyên

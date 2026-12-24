@@ -204,19 +204,6 @@ Optimizar el rendimiento es clave al manejar documentos grandes:
 
 Ahora has aprendido cómo **convertir pdf a png** usando Aspose.PDF para Java. Esta habilidad abre numerosas posibilidades, desde mejorar archivos digitales hasta optimizar flujos de trabajo de documentos. Para seguir explorando, profundiza en funciones más avanzadas de Aspose.PDF o experimenta con diferentes formatos de imagen y configuraciones. ¡No dudes en probar esta solución en tus propios proyectos!
 
-## Sección de preguntas frecuentes
-
-1. **¿Qué es Aspose.PDF para Java?**  
-   - Aspose.PDF para Java es una biblioteca robusta que permite la creación, manipulación, conversión y renderizado de archivos PDF directamente desde aplicaciones Java.  
-2. **¿Cómo comenzar con una prueba gratuita de Aspose.PDF?**  
-   - Descarga desde la [página de lanzamientos de Aspose](https://releases.aspose.com/pdf/java/).  
-3. **¿Puedo convertir todas las páginas en un solo archivo de imagen?**  
-   - Sí, pero necesitarás lógica adicional para combinar los PNG generados en una imagen compuesta después de la conversión.  
-4. **¿Cuáles son algunos problemas comunes durante la conversión de PDF a PNG?**  
-   - Rutas incorrectas, memoria insuficiente o establecer un DPI excesivamente alto pueden causar fallos; asegúrate de que las rutas sean válidas y monitorea el uso de memoria.  
-5. **¿Aspose.PDF es compatible con todas las versiones de Java?**  
-   - Sí, soporta una amplia gama de versiones de JDK, desde Java 8 hasta las últimas versiones LTS; consulta la matriz de compatibilidad oficial para más detalles.
-
 ## Preguntas frecuentes
 
 **P: ¿Este método admite PDFs protegidos con contraseña?**  
@@ -233,6 +220,21 @@ R: Implementa un procesador por lotes basado en colas, reutiliza una única inst
 
 **P: ¿Puedo convertir páginas PDF a otros formatos de imagen como BMP o TIFF?**  
 R: Absolutamente. Reemplaza `PngDevice` por `BmpDevice` o `TiffDevice` y ajusta la extensión del archivo en consecuencia.
+
+**P: ¿Qué es Aspose.PDF para Java?**  
+R: Aspose.PDF para Java es una biblioteca robusta que permite la creación, manipulación, conversión y renderizado de archivos PDF directamente desde aplicaciones Java.  
+
+**P: ¿Cómo comenzar con una prueba gratuita de Aspose.PDF?**  
+R: Descarga desde la [página de lanzamientos de Aspose](https://releases.aspose.com/pdf/java/).  
+
+**P: ¿Puedo convertir todas las páginas en un solo archivo de imagen?**  
+R: Sí, pero necesitarás lógica adicional para combinar los PNG generados en una imagen compuesta después de la conversión.  
+
+**P: ¿Cuáles son algunos problemas comunes durante la conversión de PDF a PNG?**  
+R: Rutas incorrectas, memoria insuficiente o establecer un DPI excesivamente alto pueden causar fallos; asegúrate de que las rutas sean válidas y monitorea el uso de memoria.  
+
+**P: ¿Aspose.PDF es compatible con todas las versiones de Java?**  
+R: Sí, soporta una amplia gama de versiones de JDK, desde Java 8 hasta las últimas versiones LTS; consulta la matriz de compatibilidad oficial para más detalles.
 
 ## Recursos
 

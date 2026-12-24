@@ -65,9 +65,7 @@ schemas:
 
       - Real‑world use cases for a **java pdf conversion library**
 
-
       Let''s begin by outlining the prerequisites.
-
 
       ## Quick Answers
 
@@ -249,21 +247,19 @@ Durch die Befolgung dieses Leitfadens haben Sie gelernt, wie Sie PDF‑Dateien m
 **Q:** Wo finde ich Unterstützung, wenn ich Probleme mit Aspose.PDF habe?  
 **A:** Besuchen Sie das [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10) für Community‑ und offiziellen Support.
 
-## Häufig gestellte Fragen
-
-**Q:** Kann ich diesen Ansatz verwenden, um PDF‑Layer in einer Spring‑Boot‑Anwendung zu rendern?  
+**Q: Kann ich diesen Ansatz verwenden, um PDF‑Layer in einer Spring‑Boot‑Anwendung zu rendern?**  
 **A:** Absolut. Die gleichen Aspose.PDF‑Klassen funktionieren in jeder Java‑Umgebung, einschließlich Spring Boot, solange die Bibliothek im Klassenpfad liegt.
 
-**Q:** Beeinflusst die Option `setConvertMarkedContentToLayers` die Textextraktion?  
+**Q: Beeinflusst die Option `setConvertMarkedContentToLayers` die Textextraktion?**  
 **A:** Sie beeinflusst nur den HTML‑Konvertierungsprozess. Textextraktions‑APIs bleiben unverändert.
 
-**Q:** Was ist, wenn mein PDF verschlüsselte Layer enthält?  
+**Q: Was ist, wenn mein PDF verschlüsselte Layer enthält?**  
 **A:** Laden Sie das Dokument mit dem entsprechenden Passwort mittels `new Document(path, password)`, und wenden Sie anschließend dieselben HTML‑Optionen an.
 
-**Q:** Gibt es eine Möglichkeit, jede HTML‑Ebene individuell zu stylen?  
+**Q: Gibt es eine Möglichkeit, jede HTML‑Ebene individuell zu stylen?**  
 **A:** Nach der Konvertierung wird jede Ebene in ein separates `<div>` mit einer eindeutigen ID eingebettet, sodass Sie sie mit CSS oder JavaScript ansprechen können.
 
-**Q:** Welche Version von Aspose.PDF wird für das Layer‑Rendering benötigt?  
+**Q: Welche Version von Aspose.PDF wird für das Layer‑Rendering benötigt?**  
 **A:** Die Funktion `setConvertMarkedContentToLayers` ist seit Version 20.9 verfügbar; dieses Tutorial verwendet Version 25.3.
 
 ## Ressourcen

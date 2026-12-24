@@ -63,9 +63,7 @@ schemas:
 
       - Real‑world use cases for a **java pdf conversion library**
 
-
       Let''s begin by outlining the prerequisites.
-
 
       ## Quick Answers
 
@@ -247,20 +245,19 @@ doc.save(outputDir + "/renderPDFDataLayersAsSeparateHTMLLayerElement.html", html
 **Q:** Aspose.PDF に関する問題が発生した場合、どこでサポートを受けられますか？  
 **A:** コミュニティと公式サポートは [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10) をご覧ください。
 
-## よくある質問
-**Q:** このアプローチを Spring Boot アプリケーションで PDF レイヤーをレンダリングするために使用できますか？  
+**Q: このアプローチを Spring Boot アプリケーションで PDF レイヤーをレンダリングするために使用できますか？**  
 **A:** もちろんです。ライブラリがクラスパスにある限り、同じ Aspose.PDF クラスは Spring Boot を含む任意の Java 環境で機能します。
 
-**Q:** `setConvertMarkedContentToLayers` オプションはテキスト抽出に影響しますか？  
+**Q: `setConvertMarkedContentToLayers` オプションはテキスト抽出に影響しますか？**  
 **A:** HTML 変換プロセスにのみ影響し、テキスト抽出 API には影響しません。
 
-**Q:** PDF に暗号化されたレイヤーが含まれている場合はどうすればよいですか？  
+**Q: PDF に暗号化されたレイヤーが含まれている場合はどうすればよいですか？**  
 **A:** `new Document(path, password)` で適切なパスワードを使用してドキュメントをロードし、同じ HTML オプションを適用してください。
 
-**Q:** 各 HTML レイヤーを個別にスタイル設定する方法はありますか？  
+**Q: 各 HTML レイヤーを個別にスタイル設定する方法はありますか？**  
 **A:** 変換後、各レイヤーは固有の ID を持つ別々の `<div>` でラップされ、CSS や JavaScript で対象にできます。
 
-**Q:** レイヤーレンダリングに必要な Aspose.PDF のバージョンはどれですか？  
+**Q: レイヤーレンダリングに必要な Aspose.PDF のバージョンはどれですか？**  
 **A:** `setConvertMarkedContentToLayers` 機能はバージョン 20.9 以降で利用可能です。本チュートリアルはバージョン 25.3 を使用しています。
 
 ## リソース

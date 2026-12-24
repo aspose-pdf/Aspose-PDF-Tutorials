@@ -202,27 +202,25 @@ A2: Ustawienie jakości na 100 zapewnia wysokiej jakości obrazy, ale możesz do
 A3: Używaj try‑with‑resources do efektywnego zarządzania strumieniami, monitoruj zużycie pamięci i rozważ podział zadań przetwarzania w razie potrzeby.
 
 **Q4: Czy mogę konwertować PDF‑y na inne formaty obrazu przy użyciu Aspose.PDF?**  
-A5: Tak, Aspose.PDF obsługuje różne formaty obrazu poza JPEG. Sprawdź dokumentację po więcej szczegółów.
+A4: Tak, Aspose.PDF obsługuje różne formaty obrazu poza JPEG. Sprawdź dokumentację po więcej szczegółów.
 
 **Q5: Gdzie mogę znaleźć wsparcie, jeśli napotkam problemy z Aspose.PDF?**  
 A5: Odwiedź [oficjalne forum Aspose](https://forum.aspose.com/), aby uzyskać wsparcie i dyskusje społecznościowe.
 
-## Najczęściej zadawane pytania
+**Q6: Czy biblioteka jest kompatybilna z Java 11 i nowszymi?**  
+A6: Absolutnie. Aspose.PDF for Java działa na każdym środowisku JDK 8+, w tym Java 11, 17 i późniejszych.
 
-**Q: Czy biblioteka jest kompatybilna z Java 11 i nowszymi?**  
-A: Absolutnie. Aspose.PDF for Java działa na każdym środowisku JDK 8+, w tym Java 11, 17 i późniejszych.
+**Q7: Czy mogę konwertować PDF‑y zabezpieczone hasłem?**  
+A7: Tak. Załaduj dokument z parametrem hasła (`new Document(path, password)`) przed konwersją.
 
-**Q: Czy mogę konwertować PDF‑y zabezpieczone hasłem?**  
-A: Tak. Załaduj dokument z parametrem hasła (`new Document(path, password)`) przed konwersją.
+**Q8: Jak konwersja radzi sobie z grafiką wektorową?**  
+A8: Elementy wektorowe są rasteryzowane przy określonym DPI, zachowując wierność wizualną w powstałym JPEG.
 
-**Q: Jak konwersja radzi sobie z grafiką wektorową?**  
-A: Elementy wektorowe są rasteryzowane przy określonym DPI, zachowując wierność wizualną w powstałym JPEG.
+**Q9: Co zrobić, jeśli potrzebuję przezroczystego tła?**  
+A9: JPEG nie obsługuje przezroczystości; przełącz się na PNG lub TIFF, jeśli potrzebny jest kanał alfa.
 
-**Q: Co zrobić, jeśli potrzebuję przezroczystego tła?**  
-A: JPEG nie obsługuje przezroczystości; przełącz się na PNG lub TIFF, jeśli potrzebny jest kanał alfa.
-
-**Q: Czy wersja próbna dodaje znaki wodne?**  
-A: Darmowa wersja próbna dodaje mały znak wodny na pierwszej stronie każdego wygenerowanego obrazu. Wersja licencjonowana usuwa wszystkie znaki wodne.
+**Q10: Czy wersja próbna dodaje znaki wodne?**  
+A10: Darmowa wersja próbna dodaje mały znak wodny na pierwszej stronie każdego wygenerowanego obrazu. Wersja licencjonowana usuwa wszystkie znaki wodne.
 
 ---
 

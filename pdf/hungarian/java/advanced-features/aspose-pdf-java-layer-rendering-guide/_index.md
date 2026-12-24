@@ -65,9 +65,7 @@ schemas:
 
       - Real‑world use cases for a **java pdf conversion library**
 
-
       Let''s begin by outlining the prerequisites.
-
 
       ## Quick Answers
 
@@ -249,21 +247,19 @@ Ezen útmutató követésével megtanultad, hogyan nyiss meg és manipulálj PDF
 **K:** Hol találok támogatást, ha problémáim vannak az Aspose.PDF‑vel?  
 **V:** Látogasd meg az [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10) közösségi és hivatalos támogatásért.
 
-## Gyakran ismételt kérdések
-
-**K:** Használhatom ezt a megközelítést PDF rétegek renderelésére Spring Boot alkalmazásban?  
+**K: Használhatom ezt a megközelítést PDF rétegek renderelésére Spring Boot alkalmazásban?**  
 **V:** Természetesen. Az ugyanazok az Aspose.PDF osztályok működnek bármely Java környezetben, beleértve a Spring Boot‑ot is, amennyiben a könyvtár a classpath‑on van.
 
-**K:** A `setConvertMarkedContentToLayers` opció befolyásolja a szövegkinyerést?  
+**K: A `setConvertMarkedContentToLayers` opció befolyásolja a szövegkinyerést?**  
 **V:** Csak a HTML konverziós folyamatot érinti. A szövegkinyerő API‑k változatlanok maradnak.
 
-**K:** Mi van, ha a PDF‑em titkosított rétegeket tartalmaz?  
+**K: Mi van, ha a PDF‑em titkosított rétegeket tartalmaz?**  
 **V:** Töltsd be a dokumentumot a megfelelő jelszóval a `new Document(path, password)` használatával, majd alkalmazd ugyanazt a HTML opciót.
 
-**K:** Van mód arra, hogy egyes HTML rétegeket egyénileg stílusozzak?  
+**K: Van mód arra, hogy egyes HTML rétegeket egyénileg stílusozzak?**  
 **V:** A konverzió után minden réteg egy külön `<div>`‑be kerül, egyedi azonosítóval, így CSS‑sel vagy JavaScript‑tel célzottan formázható.
 
-**K:** Melyik Aspose.PDF verzió szükséges a réteg rendereléshez?  
+**K: Melyik Aspose.PDF verzió szükséges a réteg rendereléshez?**  
 **V:** A `setConvertMarkedContentToLayers` funkció a 20.9‑es verziótól elérhető; ez a tutorial a 25.3‑as verziót használja.
 
 ## Források

@@ -205,19 +205,6 @@ Optimizing performance is key when handling large documents:
 
 You've now learned how to **convert pdf to png** using Aspose.PDF for Java. This skill opens up numerous possibilities, from enhancing digital archives to streamlining document workflows. For further exploration, dive into more advanced Aspose.PDF features or experiment with different image formats and configurations. Don’t hesitate to try this solution in your own projects!
 
-## SSS Bölümü
-
-1. **Aspose.PDF for Java nedir?**  
-   - Aspose.PDF for Java, Java uygulamalarından doğrudan PDF dosyaları oluşturma, manipülasyon, dönüşüm ve render etme imkanı sağlayan güçlü bir kütüphanedir.  
-2. **Aspose.PDF ücretsiz deneme sürümüne nasıl başlayabilirim?**  
-   - [Aspose releases page](https://releases.aspose.com/pdf/java/) adresinden indirin.  
-3. **Tüm sayfaları tek bir görüntü dosyasına dönüştürebilir miyim?**  
-   - Evet, ancak dönüşüm sonrası oluşturulan PNG'leri tek bir birleşik görüntüye birleştirmek için ek mantık eklemeniz gerekir.  
-4. **PDF'den PNG'ye dönüşüm sırasında yaygın sorunlar nelerdir?**  
-   - Yanlış yollar, yetersiz bellek veya aşırı yüksek DPI ayarı hatalara neden olabilir; yolların geçerli olduğundan emin olun ve bellek kullanımını izleyin.  
-5. **Aspose.PDF tüm Java sürümleriyle uyumlu mu?**  
-   - Evet, Java 8'den en yeni LTS sürümlerine kadar geniş bir JDK yelpazesini destekler; resmi uyumluluk matrisine bakın.
-
 ## Sıkça Sorulan Sorular
 
 **Q: Bu yöntem şifre korumalı PDF'leri destekliyor mu?**  
@@ -234,6 +221,21 @@ A: Kuyruğa dayalı bir toplu iş işlemcisi uygulayın, tek bir lisanslı `Aspo
 
 **Q: PDF sayfalarını BMP veya TIFF gibi diğer görüntü formatlarına dönüştürebilir miyim?**  
 A: Kesinlikle. `PngDevice` yerine `BmpDevice` veya `TiffDevice` kullanın ve dosya uzantısını buna göre ayarlayın.
+
+**Q: Aspose.PDF for Java nedir?**  
+A: Aspose.PDF for Java, Java uygulamalarından doğrudan PDF dosyaları oluşturma, manipülasyon, dönüşüm ve render etme imkanı sağlayan güçlü bir kütüphanedir.  
+
+**Q: Aspose.PDF ücretsiz deneme sürümüne nasıl başlayabilirim?**  
+A: [Aspose releases page](https://releases.aspose.com/pdf/java/) adresinden indirin.  
+
+**Q: Tüm sayfaları tek bir görüntü dosyasına dönüştürebilir miyim?**  
+A: Evet, ancak dönüşüm sonrası oluşturulan PNG'leri tek bir birleşik görüntüye birleştirmek için ek mantık eklemeniz gerekir.  
+
+**Q: PDF'den PNG'ye dönüşüm sırasında yaygın sorunlar nelerdir?**  
+A: Yanlış yollar, yetersiz bellek veya aşırı yüksek DPI ayarı hatalara neden olabilir; yolların geçerli olduğundan emin olun ve bellek kullanımını izleyin.  
+
+**Q: Aspose.PDF tüm Java sürümleriyle uyumlu mu?**  
+A: Evet, Java 8'den en yeni LTS sürümlerine kadar geniş bir JDK yelpazesini destekler; resmi uyumluluk matrisine bakın.
 
 ## Kaynaklar
 

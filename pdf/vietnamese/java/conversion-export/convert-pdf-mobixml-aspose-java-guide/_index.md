@@ -125,19 +125,6 @@ Trong tutorial này, bạn đã học **cách chuyển đổi mobixml** bằng c
 
 **Call-to-Action:** Hãy thử triển khai giải pháp này trong dự án tiếp theo của bạn để tối ưu hoá việc chuyển đổi PDF!
 
-## FAQ Section
-### Common Questions about Converting PDFs with Aspose.PDF Java
-1. **Tôi có thể chuyển đổi PDF sang những định dạng nào bằng Aspose.PDF?**  
-   - Bạn có thể chuyển đổi PDF sang nhiều định dạng bao gồm MobiXML, HTML và các định dạng khác.  
-2. **Làm sao để xử lý các tệp lớn khi chuyển sang MobiXML?**  
-   - Hãy cân nhắc xử lý theo lô và giám sát tài nguyên hệ thống cẩn thận.  
-3. **Có thể chuyển đổi mà không có giấy phép không?**  
-   - Có, nhưng sẽ có các hạn chế như watermark đánh giá trên kết quả.  
-4. **Quá trình này có thể tự động hoá cho nhiều tệp không?**  
-   - Chắc chắn! Sử dụng script hoặc tích hợp vào quy trình batch để tự động hoá.  
-5. **Nếu gặp vấn đề bộ nhớ trong quá trình chuyển đổi thì sao?**  
-   - Hủy đối tượng Document ngay sau khi sử dụng và tối ưu môi trường Java của bạn.
-
 ## Additional Frequently Asked Questions
 **Q: Giấy phép tạm thời aspose pdf khác gì so với giấy phép đầy đủ?**  
 **Đ:** Giấy phép tạm thời loại bỏ watermark đánh giá trong một thời gian giới hạn, cho phép thử nghiệm không giới hạn.
@@ -154,6 +141,22 @@ Trong tutorial này, bạn đã học **cách chuyển đổi mobixml** bằng c
 **Q: Phiên bản Java nào cung cấp hiệu năng tốt nhất với Aspose.PDF?**  
 **Đ:** Java 11 trở lên thường cung cấp GC và quản lý bộ nhớ tốt hơn, có lợi cho việc xử lý tài liệu lớn.
 
+**Q: Tôi có thể chuyển đổi PDF sang những định dạng nào bằng Aspose.PDF?**  
+**Đ:** Bạn có thể chuyển đổi PDF sang nhiều định dạng bao gồm MobiXML, HTML và các định dạng khác.  
+
+**Q: Làm sao để xử lý các tệp lớn khi chuyển sang MobiXML?**  
+**Đ:** Hãy cân nhắc xử lý theo lô và giám sát tài nguyên hệ thống cẩn thận.  
+
+**Q: Có thể chuyển đổi mà không có giấy phép không?**  
+**Đ:** Có, nhưng sẽ có các hạn chế như watermark đánh giá trên kết quả.  
+
+**Q: Quá trình này có thể tự động hoá cho nhiều tệp không?**  
+**Đ:** Chắc chắn! Sử dụng script hoặc tích hợp vào quy trình batch để tự động hoá.  
+
+**Q: Nếu gặp vấn đề bộ nhớ trong quá trình chuyển đổi thì sao?**  
+**Đ:** Hủy đối tượng Document ngay sau khi sử dụng và tối ưu môi trường Java của bạn.
+
+### Common Questions about Converting PDFs with Aspose.PDF Java
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/java/)
 - [Download Aspose.PDF](https://releases.aspose.com/pdf/java/)

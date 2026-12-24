@@ -201,27 +201,25 @@ A2: Pengaturan kualitas 100 memastikan gambar berkualitas tinggi, tetapi Anda da
 A3: Gunakan try‑with‑resources untuk mengelola aliran secara efisien, pantau penggunaan memori, dan pertimbangkan membagi tugas pemrosesan jika diperlukan.
 
 **Q4: Dapatkah saya mengonversi PDF ke format gambar lain menggunakan Aspose.PDF?**  
-A5: Ya, Aspose.PDF mendukung berbagai format gambar selain JPEG. Lihat dokumentasi untuk detail lebih lanjut.
+A4: Ya, Aspose.PDF mendukung berbagai format gambar selain JPEG. Lihat dokumentasi untuk detail lebih lanjut.
 
 **Q5: Di mana saya dapat menemukan dukungan jika saya mengalami masalah dengan Aspose.PDF?**  
 A5: Kunjungi [Aspose's official forum](https://forum.aspose.com/) untuk dukungan dan diskusi komunitas.
 
-## Pertanyaan yang Sering Diajukan
+**Q6: Apakah perpustakaan ini kompatibel dengan Java 11 dan yang lebih baru?**  
+A6: Tentu saja. Aspose.PDF untuk Java berjalan pada runtime JDK 8+ apa pun, termasuk Java 11, 17, dan versi selanjutnya.
 
-**Q: Apakah perpustakaan ini kompatibel dengan Java 11 dan yang lebih baru?**  
-A: Tentu saja. Aspose.PDF untuk Java berjalan pada runtime JDK 8+ apa pun, termasuk Java 11, 17, dan versi selanjutnya.
+**Q7: Dapatkah saya mengonversi PDF yang dilindungi kata sandi?**  
+A7: Ya. Muat dokumen dengan parameter kata sandi (`new Document(path, password)`) sebelum konversi.
 
-**Q: Dapatkah saya mengonversi PDF yang dilindungi kata sandi?**  
-A: Ya. Muat dokumen dengan parameter kata sandi (`new Document(path, password)`) sebelum konversi.
+**Q8: Bagaimana konversi menangani grafik vektor?**  
+A8: Elemen vektor dirasterisasi pada DPI yang ditentukan, mempertahankan fidelitas visual dalam JPEG yang dihasilkan.
 
-**Q: Bagaimana konversi menangani grafik vektor?**  
-A: Elemen vektor dirasterisasi pada DPI yang ditentukan, mempertahankan fidelitas visual dalam JPEG yang dihasilkan.
+**Q9: Bagaimana jika saya membutuhkan latar belakang transparan?**  
+A9: JPEG tidak mendukung transparansi; beralih ke PNG atau TIFF jika Anda memerlukan saluran alfa.
 
-**Q: Bagaimana jika saya membutuhkan latar belakang transparan?**  
-A: JPEG tidak mendukung transparansi; beralih ke PNG atau TIFF jika Anda memerlukan saluran alfa.
-
-**Q: Apakah versi percobaan menambahkan watermark?**  
-A: Versi percobaan gratis menambahkan watermark kecil pada halaman pertama setiap gambar yang dihasilkan. Versi berlisensi menghapus semua watermark.
+**Q10: Apakah versi percobaan menambahkan watermark?**  
+A10: Versi percobaan gratis menambahkan watermark kecil pada halaman pertama setiap gambar yang dihasilkan. Versi berlisensi menghapus semua watermark.
 
 ---
 

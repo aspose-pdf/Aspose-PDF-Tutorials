@@ -203,19 +203,6 @@ Aspose.PDF 支援 **50+** 種輸入與輸出格式，且可在不將整份文件
 
 您現在已學會如何使用 Aspose.PDF for Java **convert pdf to png**。此技能可開啟眾多可能性，從提升數位保存到簡化文件工作流程。欲進一步探索，可深入研究更進階的 Aspose.PDF 功能，或嘗試不同的影像格式與設定。別猶豫，將此解決方案套用到您的專案中！
 
-## 常見問答
-
-1. **什麼是 Aspose.PDF for Java？**  
-   - Aspose.PDF for Java 是一套強大的函式庫，允許直接在 Java 應用程式中建立、操作、轉換與渲染 PDF 檔案。  
-2. **如何開始使用 Aspose.PDF 的免費試用？**  
-   - 從 [Aspose 釋出頁面](https://releases.aspose.com/pdf/java/) 下載。  
-3. **能將所有頁面合併為單一影像檔案嗎？**  
-   - 可以，但需額外的邏輯在轉換後將產生的 PNG 合併為一個合成影像。  
-4. **PDF 轉 PNG 時常見的問題有哪些？**  
-   - 路徑錯誤、記憶體不足或設定過高 DPI 皆可能導致失敗；請確保路徑正確並監控記憶體使用情況。  
-5. **Aspose.PDF 是否相容所有 Java 版本？**  
-   - 是的，支援廣泛的 JDK 版本——從 Java 8 到最新的 LTS 版本——詳情請參考官方相容性矩陣。
-
 ## 常見問題
 
 **Q: 此方法支援受密碼保護的 PDF 嗎？**  
@@ -232,6 +219,21 @@ A: 可實作基於佇列的批次處理器，重複使用單一授權的 `Aspose
 
 **Q: 能將 PDF 頁面轉換為其他影像格式，如 BMP 或 TIFF 嗎？**  
 A: 當然可以。將 `PngDevice` 換成 `BmpDevice` 或 `TiffDevice`，並相應調整檔案副檔名。
+
+**Q: 什麼是 Aspose.PDF for Java？**  
+A: Aspose.PDF for Java 是一套強大的函式庫，允許直接在 Java 應用程式中建立、操作、轉換與渲染 PDF 檔案。  
+
+**Q: 如何開始使用 Aspose.PDF 的免費試用？**  
+A: 從 [Aspose 釋出頁面](https://releases.aspose.com/pdf/java/) 下載。  
+
+**Q: 能將所有頁面合併為單一影像檔案嗎？**  
+A: 可以，但需額外的邏輯在轉換後將產生的 PNG 合併為一個合成影像。  
+
+**Q: PDF 轉 PNG 時常見的問題有哪些？**  
+A: 路徑錯誤、記憶體不足或設定過高 DPI 皆可能導致失敗；請確保路徑正確並監控記憶體使用情況。  
+
+**Q: Aspose.PDF 是否相容所有 Java 版本？**  
+A: 是的，支援廣泛的 JDK 版本——從 Java 8 到最新的 LTS 版本——詳情請參考官方相容性矩陣。
 
 ## 資源
 

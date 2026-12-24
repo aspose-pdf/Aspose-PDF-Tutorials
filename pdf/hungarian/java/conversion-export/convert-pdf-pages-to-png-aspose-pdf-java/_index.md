@@ -205,19 +205,6 @@ Optimalizálni a teljesítményt kulcsfontosságú nagy dokumentumok kezeléseko
 
 Most már megtanulta, hogyan **convert pdf to png** az Aspose.PDF for Java segítségével. Ez a képesség számos lehetőséget nyit meg, a digitális archívumok fejlesztésétől a dokumentumfolyamatok egyszerűsítéséig. További felfedezéshez merüljön el a fejlettebb Aspose.PDF funkciókban, vagy kísérletezzen különböző képkimeneti formátumokkal és beállításokkal. Ne habozzon ezt a megoldást saját projektjeiben kipróbálni!
 
-## GYIK szekció
-
-1. **Mi az Aspose.PDF for Java?**  
-   - Aspose.PDF for Java is a robust library that enables creation, manipulation, conversion, and rendering of PDF files directly from Java applications.  
-2. **Hogyan kezdjek el egy ingyenes próbaidőszakot az Aspose.PDF használatával?**  
-   - Download from the [Aspose releases page](https://releases.aspose.com/pdf/java/).  
-3. **Konvertálhatom az összes oldalt egyetlen képfájlba?**  
-   - Yes, but you'll need additional logic to merge the generated PNGs into one composite image after conversion.  
-4. **Mik a gyakori problémák a PDF‑PNG konverzió során?**  
-   - Incorrect paths, insufficient memory, or setting an excessively high DPI can cause failures; ensure paths are valid and monitor memory usage.  
-5. **Kompatibilis az Aspose.PDF minden Java verzióval?**  
-   - Yes, it supports a wide range of JDK versions—from Java 8 up to the latest LTS releases—check the official compatibility matrix for details.
-
 ## Gyakran Ismételt Kérdések
 
 **Q: Támogatja ez a módszer a jelszóval védett PDF-eket?**  
@@ -234,6 +221,21 @@ A: Implement a queue‑based batch processor, reuse a single licensed `Aspose.PD
 
 **Q: Konvertálhatok PDF oldalakat más képkimeneti formátumokra, például BMP vagy TIFF?**  
 A: Absolutely. Replace `PngDevice` with `BmpDevice` or `TiffDevice` and adjust the file extension accordingly.
+
+**Q: Mi az Aspose.PDF for Java?**  
+A: Aspose.PDF for Java is a robust library that enables creation, manipulation, conversion, and rendering of PDF files directly from Java applications.  
+
+**Q: Hogyan kezdjek el egy ingyenes próbaidőszakot az Aspose.PDF használatával?**  
+A: Download from the [Aspose releases page](https://releases.aspose.com/pdf/java/).  
+
+**Q: Konvertálhatom az összes oldalt egyetlen képfájlba?**  
+A: Yes, but you'll need additional logic to merge the generated PNGs into one composite image after conversion.  
+
+**Q: Mik a gyakori problémák a PDF‑PNG konverzió során?**  
+A: Incorrect paths, insufficient memory, or setting an excessively high DPI can cause failures; ensure paths are valid and monitor memory usage.  
+
+**Q: Kompatibilis az Aspose.PDF minden Java verzióval?**  
+A: Yes, it supports a wide range of JDK versions—from Java 8 up to the latest LTS releases—check the official compatibility matrix for details.
 
 ## Erőforrások
 

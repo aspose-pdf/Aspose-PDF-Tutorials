@@ -251,23 +251,6 @@ You now know how to **create PDF in Java**, add accessibility tags, and structur
 - Experiment with adding images, tables, and custom fonts.  
 - Integrate the PDF generation flow into a REST service or batch job.  
 
-## FAQ section
-
-1. **How do I handle exceptions when saving a PDF file?**  
-   - Use `try‑catch` blocks around `document.save(...)` to catch `IOException` and `Exception`, and ensure you close any streams in a `finally` block.  
-
-2. **Can Aspose.PDF for Java be used in web applications?**  
-   - Yes, the library works in both standalone and web‑based Java environments, including Spring Boot and Jakarta EE.  
-
-3. **What is the difference between tagged and untagged PDF content?**  
-   - Tagged PDFs contain a logical structure tree and language metadata, enabling screen readers to interpret content correctly; untagged PDFs lack this information.  
-
-4. **Is there a performance impact when adding text structure elements?**  
-   - The overhead is minimal; adding a paragraph element adds less than 1 ms per operation on typical hardware.  
-
-5. **How can I ensure my PDFs are accessible to all users?**  
-   - Use the tagging API, set the document language, and validate the output with PDF/UA validation tools.
-
 ## Frequently asked questions
 
 **Q: Do I need a paid license for production use?**  
@@ -284,6 +267,21 @@ A: Pass the password to the `Document` constructor: `new Document("file.pdf", ne
 
 **Q: Is there a way to reduce PDF file size after tagging?**  
 A: Use `document.compress()` or `document.optimizeResources()` to remove unused objects and compress streams.
+
+**Q: How do I handle exceptions when saving a PDF file?**  
+A: Use `try‑catch` blocks around `document.save(...)` to catch `IOException` and `Exception`, and ensure you close any streams in a `finally` block.  
+
+**Q: Can Aspose.PDF for Java be used in web applications?**  
+A: Yes, the library works in both standalone and web‑based Java environments, including Spring Boot and Jakarta EE.  
+
+**Q: What is the difference between tagged and untagged PDF content?**  
+A: Tagged PDFs contain a logical structure tree and language metadata, enabling screen readers to interpret content correctly; untagged PDFs lack this information.  
+
+**Q: Is there a performance impact when adding text structure elements?**  
+A: The overhead is minimal; adding a paragraph element adds less than 1 ms per operation on typical hardware.  
+
+**Q: How can I ensure my PDFs are accessible to all users?**  
+A: Use the tagging API, set the document language, and validate the output with PDF/UA validation tools.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/java/)

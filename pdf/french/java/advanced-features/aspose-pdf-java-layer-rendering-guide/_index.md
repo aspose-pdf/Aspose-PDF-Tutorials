@@ -65,9 +65,7 @@ schemas:
 
       - Real‑world use cases for a **java pdf conversion library**
 
-
       Let''s begin by outlining the prerequisites.
-
 
       ## Quick Answers
 
@@ -249,22 +247,20 @@ En suivant ce guide, vous avez appris comment ouvrir et manipuler des fichiers P
 **Q :** Où trouver du support si je rencontre des problèmes avec Aspose.PDF ?  
 **A :** Consultez le [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10) pour le support communautaire et officiel.
 
-## Questions fréquemment posées
+**Q: Puis‑je utiliser cette approche pour rendre les calques PDF dans une application Spring Boot ?**  
+**A:** Absolument. Les mêmes classes Aspose.PDF fonctionnent dans n'importe quel environnement Java, y compris Spring Boot, tant que la bibliothèque est sur le classpath.
 
-**Q :** Puis‑je utiliser cette approche pour rendre les calques PDF dans une application Spring Boot ?  
-**A :** Absolument. Les mêmes classes Aspose.PDF fonctionnent dans n'importe quel environnement Java, y compris Spring Boot, tant que la bibliothèque est sur le classpath.
+**Q: L'option `setConvertMarkedContentToLayers` affecte‑t‑elle l'extraction de texte ?**  
+**A:** Elle n'influence que le processus de conversion HTML. Les API d'extraction de texte restent inchangées.
 
-**Q :** L'option `setConvertMarkedContentToLayers` affecte‑t‑elle l'extraction de texte ?  
-**A :** Elle n'influence que le processus de conversion HTML. Les API d'extraction de texte restent inchangées.
+**Q: Que faire si mon PDF contient des calques chiffrés ?**  
+**A:** Chargez le document avec le mot de passe approprié en utilisant `new Document(path, password)`, puis appliquez les mêmes options HTML.
 
-**Q :** Que faire si mon PDF contient des calques chiffrés ?  
-**A :** Chargez le document avec le mot de passe approprié en utilisant `new Document(path, password)`, puis appliquez les mêmes options HTML.
+**Q: Existe‑t‑il un moyen de styliser chaque calque HTML individuellement ?**  
+**A:** Après conversion, chaque calque est enveloppé dans un `<div>` séparé avec un ID unique, vous permettant de le cibler avec du CSS ou du JavaScript.
 
-**Q :** Existe‑t‑il un moyen de styliser chaque calque HTML individuellement ?  
-**A :** Après conversion, chaque calque est enveloppé dans un `<div>` séparé avec un ID unique, vous permettant de le cibler avec du CSS ou du JavaScript.
-
-**Q :** Quelle version d'Aspose.PDF est requise pour le rendu des calques ?  
-**A :** La fonctionnalité `setConvertMarkedContentToLayers` est disponible depuis la version 20.9 ; ce tutoriel utilise la version 25.3.
+**Q: Quelle version d'Aspose.PDF est requise pour le rendu des calques ?**  
+**A:** La fonctionnalité `setConvertMarkedContentToLayers` est disponible depuis la version 20.9 ; ce tutoriel utilise la version 25.3.
 
 ## Ressources
 - Documentation : [Aspose PDF Java Documentation](https://reference.aspose.com/pdf/java/)

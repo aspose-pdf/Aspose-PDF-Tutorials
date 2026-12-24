@@ -238,19 +238,6 @@ Du har nu ett komplett, produktionsklart recept för **generera PDF från SVG** 
 
 Redo att implementera? Hämta biblioteket, kopiera kodsnuttarna och börja konvertera SVG‑filer till PDF‑filer redan idag!
 
-## FAQ‑sektion
-
-1. **Hur löser jag 'file not found'-fel när jag laddar SVG‑filer?**  
-   - Dubbelkolla dina filsökvägar och säkerställ att de är relativa till projektroten eller använd en absolut sökväg.  
-2. **Kan Aspose.PDF hantera komplexa SVG‑grafik effektivt?**  
-   - Ja, det bearbetar invecklade vektorbilder, men extremt stora filer kan ha nytta av strömningsalternativ.  
-3. **Vad ska jag göra om PDF‑utdata ser förvrängd ut?**  
-   - Granska `SvgLoadOptions`‑skalning och sidstorleksinställningar; justering av `setScale` löser ofta storleksavvikelser.  
-4. **Finns det ett sätt att batch‑konvertera flera SVG‑filer till PDF?**  
-   - Absolut – omslut konverteringskoden i en `for`‑loop som itererar över filer i en katalog.  
-5. **Hur integrerar jag Aspose.PDF med andra Java‑bibliotek?**  
-   - Biblioteket följer standard‑Java‑konventioner, så du kan kombinera det med Spring, Jakarta EE eller något annat ramverk via Maven/Gradle‑beroenden.  
-
 ## Vanliga frågor
 
 **Q: Behöver jag en betald licens för kommersiell användning?**  
@@ -267,6 +254,21 @@ A: Den löser relativa bildvägar under konverteringen; se till att dessa bilder
 
 **Q: Finns det inbyggt stöd för PDF/A‑kompatibilitet efter konvertering?**  
 A: Ja – efter sparning, anropa `doc.convertToPdfA(PdfAStandard.PdfA1b)` för att generera en PDF/A‑1b‑kompatibel fil.  
+
+**Q: Hur löser jag 'file not found'-fel när jag laddar SVG‑filer?**  
+A: Dubbelkolla dina filsökvägar och säkerställ att de är relativa till projektroten eller använd en absolut sökväg.  
+
+**Q: Kan Aspose.PDF hantera komplexa SVG‑grafik effektivt?**  
+A: Ja, det bearbetar invecklade vektorbilder, men extremt stora filer kan ha nytta av strömningsalternativ.  
+
+**Q: Vad ska jag göra om PDF‑utdata ser förvrängd ut?**  
+A: Granska `SvgLoadOptions`‑skalning och sidstorleksinställningar; justering av `setScale` löser ofta storleksavvikelser.  
+
+**Q: Finns det ett sätt att batch‑konvertera flera SVG‑filer till PDF?**  
+A: Absolut – omslut konverteringskoden i en `for`‑loop som itererar över filer i en katalog.  
+
+**Q: Hur integrerar jag Aspose.PDF med andra Java‑bibliotek?**  
+A: Biblioteket följer standard‑Java‑konventioner, så du kan kombinera det med Spring, Jakarta EE eller något annat ramverk via Maven/Gradle‑beroenden.  
 
 ## Resurser
 

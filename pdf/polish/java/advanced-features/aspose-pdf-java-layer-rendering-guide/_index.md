@@ -65,9 +65,7 @@ schemas:
 
       - Real‑world use cases for a **java pdf conversion library**
 
-
       Let''s begin by outlining the prerequisites.
-
 
       ## Quick Answers
 
@@ -249,21 +247,19 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się otwierać i manipulow
 **Q:** Gdzie mogę znaleźć wsparcie, jeśli napotkam problemy z Aspose.PDF?  
 **A:** Odwiedź [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10) w celu uzyskania wsparcia społeczności i oficjalnego.
 
-## Najczęściej zadawane pytania
-
-**Q:** Czy mogę używać tego podejścia do renderowania warstw PDF w aplikacji Spring Boot?  
+**Q: Czy mogę używać tego podejścia do renderowania warstw PDF w aplikacji Spring Boot?**  
 **A:** Absolutnie. Te same klasy Aspose.PDF działają w każdym środowisku Java, w tym w Spring Boot, pod warunkiem że biblioteka znajduje się na ścieżce klas.
 
-**Q:** Czy opcja `setConvertMarkedContentToLayers` wpływa na ekstrakcję tekstu?  
+**Q: Czy opcja `setConvertMarkedContentToLayers` wpływa na ekstrakcję tekstu?**  
 **A:** Wpływa ona tylko na proces konwersji do HTML. API do ekstrakcji tekstu pozostają niezmienione.
 
-**Q:** Co zrobić, jeśli mój PDF zawiera zaszyfrowane warstwy?  
+**Q: Co zrobić, jeśli mój PDF zawiera zaszyfrowane warstwy?**  
 **A:** Wczytaj dokument z odpowiednim hasłem używając `new Document(path, password)`, a następnie zastosuj te same opcje HTML.
 
-**Q:** Czy istnieje sposób na stylizowanie każdej warstwy HTML indywidualnie?  
+**Q: Czy istnieje sposób na stylizowanie każdej warstwy HTML indywidualnie?**  
 **A:** Po konwersji każda warstwa jest otoczona oddzielnym `<div>` z unikalnym ID, co pozwala na ich stylizację przy użyciu CSS lub JavaScript.
 
-**Q:** Jakiej wersji Aspose.PDF potrzebuję do renderowania warstw?  
+**Q: Jakiej wersji Aspose.PDF potrzebuję do renderowania warstw?**  
 **A:** Funkcja `setConvertMarkedContentToLayers` jest dostępna od wersji 20.9; w tym przewodniku używana jest wersja 25.3.
 
 ## Zasoby

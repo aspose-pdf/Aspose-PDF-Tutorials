@@ -127,19 +127,6 @@ In deze tutorial heb je geleerd **hoe mobixml te converteren** door PDF‑bestan
 
 **Call‑to‑Action:** Probeer deze oplossing in je volgende project om PDF‑conversies te stroomlijnen!
 
-## FAQ‑sectie
-### Veelgestelde vragen over PDF‑conversie met Aspose.PDF Java
-1. **Welke formaten kan ik met Aspose.PDF uit een PDF converteren?**  
-   - Je kunt PDF’s converteren naar diverse formaten, waaronder MobiXML, HTML en meer.  
-2. **Hoe ga ik om met grote bestanden bij conversie naar MobiXML?**  
-   - Verwerk ze in batches en houd systeemresources nauwlettend in de gaten.  
-3. **Is het mogelijk te converteren zonder licentie?**  
-   - Ja, maar met beperkingen zoals evaluatiewatermerken op de output.  
-4. **Kan dit proces geautomatiseerd worden voor meerdere bestanden?**  
-   - Absoluut! Gebruik scripts of integreer in batch‑processen voor automatisering.  
-5. **Wat als ik geheugenproblemen ondervind tijdens de conversie?**  
-   - Maak Document‑objecten direct vrij en optimaliseer je Java‑omgeving.
-
 ## Aanvullende veelgestelde vragen
 **Q: Hoe verschilt de tijdelijke licentie aspose pdf van een volledige licentie?**  
 A: De tijdelijke licentie verwijdert evaluatiewatermerken voor een beperkte periode, waardoor onbeperkt testen mogelijk is.
@@ -156,6 +143,22 @@ A: Je kunt de metadata‑eigenschappen van het `Document`‑object aanpassen vó
 **Q: Welke Java‑versie levert de beste prestaties met Aspose.PDF?**  
 A: Java 11 en hoger bieden doorgaans verbeterde GC‑ en geheugenbeheer, wat voordelig is voor de verwerking van grote documenten.
 
+**Q: Welke formaten kan ik met Aspose.PDF uit een PDF converteren?**  
+A: Je kunt PDF’s converteren naar diverse formaten, waaronder MobiXML, HTML en meer.  
+
+**Q: Hoe ga ik om met grote bestanden bij conversie naar MobiXML?**  
+A: Verwerk ze in batches en houd systeemresources nauwlettend in de gaten.  
+
+**Q: Is het mogelijk te converteren zonder licentie?**  
+A: Ja, maar met beperkingen zoals evaluatiewatermerken op de output.  
+
+**Q: Kan dit proces geautomatiseerd worden voor meerdere bestanden?**  
+A: Absoluut! Gebruik scripts of integreer in batch‑processen voor automatisering.  
+
+**Q: Wat als ik geheugenproblemen ondervind tijdens de conversie?**  
+A: Maak Document‑objecten direct vrij en optimaliseer je Java‑omgeving.
+
+### Veelgestelde vragen over PDF‑conversie met Aspose.PDF Java
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/java/)
 - [Download Aspose.PDF](https://releases.aspose.com/pdf/java/)

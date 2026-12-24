@@ -239,23 +239,6 @@ Klaar om te implementeren? Pak de bibliotheek, kopieer de snippets en begin vand
 
 ## Veelgestelde vragen
 
-1. **Hoe los ik 'bestand niet gevonden' fouten op bij het laden van SVG‑bestanden?**  
-   - Controleer je bestandspaden en zorg ervoor dat ze relatief zijn ten opzichte van de project‑root of gebruik een absoluut pad.
-
-2. **Kan Aspose.PDF complexe SVG‑graphics efficiënt verwerken?**  
-   - Ja, het verwerkt ingewikkelde vectorafbeeldingen, hoewel extreem grote bestanden kunnen profiteren van streaming‑opties.
-
-3. **Wat moet ik doen als de PDF‑uitvoer vervormd lijkt?**  
-   - Bekijk de schaal‑ en paginagrootte‑instellingen van `SvgLoadOptions`; het aanpassen van `setScale` lost vaak grootte‑verschillen op.
-
-4. **Is er een manier om meerdere SVG's batch‑te converteren naar PDF's?**  
-   - Zeker — plaats de conversiecode in een `for`‑lus die over bestanden in een map itereren.
-
-5. **Hoe integreer ik Aspose.PDF met andere Java‑bibliotheken?**  
-   - De bibliotheek volgt standaard Java‑conventies, zodat je deze kunt combineren met Spring, Jakarta EE of elk ander framework via Maven/Gradle‑afhankelijkheden.
-
-## Veelgestelde vragen
-
 **V: Heb ik een betaalde licentie nodig voor commercieel gebruik?**  
 A: Ja, een geldige Aspose.PDF for Java‑licentie is vereist voor productie‑implementaties; een gratis proefversie is beschikbaar voor evaluatie.
 
@@ -270,6 +253,21 @@ A: Het lost relatieve afbeeldingspaden op tijdens de conversie; zorg ervoor dat 
 
 **V: Is er ingebouwde ondersteuning voor PDF/A‑compliance na conversie?**  
 A: Ja — na het opslaan roep je `doc.convertToPdfA(PdfAStandard.PdfA1b)` aan om een PDF/A‑1b‑conforme file te genereren.
+
+**V: Hoe los ik 'bestand niet gevonden' fouten op bij het laden van SVG‑bestanden?**  
+A: Controleer je bestandspaden en zorg ervoor dat ze relatief zijn ten opzichte van de project‑root of gebruik een absoluut pad.
+
+**V: Kan Aspose.PDF complexe SVG‑graphics efficiënt verwerken?**  
+A: Ja, het verwerkt ingewikkelde vectorafbeeldingen, hoewel extreem grote bestanden kunnen profiteren van streaming‑opties.
+
+**V: Wat moet ik doen als de PDF‑uitvoer vervormd lijkt?**  
+A: Bekijk de schaal‑ en paginagrootte‑instellingen van `SvgLoadOptions`; het aanpassen van `setScale` lost vaak grootte‑verschillen op.
+
+**V: Is er een manier om meerdere SVG's batch‑te converteren naar PDF's?**  
+A: Zeker — plaats de conversiecode in een `for`‑lus die over bestanden in een map itereren.
+
+**V: Hoe integreer ik Aspose.PDF met andere Java‑bibliotheken?**  
+A: De bibliotheek volgt standaard Java‑conventies, zodat je deze kunt combineren met Spring, Jakarta EE of elk ander framework via Maven/Gradle‑afhankelijkheden.
 
 ## Bronnen
 

@@ -201,27 +201,25 @@ A2: Uma configuração de qualidade 100 garante imagens de alta qualidade, mas v
 A3: Use try‑with‑resources para gerenciar streams eficientemente, monitore o uso de memória e considere dividir tarefas de processamento se necessário.
 
 **Q4: Posso converter PDFs para outros formatos de imagem usando Aspose.PDF?**  
-A5: Sim, o Aspose.PDF suporta vários formatos de imagem além de JPEG. Consulte a documentação para mais detalhes.
+A4: Sim, o Aspose.PDF suporta vários formatos de imagem além de JPEG. Consulte a documentação para mais detalhes.
 
 **Q5: Onde posso encontrar suporte se eu encontrar problemas com Aspose.PDF?**  
 A5: Visite o [fórum oficial da Aspose](https://forum.aspose.com/) para suporte e discussões da comunidade.
 
-## Perguntas Frequentes
+**Q6: A biblioteca é compatível com Java 11 e versões mais recentes?**  
+A6: Absolutamente. Aspose.PDF for Java funciona em qualquer runtime JDK 8+, incluindo Java 11, 17 e posteriores.
 
-**Q: A biblioteca é compatível com Java 11 e versões mais recentes?**  
-A: Absolutamente. Aspose.PDF for Java funciona em qualquer runtime JDK 8+, incluindo Java 11, 17 e posteriores.
+**Q7: Posso converter PDFs protegidos por senha?**  
+A7: Sim. Carregue o documento com o parâmetro de senha (`new Document(path, password)`) antes da conversão.
 
-**Q: Posso converter PDFs protegidos por senha?**  
-A: Sim. Carregue o documento com o parâmetro de senha (`new Document(path, password)`) antes da conversão.
+**Q8: Como a conversão lida com gráficos vetoriais?**  
+A8: Elementos vetoriais são rasterizados no DPI especificado, preservando a fidelidade visual no JPEG resultante.
 
-**Q: Como a conversão lida com gráficos vetoriais?**  
-A: Elementos vetoriais são rasterizados no DPI especificado, preservando a fidelidade visual no JPEG resultante.
+**Q9: E se eu precisar de fundos transparentes?**  
+A9: JPEG não suporta transparência; troque para PNG ou TIFF se precisar de um canal alfa.
 
-**Q: E se eu precisar de fundos transparentes?**  
-A: JPEG não suporta transparência; troque para PNG ou TIFF se precisar de um canal alfa.
-
-**Q: A versão de avaliação adiciona marcas d'água?**  
-A: A avaliação gratuita adiciona uma pequena marca d'água na primeira página de cada imagem gerada. Uma versão licenciada remove todas as marcas d'água.
+**Q10: A versão de avaliação adiciona marcas d'água?**  
+A10: A avaliação gratuita adiciona uma pequena marca d'água na primeira página de cada imagem gerada. Uma versão licenciada remove todas as marcas d'água.
 
 ---
 

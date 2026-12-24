@@ -126,19 +126,6 @@ Neste tutorial, você aprendeu **como converter mobixml** convertendo arquivos P
 
 **Chamada à Ação:** Experimente implementar esta solução em seu próximo projeto para simplificar as conversões de PDF!
 
-## Seção de Perguntas Frequentes
-### Perguntas Comuns sobre Conversão de PDFs com Aspose.PDF Java
-1. **Em quais formatos posso converter um PDF usando Aspose.PDF?**  
-   - Você pode converter PDFs em vários formatos, incluindo MobiXML, HTML e outros.  
-2. **Como lidar com arquivos grandes ao converter para MobiXML?**  
-   - Considere processar em lotes e monitorar os recursos do sistema de perto.  
-3. **É possível converter sem licença?**  
-   - Sim, mas com limitações como marcas d'água de avaliação na saída.  
-4. **Este processo pode ser automatizado para vários arquivos?**  
-   - Absolutamente! Use scripts ou integre em processos em lote para automação.  
-5. **E se eu encontrar problemas de memória durante a conversão?**  
-   - Descarte os objetos Document prontamente e otimize seu ambiente Java.
-
 ## Perguntas Frequentes Adicionais
 **Q:** Como a licença temporária aspose pdf difere de uma licença completa?  
 **A:** A licença temporária remove as marcas d'água de avaliação por um período limitado, permitindo testes sem restrições.
@@ -155,6 +142,22 @@ Neste tutorial, você aprendeu **como converter mobixml** convertendo arquivos P
 **Q:** Qual versão do Java oferece o melhor desempenho com Aspose.PDF?  
 **A:** Java 11 e posteriores geralmente oferecem GC e gerenciamento de memória aprimorados, beneficiando o processamento de documentos grandes.
 
+**Q: Em quais formatos posso converter um PDF usando Aspose.PDF?**  
+**A:** Você pode converter PDFs em vários formatos, incluindo MobiXML, HTML e outros.  
+
+**Q: Como lidar com arquivos grandes ao converter para MobiXML?**  
+**A:** Considere processar em lotes e monitorar os recursos do sistema de perto.  
+
+**Q: É possível converter sem licença?**  
+**A:** Sim, mas com limitações como marcas d'água de avaliação na saída.  
+
+**Q: Este processo pode ser automatizado para vários arquivos?**  
+**A:** Absolutamente! Use scripts ou integre em processos em lote para automação.  
+
+**Q: E se eu encontrar problemas de memória durante a conversão?**  
+**A:** Descarte os objetos Document prontamente e otimize seu ambiente Java.
+
+### Perguntas Comuns sobre Conversão de PDFs com Aspose.PDF Java
 ## Recursos
 - [Documentation](https://reference.aspose.com/pdf/java/)
 - [Download Aspose.PDF](https://releases.aspose.com/pdf/java/)

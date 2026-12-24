@@ -65,9 +65,7 @@ schemas:
 
       - Real‑world use cases for a **java pdf conversion library**
 
-
       Let''s begin by outlining the prerequisites.
-
 
       ## Quick Answers
 
@@ -249,20 +247,19 @@ Seguendo questa guida, hai imparato come aprire e manipolare file PDF usando Asp
 **Q:** Dove trovare supporto se riscontro problemi con Aspose.PDF?  
 **A:** Visita il [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10) per supporto della community e ufficiale.
 
-## Domande frequenti
-**Q:** Posso usare questo approccio per renderizzare i livelli PDF in un'applicazione Spring Boot?  
+**Q: Posso usare questo approccio per renderizzare i livelli PDF in un'applicazione Spring Boot?**  
 **A:** Assolutamente. Le stesse classi Aspose.PDF funzionano in qualsiasi ambiente Java, incluso Spring Boot, purché la libreria sia nel classpath.
 
-**Q:** L'opzione `setConvertMarkedContentToLayers` influisce sull'estrazione del testo?  
+**Q: L'opzione `setConvertMarkedContentToLayers` influisce sull'estrazione del testo?**  
 **A:** Influisce solo sul processo di conversione HTML. Le API di estrazione del testo rimangono inalterate.
 
-**Q:** Cosa succede se il mio PDF contiene livelli crittografati?  
+**Q: Cosa succede se il mio PDF contiene livelli crittografati?**  
 **A:** Carica il documento con la password appropriata usando `new Document(path, password)`, quindi applica le stesse opzioni HTML.
 
-**Q:** È possibile stilizzare ogni livello HTML singolarmente?  
+**Q: È possibile stilizzare ogni livello HTML singolarmente?**  
 **A:** Dopo la conversione, ogni livello è avvolto in un `<div>` separato con un ID unico, permettendoti di targetizzarlo con CSS o JavaScript.
 
-**Q:** Quale versione di Aspose.PDF è necessaria per il rendering dei livelli?  
+**Q: Quale versione di Aspose.PDF è necessaria per il rendering dei livelli?**  
 **A:** La funzionalità `setConvertMarkedContentToLayers` è disponibile dalla versione 20.9; questo tutorial utilizza la versione 25.3.
 
 ## Risorse

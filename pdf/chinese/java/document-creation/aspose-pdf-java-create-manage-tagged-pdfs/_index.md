@@ -253,23 +253,6 @@ document.save(outputDir + "/TextStructureElementsAdded.pdf");
 - 尝试添加图像、表格和自定义字体。  
 - 将 PDF 生成流程集成到 REST 服务或批处理作业中。
 
-## 常见问题章节
-
-1. **保存 PDF 文件时如何处理异常？**  
-   - 在 `document.save(...)` 周围使用 `try‑catch` 块捕获 `IOException` 和 `Exception`，并确保在 `finally` 块中关闭任何流。  
-
-2. **Aspose.PDF for Java 能用于 Web 应用吗？**  
-   - 可以，该库在独立和基于 Web 的 Java 环境中均可使用，包括 Spring Boot 和 Jakarta EE。  
-
-3. **标记的 PDF 内容与未标记的 PDF 内容有什么区别？**  
-   - 标记的 PDF 包含逻辑结构树和语言元数据，使屏幕阅读器能够正确解释内容；未标记的 PDF 则缺少这些信息。  
-
-4. **添加文本结构元素会对性能产生影响吗？**  
-   - 开销极小；在典型硬件上添加段落元素每次操作不到 1 ms。  
-
-5. **如何确保我的 PDF 对所有用户都可访问？**  
-   - 使用标记 API，设置文档语言，并使用 PDF/UA 验证工具验证输出。
-
 ## 常见问答
 
 **Q: 生产环境是否需要付费许可证？**  
@@ -286,6 +269,21 @@ A: 将密码传递给 `Document` 构造函数：`new Document("file.pdf", new Lo
 
 **Q: 标记后是否有办法减小 PDF 文件大小？**  
 A: 使用 `document.compress()` 或 `document.optimizeResources()` 删除未使用的对象并压缩流。
+
+**Q: 保存 PDF 文件时如何处理异常？**  
+A: 在 `document.save(...)` 周围使用 `try‑catch` 块捕获 `IOException` 和 `Exception`，并确保在 `finally` 块中关闭任何流。  
+
+**Q: Aspose.PDF for Java 能用于 Web 应用吗？**  
+A: 可以，该库在独立和基于 Web 的 Java 环境中均可使用，包括 Spring Boot 和 Jakarta EE。  
+
+**Q: 标记的 PDF 内容与未标记的 PDF 内容有什么区别？**  
+A: 标记的 PDF 包含逻辑结构树和语言元数据，使屏幕阅读器能够正确解释内容；未标记的 PDF 则缺少这些信息。  
+
+**Q: 添加文本结构元素会对性能产生影响吗？**  
+A: 开销极小；在典型硬件上添加段落元素每次操作不到 1 ms。  
+
+**Q: 如何确保我的 PDF 对所有用户都可访问？**  
+A: 使用标记 API，设置文档语言，并使用 PDF/UA 验证工具验证输出。
 
 ## 资源
 

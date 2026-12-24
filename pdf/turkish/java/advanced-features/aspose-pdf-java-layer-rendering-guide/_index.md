@@ -65,9 +65,7 @@ schemas:
 
       - Real‑world use cases for a **java pdf conversion library**
 
-
       Let''s begin by outlining the prerequisites.
-
 
       ## Quick Answers
 
@@ -249,20 +247,19 @@ Bu kılavuzu izleyerek, Aspose.PDF Java kullanarak PDF dosyalarını nasıl aç�
 **S:** Aspose.PDF ile ilgili sorun yaşarsam nereden destek bulabilirim?  
 **C:** Topluluk ve resmi destek için [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10) adresini ziyaret edin.
 
-## Sıkça Sorulan Sorular
-**S:** Bu yaklaşımı Spring Boot uygulamasında PDF katmanlarını render etmek için kullanabilir miyim?  
+**S: Bu yaklaşımı Spring Boot uygulamasında PDF katmanlarını render etmek için kullanabilir miyim?**  
 **C:** Kesinlikle. Aynı Aspose.PDF sınıfları, kütüphane sınıf yolunda olduğu sürece Spring Boot dahil herhangi bir Java ortamında çalışır.
 
-**S:** `setConvertMarkedContentToLayers` seçeneği metin çıkarımını etkiler mi?  
+**S: `setConvertMarkedContentToLayers` seçeneği metin çıkarımını etkiler mi?**  
 **C:** Bu sadece HTML dönüşüm sürecini etkiler. Metin çıkarma API'leri etkilenmez.
 
-**S:** PDF'imde şifreli katmanlar varsa ne olur?  
+**S: PDF'imde şifreli katmanlar varsa ne olur?**  
 **C:** `new Document(path, password)` kullanarak uygun şifreyle belgeyi yükleyin, ardından aynı HTML seçeneklerini uygulayın.
 
-**S:** Her HTML katmanını ayrı ayrı stilendirmek mümkün mü?  
+**S: Her HTML katmanını ayrı ayrı stilendirmek mümkün mü?**  
 **C:** Dönüşümden sonra, her katman benzersiz bir ID'ye sahip ayrı bir `<div>` içinde sarılır ve CSS veya JavaScript ile hedeflenebilir.
 
-**S:** Katman render'ı için hangi Aspose.PDF sürümü gerekir?  
+**S: Katman render'ı için hangi Aspose.PDF sürümü gerekir?**  
 **C:** `setConvertMarkedContentToLayers` özelliği 20.9 sürümünden itibaren mevcuttur; bu öğretici 25.3 sürümünü kullanmaktadır.
 
 ## Kaynaklar

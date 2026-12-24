@@ -65,9 +65,7 @@ schemas:
 
       - Real‑world use cases for a **java pdf conversion library**
 
-
       Let''s begin by outlining the prerequisites.
-
 
       ## Quick Answers
 
@@ -249,20 +247,19 @@ Genom att följa denna guide har du lärt dig hur du öppnar och manipulerar PDF
 **Q:** Var hittar jag support om jag stöter på problem med Aspose.PDF?  
 **A:** Besök [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10) för community‑ och officiell support.
 
-## Vanliga frågor
-**Q:** Kan jag använda detta tillvägagångssätt för att rendera PDF‑lager i en Spring Boot‑applikation?  
+**Q: Kan jag använda detta tillvägagångssätt för att rendera PDF‑lager i en Spring Boot‑applikation?**  
 **A:** Absolut. Samma Aspose.PDF‑klasser fungerar i alla Java‑miljöer, inklusive Spring Boot, så länge biblioteket finns på classpath.
 
-**Q:** Påverkar `setConvertMarkedContentToLayers`‑alternativet textutdrag?  
+**Q: Påverkar `setConvertMarkedContentToLayers`‑alternativet textutdrag?**  
 **A:** Det påverkar endast HTML‑konverteringsprocessen. API:er för textutdrag förblir opåverkade.
 
-**Q:** Vad händer om min PDF innehåller krypterade lager?  
+**Q: Vad händer om min PDF innehåller krypterade lager?**  
 **A:** Läs in dokumentet med rätt lösenord via `new Document(path, password)`, och tillämpa sedan samma HTML‑alternativ.
 
-**Q:** Finns det ett sätt att styla varje HTML‑lager individuellt?  
+**Q: Finns det ett sätt att styla varje HTML‑lager individuellt?**  
 **A:** Efter konvertering omsluts varje lager av ett separat `<div>` med ett unikt ID, vilket låter dig rikta dem med CSS eller JavaScript.
 
-**Q:** Vilken version av Aspose.PDF krävs för lagerrendering?  
+**Q: Vilken version av Aspose.PDF krävs för lagerrendering?**  
 **A:** `setConvertMarkedContentToLayers`‑funktionen har funnits sedan version 20.9; denna handledning använder version 25.3.
 
 ## Resurser

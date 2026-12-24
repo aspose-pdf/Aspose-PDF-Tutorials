@@ -250,23 +250,6 @@ Bạn đã biết cách **tạo PDF trong Java**, thêm thẻ khả năng truy c
 - Thử nghiệm thêm hình ảnh, bảng và phông chữ tùy chỉnh.  
 - Tích hợp quy trình tạo PDF vào dịch vụ REST hoặc công việc batch.
 
-## Phần câu hỏi thường gặp
-
-1. **Làm thế nào để xử lý ngoại lệ khi lưu tệp PDF?**  
-   - Sử dụng khối `try‑catch` quanh `document.save(...)` để bắt `IOException` và `Exception`, và đảm bảo đóng bất kỳ luồng nào trong khối `finally`.  
-
-2. **Aspose.PDF cho Java có thể được sử dụng trong các ứng dụng web không?**  
-   - Có, thư viện hoạt động cả trong môi trường Java độc lập và dựa trên web, bao gồm Spring Boot và Jakarta EE.  
-
-3. **Sự khác biệt giữa nội dung PDF có gắn thẻ và không gắn thẻ là gì?**  
-   - PDF có gắn thẻ chứa cây cấu trúc logic và siêu dữ liệu ngôn ngữ, cho phép trình đọc màn hình diễn giải nội dung đúng; PDF không gắn thẻ thiếu thông tin này.  
-
-4. **Có ảnh hưởng đến hiệu năng khi thêm các phần tử cấu trúc văn bản không?**  
-   - Chi phí bổ sung là tối thiểu; việc thêm một phần tử đoạn văn tăng thời gian dưới 1 ms cho mỗi thao tác trên phần cứng điển hình.  
-
-5. **Làm sao để đảm bảo PDF của tôi có thể truy cập được cho mọi người dùng?**  
-   - Sử dụng API gắn thẻ, đặt ngôn ngữ tài liệu và xác thực đầu ra bằng công cụ kiểm tra PDF/UA.
-
 ## Câu hỏi thường gặp
 
 **H: Tôi có cần giấy phép trả phí cho việc sử dụng trong môi trường sản xuất không?**  
@@ -283,6 +266,21 @@ A: Truyền mật khẩu vào hàm khởi tạo `Document`: `new Document("file.
 
 **H: Có cách nào giảm kích thước tệp PDF sau khi gắn thẻ không?**  
 A: Sử dụng `document.compress()` hoặc `document.optimizeResources()` để loại bỏ các đối tượng không dùng và nén luồng dữ liệu.
+
+**H: Làm thế nào để xử lý ngoại lệ khi lưu tệp PDF?**  
+A: Sử dụng khối `try‑catch` quanh `document.save(...)` để bắt `IOException` và `Exception`, và đảm bảo đóng bất kỳ luồng nào trong khối `finally`.  
+
+**H: Aspose.PDF cho Java có thể được sử dụng trong các ứng dụng web không?**  
+A: Có, thư viện hoạt động cả trong môi trường Java độc lập và dựa trên web, bao gồm Spring Boot và Jakarta EE.  
+
+**H: Sự khác biệt giữa nội dung PDF có gắn thẻ và không gắn thẻ là gì?**  
+A: PDF có gắn thẻ chứa cây cấu trúc logic và siêu dữ liệu ngôn ngữ, cho phép trình đọc màn hình diễn giải nội dung đúng; PDF không gắn thẻ thiếu thông tin này.  
+
+**H: Có ảnh hưởng đến hiệu năng khi thêm các phần tử cấu trúc văn bản không?**  
+A: Chi phí bổ sung là tối thiểu; việc thêm một phần tử đoạn văn tăng thời gian dưới 1 ms cho mỗi thao tác trên phần cứng điển hình.  
+
+**H: Làm sao để đảm bảo PDF của tôi có thể truy cập được cho mọi người dùng?**  
+A: Sử dụng API gắn thẻ, đặt ngôn ngữ tài liệu và xác thực đầu ra bằng công cụ kiểm tra PDF/UA.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/java/)

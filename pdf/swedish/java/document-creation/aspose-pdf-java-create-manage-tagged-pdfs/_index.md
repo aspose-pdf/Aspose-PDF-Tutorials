@@ -250,23 +250,6 @@ Du vet nu hur du **skapar PDF i Java**, lägger till tillgänglighetstaggar och 
 - Experimentera med att lägga till bilder, tabeller och anpassade teckensnitt.  
 - Integrera PDF‑genereringsflödet i en REST‑tjänst eller batch‑jobb.  
 
-## FAQ‑avsnitt
-
-1. **Hur hanterar jag undantag när jag sparar en PDF‑fil?**  
-   - Använd `try‑catch`‑block runt `document.save(...)` för att fånga `IOException` och `Exception`, och se till att du stänger eventuella strömmar i ett `finally`‑block.  
-
-2. **Kan Aspose.PDF för Java användas i webbapplikationer?**  
-   - Ja, biblioteket fungerar både i fristående och webb‑baserade Java‑miljöer, inklusive Spring Boot och Jakarta EE.  
-
-3. **Vad är skillnaden mellan taggat och otaggat PDF‑innehåll?**  
-   - Taggade PDF‑filer innehåller ett logiskt strukturtträd och språkmetadata, vilket möjliggör att skärmläsare tolkar innehållet korrekt; otaggade PDF‑filer saknar denna information.  
-
-4. **Finns det någon prestandapåverkan när man lägger till textstruktur‑element?**  
-   - Påverkan är minimal; att lägga till ett styckeelement lägger till mindre än 1 ms per operation på vanlig hårdvara.  
-
-5. **Hur kan jag säkerställa att mina PDF‑filer är tillgängliga för alla användare?**  
-   - Använd taggnings‑API:t, sätt dokumentets språk och validera resultatet med PDF/UA‑valideringsverktyg.
-
 ## Vanliga frågor
 
 **Q: Behöver jag en betald licens för produktionsanvändning?**  
@@ -283,6 +266,21 @@ A: Skicka lösenordet till `Document`‑konstruktorn: `new Document("file.pdf", 
 
 **Q: Finns det ett sätt att minska PDF‑filens storlek efter taggning?**  
 A: Använd `document.compress()` eller `document.optimizeResources()` för att ta bort oanvända objekt och komprimera strömmar.
+
+**Q: Hur hanterar jag undantag när jag sparar en PDF‑fil?**  
+A: Använd `try‑catch`‑block runt `document.save(...)` för att fånga `IOException` och `Exception`, och se till att du stänger eventuella strömmar i ett `finally`‑block.  
+
+**Q: Kan Aspose.PDF för Java användas i webbapplikationer?**  
+A: Ja, biblioteket fungerar både i fristående och webb‑baserade Java‑miljöer, inklusive Spring Boot och Jakarta EE.  
+
+**Q: Vad är skillnaden mellan taggat och otaggat PDF‑innehåll?**  
+A: Taggade PDF‑filer innehåller ett logiskt strukturtträd och språkmetadata, vilket möjliggör att skärmläsare tolkar innehållet korrekt; otaggade PDF‑filer saknar denna information.  
+
+**Q: Finns det någon prestandapåverkan när man lägger till textstruktur‑element?**  
+A: Påverkan är minimal; att lägga till ett styckeelement lägger till mindre än 1 ms per operation på vanlig hårdvara.  
+
+**Q: Hur kan jag säkerställa att mina PDF‑filer är tillgängliga för alla användare?**  
+A: Använd taggnings‑API:t, sätt dokumentets språk och validera resultatet med PDF/UA‑valideringsverktyg.
 
 ## Resurser
 - [Aspose.PDF‑dokumentation](https://reference.aspose.com/pdf/java/)
